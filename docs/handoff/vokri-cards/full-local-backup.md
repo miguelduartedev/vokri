@@ -1,8 +1,8 @@
-# Full local backup · milestone 22C
+# Full local backup
 
 Settings → Backup & Restore creates one unencrypted `.vokribackup` file for the installation. Anyone with access can read its contents, including personal notes. Restoration requires a preview and an explicit **Replace and restore** confirmation. Use the separate vocabulary JSON workflow to combine words and collections. [Vocabulary interchange](vocabulary-interchange-v1.md)
 
-## File format v1
+## File framing
 
 | Order | Bytes | Meaning |
 | --- | --- | --- |
@@ -12,23 +12,25 @@ Settings → Backup & Restore creates one unencrypted `.vokribackup` file for th
 | 4 | As declared | UTF-8 JSON object |
 | 5 | `databaseBytes` | One standalone SQLite database image, followed immediately by EOF |
 
-The header carries `format: "vokri-cards-backup"`, `version: 1`, UTC `createdAt`, `databaseVersion: 4`, `preferenceVersion: 1`, `preferences`, `catalogue.fi` and `catalogue.sv` (bundled content digests), `databaseBytes` and `databaseSha256`. A null preferences value represents an absent preference record. Supported records contain the active language, appearance and optional per-language direction choices. Checksums detect accidental damage. File provenance and confidentiality depend on the learner's storage and sharing choices.
+The legacy v1 header carries `format: "vokri-cards-backup"`, `version: 1`, UTC `createdAt`, `databaseVersion: 4`, `preferenceVersion: 1`, `preferences`, `catalogue.fi` and `catalogue.sv` (bundled content digests), `databaseBytes` and `databaseSha256`. A null preferences value represents an absent preference record. Supported records contain the active language, appearance and optional per-language direction choices. Checksums detect accidental damage. File provenance and confidentiality depend on the learner's storage and sharing choices.
 
-The complete file is limited to 128 MiB. The supported compatibility combination is envelope v1, learner schema v4 and preferences v1. Other versions and unexpected header or preference fields are rejected before replacement. A future database upgrade needs a tested staged migration or an explicit new compatibility rule.
+The complete file is limited to 128 MiB. The writer now creates envelope v2 with database v5 and preferences v1, including `courseRevisions.fi` and `courseRevisions.sv`. Its optional `cardsDestinations` preference remembers Today, Discover or My Words for each language. The reader accepts exact v1/v4/1 and v2/v5/1 combinations. Unknown combinations or fields fail before replacement.
 
 ## Contents and snapshot
 
-The eight learner tables retain all records for both languages, including archived entries, current personal revisions, collections and edges, enrolments, rating sequences, directional review schedules, pending exposures, session phases, frozen directions, historical text and revisit occurrences. SQLite row order identities are preserved. The catalogue stays in the app bundle. A changed catalogue hash or unresolved historical reference appears in the preview. An unavailable word can retain its history but needs compatible bundled content to be studied.
+The eight Cards tables retain all records for both languages, including archived entries, current personal revisions, collections and edges, enrolments, rating sequences, directional review schedules, pending exposures, session phases, frozen directions, historical text and revisit occurrences. SQLite row order identities are preserved. Five course tables add starts, pinned attempts, typed drafts and child checkpoints, immutable ordered submissions, formal encounters and lesson completions. The catalogue and lesson packages stay in the app bundle. A changed catalogue hash or unresolved historical reference appears in the preview. An unavailable word can retain its history but needs compatible bundled content to be studied.
 
 Source code, bundled assets, global OS data, working directories, temporary exports, attachments and file paths are outside the package. The public header describes only the learner database and durable preferences.
 
-One operation at a time can create, stage or restore a backup. Creation suspends learner mutations and waits for previously queued preference writes. Expo SQLite's online backup captures committed pages, including changes held in WAL. Every database copy checks the known v4 schema and compares row counts, row IDs and every column against its source in SQLite while writes are suspended. Preview counts come from the captured database. Creation releases the stores before packaging the private snapshot.
+One operation at a time can create, stage or restore a backup. Creation suspends learner mutations and waits for previously queued preference writes. Expo SQLite's online backup captures committed pages, including changes held in WAL. Every database copy checks the version-specific trusted schema and compares row counts, row IDs and every column against its source in SQLite while writes are suspended. Preview counts come from the captured database. Creation releases the stores before packaging the private snapshot.
 
 SDK 58 provides asynchronous native file digests. The Android and iOS implementations increment SHA-256 over 64 KiB chunks. Packaging and unpacking use file handles and at most 256 KiB per payload read/write in JavaScript. The short header is hashed separately. Android reads the picker's granted URI and creates a new document in the selected folder. Saving verifies the destination digest after closing its handle. Sharing retains its private file for the receiver and reports no external save. iOS uses the picker's temporary cache copy and the native share sheet, which can offer Save to Files. Old export directories are cleared on later backup operations.
 
 The optional daily reminder preference restores the desired local time and enabled state. Build 7 accepts older backups with either or both study-feedback fields absent and with no reminder field. Previously released strict readers reject backups that include the new field. The device retains control of notification permission. After replacement or rollback, the reminder service reconciles the recovered preferences outside the learner-data transaction. [Reminder preference contract](daily-reminders.md)
 
 ## Staging and data integrity
+
+For a v1 candidate, validate against the independently constructed v4 reference, copy privately, migrate only that copy, verify v5 and compare all eight original tables including rowids. Require empty course tables and hash the migrated file again. For a v2 candidate, verify the complete v5 database, including attempt scope, cursor, displayed choices, assistance, first responses, encounters and completion. Both paths preview actual per-language counts.
 
 The reader checks the provider size where available, signature, version, typed preferences, declared lengths, both digests and EOF. Staging uses a fresh private directory. The installed app builds a reference schema from its own migrations in memory. Inspection disables trusted schema, uses query-only mode and compares the full set of tables, indexes, triggers and views before reading application projections. SQLite integrity checks, foreign keys, storage classes and application checks cover identities, language separation, historical snapshots, exposure before rating, session checkpoints and review state. A failed check discards the candidate. Choosing a file or cancelling the confirmation leaves the live stores intact.
 
@@ -47,6 +49,8 @@ Free-space checks allow space for the snapshot plus output during creation, the 
 | Absent | Open the normal installation. An abandoned pre-replacement recovery snapshot can be discarded. |
 | `prepared` | Verify and reinstall the original snapshot. Restore the exact original preference string, or remove the key if originally absent. Verify the pair and persist `rolledBack` before cleanup. |
 | `committed` or `rolledBack` | Verify the finalized database and retry cleanup. Later study activity remains intact. |
+
+Journal version 1 belongs to schema v4. Startup resolves its durable phase using the v4 verifier and clears it before normal database migration. A cleanup failure remains retryable at the v4 gate. New restores use journal version 2 and verify schema v5, including when the selected file was a staged v1 import.
 
 Cleanup always removes the recovery directory before deleting the finalized marker. A cleanup failure leaves a retryable marker, including when part of the directory has already been removed. A finalized marker never directs the application to reinstall older data. If a journal write's acknowledgement is uncertain, recovery reads the durable phase. Failed rollback or unreadable recovery state blocks ordinary startup and retains available recovery material. Freeing storage and retrying is safe. Losing both device storage and the external backup is outside local recovery's guarantees.
 

@@ -6,6 +6,7 @@ import {
   defaultDatabaseDirectory,
   type SQLiteDatabase,
 } from 'expo-sqlite';
+import { openingUnit } from '../domain/course';
 import manifest from '../content/vocabulary/generated/manifest.json';
 import { preferencesKey, type PreferenceStore } from '../preferences/store';
 import {
@@ -56,15 +57,23 @@ function openFile(file: File, create = false) {
     file.uri.slice(0, file.uri.lastIndexOf('/')),
   );
 }
-let reference: ReturnType<typeof schemaObjects> | undefined;
-async function inspect(db: SQLiteDatabase) {
-  reference ??= await using(openDatabaseAsync(':memory:', { useNewConnection: true }), (fresh) => {
-    migrateLearning(fresh);
-    return schemaObjects(fresh);
-  });
-  return inspectDatabase(db, reference);
+const trusted = new Map<4 | 5, ReturnType<typeof schemaObjects>>();
+async function reference(version: 4 | 5) {
+  if (!trusted.has(version))
+    trusted.set(
+      version,
+      await using(openDatabaseAsync(':memory:', { useNewConnection: true }), (fresh) => {
+        migrateLearning(fresh, version);
+        return schemaObjects(fresh);
+      }),
+    );
+  return trusted.get(version)!;
 }
-const inspectFile = (file: File) => using(openFile(file), inspect);
+async function inspect(db: SQLiteDatabase, version: 4 | 5 = 5) {
+  return inspectDatabase(db, await reference(version), version);
+}
+const inspectFile = (file: File, version: 4 | 5) =>
+  using(openFile(file), (db) => inspect(db, version));
 function dbSize(db: SQLiteDatabase) {
   return db.getFirstSync<{ size: number }>(
     'SELECT page_count * page_size size FROM pragma_page_count,pragma_page_size',
@@ -72,10 +81,23 @@ function dbSize(db: SQLiteDatabase) {
 }
 // Compare every value and rowid in SQLite, without sending history or note bodies through JS.
 // Both connections remain open and the application write gate stays closed throughout the copy.
-async function copyDatabase(sourceDatabase: SQLiteDatabase, destDatabase: SQLiteDatabase) {
+async function copyDatabase(
+  sourceDatabase: SQLiteDatabase,
+  destDatabase: SQLiteDatabase,
+  version: 4 | 5 = 5,
+) {
   destDatabase.execSync('PRAGMA synchronous=FULL');
   await backupDatabaseAsync({ sourceDatabase, destDatabase });
-  const summary = await inspect(destDatabase);
+  const summary = await inspect(destDatabase, version);
+  await compareRows(sourceDatabase, destDatabase, version);
+  return summary;
+}
+async function compareRows(
+  sourceDatabase: SQLiteDatabase,
+  destDatabase: SQLiteDatabase,
+  version: 4 | 5,
+) {
+  const objects = await reference(version);
   const mainFile = (db: SQLiteDatabase) =>
     db.getFirstSync<{ file: string }>("SELECT file FROM pragma_database_list WHERE name='main'")!
       .file;
@@ -83,7 +105,7 @@ async function copyDatabase(sourceDatabase: SQLiteDatabase, destDatabase: SQLite
     verifier.execSync('PRAGMA trusted_schema=OFF; PRAGMA query_only=ON');
     verifier.runSync('ATTACH DATABASE ? AS original', mainFile(sourceDatabase));
     verifier.runSync('ATTACH DATABASE ? AS copied', mainFile(destDatabase));
-    for (const { name } of reference!.filter((object) => object.type === 'table')) {
+    for (const { name } of objects.filter((object) => object.type === 'table')) {
       const columns = verifier.getAllSync<{ name: string }>(`PRAGMA copied.table_info(${name})`);
       const equal = columns.map((column) => `s.${column.name} IS d.${column.name}`).join(' AND ');
       const difference = verifier.getFirstSync(`SELECT 1 WHERE
@@ -93,7 +115,6 @@ async function copyDatabase(sourceDatabase: SQLiteDatabase, destDatabase: SQLite
       if (difference) throw new BackupError('The database copy did not match the original.');
     }
   });
-  return summary;
 }
 async function snapshot(source: SQLiteDatabase, file: File) {
   return using(openFile(file, true), (destination) => copyDatabase(source, destination));
@@ -102,14 +123,14 @@ async function checkDigest(file: File, digest: string) {
   if (!file.exists || (await file.digest('SHA-256')) !== digest)
     throw new BackupError('The staged database checksum does not match.');
 }
-async function install(file: File, digest: string) {
+async function install(file: File, digest: string, version: 4 | 5 = 5) {
   await checkDigest(file, digest);
   await using(openFile(file), async (sourceDatabase) => {
-    await inspect(sourceDatabase);
+    await inspect(sourceDatabase, version);
     await closeLearningConnection();
     await using(
       openDatabaseAsync(learnerDatabaseName, { useNewConnection: true }),
-      (destDatabase) => copyDatabase(sourceDatabase, destDatabase),
+      (destDatabase) => copyDatabase(sourceDatabase, destDatabase, version),
     );
   });
 }
@@ -132,12 +153,14 @@ const io: RecoveryIO = {
     await snapshot((await learningConnection()).db, previous());
     return previous().digest('SHA-256');
   },
-  replacePrevious: (digest) => install(previous(), digest),
-  async verifyLive() {
+  replacePrevious: (digest, version) => install(previous(), digest, version),
+  async verifyLive(version) {
     // The native default is an absolute path. Opening by name would create a missing file.
     const live = new File('file:///', defaultDatabaseDirectory, learnerDatabaseName);
     if (!(live.size > 0)) throw new BackupError('The live learner database is missing or empty.');
-    await using(openDatabaseAsync(learnerDatabaseName, { useNewConnection: true }), inspect);
+    await using(openDatabaseAsync(learnerDatabaseName, { useNewConnection: true }), (db) =>
+      inspect(db, version),
+    );
   },
   async cleanup() {
     const dir = recoveryDir();
@@ -183,9 +206,13 @@ export async function createBackup(prefs: PreferenceStore) {
       }
       const result = await packageSnapshot(file, {
         format: 'vokri-cards-backup',
-        version: 1,
+        version: 2,
         createdAt,
-        databaseVersion: 4,
+        databaseVersion: 5,
+        courseRevisions: {
+          fi: openingUnit('fi').source.contentRevision,
+          sv: openingUnit('sv').source.contentRevision,
+        },
         preferenceVersion: 1,
         catalogue,
         preferences,
@@ -207,10 +234,47 @@ export async function chooseBackup() {
         discard(dir);
         return null;
       }
-      const summary = await inspectFile(backup.db);
+      const version = backup.header.databaseVersion;
+      let file = backup.db;
+      let summary = await inspectFile(file, version);
+      if (version === 4) {
+        requireSpace(Paths.availableDiskSpace, file.size * 2 + 1024 * 1024);
+        const migrated = new File(dir, 'migrated.db');
+        await using(openFile(file), async (source) => {
+          await using(openFile(migrated, true), async (dest) => {
+            await copyDatabase(source, dest, 4);
+            dest.execSync('PRAGMA query_only=OFF');
+            migrateLearning(dest);
+            summary = await inspect(dest, 5);
+            await compareRows(source, dest, 4);
+            for (const table of [
+              'course_progress',
+              'lesson_attempts',
+              'course_submissions',
+              'course_encounters',
+              'course_completions',
+            ])
+              if (dest.getFirstSync('SELECT 1 FROM ' + table + ' LIMIT 1'))
+                throw new BackupError('Legacy migration produced unexpected course data.');
+          });
+        });
+        file = migrated;
+      }
+      const stagedDigest =
+        version === 4 ? await file.digest('SHA-256') : backup.header.databaseSha256;
       return {
         ...backup,
+        db: file,
+        stagedDigest,
         summary,
+        courseRevisionChanged:
+          backup.header.version === 2 &&
+          (['fi', 'sv'] as const).some(
+            (language) =>
+              backup.header.version === 2 &&
+              backup.header.courseRevisions[language] !==
+                openingUnit(language).source.contentRevision,
+          ),
         catalogueChanged:
           backup.header.catalogue.fi !== catalogue.fi ||
           backup.header.catalogue.sv !== catalogue.sv,
@@ -238,7 +302,7 @@ export async function restoreBackup(candidate: Candidate, prefs: PreferenceStore
           'Recovery cleanup is pending. Retry recovery before restoring another backup.',
         );
       }
-      await checkDigest(candidate.db, candidate.header.databaseSha256);
+      await checkDigest(candidate.db, candidate.stagedDigest);
       const original = dbSize(db),
         replacement = candidate.db.size;
       requireSpace(
@@ -247,7 +311,7 @@ export async function restoreBackup(candidate: Candidate, prefs: PreferenceStore
       );
       await replaceInstallation(
         io,
-        () => install(candidate.db, candidate.header.databaseSha256),
+        () => install(candidate.db, candidate.stagedDigest),
         candidate.header.preferences === null ? null : JSON.stringify(candidate.header.preferences),
       );
     } catch (error) {

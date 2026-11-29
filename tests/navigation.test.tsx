@@ -47,7 +47,7 @@ afterAll(() => mockDatabase?.closeSync());
 beforeEach(async () => {
   AppState.currentState = 'active';
   mockDatabase?.execSync(
-    'DELETE FROM ratings; DELETE FROM session_cards; DELETE FROM sessions; DELETE FROM enrolments; DELETE FROM personal_entries; DELETE FROM collections;',
+    'DELETE FROM course_completions; DELETE FROM course_encounters; DELETE FROM course_submissions; DELETE FROM lesson_attempts; DELETE FROM course_progress; DELETE FROM ratings; DELETE FROM session_cards; DELETE FROM sessions; DELETE FROM enrolments; DELETE FROM personal_entries; DELETE FROM collections;',
   );
   await AsyncStorage.removeItem(preferencesKey);
 });
@@ -97,7 +97,7 @@ it('onboards, navigates three tabs, switches from Settings and the header, and r
   await fireEvent.press(screen.getByLabelText('Learning language, Swedish · Svenska'));
   await fireEvent.press(await screen.findByRole('radio', { name: 'Finnish, Suomi' }));
   await fireEvent.press(await screen.findByLabelText('Back'));
-  expect(screen).toHavePathname('/cards/my-words');
+  expect(screen).toHavePathname('/cards/today'); // Finnish has no saved destination yet.
   await fireEvent.press(screen.getByLabelText('Learning language, Finnish'));
   await fireEvent.press(await screen.findByRole('radio', { name: 'Swedish, Svenska' }));
   await waitFor(() =>
@@ -900,4 +900,102 @@ it('lets an unconsumed Swedish reminder override ordinary cold startup at the ro
   expect(screen).toHavePathname('/cards/today');
   expect(notificationApi.clearLastNotificationResponse).toHaveBeenCalledTimes(1);
   expect(mockDatabase.getAllSync('SELECT * FROM enrolments')).toEqual([]);
+});
+
+it.each(['fi', 'sv'] as const)(
+  'starts %s from Home, returns to each caller and completes only the opening lesson',
+  async (language) => {
+    await AsyncStorage.setItem(
+      preferencesKey,
+      JSON.stringify({ schemaVersion: 1, activeLearningLanguage: language, appearance: 'light' }),
+    );
+    const store = await openLearningStore();
+    const { lesson } = openingUnit(language);
+    await renderRouter(routes);
+    expect(store.course.current(language)).toBeUndefined();
+    const press = async (label: string) => fireEvent.press(await screen.findByText(label));
+    await press('Start lesson');
+    expect(screen).toHavePathname('/learn/' + language + '/' + lesson.id);
+    expect(screen.queryByLabelText('Library')).toBeNull();
+    await press('Continue');
+    const checkpoint = store.course.current(language);
+    await fireEvent.press(screen.getByLabelText('Close lesson'));
+    await press('Keep learning');
+    await fireEvent.press(screen.getByLabelText('Close lesson'));
+    await press('Save and leave');
+    expect(screen).toHavePathname('/home');
+    await screen.findByText('Resume lesson');
+    await fireEvent.press(screen.getByLabelText('Course'));
+    await screen.findByText(/In progress/);
+    await press('Resume lesson');
+    expect(store.course.current(language)).toEqual(checkpoint);
+    await fireEvent.press(screen.getByLabelText('Close lesson'));
+    await press('Save and leave');
+    expect(screen).toHavePathname('/course');
+    await press('Resume lesson');
+    for (let i = 0; i < 50; i++) {
+      const attempt = store.course.current(language)!;
+      if (attempt.status === 'completed') break;
+      const cp = attempt.checkpoint,
+        step = lesson.steps.find((s) => s.id === cp.stepId)!;
+      const exercise = step.kind === 'exercise' || step.kind === 'checkpoint';
+      if (exercise && !cp.pending) await press(lesson.participation.notSureLabel);
+      else if (!step.required) await press('Skip optional note');
+      else if (screen.queryByText('Finish lesson')) await press('Finish lesson');
+      else await press('Continue');
+    }
+    await press('Back to Course');
+    await screen.findByText(/Lesson 1.1 · Completed/);
+    await press('View lesson summary');
+    await press('Back to Course');
+    expect(mockDatabase.getAllSync('SELECT * FROM course_completions')).toHaveLength(1);
+    await fireEvent.press(screen.getByLabelText('Library'));
+    await press('Vocabulary');
+    expect(screen.getAllByText('Met in your lesson')).toHaveLength(language === 'fi' ? 6 : 4);
+    expect(store.current(language)).toBeUndefined();
+  },
+);
+it('uses per-language Cards destinations at cold entry and routes a notification explicitly to Today', async () => {
+  await AsyncStorage.setItem(
+    preferencesKey,
+    JSON.stringify({
+      schemaVersion: 1,
+      activeLearningLanguage: 'sv',
+      appearance: 'light',
+      cardsDestinations: { fi: 'discover', sv: 'my-words' },
+    }),
+  );
+  await renderRouter(routes);
+  await fireEvent.press(await screen.findByLabelText('Cards'));
+  await screen.findByText('Your Swedish words will live here.');
+  await act(async () => deliver(tapResponse(409)));
+  await screen.findByText('Explore Swedish words');
+  expect(screen).toHavePathname('/cards/today');
+  expect(JSON.parse((await AsyncStorage.getItem(preferencesKey))!).cardsDestinations).toEqual({
+    fi: 'discover',
+    sv: 'today',
+  });
+});
+it('recommends the more recently used resumable activity, with Course first on a tie', async () => {
+  await AsyncStorage.setItem(
+    preferencesKey,
+    JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'light' }),
+  );
+  const store = await openLearningStore();
+  bilingualInventory(store);
+  const a = store.course.start('fi'),
+    cards = store.current('fi')!;
+  const stamp = store.course.lastCardsInteraction(cards.id);
+  mockDatabase.runSync('UPDATE lesson_attempts SET updatedAt=? WHERE id=?', stamp - 1, a.id);
+  await renderRouter(routes);
+  await screen.findByText('YOUR CARDS SESSION');
+  await screen.findByText('Resume lesson');
+  mockDatabase.runSync('UPDATE lesson_attempts SET updatedAt=? WHERE id=?', stamp, a.id);
+  await act(async () => {
+    store.course.start('fi');
+  });
+  await screen.findByText('IN PROGRESS');
+  await screen.findByText('Resume session');
+  await fireEvent.press(screen.getByText('Resume lesson'));
+  expect(store.current('fi')).toEqual(cards);
 });

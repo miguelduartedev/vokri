@@ -7,8 +7,8 @@
   "unitTitle": "Hello",
   "source": {
     "manuscript": "docs/curriculum/authoring/unit-01-hello-complete-specification.md",
-    "manuscriptRevision": "1.0-authoring",
-    "contentRevision": 1,
+    "manuscriptRevision": "1.0.1-authoring",
+    "contentRevision": 2,
     "editorialStatus": "needs_review",
     "reviewedBy": null,
     "reviewedAt": null,
@@ -67,7 +67,7 @@
       5,
       7
     ],
-    "availability": "preview",
+    "availability": "playable",
     "steps": [
       {
         "id": "step.hello.greetings.welcome",
@@ -612,7 +612,7 @@
       "require": "acknowledge_required_steps_and_responses",
       "notSureCounts": true,
       "heading": "Four useful words to start with.",
-      "body": "You've practised greetings, thanks and apologies, and met two expressions to recognise. These words will return in Review.",
+      "body": "You've practised greetings, thanks and apologies, and met two expressions to recognise.",
       "nextLabel": "Continue learning",
       "returnLabel": "Back to course"
     },

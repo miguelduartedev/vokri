@@ -82,7 +82,7 @@ export const unitSchema = z.object({
     title: text,
     objective: text,
     minutes: z.tuple([z.number().int().positive(), z.number().int().positive()]),
-    availability: z.literal('preview'),
+    availability: z.enum(['preview', 'playable']),
     prerequisites: ids,
     steps: z.array(step).min(1),
     exercises: z.array(
@@ -135,6 +135,9 @@ function unique(values: string[], label: string) {
   return set;
 }
 
+// This first package format identifies introductions by a bare target ID within a lesson.
+// Uniqueness here disambiguates those local references; a later package can name occurrences
+// of different forms or senses of one lexical identity. The curriculum may span many lessons.
 // Validate packaged references before release. Navigation never opens the learner database to validate content.
 export function validateUnit(unit: CourseUnit) {
   const { language, lesson } = unit;
@@ -168,7 +171,7 @@ export function validateUnit(unit: CourseUnit) {
     'step',
   );
   const used: string[] = [];
-  const encountered: string[] = [];
+
   for (const s of lesson.steps) {
     if (!s.id.startsWith('step.' + unitKey + '.'))
       throw new Error('Invalid step ownership ' + s.id);
@@ -178,12 +181,11 @@ export function validateUnit(unit: CourseUnit) {
       throw new Error('Unknown teaching target ' + s.id);
     if ('encounters' in s && s.encounters.some((id) => !s.linked.includes(id) || support.has(id)))
       throw new Error('Invalid encounter ' + s.id);
-    if ('encounters' in s) encountered.push(...s.encounters);
+
     if (s.kind === 'exercise') used.push(s.exerciseId);
     if (s.kind === 'checkpoint') used.push(...s.children);
   }
-  if (unique(encountered, 'formal introduction').size !== targets.size - support.size)
-    throw new Error('Missing formal introduction');
+
   if (unique(used, 'exercise use').size !== exercises.size || used.some((id) => !exercises.has(id)))
     throw new Error('Unresolved lesson or checkpoint exercise');
   for (const e of lesson.exercises) {

@@ -123,6 +123,9 @@ export default function BackupPage() {
             <FilePanel key={l.language}>
               <Type variant="section">{languages[l.language].name}</Type>
               <Type>
+                Lessons in progress {l.activeLessons ?? 0} · Completed {l.completedLessons ?? 0}
+              </Type>
+              <Type>
                 Personal entries {l.personal} · Archived {l.archived} · Collections {l.collections}
               </Type>
               <Type>
@@ -134,6 +137,12 @@ export default function BackupPage() {
               </Type>
             </FilePanel>
           ))}
+          {candidate?.courseRevisionChanged && (
+            <Type>
+              The course content has changed since this backup. Earlier responses are preserved. An
+              unfinished lesson may need to be restarted.
+            </Type>
+          )}
           {(candidate?.catalogueChanged || !!summary.missing) && (
             <Type>
               The bundled catalogue differs. Unavailable vocabulary references ({summary.missing})

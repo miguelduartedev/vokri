@@ -1,3 +1,4 @@
+import { CourseStore } from './course-store';
 import {
   exportSnapshot,
   previewImport,
@@ -52,7 +53,10 @@ export class LearningStore {
     private db: LearningDatabase,
     private curatedAvailable: (language: LearningLanguage, id: string) => boolean,
     readonly now: () => number = () => Date.now(),
-  ) {}
+  ) {
+    this.course = new CourseStore(db, (operation) => this.commit(operation), now);
+  }
+  readonly course: CourseStore;
   private listeners = new Set<() => void>();
   private revision = 0;
   getRevision = () => this.revision;

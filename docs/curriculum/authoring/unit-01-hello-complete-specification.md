@@ -1,6 +1,6 @@
 # Vokri — Unit 1: Hello · Complete Lesson & Exercise Specification
 
-**Content version:** 1.0-authoring · 11 November 2026  
+**Content version:** 1.0.1-authoring · 29 November 2026
 **Language:** `fi`; explanations: English. **Unit:** `unit.hello`; **stage:** `stage.a1-foundations`; **course:** `course.fi`.  
 **Editorial status of every newly authored teaching block, example and exercise:** `needs_review`; `reviewedBy: null`; `reviewedAt: null`. Complete authoring is not human approval. No application code, Figma design or source CSV is changed by this specification.
 
@@ -148,7 +148,7 @@ Kind `text_input`; intent recall; demand controlled production. Prompt: **“You
 
 ### Completion and review handoff
 
-Heading: **“Four useful words to start with.”** Body: **“You've practised greetings, thanks and apologies, and met two expressions to recognise. These words will return in Review.”** CTA: **“Continue learning”** to lesson 1.2. Secondary: **“Back to course.”** The six explicit vocabulary encounters establish review eligibility according to their roles; G1–G3/G6–G9 and R6 provide standalone tasks. Do not claim that a completed lesson proves six mastered words.
+Heading: **“Four useful words to start with.”** Body: **“You've practised greetings, thanks and apologies, and met two expressions to recognise.”** CTA: **“Continue learning”** to lesson 1.2. Secondary: **“Back to course.”** The six explicit vocabulary encounters establish review eligibility according to their roles; G1–G3/G6–G9 and R6 provide standalone tasks. Do not claim that a completed lesson proves six mastered words.
 
 ## Lesson 1.2 — I am, you are
 

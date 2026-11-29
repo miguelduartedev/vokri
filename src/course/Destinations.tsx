@@ -1,5 +1,5 @@
 import { router, useNavigation } from 'expo-router';
-import { useState } from 'react';
+import { useState, useSyncExternalStore } from 'react';
 import { View } from 'react-native';
 import { useLanguage } from '../cards/discover-controls';
 import { useDailyLearning, localDueTime } from '../cards/use-daily-learning';
@@ -12,6 +12,8 @@ import { ActionRow, ShellPage } from '../ui/CoursePage';
 import { Button, Surface, Type } from '../ui/primitives';
 import { useTheme } from '../ui/theme';
 
+import { useLesson } from './use-lesson';
+
 function words(n: number) {
   return n + (n === 1 ? ' word' : ' words');
 }
@@ -22,7 +24,7 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
   const store = useLearning();
   const { run, error } = useLearningAction();
   const { session, enrolled, introduced, dueWords, nextDueAt } = useDailyLearning(language);
-  const unit = openingUnit(language);
+  const { unit, attempt, label: lessonLabel, open } = useLesson(language);
   const { lesson } = unit;
   const preview = () => router.push(lessonPreview(language, lesson.id, 'home'));
   const openCards = () => navigation.navigate('cards');
@@ -91,6 +93,20 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
         {!!error && <Type accessibilityRole="alert">{error}</Type>}
       </ShellPage>
     );
+  const activeLesson = attempt?.status === 'active';
+  const preferLesson =
+    activeLesson &&
+    (!session || attempt.updatedAt >= store.course.lastCardsInteraction(session.id));
+  const preferCards = !!session && !preferLesson;
+  const preferDue = !session && !activeLesson && dueWords > 0;
+  const openLesson = () => run(() => open('home'));
+  const title = preferCards
+    ? session.phase === 'completed'
+      ? 'Session complete.'
+      : 'Pick up where you left off.'
+    : preferDue
+      ? words(dueWords) + ' to revisit.'
+      : lesson.title;
   return (
     <ShellPage language={language}>
       <View style={{ gap: 6 }}>
@@ -98,42 +114,50 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
           {scope}
         </Type>
         <Type variant="display" accessibilityRole="header">
-          {enrolled || session ? 'Welcome back.' : 'Welcome.'}
+          {enrolled || attempt ? 'Welcome back.' : 'Welcome.'}
         </Type>
       </View>
       <Surface>
         <Type variant="eyebrow" color={colors.secondary}>
-          {session ? 'YOUR CARDS SESSION' : dueWords ? 'SCHEDULED REVIEW' : 'FIRST LESSON'}
+          {preferCards
+            ? 'YOUR CARDS SESSION'
+            : preferDue
+              ? 'SCHEDULED REVIEW'
+              : activeLesson
+                ? 'IN PROGRESS'
+                : attempt
+                  ? 'LESSON COMPLETE'
+                  : 'FIRST LESSON'}
         </Type>
-        <Type variant="page">
-          {session
-            ? session.phase === 'completed'
-              ? 'Session complete.'
-              : 'Pick up where you left off.'
-            : dueWords
-              ? words(dueWords) + ' to revisit.'
-              : lesson.title}
-        </Type>
+        <Type variant="page">{title}</Type>
         <Type color={colors.secondary}>
-          {session
-            ? name + (session.mode === 'review_due' ? ' vocabulary review' : ' flashcards')
-            : dueWords
+          {preferCards
+            ? name + ' flashcards'
+            : preferDue
               ? name + ' vocabulary from your study queue.'
-              : lesson.objective}
+              : attempt?.status === 'completed'
+                ? lesson.completion.body
+                : lesson.objective}
         </Type>
         <Button
-          label={session ? sessionLabel : dueWords ? reviewLabel : 'Preview lesson'}
-          onPress={empty ? preview : openSession}
+          label={preferCards ? sessionLabel : preferDue ? reviewLabel : lessonLabel}
+          onPress={preferCards || preferDue ? openSession : openLesson}
         />
       </Surface>
       <View>
+        {preferLesson && session && (
+          <ActionRow title={sessionLabel} detail={name + ' flashcards'} onPress={openSession} />
+        )}
+        {(preferCards || preferDue) && (
+          <ActionRow title={lessonLabel} detail={lesson.title} onPress={openLesson} />
+        )}
         <ActionRow title="Cards" detail={words(enrolled) + ' in study'} onPress={openCards} />
         <ActionRow
           title="Vocabulary review"
           detail={dueWords ? words(dueWords) + ' due' : 'Nothing due'}
           onPress={() => router.navigate('/review')}
         />
-        {!empty && <ActionRow title="Preview lesson" detail={lesson.title} onPress={preview} />}
+        {!attempt && <ActionRow title="Preview lesson" detail={lesson.title} onPress={preview} />}
       </View>
       {!!error && <Type accessibilityRole="alert">{error}</Type>}
     </ShellPage>
@@ -150,9 +174,12 @@ export function Review() {
 }
 export function Course() {
   const language = useLanguage();
+  return language && <CourseOverview language={language} />;
+}
+function CourseOverview({ language }: { language: LearningLanguage }) {
   const { colors } = useTheme();
-  if (!language) return null;
-  const unit = openingUnit(language);
+  const { unit, attempt, label, open } = useLesson(language);
+  const { run, error } = useLearningAction();
   const { lesson } = unit;
   return (
     <ShellPage language={language}>
@@ -174,9 +201,14 @@ export function Course() {
         <Type variant="page">{lesson.title}</Type>
         <Type>{lesson.objective}</Type>
         <Type variant="caption" color={colors.secondary}>
-          Lesson 1.1 · {lesson.minutes.join('–')} min estimated study time
+          Lesson 1.1 ·{' '}
+          {attempt?.status === 'completed' ? 'Completed' : attempt ? 'In progress' : 'Available'} ·{' '}
+          {lesson.minutes.join('–')} min
         </Type>
+        <Button label={label} onPress={() => run(() => open('course'))} />
+        {!!error && <Type accessibilityRole="alert">{error}</Type>}
         <Button
+          variant="secondary"
           label="Preview lesson"
           onPress={() => router.push(lessonPreview(language, lesson.id, 'course'))}
         />
@@ -202,6 +234,9 @@ const categories = [
 ] as const;
 function References({ language }: { language: LearningLanguage }) {
   const [open, setOpen] = useState<string>();
+  const store = useLearning();
+  useSyncExternalStore(store.subscribe, store.getRevision);
+  const encountered = store.course.encountered(language);
   const { colors } = useTheme();
   const unit = openingUnit(language);
   return (
@@ -221,9 +256,11 @@ function References({ language }: { language: LearningLanguage }) {
         {categories.map((category) => {
           const entries =
             category === 'Vocabulary'
-              ? unit.vocabulary.filter((w) => w.role !== 'support').map((w) => [w.form, w.sense])
+              ? unit.vocabulary
+                  .filter((w) => w.role !== 'support')
+                  .map((w) => [w.form, w.sense, w.wordId])
               : category === 'Useful expressions'
-                ? unit.phrases.map((p) => [p.expression, p.english])
+                ? unit.phrases.map((p) => [p.expression, p.english, p.id])
                 : category === 'Spoken-language notes'
                   ? unit.lesson.steps.flatMap((s) =>
                       s.kind === 'spoken_note' ? s.blocks.map((b) => [b.text]) : [],
@@ -239,10 +276,13 @@ function References({ language }: { language: LearningLanguage }) {
               {open === category && (
                 <View style={{ paddingVertical: 16, gap: 14 }}>
                   {entries.length ? (
-                    entries.map(([first, second]) => (
+                    entries.map(([first, second, target]) => (
                       <View key={first}>
                         <Type variant={second ? 'section' : 'body'}>{first}</Type>
                         {second && <Type color={colors.secondary}>{second}</Type>}
+                        {target && encountered.has(target) && (
+                          <Type variant="caption">Met in your lesson</Type>
+                        )}
                       </View>
                     ))
                   ) : (

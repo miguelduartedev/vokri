@@ -15,6 +15,11 @@ import { createHash } from 'node:crypto';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Platform } from 'react-native';
 import * as Picker from 'expo-document-picker';
+import { File } from 'expo-file-system';
+import { packageSnapshot, workDirectory } from '@/backup/files';
+import * as migration from '@/learning/database';
+import { LearningStore } from '@/learning/store';
+import { cardsTables, courseTables, inventory, participate } from './course-fixture';
 import { blankDraft } from '@/domain/learning/personal';
 import {
   Paths,
@@ -273,8 +278,8 @@ it('rejects interchange, oversize, tampering, truncation, trailing data and inco
     bytes.subarray(0, -5),
     altered,
     Buffer.concat([bytes, Buffer.from('extra')]),
-    reframe({ ...header, version: 2 }),
-    reframe({ ...header, databaseVersion: 5 }),
+    reframe({ ...header, version: 3 }),
+    reframe({ ...header, databaseVersion: 4 }),
     reframe({ ...header, preferences: { ...header.preferences, appearance: 'invalid' } }),
   ]) {
     writeFileSync(fixture, bad);
@@ -480,4 +485,206 @@ it('round-trips both study switches and rejects malformed values before creating
   expect(JSON.parse((await AsyncStorage.getItem(preferencesKey))!)).toEqual(JSON.parse(raw));
   await AsyncStorage.setItem(preferencesKey, JSON.stringify({ ...JSON.parse(raw), soundEffects: 'yes' }));
   await expect(createBackup(prefs())).rejects.toThrow();
+});
+
+function legacyDatabase(path: string) {
+  const db = testDatabase(path);
+  try {
+    migrateLearning(db, 4);
+    bilingualInventory(new LearningStore(db, () => true));
+    return inventory(db, cardsTables);
+  } finally {
+    db.closeSync();
+  }
+}
+async function legacyPackage(reminder: boolean) {
+  const file = new File(workDirectory(), 'legacy.db');
+  const expected = legacyDatabase(fileURLToPath(file.uri));
+  const metadata = {
+    format: 'vokri-cards-backup' as const,
+    version: 1 as const,
+    databaseVersion: 4 as const,
+    preferenceVersion: 1 as const,
+    createdAt: new Date().toISOString(),
+    catalogue: { fi: 'a'.repeat(64), sv: 'b'.repeat(64) },
+    preferences: {
+      ...JSON.parse(incoming),
+      ...(reminder ? { dailyReminder: { enabled: true, hour: 17, minute: 35 } } : {}),
+    },
+  };
+  return { ...(await packageSnapshot(file, metadata)), expected };
+}
+it.each([false, true])(
+  'validates v1, migrates only its staged copy and restores all values (reminder %s)',
+  async (reminder) => {
+    const original = await legacyPackage(reminder);
+    const immutable = readFileSync(fileURLToPath(original.file.uri));
+    const { db, store } = await learningConnection();
+    store.course.start('sv');
+    const live = inventory(db, [...cardsTables, ...courseTables]);
+    const first = (await pick(original.file.uri))!;
+    expect(first.header).toMatchObject({ version: 1, databaseVersion: 4 });
+    expect(first.stagedDigest).not.toBe(first.header.databaseSha256);
+    expect(inventory(db, [...cardsTables, ...courseTables])).toEqual(live);
+    discardCandidate(first);
+    expect(inventory(db, [...cardsTables, ...courseTables])).toEqual(live);
+    const next = (await pick(original.file.uri))!;
+    const staged = testDatabase(fileURLToPath(next.db.uri));
+    expect(staged.getAllSync('PRAGMA user_version')).toEqual([{ user_version: 5 }]);
+    expect(inventory(staged, cardsTables)).toEqual(original.expected);
+    expect(Object.values(inventory(staged, courseTables)).every((r) => !r.length)).toBe(true);
+    staged.closeSync();
+    await restoreBackup(next, prefs());
+    const restored = await learningConnection();
+    expect(inventory(restored.db, cardsTables)).toEqual(original.expected);
+    expect(restored.store.course.current('sv')).toBeUndefined();
+    expect(JSON.parse((await AsyncStorage.getItem(preferencesKey))!)).toEqual(
+      original.header.preferences,
+    );
+    expect(readFileSync(fileURLToPath(original.file.uri))).toEqual(immutable);
+  },
+);
+it('keeps the live installation unchanged when private v4-to-v5 migration fails', async () => {
+  const old = await legacyPackage(false);
+  const live = await learningConnection();
+  live.store.course.start('sv');
+  const before = inventory(live.db, [...cardsTables, ...courseTables]);
+  const real = migration.migrateLearning;
+  const failing = jest.spyOn(migration, 'migrateLearning').mockImplementation((db, target) => {
+    if (
+      !target &&
+      db.getAllSync<{ user_version: number }>('PRAGMA user_version')[0].user_version === 4
+    )
+      throw Error('staged migration failed');
+    return real(db, target);
+  });
+  try {
+    await expect(pick(old.file.uri)).rejects.toThrow('staged migration failed');
+  } finally {
+    failing.mockRestore();
+  }
+  expect(inventory(live.db, [...cardsTables, ...courseTables])).toEqual(before);
+  expect(await AsyncStorage.getItem(journal)).toBeNull();
+});
+it.each(['prepared', 'committed', 'rolledBack'])(
+  'resolves a previous-generation %s journal under v4 before ordinary migration',
+  async (phase) => {
+    const live = join(dir, learnerDatabaseName),
+      recovery = join(Paths.document, 'vokri-restore-recovery');
+    mkdirSync(recovery, { recursive: true });
+    const previous = join(recovery, 'previous.db');
+    const original = legacyDatabase(previous);
+    const installed = legacyDatabase(live);
+    const raw = phase === 'prepared' ? incoming : storedDefault;
+    await AsyncStorage.setItem(preferencesKey, raw);
+    await AsyncStorage.setItem(
+      journal,
+      JSON.stringify({
+        version: 1,
+        phase,
+        previousDigest: createHash('sha256').update(readFileSync(previous)).digest('hex'),
+        previousPreferences: storedDefault,
+      }),
+    );
+    expect(await recoverStartup()).toBe(phase === 'prepared' ? 'rolledBack' : phase);
+    const before = testDatabase(live);
+    expect(before.getAllSync('PRAGMA user_version')).toEqual([{ user_version: 4 }]);
+    const expected = phase === 'prepared' ? original : installed;
+    expect(inventory(before, cardsTables)).toEqual(expected);
+    before.closeSync();
+    expect(await AsyncStorage.getItem(preferencesKey)).toBe(storedDefault);
+    const normal = await learningConnection();
+    expect(inventory(normal.db, cardsTables)).toEqual(expected);
+    expect(normal.db.getAllSync('PRAGMA user_version')).toEqual([{ user_version: 5 }]);
+    expect(await AsyncStorage.getItem(journal)).toBeNull();
+  },
+);
+it.each([false, true])(
+  'round-trips all thirteen tables, pending results, encounters and Cards preferences (completion %s)',
+  async (done) => {
+    const { db, store } = await learningConnection();
+    bilingualInventory(store);
+    const fi = participate(
+      store.course,
+      'fi',
+      (a) => a.checkpoint.stepId.endsWith('courtesy-check') && a.checkpoint.child === 1,
+    );
+    store.course.draft(fi, 'antee');
+    participate(store.course, 'sv', (a) => !done && a.checkpoint.pending);
+    const settings = {
+      ...JSON.parse(incoming),
+      cardsDestinations: { fi: 'my-words', sv: 'discover' },
+      dailyReminder: { enabled: true, hour: 9, minute: 15 },
+    };
+    await AsyncStorage.setItem(preferencesKey, JSON.stringify(settings));
+    const expected = inventory(db, [...cardsTables, ...courseTables]);
+    const output = await createBackup(prefs());
+    expect(output.header).toMatchObject({
+      version: 2,
+      databaseVersion: 5,
+      courseRevisions: { fi: 2, sv: 2 },
+    });
+    const candidate = (await pick(output.file.uri))!;
+    expect(candidate.summary.languages.find((l) => l.language === 'sv')).toBeDefined();
+    await freshTarget(null);
+    await restoreBackup(candidate, prefs());
+    const restored = await learningConnection();
+    expect(inventory(restored.db, [...cardsTables, ...courseTables])).toEqual(expected);
+    expect(restored.store.course.current('fi')?.checkpoint).toMatchObject({
+      draft: 'antee',
+      child: 1,
+    });
+    expect(restored.store.course.current('sv')?.status).toBe(done ? 'completed' : 'active');
+    expect(JSON.parse((await AsyncStorage.getItem(preferencesKey))!)).toEqual(settings);
+  },
+);
+it.each([
+  "UPDATE lesson_attempts SET sequence=sequence+1",
+  "UPDATE lesson_attempts SET checkpoint=json_set(checkpoint,'$.child',5)",
+  "UPDATE course_submissions SET outcome=json_set(outcome,'$.assisted',json('false'))",
+  "UPDATE course_submissions SET raw='a'",
+  "UPDATE lesson_attempts SET checkpoint=json_set(checkpoint,'$.responses',0)",
+  "UPDATE course_encounters SET sense='foreign sense'",
+  "UPDATE lesson_attempts SET status='completed'",
+  "UPDATE course_encounters SET languageId='fi'",
+  'CREATE INDEX unexpected_course_index ON lesson_attempts(revision)',
+])('rejects damaged v5 course state before touching live data: %s', async (corrupt) => {
+  const { db, store } = await learningConnection();
+  participate(store.course, 'sv', (a) => a.checkpoint.pending);
+  const before = inventory(db, [...courseTables, ...cardsTables]);
+  const output = await createBackup(prefs()),
+    clean = (await pick(output.file.uri))!;
+  const staged = testDatabase(fileURLToPath(clean.db.uri));
+  staged.execSync('PRAGMA foreign_keys=OFF');
+  staged.execSync(corrupt);
+  staged.closeSync();
+  const repacked = await packageSnapshot(clean.db, output.header);
+  await expect(pick(repacked.file.uri)).rejects.toThrow();
+  expect(inventory(db, [...courseTables, ...cardsTables])).toEqual(before);
+  expect(await AsyncStorage.getItem(journal)).toBeNull();
+});
+
+it('keeps normal startup gated until a finalized v4 journal can be cleared', async () => {
+  const file = join(dir, learnerDatabaseName);
+  legacyDatabase(file);
+  await AsyncStorage.setItem(
+    journal,
+    JSON.stringify({
+      version: 1,
+      phase: 'committed',
+      previousDigest: '1'.repeat(64),
+      previousPreferences: null,
+    }),
+  );
+  jest
+    .spyOn(AsyncStorage, 'removeItem')
+    .mockRejectedValueOnce(Error('cleanup temporarily unavailable'));
+  await expect(recoverStartup()).rejects.toThrow(/cleanup/);
+  const db = testDatabase(file);
+  expect(db.getAllSync('PRAGMA user_version')).toEqual([{ user_version: 4 }]);
+  db.closeSync();
+  expect(await recoverStartup(true)).toBe('committed');
+  expect((await learningConnection()).db.getAllSync('PRAGMA user_version')).toEqual([
+    { user_version: 5 },
+  ]);
 });

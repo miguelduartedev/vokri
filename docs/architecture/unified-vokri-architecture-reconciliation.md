@@ -1,5 +1,8 @@
 # Unified Vokri architecture and implementation roadmap
 
+V03 implements the two playable opening lessons, scoped course persistence in SQLite v5 and full backup v2. The rollout table records the original sequence. V04 continues with lessons 1.2–1.5 in each language. [V03 implementation and QA](../handoff/unified-vokri/v03-playable-bilingual-lessons.md)
+
+
 **V01 decision record · baseline `ff25a28` (includes PR #37 and the merged build-7 reminder implementation, PR #28) · 29 November 2026**
 
 Build the courses into the existing offline application. Keep one native identity, one bilingual catalogue, one learner database and one scheduling algorithm. The first proof is a learner completing the authored Finnish and Swedish opening lessons through the same focused screen, leaving midway and recovering the original answer. Cards remains usable from the first launch, including for someone who never starts a course.
@@ -55,7 +58,8 @@ app/
     cards/{index,today,discover/{index,all,deck/[deckId],word/[wordId]},my-words/{index,[id],collections}}
     review/index
     library/{index,[category]/index,[category]/[refId]}
-  lesson/[language]/[lessonId]       focused runner, pause, checkpoint and lesson summary
+  learn/[language]/[lessonId]        focused runner, pause, checkpoint and lesson summary
+  lesson/[language]/[lessonId]       read-only V02 preview
   course-result/[language]/[unitId] focused unit summary including stage exit when appropriate
   study                             existing focused Cards Learn New and due review
   settings, backup, portability/{import,export}, personal/{edit,[id]}, collection/{edit,picker}
@@ -223,7 +227,7 @@ Keep semantic IDs stable across reordering and editorial revisions. Store conten
 
 ## Full backup and installation recovery
 
-Current `.vokribackup` uses signature `VOKRI-CARDS-BACKUP\n`, version 1, database version 4, preference version 1, strict nullable preferences, two catalogue hashes, bounded lengths, header/payload digests and EOF checks. Limit 128 MiB, header 8 KiB. SQLite online backup includes committed WAL data. Snapshot verification compares all table rows, rowids and columns. The validator disables trusted schema, opens query-only, compares **all** schema objects with a freshly built known schema, and checks integrity, foreign keys, value classes, cross-language refs, personal snapshots and scheduling/session invariants. Keep the smaller, single-language vocabulary JSON interchange limited to personal entries, collections and memberships under its existing contract. [Backup contract](../handoff/vokri-cards/full-local-backup.md) · [Backup format](../../src/backup/format.ts) · [Native copy/restore](../../src/backup/native.ts) · [Recovery journal](../../src/backup/recovery.ts) · [Vocabulary interchange](../handoff/vokri-cards/vocabulary-interchange-v1.md)
+The build-7 `.vokribackup` uses signature `VOKRI-CARDS-BACKUP\n`, version 1, database version 4, preference version 1, strict nullable preferences, two catalogue hashes, bounded lengths, header/payload digests and EOF checks. Limit 128 MiB, header 8 KiB. SQLite online backup includes committed WAL data. Snapshot verification compares all table rows, rowids and columns. The validator disables trusted schema, opens query-only, compares **all** schema objects with a freshly built known schema, and checks integrity, foreign keys, value classes, cross-language refs, personal snapshots and scheduling/session invariants. Keep the smaller, single-language vocabulary JSON interchange limited to personal entries, collections and memberships under its existing contract. [Backup contract](../handoff/vokri-cards/full-local-backup.md) · [Backup format](../../src/backup/format.ts) · [Native copy/restore](../../src/backup/native.ts) · [Recovery journal](../../src/backup/recovery.ts) · [Vocabulary interchange](../handoff/vokri-cards/vocabulary-interchange-v1.md)
 
 | Source file | Existing Cards reader | Unified reader with SQLite v5 |
 | --- | --- | --- |
@@ -268,7 +272,7 @@ V02 and V03 form the first integration pair. Later milestones can span focused P
 | **V08 · Personal in-place release** | Deliver the first reliable unified offline update under the visible name Vokri, preserving the build-7 reminder and cached renewal workflow. | V02–V06 and the build-7 compatibility tests. All enabled schema/content/backup revisions must pass upgrade/copy/rollback checks. V07 is independent when deferred. | Run the release acceptance matrix, save an external backup, verify signed identity and higher build, perform intentional update, compare inventories and confirm offline cold resume, reminder Today and next weekly renewal. Install only in the separately requested release milestone. |
 | **Later · Optional audio and practice** | Reviewed recordings can add listening opportunities with disclosed support. Optional Word Match can use eligible material. | Authored media/consent and tested independent evidence mode or a valid practice pool. Add storage only for an actual feature. | An unplayed clip or readable transcript cannot establish listening. Written learning stays complete. Speech recognition and pronunciation scoring have no dependency in this roadmap. |
 
-**Exact next PR boundary.** Start V02 from the then-current main. Preserve the protected startup/recovery stack. Change `app/index.tsx` and the tab layouts, route the existing Cards callers through a small scoped destination resolver, retain the root utility/study routes and add navigation tests around the existing store. Include only `lesson.hello.greetings` and `lesson.first-meetings.greet-a-classmate` as complete initial executable-data fixtures, with the scoped manifest, validation and a read-only teaching preview. For unimplemented interactions expose no simulated submit, review success or progress. Keep the CI vocabulary and Cards suites green. Exercise the merged reminder handler against the Today compatibility route in warm and cold launches, including when the last Cards destination was Discover. [Finnish opening lesson](../curriculum/authoring/unit-01-hello-complete-specification.md) · [Swedish opening lesson](../curriculum/swedish/authoring/unit-01-hello-complete-specification.md)
+**Original V02 boundary.** Start V02 from the then-current main. Preserve the protected startup/recovery stack. Change `app/index.tsx` and the tab layouts, route the existing Cards callers through a small scoped destination resolver, retain the root utility/study routes and add navigation tests around the existing store. Include only `lesson.hello.greetings` and `lesson.first-meetings.greet-a-classmate` as complete initial executable-data fixtures, with the scoped manifest, validation and a read-only teaching preview. For unimplemented interactions expose no simulated submit, review success or progress. Keep the CI vocabulary and Cards suites green. Exercise the merged reminder handler against the Today compatibility route in warm and cold launches, including when the last Cards destination was Discover. [Finnish opening lesson](../curriculum/authoring/unit-01-hello-complete-specification.md) · [Swedish opening lesson](../curriculum/swedish/authoring/unit-01-hello-complete-specification.md)
 
 ## Regression evidence and release acceptance
 
