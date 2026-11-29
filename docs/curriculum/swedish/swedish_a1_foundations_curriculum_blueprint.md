@@ -29,7 +29,7 @@ Only the supplied chapter overview is used for Rivstart sequencing. All situatio
 
 The enclosing unit is the parent. A number such as 4.3 is a display reference in this edition. The full semantic ID, scoped to Swedish, survives a change of order. The opening sentence sets the dominant objective and names the starting language. The practice paragraph gives the route from a meaningful model to a changed situation. **Exit** describes the last observation and where the target returns. A unit check expands its final lesson. Time ranges allow for reading, guided decisions, retrieval and feedback. They are estimates for one sitting, untested with novices. Split at the change from guided to unprompted work if a learner needs a pause.
 
-**P/R/↑** means first productive targets, first recognition-only introductions, and promotions already included in P. These are provisional lemma budgets. A displayed Swedish expression can contain a useful form outside the budget as supplied support. Each unit identifies representative candidates, recurring words, support and editorial gaps. Only Milestone 03 will allocate stable word IDs. Each lesson's speech note proposes a text observation or an audio/partner extension under the [speech evidence rules](#pronunciation-and-spoken-language).
+**P/R/↑** means first productive targets, first recognition-only introductions, and promotions already included in P. These are provisional lemma budgets. A displayed Swedish expression can contain a useful form outside the budget as supplied support. Each unit identifies representative candidates, recurring words, support and editorial gaps. The [Milestone 03 allocation](vocabulary/a1_foundations_vocabulary_allocation.md) now supplies the stable IDs, current lesson budgets and assessed forms. The estimates in the lesson headers and workload ledger below preserve the original planning baseline. Each lesson's speech note proposes a text observation or an audio/partner extension under the [speech evidence rules](#pronunciation-and-spoken-language).
 
 ## Unit 1 · Hello!
 
@@ -217,7 +217,7 @@ Match notes to objects, then hide the examples. Introduce another item and give 
 
 **Language boundary.** Keep address numbers, clock readings, subject-first routines, time-first routines and arrival instructions in successive lessons. Introduce whole-hour time and a bounded imperative. Recognise *halv nio* with a clock face. *Hur dags?* can remain a fixed alternative to *När …?* Retrieve *den/det* with a clear object antecedent. Defer quarter-hours, general command formation and fronted clauses. Time spent here pays off again when a friend changes a plan in U7. The extra lesson gives the learner an intervening task between guided inversion and its independent transfer check.
 
-**Vocabulary.** P candidates include *en adress, en gata, börja, sluta, vänta, klocka, åtta, nio, hemma*. Promote *sju, jobba* and referential *den*. R candidates include *tjugo, halv, läsa*, additional times and reception labels. Reuse *bo, här, ett kort, en nyckel*. Proper street names and unfamiliar suite numbers are support. *Klockan* in a time expression links to the clock lemma. Numerals serve the task and do not constitute a complete number syllabus.
+**Vocabulary.** P candidates include *en adress, en gata, börja, sluta, vänta, klocka, åtta, nio, hemma*. Promote *sju* and *jobba*. Practise referential *den* as a grammar target. R candidates include *tjugo, halv, läsa*, additional times and reception labels. Reuse *bo, här, ett kort, en nyckel*. Proper street names and unfamiliar suite numbers are support. *Klockan* in a time expression links to the clock lemma. Numerals serve the task and do not constitute a complete number syllabus.
 
 #### 4.1 · Find the right entrance
 
@@ -263,7 +263,7 @@ First move the whole time group as one token. Contrast a second subject, then co
 
 `lesson.daily-timetable.follow-arrival-instructions` · 6–8 min · P/R/↑ 6/3/1
 
-Use 3.3 known objects and 4.1 places to work out where to wait. *Vänta här. Nyckeln är på bordet. Den är här.* Promote referential *den*. Supply *bordet* as a labelled location. Contrast the model instruction with *Jag väntar här*.
+Use 3.3 known objects and 4.1 places to work out where to wait. *Vänta här. Nyckeln är på bordet. Den är här.* Practise referential *den* through the pronoun-reference task. Its catalogue determiner is allocated separately in 5.2. Supply *bordet* as a labelled location. Contrast the model instruction with *Jag väntar här*.
 
 Choose the waiting place, identify the noun *den* refers to, then give the rehearsed instruction for a different meeting spot using a supplied place. Allow pointing in the comprehension part. **Exit.** Follow an instruction with no new verb, then recall *Vänta här* as a whole direction. For the promoted pronoun, name the key and ask for a second line beginning with “it” without a pronoun choice. Carry it into 4.6 and later travel U13. Unfamiliar command forms stay supplied.
 
@@ -582,6 +582,8 @@ Use the short stations below with a pause between situations. First identify the
 **Unit check and parallel form.** For the profile station below, two dated notes, a contact diagram and a name badge give the evidence. Ask one basic question, identify the person and communicate one current and one finished fact. A simple past statement with a time cue is sufficient. Keep source facts visible and remove the model. Record time reference, pronoun reference and adjective agreement in descriptions where elicited. Confusing the former town with the current home changes the practical answer. In the parallel version change the person, time and which person moved. The remaining stage stations sample other contexts without repeating this unit check.
 
 ## Stage workload ledger
+
+**Current allocation.** Milestone 03 resolves 183 distinct IDs across these lessons. The 106 direct productive introductions and 11 promotions yield 117 productive targets. Of the 77 recognition-first introductions, 66 stay receptive. For current unit and lesson figures, teaching forms and the decision on referential *den*, use the [allocation ledger and report](vocabulary/a1_foundations_vocabulary_allocation.md). The tables below record the Milestone 02 estimates.
 
 A first production target enters the **teaching budget** when its meaning and form start to receive productive practice. Instruction still begins with meaning and guidance. R is the first time an item becomes a recognition target. A recognition-only word has a receptive check and no required spelling task. A promotion uses one P slot after an earlier R encounter. Previously used words can appear many times at zero new cost. Support such as a place name is available in the task and carries no recall expectation. One lemma underlies *jobbar/jobbade*, one noun underlies *nyckel/nyckeln*. Frames and sound observations have separate budgets.
 
