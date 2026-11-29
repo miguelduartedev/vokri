@@ -2,7 +2,7 @@
 
 Vokri Cards is a local-first flashcards app for learners of Finnish and Swedish. Its interface is English. Today offers daily reviews and new words from your enrolled vocabulary. Each recall direction has its own offline schedule. Full Vokri, the future structured-course product, will reuse the vocabulary, learning-domain, persistence and design foundations.
 
-For standalone installation on a personal iPhone, see the [local Release IPA and Sideloadly guide](docs/handoff/vokri-cards/personal-ios-installation.md).
+For standalone installation on a personal iPhone, see the [personal iPhone installation, renewal and update guide](docs/handoff/vokri-cards/personal-ios-installation.md).
 
 ## Run on a phone or emulator
 
