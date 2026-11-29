@@ -33,6 +33,6 @@ export function useStudyFeedback(studying: boolean) {
   return (cue: StudyCue) => {
     if (!focused.current || AppState.currentState !== 'active') return;
     haptic(cue);
-    if (soundEnabled) sounds.current?.play(cue);
+    if (soundEnabled && cue !== 'reveal') sounds.current?.play(cue);
   };
 }

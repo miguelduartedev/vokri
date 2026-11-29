@@ -225,16 +225,18 @@ it('studies an enrolled Swedish word in production and restores the actual compl
   await waitFor(() => expect(screen.getByRole('button', { name: 'Show answer' })).toBeEnabled());
   await fireEvent.press(screen.getByRole('button', { name: 'Show answer' }));
   expect(await screen.findByText('en bok')).toBeOnTheScreen();
+  expect(mockPlayCue).not.toHaveBeenCalled();
   await fireEvent.press(screen.getByText('Almost'));
   await fireEvent.press(await screen.findByText('Next card'));
   await fireEvent.press(await screen.findByText('Revisit 1 word'));
   await waitFor(() => expect(screen.getByRole('button', { name: 'Show answer' })).toBeEnabled());
-  await fireEvent.press(screen.getByRole('button', { name: 'Show answer' }));
+  await fireEvent.press(screen.getByRole('button', { name: 'book, Show answer' }));
+  expect(mockPlayCue.mock.calls.flat()).toEqual(['Almost']);
   await fireEvent.press(await screen.findByText('Knew It'));
   await fireEvent.press(await screen.findByText('Next card'));
   expect(await screen.findByText('New words studied · 1')).toBeOnTheScreen();
   expect(screen.getByText('Items revisited · 1')).toBeOnTheScreen();
-  expect(mockPlayCue.mock.calls.flat()).toEqual(['reveal', 'Almost', 'reveal', 'Knew It', 'complete']);
+  expect(mockPlayCue.mock.calls.flat()).toEqual(['Almost', 'Knew It', 'complete']);
   expect(Haptics.notificationAsync).toHaveBeenCalledTimes(1);
   await fireEvent.press(screen.getByText('Back to Today'));
   expect(screen).toHavePathname('/today');
@@ -330,7 +332,7 @@ it('refreshes Today when a due boundary passes and reviews the frozen directions
     }
     await fireEvent.press(await screen.findByText('Finish session'));
     expect(await screen.findByText('Cards reviewed · 2')).toBeOnTheScreen();
-    expect(mockPlayCue.mock.calls.flat()).toEqual(['reveal', 'Knew It', 'complete', 'reveal', 'Again', 'reveal', 'Knew It', 'complete']);
+    expect(mockPlayCue.mock.calls.flat()).toEqual(['Knew It', 'complete', 'Again', 'Knew It', 'complete']);
     expect(Haptics.impactAsync).not.toHaveBeenCalled();
     expect(Haptics.notificationAsync).not.toHaveBeenCalled();
     expect(Haptics.selectionAsync).not.toHaveBeenCalled();

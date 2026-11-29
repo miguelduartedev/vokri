@@ -15,7 +15,6 @@ PIANO = "Chordophones/Zithers/Upright Piano, Knight/Sustains/Player_vl1_rr1_"
 WOOD = "Idiophones/Struck Idiophones/"
 # Original recording, milliseconds to trim before the acoustic attack, and tone filter in Hz.
 SOURCES = {
-    "tap": (WOOD + "Woodblock/wood_click_pp_rr2.wav", 33, 900),
     "mallet": (WOOD + "Marimba/Marimba_hit_Outrigger_F3_soft_01.wav", 5, 3700),
     "bar": (WOOD + "Balafon/Soft Mallet/EthnicXylo_softM_F3_vl1_rr1_Mid.wav", 6, 3100),
     "low_a": (PIANO + "A2.wav", 2, 1800),
@@ -27,8 +26,6 @@ SOURCES = {
 # Source, entrance, damper onset, full release (seconds), relative level, semitone shift.
 # The marimba room microphones and the upright player's perspective supply the ambience.
 CUES = {
-    "reveal": (-31.5, [("bar", 0, .023, .158, 1, -5),
-                        ("tap", .003, .024, .095, .12, -4)]),
     "knew-it": (-22.0, [("f", 0, .115, .350, .76, 0),
                         ("bar", 0, .050, .175, .12, 0),
                         ("a", .137, .185, .435, 1, 0)]),
@@ -80,8 +77,7 @@ def render(name, level_db, strikes, sources):
         for i in range(round(end * RATE)):
             t = i / RATE
             release = max(0, (t - hold) / (end - hold))
-            attack = .013 if name == "reveal" else .0015
-            gain = level * min(1, t / attack) * (.5 + .5 * cos(pi * release)) ** 1.7
+            gain = level * min(1, t / .0015) * (.5 + .5 * cos(pi * release)) ** 1.7
             position = i * speed
             j = int(position)
             fraction = position - j
@@ -90,7 +86,7 @@ def render(name, level_db, strikes, sources):
                 y = frames[j + 1][channel]
                 mix[offset + i][channel] += gain * (x + fraction * (y - x))
 
-    # Match the prominent part of each gesture. Leave room for the woodblock's short crest.
+    # Match the prominent part of each gesture. Leave headroom for natural strikes.
     window = round(.050 * RATE)
     roll = highest = peak = 0.
     powers = [(l*l + r*r) / 2 for l, r in mix]

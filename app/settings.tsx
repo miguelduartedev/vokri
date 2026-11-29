@@ -20,7 +20,7 @@ import { useTheme } from '@/ui/theme';
 
 const feedbackSettings = [
   { key: 'hapticFeedback', title: 'Haptic feedback', detail: 'Feel subtle taps on controls throughout Vokri.' },
-  { key: 'soundEffects', title: 'Sound effects', detail: 'Play gentle sounds for answers and completed sessions.' },
+  { key: 'soundEffects', title: 'Sound effects', detail: 'Play gentle sounds for ratings and completed sessions.' },
 ] as const;
 
 const labels: Record<AppearancePreference, string> = {

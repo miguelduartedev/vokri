@@ -1,9 +1,9 @@
 import type { AudioPlayer } from 'expo-audio';
 import type { Rating } from '../domain/learning/model';
 
-export type StudyCue = Rating | 'reveal' | 'complete';
-const assets: Record<StudyCue, number> = {
-  reveal: require('../../assets/sounds/reveal.wav'),
+type StudySound = Rating | 'complete';
+export type StudyCue = StudySound | 'reveal';
+const assets: Record<StudySound, number> = {
   'Knew It': require('../../assets/sounds/knew-it.wav'),
   Almost: require('../../assets/sounds/almost.wav'),
   Again: require('../../assets/sounds/again.wav'),
@@ -12,7 +12,7 @@ const assets: Record<StudyCue, number> = {
 
 // Each focused study screen owns its players. Never queue a missed cue for later.
 export function prepareStudySounds() {
-  const players = new Map<StudyCue, AudioPlayer>();
+  const players = new Map<StudySound, AudioPlayer>();
   let disposed = false;
   let generation = 0;
   let current: AudioPlayer | undefined;
@@ -27,13 +27,13 @@ export function prepareStudySounds() {
       shouldPlayInBackground: false,
     });
     if (disposed) return;
-    for (const cue of Object.keys(assets) as StudyCue[]) {
+    for (const cue of Object.keys(assets) as StudySound[]) {
       players.set(cue, audio.createAudioPlayer(assets[cue], { allowsExternalPlayback: false }));
     }
   }
   void prepare().catch(() => { /* Native audio is optional. */ });
 
-  async function play(cue: StudyCue) {
+  async function play(cue: StudySound) {
     const request = ++generation;
     if (disposed) return;
     current?.pause();
@@ -46,7 +46,7 @@ export function prepareStudySounds() {
     if (!disposed && request === generation) player.play();
   }
   return {
-    play(cue: StudyCue) { void play(cue).catch(() => {}); },
+    play(cue: StudySound) { void play(cue).catch(() => {}); },
     release() {
       disposed = true;
       for (const player of players.values()) {

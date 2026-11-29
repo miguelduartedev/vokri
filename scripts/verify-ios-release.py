@@ -32,7 +32,7 @@ def embedded_assets(app, root):
 
     sources = list((root / "assets/icons").glob("*.svg"))
     sounds = root / "assets/sounds"
-    sources.extend(sounds / (name + ".wav") for name in ("reveal", "knew-it", "almost", "again", "complete"))
+    sources.extend(sounds / (name + ".wav") for name in ("knew-it", "almost", "again", "complete"))
     for family, weight in [("inter", "400Regular"), ("inter", "600SemiBold"), ("newsreader", "400Regular")]:
         font, = (root / "node_modules/@expo-google-fonts" / family / weight).glob("*.ttf")
         sources.append(font)
