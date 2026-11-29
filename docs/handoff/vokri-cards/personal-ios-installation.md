@@ -63,6 +63,10 @@ This explicitly builds and verifies a new standalone IPA, then signs it and inst
 - **Receipts.** Keep `~/Library/Application Support/Vokri Cards/Personal Device/` on the Mac. It contains the pinned IPAs, installation receipt and standalone renewal tools. The Desktop launcher survives moving the checkout. If you lose the cache, restore it from your Mac backup. If a device readback is ambiguous, keep the installation and receipts and resolve the mismatch before installing. An in-place installation performed separately in Xcode can invalidate the recorded bundle URL.
 - **Learner backup.** Periodically use **Settings → Backup & Restore** to create a full `.vokribackup`. Share it to Files outside Vokri's private storage and verify it is available there. It includes private notes and is unencrypted. Vocabulary JSON carries vocabulary and collections. A full backup also carries learning history, schedules, unfinished sessions and preferences. Keep an external full backup before a major update, device migration or deletion. Deleting Vokri removes its private on-device data. [Apple update and data testing](https://developer.apple.com/library/archive/technotes/tn2285/)
 
+## Daily reminders
+
+Build 7 adds a native time picker and local notifications. Install this Release in place using the update workflow above. The verified installation receipt pins it for subsequent `~/Desktop/renew-vokri.sh` runs. The existing Personal Team identity is sufficient. Enable delivery from **Settings → Reminders** in Vokri. [Daily reminder behaviour](daily-reminders.md)
+
 ## Verification
 
 For the host-side guard tests, run `python3 -B -m unittest discover -s scripts/ios-device`. Physical acceptance covers a Home Screen cold launch with airplane mode on and Wi-Fi off, vocabulary in each language, a recorded rating surviving a restart, a wireless update, a genuine increase in provisioning expiration, and import/export and full-backup file selection. Exercise destructive restoration with a disposable inventory.
