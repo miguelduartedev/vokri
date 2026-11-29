@@ -18,15 +18,15 @@ The [stage contracts](#stage-contracts) describe the conditions under which a le
 
 | Stage and proposed local ID | Units | Estimated lessons | Rivstart anchor | Decision at exit |
 |---|---:|---:|---|---|
-| 1 · A1 Foundations · `stage.a1-foundations` | 1–9 | 45 | 1–6 | Exchange personal details and distinguish a usual day from one finished event |
+| 1 · A1 Foundations · `stage.a1-foundations` | 1–9 | 46 | 1–6 | Exchange personal details and distinguish a usual day from one finished event |
 | 2 · A1 Everyday Swedish · `stage.a1-everyday` | 10–16 | 42 | 7–11 | Use an ad, a timetable and a message to agree on an achievable plan |
 | 3 · A2 Building confidence · `stage.a2-confidence` | 17–24 | 48 | 12–16 | Explain a need or constraint and respond to another person's plans |
 | 4 · A2 Everyday independence · `stage.a2-independence` | 25–31 | 42 | 17–20 | Extract a practical detail, check it and relay it to someone else |
-| **Course** | **31** | **177** | **1–20** | **Evidence across several familiar situations and modes** |
+| **Course** | **31** | **178** | **1–20** | **Evidence across several familiar situations and modes** |
 
 These stage names organise Vokri instruction. The Council of Europe's A1 and A2 descriptions inform the degree of support, length and familiarity of tasks. Individual topics can occur across levels. Neither the boundaries nor completion constitute a Rivstart classification or a CEFR certificate. A learner who handles a written timetable may still need slow repetition to follow its spoken equivalent. [Council of Europe, self-assessment grid, Table 2](https://book.coe.int/en/attachment?id_attachment=1870)
 
-**Stage 1.** Enter with no Swedish assumed. Use a short profile, name badge, menu or family caption to identify who, what or how much. Write a name exchange, a routine and a dated two-sentence caption from familiar words. Present-tense statements and questions, article plus noun, time-first statements and a few past forms make this possible. Aim for 180 production targets and about 30 reusable expressions, including a request to repeat. With reviewed audio, pick out a name, price or time in slow clear speech. With a partner, introduce a fictional person and repair a misunderstanding. Exit task in U9 combines a short profile and two diary entries. Change the person and time for a second attempt.
+**Stage 1.** The [detailed Foundations blueprint](swedish_a1_foundations_curriculum_blueprint.md) separates familiar routine statements from time-first production in U4. Enter with no Swedish assumed. Use a short profile, name badge, menu or family caption to identify who, what or how much. Write a name exchange, a routine and a dated two-sentence caption from familiar words. Present-tense statements and questions, article plus noun, time-first statements and a few past forms make this possible. Aim for 180 production targets and about 30 reusable expressions, including a request to repeat. With reviewed audio, pick out a name, price or time in slow clear speech. With a partner, introduce a fictional person and repair a misunderstanding. Exit task in U9 combines a short profile and two diary entries. Change the person and time for a second attempt.
 
 **Stage 2.** Enter able to ask a direct question and say what happened on a specified day. Read a short listing, forecast, public notice and familiar route. Write a two- or three-line message giving a meeting point and changed departure. Develop plural reference, comparison, experience versus dated event, and place versus movement. Add about 172 production targets and 25 patterns for choosing, navigating and responding. With audio, identify a stop or change from a short clear announcement. Practise asking a partner to confirm it. Exit task in U16 combines a poster, timetable and chat. Judge whether the resulting meeting is possible at the stated place and time.
 
@@ -84,7 +84,7 @@ The parent stage is the heading above each group. The number is display order. E
 
 **Language.** Use small numbers, address details, clock times and routine verbs. Teach the time-bearing verb (the finite verb) using the time-first statement *Klockan åtta börjar jag*. The whole time phrase takes the first slot. Practise *När börjar du?*, recognise *Hur dags?*, and read *halv nio* as half past eight. Use *Vänta här* as an instruction and guide one familiar imperative. Retrieve *den/det* for things. **Speech.** Discriminate *sju/tjugo* in meaningful number choices. Show the spellings before reviewed audio introduces the sj- and tj-sounds. Recheck an easily missed time.
 
-**Lessons.** Read an address → Tell the time → Put a routine on a timetable → Follow a short arrival instruction → Confirm when and where to meet.
+**Lessons.** Read an address → Tell the time → Describe a subject-first routine → Lead with its time on a timetable → Follow a short arrival instruction → Confirm when and where to meet.
 
 **I can give a time and describe a routine in order.** From an altered morning schedule, supply the time and build a time-first statement. Include a second multiword time cue to expose a literal second-word strategy. **Later.** Full imperative formation is unnecessary. U13–14 reuse instructions for travel.
 
@@ -130,7 +130,7 @@ The parent stage is the heading above each group. The number is display order. E
 
 **Starting point and purpose.** Build on U2 profiles, U3 nouns and U6 adjective forms to introduce people in a real or fictional network.
 
-**Language.** Family, friends and contacts. Teach *min vän, mitt barn, mina vänner* and matching *din* forms with the noun in its indefinite form. Contrast subject/object roles (*Hon känner mig. Jag känner henne*). Move a known adjective after *är* (*Barnen är glada*). Recognise *en vän som bor här* as a way of identifying one person. **Speech.** Hear the Swedish *u* in *du/hus*. Link common spoken *dom* to written subject *de* or object *dem* in clear contexts.
+**Language.** Family, friends and contacts. Teach *min vän, mitt barn, mina vänner* and matching *din* forms with the noun in its indefinite form. Contrast subject/object roles (*Hon känner mig. Jag känner henne*). Move a known adjective after *är* (*De är glada*). Supply *barnen* if it appears in a caption before U10. Recognise *en vän som bor här* as a way of identifying one person. **Speech.** Hear the Swedish *u* in *du/hus*. Link common spoken *dom* to written subject *de* or object *dem* in clear contexts.
 
 **Lessons.** Introduce a person → Say who belongs to your circle → Say who knows whom → Describe two people → Identify someone from a caption.
 
@@ -516,13 +516,13 @@ Stage and unit figures are planning estimates pending sense-level allocation. P 
 
 | Stage | Lessons | New P | New R | R promoted (in P) | Cumulative P | Cumulative recognition-only | Cumulative distinct | New phrase frames, approx. |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 45 | 180 | 84 | 12 | 180 | 72 | 252 | 30 |
+| 1 | 46 | 180 | 84 | 12 | 180 | 72 | 252 | 30 |
 | 2 | 42 | 172 | 90 | 28 | 352 | 134 | 486 | 25 |
 | 3 | 48 | 216 | 114 | 40 | 568 | 208 | 776 | 30 |
 | 4 | 42 | 190 | 114 | 44 | 758 | 278 | 1,036 | 25 |
-| **Total introductions** | **177** | **758** | **402** | **124** | | | | **110** |
+| **Total introductions** | **178** | **758** | **402** | **124** | | | | **110** |
 
-**Why plan below 800–1,000 active lemmas?** With 177 lessons, 758 P averages 4.3 first productive targets per lesson, including check lessons. Reserving the final lesson of each unit largely for transfer leaves about 5.2 per teaching lesson. At 1,000 the latter figure approaches seven before recognition targets, chunks, inflections and retrieval of older material. Aim for about three to six new productive targets in a teaching lesson, occasionally seven with familiar referents. U19's 32 P across five teaching lessons is an upper-end case. Its last lesson should retrieve verbs already used in describing and changing a shift. If novices need a model at the later check, reduce or promote fewer targets before expanding the list. Retain the rest of the catalogue for Cards and reference. The planned 758 is a teaching commitment, not a prediction of how many words any learner will retain.
+**Why plan below 800–1,000 active lemmas?** With 178 lessons, 758 P averages 4.3 first productive targets per lesson, including check lessons. Reserving the final lesson of each unit largely for transfer leaves about 5.2 per teaching lesson. At 1,000 the latter figure approaches seven before recognition targets, chunks, inflections and retrieval of older material. Aim for about three to six new productive targets in a teaching lesson, occasionally seven with familiar referents. U19's 32 P across five teaching lessons is an upper-end case. Its last lesson should retrieve verbs already used in describing and changing a shift. If novices need a model at the later check, reduce or promote fewer targets before expanding the list. Retain the rest of the catalogue for Cards and reference. The planned 758 is a teaching commitment, not a prediction of how many words any learner will retain.
 
 **Grammar and repetition budget.** Plan one teachable form contrast per introduction lesson, one or two short model exchanges and at least one later retrieval in a different unit. Give new productive items a meaning encounter, a supported change and a retrieval without the displayed answer. Revisit after intervening lessons and again at a later practical decision. Use much of the last lesson for recombination, particularly in U9, U15, U24 and U31. If an author needs a new tense, new terminology and unfamiliar content nouns to make a single check work, simplify the situation. No numerical quota substitutes for a feasible session or a successful exchange.
 
@@ -605,7 +605,7 @@ For example, the unit reference is `(sv, unit.belongings)`. A lesson in this uni
 | Speech presented as verified | A pronunciation editor checks the audio model, intended contrast, pace, stress and transcript. Try a listen-only and a partner task. | Keep text-only awareness and label listening/speaking evidence pending. |
 | Inflated progress or level claims | Audit the scored target, modality, cues and later independent use of each exit capability. | Narrow the claim, retain separate observations and add a transfer opportunity. |
 
-**Milestone 01 self-review.** The chapter map traces 20 chapter starts. U15 and U31 reserve space for consolidation. Each unit identifies the practical check, prerequisites, language to retrieve and a deferred demand. The four stage budgets reconcile to 177 outlined lessons and 1,036 distinct planned targets after promotions. These checks establish coverage and arithmetic. Examples, timing, acceptance rules, audio, accessibility in actual activities and learner outcomes still require editorial or learner validation. The blueprint awaits independent linguistic review under the repository status `needs_review`. The Swedish blueprint lives outside the eight-specification Finnish authoring directory. [Existing vocabulary validation contract](../../architecture/vocabulary-engine-validation.md)
+**Milestone 01 self-review.** The chapter map traces 20 chapter starts. U15 and U31 reserve space for consolidation. Each unit identifies the practical check, prerequisites, language to retrieve and a deferred demand. The four stage budgets reconcile to 178 outlined lessons and 1,036 distinct planned targets after promotions. These checks establish coverage and arithmetic. Examples, timing, acceptance rules, audio, accessibility in actual activities and learner outcomes still require editorial or learner validation. The blueprint awaits independent linguistic review under the repository status `needs_review`. The Swedish blueprint lives outside the eight-specification Finnish authoring directory. [Existing vocabulary validation contract](../../architecture/vocabulary-engine-validation.md)
 
 ## Sources and attribution
 
