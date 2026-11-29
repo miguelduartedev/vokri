@@ -13,7 +13,7 @@
 | 6.5 | 0 / 0 / 0 | 0 | 0 | 5 | 8 | 10 | 8–12 |
 | **Unit** | 12 / 8 / 2 | 27 | 21 | 58 | 46 | 52 | **41–62** |
 
-The bank contains **51 exercises**, including the five children on the second checkpoint form. There are 23 text inputs, 16 multiple-choice items, 5 token builds, 4 transforms and 3 matching boards. The table counts one checkpoint form, one step for its five turns, one response for each submission and three for each matching board. It includes the optional spoken note. Reference tables and completion summaries are outside the step count.
+The bank contains **51 exercises**, including the five exercises on the alternate checkpoint form. There are 23 text inputs, 16 multiple-choice items, 5 token builds, 4 transforms and 3 matching boards. The table counts one checkpoint form, one step for its five turns, one response for each submission and three for each matching board. It includes the optional spoken note. Reference tables and completion summaries are outside the step count.
 
 ## Teaching-form accounting
 
