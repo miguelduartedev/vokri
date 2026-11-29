@@ -1,3 +1,4 @@
+import { cardsRoutes } from '@/navigation/destinations';
 import { router } from 'expo-router';
 import { useSyncExternalStore } from 'react';
 import { View } from 'react-native';
@@ -12,7 +13,7 @@ export function useCollectionStore() {
   return store;
 }
 export function collectionRoute(language: LearningLanguage, id: string) {
-  return { pathname: '/my-words/[id]', params: { language, id } } as const;
+  return { pathname: '/cards/my-words/[id]', params: { language, id } } as const;
 }
 export function MyWordsSections({ collections = false }: { collections?: boolean }) {
   const { colors } = useTheme();
@@ -24,7 +25,7 @@ export function MyWordsSections({ collections = false }: { collections?: boolean
           <Control
             key={label}
             accessibilityState={{ selected: active }}
-            onPress={() => router.navigate(i === 0 ? '/my-words/collections' : '/my-words')}
+            onPress={() => router.navigate(i === 0 ? cardsRoutes.collections : cardsRoutes.myWords)}
             style={{
               flex: 1,
               alignItems: 'center',

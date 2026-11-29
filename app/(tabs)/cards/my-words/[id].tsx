@@ -1,3 +1,4 @@
+import { cardsRoutes } from '@/navigation/destinations';
 import { useActionAlert } from '@/ui/alert';
 import { useSaveConfirmation } from '@/feedback/haptics';
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
@@ -6,7 +7,6 @@ import { FlatList, View } from 'react-native';
 import { useLanguage, DiscoverPage } from '@/cards/discover-controls';
 import { useCollectionStore, MyWordsSections, SectionAction } from '@/cards/collection-controls';
 import { useDailyLearning } from '@/cards/use-daily-learning';
-import { CardsHeader } from '@/cards/controls';
 import { Field, Chips, openEntry } from '@/cards/personal-controls';
 import { openStudy, StudyStart, useLearningAction } from '@/cards/study-controls';
 import { Button, Control, Surface, Type } from '@/ui/primitives';
@@ -18,7 +18,7 @@ export default function DetailRoute() {
   return language && language === p.language ? (
     <Detail key={language + p.id} language={language} id={p.id} />
   ) : (
-    <Redirect href="/my-words/collections" />
+    <Redirect href={cardsRoutes.collections} />
   );
 }
 function Detail({ language, id }: { language: LearningLanguage; id: string }) {
@@ -41,7 +41,7 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [store, language, id, revision],
   );
-  if (!collection) return <Redirect href="/my-words/collections" />;
+  if (!collection) return <Redirect href={cardsRoutes.collections} />;
   const current =
     daily.session?.originKind === 'collection' && daily.session.originId === id
       ? daily.session
@@ -69,7 +69,7 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
           onPress: () =>
             run(() => {
               store.deleteCollection(language, id);
-              router.dismissTo('/my-words/collections');
+              router.dismissTo(cardsRoutes.collections);
             }),
         },
       ],
@@ -83,7 +83,7 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
         contentContainerStyle={{ paddingHorizontal: 24, paddingBottom: 24, gap: 12 }}
         ListHeaderComponent={
           <View style={{ gap: 12 }}>
-            <CardsHeader language={language} />
+
             <Type variant="eyebrow">YOUR COLLECTIONS</Type>
             <Type variant="display" accessibilityRole="header">
               {collection.name}
@@ -148,7 +148,7 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
               content.wordId.startsWith(personalPrefix)
                 ? openEntry(language, content.wordId)
                 : router.push({
-                    pathname: '/discover/word/[wordId]',
+                    pathname: '/cards/discover/word/[wordId]',
                     params: { language, wordId: content.wordId },
                   })
             }

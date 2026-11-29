@@ -1,3 +1,4 @@
+import { cardsRoutes } from '@/navigation/destinations';
 import { useActionAlert } from '@/ui/alert';
 import { useSaveConfirmation, useHapticFeedback } from '@/feedback/haptics';
 import { CheckRow, useCollectionStore } from '@/cards/collection-controls';
@@ -22,9 +23,9 @@ export default function EditorRoute() {
   const active = useLanguage(),
     store = useLearning(),
     p = useLocalSearchParams<{ language: string; id?: string }>();
-  if (!active || p.language !== active) return <Redirect href="/my-words" />;
+  if (!active || p.language !== active) return <Redirect href={cardsRoutes.myWords} />;
   const entry = p.id ? store.personal(active, p.id) : undefined;
-  if (p.id && !entry) return <Redirect href="/my-words" />;
+  if (p.id && !entry) return <Redirect href={cardsRoutes.myWords} />;
   return <Editor key={active + (p.id ?? 'new')} language={active} entry={entry} />;
 }
 function Editor({ language, entry }: { language: LearningLanguage; entry?: PersonalEntry }) {
@@ -156,7 +157,7 @@ function Editor({ language, entry }: { language: LearningLanguage; entry?: Perso
                   m.wordId.startsWith(personalPrefix)
                     ? openEntry(language, m.wordId)
                     : router.push({
-                        pathname: '/discover/word/[wordId]',
+                        pathname: '/cards/discover/word/[wordId]',
                         params: { language, wordId: m.wordId },
                       })
                 }

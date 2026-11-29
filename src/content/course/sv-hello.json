@@ -1,0 +1,518 @@
+{
+  "language": "sv",
+  "courseId": "course.sv",
+  "stageId": "stage.a1-foundations",
+  "stageTitle": "A1 Foundations",
+  "unitId": "unit.first-meetings",
+  "unitTitle": "Hello!",
+  "source": {
+    "manuscript": "docs/curriculum/swedish/authoring/unit-01-hello-complete-specification.md",
+    "manuscriptRevision": "1.1",
+    "contentRevision": 1,
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri lesson manuscript and curated Swedish vocabulary registry."
+  },
+  "vocabulary": [
+    {
+      "languageId": "sv",
+      "wordId": "sv-hej-54d97fd3",
+      "form": "hej",
+      "sense": "hi, when meeting someone",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-tack-31604781",
+      "form": "tack",
+      "sense": "thank you",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-bra-99a1758c",
+      "form": "bra",
+      "sense": "fine, in a reply about wellbeing",
+      "role": "recognition"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-valkommen-6bd18500",
+      "form": "välkommen",
+      "sense": "welcome, addressed to one visitor",
+      "role": "recognition"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-hur-70650dac",
+      "form": "hur",
+      "sense": "how, in a wellbeing question",
+      "role": "support"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-ma-e2ad2cef",
+      "form": "mår",
+      "sense": "to feel, when asking about wellbeing",
+      "role": "support"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-du-50c060fc",
+      "form": "du",
+      "sense": "you, one person being addressed",
+      "role": "support"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase.say-goodbye",
+      "expression": "Hej då!",
+      "english": "Bye!",
+      "role": "recognition"
+    },
+    {
+      "id": "phrase.ask-how-someone-feels",
+      "expression": "Hur mår du?",
+      "english": "How are you?",
+      "role": "recognition"
+    }
+  ],
+  "lesson": {
+    "id": "lesson.first-meetings.greet-a-classmate",
+    "title": "Meet at the door",
+    "objective": "Greet someone arriving and recognise what to say when they leave.",
+    "minutes": [
+      4,
+      6
+    ],
+    "availability": "preview",
+    "steps": [
+      {
+        "id": "step.first-meetings.door-opens",
+        "kind": "vocabulary_intro",
+        "required": true,
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Your evening course starts today. Someone comes through the classroom door. Hej! means “Hi!” You can greet them with just that one word."
+          }
+        ],
+        "linked": [
+          "sv-hej-54d97fd3"
+        ],
+        "encounters": [
+          "sv-hej-54d97fd3"
+        ]
+      },
+      {
+        "id": "step.first-meetings.first-hello",
+        "kind": "exercise",
+        "required": true,
+        "exerciseId": "ex.first-meetings.first-hello"
+      },
+      {
+        "id": "step.first-meetings.someone-leaves",
+        "kind": "phrase_intro",
+        "required": true,
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A classmate waves from the doorway. As they arrive, you can say Hej! When they head home, you can say Hej då! Learn the two words together for “Bye!”"
+          }
+        ],
+        "linked": [
+          "phrase.say-goodbye",
+          "sv-hej-54d97fd3"
+        ],
+        "encounters": [
+          "phrase.say-goodbye"
+        ]
+      },
+      {
+        "id": "step.first-meetings.doorway-turns",
+        "kind": "exercise",
+        "required": true,
+        "exerciseId": "ex.first-meetings.doorway-turns"
+      },
+      {
+        "id": "step.first-meetings.hold-the-door",
+        "kind": "vocabulary_intro",
+        "required": true,
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The organiser holds the door and says Välkommen! (“Welcome!”). You answer Tack! (“Thank you!”). The welcome is addressed to one person."
+          }
+        ],
+        "linked": [
+          "sv-tack-31604781",
+          "sv-valkommen-6bd18500"
+        ],
+        "encounters": [
+          "sv-tack-31604781",
+          "sv-valkommen-6bd18500"
+        ]
+      },
+      {
+        "id": "step.first-meetings.who-welcomes",
+        "kind": "exercise",
+        "required": true,
+        "exerciseId": "ex.first-meetings.who-welcomes"
+      },
+      {
+        "id": "step.first-meetings.how-is-the-guest",
+        "kind": "phrase_intro",
+        "required": true,
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Your neighbour asks Hur mår du? (“How are you?”). Bra, tack. means “Fine, thanks.” For now, read the whole exchange. You’ll get a turn to give the reply in a later lesson."
+          }
+        ],
+        "linked": [
+          "phrase.ask-how-someone-feels",
+          "sv-bra-99a1758c",
+          "sv-tack-31604781",
+          "sv-hur-70650dac",
+          "sv-ma-e2ad2cef",
+          "sv-du-50c060fc"
+        ],
+        "encounters": [
+          "sv-bra-99a1758c",
+          "phrase.ask-how-someone-feels"
+        ]
+      },
+      {
+        "id": "step.first-meetings.read-the-reply",
+        "kind": "exercise",
+        "required": true,
+        "exerciseId": "ex.first-meetings.read-the-reply"
+      },
+      {
+        "id": "step.first-meetings.notice-length",
+        "kind": "spoken_note",
+        "required": false,
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Look at tack. In stressed tack, the vowel is short and the following k sound lasts longer. Compare supported tak (“roof”), with a longer vowel of a different quality and a shorter k. The letters ck give you a clue in this word. You can carry on using the written words."
+          }
+        ],
+        "linked": [
+          "sv-tack-31604781"
+        ],
+        "encounters": []
+      },
+      {
+        "id": "step.first-meetings.welcome-a-latecomer",
+        "kind": "exercise",
+        "required": true,
+        "exerciseId": "ex.first-meetings.welcome-a-latecomer"
+      },
+      {
+        "id": "step.first-meetings.thank-the-organiser",
+        "kind": "exercise",
+        "required": true,
+        "exerciseId": "ex.first-meetings.thank-the-organiser"
+      },
+      {
+        "id": "step.first-meetings.last-out-the-door",
+        "kind": "exercise",
+        "required": true,
+        "exerciseId": "ex.first-meetings.last-out-the-door"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "ex.first-meetings.first-hello",
+        "lessonId": "lesson.first-meetings.greet-a-classmate",
+        "kind": "multiple_choice",
+        "prompt": "A classmate has just written Hej! to you. What are they doing?",
+        "stimulus": null,
+        "hint": null,
+        "intent": "recognition",
+        "demand": "recognition",
+        "linked": [
+          "sv-hej-54d97fd3"
+        ],
+        "scored": [
+          "sv-hej-54d97fd3"
+        ],
+        "accepted": [
+          "b"
+        ],
+        "reviewCandidate": false,
+        "feedback": {
+          "correct": "They’re saying hello.",
+          "specific": {
+            "a": "A classmate can say Hej! as soon as you meet."
+          },
+          "notSure": "Greeting you"
+        },
+        "choices": [
+          {
+            "id": "a",
+            "text": "Thanking you"
+          },
+          {
+            "id": "b",
+            "text": "Greeting you"
+          }
+        ]
+      },
+      {
+        "id": "ex.first-meetings.doorway-turns",
+        "lessonId": "lesson.first-meetings.greet-a-classmate",
+        "kind": "multiple_choice",
+        "prompt": "A classmate has picked up their coat and is going home. Which line says goodbye?",
+        "stimulus": null,
+        "hint": null,
+        "intent": "recognition",
+        "demand": "recognition",
+        "linked": [
+          "sv-hej-54d97fd3",
+          "phrase.say-goodbye"
+        ],
+        "scored": [
+          "phrase.say-goodbye"
+        ],
+        "accepted": [
+          "a"
+        ],
+        "reviewCandidate": false,
+        "feedback": {
+          "correct": "Hej då! sends them on their way.",
+          "specific": {
+            "b": "You used Hej! when meeting. Here choose the two-word goodbye."
+          },
+          "notSure": "Hej då!"
+        },
+        "choices": [
+          {
+            "id": "a",
+            "text": "Hej då!"
+          },
+          {
+            "id": "b",
+            "text": "Hej!"
+          }
+        ]
+      },
+      {
+        "id": "ex.first-meetings.who-welcomes",
+        "lessonId": "lesson.first-meetings.greet-a-classmate",
+        "kind": "multiple_choice",
+        "prompt": "A message at your seat says Välkommen! What does the organiser want to say?",
+        "stimulus": null,
+        "hint": null,
+        "intent": "recognition",
+        "demand": "recognition",
+        "linked": [
+          "sv-valkommen-6bd18500",
+          "sv-tack-31604781"
+        ],
+        "scored": [
+          "sv-valkommen-6bd18500"
+        ],
+        "accepted": [
+          "a"
+        ],
+        "reviewCandidate": false,
+        "feedback": {
+          "correct": "It’s a welcome for you.",
+          "specific": {
+            "b": "The organiser welcomes you. You might answer Tack!"
+          },
+          "notSure": "Welcome"
+        },
+        "choices": [
+          {
+            "id": "a",
+            "text": "Welcome"
+          },
+          {
+            "id": "b",
+            "text": "Thank you"
+          }
+        ]
+      },
+      {
+        "id": "ex.first-meetings.read-the-reply",
+        "lessonId": "lesson.first-meetings.greet-a-classmate",
+        "kind": "multiple_choice",
+        "prompt": "The guest replies Bra, tack. How does the guest say they feel?",
+        "stimulus": null,
+        "hint": null,
+        "intent": "recognition",
+        "demand": "recognition",
+        "linked": [
+          "phrase.ask-how-someone-feels",
+          "sv-bra-99a1758c",
+          "sv-tack-31604781"
+        ],
+        "scored": [
+          "sv-bra-99a1758c"
+        ],
+        "accepted": [
+          "b"
+        ],
+        "reviewCandidate": false,
+        "feedback": {
+          "correct": "Bra tells you the guest feels fine.",
+          "specific": {
+            "a": "The guest says bra, meaning “fine” here."
+          },
+          "notSure": "Fine"
+        },
+        "choices": [
+          {
+            "id": "a",
+            "text": "Unwell"
+          },
+          {
+            "id": "b",
+            "text": "Fine"
+          }
+        ]
+      },
+      {
+        "id": "ex.first-meetings.welcome-a-latecomer",
+        "lessonId": "lesson.first-meetings.greet-a-classmate",
+        "kind": "text_input",
+        "prompt": "Another classmate has just arrived. Type the one-word “hi” you learned.",
+        "stimulus": null,
+        "hint": null,
+        "intent": "recall",
+        "demand": "controlled production",
+        "linked": [
+          "sv-hej-54d97fd3"
+        ],
+        "scored": [
+          "sv-hej-54d97fd3"
+        ],
+        "accepted": [
+          "Hej"
+        ],
+        "reviewCandidate": true,
+        "feedback": {
+          "correct": "Hej! opens the conversation.",
+          "specific": {
+            "Hej då": "That’s the goodbye. Use Hej! to greet this arrival."
+          },
+          "notSure": "Hej",
+          "other": "The greeting here is Hej!"
+        }
+      },
+      {
+        "id": "ex.first-meetings.thank-the-organiser",
+        "lessonId": "lesson.first-meetings.greet-a-classmate",
+        "kind": "text_input",
+        "prompt": "The organiser finds a seat for you. Write the one-word thank-you from this lesson.",
+        "stimulus": null,
+        "hint": null,
+        "intent": "recall",
+        "demand": "controlled production",
+        "linked": [
+          "sv-tack-31604781"
+        ],
+        "scored": [
+          "sv-tack-31604781"
+        ],
+        "accepted": [
+          "Tack"
+        ],
+        "reviewCandidate": true,
+        "feedback": {
+          "correct": "Tack! acknowledges the help.",
+          "specific": {
+            "Hej": "You’ve greeted the organiser. To thank them, write Tack!"
+          },
+          "notSure": "Tack",
+          "other": "Use Tack! for “Thank you!”"
+        }
+      },
+      {
+        "id": "ex.first-meetings.last-out-the-door",
+        "lessonId": "lesson.first-meetings.greet-a-classmate",
+        "kind": "multiple_choice",
+        "prompt": "Class is over. You have already thanked your host. Choose the goodbye as you leave.",
+        "stimulus": null,
+        "hint": null,
+        "intent": "recognition",
+        "demand": "recognition",
+        "linked": [
+          "phrase.say-goodbye",
+          "sv-hej-54d97fd3",
+          "sv-tack-31604781"
+        ],
+        "scored": [
+          "phrase.say-goodbye"
+        ],
+        "accepted": [
+          "b"
+        ],
+        "reviewCandidate": false,
+        "feedback": {
+          "correct": "Hej då! closes the exchange.",
+          "specific": {
+            "a": "Tack thanks the host. The goodbye here is Hej då!"
+          },
+          "notSure": "Hej då!"
+        },
+        "choices": [
+          {
+            "id": "a",
+            "text": "Tack!"
+          },
+          {
+            "id": "b",
+            "text": "Hej då!"
+          }
+        ]
+      }
+    ],
+    "prerequisites": [],
+    "completion": {
+      "require": "acknowledge_required_steps_and_responses",
+      "notSureCounts": true,
+      "body": "You practised greeting a classmate, thanking a host and saying goodbye.",
+      "nextRetrieval": "Greet the next badge holder in 1.2."
+    },
+    "normalization": {
+      "profile": "SV-opening",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": true,
+      "preserveLetters": true
+    },
+    "participation": {
+      "notSureLabel": "I’m not sure yet",
+      "allowModel": true,
+      "modelHeading": "One way to answer",
+      "modelAcknowledgement": "You can look this over and continue.",
+      "supportedFeedback": "You used the model to complete this turn.",
+      "unverifiedFeedback": "Here is one way to say it",
+      "retryAfterFeedback": "supported",
+      "firstResponseOnly": true,
+      "nearHeading": "Check the spelling",
+      "incorrectHeading": "Another look",
+      "otherValidFormHeading": "That works in conversation"
+    }
+  },
+  "laterLessonTitles": [
+    "Give your name",
+    "Find out who someone is",
+    "Ask for a repeat or spelling",
+    "Meet a new partner"
+  ],
+  "foundationsUnits": 9
+}

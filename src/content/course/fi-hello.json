@@ -1,0 +1,647 @@
+{
+  "language": "fi",
+  "courseId": "course.fi",
+  "stageId": "stage.a1-foundations",
+  "stageTitle": "A1 Foundations",
+  "unitId": "unit.hello",
+  "unitTitle": "Hello",
+  "source": {
+    "manuscript": "docs/curriculum/authoring/unit-01-hello-complete-specification.md",
+    "manuscriptRevision": "1.0-authoring",
+    "contentRevision": 1,
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri lesson manuscript and curated Finnish vocabulary registry."
+  },
+  "vocabulary": [
+    {
+      "languageId": "fi",
+      "wordId": "vocab.hei",
+      "form": "hei",
+      "sense": "hi or hello on arrival",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.moi",
+      "form": "moi",
+      "sense": "casual hello or goodbye in context",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kiitos",
+      "form": "kiitos",
+      "sense": "thanks",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.anteeksi",
+      "form": "anteeksi",
+      "sense": "sorry or excuse me",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.tervetuloa",
+      "form": "tervetuloa",
+      "sense": "welcome",
+      "role": "recognition"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.nakemiin",
+      "form": "näkemiin",
+      "sense": "goodbye",
+      "role": "recognition"
+    }
+  ],
+  "phrases": [],
+  "lesson": {
+    "id": "lesson.hello.greetings",
+    "title": "Hello",
+    "objective": "Use a greeting, say thanks, and get someone's attention politely.",
+    "minutes": [
+      5,
+      7
+    ],
+    "availability": "preview",
+    "steps": [
+      {
+        "id": "step.hello.greetings.welcome",
+        "kind": "explanation",
+        "required": true,
+        "blocks": [
+          {
+            "kind": "heading",
+            "text": "A few words you can use today."
+          },
+          {
+            "kind": "text",
+            "text": "Start with a greeting, a thank-you and a polite way to say sorry or excuse me. You do not need a whole sentence yet."
+          }
+        ],
+        "linked": [],
+        "encounters": []
+      },
+      {
+        "id": "step.hello.greetings.greeting-words",
+        "kind": "vocabulary_intro",
+        "required": true,
+        "blocks": [
+          {
+            "kind": "example",
+            "text": "Hei!",
+            "translation": "Hi. Hello."
+          },
+          {
+            "kind": "example",
+            "text": "Moi!",
+            "translation": "Hi. Hello."
+          },
+          {
+            "kind": "text",
+            "text": "Both are everyday greetings. Moi often sounds casual. In a goodbye situation, hei or moi can also be used when leaving. Context tells you which."
+          }
+        ],
+        "linked": [
+          "vocab.hei",
+          "vocab.moi"
+        ],
+        "encounters": [
+          "vocab.hei",
+          "vocab.moi"
+        ]
+      },
+      {
+        "id": "step.hello.greetings.hei-meaning",
+        "kind": "exercise",
+        "required": true,
+        "exerciseId": "ex.hello.greetings.hei-meaning"
+      },
+      {
+        "id": "step.hello.greetings.courtesy-words",
+        "kind": "vocabulary_intro",
+        "required": true,
+        "blocks": [
+          {
+            "kind": "example",
+            "text": "Kiitos.",
+            "translation": "Thank you. Thanks."
+          },
+          {
+            "kind": "example",
+            "text": "Anteeksi.",
+            "translation": "Sorry. Excuse me."
+          },
+          {
+            "kind": "text",
+            "text": "Use kiitos to thank someone. Use anteeksi to apologise or to get someone's attention politely."
+          }
+        ],
+        "linked": [
+          "vocab.kiitos",
+          "vocab.anteeksi"
+        ],
+        "encounters": [
+          "vocab.kiitos",
+          "vocab.anteeksi"
+        ]
+      },
+      {
+        "id": "step.hello.greetings.thank-someone",
+        "kind": "exercise",
+        "required": true,
+        "exerciseId": "ex.hello.greetings.thank-someone"
+      },
+      {
+        "id": "step.hello.greetings.apologise",
+        "kind": "exercise",
+        "required": true,
+        "exerciseId": "ex.hello.greetings.apologise"
+      },
+      {
+        "id": "step.hello.greetings.tiny-exchanges",
+        "kind": "example_set",
+        "required": true,
+        "blocks": [
+          {
+            "kind": "example",
+            "text": "“Hei!” — “Moi!”",
+            "context": "Arriving"
+          },
+          {
+            "kind": "example",
+            "text": "“Kiitos.”",
+            "context": "Someone helps you"
+          },
+          {
+            "kind": "example",
+            "text": "“Anteeksi.”",
+            "context": "You need to pass someone"
+          },
+          {
+            "kind": "example",
+            "text": "“Moi!”",
+            "context": "Leaving a casual chat"
+          },
+          {
+            "kind": "text",
+            "text": "The greeting can change with the situation; thanks and apologies have different jobs."
+          }
+        ],
+        "linked": [
+          "vocab.hei",
+          "vocab.moi",
+          "vocab.kiitos",
+          "vocab.anteeksi"
+        ],
+        "encounters": []
+      },
+      {
+        "id": "step.hello.greetings.retrieve-hei",
+        "kind": "exercise",
+        "required": true,
+        "exerciseId": "ex.hello.greetings.retrieve-hei"
+      },
+      {
+        "id": "step.hello.greetings.retrieve-moi",
+        "kind": "exercise",
+        "required": true,
+        "exerciseId": "ex.hello.greetings.retrieve-moi"
+      },
+      {
+        "id": "step.hello.greetings.notice-welcome-goodbye",
+        "kind": "vocabulary_intro",
+        "required": true,
+        "blocks": [
+          {
+            "kind": "example",
+            "text": "Tervetuloa!",
+            "translation": "Welcome!"
+          },
+          {
+            "kind": "example",
+            "text": "Näkemiin!",
+            "translation": "Goodbye!"
+          },
+          {
+            "kind": "text",
+            "text": "For now, recognise these when you see them. You will not have to spell them from memory."
+          }
+        ],
+        "linked": [
+          "vocab.tervetuloa",
+          "vocab.nakemiin"
+        ],
+        "encounters": [
+          "vocab.tervetuloa",
+          "vocab.nakemiin"
+        ]
+      },
+      {
+        "id": "step.hello.greetings.recognise-welcome",
+        "kind": "exercise",
+        "required": true,
+        "exerciseId": "ex.hello.greetings.recognise-welcome"
+      },
+      {
+        "id": "step.hello.greetings.recognise-goodbye",
+        "kind": "exercise",
+        "required": true,
+        "exerciseId": "ex.hello.greetings.recognise-goodbye"
+      },
+      {
+        "id": "step.hello.greetings.courtesy-check",
+        "kind": "checkpoint",
+        "required": true,
+        "heading": "Your turn.",
+        "instruction": "Choose your words without a word bank. Trying is enough to finish this lesson.",
+        "linked": [
+          "vocab.kiitos",
+          "vocab.anteeksi"
+        ],
+        "children": [
+          "ex.hello.greetings.check-thanks",
+          "ex.hello.greetings.check-excuse-me"
+        ]
+      }
+    ],
+    "exercises": [
+      {
+        "id": "ex.hello.greetings.hei-meaning",
+        "lessonId": "lesson.hello.greetings",
+        "kind": "multiple_choice",
+        "intent": "recognition",
+        "demand": "guided recognition",
+        "prompt": "What does Hei! mean when someone arrives?",
+        "linked": [
+          "vocab.hei"
+        ],
+        "scored": [
+          "vocab.hei"
+        ],
+        "reviewCandidate": true,
+        "hint": null,
+        "stimulus": "Hei!",
+        "feedback": {
+          "correct": "Here, hei greets someone: hello.",
+          "notSure": "Here it means hello. You will meet hei again.",
+          "specific": {
+            "a": "Hei can also be used when leaving, but this person is arriving. Here it means hello.",
+            "c": "Thank you is kiitos. Here, hei is a greeting."
+          }
+        },
+        "choices": [
+          {
+            "id": "a",
+            "text": "Goodbye"
+          },
+          {
+            "id": "b",
+            "text": "Hello"
+          },
+          {
+            "id": "c",
+            "text": "Thank you."
+          }
+        ],
+        "accepted": [
+          "b"
+        ]
+      },
+      {
+        "id": "ex.hello.greetings.thank-someone",
+        "lessonId": "lesson.hello.greetings",
+        "kind": "multiple_choice",
+        "intent": "recognition",
+        "demand": "contextual selection",
+        "prompt": "Someone holds a door for you. Choose a thank-you.",
+        "linked": [
+          "vocab.kiitos",
+          "vocab.anteeksi",
+          "vocab.moi"
+        ],
+        "scored": [
+          "vocab.kiitos"
+        ],
+        "reviewCandidate": true,
+        "hint": null,
+        "stimulus": null,
+        "feedback": {
+          "correct": "Kiitos thanks the person who helped you.",
+          "notSure": "Use kiitos here: thank you.",
+          "specific": {
+            "a": "Anteeksi means sorry or excuse me. Here you want to say kiitos.",
+            "b": "Moi is a greeting. To thank someone, use kiitos."
+          }
+        },
+        "choices": [
+          {
+            "id": "a",
+            "text": "Anteeksi."
+          },
+          {
+            "id": "b",
+            "text": "Moi!"
+          },
+          {
+            "id": "c",
+            "text": "Kiitos."
+          }
+        ],
+        "accepted": [
+          "c"
+        ]
+      },
+      {
+        "id": "ex.hello.greetings.apologise",
+        "lessonId": "lesson.hello.greetings",
+        "kind": "multiple_choice",
+        "intent": "recognition",
+        "demand": "contextual selection",
+        "prompt": "You accidentally bump into someone. Choose an apology.",
+        "linked": [
+          "vocab.anteeksi",
+          "vocab.kiitos",
+          "vocab.hei"
+        ],
+        "scored": [
+          "vocab.anteeksi"
+        ],
+        "reviewCandidate": true,
+        "hint": null,
+        "stimulus": null,
+        "feedback": {
+          "correct": "Anteeksi is a short apology.",
+          "notSure": "Use anteeksi: sorry.",
+          "specific": {
+            "b": "Kiitos thanks someone. After this accidental bump, anteeksi is the useful word.",
+            "c": "Hei greets someone. Anteeksi expresses the apology here."
+          }
+        },
+        "choices": [
+          {
+            "id": "a",
+            "text": "Anteeksi."
+          },
+          {
+            "id": "b",
+            "text": "Kiitos."
+          },
+          {
+            "id": "c",
+            "text": "Hei!"
+          }
+        ],
+        "accepted": [
+          "a"
+        ]
+      },
+      {
+        "id": "ex.hello.greetings.retrieve-hei",
+        "lessonId": "lesson.hello.greetings",
+        "kind": "text_input",
+        "intent": "recall",
+        "demand": "cued recall",
+        "prompt": "Recall the greeting beginning with h. Type the whole word.",
+        "linked": [
+          "vocab.hei",
+          "vocab.moi"
+        ],
+        "scored": [
+          "vocab.hei"
+        ],
+        "reviewCandidate": false,
+        "hint": null,
+        "stimulus": "hello · h…",
+        "feedback": {
+          "correct": "Hei is the greeting you were looking for.",
+          "notSure": "The word is hei. Look at it once, then continue.",
+          "specific": {},
+          "other": "The requested h-greeting is hei.",
+          "otherValidForm": {
+            "moi": "Moi is also a valid greeting. This question asks for the one beginning with h: hei."
+          }
+        },
+        "accepted": [
+          "hei"
+        ]
+      },
+      {
+        "id": "ex.hello.greetings.retrieve-moi",
+        "lessonId": "lesson.hello.greetings",
+        "kind": "text_input",
+        "intent": "recall",
+        "demand": "cued recall",
+        "prompt": "You are leaving a casual chat. Recall the short greeting beginning with m.",
+        "linked": [
+          "vocab.moi",
+          "vocab.hei"
+        ],
+        "scored": [
+          "vocab.moi"
+        ],
+        "reviewCandidate": false,
+        "hint": null,
+        "stimulus": "bye · m…",
+        "feedback": {
+          "correct": "Moi works as a casual goodbye here.",
+          "notSure": "Use moi here.",
+          "specific": {},
+          "other": "The requested short m-greeting is moi.",
+          "otherValidForm": {
+            "hei": "Hei can also be a goodbye. This question specifically asks for the m-greeting: moi."
+          }
+        },
+        "accepted": [
+          "moi"
+        ]
+      },
+      {
+        "id": "ex.hello.greetings.recognise-welcome",
+        "lessonId": "lesson.hello.greetings",
+        "kind": "multiple_choice",
+        "intent": "recognition",
+        "demand": "recognition",
+        "prompt": "A host writes Tervetuloa! What are they saying?",
+        "linked": [
+          "vocab.tervetuloa",
+          "vocab.nakemiin",
+          "vocab.kiitos"
+        ],
+        "scored": [
+          "vocab.tervetuloa"
+        ],
+        "reviewCandidate": true,
+        "hint": null,
+        "stimulus": null,
+        "feedback": {
+          "correct": "Tervetuloa welcomes you.",
+          "notSure": "Tervetuloa means welcome; recognising it is enough for now.",
+          "specific": {
+            "a": "Näkemiin means goodbye. Tervetuloa means welcome.",
+            "b": "Kiitos means thank you. Tervetuloa means welcome."
+          }
+        },
+        "choices": [
+          {
+            "id": "a",
+            "text": "Goodbye"
+          },
+          {
+            "id": "b",
+            "text": "Thank you"
+          },
+          {
+            "id": "c",
+            "text": "Welcome."
+          }
+        ],
+        "accepted": [
+          "c"
+        ]
+      },
+      {
+        "id": "ex.hello.greetings.recognise-goodbye",
+        "lessonId": "lesson.hello.greetings",
+        "kind": "multiple_choice",
+        "intent": "recognition",
+        "demand": "recognition",
+        "prompt": "Someone ends a conversation with Näkemiin! What does it mean?",
+        "linked": [
+          "vocab.nakemiin",
+          "vocab.tervetuloa",
+          "vocab.anteeksi"
+        ],
+        "scored": [
+          "vocab.nakemiin"
+        ],
+        "reviewCandidate": true,
+        "hint": null,
+        "stimulus": null,
+        "feedback": {
+          "correct": "Näkemiin is a goodbye.",
+          "notSure": "It means goodbye. You do not need to type näkemiin from memory yet.",
+          "specific": {
+            "b": "Tervetuloa welcomes someone. Näkemiin is for leaving.",
+            "c": "Anteeksi is an apology or excuse me. Näkemiin means goodbye."
+          }
+        },
+        "choices": [
+          {
+            "id": "a",
+            "text": "Goodbye"
+          },
+          {
+            "id": "b",
+            "text": "Welcome"
+          },
+          {
+            "id": "c",
+            "text": "Sorry."
+          }
+        ],
+        "accepted": [
+          "a"
+        ]
+      },
+      {
+        "id": "ex.hello.greetings.check-thanks",
+        "lessonId": "lesson.hello.greetings",
+        "kind": "text_input",
+        "intent": "recall",
+        "demand": "controlled production",
+        "prompt": "A neighbour helps you carry something. Write a short thank-you in Finnish.",
+        "linked": [
+          "vocab.kiitos"
+        ],
+        "scored": [
+          "vocab.kiitos"
+        ],
+        "reviewCandidate": true,
+        "hint": null,
+        "stimulus": null,
+        "feedback": {
+          "correct": "Kiitos — thank you.",
+          "notSure": "The word is kiitos.",
+          "specific": {},
+          "other": "Use kiitos to thank someone. Anteeksi would mean sorry or excuse me.",
+          "near": {
+            "kitos": "Keep both i letters: kiitos."
+          }
+        },
+        "accepted": [
+          "kiitos"
+        ]
+      },
+      {
+        "id": "ex.hello.greetings.check-excuse-me",
+        "lessonId": "lesson.hello.greetings",
+        "kind": "text_input",
+        "intent": "recall",
+        "demand": "controlled production",
+        "prompt": "You want to get someone's attention politely. Write ‘excuse me’ in Finnish.",
+        "linked": [
+          "vocab.anteeksi"
+        ],
+        "scored": [
+          "vocab.anteeksi"
+        ],
+        "reviewCandidate": true,
+        "hint": null,
+        "stimulus": null,
+        "feedback": {
+          "correct": "Anteeksi can politely get someone's attention.",
+          "notSure": "The expression is anteeksi.",
+          "specific": {},
+          "other": "Use anteeksi here: excuse me. Kiitos is for thanking.",
+          "near": {
+            "anteksi": "Keep the two e letters: anteeksi."
+          }
+        },
+        "accepted": [
+          "anteeksi"
+        ]
+      }
+    ],
+    "prerequisites": [],
+    "completion": {
+      "require": "acknowledge_required_steps_and_responses",
+      "notSureCounts": true,
+      "heading": "Four useful words to start with.",
+      "body": "You've practised greetings, thanks and apologies, and met two expressions to recognise. These words will return in Review.",
+      "nextLabel": "Continue learning",
+      "returnLabel": "Back to course"
+    },
+    "normalization": {
+      "profile": "N1",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": false,
+      "preserveLetters": true
+    },
+    "participation": {
+      "notSureLabel": "I'm not sure yet",
+      "allowModel": true,
+      "retryAfterFeedback": "supported",
+      "firstResponseOnly": true
+    }
+  },
+  "laterLessonTitles": [
+    "I am, you are",
+    "Your name",
+    "Yes, and a few numbers",
+    "First review"
+  ],
+  "foundationsUnits": 8
+}

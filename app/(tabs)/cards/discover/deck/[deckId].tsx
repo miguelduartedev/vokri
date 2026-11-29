@@ -1,3 +1,4 @@
+import { cardsRoutes } from '@/navigation/destinations';
 import { DeckEnrolment } from '@/cards/Enrolment';
 import { Redirect, useLocalSearchParams } from 'expo-router';
 import { FlatList, View } from 'react-native';
@@ -17,7 +18,7 @@ import { useTheme } from '@/ui/theme';
 export default function DeckPage() {
   const { deckId, language } = useLocalSearchParams();
   const active = useLanguage();
-  if (!active || active !== language) return <Redirect href="/discover" />;
+  if (!active || active !== language) return <Redirect href={cardsRoutes.discover} />;
   const deck = typeof deckId === 'string' && getDeck(active, deckId);
   if (!deck) return <MissingContent />;
   return <DeckContents deck={deck} />;

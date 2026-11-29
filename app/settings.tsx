@@ -47,7 +47,7 @@ export default function Settings() {
       <ScrollView contentContainerStyle={{ paddingHorizontal: layout.margin, paddingBottom: 30 }}>
         <Control
           accessibilityLabel="Back"
-          onPress={() => (router.canGoBack() ? router.back() : router.replace('/today'))}
+          onPress={() => (router.canGoBack() ? router.back() : router.replace('/home'))}
           style={{
             alignSelf: 'flex-start',
             alignItems: 'center',

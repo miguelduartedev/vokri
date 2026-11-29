@@ -1,3 +1,4 @@
+import { cardsRoutes } from '@/navigation/destinations';
 import { WordEnrolment } from '@/cards/Enrolment';
 import { Redirect, useLocalSearchParams } from 'expo-router';
 import { ScrollView, View } from 'react-native';
@@ -9,7 +10,7 @@ import { Type } from '@/ui/primitives';
 export default function WordPage() {
   const { wordId, language } = useLocalSearchParams();
   const active = useLanguage();
-  if (active !== language) return <Redirect href="/discover" />;
+  if (active !== language) return <Redirect href={cardsRoutes.discover} />;
   const item = getVocabularyItem({ wordId, languageId: active });
   if (!item) return <MissingContent />;
   return (

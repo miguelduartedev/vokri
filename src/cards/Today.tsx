@@ -1,3 +1,4 @@
+import { cardsRoutes } from '@/navigation/destinations';
 import { router } from 'expo-router';
 import { ScrollView, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -8,7 +9,6 @@ import { usePreferences } from '../preferences/context';
 import { layout } from '../ui/layout';
 import { Button, Control, Icon, Surface, Type } from '../ui/primitives';
 import { useTheme } from '../ui/theme';
-import { CardsHeader } from './controls';
 import { useLearning } from '../learning/provider';
 import { openStudy, useLearningAction } from './study-controls';
 import { localDueTime, useDailyLearning } from './use-daily-learning';
@@ -59,7 +59,7 @@ function DailyDashboard({ language }: { language: LearningLanguage }) {
     useDailyLearning(language);
   const name = languages[language].name;
   const deck = getDecks(language)[0];
-  const explore = () => router.navigate('/discover');
+  const explore = () => router.navigate(cardsRoutes.discover);
   const store = useLearning();
   const { run, error } = useLearningAction();
   const start = (mode: 'learn_new' | 'review_due') =>
@@ -70,7 +70,7 @@ function DailyDashboard({ language }: { language: LearningLanguage }) {
         store.startReview(language);
         started = store.current(language)?.id;
       }
-      openStudy(language, origin, undefined, mode, started);
+      openStudy(language, origin, { mode, started });
     });
   const active = dueWords > 0;
   const ink = active ? (dark ? colors.onSelected : colors.onAction) : colors.ink;
@@ -110,11 +110,11 @@ function DailyDashboard({ language }: { language: LearningLanguage }) {
       : explore;
   return (
     <SafeAreaView
-      edges={['top', 'left', 'right']}
+      edges={['left', 'right']}
       style={{ flex: 1, backgroundColor: colors.background }}
     >
       <ScrollView contentContainerStyle={{ paddingHorizontal: layout.margin, paddingBottom: 30 }}>
-        <CardsHeader language={language} />
+
         <View style={{ marginTop: 12, gap: 8 }}>
           <Type variant="eyebrow" color={colors.secondary}>
             {session ? 'CONTINUE' : enrolled ? 'TODAY' : 'WELCOME'} / {name.toUpperCase()}
@@ -225,7 +225,7 @@ function DailyDashboard({ language }: { language: LearningLanguage }) {
                   accessibilityLabel={'Explore ' + deck.title}
                   onPress={() =>
                     router.push({
-                      pathname: '/discover/deck/[deckId]',
+                      pathname: '/cards/discover/deck/[deckId]',
                       params: { language, deckId: deck.deckId },
                     })
                   }

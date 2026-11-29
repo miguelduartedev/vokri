@@ -19,7 +19,6 @@ import { Sheet } from '../ui/preferences';
 import { useInventory } from '../learning/provider';
 import { VocabularyRow } from '../ui/vocabulary';
 import { useTheme } from '../ui/theme';
-import { CardsHeader } from './controls';
 import { BackLink, DiscoverPage, useOpenWord } from './discover-controls';
 
 function Chip({
@@ -61,7 +60,7 @@ function DeckCard({ deck, featured = false }: { deck: CuratedDeck; featured?: bo
   const { colors } = useTheme();
   const open = () =>
     router.push({
-      pathname: '/discover/deck/[deckId]',
+      pathname: '/cards/discover/deck/[deckId]',
       params: { deckId: deck.deckId, language: deck.languageId },
     });
   if (featured)
@@ -174,7 +173,7 @@ export function Discover({
   const { enrolled } = useInventory(language);
   function openCatalogue(selected?: string) {
     router.push({
-      pathname: '/discover/all',
+      pathname: '/cards/discover/all',
       params: { language, ...(selected ? { topic: selected } : {}) },
     });
   }
@@ -203,9 +202,8 @@ export function Discover({
         : 'Words worth\nremembering.';
   const header = (
     <View style={{ gap: 16, paddingBottom: 12 }}>
-      {!compactSearch && <CardsHeader language={language} />}
       {all && !focused && <BackLink />}
-      <View style={{ gap: 8 }}>
+      {!compactSearch && <View style={{ gap: 8 }}>
         <Type variant="eyebrow" color={colors.secondary}>
           {(topic
             ? 'DISCOVER / ' + topic
@@ -224,7 +222,7 @@ export function Discover({
               : 'Explore ' + name + ' at your own pace.'}
           </Type>
         )}
-      </View>
+      </View>}
       <View
         style={{
           minHeight: 54,

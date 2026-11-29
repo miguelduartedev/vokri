@@ -1,3 +1,4 @@
+import { cardsRoutes } from '@/navigation/destinations';
 import { useActionAlert } from '@/ui/alert';
 import { useSaveConfirmation } from '@/feedback/haptics';
 import { OrganizeButton } from '@/cards/collection-controls';
@@ -14,7 +15,7 @@ export default function DetailRoute() {
   return active === p.language && active ? (
     <Detail language={active} id={p.id} />
   ) : (
-    <Redirect href="/my-words" />
+    <Redirect href={cardsRoutes.myWords} />
   );
 }
 function Detail({ language, id }: { language: LearningLanguage; id: string }) {
@@ -24,7 +25,7 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
     { enrolled, eligible } = useInventory(language),
     { run, error } = useLearningAction();
   const entry = store.personal(language, id);
-  if (!entry) return <Redirect href="/my-words" />;
+  if (!entry) return <Redirect href={cardsRoutes.myWords} />;
   const learning = enrolled.has(id);
   return (
     <PersonalPage title="Personal entry" language={languages[language].name}>
@@ -60,7 +61,7 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
         ) : eligible.includes(id) ? (
           <StudyStart language={language} origin={{ kind: 'word', id }} />
         ) : (
-          <Button label="Go to Today" onPress={() => router.navigate('/today')} />
+          <Button label="Go to Today" onPress={() => router.navigate(cardsRoutes.today)} />
         )}
       </Surface>
       <OrganizeButton language={language} wordId={id} />
@@ -84,7 +85,7 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
                 onPress: () =>
                   run(() => {
                     store.archiveEntry(language, id);
-                    router.dismissTo('/my-words');
+                    router.dismissTo(cardsRoutes.myWords);
                   }),
               },
             ],

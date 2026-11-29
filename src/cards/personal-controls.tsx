@@ -1,3 +1,4 @@
+import { cardsRoutes } from '@/navigation/destinations';
 import { useHapticFeedback } from '@/feedback/haptics';
 import { router } from 'expo-router';
 import {
@@ -37,7 +38,7 @@ export function PersonalPage({
         <Control
           accessibilityLabel="Back"
           onPress={
-            onBack ?? (() => (router.canGoBack() ? router.back() : router.replace('/my-words')))
+            onBack ?? (() => (router.canGoBack() ? router.back() : router.replace(cardsRoutes.myWords)))
           }
         >
           <Icon name="back" tint={colors.ink} />
