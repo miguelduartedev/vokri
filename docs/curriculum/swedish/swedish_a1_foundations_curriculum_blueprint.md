@@ -29,7 +29,7 @@ Only the supplied chapter overview is used for Rivstart sequencing. All situatio
 
 The enclosing unit is the parent. A number such as 4.3 is a display reference in this edition. The full semantic ID, scoped to Swedish, survives a change of order. The opening sentence sets the dominant objective and names the starting language. The practice paragraph gives the route from a meaningful model to a changed situation. **Exit** describes the last observation and where the target returns. A unit check expands its final lesson. Time ranges allow for reading, guided decisions, retrieval and feedback. They are estimates for one sitting, untested with novices. Split at the change from guided to unprompted work if a learner needs a pause.
 
-**P/R/↑** means first productive targets, first recognition-only introductions, and promotions already included in P. These are provisional lemma budgets. A displayed Swedish expression can contain a useful form outside the budget as supplied support. Each unit identifies representative candidates, recurring words, support and editorial gaps. The [Milestone 03 allocation](vocabulary/a1_foundations_vocabulary_allocation.md) now supplies the stable IDs, current lesson budgets and assessed forms. Units 4 and 5 use the allocated lesson budgets and manuscript duration estimates. Other lesson headers preserve the original planning baseline. Each lesson's speech note proposes a text observation or an audio/partner extension under the [speech evidence rules](#pronunciation-and-spoken-language).
+**P/R/↑** means first productive targets, first recognition-only introductions, and promotions already included in P. These are provisional lemma budgets. A displayed Swedish expression can contain a useful form outside the budget as supplied support. Each unit identifies representative candidates, recurring words, support and editorial gaps. The [Milestone 03 allocation](vocabulary/a1_foundations_vocabulary_allocation.md) now supplies the stable IDs, current lesson budgets and assessed forms. Units 4–7 use the allocated lesson budgets and manuscript duration estimates. Other lesson headers preserve the original planning baseline. Each lesson's speech note proposes a text observation or an audio/partner extension under the [speech evidence rules](#pronunciation-and-spoken-language).
 
 ## Unit 1 · Hello!
 
@@ -345,13 +345,13 @@ Read a small price board, formulate the order before showing the server reply, t
 
 `unit.leisure-plans` · Order 6 · Chapter 5 · Requires U4 times and U5 base verbs and plurals · **I can agree on an activity and a time that suit two people.**
 
-**Language boundary.** Teach *tycker om* with a thing, *tycker om att* with an activity, *ska* with a base verb for a plan, and familiar frequency words. Teach adjectives before a noun with a small set of modelled singular and plural forms. Reuse the earlier two-verb frames and questions. Recognise *Vill du …?* as an invitation from known parts. Defer predictive futures and adjective comparison. Treat *ska* as a construction target pending lexical resolution.
+**Language boundary.** Teach *tycker om* with a thing, *tycker om att* with an activity, *ska* with a base verb for a plan, and familiar frequency words. Teach adjectives before a noun with a small set of modelled singular and plural forms. Reuse the earlier two-verb frames and questions. Recognise *Vill du …?* as an invitation from known parts. Defer predictive futures and adjective comparison. Teach modal *ska* through family 23 and the plan construction. The catalogue school noun has a different sense.
 
-**Vocabulary.** P candidates include *en film, ett spel, rolig, spela, simma, ofta, ibland, ledig*. Promote *läsa* and *se*. R candidates include *se* initially, unfamiliar titles, schedule labels and *sällan*. Reuse *en bok*, *kan*, *vill*, *börjar* and days/times from U4. Supply titles and venue names. Explicitly teach *en film/flera filmer* before requiring plural adjective agreement. The noun *spel* and the verb *spela* have different uses.
+**Vocabulary.** Direct productive introductions are *tycka* in *tycker om*, *film, simma, rolig, spel, spela, ofta, ibland, kväll, ledig, fredag, lördag*. The eight recognition-first introductions are *se, musik, ny, program, sällan, alltid, kanske, tillsammans*. Promote *läsa* in 6.1 and *se* in 6.4. Teach *en film/filmer* and *ett spel* before the three attributive adjective forms. In 6.3 prepare *läser, spelar, simmar* individually for recall. Use the other five weekdays as reference. [Complete Unit 6 manuscript](authoring/unit-06-free-time-complete-specification.md)
 
 #### 6.1 · Share an interest
 
-`lesson.leisure-plans.share-an-interest` · 6–8 min · P/R/↑ 6/3/1
+`lesson.leisure-plans.share-an-interest` · 7–11 min · P/R/↑ 4/2/1
 
 Use U3 *en bok* and U5 base-verb awareness to describe an interest. *Jag tycker om film. Jag tycker om att läsa.* Promote *läsa* from 4.3. Compare liking a thing with liking to do something. Read *se en film* on an activity card.
 
@@ -361,7 +361,7 @@ Choose the matching interest, complete a noun slot and then an activity slot. Hi
 
 #### 6.2 · Describe an appealing option
 
-`lesson.leisure-plans.describe-an-option` · 7–9 min · P/R/↑ 5/2/0
+`lesson.leisure-plans.describe-an-option` · 9–14 min · P/R/↑ 3/2/0
 
 Use U3 gender and U5 counted items to distinguish a film from a game. Teach *en film, två filmer* before combining the noun with an adjective. Model *en rolig film, ett roligt spel, två roliga filmer*. The describing word takes a form that fits the noun.
 
@@ -371,7 +371,7 @@ First identify the nouns with their forms printed. Supply the full plural noun d
 
 #### 6.3 · Say how often you do something
 
-`lesson.leisure-plans.compare-usual-evenings` · 6–8 min · P/R/↑ 5/3/0
+`lesson.leisure-plans.compare-usual-evenings` · 8–12 min · P/R/↑ 3/2/0
 
 Use 6.1 activities and U2 subject-first statements to explain an ordinary evening. *Jag läser ofta. Jag spelar ibland på kvällen.* Group *ofta/ibland* with a known activity. A calendar shows the difference between often and occasionally.
 
@@ -381,7 +381,7 @@ Match two calendars to two captions, complete a supported description, then writ
 
 #### 6.4 · Suggest a time and activity
 
-`lesson.leisure-plans.suggest-a-plan` · 6–8 min · P/R/↑ 6/2/1
+`lesson.leisure-plans.suggest-a-plan` · 9–13 min · P/R/↑ 4/2/1
 
 Use U4 schedules and U5 *vill/kan* to make a specific plan. *Vi ska se en film på fredag. Vill du följa med?* Supply the invitation whole and promote *se* from 6.1. Contrast *Jag läser ofta* with *Jag ska läsa i kväll*.
 
@@ -391,11 +391,11 @@ Read two free times, choose a feasible activity, then swap the base verb in a *s
 
 #### 6.5 · Agree on an evening plan
 
-`lesson.leisure-plans.settle-an-evening` · 7–9 min · P/R/↑ 0/0/0
+`lesson.leisure-plans.settle-an-evening` · 8–12 min · P/R/↑ 0/0/0
 
-Combine the preference, frequency, description and future frames from 6.1–4. One friend writes *Jag kan inte på fredag*. Another is free on Saturday. *Ska vi se en film på lördag?* Recombine known question order with the plan frame.
+Combine the preference, frequency, description and future frames from 6.1–4. One friend writes *Jag kan inte på fredag*. Another is free on Saturday. *Ska vi se en film på lördag?* Accept this as a useful suggestion. The independently taught future form is a statement.
 
-Interpret the constraint, choose a different day, then write an invitation with no sentence model. Accept a different feasible activity when it fits both cards. **Exit.** Complete the unit check. Use the agreed plan as a reference point for a changed past event in 7.4.
+Interpret the constraint, choose a different day, then write a workable suggestion with no sentence model. Accept a different feasible activity when it fits both cards. **Exit.** Complete the unit check. Use the agreed plan as a reference point for a changed past event in 7.4.
 
 **Speech.** Exchange invitations with a partner if available. Correctly reading an invitation supplies written evidence. **Editorial check.** Confirm accepted short suggestions, including *En film på lördag?*, for the communicative task alone.
 
@@ -407,11 +407,11 @@ Interpret the constraint, choose a different day, then write an invitation with 
 
 **Language boundary.** Introduce the past form (preterite) through a dated event. Compare familiar *jobbar/jobbade*, then selected *är/var, ser/såg, bor/bodde*. Guide *förut* with an ordinary past form for a former habit. Retrieve earlier inversion and negation. Recognise extra past forms in supplied captions. Keep *Vad gjorde du …?* whole until the pair *gör/gjorde* has been modelled in 7.2. Present perfect, full verb groups and a general rule for constructing every past form come later.
 
-**Vocabulary.** P candidates include *igår, förr, förut, sedan, en kväll, en helg* where new, plus useful event verbs such as *träffa* and *besöka*. R candidates include *förrgår, tidigare, nyss* and extra diary words. Reuse familiar *jobba, se, vara, bo*. Only first entries into a role count. A newly retrieved *såg* consumes practice time without adding a lemma. Dates, people and titles are support. Check *var* ‘where’ versus *var* ‘was/were’ from syntax.
+**Vocabulary.** Direct productive introductions are *igår, idag, göra, förut, nu, istället, träffa*. The eight receptive introductions are *förrgår, dag, nyss, biljett, tidigare, förr, ändra, plan*. No lexical promotion occurs. In 7.1 teach *jobbade*. In 7.2 teach *gör/gjorde*, *ser/såg* and *är/var* in separate contrasts, plus bare *kväll* in *i går kväll*. Reserve *bodde* for 7.3 and *träffade, filmen* for 7.4. Model *i går, i dag, i stället* and accept the corresponding joined variants. [Complete Unit 7 manuscript](authoring/unit-07-what-did-you-do-complete-specification.md)
 
 #### 7.1 · Place an event yesterday
 
-`lesson.finished-events.date-an-event` · 6–8 min · P/R/↑ 5/2/0
+`lesson.finished-events.date-an-event` · 8–12 min · P/R/↑ 2/2/0
 
 Use 4.3–4 routine statements and *jobbar* to distinguish yesterday from today. *I dag jobbar jag hemma. I går jobbade jag hemma.* Show two dates and circle the one that has finished. Introduce the past form through this contrast.
 
@@ -421,17 +421,17 @@ Match captions to dates, change the time card and transform the model. Supply a 
 
 #### 7.2 · Tell what happened
 
-`lesson.finished-events.say-what-happened` · 7–9 min · P/R/↑ 4/2/0
+`lesson.finished-events.say-what-happened` · 11–16 min · P/R/↑ 1/2/0
 
 Use U6 *se* and U2 *vara* with the date contrast from 7.1. *Jag såg en film i går. Minna var hemma.* Compare *ser/såg* and *är/var* as useful pairs. Introduce *Vad gjorde du i går?* with its reply. Reuse the earlier question order to contrast *Vad gör du nu?* and then guide a new question about another day.
 
-Choose the account that fits a dated cinema ticket. Rehearse one irregular pair at a time. Hide the pairs and report one event on a different dated card. **Exit.** Give a true past detail independently from a new card. Keep unintroduced irregular verbs supplied. Reuse in 7.4 and 9.2.
+Separate the ticket from the account confirming that the person actually watched the film. Rehearse one irregular pair at a time. Hide the pairs and report one event on a different dated card. **Exit.** Give a true past detail independently from a new card. Keep unintroduced irregular verbs supplied. Reuse in 7.4 and 9.2.
 
-**Speech.** Listen for the changed vowel in *ser/såg*. A spelling choice records visual discrimination. **Editorial check.** Use a ticket dated yesterday so a planned or habitual reading has a different meaning.
+**Speech.** Listen for the changed vowel in *ser/såg*. A spelling choice records visual discrimination. **Editorial check.** A ticket can go unused. Supply a separate completed-event fact for the past reply.
 
 #### 7.3 · Describe a former routine
 
-`lesson.finished-events.describe-a-former-habit` · 6–8 min · P/R/↑ 5/2/0
+`lesson.finished-events.describe-a-former-habit` · 8–12 min · P/R/↑ 2/2/0
 
 Use 6.3 frequency, U2 *bor* and 7.1 past anchors to distinguish ‘used to’ from ‘usually now’. *Förut bodde jag i Gävle. Nu bor jag i Lund.* A routine card adds *Förut jobbade jag ofta på kvällen.* The time word plus past form can express the earlier habit.
 
@@ -441,7 +441,7 @@ Sort captions into then/now, complete a model with *bodde*, then describe a fict
 
 #### 7.4 · Explain a change of plan
 
-`lesson.finished-events.explain-a-changed-plan` · 6–8 min · P/R/↑ 4/2/0
+`lesson.finished-events.explain-a-changed-plan` · 8–13 min · P/R/↑ 2/2/0
 
 Use the U6 plan, U3 *men* and past forms from 7.1–3 to report the actual outcome. The original message says *Vi ska se en film*. The diary says *Vi såg inte filmen. Vi jobbade.* Practise *inte* after the past verb in a simple subject-first statement.
 
@@ -451,7 +451,7 @@ Select the caption consistent with the diary, then use a model to correct one de
 
 #### 7.5 · Send a dated update
 
-`lesson.finished-events.send-a-dated-update` · 7–9 min · P/R/↑ 0/0/0
+`lesson.finished-events.send-a-dated-update` · 8–13 min · P/R/↑ 0/0/0
 
 Combine U4 time groups, U6 leisure and a taught U7 past pair for one recipient. A friend asks *Vad gjorde du i går?* A card shows an evening at work. A natural reply is *Jag jobbade i går kväll.*
 
@@ -583,7 +583,7 @@ Use the short stations below with a pause between situations. First identify the
 
 ## Stage workload ledger
 
-**Current allocation.** Milestone 03 resolves 183 distinct IDs across these lessons. The 106 direct productive introductions and 11 promotions yield 117 productive targets. Of the 77 recognition-first introductions, 66 stay receptive. For current unit and lesson figures, teaching forms and the decision on referential *den*, use the [allocation ledger and report](vocabulary/a1_foundations_vocabulary_allocation.md). The unit totals below follow the merged allocation. The per-lesson examples retain their planning context outside Units 4 and 5.
+**Current allocation.** Milestone 03 resolves 183 distinct IDs across these lessons. The 106 direct productive introductions and 11 promotions yield 117 productive targets. Of the 77 recognition-first introductions, 66 stay receptive. For current unit and lesson figures, teaching forms and the decision on referential *den*, use the [allocation ledger and report](vocabulary/a1_foundations_vocabulary_allocation.md). The unit totals below follow the merged allocation. The per-lesson examples retain their planning context outside Units 4–7.
 
 A first production target enters the **teaching budget** when its meaning and form start to receive productive practice. Instruction still begins with meaning and guidance. R is the first time an item becomes a recognition target. A recognition-only word has a receptive check and no required spelling task. A promotion uses one P slot after an earlier R encounter. Previously used words can appear many times at zero new cost. Support such as a place name is available in the task and carries no recall expectation. One lemma underlies *jobbar/jobbade*, one noun underlies *nyckel/nyckeln*. Frames and sound observations have separate budgets.
 
@@ -600,7 +600,7 @@ A first production target enters the **teaching budget** when its meaning and fo
 | 9 | 5 | 7 | 6 | 0 | 117 | 66 | 183 |
 | **Stage** | **46** | **117** | **77** | **11** | **117** | **66** | **183** |
 
-**Per lesson.** Units 4 and 5 use the current allocation. Other rows are historical planning examples. Candidate pairs illustrate the first productive and receptive roles in that lesson. Promotions are included on the P side. The next column gives material to retrieve and supplied context. Extra candidate words need their own meaningful introduction before any check. Numbers in the last column point to the construction roadmap. A dash means no new family or promotion. The budget does not require authors to fill a gap with an unreviewed word. Use the allocation ledger for the current role and ID at every lesson.
+**Per lesson.** Units 4–7 use the current allocation. Other rows are historical planning examples. Candidate pairs illustrate the first productive and receptive roles in that lesson. Promotions are included on the P side. The next column gives material to retrieve and supplied context. Extra candidate words need their own meaningful introduction before any check. Numbers in the last column point to the construction roadmap. A dash means no new family or promotion. The budget does not require authors to fill a gap with an unreviewed word. Use the allocation ledger for the current role and ID at every lesson.
 
 | Lesson | New P incl. ↑ | New R | Candidate promoted | Candidate P / R examples | Reuse / support | New frame families |
 |---|---:|---:|---|---|---|---|
@@ -630,15 +630,15 @@ A first production target enters the **teaching budget** when its meaning and fo
 | 5.3 | 3 | 2 | *köpa* | köpa, vilja / dricka | two / order slip | 18–19 |
 | 5.4 | 5 | 2 | *kvitto* | betala, ett kvitto / pengar | card noun / higher figures | 20–21 |
 | 5.5 | 0 | 0 | — | — | orders and prices / stall name | — |
-| 6.1 | 6 | 3 | *läsa* | läsa, tycka / se | base verbs / activity icons | 22 |
-| 6.2 | 5 | 2 | — | rolig, ett spel / ny | gender and plurals / titles | — |
-| 6.3 | 5 | 3 | — | ofta, ibland / sällan | routine verbs / calendar | — |
-| 6.4 | 6 | 2 | *se* | se, ledig / kanske | modal questions / availability | 23–24 |
+| 6.1 | 4 | 2 | *läsa* | läsa, tycka / se | base verbs / activity icons | 22 |
+| 6.2 | 3 | 2 | — | rolig, ett spel / ny | gender and plurals / titles | — |
+| 6.3 | 3 | 2 | — | ofta, ibland / sällan | routine verbs / calendar | — |
+| 6.4 | 4 | 2 | *se* | se, ledig / kanske | modal questions / availability | 23–24 |
 | 6.5 | 0 | 0 | — | — | agreement and negation / listing | — |
-| 7.1 | 5 | 2 | — | igår, idag / förrgår | time-first present / calendar | — |
-| 7.2 | 4 | 2 | — | göra, en kväll / nyss | known activities / ticket title | 25 |
-| 7.3 | 5 | 2 | — | förut, förr / tidigare | habit and frequency / town names | 26 |
-| 7.4 | 4 | 2 | — | träffa, istället / ändra | plan and negation / diary | — |
+| 7.1 | 2 | 2 | — | igår, idag / förrgår | time-first present / calendar | — |
+| 7.2 | 1 | 2 | — | gör/gjorde / nyss, en biljett | known activities / ticket title | 25 |
+| 7.3 | 2 | 2 | — | förut, nu / tidigare, förr | habit and frequency / town names | 26 |
+| 7.4 | 2 | 2 | — | träffa, istället / ändra | plan and negation / diary | — |
 | 7.5 | 0 | 0 | — | — | past event / dated slip | — |
 | 8.1 | 6 | 3 | *vän* | en vän, en syster / en sambo | names and origin / contact key | 27 |
 | 8.2 | 5 | 2 | — | min, din / deras | noun forms / speaker labels | 28 |
