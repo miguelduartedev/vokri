@@ -1,3 +1,4 @@
+import { useSaveConfirmation } from '@/feedback/study-feedback';
 import { OrganizeButton } from '@/cards/collection-controls';
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
 import { Alert } from 'react-native';
@@ -17,6 +18,7 @@ export default function DetailRoute() {
   );
 }
 function Detail({ language, id }: { language: LearningLanguage; id: string }) {
+  const confirmSave = useSaveConfirmation();
   const store = useLearning(),
     { enrolled, eligible } = useInventory(language),
     { run, error } = useLearningAction();
@@ -53,7 +55,7 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
             : 'Saved · Not in study'}
         </Type>
         {!learning ? (
-          <Button label="Add to study" onPress={() => run(() => store.enrol(language, [id]))} />
+          <Button label="Add to study" onPress={() => run(() => confirmSave(store.enrol(language, [id])))} />
         ) : eligible.includes(id) ? (
           <StudyStart language={language} origin={{ kind: 'word', id }} />
         ) : (

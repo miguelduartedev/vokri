@@ -14,15 +14,30 @@
       "expo-font",
       "expo-asset",
       "expo-sqlite",
-      "expo-sharing"
+      "expo-sharing",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false,
+          "enableBackgroundRecording": false
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true
     },
     "ios": {
       "bundleIdentifier": "com.miguelduartedev.vokri.cards",
-      "buildNumber": "2",
+      "buildNumber": "3",
       "icon": "./assets/ios-icon.png"
+    },
+    "android": {
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.VIBRATE"
+      ]
     }
   }
 }

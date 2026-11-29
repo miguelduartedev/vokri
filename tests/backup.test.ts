@@ -468,3 +468,16 @@ it('leaves the live installation untouched when its recovery snapshot cannot be 
   expect(await AsyncStorage.getItem(journal)).toBeNull();
   expect(existsSync(join(Paths.document, 'vokri-restore-recovery'))).toBe(false);
 });
+
+it('round-trips both study switches and rejects malformed values before creating a backup', async () => {
+  await learningConnection();
+  const raw = JSON.stringify({ ...JSON.parse(incoming), soundEffects: false, hapticFeedback: true });
+  await AsyncStorage.setItem(preferencesKey, raw);
+  const { file } = await createBackup(prefs());
+  const candidate = (await pick(file.uri))!;
+  await freshTarget(null);
+  await restoreBackup(candidate, prefs());
+  expect(JSON.parse((await AsyncStorage.getItem(preferencesKey))!)).toEqual(JSON.parse(raw));
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify({ ...JSON.parse(raw), soundEffects: 'yes' }));
+  await expect(createBackup(prefs())).rejects.toThrow();
+});

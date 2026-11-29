@@ -1,3 +1,4 @@
+import { useSaveConfirmation } from '@/feedback/study-feedback';
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { Alert, FlatList, View } from 'react-native';
@@ -20,6 +21,7 @@ export default function DetailRoute() {
   );
 }
 function Detail({ language, id }: { language: LearningLanguage; id: string }) {
+  const confirmSave = useSaveConfirmation();
   const store = useCollectionStore(),
     daily = useDailyLearning(language),
     { run, error } = useLearningAction();
@@ -111,7 +113,7 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
               <Button
                 variant="secondary"
                 label={'Add ' + unenrolled.length + ' to study'}
-                onPress={() => run(() => store.enrol(language, unenrolled))}
+                onPress={() => run(() => confirmSave(store.enrol(language, unenrolled)))}
               />
             )}
             {current ? (

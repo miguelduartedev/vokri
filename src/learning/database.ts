@@ -2,7 +2,7 @@ import { replayVersionOne } from './review-state';
 
 export interface LearningDatabase {
   execSync(sql: string): void;
-  runSync(sql: string, ...values: (string | number | null)[]): unknown;
+  runSync(sql: string, ...values: (string | number | null)[]): { changes: number | bigint };
   getAllSync<T>(sql: string, ...values: (string | number | null)[]): T[];
   withTransactionSync(operation: () => void): void;
 }

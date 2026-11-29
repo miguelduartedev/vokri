@@ -1,5 +1,7 @@
 import { testDatabase } from './learning-db';
 import path from 'node:path';
+import { AppState } from 'react-native';
+import * as Haptics from 'expo-haptics';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { act, fireEvent, renderRouter, screen, waitFor } from 'expo-router/testing-library';
 import { preferencesKey } from '@/preferences/store';
@@ -25,9 +27,21 @@ jest.mock('expo-font', () => ({
   useFonts: () => [true, null],
 }));
 
+const mockPlayCue = jest.fn();
+jest.mock('@/feedback/sounds', () => ({
+  prepareStudySounds: () => ({ play: mockPlayCue, release: jest.fn() }),
+}));
+jest.mock('expo-haptics', () => ({
+  ...jest.requireActual('expo-haptics'),
+  impactAsync: jest.fn(async () => {}),
+  selectionAsync: jest.fn(async () => {}),
+  notificationAsync: jest.fn(async () => {}),
+}));
+
 const routes = path.resolve(__dirname, '../app');
 afterAll(() => mockDatabase?.closeSync());
 beforeEach(async () => {
+  AppState.currentState = 'active';
   mockDatabase?.execSync(
     'DELETE FROM ratings; DELETE FROM session_cards; DELETE FROM sessions; DELETE FROM enrolments; DELETE FROM personal_entries; DELETE FROM collections;',
   );
@@ -220,6 +234,8 @@ it('studies an enrolled Swedish word in production and restores the actual compl
   await fireEvent.press(await screen.findByText('Next card'));
   expect(await screen.findByText('New words studied · 1')).toBeOnTheScreen();
   expect(screen.getByText('Items revisited · 1')).toBeOnTheScreen();
+  expect(mockPlayCue.mock.calls.flat()).toEqual(['reveal', 'Almost', 'reveal', 'Knew It', 'complete']);
+  expect(Haptics.notificationAsync).toHaveBeenCalledTimes(1);
   await fireEvent.press(screen.getByText('Back to Today'));
   expect(screen).toHavePathname('/today');
   expect(
@@ -275,7 +291,7 @@ it('refreshes Today when a due boundary passes and reviews the frozen directions
   try {
     await AsyncStorage.setItem(
       preferencesKey,
-      JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'light' }),
+      JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'light', hapticFeedback: false }),
     );
     await renderRouter(routes, { initialUrl: '/discover/word/sv-bok-9992bfa7?language=sv' });
     await fireEvent.press(await screen.findByText('Add to study'));
@@ -314,6 +330,10 @@ it('refreshes Today when a due boundary passes and reviews the frozen directions
     }
     await fireEvent.press(await screen.findByText('Finish session'));
     expect(await screen.findByText('Cards reviewed · 2')).toBeOnTheScreen();
+    expect(mockPlayCue.mock.calls.flat()).toEqual(['reveal', 'Knew It', 'complete', 'reveal', 'Again', 'reveal', 'Knew It', 'complete']);
+    expect(Haptics.impactAsync).not.toHaveBeenCalled();
+    expect(Haptics.notificationAsync).not.toHaveBeenCalled();
+    expect(Haptics.selectionAsync).not.toHaveBeenCalled();
     expect(screen.getByText('Distinct words · 1')).toBeOnTheScreen();
     await fireEvent.press(screen.getByText('Back to Today'));
     expect(await screen.findByText('All caught up.')).toBeOnTheScreen();
@@ -585,4 +605,75 @@ it('announces the chosen existing vocabulary when an import match is revisited',
   await fireEvent.press(await screen.findByRole('button', { name, selected: false }));
   await fireEvent.press(await screen.findByText('Review matches · 0 remaining'));
   expect(await screen.findByRole('button', { name, selected: true })).toBeOnTheScreen();
+});
+
+it('defaults both accessible switches on for legacy records and persists each choice independently', async () => {
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'system' }));
+  await renderRouter(routes, { initialUrl: '/settings' });
+  const sound = await screen.findByRole('switch', { name: 'Sound effects' });
+  const haptic = screen.getByRole('switch', { name: 'Haptic feedback' });
+  expect(sound.props.value).toBe(true);
+  expect(haptic.props.value).toBe(true);
+  await fireEvent(sound, 'valueChange', false);
+  await waitFor(() => expect(screen.getByRole('switch', { name: 'Sound effects' }).props.value).toBe(false));
+  expect(screen.getByRole('switch', { name: 'Haptic feedback' }).props.value).toBe(true);
+  expect(JSON.parse((await AsyncStorage.getItem(preferencesKey))!)).toMatchObject({ soundEffects: false });
+});
+
+it('emits feedback only after commit and keeps an acknowledged rating silent on resume', async () => {
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify({
+    schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'system', soundEffects: false,
+  }));
+  await renderRouter(routes, { initialUrl: '/discover/word/sv-bok-9992bfa7?language=sv' });
+  await fireEvent.press(await screen.findByText('Add to study'));
+  await fireEvent.press(await screen.findByText('Learn New'));
+  await fireEvent.press(await screen.findByText('Start session'));
+  await waitFor(() => expect(screen.getByRole('button', { name: 'Show answer' })).toBeEnabled());
+  await fireEvent.press(screen.getByText('Show answer'));
+  expect(Haptics.selectionAsync).toHaveBeenCalledTimes(1);
+  mockDatabase.execSync("CREATE TRIGGER fail_feedback BEFORE INSERT ON ratings BEGIN SELECT RAISE(ABORT,'full'); END");
+  try {
+    await fireEvent.press(screen.getByText('Again'));
+    await screen.findByText(/could not be saved/);
+    expect(Haptics.impactAsync).not.toHaveBeenCalledWith(Haptics.ImpactFeedbackStyle.Soft);
+  } finally {
+    mockDatabase.execSync('DROP TRIGGER fail_feedback');
+  }
+  jest.mocked(Haptics.impactAsync).mockRejectedValueOnce(Error('Taptic Engine unavailable'));
+  await fireEvent.press(screen.getByText('Again'));
+  await screen.findByText('Again · Rating saved');
+  expect(Haptics.impactAsync).toHaveBeenCalledWith(Haptics.ImpactFeedbackStyle.Soft);
+  await fireEvent.press(screen.getByLabelText('Close flashcards'));
+  await fireEvent.press(await screen.findByText('Leave session'));
+  jest.mocked(Haptics.impactAsync).mockClear();
+  await fireEvent.press(await screen.findByLabelText('Today'));
+  await fireEvent.press(await screen.findByText('Resume session'));
+  await fireEvent.press(await screen.findByText('Resume flashcards'));
+  await screen.findByText('Again · Rating saved');
+  expect(Haptics.impactAsync).not.toHaveBeenCalled();
+  expect(Haptics.selectionAsync).toHaveBeenCalledTimes(1);
+  expect(mockPlayCue).not.toHaveBeenCalled();
+});
+
+it('opens a persisted undismissed summary without replaying completion or rating cues', async () => {
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify({
+    schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'system',
+  }));
+  await renderRouter(routes, { initialUrl: '/today' });
+  await screen.findByText('Explore Finnish words');
+  const store = await openLearningStore();
+  await act(async () => {
+    store.enrol('fi', ['vocab.hei']);
+    store.start('fi', { kind: 'today' }, 'recognition');
+    const id = store.current('fi')!.id;
+    const card = store.cards(id)[0];
+    store.present('fi', id, card);
+    store.reveal('fi', id, card);
+    store.rate('fi', id, card, 'Knew It');
+    store.next('fi', id, card);
+  });
+  await fireEvent.press(await screen.findByText('View session summary'));
+  await screen.findByText('New words studied · 1');
+  expect(mockPlayCue).not.toHaveBeenCalled();
+  expect(Haptics.notificationAsync).not.toHaveBeenCalled();
 });

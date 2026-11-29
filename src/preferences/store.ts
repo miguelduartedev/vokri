@@ -4,10 +4,13 @@ import { languageIds, type LearningLanguage } from '../domain/languages';
 
 export const appearances = ['system', 'light', 'dark'] as const;
 export type AppearancePreference = (typeof appearances)[number];
+export type FeedbackPreference = 'hapticFeedback' | 'soundEffects';
 export interface Preferences {
   schemaVersion: 1;
   activeLearningLanguage: LearningLanguage | null;
   appearance: AppearancePreference;
+  hapticFeedback?: boolean;
+  soundEffects?: boolean;
   directions?: Partial<Record<LearningLanguage, DirectionChoice>>;
 }
 
@@ -27,6 +30,8 @@ const schema = z
     schemaVersion: z.literal(1),
     activeLearningLanguage: z.enum(languageIds).nullable().catch(null),
     appearance: z.enum(appearances).catch('system'),
+    hapticFeedback: z.boolean().optional().catch(undefined),
+    soundEffects: z.boolean().optional().catch(undefined),
     directions: z
       .object({ fi: z.enum(directions).optional(), sv: z.enum(directions).optional() })
       .optional()
@@ -133,6 +138,7 @@ export class PreferenceStore {
     this.writes = operation.catch(() => {});
     return operation;
   }
+  setFeedback = (key: FeedbackPreference, enabled: boolean) => this.update({ [key]: enabled });
   setDirection = (language: LearningLanguage, choice: DirectionChoice) =>
     this.update((current) => ({ directions: { ...current.directions, [language]: choice } }));
   setLanguage = (activeLearningLanguage: LearningLanguage) =>

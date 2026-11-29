@@ -31,6 +31,8 @@ def embedded_assets(app, root):
         print(f'{lang["languageId"]}: checked {len(rows)} embedded vocabulary IDs')
 
     sources = list((root / "assets/icons").glob("*.svg"))
+    sounds = root / "assets/sounds"
+    sources.extend(sounds / (name + ".wav") for name in ("reveal", "knew-it", "almost", "again", "complete"))
     for family, weight in [("inter", "400Regular"), ("inter", "600SemiBold"), ("newsreader", "400Regular")]:
         font, = (root / "node_modules/@expo-google-fonts" / family / weight).glob("*.ttf")
         sources.append(font)
@@ -39,7 +41,7 @@ def embedded_assets(app, root):
               if p.is_file() and p.stat().st_size in sizes}
     for p in sources:
         require(hashlib.sha256(p.read_bytes()).digest() in hashes, "missing bundled asset " + p.name)
-    print(f"Checked {len(sources)} font and icon files by SHA-256")
+    print(f"Checked {len(sources)} font, icon and sound files by SHA-256")
 
 
 def device_binary(binary):
@@ -65,6 +67,8 @@ def verify(unpacked, root):
         require(info.get(key) == value, f"{key}: expected {value}, got {info.get(key)}")
     icon = info.get("CFBundleIcons", {}).get("CFBundlePrimaryIcon", {})
     require(icon.get("CFBundleIconName") == "AppIcon" and (app / "Assets.car").is_file(), "missing compiled app icon")
+    require("NSMicrophoneUsageDescription" not in info and "audio" not in info.get("UIBackgroundModes", []),
+            "unexpected microphone or background audio capability")
     binary = app / info["CFBundleExecutable"]
     device_binary(binary)
     header = subprocess.check_output(["xcrun", "otool", "-hv", str(binary)], text=True)
@@ -86,7 +90,7 @@ def verify(unpacked, root):
     require(not plist(native / "VokriCards.entitlements"), "app requests additional signing capabilities")
     require(not plist(app / "Expo.plist").get("EXUpdatesEnabled"), "remote updates enabled")
     pods = (root / "ios/Podfile.lock").read_text()
-    for pod in ("ExpoAsset", "ExpoFont", "ExpoSQLite", "ExpoFileSystem", "ExpoDocumentPicker", "ExpoSharing", "RNCAsyncStorage"):
+    for pod in ("ExpoAudio", "ExpoHaptics", "ExpoAsset", "ExpoFont", "ExpoSQLite", "ExpoFileSystem", "ExpoDocumentPicker", "ExpoSharing", "RNCAsyncStorage"):
         require(re.search(r"^  - " + pod + r"(?:/| \()", pods, re.MULTILINE), "missing native dependency " + pod)
     embedded_assets(app, root)
     print(f'{cfg["name"]} {cfg["version"]} ({info["CFBundleVersion"]}), {info["CFBundleIdentifier"]}, arm64/iphoneos')

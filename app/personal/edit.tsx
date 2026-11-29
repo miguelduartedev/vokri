@@ -1,3 +1,4 @@
+import { useSaveConfirmation } from '@/feedback/study-feedback';
 import { CheckRow, useCollectionStore } from '@/cards/collection-controls';
 import { Redirect, router, useLocalSearchParams, usePreventRemove } from 'expo-router';
 import { useRef, useState } from 'react';
@@ -27,6 +28,7 @@ export default function EditorRoute() {
 }
 function Editor({ language, entry }: { language: LearningLanguage; entry?: PersonalEntry }) {
   const store = useLearning();
+  const confirmSave = useSaveConfirmation();
   const [original] = useState(entry),
     [id] = useState(() => entry?.wordId ?? store.newPersonalId());
   const initial: PersonalDraft = original ?? blankDraft;
@@ -71,6 +73,7 @@ function Editor({ language, entry }: { language: LearningLanguage; entry?: Perso
         confirmReset,
         collections: selected,
       });
+      confirmSave();
       setDone(true);
       unguard();
       if (original && router.canGoBack()) router.back();

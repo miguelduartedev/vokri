@@ -69,11 +69,15 @@ export class LearningStore {
       this.suspended = false;
     };
   }
-  private commit(operation: () => void) {
+  private commit<T>(operation: () => T) {
     if (this.suspended) throw new Error('Local data is busy. Try again.');
-    this.db.withTransactionSync(operation);
+    let result!: T;
+    this.db.withTransactionSync(() => {
+      result = operation();
+    });
     this.revision++;
     this.listeners.forEach((listener) => listener());
+    return result;
   }
   vocabularyExport(language: LearningLanguage) {
     return exportSnapshot(this.db, language, new Date(this.now()).toISOString());
@@ -380,16 +384,19 @@ export class LearningStore {
   }
   enrol(language: LearningLanguage, ids: readonly string[]) {
     const time = new Date(this.now()).toISOString();
-    this.commit(() => {
+    return this.commit(() => {
+      let added = 0;
       for (const id of new Set(ids)) {
         if (!this.available(language, id)) throw new Error('This vocabulary is unavailable.');
-        this.db.runSync(
+        const inserted = this.db.runSync(
           'INSERT INTO enrolments VALUES(?,?,?) ON CONFLICT(languageId,wordId) DO NOTHING',
           language,
           id,
           time,
         );
+        added += Number(inserted.changes);
       }
+      return added;
     });
   }
   current(language: LearningLanguage): Session | undefined {
@@ -571,10 +578,10 @@ export class LearningStore {
     });
   }
   reveal(language: LearningLanguage, id: string, key: Occurrence) {
-    this.commit(() => {
+    return this.commit(() => {
       const card = this.at(language, id, key);
       if (!card?.shownAt || card.skipped || card.revealedAt || !this.currentContent(language, card))
-        return;
+        return false;
       const now = this.now();
       this.db.runSync(
         'UPDATE session_cards SET revealedAt=? WHERE sessionId=? AND pass=? AND position=?',
@@ -584,12 +591,13 @@ export class LearningStore {
         key.position,
       );
       if (key.pass === 'first') recordExposure(this.db, { ...card, languageId: language }, now);
+      return true;
     });
   }
   rate(language: LearningLanguage, id: string, key: Occurrence, rating: Rating) {
-    this.commit(() => {
+    return this.commit(() => {
       const card = this.at(language, id, key);
-      if (!card || card.skipped || card.rating || !this.currentContent(language, card)) return;
+      if (!card || card.skipped || card.rating || !this.currentContent(language, card)) return false;
       if (!card.revealedAt) throw new Error('Reveal the answer first.');
       const now = this.now();
       this.db.runSync(
@@ -613,11 +621,12 @@ export class LearningStore {
           id,
         );
       }
+      return true;
     });
   }
   next(language: LearningLanguage, id: string, key: Occurrence) {
-    this.commit(() => {
-      if (this.at(language, id, key)?.rating) this.advance(id, key);
+    return this.commit(() => {
+      return !!this.at(language, id, key)?.rating && this.advance(id, key);
     });
   }
   private advance(id: string, key: Occurrence) {
@@ -627,18 +636,23 @@ export class LearningStore {
       this.db.runSync('UPDATE sessions SET cursor=? WHERE id=?', next.position, id);
     } else if (key.pass === 'first' && cards.some((c) => c.pass === 'revisit' && !c.skipped)) {
       this.db.runSync("UPDATE sessions SET phase='offer',cursor=0 WHERE id=?", id);
-    } else this.finish(id);
+    } else {
+      this.finish(id);
+      return true;
+    }
+    return false;
   }
   chooseRevisit(language: LearningLanguage, id: string, revisit: boolean) {
-    this.commit(() => {
+    return this.commit(() => {
       const session = this.current(language);
-      if (session?.id !== id || session.phase !== 'offer') return;
+      if (session?.id !== id || session.phase !== 'offer') return false;
       if (revisit)
         this.db.runSync(
           "UPDATE sessions SET phase='revisit',cursor=(SELECT min(position) FROM session_cards WHERE sessionId=sessions.id AND pass='revisit' AND skipped=0) WHERE id=?",
           id,
         );
       else this.finish(id);
+      return !revisit;
     });
   }
   private finish(id: string) {
