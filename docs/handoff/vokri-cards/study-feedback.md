@@ -4,14 +4,16 @@ Both switches in Settings → Study Experience apply to Finnish and Swedish. Eac
 
 | Action | Bundled sound | iPhone | Android |
 | --- | --- | --- | --- |
-| Reveal | 71 ms dry wooden tick | Selection | Keyboard tap |
-| Knew It | 236 ms rising D–A pluck | Medium impact | Context click |
-| Almost | 152 ms muted A | Light impact | Segment tick |
-| Again | 187 ms lower, rounded D | Soft impact | Frequent segment tick |
-| Complete | 535 ms B–D–G phrase resolving over G | Success notification | Confirm |
+| Reveal | 145 ms pianissimo woodblock tap | Selection | Keyboard tap |
+| Knew It | 572 ms F–A upright piano with a light wooden attack | Medium impact | Context click |
+| Almost | 365 ms soft marimba with a quiet balafon strike | Light impact | Segment tick |
+| Again | 310 ms damped low A on upright piano | Soft impact | Frequent segment tick |
+| Complete | 1.11 s A–C–F piano resolution with a soft mallet tail | Success notification | Confirm |
 | Save an entry or enrol vocabulary | Silent | Light impact | Segment tick |
 
-**Sound provenance.** Run `python3 scripts/generate-study-sounds.py` to regenerate the five mono 44.1 kHz, 16-bit WAVs in `assets/sounds`. Each note combines a fundamental, a shorter octave and a brief inharmonic strike with a soft attack. A quiet early reflection, individually weighted strikes and short fades keep the attacks clear on a phone speaker. All notes and waveforms were authored for Vokri. No samples or external recordings are used.
+**Sound provenance.** The five cues are original Vokri arrangements of CC0 acoustic recordings from the Versilian Community Sample Library. They use the quietest recorded dynamic of the Knight upright and woodblock, a soft marimba recorded with room microphones, and a soft-mallet balafon. Natural hammer, bar and room resonance supply the texture. The renderer trims the lead-in, softens the brightest transients, narrows the stereo image for phone speakers and shapes each note's release. [Versilian Studios source recordings](https://github.com/sgossner/VCSL/tree/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e) · [CC0 dedication](https://github.com/sgossner/VCSL/blob/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/LICENSE)
+
+Run `python3 scripts/generate-study-sounds.py` to reproduce all five 44.1 kHz stereo PCM files. The renderer downloads seven source notes from the pinned upstream commit. For offline regeneration, pass `--source-dir` with those original files under their upstream basenames. The application bundles only the five finished sounds, about 431 KiB in total.
 
 **When feedback plays.** The action handler receives the result of the SQLite transaction. A new reveal records exposure, and an accepted rating produces its own cue. Next card or Finish session can then confirm completion. A reminder to revisit, an automatic skip, an already-rated card and an undismissed summary stay quiet. Batch enrolment pulses once when it inserts entries. Save and add to study pulses once for the combined save.
 
@@ -26,3 +28,4 @@ Both switches in Settings → Study Experience apply to Finnish and Swedish. Eac
 - On an Android API 34 emulator running the SDK 58 Expo client, Learn New accepted all three ratings, resumed a rated card, and completed both a first pass and an optional revisit phase. Android reported 44.1 kHz PCM playback for repeated interactions. All four switch combinations were reachable, and the disabled switches persisted after force-stop and relaunch.
 - The Android Release manifest merger completed with the Expo SDK 58 native dependencies. It included the audio-settings permission and omitted microphone, vibrator and foreground audio service permissions. Android tactile quality requires physical hardware.
 - The local regression suite passed 176 tests, up from 166. Strict TypeScript, ESLint, vocabulary integrity and reproduction, Expo dependency checks, Expo Doctor (20/20), and both production exports passed.
+- The iPhone owner exercised the independent switches and restart, Silent Mode, concurrent music, airplane mode and rated-card resume on build 3. Their listening feedback led to the acoustic recordings in build 4. Each revised sound reproduced byte-for-byte from the source recordings, has an onset within 5 ms and retains its level within 1.6 dB when folded to mono.
