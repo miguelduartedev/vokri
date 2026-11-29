@@ -1,6 +1,6 @@
 # People and things · Coverage and editorial QA
 
-**Swedish A1 Foundations · revision 1.0 · `needs_review`**
+**Swedish A1 Foundations · revision 1.1 · `needs_review`**
 
 The [complete specification](unit-03-people-and-things-complete-specification.md) follows a belonging from its first label to the person asking for it. Article, first mention, known form, location and claimant are separate decisions.
 
@@ -10,12 +10,12 @@ The [complete specification](unit-03-people-and-things-complete-specification.md
 |---|---|---:|---:|---:|---:|---:|
 | Identify an object | 4 / 2 / 1 | 6 | 14 | 9 | 9 | 6–9 |
 | Report possession | 2 / 2 / 1 | 4 | 9 | 6 | 8 | 6–8 |
-| Refer to the same item | 2 / 2 / 0 | 8 | 15 | 9 | 9 | 8–12 |
+| Refer to the same item | 2 / 2 / 0 | 8 | 16 | 10 | 10 | 9–13 |
 | What is missing? | 3 / 2 / 0 | 5 | 10 | 8 | 8 | 6–9 |
 | Return a belonging | 0 / 0 / 0 | 0 | 7 | 10 | 10 | 7–10 |
-| **Unit** | **11 / 8 / 2** | **23** | **55** | **42** | **44** | **33–48** |
+| **Unit** | **11 / 8 / 2** | **23** | **56** | **43** | **45** | **34–49** |
 
-There are **47** distinct exercises: 22 text inputs, 16 multiple-choice items, four token builds, four transforms and one matching board. The alternative swimming-pool checkpoint contributes five of these. Three matching pairs count as three responses. A checkpoint container is one step. The count includes the optional spoken note in 3.3.
+There are **48** distinct exercises: 23 text inputs, 16 multiple-choice items, four token builds, four transforms and one matching board. The alternative swimming-pool checkpoint contributes five of these. Three matching pairs count as three responses. A checkpoint container is one step. The count includes the optional spoken note in 3.3.
 
 Timing is estimated for the actual written tasks. In 3.1 brief recognition decisions leave time for two independent article–noun outputs. In 3.2 allow roughly two minutes to read the labels and report, two to practise and two to transform and retrieve, plus up to two for feedback and retry. **3.3 has four new lexical IDs and four new definite forms.** Allow roughly three minutes to read and compare the pairs, three for the location and antecedent choices and two for composing and checking messages. Corrections and the optional length note can add four minutes. Take a pause after the second pair of noun examples. In 3.4 two full reports require more typing than selecting the correct clause. In 3.5 allow about three minutes for the shift handover and four to seven for one independent return. The second form can be a later sitting. Phone trials are still needed.
 
@@ -54,3 +54,5 @@ The four approved Figma nodes were inspected read-only. The shell includes a Swe
 **Validation and handoff.** The temporary manuscript audit checked the lesson IDs, scoped word IDs and forms against both Swedish catalogues and the allocation, first-teaching order, receptive-role limits, exercise keys, counts, consolidation and IDs across all three units. Vocabulary integrity, reproducibility, historical identities, the Finnish reference audit and vocabulary pipeline and registry tests passed. After human approval, the self-contained *offer-at-the-door* and *what-you-lack* prompts are Review candidates for the specific direction and sense elicited. Membership in a collection, displaying a label and a same-session retry create different evidence. The checkpoint stays with the course. [Vocabulary architecture](../../../architecture/vocabulary-engine.md) · [Vocabulary practice contract](../../../handoff/vocabulary-practice/vocabulary-practice-data-contract.md)
 
 Both units remain ready for independent Swedish-teacher review. Verify the handover register, partial-answer feedback, comfort with four known forms and whether *här/där* stay clear on a small screen. Pilot the 3.3 pause and record the audio separately. U4 can draw on residence, known objects and direct questions; U5 can return to the payment card and receipt in their established senses. The allocation and existing manuscripts required no corrections.
+
+**Milestone 05 review.** The new two-label item retrieves *kortet* and *rummet* with the earlier singular transformations closed. Credit each label separately. In 3.2 the reporting item now precedes the book-question transform, so that source cannot supply the preceding *har* response. [Stage audit](foundations-editorial-and-pedagogical-audit.md)

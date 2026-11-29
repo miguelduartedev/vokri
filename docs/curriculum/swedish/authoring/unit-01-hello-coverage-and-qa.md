@@ -1,6 +1,6 @@
 # Hello! · Coverage and editorial QA
 
-**Swedish A1 Foundations · Milestone 04A · revision 1.0 · `needs_review`**
+**Swedish A1 Foundations · Milestone 04A · revision 1.1 · `needs_review`**
 
 The [complete specification](unit-01-hello-complete-specification.md) contains the lesson copy and the only exercise bank. This audit identifies what a beginner has already seen, what the next action can show and where an independent review is still needed.
 
@@ -80,3 +80,5 @@ The three Figma nodes were inspected read-only. The shell includes a Swedish cou
 A temporary authoring audit checked the finished Markdown against the merged blueprint, allocation, source catalogue and generated registry. It checked exact lesson identity and order, the 17 lexical keys plus supplied *kunna*, unique steps and exercises, task types, answer keys and target links, receptive-role limits, counts on both checkpoint paths, and absence of new targets in consolidation. The repository vocabulary integrity and reproducibility/history checks passed for both 2,000-item registries and the Finnish curriculum references. The vocabulary pipeline and registry suites passed. These are structural checks. The dependency and answer reviews above are editorial judgments.
 
 Unit 2 can use the IDs, encounter roles and evidence boundaries as its starting point. Independent Swedish-teacher review is still needed for register, short natural alternatives and recording scripts. Pilot the repair sequence and checkpoint on a phone before treating the duration estimates as learner data. Publication approval, observed oral performance and validated runtime grading remain outstanding.
+
+**Milestone 05 review.** The short *igen* probe keeps its specific purpose. The main repair model is *En gång till, tack*. Both fresh visitor files accept *Kan du säga det igen?* and *Kan du upprepa det?* as whole practical alternatives. [Stage audit](foundations-editorial-and-pedagogical-audit.md)

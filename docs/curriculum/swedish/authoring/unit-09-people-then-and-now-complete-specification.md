@@ -1,6 +1,6 @@
 # Swedish A1 Foundations · People, then and now
 
-**Course** `course.sv` · **Stage** `stage.a1-foundations` · **Unit** `unit.then-and-now` · **Authoring revision** 1.0 · **Editorial status** `needs_review`. Independent reviewer and approval date unassigned.
+**Course** `course.sv` · **Stage** `stage.a1-foundations` · **Unit** `unit.then-and-now` · **Authoring revision** 1.1 · **Editorial status** `needs_review`. Independent reviewer and approval date unassigned.
 
 **I can introduce a person and describe a change in their life.**
 
@@ -175,7 +175,7 @@ Write Elin’s current home and workplace for the visitor book in one or two sho
 **Feedback** · Elin bor i Malmö exchanges home and work. Jobbade puts the right workplace in the past.<br>
 **Linked** · bo jobba · **Scored** · bo jobba
 
-**Lesson complete** · You used the date and the field label to find someone’s present home and work. The next entry asks what changed between dates.
+**Lesson complete** · You practised using dates and field labels to read someone’s current profile.
 
 ## 9.2 · Report what changed
 
@@ -258,7 +258,7 @@ A label for an image (**en bild**) gives “2020 · Ali worked in Lund”. Today
 **Feedback** · Förut jobbade Ali i Lund communicates the old setting without retrieving the requested då. Reversed workplaces change the message even with correct endings.<br>
 **Linked** · då jobba time-first · **Scored** · då jobba time-first
 
-**Lesson complete** · You reported a change and recognised three familiar present/past pairs. You can pause here before using an extra fact to identify someone.
+**Lesson complete** · You practised describing what changed and comparing familiar present and past forms.
 
 ## 9.3 · Identify someone by one extra fact
 
@@ -348,7 +348,7 @@ Speak as Lo to a new arrival. Your colleague named Teo (han) works here. Give Te
 **Feedback** · Teo bor här changes the fact to residence. Only the earlier supplied join is a required construction observation.<br>
 **Linked** · introduce kollega · **Scored** · introduce
 
-**Lesson complete** · You used one extra fact to identify a person and joined a description with the linking word supplied. The next introduction can use separate sentences.
+**Lesson complete** · You practised identifying someone by an extra fact and joining two supplied facts.
 
 ## 9.4 · Write a current profile
 
@@ -467,7 +467,7 @@ Noor uses hon. As Elis, say “I know her” using the object pronoun. This is a
 **Feedback** · Jag känner Noor has the right relationship. It leaves the specifically requested pronoun unobserved.<br>
 **Linked** · känna henne roles · **Scored** · henne roles
 
-**Lesson complete** · You selected current facts for a reader and wrote an introduction. You can use those same decisions at the visitor desk.
+**Lesson complete** · You practised selecting useful current facts and introducing someone to a visitor.
 
 ## 9.5 · Share a before-and-after profile
 
@@ -482,7 +482,7 @@ Choose one route through the four stations. The people and facts are fictional. 
 
 **meet-the-visitor** · `checkpoint` · profile-check change-check
 
-Station 1 · Meet the visitor. Read two visitor badges, fill the missing field by asking the person and introduce them to a newcomer. Keep the reply folded until after the question. Allow about 4–6 minutes. Pause after the introduction.
+Station 1 · Meet the visitor. Read two visitor badges, fill the missing field by asking the person and introduce them to a newcomer. Keep the reply folded until the question is attempted and acknowledged. After a wrong selection or reveal, name the intended visitor before the question. That restores the scene while leaving the missing field open. If the question is wrong or unresolved, give the model and continue the exchange after a retry or acknowledgement. Assistance from these repairs follows only the information supplied. Allow about 4–6 minutes. Pause after the introduction.
 
 ### Meet the visitor · primary
 
@@ -501,7 +501,7 @@ Noor’s note says **en lärare som jobbar här**. Which badge do you need?
 
 `ex.then-and-now.visitor-ask-the-home-question` · `text_input`
 
-Greet Vera and ask her directly for the missing home town. The desk needs a question it can answer with a town name.
+Ask Vera her directly for the missing home town. The desk needs a question it can answer with a town name.
 
 **Accept** · Hej, var bor du / Var bor du / Hej Vera, var bor du / I vilken stad bor du<br>
 **Confirm** · A direct place question obtains the missing field. Record greeting only when supplied.<br>
@@ -545,7 +545,7 @@ Max points out **en person som bor i Falun**. Here *en person* means “a person
 
 `ex.then-and-now.visitor-ask-about-swedish` · `text_input`
 
-Greet Asta and ask her directly whether she speaks Swedish. Leave the field blank until she replies.
+Ask Asta her directly whether she speaks Swedish. Leave the field blank until she replies.
 
 **Accept** · Hej, talar du svenska / Talar du svenska / Hej Asta, pratar du svenska / Pratar du svenska / Hej, pratar du svenska<br>
 **Confirm** · The question asks for the missing language detail. Record greeting separately.<br>
@@ -644,7 +644,7 @@ The timetable says you finish work at eight this evening. Complete **Klockan åt
 
 **arrange-a-break** · `checkpoint` · purchase-check leisure-check
 
-Station 3 · Arrange a break. Make the order before opening the seller's written quote. Then agree on something both people like at a time they can both make. Allow 4–6 minutes. The seller will reply even if you needed help ordering.
+Station 3 · Arrange a break. Make the order before opening the seller's written quote. Then agree on something both people like at a time they can both make. Allow 4–6 minutes. If the product or count is wrong or unresolved, show the order model and let the learner retry or continue with that corrected order. A recognised product and count can advance even if the form needs correction. The price always belongs to the corrected order. A learner can read the quote independently after assisted ordering.
 
 ### Arrange a break · primary
 
@@ -661,7 +661,7 @@ Speak to the seller. Order the requested count and product in Swedish. A short o
 
 `ex.then-and-now.break-read-the-bun-quote` · `multiple_choice`
 
-The seller replies **Det kostar tjugo kronor** for the entire order. Which total goes on your receipt?
+After a usable order or correction, the seller replies **Det kostar tjugo kronor** for the intended purchase. Which total goes on your receipt?
 
 **Materials** · a 2 kr · b 12 kr · c 20 kr
 
@@ -694,7 +694,7 @@ Order what the ticket requests. Give the quantity and the product.
 
 `ex.then-and-now.break-read-the-egg-quote` · `multiple_choice`
 
-After the order the seller writes **Det kostar nio kronor**. Which total applies to all three?
+After a usable order or correction, the seller writes **Det kostar nio kronor** for the intended purchase. Which total applies to all three?
 
 **Materials** · a 9 kr · b 3 kr · c 19 kr
 
@@ -722,9 +722,9 @@ Station 4 · Then and now. Someone who met the visitor years ago asks for an upd
 
 `ex.then-and-now.change-send-veras-update` · `text_input`
 
-A former classmate remembers Vera in Lund. Tell them the move that actually happened and Vera’s current work routine. Name Vera at least once. You can use two ordinary statements.
+A former classmate remembers Vera in Lund. Tell them the move that actually happened and Vera’s current work routine. Use Vera’s name or keep her as the understood person. You can use two ordinary statements.
 
-**Accept** · Vera flyttade till Mora. Nu jobbar hon hemma / Vera flyttade till Mora. Hon jobbar hemma / Vera flyttade till Mora och jobbar nu hemma / Vera flyttade till Mora. Vera jobbar hemma nu<br>
+**Accept** · Vera flyttade till Mora. Nu jobbar hon hemma / Vera flyttade till Mora. Hon jobbar hemma / Vera flyttade till Mora och jobbar nu hemma / Vera flyttade till Mora. Vera jobbar hemma nu / Hon flyttade till Mora. Hon jobbar hemma<br>
 **Confirm** · The reader knows what changed and how her working day looks now. Observe actor, event/destination, present routine, time frame and verb forms separately.<br>
 **Feedback** · Vera ska flytta till Mora makes the completed event a plan. Hon jobbade hemma puts the current routine in the past. A correct move keeps its own credit.<br>
 **Linked** · change-check flytta jobba · **Scored** · —
@@ -735,14 +735,14 @@ A former classmate remembers Vera in Lund. Tell them the move that actually happ
 
 `ex.then-and-now.change-send-astas-update` · `text_input`
 
-A friend remembers Asta living in Mora. Give her completed work event and the town where she lives now. Use her name at least once. Yesterday is already established by the question about 8 October.
+A friend remembers Asta living in Mora. Give her completed work event and the town where she lives now. Use Asta’s name or keep her as the understood person. Yesterday is already established by the question about 8 October.
 
-**Accept** · Asta jobbade hemma. Nu bor hon i Falun / Asta jobbade hemma i går. Hon bor i Falun / I går jobbade Asta hemma. Asta bor nu i Falun / Asta jobbade hemma och bor nu i Falun<br>
+**Accept** · Asta jobbade hemma. Nu bor hon i Falun / Asta jobbade hemma i går. Hon bor i Falun / I går jobbade Asta hemma. Asta bor nu i Falun / Asta jobbade hemma och bor nu i Falun / Hon jobbade hemma. Hon bor i Falun<br>
 **Confirm** · The work took place on the 8th. The current home is Falun. The former address makes the change meaningful.<br>
-**Feedback** · Asta såg en film treats an invitation as an actual outing. Hon bor i Mora changes only the current fact. Record a correct completed event independently.<br>
+**Feedback** · Asta såg en film treats an invitation as an actual outing. Hon bor i Mora changes only the current fact. Retain a correct completed-event observation separately from the current-town result.<br>
 **Linked** · change-check jobba bo · **Scored** · —
 
-**Lesson complete** · You have completed Swedish A1 Foundations. Your station records show what you understood in writing, what you wrote with help and what you communicated on your own. You can revisit an individual station with different people and facts.
+**Lesson complete** · You have completed Swedish A1 Foundations. Your station records show your observations and the help you used. You can revisit an individual station with different people and facts.
 
 ## Station answer contracts, persistence and completion
 
@@ -752,12 +752,12 @@ The four bold checkpoint suffixes above are stable station identities under `ste
 |---|---|
 | Meet the visitor | Record badge selection, the missing-field question, reply reading and the practical introduction independently. An optional initial *hej* plus the correct direct question succeeds, with or without the visitor’s name. An explicit yes/no language question can use *talar* or *pratar*. In the final introduction allow the keyed identity/relationship clause followed by either the person’s name or *hon* and the keyed current fact. Allow either clause order if the named person is established. An accurate name plus relationship succeeds on those two dimensions if the town or language is missing. The reply and clue have exposed specific words. Keep their reuse supported while recognising the newly composed relationship. Both routes leave the Swedish relationship wording out of the clue and reply. A request for repetition can reopen the **same** reply after the first attempt. If the learner writes *En gång till, tack* in place of the missing-field question, acknowledge the repair and reoffer that question; it remains unverified. |
 | Arrive at class | Accept the correct printed street plus its number in figures or its taught word, then the hour, or the same details with hour first. Primary hours: *klockan nio*, *kl. 9*, *9.00*, *09:00*, *09.00*. Parallel evening: *klockan sju*, *kl. 19*, *19:00*, *19.00*. Accept a natural full line **Vi börjar på Parkgatan 5 klockan nio** or **Vi börjar på Bokgatan 3 klockan sju** as appropriate. A correct figure copied from the notice supplies the practical detail; independent number-word spelling needs actual production. The waiting instruction and object are two observations. In the separate controlled line accept the keyed suffix alone or after the exact supplied opening. Record verb, subject and time-first order. The supplied *Klockan åtta* carries no independent time credit. |
-| Arrange a break | For the correct number (word or digit) and product, accept the bare order with optional final *tack* or the prefixes *Jag vill ha*, *Jag vill köpa* or *Jag skulle vilja ha*. Credit modal-plus-base only when produced; the fixed polite phrase is a phrase observation. Recognising the written total is price reading. In the plan accept the recorded activity (*film/en film; se (en) film* or *spel/ett spel; spela (ett spel)*), day (*på lördag/fredag*) and time (*klockan sju/åtta* or the matching 24-hour figure) in day–hour or hour–day order. Accept *Ska vi …?*, *Vill du …?*, *Vi kan …*, *Vi ska …* and short suggestions that specify the required facts. A unique Saturday film can be agreed without spelling out its time; the parallel Friday game needs the hour to disambiguate. Preserve an appropriate verb construction even when the proposal conflicts with a schedule. |
-| Then and now | For Vera accept *flyttade till Mora* with explicit Vera or a resolved *hon*, and *jobbar/arbetar hemma* with optional *nu/i dag*; for Asta accept *jobbade/arbetade hemma* with optional *i går*, and *bor i Falun* with optional *nu/i dag*. Each account must identify the named person at least once. Join the corresponding clauses with a sentence boundary or *och*. Either order works with accurate reference. Accept person-first or grammatical time-first clauses. *Igår/idag* are ordinary variants. An accurate fact with an omitted name inherits the file's actor for practical interpretation but leaves independent identification unobserved. Credit the accepted synonym as communication; only the taught verb actually produced earns its form observation. The assessment requires production only of previously taught forms. |
+| Arrange a break | For the correct number (word or digit) and product, accept the bare order with optional final *tack* or the prefixes *Jag vill ha*, *Jag vill köpa* or *Jag skulle vilja ha*. Credit modal-plus-base only when produced; the fixed polite phrase is a phrase observation. Recognising the written total is price reading. In the plan accept the recorded activity (*film/en film; se (en) film* or *spel/ett spel; spela (ett spel)*), day (*på lördag/fredag*) and time (*klockan sju/åtta* or the matching 24-hour figure) in day–hour or hour–day order. Accept *Ska vi …?*, *Vill du …?*, *Vi kan …*, *Vi ska …* and short suggestions that specify the required facts. A unique Saturday film can be proposed without spelling out its time. The parallel Friday game needs the hour to distinguish the two sessions. Preserve an appropriate verb construction even when the proposal conflicts with a schedule. |
+| Then and now | For Vera accept *flyttade till Mora* with explicit Vera or a resolved *hon*, and *jobbar/arbetar hemma* with optional *nu/i dag*; for Asta accept *jobbade/arbetade hemma* with optional *i går*, and *bor i Falun* with optional *nu/i dag*. An explicitly named person supports the separate identification observation. Join the corresponding clauses with a sentence boundary or *och*. Either order works with accurate reference. Accept person-first or grammatical time-first clauses. *Igår/idag* are ordinary variants. Accept a correct update with *hon* throughout when the preceding question names the actor. Record the actor as recoverable from context and leave independent naming unobserved. Credit the accepted synonym as communication; only the taught verb actually produced earns its form observation. The assessment requires production only of previously taught forms. |
 
 **Evidence on each attempt.** Keep station, form, child, source facts, current speaker, submitted response, available/revealed support, first-attempt dimensions and modality. An understood written detail, a phrase built with support and a fact independently communicated in writing can coexist. Mark a known mismatch **Still needs practice**. Mark a blank, declined or unrecognised natural alternative **Not yet verified**. A field the route never probed is **Not sampled**. A written price does not yield a listening result. Talking aloud to oneself without a responsive listener leaves spoken intelligibility unverified. Do not enrol the entire message, its link list or a station score in Cards by default.
 
-**Pause and resume.** After each station offer **Continue** and **Return to Course**. Keep completed, in-progress and unattempted stations distinguishable. Resume at the first unfinished turn with the same facts, quote visibility, submitted answers and help history. Once a learner has viewed the seller's price, resuming cannot make that quote unseen again. The next session can repeat a single station on its parallel file, append the new observations and retain the earlier ones. Completing one station after help leaves other stations' independent observations intact. If persistence cannot retain this detail, mark the affected evidence supported or unverified and document the encoding dependency.
+**Pause and resume.** After each station offer **Continue** and **Return to Course**. Keep completed, in-progress and unattempted stations distinguishable. A pending quote resumes only after the order response and any correction have been acknowledged. Treat a post-model retry as assisted for each dimension the model revealed. A corrected order unlocks fresh price reading. Resume at the first unfinished turn with the same facts, quote visibility, submitted answers and help history. Once a learner has viewed the seller's price, resuming cannot make that quote unseen again. The next session can repeat a single station on its parallel file, append the new observations and retain the earlier ones. Completing one station after help leaves other stations' independent observations intact. If persistence cannot retain this detail, mark the affected evidence supported or unverified and document the encoding dependency.
 
 **Completion copy.** “You’ve completed Swedish A1 Foundations. Here’s what you practised.” Display only applicable examples: **Understood in writing · You read the seller’s total.** **With support · You used a model to ask the visitor a question.** **Communicated independently in writing · You told a friend where and when to meet.** **Worth revisiting · Try the finished event with a different visitor.** **Not sampled · Listening and speaking.** Display the actual task and assistance for each line. Offer **Return to Course** and, when available, scheduled **Review** or relevant practice. Offer continuation to the next authored stage when available. This summary records local Foundations work, without a proficiency certificate or overall mastery percentage.
 

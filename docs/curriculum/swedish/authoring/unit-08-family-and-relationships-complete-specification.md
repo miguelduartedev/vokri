@@ -1,6 +1,6 @@
 # Swedish A1 Foundations · Family and relationships
 
-**Course** `course.sv` · **Stage** `stage.a1-foundations` · **Unit** `unit.people-close-to-me` · **Authoring revision** 1.0 · **Editorial status** `needs_review`. Independent reviewer and approval date unassigned.
+**Course** `course.sv` · **Stage** `stage.a1-foundations` · **Unit** `unit.people-close-to-me` · **Authoring revision** 1.1 · **Editorial status** `needs_review`. Independent reviewer and approval date unassigned.
 
 **I can introduce people and explain how they know one another.**
 
@@ -126,7 +126,7 @@ Match the word each host actually wrote to the information it gives.
 
 **assemble-a-friend-introduction** · `exercise` → `ex.people-close-to-me.assemble-a-friend-introduction` · `token_build`
 
-Put Liv’s two short turns together to introduce Mia as a friend. Use every group.
+Mia uses hon. First say you are introducing a friend. Then give Mia’s name. Use every group.
 
 **Materials** · Mia · Det här är · Hon heter · en vän
 
@@ -188,7 +188,7 @@ You are Noor. A guest joins you at the door. Name: Nils. Relationship to you: fr
 **Feedback** · Han heter Nils gives the name. Add how you know him. Any possessive used here is incidental to this task.<br>
 **Linked** · introduce vän heta · **Scored** · introduce vän
 
-**Lesson complete** · You introduced a guest and gave the relationship. Next you will choose the form for “my” when the people change.
+**Lesson complete** · You practised introducing a fictional guest and describing the relationship.
 
 ## 8.2 · Say who is in someone's circle
 
@@ -302,7 +302,7 @@ Speak as Vera. The diagram says “Vera → friends: Bo and Liv. Vera → child:
 **Feedback** · Mitt barn labels Elin. Min vänner keeps the plural noun but needs mina.<br>
 **Linked** · min vän my-circle · **Scored** · my-circle min vän
 
-**Lesson complete** · You labelled one friend, a child and several friends while keeping track of who was speaking. Next you will follow who acts in a short exchange.
+**Lesson complete** · You practised describing one friend, one child and several friends from a speaker’s point of view.
 
 ## 8.3 · Say who knows whom
 
@@ -407,7 +407,7 @@ You are Leo. Your listener is the only person needing help with a bag. Say direc
 **Feedback** · Jag hjälper henne talks about someone else. Du hjälper mig changes the direction.<br>
 **Linked** · hjälpa dig roles · **Scored** · dig hjälpa roles
 
-**Lesson complete** · You followed the speaker, the person addressed and the person receiving help. A later contact card will change all three labels.
+**Lesson complete** · You practised working out who speaks, who acts and who receives help.
 
 ## 8.4 · Describe how people are
 
@@ -503,18 +503,20 @@ Ali’s two friends both report feeling energetic after a walk. Finish Ali's mes
 **Feedback** · Glada would say they are happy. Pigg retains the intended state but describes one en-word.<br>
 **Linked** · pigg after-be · **Scored** · pigg after-be
 
-**Lesson complete** · You described a stated feeling or level of energy and changed the adjective for the person or people described.
+**Lesson complete** · You practised adjusting a description to the person or people it describes.
 
 ## 8.5 · Find the person being described
 
-`lesson.people-close-to-me.identify-a-person` · 9–14 min
+`lesson.people-close-to-me.identify-a-person` · 10–15 min
 
 **Your objective** · Help someone find the right contact and explain the connection.<br>
 **Prerequisite** · Bring the introductions, speaker labels, possessives, object forms and descriptions from 8.1–4.
 
 **read-the-contact-key** · `example_set` · circle-check
 
-Read the host’s contact key before opening the directory. **En vän** = a friend; **en förälder** = a parent. The speaker labels include **min/mitt/mina** and **din/dina**. Other hosts use **hans/hennes/deras**. An entry can say **min syster**, **min bror**, **mitt barn** or **mina vänner**. Each fact is printed in words.
+On each contact card, find the speaker first, then the person they address. Relationships are given in words. Keep the glossary closed unless the learner asks for it. The glossary below is an optional reference.
+
+**Optional glossary.** *En vän* = a friend. *En förälder* = a parent. *Min syster* = my sister. *Min bror* = my brother. *Mitt barn* = my child. *Mina vänner* = my friends. *Din/dina* = your, for the singular en-word or plural shown here. *Hans/hennes/deras* = his/her/their. Mark any wording the reference supplies as help for that detail.
 
 **follow-the-group-before-the-check** · `exercise` → `ex.people-close-to-me.follow-the-group-before-the-check` · `multiple_choice`
 
@@ -526,6 +528,15 @@ First read two status notes. A host writes **Jag känner Liv och Bo. De är mina
 **Confirm** · Dem points back to the host’s friends. Pigga describes their energy.<br>
 **Feedback** · b finds the right people but takes the mood from the second note. c gets the energy detail but makes the host the recipient. Earlier status words trött and ledsen remain available in the optional glossary.<br>
 **Linked** · de dem trött ledsen glad pigg · **Scored** · dem pigg
+
+**write-to-the-parent** · `exercise` → `ex.people-close-to-me.write-to-the-parent` · `text_input`
+
+Liv asks you for a caption about her child, who says they are full of energy today. Write directly to Liv in Swedish. The caption should say “Your child is energetic”.
+
+**Accept** · Ditt barn är piggt<br>
+**Confirm** · Ditt addresses Liv and piggt describes one barn.<br>
+**Feedback** · Mitt barn är piggt gets the description right but makes the child the speaker’s. Ditt barn är pigg keeps the relationship. Use piggt with barn.<br>
+**Linked** · owner din barn after-be pigg · **Scored** · owner din after-be pigg
 
 **contact-directory** · `checkpoint` · circle-check
 
@@ -615,7 +626,7 @@ As Tim, tell Ada who is holding the door for her. Use “I”, the present verb 
 **Feedback** · Du hjälper mig reverses the actual event. Jag hjälper henne changes from addressing Ada to talking about someone else.<br>
 **Linked** · circle-check roles hjälpa dig · **Scored** · —
 
-**Lesson complete** · You worked with two people who shared a name. Your record shows which person, relationship and direction of help you identified or expressed, with the help you used.
+**Lesson complete** · You practised using names, relationships and actions to tell two contacts apart.
 
 ## Checkpoint evidence and encoder handoff
 
