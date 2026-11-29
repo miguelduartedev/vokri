@@ -2,7 +2,7 @@ import { z } from 'zod';
 import { hash } from './format';
 
 export const journalSchema = z.strictObject({
-  version: z.literal(1),
+  version: z.union([z.literal(1), z.literal(2)]),
   phase: z.enum(['prepared', 'committed', 'rolledBack']),
   previousDigest: hash,
   previousPreferences: z.string().nullable(),
@@ -14,16 +14,19 @@ export interface RecoveryIO {
   writeJournal(journal: Journal): Promise<void>;
   cleanup(): Promise<void>;
   preserve(): Promise<string>;
-  replacePrevious(digest: string): Promise<void>;
+  replacePrevious(digest: string, version: 4 | 5): Promise<void>;
   readPreferences(): Promise<string | null>;
   writePreferences(value: string | null): Promise<void>;
-  verifyLive(): Promise<void>;
+  verifyLive(version: 4 | 5): Promise<void>;
 }
 async function preferences(io: RecoveryIO, value: string | null) {
   await io.writePreferences(value);
   if ((await io.readPreferences()) !== value) throw new Error('Preference verification failed.');
 }
-async function finalize(io: RecoveryIO) {
+async function finalize(io: RecoveryIO, version: Journal['version']) {
+  // A retained v1 marker still requires verification as v4. Clear it before normal startup
+  // can migrate the database and make that old verification impossible.
+  if (version === 1) return io.cleanup();
   try {
     await io.cleanup();
   } catch {
@@ -35,15 +38,15 @@ export async function recover(io: RecoveryIO) {
   const journal = await io.readJournal();
   if (!journal) return null;
   if (journal.phase === 'prepared') {
-    await io.replacePrevious(journal.previousDigest);
+    await io.replacePrevious(journal.previousDigest, journal.version === 1 ? 4 : 5);
     await preferences(io, journal.previousPreferences);
-    await io.verifyLive();
+    await io.verifyLive(journal.version === 1 ? 4 : 5);
     await io.writeJournal({ ...journal, phase: 'rolledBack' });
-    await finalize(io);
+    await finalize(io, journal.version);
     return 'rolledBack' as const;
   }
-  await io.verifyLive();
-  await finalize(io);
+  await io.verifyLive(journal.version === 1 ? 4 : 5);
+  await finalize(io, journal.version);
   return journal.phase;
 }
 // Call with application writes suspended. Only the durable committed marker permits roll-forward.
@@ -53,7 +56,7 @@ export async function replaceInstallation(
   incoming: string | null,
 ) {
   const journal: Journal = {
-    version: 1,
+    version: 2,
     phase: 'prepared',
     previousPreferences: await io.readPreferences(),
     previousDigest: await io.preserve(),
@@ -61,7 +64,7 @@ export async function replaceInstallation(
   await io.writeJournal(journal);
   await install();
   await preferences(io, incoming);
-  await io.verifyLive();
+  await io.verifyLive(5);
   await io.writeJournal({ ...journal, phase: 'committed' });
-  await finalize(io);
+  await finalize(io, journal.version);
 }

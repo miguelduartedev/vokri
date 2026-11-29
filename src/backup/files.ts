@@ -70,7 +70,9 @@ async function headerDigest(dir: Directory, bytes: Uint8Array) {
 }
 export async function packageSnapshot(
   db: File,
-  metadata: Omit<BackupHeader, 'databaseBytes' | 'databaseSha256'>,
+  metadata:
+    | Omit<Extract<BackupHeader, { version: 1 }>, 'databaseBytes' | 'databaseSha256'>
+    | Omit<Extract<BackupHeader, { version: 2 }>, 'databaseBytes' | 'databaseSha256'>,
 ) {
   const dir = db.parentDirectory;
   const header = headerSchema.parse({

@@ -112,7 +112,7 @@ export const openDatabaseAsync = jest.fn(
         raw.prepare(sql).run(...params),
       getAllSync: (sql: string, ...params: (string | number | null)[]) =>
         raw.prepare(sql).all(...params),
-      getEachSync: (sql: string) => raw.prepare(sql).iterate(),
+      getEachSync: (sql: string,...args:(string|number|null)[]) => raw.prepare(sql).iterate(...args),
       getFirstSync: (sql: string) => raw.prepare(sql).get(),
       withTransactionSync(fn: () => void) {
         raw.exec('BEGIN');

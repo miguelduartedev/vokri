@@ -61,6 +61,7 @@ function Navigation({ fontsReady }: { fontsReady: boolean }) {
           <Stack.Screen name="(tabs)" />
           <Stack.Screen name="(legacy)" />
           <Stack.Screen name="lesson/[language]/[lessonId]" />
+          <Stack.Screen name="learn/[language]/[lessonId]" options={{ gestureEnabled:false }} />
           <Stack.Screen name="settings" />
           <Stack.Screen name="backup" />
           <Stack.Screen name="portability/import" />

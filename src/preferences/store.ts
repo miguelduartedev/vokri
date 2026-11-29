@@ -2,6 +2,12 @@ import { directions, type DirectionChoice } from '../domain/learning/model';
 import { z } from 'zod';
 import { languageIds, type LearningLanguage } from '../domain/languages';
 
+export const cardsDestinations = ['today', 'discover', 'my-words'] as const;
+export type CardsDestination = (typeof cardsDestinations)[number];
+export const cardsPreferenceSchema = z.strictObject({
+  fi: z.enum(cardsDestinations).optional(),
+  sv: z.enum(cardsDestinations).optional(),
+});
 export const appearances = ['system', 'light', 'dark'] as const;
 export type AppearancePreference = (typeof appearances)[number];
 export type FeedbackPreference = 'hapticFeedback' | 'soundEffects';
@@ -20,6 +26,7 @@ export interface Preferences {
   dailyReminder?: DailyReminder;
   hapticFeedback?: boolean;
   soundEffects?: boolean;
+  cardsDestinations?: Partial<Record<LearningLanguage, CardsDestination>>;
   directions?: Partial<Record<LearningLanguage, DirectionChoice>>;
 }
 
@@ -42,6 +49,7 @@ const schema = z
     dailyReminder: reminderSchema.optional().catch(undefined),
     hapticFeedback: z.boolean().optional().catch(undefined),
     soundEffects: z.boolean().optional().catch(undefined),
+    cardsDestinations: cardsPreferenceSchema.optional().catch(undefined),
     directions: z
       .object({ fi: z.enum(directions).optional(), sv: z.enum(directions).optional() })
       .optional()
@@ -150,11 +158,18 @@ export class PreferenceStore {
   }
   setReminder = (patch: Partial<DailyReminder>) =>
     this.update((current) => ({
-      dailyReminder: reminderSchema.parse({ ...(current.dailyReminder ?? defaultReminder), ...patch }),
+      dailyReminder: reminderSchema.parse({
+        ...(current.dailyReminder ?? defaultReminder),
+        ...patch,
+      }),
     }));
   setFeedback = (key: FeedbackPreference, enabled: boolean) => this.update({ [key]: enabled });
   setDirection = (language: LearningLanguage, choice: DirectionChoice) =>
     this.update((current) => ({ directions: { ...current.directions, [language]: choice } }));
+  setCardsDestination = (language: LearningLanguage, destination: CardsDestination) =>
+    this.update((current) => ({
+      cardsDestinations: { ...current.cardsDestinations, [language]: destination },
+    }));
   setLanguage = (activeLearningLanguage: LearningLanguage) =>
     this.update({ activeLearningLanguage });
   setAppearance = (appearance: AppearancePreference) => this.update({ appearance });

@@ -1,3 +1,4 @@
+import { upgradeToFive } from './course-schema';
 import { replayVersionOne } from './review-state';
 
 export interface LearningDatabase {
@@ -161,21 +162,22 @@ function upgradeToFour(db: LearningDatabase) {
   `);
 }
 
-export function migrateLearning(db: LearningDatabase) {
+export function migrateLearning(db: LearningDatabase, target: 4 | 5 = 5) {
   db.execSync('PRAGMA foreign_keys=ON');
   const version = () =>
     db.getAllSync<{ user_version: number }>('PRAGMA user_version')[0].user_version;
-  if (version() === 4) return;
+  if (version() === target) return;
   // Disable enforcement only on this connection for the parent-table replacement.
   db.execSync('PRAGMA foreign_keys=OFF');
   try {
     db.withTransactionSync(() => {
       const previous = version();
-      if (previous > 4) throw new Error('This learning database requires a newer app.');
+      if (previous > target) throw new Error('This learning database requires a newer app.');
       if (previous === 0) createVersionOne(db);
       if (previous < 2) upgradeToTwo(db);
       if (previous < 3) upgradeToThree(db);
       if (previous < 4) upgradeToFour(db);
+      if (previous < 5 && target === 5) upgradeToFive(db);
       if (db.getAllSync('PRAGMA foreign_key_check').length)
         throw new Error('Invalid learning references.');
     });

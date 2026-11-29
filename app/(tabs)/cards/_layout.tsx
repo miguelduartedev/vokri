@@ -1,4 +1,7 @@
-import { Tabs } from 'expo-router';
+import { router, Tabs, useFocusEffect, useSegments } from 'expo-router';
+import { useCallback, useRef, useState } from 'react';
+import { usePreferences } from '@/preferences/context';
+import { cardsRoutes } from '@/navigation/destinations';
 import { View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useLanguage } from '@/cards/discover-controls';
@@ -14,11 +17,49 @@ const destinations = [
 export default function CardsWorkspace() {
   const language = useLanguage();
   const { colors } = useTheme();
+  const { state, store } = usePreferences();
+  const initialArea =
+    state.status === 'ready' && language
+      ? state.preferences.cardsDestinations?.[language]
+      : undefined;
+  // The first visible nested tab is Expo Router's default on ordinary tab entry.
+  const [first] = useState(initialArea ?? 'today');
+  const segments: readonly string[] = useSegments();
+  const area = segments[2];
+  const previous = useRef(language);
+  const [error, setError] = useState('');
+  const lastArea = useRef<string | undefined>(undefined);
+  useFocusEffect(
+    useCallback(() => {
+      if (!language || (area !== 'today' && area !== 'discover' && area !== 'my-words')) return;
+      const snapshot = store.getSnapshot();
+      if (snapshot.status !== 'ready') return;
+      const saved = snapshot.preferences.cardsDestinations?.[language];
+      if (previous.current !== language) {
+        previous.current = language;
+        lastArea.current = undefined;
+        const dest = saved ?? 'today';
+        if (dest !== area) {
+          router.replace(dest === 'my-words' ? cardsRoutes.myWords : cardsRoutes[dest]);
+          return;
+        }
+      }
+      const changed = lastArea.current !== undefined && lastArea.current !== area;
+      lastArea.current = area;
+      if (changed || (saved ?? 'today') !== area) {
+        void store.setCardsDestination(language, area).then(
+          () => setError(''),
+          () => setError('Could not remember this Cards destination.'),
+        );
+      }
+    }, [area, language, store]),
+  );
   return (
     <SafeAreaView
       edges={['top', 'left', 'right']}
       style={{ flex: 1, backgroundColor: colors.background }}
     >
+      {!!error && <Type accessibilityRole="alert">{error}</Type>}
       <Tabs
         backBehavior="history"
         screenOptions={{ headerShown: false, tabBarPosition: 'top' }}
@@ -61,10 +102,13 @@ export default function CardsWorkspace() {
           </View>
         )}
       >
-        <Tabs.Screen name="today" />
-        <Tabs.Screen name="discover" />
-        <Tabs.Screen name="my-words" />
         <Tabs.Screen name="index" options={{ href: null }} />
+        <Tabs.Screen name={first} />
+        {destinations
+          .filter(([id]) => id !== first)
+          .map(([id]) => (
+            <Tabs.Screen key={id} name={id} />
+          ))}
       </Tabs>
     </SafeAreaView>
   );

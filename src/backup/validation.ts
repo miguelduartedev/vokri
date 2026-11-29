@@ -1,3 +1,4 @@
+import { inspectCourse } from './course-validation';
 import type { LearningDatabase } from '../learning/database';
 import { BackupError } from './format';
 import { getVocabularyItem } from '../domain/vocabulary/registry';
@@ -5,7 +6,7 @@ import { languageIds, type VocabularyRef } from '../domain/languages';
 import { searchKey } from '../domain/learning/personal';
 
 type InspectionDatabase = LearningDatabase & {
-  getEachSync<T>(sql: string): Iterable<T>;
+  getEachSync<T>(sql: string, ...args: (string | number | null)[]): Iterable<T>;
 };
 
 export function schemaObjects(db: LearningDatabase) {
@@ -17,6 +18,7 @@ export function schemaObjects(db: LearningDatabase) {
 export function inspectDatabase(
   db: InspectionDatabase,
   expected: ReturnType<typeof schemaObjects>,
+  versionExpected: 4 | 5 = 5,
 ) {
   db.execSync('PRAGMA trusted_schema=OFF; PRAGMA query_only=ON; PRAGMA cell_size_check=ON');
   const version = db.getAllSync<{ user_version: number }>('PRAGMA user_version')[0]?.user_version;
@@ -24,7 +26,7 @@ export function inspectDatabase(
     'SELECT count(*) n, coalesce(sum(length(CAST(sql AS BLOB))),0) bytes FROM sqlite_schema',
   )[0];
   if (
-    version !== 4 ||
+    version !== versionExpected ||
     shape.n !== expected.length ||
     shape.bytes > 65536 ||
     JSON.stringify(schemaObjects(db)) !== JSON.stringify(expected)
@@ -117,6 +119,7 @@ export function inspectDatabase(
       throw new BackupError('A vocabulary reference has the wrong language or identity.');
     missing++;
   }
+  if (version === 5) inspectCourse(db);
   const languages = languageIds.map((language) => {
     const count = (table: string, extra = '') =>
       db.getAllSync<{ n: number }>(
@@ -132,6 +135,8 @@ export function inspectDatabase(
       ratings: count('learning_evidence_v3'),
       schedules: count('review_state'),
       open: count('sessions', 'AND closedAt IS NULL'),
+      activeLessons: version === 5 ? count('lesson_attempts', "AND status='active'") : 0,
+      completedLessons: version === 5 ? count('course_completions') : 0,
     };
   });
   return { languages, missing };

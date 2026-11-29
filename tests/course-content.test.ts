@@ -40,11 +40,11 @@ it.each(['fi', 'sv'] as const)(
       lesson: {
         id: 'lesson.' + expected.unit + '.' + expected.lesson,
         minutes: expected.minutes,
-        availability: 'preview',
+        availability: 'playable',
         prerequisites: [],
       },
       source: {
-        contentRevision: 1,
+        contentRevision: 2,
         editorialStatus: 'needs_review',
         reviewedAt: null,
         reviewedBy: null,
@@ -62,6 +62,13 @@ it.each(['fi', 'sv'] as const)(
     expect(unit.lesson.exercises.filter((e) => e.kind === 'text_input')).toHaveLength(
       expected.text,
     );
+    const formal = unit.lesson.steps.flatMap((step) => 'encounters' in step ? step.encounters : []);
+    const expectedFormal = [
+      ...unit.vocabulary.filter((word) => word.role !== 'support').map((word) => word.wordId),
+      ...unit.phrases.map((phrase) => phrase.id),
+    ];
+    expect([...formal].sort()).toEqual(expectedFormal.sort());
+    expect(formal).toHaveLength(6);
     expect(unit.lesson.steps.filter((s) => !s.required).map((s) => s.kind)).toEqual(
       language === 'sv' ? ['spoken_note'] : [],
     );
@@ -170,9 +177,9 @@ it.each(invalid)('rejects %s', (_label, corrupt) => {
   expect(() => validateUnit(unitSchema.parse(unit))).toThrow();
 });
 
-it('rejects an executable release state', () => {
+it('rejects an unsupported release state', () => {
   const unit = openingUnit('sv');
   expect(
-    unitSchema.safeParse({ ...unit, lesson: { ...unit.lesson, availability: 'playable' } }).success,
+    unitSchema.safeParse({ ...unit, lesson: { ...unit.lesson, availability: 'scheduled' } }).success,
   ).toBe(false);
 });
