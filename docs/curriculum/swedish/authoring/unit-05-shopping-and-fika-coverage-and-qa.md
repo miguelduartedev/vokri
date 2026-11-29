@@ -57,7 +57,7 @@ The small keys cover a genuine gap between a limited word inventory and a real p
 
 A learner who used *ett kort* in lost property might attach an article to every drink. Serve coffee as a portion, keep milk and water natural in orders, then give the known loaf its own context. Another learner may put *den här* together with bare *bulle* or use *den* just because every bun is nearby. Use two identical buns with the indicated one described by position. Name the noun ending even when the demonstrative is right. Pause after the two known-form changes.
 
-At the next counter a learner can order two items before discussing a desire to buy them. Pause after the singular/plural changes. For *ägg* make the count visible in the model, then change it without adding a noun ending. In 5.4 pause after pricing before payment. In 5.5 keep the Swedish listing and any feedback from serving as a word bank during the first order. An assisted recognition turn can still be followed by useful practice on the service question.
+At the next counter a learner can order two items before discussing a desire to buy them. Pause after the singular/plural changes. For *ägg* make the count visible in the model, then change it without adding a noun ending. In 5.4 pause after pricing before payment. In 5.5 show the Swedish listing for product recognition. Hide the listing and its feedback before the learner types the order. If a prior reveal supplied the product, carry that assistance into the product observation and assess the later service request separately.
 
 | Input and intent | Expected handling |
 |---|---|
