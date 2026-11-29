@@ -67,6 +67,7 @@ def verify(unpacked, root):
         require(info.get(key) == value, f"{key}: expected {value}, got {info.get(key)}")
     icon = info.get("CFBundleIcons", {}).get("CFBundlePrimaryIcon", {})
     require(icon.get("CFBundleIconName") == "AppIcon" and (app / "Assets.car").is_file(), "missing compiled app icon")
+    require("remote-notification" not in info.get("UIBackgroundModes", []), "unexpected remote notification capability")
     require("NSMicrophoneUsageDescription" not in info and "audio" not in info.get("UIBackgroundModes", []),
             "unexpected microphone or background audio capability")
     binary = app / info["CFBundleExecutable"]
@@ -90,7 +91,7 @@ def verify(unpacked, root):
     require(not plist(native / "VokriCards.entitlements"), "app requests additional signing capabilities")
     require(not plist(app / "Expo.plist").get("EXUpdatesEnabled"), "remote updates enabled")
     pods = (root / "ios/Podfile.lock").read_text()
-    for pod in ("ExpoAudio", "ExpoHaptics", "ExpoAsset", "ExpoFont", "ExpoSQLite", "ExpoFileSystem", "ExpoDocumentPicker", "ExpoSharing", "RNCAsyncStorage"):
+    for pod in ("ExpoNotifications", "RNDateTimePicker", "ExpoAudio", "ExpoHaptics", "ExpoAsset", "ExpoFont", "ExpoSQLite", "ExpoFileSystem", "ExpoDocumentPicker", "ExpoSharing", "RNCAsyncStorage"):
         require(re.search(r"^  - " + pod + r"(?:/| \()", pods, re.MULTILINE), "missing native dependency " + pod)
     embedded_assets(app, root)
     print(f'{cfg["name"]} {cfg["version"]} ({info["CFBundleVersion"]}), {info["CFBundleIdentifier"]}, arm64/iphoneos')

@@ -55,7 +55,7 @@ function RecoveryPanel({
     </SafeAreaView>
   );
 }
-export function RecoveryBoundary({ children }: PropsWithChildren) {
+export function RecoveryBoundary({ children, onRecovered }: PropsWithChildren<{ onRecovered?: () => void }>) {
   const [status, setStatus] = useState<Status>('checking'),
     [message, setMessage] = useState('');
   const [appearance, setAppearance] = useState<AppearancePreference>('system');
@@ -88,6 +88,10 @@ export function RecoveryBoundary({ children }: PropsWithChildren) {
     const subscription = BackHandler.addEventListener('hardwareBackPress', () => true);
     return () => subscription.remove();
   }, [status]);
+  useEffect(() => {
+    if (status === 'restored' || status === 'reverted') onRecovered?.();
+  }, [onRecovered, status]);
+
   function restore(candidate: Candidate, preferences: PreferenceStore) {
     if (restoring.current) return;
     restoring.current = true;

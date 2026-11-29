@@ -6,8 +6,10 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { act, fireEvent, renderRouter, screen, waitFor } from 'expo-router/testing-library';
 import { preferencesKey } from '@/preferences/store';
 import { openLearningStore } from '@/learning/native';
+import { api as notificationApi, deliver, pending, retain, tapResponse } from './reminder-native';
 import { palettes } from '@/ui/theme';
 
+jest.mock('expo-notifications', () => require('./reminder-native').api);
 jest.mock('@react-native-async-storage/async-storage', () =>
   require('@react-native-async-storage/async-storage/jest/async-storage-mock'),
 );
@@ -702,4 +704,56 @@ it('pulses once for an ordinary control, tab and input tap and applies the globa
   await fireEvent(screen.getByRole('switch', { name: 'Haptic feedback' }), 'valueChange', true);
   await waitFor(() => expect(Haptics.selectionAsync).toHaveBeenCalledTimes(4));
   expect(mockPlayCue).not.toHaveBeenCalled();
+});
+
+it('opens Today for a reminder tap after hydration and preserves a revealed session on a later tap', async () => {
+  retain(tapResponse(100));
+  let finish!: (record: string) => void;
+  jest.mocked(AsyncStorage.getItem).mockImplementationOnce(() => new Promise(resolve => { finish = resolve; }));
+  await renderRouter(routes, { initialUrl: '/settings' });
+  expect(notificationApi.clearLastNotificationResponse).not.toHaveBeenCalled();
+  await act(async () => finish(JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'system' })));
+  await screen.findByText('Explore Finnish words');
+  expect(screen).toHavePathname('/today');
+  const store = await openLearningStore();
+  await act(async () => {
+    store.enrol('fi', ['vocab.hei']);
+    store.start('fi', { kind: 'today' }, 'recognition');
+  });
+  await fireEvent.press(await screen.findByText('Resume session'));
+  await fireEvent.press(await screen.findByText('Resume flashcards'));
+  await fireEvent.press(await screen.findByText('Show answer'));
+  const session = store.current('fi')!;
+  const cards = store.cards(session.id);
+  await act(async () => deliver(tapResponse(101)));
+  await screen.findByText('Resume session');
+  expect(screen).toHavePathname('/today');
+  expect(store.current('fi')).toEqual(session);
+  expect(store.cards(session.id)).toEqual(cards);
+  await fireEvent.press(await screen.findByLabelText('Settings'));
+  await act(async () => deliver(tapResponse(101)));
+  expect(screen).toHavePathname('/settings');
+});
+
+it('keeps the switch off until opted in, shows external denial and reconciles on foreground', async () => {
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'system' }));
+  const changes = jest.spyOn(AppState, 'addEventListener');
+  await renderRouter(routes, { initialUrl: '/settings' });
+  const toggle = await screen.findByRole('switch', { name: 'Daily reminder' });
+  expect(toggle.props.value).toBe(false);
+  expect(screen.queryByText('Reminder time')).toBeNull();
+  expect(notificationApi.requestPermissionsAsync).not.toHaveBeenCalled();
+  await fireEvent(toggle, 'valueChange', true);
+  await screen.findByText(/Your daily reminder is scheduled/);
+  const emit = () => changes.mock.calls.filter(([type]) => type === 'change').at(-1)![1]('active');
+  notificationApi.getPermissionsAsync.mockResolvedValueOnce({ granted: false, status: 'denied', canAskAgain: false, ios: { status: 1 } });
+  await act(async () => emit());
+  await screen.findByText('Open device settings');
+  expect(pending.size).toBe(0);
+  await act(async () => emit());
+  await screen.findByText(/Your daily reminder is scheduled/);
+  await fireEvent(screen.getByRole('switch', { name: 'Daily reminder' }), 'valueChange', false);
+  await waitFor(() => expect(pending.size).toBe(0));
+  expect(screen.queryByText('Reminder time')).toBeNull();
+  changes.mockRestore();
 });

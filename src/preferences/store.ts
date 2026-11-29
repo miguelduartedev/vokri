@@ -5,10 +5,19 @@ import { languageIds, type LearningLanguage } from '../domain/languages';
 export const appearances = ['system', 'light', 'dark'] as const;
 export type AppearancePreference = (typeof appearances)[number];
 export type FeedbackPreference = 'hapticFeedback' | 'soundEffects';
+export const reminderSchema = z.strictObject({
+  enabled: z.boolean(),
+  hour: z.number().int().min(0).max(23),
+  minute: z.number().int().min(0).max(59),
+});
+export type DailyReminder = z.infer<typeof reminderSchema>;
+export const defaultReminder: Readonly<DailyReminder> = { enabled: false, hour: 19, minute: 0 };
+
 export interface Preferences {
   schemaVersion: 1;
   activeLearningLanguage: LearningLanguage | null;
   appearance: AppearancePreference;
+  dailyReminder?: DailyReminder;
   hapticFeedback?: boolean;
   soundEffects?: boolean;
   directions?: Partial<Record<LearningLanguage, DirectionChoice>>;
@@ -30,6 +39,7 @@ const schema = z
     schemaVersion: z.literal(1),
     activeLearningLanguage: z.enum(languageIds).nullable().catch(null),
     appearance: z.enum(appearances).catch('system'),
+    dailyReminder: reminderSchema.optional().catch(undefined),
     hapticFeedback: z.boolean().optional().catch(undefined),
     soundEffects: z.boolean().optional().catch(undefined),
     directions: z
@@ -138,6 +148,10 @@ export class PreferenceStore {
     this.writes = operation.catch(() => {});
     return operation;
   }
+  setReminder = (patch: Partial<DailyReminder>) =>
+    this.update((current) => ({
+      dailyReminder: reminderSchema.parse({ ...(current.dailyReminder ?? defaultReminder), ...patch }),
+    }));
   setFeedback = (key: FeedbackPreference, enabled: boolean) => this.update({ [key]: enabled });
   setDirection = (language: LearningLanguage, choice: DirectionChoice) =>
     this.update((current) => ({ directions: { ...current.directions, [language]: choice } }));
