@@ -19,7 +19,7 @@ import { File } from 'expo-file-system';
 import { packageSnapshot, workDirectory } from '@/backup/files';
 import * as migration from '@/learning/database';
 import { LearningStore } from '@/learning/store';
-import { cardsTables, courseTables, inventory, participate } from './course-fixture';
+import { cardsTables, courseTables, inventory, participate, walkLesson } from './course-fixture';
 import { blankDraft } from '@/domain/learning/personal';
 import {
   Paths,
@@ -42,6 +42,8 @@ import {
 } from '@/backup/native';
 import { maxBackupBytes, signature } from '@/backup/format';
 import { decodeVocabulary } from '@/cards/portability-files';
+import {unitLessons} from '@/domain/course';
+import {exerciseAt, boardPage} from '@/domain/course/interaction';
 import { bilingualInventory } from './backup-inventory';
 import { inspectDatabase, schemaObjects } from '@/backup/validation';
 import { migrateLearning } from '@/learning/database';
@@ -622,9 +624,13 @@ it.each([false, true])(
     expect(output.header).toMatchObject({
       version: 2,
       databaseVersion: 5,
-      courseRevisions: { fi: 2, sv: 2 },
+      courseRevisions: { fi: 3, sv: 3 },
     });
-    const candidate = (await pick(output.file.uri))!;
+    const current = (await pick(output.file.uri))!;
+    // Opening-only V03 snapshots carry a revision-2 envelope and original v1 cursors.
+    if (output.header.version !== 2) throw Error('Expected v2 snapshot');
+    const v03 = await packageSnapshot(current.db, { ...output.header, courseRevisions: { fi: 2, sv: 2 } });
+    const candidate = (await pick(v03.file.uri))!;
     expect(candidate.summary.languages.find((l) => l.language === 'sv')).toBeDefined();
     await freshTarget(null);
     await restoreBackup(candidate, prefs());
@@ -688,3 +694,110 @@ it('keeps normal startup gated until a finalized v4 journal can be cleared', asy
     { user_version: 5 },
   ]);
 });
+
+it.each([
+  'tokens',
+  'transform',
+  'matching',
+  'mismatch',
+  'revealed pair',
+  'Workshop',
+  'Library',
+  'complete',
+] as const)(
+  'restores a current %s snapshot with all Cards and course rows intact',
+  async (scenario) => {
+    const { db, store } = await learningConnection(),
+      course = store.course;
+    bilingualInventory(store);
+    const allTables = [...cardsTables, ...courseTables];
+    const language = ['Workshop', 'Library'].includes(scenario) ? 'sv' : 'fi';
+    const units = unitLessons(language);
+    const target = ['tokens', 'matching', 'mismatch', 'revealed pair'].includes(scenario) ? 1 : 4;
+    const other = language === 'sv' ? 'fi' : 'sv';
+    for (const u of unitLessons(other)) walkLesson(course, course.begin(other, u.lesson.id));
+    for (const u of units.slice(0, target)) walkLesson(course, course.begin(language, u.lesson.id));
+    const u = units[target],
+      { lesson } = u;
+    let a = course.begin(language, lesson.id);
+    const wantKind =
+      scenario === 'tokens' ? 'token_build' : scenario === 'transform' ? 'transform' : 'matching';
+    if (scenario === 'Library') {
+      walkLesson(course, a);
+      a = course.begin(language, lesson.id, { practice: true });
+    }
+    a = walkLesson(course, a, (a) => {
+      if (scenario === 'complete') return false;
+      const cp = a.checkpoint;
+      if (scenario === 'Workshop' || scenario === 'Library')
+        return cp.variant !== undefined && cp.child === 3 && cp.pending;
+      return exerciseAt(lesson, cp.stepId, cp.child)?.kind === wantKind;
+    });
+    const cp = a.checkpoint,
+      ex = exerciseAt(lesson, cp.stepId, cp.child, cp.variant)!;
+    if (scenario === 'tokens' && ex.kind === 'token_build') {
+      const partial = { type: 'tokens' as const, tokens: [ex.tokens[0].id] };
+      course.act(a, partial);
+      course.act(a, partial);
+    } else if (scenario === 'transform') course.draft(a, 'Sinä ol');
+    else if (
+      ['matching', 'mismatch', 'revealed pair'].includes(scenario) &&
+      ex.kind === 'matching'
+    ) {
+      const first = ex.pairs[0];
+      course.act(a, { type: 'endpoint', endpoint: { side: 'right', id: first.right } });
+      a = course.current(language)!;
+      if (scenario === 'revealed pair') course.act(a, { type: 'submit', raw: null });
+      else {
+        const action = {
+          type: 'endpoint' as const,
+          endpoint: {
+            side: 'left' as const,
+            id: scenario === 'mismatch' ? ex.pairs[1].left : first.left,
+          },
+        };
+        course.act(a, action);
+        course.act(a, action);
+        if (scenario === 'matching') {
+          course.act(course.current(language)!, { type: 'continue' });
+          a = course.current(language)!;
+          course.act(a, {
+            type: 'endpoint',
+            endpoint: {
+              side: 'left',
+              id: boardPage(ex, a.checkpoint).left.find((id) => id !== first.left)!,
+            },
+          });
+        }
+      }
+    }
+    const expected = inventory(db, allTables),
+      output = await createBackup(prefs()),
+      clean = (await pick(output.file.uri))!;
+    // Checksum-valid altered snapshots must fail staging, before replacement of the live database.
+    const damage =
+      scenario === 'tokens'
+        ? "json_set(checkpoint,'$.tokens',json('[\"unknown\"]'))"
+        : scenario === 'mismatch'
+          ? "json_set(checkpoint,'$.board.resolved',json('[\"invalid\"]'))"
+          : scenario === 'Library'
+            ? "json_set(checkpoint,'$.variant','foreign')"
+            : scenario === 'Workshop'
+              ? "json_set(checkpoint,'$.disclosed',json('[]'))"
+              : null;
+    if (damage) {
+      const staged = testDatabase(fileURLToPath(clean.db.uri));
+      staged.runSync('UPDATE lesson_attempts SET checkpoint=' + damage + ' WHERE id=?', a.id);
+      staged.closeSync();
+      const repacked = await packageSnapshot(clean.db, output.header);
+      await expect(pick(repacked.file.uri)).rejects.toThrow();
+      expect(inventory(db, allTables)).toEqual(expected);
+    }
+    const original = (await pick(output.file.uri))!;
+    await freshTarget(null);
+    await restoreBackup(original, prefs());
+    const restored = await learningConnection();
+    expect(inventory(restored.db, allTables)).toEqual(expected);
+    expect(restored.store.course.recommended(language).lesson.id).toBe(lesson.id);
+  },
+);

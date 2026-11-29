@@ -6,7 +6,7 @@ import {
   defaultDatabaseDirectory,
   type SQLiteDatabase,
 } from 'expo-sqlite';
-import { openingUnit } from '../domain/course';
+import { packageRevision } from '../domain/course';
 import manifest from '../content/vocabulary/generated/manifest.json';
 import { preferencesKey, type PreferenceStore } from '../preferences/store';
 import {
@@ -210,8 +210,8 @@ export async function createBackup(prefs: PreferenceStore) {
         createdAt,
         databaseVersion: 5,
         courseRevisions: {
-          fi: openingUnit('fi').source.contentRevision,
-          sv: openingUnit('sv').source.contentRevision,
+          fi: packageRevision('fi'),
+          sv: packageRevision('sv'),
         },
         preferenceVersion: 1,
         catalogue,
@@ -272,8 +272,7 @@ export async function chooseBackup() {
           (['fi', 'sv'] as const).some(
             (language) =>
               backup.header.version === 2 &&
-              backup.header.courseRevisions[language] !==
-                openingUnit(language).source.contentRevision,
+              backup.header.courseRevisions[language] !== packageRevision(language),
           ),
         catalogueChanged:
           backup.header.catalogue.fi !== catalogue.fi ||

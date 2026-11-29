@@ -946,7 +946,7 @@ it.each(['fi', 'sv'] as const)(
     }
     await press('Back to Course');
     await screen.findByText(/Lesson 1.1 · Completed/);
-    await press('View lesson summary');
+    await fireEvent.press(screen.getByLabelText(lesson.title+', Lesson 1.1 · Completed'));
     await press('Back to Course');
     expect(mockDatabase.getAllSync('SELECT * FROM course_completions')).toHaveLength(1);
     await fireEvent.press(screen.getByLabelText('Library'));
@@ -999,3 +999,21 @@ it('recommends the more recently used resumable activity, with Course first on a
   await fireEvent.press(screen.getByText('Resume lesson'));
   expect(store.current('fi')).toEqual(cards);
 });
+
+it.each([
+  '/learn/fi/lesson.hello.i-am-you-are',
+  '/learn/sv/lesson.first-meetings.greet-a-classmate',
+  '/learn/fi/missing',
+])(
+  'does not create an attempt from a locked, foreign or unknown learning URL %s',
+  async (initialUrl) => {
+    await AsyncStorage.setItem(
+      preferencesKey,
+      JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'system' }),
+    );
+    await renderRouter(routes, { initialUrl });
+    await screen.findByText('Preview lesson');
+    expect(screen).toHavePathname('/course');
+    expect(mockDatabase.getAllSync('SELECT * FROM lesson_attempts')).toEqual([]);
+  },
+);

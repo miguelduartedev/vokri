@@ -1,0 +1,2949 @@
+{
+  "packageRevision": 3,
+  "vocabulary": [
+    {
+      "languageId": "fi",
+      "wordId": "vocab.olla",
+      "form": "olla",
+      "role": "production",
+      "sense": "to be; produce olen, olet in taught contexts",
+      "teachingForms": [
+        {
+          "form": "olen",
+          "sense": "I am"
+        },
+        {
+          "form": "olet",
+          "sense": "you are"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.ja",
+      "form": "ja",
+      "role": "production",
+      "sense": "and"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.mina",
+      "form": "minä",
+      "role": "production",
+      "sense": "I"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.sina",
+      "form": "sinä",
+      "role": "production",
+      "sense": "you, one person"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.yksi",
+      "form": "yksi",
+      "role": "production",
+      "sense": "one"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kaksi",
+      "form": "kaksi",
+      "role": "production",
+      "sense": "two"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kolme",
+      "form": "kolme",
+      "role": "production",
+      "sense": "three"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.nelja",
+      "form": "neljä",
+      "role": "production",
+      "sense": "four"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.viisi",
+      "form": "viisi",
+      "role": "production",
+      "sense": "five"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kylla",
+      "form": "kyllä",
+      "role": "production",
+      "sense": "yes; certainly, depending on context"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.joo",
+      "form": "joo",
+      "role": "production",
+      "sense": "yes/yeah, conversational"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.nimi",
+      "form": "nimi",
+      "role": "production",
+      "sense": "name"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.anteeksi",
+      "form": "anteeksi",
+      "role": "production",
+      "sense": "sorry; excuse me"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kiitos",
+      "form": "kiitos",
+      "role": "production",
+      "sense": "thank you; thanks"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.hei",
+      "form": "hei",
+      "role": "production",
+      "sense": "hi/hello; also a leave-taking greeting in context"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.moi",
+      "form": "moi",
+      "role": "production",
+      "sense": "hi/hello; also bye in context"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kuusi",
+      "form": "kuusi",
+      "role": "recognition",
+      "sense": "six, in this unit's number context"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.seitseman",
+      "form": "seitsemän",
+      "role": "recognition",
+      "sense": "seven"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kahdeksan",
+      "form": "kahdeksan",
+      "role": "recognition",
+      "sense": "eight"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.yhdeksan",
+      "form": "yhdeksän",
+      "role": "recognition",
+      "sense": "nine"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kymmenen",
+      "form": "kymmenen",
+      "role": "recognition",
+      "sense": "ten"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.hyva",
+      "form": "hyvä",
+      "role": "recognition",
+      "sense": "good; “Good!” as a response here"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.tervetuloa",
+      "form": "tervetuloa",
+      "role": "recognition",
+      "sense": "welcome"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.nakemiin",
+      "form": "näkemiin",
+      "role": "recognition",
+      "sense": "goodbye"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.nyt",
+      "form": "nyt",
+      "role": "support",
+      "sense": "now"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.ehka",
+      "form": "ehkä",
+      "role": "support",
+      "sense": "maybe/perhaps"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase.olen-slot",
+      "expression": "Olen …",
+      "english": "I am …",
+      "role": "production"
+    },
+    {
+      "id": "phrase.enta-sina",
+      "expression": "Entä sinä?",
+      "english": "And you?",
+      "role": "production"
+    },
+    {
+      "id": "phrase.what-is-your-name",
+      "expression": "Mikä sinun nimesi on?",
+      "english": "What is your name?",
+      "role": "recognition"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "grammar.personal-pronouns-mina-sina",
+      "expression": "minä / sinä",
+      "english": "the speaker and the person addressed",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.olla-present-1sg-2sg",
+      "expression": "minä olen / sinä olet",
+      "english": "I am / you are",
+      "role": "production"
+    },
+    {
+      "id": "grammar.subject-omission-awareness",
+      "expression": "Olen Aino.",
+      "english": "The verb can identify the speaker.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.vowel-length-awareness",
+      "expression": "ii · oo",
+      "english": "Notice a doubled vowel in writing.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.vowel-harmony-awareness",
+      "expression": "a o u · ä ö y",
+      "english": "Notice the two vowel groups.",
+      "role": "recognition"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson.hello.i-am-you-are",
+      "title": "I am, you are",
+      "objective": "Say who you are and recognise when someone is addressing you.",
+      "minutes": [
+        6,
+        8
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.hello.greetings"
+      ],
+      "steps": [
+        {
+          "id": "step.hello.i-am-you-are.objective",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "Talk about yourself—and one other person."
+            },
+            {
+              "kind": "text",
+              "text": "You will use ‘I’ and ‘you’, then make a short introduction."
+            }
+          ],
+          "encounters": [],
+          "linked": []
+        },
+        {
+          "id": "step.hello.i-am-you-are.people-words",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "minä — I"
+            },
+            {
+              "kind": "example",
+              "text": "sinä — you"
+            },
+            {
+              "kind": "text",
+              "text": "Here, sinä addresses one person. These are the standard forms we will use when writing."
+            }
+          ],
+          "encounters": [
+            "vocab.mina",
+            "vocab.sina"
+          ],
+          "linked": [
+            "vocab.mina",
+            "vocab.sina"
+          ]
+        },
+        {
+          "id": "step.hello.i-am-you-are.match-person",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.i-am-you-are.match-person"
+        },
+        {
+          "id": "step.hello.i-am-you-are.meet-olla",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "olla — to be."
+            },
+            {
+              "kind": "text",
+              "text": "This is the dictionary form. In an introduction, use **olen — I am** or **olet — you are**. You do not need the other forms yet."
+            }
+          ],
+          "encounters": [
+            "vocab.olla"
+          ],
+          "linked": [
+            "vocab.olla"
+          ]
+        },
+        {
+          "id": "step.hello.i-am-you-are.person-pattern",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "The verb helps identify the person."
+            },
+            {
+              "kind": "text",
+              "text": "Minä **olen** Aino. — I am Aino. Sinä **olet** Leo. — You are Leo. Notice olen with minä, and olet with sinä. Learn these two forms together; do not try to make them by simply adding a letter to olla."
+            },
+            {
+              "kind": "example",
+              "text": "Shorter is also possible."
+            },
+            {
+              "kind": "text",
+              "text": "Olen Aino. means I am Aino too. In these I/you forms, the verb can make the person clear without the pronoun. Keeping minä or sinä is also correct."
+            }
+          ],
+          "encounters": [
+            "grammar.personal-pronouns-mina-sina",
+            "grammar.olla-present-1sg-2sg",
+            "grammar.subject-omission-awareness"
+          ],
+          "linked": [
+            "grammar.personal-pronouns-mina-sina",
+            "grammar.olla-present-1sg-2sg",
+            "grammar.subject-omission-awareness"
+          ]
+        },
+        {
+          "id": "step.hello.i-am-you-are.choose-first-person",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.i-am-you-are.choose-first-person"
+        },
+        {
+          "id": "step.hello.i-am-you-are.introduction-chunks",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "Olen Aino. — I am Aino."
+            },
+            {
+              "kind": "text",
+              "text": "Use Olen followed by a name to introduce yourself."
+            },
+            {
+              "kind": "example",
+              "text": "Entä sinä? — And you? / What about you?"
+            },
+            {
+              "kind": "text",
+              "text": "After your introduction, this short phrase passes the turn to the other person."
+            }
+          ],
+          "encounters": [
+            "phrase.olen-slot",
+            "phrase.enta-sina"
+          ],
+          "linked": [
+            "phrase.olen-slot",
+            "phrase.enta-sina"
+          ]
+        },
+        {
+          "id": "step.hello.i-am-you-are.build-you-are",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.i-am-you-are.build-you-are"
+        },
+        {
+          "id": "step.hello.i-am-you-are.retrieve-i",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.i-am-you-are.retrieve-i"
+        },
+        {
+          "id": "step.hello.i-am-you-are.retrieve-you",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.i-am-you-are.retrieve-you"
+        },
+        {
+          "id": "step.hello.i-am-you-are.introduce-aino",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.i-am-you-are.introduce-aino"
+        },
+        {
+          "id": "step.hello.i-am-you-are.spoken-recognition",
+          "kind": "spoken_note",
+          "required": false,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "In everyday speech you may hear…"
+            },
+            {
+              "kind": "text",
+              "text": "minä → mä; sinä → sä; olen → oon; olet → oot. These are common spoken forms, not the only regional possibilities. For this course's written answers, keep using the standard forms you've learned."
+            }
+          ],
+          "encounters": [],
+          "linked": []
+        },
+        {
+          "id": "step.hello.i-am-you-are.return-the-turn",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.i-am-you-are.return-the-turn"
+        },
+        {
+          "id": "step.hello.i-am-you-are.person-check",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "One last distinction.",
+          "instruction": "Choose the form for the person being addressed.",
+          "linked": [],
+          "children": [
+            "ex.hello.i-am-you-are.check-second-person"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.hello.i-am-you-are.match-person",
+          "lessonId": "lesson.hello.i-am-you-are",
+          "kind": "matching",
+          "prompt": "Match each Finnish pronoun to its meaning.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "vocab.mina",
+            "vocab.sina"
+          ],
+          "scored": [
+            "vocab.mina",
+            "vocab.sina"
+          ],
+          "accepted": [
+            "mina",
+            "sina"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Pair matched.",
+            "notSure": "Look at this pair, then continue."
+          },
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "pairs": [
+            {
+              "id": "mina",
+              "left": "mina",
+              "leftText": "minä",
+              "right": "i",
+              "rightText": "I",
+              "target": "vocab.mina",
+              "sense": "I",
+              "feedback": "Minä means I.",
+              "confirmation": "Minä means I."
+            },
+            {
+              "id": "sina",
+              "left": "sina",
+              "leftText": "sinä",
+              "right": "you",
+              "rightText": "you (one person)",
+              "target": "vocab.sina",
+              "sense": "you (one person)",
+              "feedback": "Sinä means you when addressing one person.",
+              "confirmation": "Sinä means you when addressing one person."
+            }
+          ],
+          "capacity": 2
+        },
+        {
+          "id": "ex.hello.i-am-you-are.choose-first-person",
+          "lessonId": "lesson.hello.i-am-you-are",
+          "kind": "multiple_choice",
+          "prompt": "Complete the introduction.",
+          "stimulus": "Minä ___ Aino.",
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.mina",
+            "vocab.olla",
+            "grammar.olla-present-1sg-2sg"
+          ],
+          "scored": [
+            "vocab.olla"
+          ],
+          "accepted": [
+            "c"
+          ],
+          "feedback": {
+            "specific": {
+              "a": "Olet means you are. With minä, use olen.",
+              "b": "Olla is the dictionary form, to be. Here you need olen, I am."
+            },
+            "correct": "Minä olen Aino. Olen means I am.",
+            "notSure": "Use olen: Minä olen Aino."
+          },
+          "intent": "grammar",
+          "demand": "guided form selection",
+          "choices": [
+            {
+              "id": "a",
+              "text": "olet"
+            },
+            {
+              "id": "b",
+              "text": "olla"
+            },
+            {
+              "id": "c",
+              "text": "olen"
+            }
+          ],
+          "scoredForm": "olen"
+        },
+        {
+          "id": "ex.hello.i-am-you-are.build-you-are",
+          "lessonId": "lesson.hello.i-am-you-are",
+          "kind": "token_build",
+          "prompt": "Build ‘You are Leo.’ Keep the word for ‘you’.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.sina",
+            "vocab.olla",
+            "grammar.olla-present-1sg-2sg"
+          ],
+          "scored": [
+            "grammar.olla-present-1sg-2sg"
+          ],
+          "accepted": [
+            "Sinä olet Leo."
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Sinä olet Leo. Olet goes with sinä.",
+            "notSure": "The model is Sinä olet Leo.",
+            "other": "Use the order Sinä + olet + Leo.",
+            "contains": {
+              "first": "Olen means I am. Addressing Leo uses sinä olet."
+            }
+          },
+          "intent": "grammar",
+          "demand": "controlled construction",
+          "tokens": [
+            {
+              "id": "name",
+              "text": "Leo"
+            },
+            {
+              "id": "first",
+              "text": "olen"
+            },
+            {
+              "id": "you",
+              "text": "Sinä"
+            },
+            {
+              "id": "second",
+              "text": "olet"
+            }
+          ],
+          "sequences": [
+            [
+              "you",
+              "second",
+              "name"
+            ]
+          ]
+        },
+        {
+          "id": "ex.hello.i-am-you-are.retrieve-i",
+          "lessonId": "lesson.hello.i-am-you-are",
+          "kind": "text_input",
+          "prompt": "Type the standard Finnish pronoun meaning ‘I’.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.mina"
+          ],
+          "scored": [
+            "vocab.mina"
+          ],
+          "accepted": [
+            "minä"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Minä means I.",
+            "notSure": "Use minä.",
+            "other": "The standard word is minä. Sinä means you.",
+            "near": {
+              "mina": "Use ä, not a: minä."
+            },
+            "otherValidForm": {
+              "mä": "Mä is a common spoken form. This task practises standard written minä."
+            }
+          },
+          "intent": "recall",
+          "demand": "controlled production"
+        },
+        {
+          "id": "ex.hello.i-am-you-are.retrieve-you",
+          "lessonId": "lesson.hello.i-am-you-are",
+          "kind": "text_input",
+          "prompt": "Type the standard Finnish pronoun for ‘you’, addressing one person.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.sina"
+          ],
+          "scored": [
+            "vocab.sina"
+          ],
+          "accepted": [
+            "sinä"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Sinä addresses one person: you.",
+            "notSure": "Use sinä.",
+            "other": "The word is sinä. Minä means I.",
+            "near": {
+              "sina": "Use ä, not a: sinä."
+            },
+            "otherValidForm": {
+              "sä": "Sä is a common spoken form. Here, practise standard sinä."
+            }
+          },
+          "intent": "recall",
+          "demand": "controlled production"
+        },
+        {
+          "id": "ex.hello.i-am-you-are.introduce-aino",
+          "lessonId": "lesson.hello.i-am-you-are",
+          "kind": "text_input",
+          "prompt": "For this role-play, your name is Aino. Write ‘I am Aino’ in standard Finnish.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "phrase.olen-slot",
+            "vocab.mina",
+            "vocab.olla",
+            "grammar.olla-present-1sg-2sg",
+            "grammar.subject-omission-awareness"
+          ],
+          "scored": [
+            "phrase.olen-slot"
+          ],
+          "accepted": [
+            "olen aino",
+            "minä olen aino"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Olen Aino and Minä olen Aino are both correct introductions.",
+            "notSure": "Olen Aino. — I am Aino.",
+            "other": "A model is Olen Aino. You may also include minä.",
+            "near": {
+              "mina olen aino": "The sentence needs ä in minä: Minä olen Aino. Olen Aino is also correct."
+            },
+            "contains": {
+              "olet": "Use olen for I am. Olet means you are."
+            }
+          },
+          "intent": "phrase",
+          "demand": "controlled production"
+        },
+        {
+          "id": "ex.hello.i-am-you-are.return-the-turn",
+          "lessonId": "lesson.hello.i-am-you-are",
+          "kind": "text_input",
+          "prompt": "You have introduced yourself. Write the phrase meaning ‘And you?’",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "phrase.enta-sina",
+            "vocab.sina"
+          ],
+          "scored": [
+            "phrase.enta-sina"
+          ],
+          "accepted": [
+            "entä sinä"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Entä sinä? passes the turn to the other person.",
+            "notSure": "The phrase is Entä sinä?",
+            "other": "Use the whole phrase Entä sinä? — And you?",
+            "near": {
+              "enta sinä": "Keep the ä in both words: Entä sinä?",
+              "entä sina": "Keep the ä in both words: Entä sinä?",
+              "enta sina": "Keep the ä in both words: Entä sinä?"
+            }
+          },
+          "intent": "phrase",
+          "demand": "controlled production"
+        },
+        {
+          "id": "ex.hello.i-am-you-are.check-second-person",
+          "lessonId": "lesson.hello.i-am-you-are",
+          "kind": "text_input",
+          "prompt": "Fill the gap with the standard verb form.",
+          "stimulus": "Sinä ___ Leo. — You are Leo.",
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.sina",
+            "vocab.olla",
+            "grammar.olla-present-1sg-2sg"
+          ],
+          "scored": [
+            "vocab.olla"
+          ],
+          "accepted": [
+            "olet"
+          ],
+          "feedback": {
+            "specific": {
+              "olen": "Olen means I am. Sinä needs olet here."
+            },
+            "correct": "Sinä olet Leo. Olet means you are.",
+            "notSure": "The missing word is olet.",
+            "other": "Use olet, not the dictionary form olla.",
+            "otherValidForm": {
+              "oot": "Oot is spoken Finnish. Here, write the standard form olet."
+            }
+          },
+          "intent": "recall",
+          "demand": "controlled production",
+          "scoredForm": "olet"
+        }
+      ],
+      "completion": {
+        "heading": "An introduction of your own.",
+        "body": "You've practised minä olen, sinä olet, and a short way to ask ‘And you?’ These forms will become more familiar as they return.",
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true
+      }
+    },
+    {
+      "id": "lesson.hello.your-name",
+      "title": "Your name",
+      "objective": "Recognise a question about your name and give a simple introduction.",
+      "minutes": [
+        4,
+        6
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.hello.i-am-you-are"
+      ],
+      "steps": [
+        {
+          "id": "step.hello.your-name.objective",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "A short name exchange."
+            },
+            {
+              "kind": "text",
+              "text": "You can already say Olen Aino. Now recognise the question that invites that answer, and learn two small words you will see often."
+            }
+          ],
+          "encounters": [],
+          "linked": []
+        },
+        {
+          "id": "step.hello.your-name.name-and",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "nimi — name"
+            },
+            {
+              "kind": "example",
+              "text": "ja — and"
+            },
+            {
+              "kind": "text",
+              "text": "On a simple form, nimi labels a name field. Ja joins two things: Aino ja Leo — Aino and Leo."
+            }
+          ],
+          "encounters": [
+            "vocab.nimi",
+            "vocab.ja"
+          ],
+          "linked": [
+            "vocab.nimi",
+            "vocab.ja"
+          ]
+        },
+        {
+          "id": "step.hello.your-name.recognise-name",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.your-name.recognise-name"
+        },
+        {
+          "id": "step.hello.your-name.recognise-and",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.your-name.recognise-and"
+        },
+        {
+          "id": "step.hello.your-name.name-question",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "Mikä sinun nimesi on?"
+            },
+            {
+              "kind": "text",
+              "text": "What is your name?"
+            },
+            {
+              "kind": "text",
+              "text": "Recognise this as one complete question. You do not need to build it yourself or explain its endings yet. You can answer with the introduction you already know."
+            }
+          ],
+          "encounters": [
+            "phrase.what-is-your-name"
+          ],
+          "linked": [
+            "phrase.what-is-your-name",
+            "vocab.nimi"
+          ]
+        },
+        {
+          "id": "step.hello.your-name.name-exchange",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "Aino:"
+            },
+            {
+              "kind": "text",
+              "text": "Hei! Mikä sinun nimesi on?"
+            },
+            {
+              "kind": "example",
+              "text": "Leo:"
+            },
+            {
+              "kind": "text",
+              "text": "Olen Leo. Entä sinä?"
+            },
+            {
+              "kind": "example",
+              "text": "Aino:"
+            },
+            {
+              "kind": "text",
+              "text": "Minä olen Aino."
+            },
+            {
+              "kind": "text",
+              "text": "Hello! What is your name?"
+            },
+            {
+              "kind": "text",
+              "text": "I am Leo. And you?"
+            },
+            {
+              "kind": "text",
+              "text": "I am Aino."
+            }
+          ],
+          "encounters": [],
+          "linked": []
+        },
+        {
+          "id": "step.hello.your-name.recognise-question",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.your-name.recognise-question"
+        },
+        {
+          "id": "step.hello.your-name.retrieve-name",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.your-name.retrieve-name"
+        },
+        {
+          "id": "step.hello.your-name.join-names",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.your-name.join-names"
+        },
+        {
+          "id": "step.hello.your-name.notice-good",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "Hyvä! — Good!"
+            },
+            {
+              "kind": "text",
+              "text": "You may see hyvä in a positive response. For now, recognise its meaning; you do not need to spell it from memory."
+            }
+          ],
+          "encounters": [
+            "vocab.hyva"
+          ],
+          "linked": [
+            "vocab.hyva"
+          ]
+        },
+        {
+          "id": "step.hello.your-name.recognise-good",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.your-name.recognise-good"
+        },
+        {
+          "id": "step.hello.your-name.name-check",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Answer for yourself in the role-play.",
+          "instruction": "Recognise the question, then use an introduction.",
+          "linked": [],
+          "children": [
+            "ex.hello.your-name.answer-name-question"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.hello.your-name.recognise-name",
+          "lessonId": "lesson.hello.your-name",
+          "kind": "multiple_choice",
+          "prompt": "A form has the label nimi. What information belongs there?",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.nimi"
+          ],
+          "scored": [
+            "vocab.nimi"
+          ],
+          "accepted": [
+            "b"
+          ],
+          "feedback": {
+            "specific": {
+              "a": "The label asks for a name: nimi.",
+              "c": "The label asks for a name: nimi."
+            },
+            "correct": "Nimi means name.",
+            "notSure": "Nimi means name.",
+            "other": "The label asks for a name: nimi."
+          },
+          "intent": "recognition",
+          "demand": "recognition",
+          "choices": [
+            {
+              "id": "a",
+              "text": "A number"
+            },
+            {
+              "id": "b",
+              "text": "A name"
+            },
+            {
+              "id": "c",
+              "text": "A thank-you"
+            }
+          ]
+        },
+        {
+          "id": "ex.hello.your-name.recognise-and",
+          "lessonId": "lesson.hello.your-name",
+          "kind": "multiple_choice",
+          "prompt": "What does ja do in Aino ja Leo?",
+          "stimulus": "Aino ja Leo",
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.ja"
+          ],
+          "scored": [
+            "vocab.ja"
+          ],
+          "accepted": [
+            "a"
+          ],
+          "feedback": {
+            "specific": {
+              "b": "Ja means and. It joins the two names.",
+              "c": "Ja means and. It joins the two names."
+            },
+            "correct": "Ja joins Aino and Leo.",
+            "notSure": "Aino ja Leo means Aino and Leo.",
+            "other": "Ja means and. It joins the two names."
+          },
+          "intent": "recognition",
+          "demand": "contextual recognition",
+          "choices": [
+            {
+              "id": "a",
+              "text": "It joins the two names: and"
+            },
+            {
+              "id": "b",
+              "text": "It asks for one name"
+            },
+            {
+              "id": "c",
+              "text": "It says goodbye"
+            }
+          ]
+        },
+        {
+          "id": "ex.hello.your-name.recognise-question",
+          "lessonId": "lesson.hello.your-name",
+          "kind": "multiple_choice",
+          "prompt": "What is this person asking?",
+          "stimulus": "Mikä sinun nimesi on?",
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "phrase.what-is-your-name",
+            "vocab.nimi"
+          ],
+          "scored": [
+            "phrase.what-is-your-name"
+          ],
+          "accepted": [
+            "c"
+          ],
+          "feedback": {
+            "specific": {
+              "a": "Mikä sinun nimesi on? asks for your name. Recognise the question as a whole.",
+              "b": "Mikä sinun nimesi on? asks for your name. Recognise the question as a whole."
+            },
+            "correct": "The whole question means What is your name?",
+            "notSure": "It means What is your name?",
+            "other": "Mikä sinun nimesi on? asks for your name. Recognise the question as a whole."
+          },
+          "intent": "phrase",
+          "demand": "recognition",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Are you leaving?"
+            },
+            {
+              "id": "b",
+              "text": "What number is this?"
+            },
+            {
+              "id": "c",
+              "text": "What is your name?"
+            }
+          ]
+        },
+        {
+          "id": "ex.hello.your-name.retrieve-name",
+          "lessonId": "lesson.hello.your-name",
+          "kind": "text_input",
+          "prompt": "Recall the Finnish dictionary word for ‘name’.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.nimi"
+          ],
+          "scored": [
+            "vocab.nimi"
+          ],
+          "accepted": [
+            "nimi"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Nimi — name.",
+            "notSure": "The word is nimi.",
+            "other": "The dictionary word is nimi. The form nimesi belongs inside the question you've recognised; it is not the requested dictionary form."
+          },
+          "intent": "recall",
+          "demand": "controlled production"
+        },
+        {
+          "id": "ex.hello.your-name.join-names",
+          "lessonId": "lesson.hello.your-name",
+          "kind": "text_input",
+          "prompt": "Fill the gap so it means ‘Aino and Leo’.",
+          "stimulus": "Aino ___ Leo",
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.ja"
+          ],
+          "scored": [
+            "vocab.ja"
+          ],
+          "accepted": [
+            "ja"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Aino ja Leo — Aino and Leo.",
+            "notSure": "The missing word is ja.",
+            "other": "Use ja to join the two names."
+          },
+          "intent": "recall",
+          "demand": "controlled production"
+        },
+        {
+          "id": "ex.hello.your-name.recognise-good",
+          "lessonId": "lesson.hello.your-name",
+          "kind": "multiple_choice",
+          "prompt": "You see the positive response Hyvä! What does it mean here?",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.hyva",
+            "vocab.nakemiin",
+            "vocab.anteeksi"
+          ],
+          "scored": [
+            "vocab.hyva"
+          ],
+          "accepted": [
+            "a"
+          ],
+          "feedback": {
+            "specific": {
+              "b": "Näkemiin is goodbye. Hyvä means good.",
+              "c": "Anteeksi is excuse me. Hyvä means good."
+            },
+            "correct": "Hyvä means good.",
+            "notSure": "Here, Hyvä! means Good!"
+          },
+          "intent": "recognition",
+          "demand": "recognition",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Good!"
+            },
+            {
+              "id": "b",
+              "text": "Goodbye!"
+            },
+            {
+              "id": "c",
+              "text": "Excuse me!"
+            }
+          ]
+        },
+        {
+          "id": "ex.hello.your-name.answer-name-question",
+          "lessonId": "lesson.hello.your-name",
+          "kind": "text_input",
+          "prompt": "In this role-play your name is Leo. Answer with ‘I am Leo’ in standard Finnish.",
+          "stimulus": "Mikä sinun nimesi on?",
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "phrase.what-is-your-name",
+            "phrase.olen-slot",
+            "vocab.olla",
+            "vocab.mina"
+          ],
+          "scored": [
+            "phrase.olen-slot"
+          ],
+          "accepted": [
+            "olen leo",
+            "minä olen leo"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Olen Leo. You have answered with a simple introduction.",
+            "notSure": "You can answer Olen Leo.",
+            "other": "A model answer is Olen Leo. Minä olen Leo is also correct.",
+            "near": {
+              "mina olen leo": "Use ä in minä: Minä olen Leo."
+            },
+            "contains": {
+              "olet": "Use olen for your own introduction. Olet means you are."
+            }
+          },
+          "intent": "phrase",
+          "demand": "contextual production"
+        }
+      ],
+      "completion": {
+        "heading": "A name, a question, an answer.",
+        "body": "You've practised nimi and ja, recognised a name question, and replied with an introduction.",
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true
+      }
+    },
+    {
+      "id": "lesson.hello.yes-and-numbers",
+      "title": "Yes, and a few numbers",
+      "objective": "Use two everyday yes responses and retrieve numbers one to five; recognise six to ten.",
+      "minutes": [
+        8,
+        11
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.hello.your-name"
+      ],
+      "steps": [
+        {
+          "id": "step.hello.yes-and-numbers.objective",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "Yes—and a small set of numbers."
+            },
+            {
+              "kind": "text",
+              "text": "First practise yes responses and numbers one to five. Then meet six to ten just for recognition. You can pause before that last part and return to this lesson."
+            }
+          ],
+          "encounters": [],
+          "linked": []
+        },
+        {
+          "id": "step.hello.yes-and-numbers.yes-words",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "kyllä — yes"
+            },
+            {
+              "kind": "example",
+              "text": "joo — yes / yeah"
+            },
+            {
+              "kind": "text",
+              "text": "Kyllä is a standard affirmative response; joo is very common in conversation. Both can mean yes. This is not a rule that one is always polite and the other rude. Finnish has other ways to answer too; today, keep these two."
+            }
+          ],
+          "encounters": [
+            "vocab.kylla",
+            "vocab.joo"
+          ],
+          "linked": [
+            "vocab.kylla",
+            "vocab.joo"
+          ]
+        },
+        {
+          "id": "step.hello.yes-and-numbers.recognise-joo",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.yes-and-numbers.recognise-joo"
+        },
+        {
+          "id": "step.hello.yes-and-numbers.numbers-one-three",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "1 — yksi; 2 — kaksi; 3 — kolme."
+            },
+            {
+              "kind": "text",
+              "text": "Learn the word with the digit. You will type these from memory after a short matching practice."
+            }
+          ],
+          "encounters": [
+            "vocab.yksi",
+            "vocab.kaksi",
+            "vocab.kolme"
+          ],
+          "linked": [
+            "vocab.yksi",
+            "vocab.kaksi",
+            "vocab.kolme"
+          ]
+        },
+        {
+          "id": "step.hello.yes-and-numbers.numbers-four-five",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "4 — neljä; 5 — viisi."
+            },
+            {
+              "kind": "text",
+              "text": "Keep ä in neljä and both i letters in viisi. Now you have the words for one to five."
+            }
+          ],
+          "encounters": [
+            "vocab.nelja",
+            "vocab.viisi"
+          ],
+          "linked": [
+            "vocab.nelja",
+            "vocab.viisi"
+          ]
+        },
+        {
+          "id": "step.hello.yes-and-numbers.choose-yes",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.yes-and-numbers.choose-yes"
+        },
+        {
+          "id": "step.hello.yes-and-numbers.recognise-one-five",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.yes-and-numbers.recognise-one-five"
+        },
+        {
+          "id": "step.hello.yes-and-numbers.retrieve-three",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.yes-and-numbers.retrieve-three"
+        },
+        {
+          "id": "step.hello.yes-and-numbers.retrieve-one",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.yes-and-numbers.retrieve-one"
+        },
+        {
+          "id": "step.hello.yes-and-numbers.retrieve-five",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.yes-and-numbers.retrieve-five"
+        },
+        {
+          "id": "step.hello.yes-and-numbers.retrieve-two",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.yes-and-numbers.retrieve-two"
+        },
+        {
+          "id": "step.hello.yes-and-numbers.retrieve-four",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.yes-and-numbers.retrieve-four"
+        },
+        {
+          "id": "step.hello.yes-and-numbers.retrieve-kylla",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.yes-and-numbers.retrieve-kylla"
+        },
+        {
+          "id": "step.hello.yes-and-numbers.retrieve-joo",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.yes-and-numbers.retrieve-joo"
+        },
+        {
+          "id": "step.hello.yes-and-numbers.pause-and-use",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "Kyllä, kiitos. — Yes, thank you."
+            },
+            {
+              "kind": "text",
+              "text": "A short response can combine words you know. You've now practised the words to retrieve yourself. This is a useful place to pause; the remaining numbers only need recognition."
+            }
+          ],
+          "encounters": [],
+          "linked": []
+        },
+        {
+          "id": "step.hello.yes-and-numbers.numbers-six-ten",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "6 — kuusi; 7 — seitsemän; 8 — kahdeksan; 9 — yhdeksän; 10 — kymmenen."
+            },
+            {
+              "kind": "text",
+              "text": "For now, connect these written words with their digits. You do not need to write them from memory."
+            }
+          ],
+          "encounters": [
+            "vocab.kuusi",
+            "vocab.seitseman",
+            "vocab.kahdeksan",
+            "vocab.yhdeksan",
+            "vocab.kymmenen"
+          ],
+          "linked": [
+            "vocab.kuusi",
+            "vocab.seitseman",
+            "vocab.kahdeksan",
+            "vocab.yhdeksan",
+            "vocab.kymmenen"
+          ]
+        },
+        {
+          "id": "step.hello.yes-and-numbers.number-recognition-check",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Recognise the next five.",
+          "instruction": "Match the Finnish number words to their digits. Not sure is available for any pair.",
+          "linked": [],
+          "children": [
+            "ex.hello.yes-and-numbers.recognise-six-ten"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.hello.yes-and-numbers.recognise-joo",
+          "lessonId": "lesson.hello.yes-and-numbers",
+          "kind": "multiple_choice",
+          "prompt": "In a conversation, someone agrees by saying Joo. What does it mean here?",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.joo"
+          ],
+          "scored": [
+            "vocab.joo"
+          ],
+          "accepted": [
+            "b"
+          ],
+          "feedback": {
+            "specific": {
+              "a": "Here joo expresses agreement: yes or yeah.",
+              "c": "Here joo expresses agreement: yes or yeah."
+            },
+            "correct": "Joo is a common conversational yes.",
+            "notSure": "Joo means yes here.",
+            "other": "Here joo expresses agreement: yes or yeah."
+          },
+          "intent": "recognition",
+          "demand": "recognition",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Sorry"
+            },
+            {
+              "id": "b",
+              "text": "Yes"
+            },
+            {
+              "id": "c",
+              "text": "Goodbye"
+            }
+          ]
+        },
+        {
+          "id": "ex.hello.yes-and-numbers.choose-yes",
+          "lessonId": "lesson.hello.yes-and-numbers",
+          "kind": "multiple_choice",
+          "prompt": "A colleague asks in English whether you can join a short break. You want to say yes. Which option expresses agreement?",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.kylla",
+            "vocab.joo",
+            "vocab.anteeksi",
+            "vocab.hei"
+          ],
+          "scored": [
+            "vocab.kylla"
+          ],
+          "accepted": [
+            "c"
+          ],
+          "feedback": {
+            "specific": {
+              "a": "Anteeksi means sorry or excuse me. Kyllä expresses agreement.",
+              "b": "Hei is a greeting. Kyllä is the affirmative option here."
+            },
+            "correct": "Kyllä expresses yes here. Joo would also be a possible yes response, but is not an option in this question.",
+            "notSure": "Choose kyllä: yes."
+          },
+          "intent": "recognition",
+          "demand": "contextual recognition",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Anteeksi."
+            },
+            {
+              "id": "b",
+              "text": "Hei!"
+            },
+            {
+              "id": "c",
+              "text": "Kyllä"
+            }
+          ]
+        },
+        {
+          "id": "ex.hello.yes-and-numbers.recognise-one-five",
+          "lessonId": "lesson.hello.yes-and-numbers",
+          "kind": "matching",
+          "prompt": "Match the number words to the digits.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "vocab.yksi",
+            "vocab.kaksi",
+            "vocab.kolme",
+            "vocab.nelja",
+            "vocab.viisi"
+          ],
+          "scored": [
+            "vocab.yksi",
+            "vocab.kaksi",
+            "vocab.kolme",
+            "vocab.nelja",
+            "vocab.viisi"
+          ],
+          "accepted": [
+            "one",
+            "two",
+            "three",
+            "four",
+            "five"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Pair matched.",
+            "notSure": "Look at this pair, then continue."
+          },
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "pairs": [
+            {
+              "id": "one",
+              "left": "one",
+              "leftText": "yksi",
+              "right": "d1",
+              "rightText": "1",
+              "target": "vocab.yksi",
+              "sense": "1",
+              "feedback": "Yksi means one (1).",
+              "confirmation": "Yksi means one (1)."
+            },
+            {
+              "id": "two",
+              "left": "two",
+              "leftText": "kaksi",
+              "right": "d2",
+              "rightText": "2",
+              "target": "vocab.kaksi",
+              "sense": "2",
+              "feedback": "Kaksi means two (2).",
+              "confirmation": "Kaksi means two (2)."
+            },
+            {
+              "id": "three",
+              "left": "three",
+              "leftText": "kolme",
+              "right": "d3",
+              "rightText": "3",
+              "target": "vocab.kolme",
+              "sense": "3",
+              "feedback": "Kolme means three (3).",
+              "confirmation": "Kolme means three (3)."
+            },
+            {
+              "id": "four",
+              "left": "four",
+              "leftText": "neljä",
+              "right": "d4",
+              "rightText": "4",
+              "target": "vocab.nelja",
+              "sense": "4",
+              "feedback": "Neljä means four (4).",
+              "confirmation": "Neljä means four (4)."
+            },
+            {
+              "id": "five",
+              "left": "five",
+              "leftText": "viisi",
+              "right": "d5",
+              "rightText": "5",
+              "target": "vocab.viisi",
+              "sense": "5",
+              "feedback": "Viisi means five (5).",
+              "confirmation": "Viisi means five (5)."
+            }
+          ],
+          "capacity": 5
+        },
+        {
+          "id": "ex.hello.yes-and-numbers.retrieve-three",
+          "lessonId": "lesson.hello.yes-and-numbers",
+          "kind": "text_input",
+          "prompt": "Write this number in Finnish.",
+          "stimulus": "3",
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.kolme"
+          ],
+          "scored": [
+            "vocab.kolme"
+          ],
+          "accepted": [
+            "kolme"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Kolme — three.",
+            "notSure": "The word is kolme.",
+            "other": "3 is kolme. Read the digit before choosing the word."
+          },
+          "intent": "recall",
+          "demand": "controlled production"
+        },
+        {
+          "id": "ex.hello.yes-and-numbers.retrieve-one",
+          "lessonId": "lesson.hello.yes-and-numbers",
+          "kind": "text_input",
+          "prompt": "Write the standard Finnish word for this number.",
+          "stimulus": "1",
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.yksi"
+          ],
+          "scored": [
+            "vocab.yksi"
+          ],
+          "accepted": [
+            "yksi"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Yksi — one.",
+            "notSure": "The word is yksi.",
+            "other": "1 is yksi.",
+            "otherValidForm": {
+              "yks": "Yks is a spoken form. Practise standard yksi here."
+            }
+          },
+          "intent": "recall",
+          "demand": "controlled production"
+        },
+        {
+          "id": "ex.hello.yes-and-numbers.retrieve-five",
+          "lessonId": "lesson.hello.yes-and-numbers",
+          "kind": "text_input",
+          "prompt": "Write the standard Finnish word for this number.",
+          "stimulus": "5",
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.viisi"
+          ],
+          "scored": [
+            "vocab.viisi"
+          ],
+          "accepted": [
+            "viisi"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Viisi — five, with two i letters.",
+            "notSure": "The word is viisi.",
+            "other": "5 is viisi. Keep both i letters.",
+            "near": {
+              "visi": "The written long vowel needs ii: viisi."
+            },
+            "otherValidForm": {
+              "viis": "Viis is used in speech. The standard form practised here is viisi."
+            }
+          },
+          "intent": "recall",
+          "demand": "controlled production"
+        },
+        {
+          "id": "ex.hello.yes-and-numbers.retrieve-two",
+          "lessonId": "lesson.hello.yes-and-numbers",
+          "kind": "text_input",
+          "prompt": "Write the standard Finnish word for this number.",
+          "stimulus": "2",
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.kaksi"
+          ],
+          "scored": [
+            "vocab.kaksi"
+          ],
+          "accepted": [
+            "kaksi"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Kaksi — two.",
+            "notSure": "The word is kaksi.",
+            "other": "2 is kaksi.",
+            "otherValidForm": {
+              "kaks": "Kaks is a spoken form. Practise standard kaksi here."
+            }
+          },
+          "intent": "recall",
+          "demand": "controlled production"
+        },
+        {
+          "id": "ex.hello.yes-and-numbers.retrieve-four",
+          "lessonId": "lesson.hello.yes-and-numbers",
+          "kind": "text_input",
+          "prompt": "Write this number in Finnish.",
+          "stimulus": "4",
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.nelja"
+          ],
+          "scored": [
+            "vocab.nelja"
+          ],
+          "accepted": [
+            "neljä"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Neljä — four.",
+            "notSure": "The word is neljä.",
+            "other": "4 is neljä.",
+            "near": {
+              "nelja": "Use ä at the end: neljä."
+            }
+          },
+          "intent": "recall",
+          "demand": "controlled production"
+        },
+        {
+          "id": "ex.hello.yes-and-numbers.retrieve-kylla",
+          "lessonId": "lesson.hello.yes-and-numbers",
+          "kind": "text_input",
+          "prompt": "Recall the yes response beginning with k. Type the whole word.",
+          "stimulus": "yes · k…",
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "vocab.kylla",
+            "vocab.joo"
+          ],
+          "scored": [
+            "vocab.kylla"
+          ],
+          "accepted": [
+            "kyllä"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Kyllä is the yes form requested here.",
+            "notSure": "The word is kyllä.",
+            "other": "The requested k-form is kyllä.",
+            "otherValidForm": {
+              "joo": "Joo can also mean yes. This question specifically asks for the k-form: kyllä."
+            },
+            "near": {
+              "kylla": "Keep ä: kyllä."
+            }
+          },
+          "intent": "recall",
+          "demand": "cued recall"
+        },
+        {
+          "id": "ex.hello.yes-and-numbers.retrieve-joo",
+          "lessonId": "lesson.hello.yes-and-numbers",
+          "kind": "text_input",
+          "prompt": "Recall the conversational yes response beginning with j. Type the whole word.",
+          "stimulus": "yes / yeah · j…",
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "vocab.joo",
+            "vocab.kylla"
+          ],
+          "scored": [
+            "vocab.joo"
+          ],
+          "accepted": [
+            "joo"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Joo is a common conversational yes.",
+            "notSure": "The word is joo.",
+            "other": "The requested j-form is joo.",
+            "otherValidForm": {
+              "kyllä": "Kyllä can also mean yes. This task requests joo."
+            },
+            "near": {
+              "jo": "The intended yes response has two o letters: joo. Do not remove one."
+            }
+          },
+          "intent": "recall",
+          "demand": "cued recall"
+        },
+        {
+          "id": "ex.hello.yes-and-numbers.recognise-six-ten",
+          "lessonId": "lesson.hello.yes-and-numbers",
+          "kind": "matching",
+          "prompt": "Match each Finnish number to its digit. You do not need to type the words.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "vocab.kuusi",
+            "vocab.seitseman",
+            "vocab.kahdeksan",
+            "vocab.yhdeksan",
+            "vocab.kymmenen"
+          ],
+          "scored": [
+            "vocab.kuusi",
+            "vocab.seitseman",
+            "vocab.kahdeksan",
+            "vocab.yhdeksan",
+            "vocab.kymmenen"
+          ],
+          "accepted": [
+            "six",
+            "seven",
+            "eight",
+            "nine",
+            "ten"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Pair matched.",
+            "notSure": "Look at this pair, then continue."
+          },
+          "intent": "recognition",
+          "demand": "recognition only",
+          "pairs": [
+            {
+              "id": "six",
+              "left": "six",
+              "leftText": "kuusi",
+              "right": "d6",
+              "rightText": "6",
+              "target": "vocab.kuusi",
+              "sense": "6",
+              "feedback": "Kuusi means six (6).",
+              "confirmation": "Kuusi means six (6)."
+            },
+            {
+              "id": "seven",
+              "left": "seven",
+              "leftText": "seitsemän",
+              "right": "d7",
+              "rightText": "7",
+              "target": "vocab.seitseman",
+              "sense": "7",
+              "feedback": "Seitsemän means seven (7).",
+              "confirmation": "Seitsemän means seven (7)."
+            },
+            {
+              "id": "eight",
+              "left": "eight",
+              "leftText": "kahdeksan",
+              "right": "d8",
+              "rightText": "8",
+              "target": "vocab.kahdeksan",
+              "sense": "8",
+              "feedback": "Kahdeksan means eight (8).",
+              "confirmation": "Kahdeksan means eight (8)."
+            },
+            {
+              "id": "nine",
+              "left": "nine",
+              "leftText": "yhdeksän",
+              "right": "d9",
+              "rightText": "9",
+              "target": "vocab.yhdeksan",
+              "sense": "9",
+              "feedback": "Yhdeksän means nine (9).",
+              "confirmation": "Yhdeksän means nine (9)."
+            },
+            {
+              "id": "ten",
+              "left": "ten",
+              "leftText": "kymmenen",
+              "right": "d10",
+              "rightText": "10",
+              "target": "vocab.kymmenen",
+              "sense": "10",
+              "feedback": "Kymmenen means ten (10).",
+              "confirmation": "Kymmenen means ten (10)."
+            }
+          ],
+          "capacity": 5
+        }
+      ],
+      "completion": {
+        "heading": "A small set you can build on.",
+        "body": "You've practised kyllä and joo, retrieved numbers one to five, and met six to ten for recognition. The longer number words can stay recognition-only for now.",
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true
+      }
+    },
+    {
+      "id": "lesson.hello.first-review",
+      "title": "First review",
+      "objective": "Bring your first Finnish words together in a short introduction and everyday responses.",
+      "minutes": [
+        7,
+        10
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.hello.yes-and-numbers"
+      ],
+      "steps": [
+        {
+          "id": "step.hello.first-review.objective",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "Put your first Finnish to use."
+            },
+            {
+              "kind": "text",
+              "text": "First notice two spelling patterns. Then recognise familiar expressions and try a short introduction. You can finish even when some answers need another look."
+            }
+          ],
+          "encounters": [],
+          "linked": []
+        },
+        {
+          "id": "step.hello.first-review.notice-length",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "A doubled vowel matters."
+            },
+            {
+              "kind": "text",
+              "text": "In familiar words such as kiitos and viisi, ii represents a long vowel. Joo has oo. A long vowel is written with the same vowel letter twice; that does not mean two separate syllables. Today you are noticing the spelling. Hearing and practising the sound will need audio later."
+            }
+          ],
+          "encounters": [
+            "grammar.vowel-length-awareness"
+          ],
+          "linked": [
+            "grammar.vowel-length-awareness"
+          ]
+        },
+        {
+          "id": "step.hello.first-review.length-awareness",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.first-review.length-awareness"
+        },
+        {
+          "id": "step.hello.first-review.notice-harmony",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "A small pattern to notice."
+            },
+            {
+              "kind": "text",
+              "text": "In many simple Finnish words, a, o, u belong to one vowel group, and ä, ö, y to another. The vowels e and i can occur with either group: notice i with o in kiitos, and i with ä in minä. This pattern is called vowel harmony. Compounds and borrowed words need more explanation later; you do not need to choose endings yet."
+            }
+          ],
+          "encounters": [
+            "grammar.vowel-harmony-awareness"
+          ],
+          "linked": [
+            "grammar.vowel-harmony-awareness"
+          ]
+        },
+        {
+          "id": "step.hello.first-review.harmony-awareness",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.first-review.harmony-awareness"
+        },
+        {
+          "id": "step.hello.first-review.recognition-return",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.first-review.recognition-return"
+        },
+        {
+          "id": "step.hello.first-review.name-return",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.first-review.name-return"
+        },
+        {
+          "id": "step.hello.first-review.and-return",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.hello.first-review.and-return"
+        },
+        {
+          "id": "step.hello.first-review.unit-capability-check",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Your first Finnish exchange.",
+          "instruction": "Try these short situations without a word bank. Some answers can be expressed in more than one correct way. Use standard Finnish, and choose Not sure whenever you need the model. Trying each task completes the unit; comfortable recall develops over time.",
+          "linked": [],
+          "children": [
+            "ex.hello.first-review.greet-and-introduce",
+            "ex.hello.first-review.thank-after-help",
+            "ex.hello.first-review.polite-interruption",
+            "ex.hello.first-review.change-person",
+            "ex.hello.first-review.name-question-return",
+            "ex.hello.first-review.number-in-context",
+            "ex.hello.first-review.affirmative-response"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.hello.first-review.length-awareness",
+          "lessonId": "lesson.hello.first-review",
+          "kind": "multiple_choice",
+          "prompt": "Which letters in kiitos show a long vowel?",
+          "stimulus": "kiitos",
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "grammar.vowel-length-awareness",
+            "vocab.kiitos"
+          ],
+          "scored": [],
+          "accepted": [
+            "b"
+          ],
+          "feedback": {
+            "specific": {
+              "a": "Look for the doubled vowel: ii in kiitos.",
+              "c": "Look for the doubled vowel: ii in kiitos."
+            },
+            "correct": "The double ii marks a long vowel. This question checks the spelling, not your pronunciation.",
+            "notSure": "The letters are ii.",
+            "other": "Look for the doubled vowel: ii in kiitos."
+          },
+          "intent": "grammar",
+          "demand": "awareness",
+          "choices": [
+            {
+              "id": "a",
+              "text": "k"
+            },
+            {
+              "id": "b",
+              "text": "ii"
+            },
+            {
+              "id": "c",
+              "text": "o"
+            }
+          ],
+          "awareness": true
+        },
+        {
+          "id": "ex.hello.first-review.harmony-awareness",
+          "lessonId": "lesson.hello.first-review",
+          "kind": "multiple_choice",
+          "prompt": "Minä contains i and ä. Does that contradict the vowel-group pattern?",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "grammar.vowel-harmony-awareness",
+            "vocab.mina"
+          ],
+          "scored": [],
+          "accepted": [
+            "c"
+          ],
+          "feedback": {
+            "specific": {
+              "a": "I is one of the vowels that can occur with either group.",
+              "b": "A and ä are different letters. I is what allows this combination."
+            },
+            "correct": "I can occur with either group. Keep ä in minä; it is a different letter from a.",
+            "notSure": "No contradiction: i can occur with either group."
+          },
+          "intent": "grammar",
+          "demand": "awareness",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Yes: i cannot occur with ä"
+            },
+            {
+              "id": "b",
+              "text": "No: a and ä are the same letter"
+            },
+            {
+              "id": "c",
+              "text": "No: i can occur with either group"
+            }
+          ],
+          "awareness": true
+        },
+        {
+          "id": "ex.hello.first-review.recognition-return",
+          "lessonId": "lesson.hello.first-review",
+          "kind": "matching",
+          "prompt": "Recognise these familiar expressions and numbers. Match each to its meaning.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "vocab.tervetuloa",
+            "vocab.nakemiin",
+            "vocab.hyva",
+            "vocab.kuusi",
+            "vocab.seitseman",
+            "vocab.kahdeksan",
+            "vocab.yhdeksan",
+            "vocab.kymmenen"
+          ],
+          "scored": [
+            "vocab.tervetuloa",
+            "vocab.nakemiin",
+            "vocab.hyva",
+            "vocab.kuusi",
+            "vocab.seitseman",
+            "vocab.kahdeksan",
+            "vocab.yhdeksan",
+            "vocab.kymmenen"
+          ],
+          "accepted": [
+            "welcome",
+            "goodbye",
+            "good",
+            "six",
+            "seven",
+            "eight",
+            "nine",
+            "ten"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Pair matched.",
+            "notSure": "Look at this pair, then continue."
+          },
+          "intent": "cumulative",
+          "demand": "recognition only",
+          "pairs": [
+            {
+              "id": "welcome",
+              "left": "welcome",
+              "leftText": "tervetuloa",
+              "right": "meaning-welcome",
+              "rightText": "welcome",
+              "target": "vocab.tervetuloa",
+              "sense": "welcome",
+              "feedback": "Tervetuloa means welcome.",
+              "confirmation": "Tervetuloa means welcome."
+            },
+            {
+              "id": "goodbye",
+              "left": "goodbye",
+              "leftText": "näkemiin",
+              "right": "meaning-goodbye",
+              "rightText": "goodbye",
+              "target": "vocab.nakemiin",
+              "sense": "goodbye",
+              "feedback": "Näkemiin means goodbye.",
+              "confirmation": "Näkemiin means goodbye."
+            },
+            {
+              "id": "good",
+              "left": "good",
+              "leftText": "hyvä",
+              "right": "meaning-good",
+              "rightText": "good",
+              "target": "vocab.hyva",
+              "sense": "good",
+              "feedback": "Hyvä means good.",
+              "confirmation": "Hyvä means good."
+            },
+            {
+              "id": "six",
+              "left": "six",
+              "leftText": "kuusi",
+              "right": "digit-six",
+              "rightText": "6",
+              "target": "vocab.kuusi",
+              "sense": "6",
+              "feedback": "Kuusi is six (6).",
+              "confirmation": "Kuusi is six (6)."
+            },
+            {
+              "id": "seven",
+              "left": "seven",
+              "leftText": "seitsemän",
+              "right": "digit-seven",
+              "rightText": "7",
+              "target": "vocab.seitseman",
+              "sense": "7",
+              "feedback": "Seitsemän is seven (7).",
+              "confirmation": "Seitsemän is seven (7)."
+            },
+            {
+              "id": "eight",
+              "left": "eight",
+              "leftText": "kahdeksan",
+              "right": "digit-eight",
+              "rightText": "8",
+              "target": "vocab.kahdeksan",
+              "sense": "8",
+              "feedback": "Kahdeksan is eight (8).",
+              "confirmation": "Kahdeksan is eight (8)."
+            },
+            {
+              "id": "nine",
+              "left": "nine",
+              "leftText": "yhdeksän",
+              "right": "digit-nine",
+              "rightText": "9",
+              "target": "vocab.yhdeksan",
+              "sense": "9",
+              "feedback": "Yhdeksän is nine (9).",
+              "confirmation": "Yhdeksän is nine (9)."
+            },
+            {
+              "id": "ten",
+              "left": "ten",
+              "leftText": "kymmenen",
+              "right": "digit-ten",
+              "rightText": "10",
+              "target": "vocab.kymmenen",
+              "sense": "10",
+              "feedback": "Kymmenen is ten (10).",
+              "confirmation": "Kymmenen is ten (10)."
+            }
+          ],
+          "capacity": 4
+        },
+        {
+          "id": "ex.hello.first-review.name-return",
+          "lessonId": "lesson.hello.first-review",
+          "kind": "text_input",
+          "prompt": "You are labelling the name field on a simple form. Type the Finnish word ‘name’.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.nimi"
+          ],
+          "scored": [
+            "vocab.nimi"
+          ],
+          "accepted": [
+            "nimi"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Nimi is the word for name.",
+            "notSure": "The label is nimi.",
+            "other": "Use the dictionary word nimi."
+          },
+          "intent": "cumulative",
+          "demand": "controlled production"
+        },
+        {
+          "id": "ex.hello.first-review.and-return",
+          "lessonId": "lesson.hello.first-review",
+          "kind": "text_input",
+          "prompt": "Connect these two names with the Finnish word for ‘and’.",
+          "stimulus": "Leo ___ Aino",
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.ja"
+          ],
+          "scored": [
+            "vocab.ja"
+          ],
+          "accepted": [
+            "ja"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Leo ja Aino — Leo and Aino.",
+            "notSure": "Use ja.",
+            "other": "Ja is the word that joins the names."
+          },
+          "intent": "cumulative",
+          "demand": "controlled production"
+        },
+        {
+          "id": "ex.hello.first-review.greet-and-introduce",
+          "lessonId": "lesson.hello.first-review",
+          "kind": "text_input",
+          "prompt": "Your role-play name is Aino. Greet a neighbour with hei or moi, then write ‘I am Aino’ in standard Finnish.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "vocab.hei",
+            "vocab.moi",
+            "vocab.mina",
+            "vocab.olla",
+            "phrase.olen-slot",
+            "grammar.subject-omission-awareness"
+          ],
+          "scored": [],
+          "accepted": [
+            "hei olen aino",
+            "hei minä olen aino",
+            "moi olen aino",
+            "moi minä olen aino"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "That works as a greeting and an introduction. Minä may be included or left out here.",
+            "notSure": "Try the model Hei! Olen Aino. next time.",
+            "other": "One model is Hei! Olen Aino. Moi! Minä olen Aino. also works. Use olen for your own introduction.",
+            "near": {
+              "hei mina olen aino": "Keep ä in minä, or use the correct shorter introduction Olen Aino.",
+              "moi mina olen aino": "Keep ä in minä, or use the correct shorter introduction Olen Aino."
+            }
+          },
+          "intent": "cumulative",
+          "demand": "contextual production",
+          "capability": "greet-and-introduce"
+        },
+        {
+          "id": "ex.hello.first-review.thank-after-help",
+          "lessonId": "lesson.hello.first-review",
+          "kind": "text_input",
+          "prompt": "Your neighbour helps you find the right entrance. Write a short thank-you in Finnish.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.kiitos"
+          ],
+          "scored": [
+            "vocab.kiitos"
+          ],
+          "accepted": [
+            "kiitos"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Kiitos thanks your neighbour.",
+            "notSure": "The word is kiitos.",
+            "other": "Use kiitos here. Anteeksi would express sorry or excuse me.",
+            "near": {
+              "kitos": "The spelling is kiitos, with ii."
+            }
+          },
+          "intent": "cumulative",
+          "demand": "contextual production",
+          "capability": "polite-thanks"
+        },
+        {
+          "id": "ex.hello.first-review.polite-interruption",
+          "lessonId": "lesson.hello.first-review",
+          "kind": "text_input",
+          "prompt": "You need to interrupt politely before asking for help. Write ‘excuse me’ in Finnish.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.anteeksi"
+          ],
+          "scored": [
+            "vocab.anteeksi"
+          ],
+          "accepted": [
+            "anteeksi"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Anteeksi is a polite way to get attention.",
+            "notSure": "The word is anteeksi.",
+            "other": "Use anteeksi for excuse me. A greeting or a thank-you has a different function.",
+            "near": {
+              "anteksi": "Keep ee: anteeksi."
+            }
+          },
+          "intent": "cumulative",
+          "demand": "contextual production",
+          "capability": "polite-interruption"
+        },
+        {
+          "id": "ex.hello.first-review.change-person",
+          "lessonId": "lesson.hello.first-review",
+          "kind": "transform",
+          "prompt": "Change ‘I am Leo’ to ‘You are Leo.’ Keep the standard pronoun sinä in your answer.",
+          "stimulus": "Minä olen Leo.",
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.mina",
+            "vocab.sina",
+            "vocab.olla",
+            "grammar.olla-present-1sg-2sg"
+          ],
+          "scored": [
+            "grammar.olla-present-1sg-2sg"
+          ],
+          "accepted": [
+            "sinä olet leo"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Sinä olet Leo. Both the pronoun and the verb now refer to you.",
+            "notSure": "The model is Sinä olet Leo.",
+            "other": "Use the model Sinä olet Leo.",
+            "otherValidForm": {
+              "olet leo": "Olet Leo is grammatical, but this particular task asks you to keep sinä: Sinä olet Leo."
+            },
+            "near": {
+              "sina olet leo": "Keep ä in sinä: Sinä olet Leo."
+            },
+            "contains": {
+              "olen": "With sinä, the verb is olet, not olen."
+            }
+          },
+          "intent": "grammar",
+          "demand": "controlled production",
+          "preserve": "Leo",
+          "dimensions": [
+            "person",
+            "verb form"
+          ],
+          "capability": "person-distinction",
+          "dimensionsByAnswer": {
+            "sinä olet leo": {
+              "second-person pronoun": "demonstrated",
+              "second-person verb": "demonstrated"
+            },
+            "olet leo": {
+              "second-person pronoun": "unverified",
+              "second-person verb": "demonstrated"
+            },
+            "sina olet leo": {
+              "second-person pronoun": "difficulty",
+              "second-person verb": "demonstrated"
+            },
+            "sinä olen leo": {
+              "second-person pronoun": "demonstrated",
+              "second-person verb": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.hello.first-review.name-question-return",
+          "lessonId": "lesson.hello.first-review",
+          "kind": "multiple_choice",
+          "prompt": "Someone asks Mikä sinun nimesi on? Which kind of answer are they looking for?",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "phrase.what-is-your-name",
+            "phrase.olen-slot",
+            "vocab.nimi"
+          ],
+          "scored": [
+            "phrase.what-is-your-name"
+          ],
+          "accepted": [
+            "a"
+          ],
+          "feedback": {
+            "specific": {
+              "b": "The question asks What is your name? An introduction such as Olen Leo would answer it.",
+              "c": "The question asks What is your name? An introduction such as Olen Leo would answer it."
+            },
+            "correct": "They are asking for your name.",
+            "notSure": "They want to know your name.",
+            "other": "The question asks What is your name? An introduction such as Olen Leo would answer it."
+          },
+          "intent": "cumulative",
+          "demand": "recognition",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Your name"
+            },
+            {
+              "id": "b",
+              "text": "A number"
+            },
+            {
+              "id": "c",
+              "text": "A goodbye"
+            }
+          ],
+          "capability": "understand-name-question"
+        },
+        {
+          "id": "ex.hello.first-review.number-in-context",
+          "lessonId": "lesson.hello.first-review",
+          "kind": "text_input",
+          "prompt": "Your role-play ticket number is 4. Write the number word in Finnish.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "vocab.nelja"
+          ],
+          "scored": [
+            "vocab.nelja"
+          ],
+          "accepted": [
+            "neljä"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Neljä means four.",
+            "notSure": "Write neljä next time.",
+            "other": "The number is neljä.",
+            "near": {
+              "nelja": "Use ä: neljä."
+            }
+          },
+          "intent": "cumulative",
+          "demand": "contextual production",
+          "capability": "number-in-context"
+        },
+        {
+          "id": "ex.hello.first-review.affirmative-response",
+          "lessonId": "lesson.hello.first-review",
+          "kind": "text_input",
+          "prompt": "A colleague asks in English whether they may join you. Write one of the Finnish yes responses you've learned.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "vocab.kylla",
+            "vocab.joo"
+          ],
+          "scored": [],
+          "accepted": [
+            "kyllä",
+            "joo"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "That is a valid yes response here. Kyllä and joo are both possible.",
+            "notSure": "You can use kyllä or joo.",
+            "other": "A model is kyllä. Joo also expresses yes here.",
+            "near": {
+              "kylla": "Use ä if you choose kyllä. Joo is another correct response."
+            }
+          },
+          "intent": "cumulative",
+          "demand": "contextual production",
+          "capability": "affirmative-response"
+        }
+      ],
+      "completion": {
+        "heading": "Your first Finnish connections.",
+        "body": "You've combined greetings, introductions, polite words and basic numbers. Some answers may still need another look.",
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true
+      }
+    }
+  ],
+  "reviewBank": [
+    {
+      "id": "ex.hello.review.recognise-kuusi",
+      "lessonId": "lesson.hello.yes-and-numbers",
+      "kind": "multiple_choice",
+      "prompt": "Which digit matches the number word kuusi?",
+      "stimulus": null,
+      "hint": null,
+      "reviewCandidate": true,
+      "linked": [
+        "vocab.kuusi"
+      ],
+      "scored": [
+        "vocab.kuusi"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "feedback": {
+        "correct": "Kuusi is six (6).",
+        "specific": {
+          "b": "In this number task, kuusi means six: 6.",
+          "c": "In this number task, kuusi means six: 6."
+        },
+        "notSure": "Kuusi = 6."
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        }
+      ],
+      "demand": "recognition only",
+      "intent": "recognition",
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ]
+    },
+    {
+      "id": "ex.hello.review.recognise-seitseman",
+      "lessonId": "lesson.hello.yes-and-numbers",
+      "kind": "multiple_choice",
+      "prompt": "Which digit matches seitsemän?",
+      "stimulus": null,
+      "hint": null,
+      "reviewCandidate": true,
+      "linked": [
+        "vocab.seitseman"
+      ],
+      "scored": [
+        "vocab.seitseman"
+      ],
+      "accepted": [
+        "b"
+      ],
+      "feedback": {
+        "correct": "Seitsemän is seven (7).",
+        "specific": {
+          "a": "Seitsemän matches 7.",
+          "c": "Seitsemän matches 7."
+        },
+        "notSure": "Seitsemän = 7."
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        }
+      ],
+      "demand": "recognition only",
+      "intent": "recognition",
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ]
+    },
+    {
+      "id": "ex.hello.review.recognise-kahdeksan",
+      "lessonId": "lesson.hello.yes-and-numbers",
+      "kind": "multiple_choice",
+      "prompt": "Which digit matches kahdeksan?",
+      "stimulus": null,
+      "hint": null,
+      "reviewCandidate": true,
+      "linked": [
+        "vocab.kahdeksan"
+      ],
+      "scored": [
+        "vocab.kahdeksan"
+      ],
+      "accepted": [
+        "c"
+      ],
+      "feedback": {
+        "correct": "Kahdeksan is eight (8).",
+        "specific": {
+          "a": "Kahdeksan matches 8.",
+          "b": "Kahdeksan matches 8."
+        },
+        "notSure": "Kahdeksan = 8."
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        }
+      ],
+      "demand": "recognition only",
+      "intent": "recognition",
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ]
+    },
+    {
+      "id": "ex.hello.review.recognise-yhdeksan",
+      "lessonId": "lesson.hello.yes-and-numbers",
+      "kind": "multiple_choice",
+      "prompt": "Which digit matches yhdeksän?",
+      "stimulus": null,
+      "hint": null,
+      "reviewCandidate": true,
+      "linked": [
+        "vocab.yhdeksan"
+      ],
+      "scored": [
+        "vocab.yhdeksan"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "feedback": {
+        "correct": "Yhdeksän is nine (9).",
+        "specific": {
+          "b": "Yhdeksän matches 9.",
+          "c": "Yhdeksän matches 9."
+        },
+        "notSure": "Yhdeksän = 9."
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        }
+      ],
+      "demand": "recognition only",
+      "intent": "recognition",
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ]
+    },
+    {
+      "id": "ex.hello.review.recognise-kymmenen",
+      "lessonId": "lesson.hello.yes-and-numbers",
+      "kind": "multiple_choice",
+      "prompt": "Which digit matches kymmenen?",
+      "stimulus": null,
+      "hint": null,
+      "reviewCandidate": true,
+      "linked": [
+        "vocab.kymmenen"
+      ],
+      "scored": [
+        "vocab.kymmenen"
+      ],
+      "accepted": [
+        "b"
+      ],
+      "feedback": {
+        "correct": "Kymmenen is ten (10).",
+        "specific": {
+          "a": "Kymmenen matches 10.",
+          "c": "Kymmenen matches 10."
+        },
+        "notSure": "Kymmenen = 10."
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        }
+      ],
+      "demand": "recognition only",
+      "intent": "recognition",
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ]
+    },
+    {
+      "id": "ex.hello.review.moi-when-leaving",
+      "lessonId": "lesson.hello.greetings",
+      "kind": "multiple_choice",
+      "prompt": "A friend says Moi! as you leave. What does it mean in this situation?",
+      "stimulus": null,
+      "hint": null,
+      "reviewCandidate": true,
+      "linked": [
+        "vocab.moi"
+      ],
+      "scored": [
+        "vocab.moi"
+      ],
+      "accepted": [
+        "c"
+      ],
+      "feedback": {
+        "correct": "Here, moi is a casual goodbye.",
+        "specific": {
+          "a": "As you leave, moi means bye. In an arrival context it can mean hi.",
+          "b": "As you leave, moi means bye. In an arrival context it can mean hi."
+        },
+        "notSure": "Here, it means bye."
+      },
+      "choices": [
+        {
+          "id": "a",
+          "text": "Welcome"
+        },
+        {
+          "id": "b",
+          "text": "Thank you"
+        },
+        {
+          "id": "c",
+          "text": "Bye"
+        }
+      ],
+      "demand": "recognition only",
+      "intent": "recognition",
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ]
+    }
+  ],
+  "completion": {
+    "heading": "Your first words are in place.",
+    "body": "You've completed Hello. You've practised greeting someone, introducing yourself, responding politely and working with small numbers."
+  }
+}

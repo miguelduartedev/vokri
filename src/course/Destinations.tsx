@@ -4,7 +4,7 @@ import { View } from 'react-native';
 import { useLanguage } from '../cards/discover-controls';
 import { useDailyLearning, localDueTime } from '../cards/use-daily-learning';
 import { openStudy, useLearningAction } from '../cards/study-controls';
-import { openingUnit } from '../domain/course';
+import { openingUnit, unitLessons } from '../domain/course';
 import { languages, type LearningLanguage } from '../domain/languages';
 import { useLearning } from '../learning/provider';
 import { lessonPreview } from '../navigation/destinations';
@@ -26,6 +26,7 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
   const { session, enrolled, introduced, dueWords, nextDueAt } = useDailyLearning(language);
   const { unit, attempt, label: lessonLabel, open } = useLesson(language);
   const { lesson } = unit;
+  const done = store.course.completed(language);
   const preview = () => router.push(lessonPreview(language, lesson.id, 'home'));
   const openCards = () => navigation.navigate('cards');
   const openSession = () =>
@@ -98,7 +99,11 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
     activeLesson &&
     (!session || attempt.updatedAt >= store.course.lastCardsInteraction(session.id));
   const preferCards = !!session && !preferLesson;
-  const preferDue = !session && !activeLesson && dueWords > 0;
+  const preferDue =
+    !session &&
+    !activeLesson &&
+    dueWords > 0 &&
+    (done.size === 0 || done.size === unitLessons(language).length);
   const openLesson = () => run(() => open('home'));
   const title = preferCards
     ? session.phase === 'completed'
@@ -126,10 +131,14 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
               : activeLesson
                 ? 'IN PROGRESS'
                 : attempt
-                  ? 'LESSON COMPLETE'
-                  : 'FIRST LESSON'}
+                  ? 'UNIT 1 COMPLETE'
+                  : done.size
+                    ? 'NEXT LESSON'
+                    : 'FIRST LESSON'}
         </Type>
-        <Type variant="page">{title}</Type>
+        <Type variant="page">
+          {attempt?.status === 'completed' && !preferCards && !preferDue ? unit.unitTitle : title}
+        </Type>
         <Type color={colors.secondary}>
           {preferCards
             ? name + ' flashcards'
@@ -157,7 +166,9 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
           detail={dueWords ? words(dueWords) + ' due' : 'Nothing due'}
           onPress={() => router.navigate('/review')}
         />
-        {!attempt && <ActionRow title="Preview lesson" detail={lesson.title} onPress={preview} />}
+        {!attempt && !done.size && (
+          <ActionRow title="Preview lesson" detail={lesson.title} onPress={preview} />
+        )}
       </View>
       {!!error && <Type accessibilityRole="alert">{error}</Type>}
     </ShellPage>
@@ -178,12 +189,15 @@ export function Course() {
 }
 function CourseOverview({ language }: { language: LearningLanguage }) {
   const { colors } = useTheme();
-  const { unit, attempt, label, open } = useLesson(language);
+  const { unit, label, open } = useLesson(language);
   const { run, error } = useLearningAction();
-  const { lesson } = unit;
+  const { course } = useLearning();
+  const units = unitLessons(language),
+    done = course.completed(language);
+  const number = units.indexOf(unit) + 1;
   return (
     <ShellPage language={language}>
-      <View style={{ gap: 8 }}>
+      <View style={{ gap: 6 }}>
         <Type variant="eyebrow" color={colors.secondary}>
           {'YOUR COURSE   /   ' + languages[language].name.toUpperCase()}
         </Type>
@@ -195,33 +209,58 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
         </Type>
       </View>
       <Surface>
-        <Type variant="eyebrow" color={colors.secondary}>
-          UNIT 01 · {unit.unitTitle.toUpperCase()}
-        </Type>
-        <Type variant="page">{lesson.title}</Type>
-        <Type>{lesson.objective}</Type>
-        <Type variant="caption" color={colors.secondary}>
-          Lesson 1.1 ·{' '}
-          {attempt?.status === 'completed' ? 'Completed' : attempt ? 'In progress' : 'Available'} ·{' '}
-          {lesson.minutes.join('–')} min
+        <Type variant="eyebrow">{done.size === units.length ? 'UNIT 1 COMPLETE' : 'UNIT 01'}</Type>
+        <Type variant="page">{unit.unitTitle}</Type>
+        <Type>{unit.lesson.objective}</Type>
+        <Type variant="caption">
+          Lesson 1.{number} · {unit.lesson.title} · {unit.lesson.minutes.join('–')} min
         </Type>
         <Button label={label} onPress={() => run(() => open('course'))} />
-        {!!error && <Type accessibilityRole="alert">{error}</Type>}
-        <Button
-          variant="secondary"
-          label="Preview lesson"
-          onPress={() => router.push(lessonPreview(language, lesson.id, 'course'))}
-        />
+        {number === 1 && (
+          <Button
+            variant="secondary"
+            label="Preview lesson"
+            onPress={() => router.push(lessonPreview(language, unit.lesson.id, 'course'))}
+          />
+        )}
       </Surface>
-      <View style={{ gap: 8 }}>
-        <Type variant="eyebrow" color={colors.secondary}>
-          LATER IN THIS UNIT
+      <View>
+        <Type variant="eyebrow">
+          {unit.unitTitle.toUpperCase()} · {done.size} OF {units.length} LESSONS COMPLETE
         </Type>
-        <Type variant="section">{unit.laterLessonTitles.join('  ·  ')}</Type>
-        <Type variant="caption" color={colors.secondary}>
-          These lessons are written and will be available in a later release.
-        </Type>
+        {units.map(({ lesson }, i) => {
+          const current = course.current(language, lesson.id);
+          const eligible = lesson.prerequisites.every((id) => done.has(id));
+          const status =
+            current?.status === 'active'
+              ? 'In progress'
+              : done.has(lesson.id)
+                ? 'Completed'
+                : eligible
+                  ? 'Available'
+                  : 'Locked';
+          const detail = 'Lesson 1.' + (i + 1) + ' · ' + status;
+          return eligible ? (
+            <ActionRow
+              key={lesson.id}
+              title={lesson.title}
+              detail={detail}
+              onPress={() => run(() => open('course', lesson.id))}
+            />
+          ) : (
+            <View
+              key={lesson.id}
+              accessible
+              accessibilityState={{ disabled: true }}
+              style={{ paddingVertical: 12, borderBottomWidth: 1, borderColor: colors.border }}
+            >
+              <Type variant="label">{lesson.title}</Type>
+              <Type variant="caption">{detail}</Type>
+            </View>
+          );
+        })}
       </View>
+      {!!error && <Type accessibilityRole="alert">{error}</Type>}
     </ShellPage>
   );
 }

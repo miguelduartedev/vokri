@@ -402,7 +402,7 @@ Completing Unit 1 means all required steps and checkpoint responses have been at
 **Lesson-completion heading:** “Your first Finnish connections.”  
 **Body:** “You've combined greetings, introductions, polite words and basic numbers. Some answers may still need another look.”  
 **Unit-completion heading:** “Your first words are in place.”  
-**Body:** “You've completed Hello. You've practised greeting someone, introducing yourself, responding politely and working with small numbers. Words and patterns will keep returning in Review.”  
+**Body:** “You've completed Hello. You've practised greeting someone, introducing yourself, responding politely and working with small numbers.”
 **Primary CTA:** “Continue to Unit 2” only when Unit 2 is actually available. Otherwise **“Back to course.”** Secondary **“Back to course”** when the primary exists. No fake Unit 2 screen or hard-coded Unit 4 completion.
 
 ## Part III — Independently authored scheduled-Review variants

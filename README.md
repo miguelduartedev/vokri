@@ -1,6 +1,6 @@
 # Vokri
 
-Vokri is an offline Finnish and Swedish learning app with an English interface. Cards supports vocabulary study in both languages. Home, Course, Review and Library share the same learner profile. Each language has a playable first A1 lesson that resumes from local storage. [Opening lessons and recovery](docs/handoff/unified-vokri/v03-playable-bilingual-lessons.md)
+Vokri is an offline Finnish and Swedish learning app with an English interface. Cards supports vocabulary study in both languages. Home, Course, Review and Library share the same learner profile. Each language has five playable Hello lessons. Lessons resume from the saved turn, including unfinished constructions and matching boards. [Hello units and recovery](docs/handoff/unified-vokri/v04-complete-bilingual-hello-units.md)
 
 To receive one offline study reminder for both languages, open **Settings → Reminders**, turn on **Daily reminder**, allow notifications and choose a local time. [Daily reminder behaviour](docs/handoff/vokri-cards/daily-reminders.md)
 
@@ -24,7 +24,7 @@ Open the project in a compatible Expo Go client for SDK 58. Scan the Metro QR co
 
 - Choose Finnish (Suomi) or Swedish (Svenska) on first launch. Continue saves the choice on the device. Returning learners land on Home after recovery and preference hydration. A daily reminder opens Cards → Today.
 - Open Cards for Today, Discover and My Words. Today’s first-use action opens Discover. Discover offers curated decks, topic browsing, search, tier filters and word details for the active language.
-- Start the opening lesson from Home or Course. Save and leave between steps or while feedback is open. Library marks the expressions you have reached. Review uses the scheduled Cards queue for the selected language.
+- Start or resume a lesson from Home or Course. Completing a lesson unlocks the next one in Hello. Swedish also offers a second registration scenario after unit completion. Library marks the expressions you have reached. Review uses the scheduled Cards queue for the selected language.
 - Add a word or choose members of a curated deck. Learn New offers up to five enrolled words in recognition, production or mixed direction. Reveal, rate, and optionally revisit. Today restores an unfinished session or its completion summary after restart.
 - Open Settings from the header. Switch language from the header chip or Settings, and choose System, Light or Dark appearance. Changing language preserves appearance. Discover starts a fresh browsing context for the selected language.
 - The native UI uses bundled Newsreader and Inter, local design icons, safe areas, scalable text and accessible selection controls. [Font licenses](assets/licenses) · [Multilingual design addendum](docs/handoff/vokri-cards/vokri-cards-multilingual-implementation-addendum.md)

@@ -3,8 +3,25 @@ import type { CourseUnit } from './schema';
 
 export type Lesson = CourseUnit['lesson'];
 export type Exercise = Lesson['exercises'][number];
+const id = z.string().min(1).max(200);
+const shortIds = z.array(id).max(64);
+export const endpoint = z.strictObject({ side: z.enum(['left', 'right']), id });
+export const pairAnswer = z.strictObject({ first: endpoint, second: id.nullable() });
+export type Endpoint = z.infer<typeof endpoint>;
 export const checkpointSchema = z.strictObject({
-  version: z.literal(1),
+  version: z.union([z.literal(1), z.literal(2)]),
+  edits: z.int().nonnegative().optional(),
+  tokens: shortIds.optional(),
+  board: z
+    .strictObject({
+      right: shortIds,
+      resolved: shortIds,
+      helped: shortIds,
+      selected: endpoint.nullable(),
+    })
+    .optional(),
+  variant: z.enum(['workshop', 'library']).optional(),
+  disclosed: shortIds.optional(),
   stepId: z.string().min(1).max(200),
   child: z.int().min(0).max(100),
   order: z.array(z.string().max(200)).max(64),
@@ -16,13 +33,18 @@ export const checkpointSchema = z.strictObject({
 });
 export type Checkpoint = z.infer<typeof checkpointSchema>;
 
-export function exerciseAt(lesson: Lesson, stepId: string, child: number) {
+export function exerciseAt(
+  lesson: Lesson,
+  stepId: string,
+  child: number,
+  variant?: Checkpoint['variant'],
+) {
   const step = lesson.steps.find((s) => s.id === stepId);
   const id =
     step?.kind === 'exercise'
       ? step.exerciseId
       : step?.kind === 'checkpoint'
-        ? step.children[child]
+        ? (variant === 'library' ? step.parallel : step.children)?.[child]
         : undefined;
   return id ? lesson.exercises.find((e) => e.id === id) : undefined;
 }
@@ -50,6 +72,8 @@ const modality = z.enum([
   'independent_retrieval',
   'supported_recognition',
   'supported_production',
+  'guided_construction',
+  'transformation',
 ]);
 export const outcomeSchema = z.strictObject({
   classification,
@@ -59,10 +83,21 @@ export const outcomeSchema = z.strictObject({
   assisted: z.boolean(),
   revision: z.int().positive(),
   scorer: z.literal(1),
+  capability: z
+    .strictObject({
+      turn: id,
+      result: z.enum(['demonstrated', 'difficulty', 'unverified']),
+      assisted: z.boolean(),
+    })
+    .optional(),
+  awareness: z.boolean().optional(),
+  dimensions: z.record(id, z.enum(['demonstrated', 'difficulty', 'unverified'])).optional(),
+  pair: z.strictObject({ id, sense: id, forced: z.boolean() }).optional(),
   observations: z
     .array(
       z.strictObject({
         target: z.string().max(200),
+        form: id.optional(),
         evidence: z.enum(['demonstrated', 'difficulty', 'unverified']),
         modality,
         assisted: z.boolean(),
@@ -84,7 +119,21 @@ export function evaluate(
 ): Outcome {
   if (expectedId !== exercise.id || exercise.lessonId !== lesson.id)
     throw new Error('This exercise has changed.');
+  if (exercise.kind === 'matching') throw Error('Select a pair.');
   const choice = exercise.kind === 'multiple_choice';
+  const tokens =
+    exercise.kind === 'token_build' && raw !== null
+      ? z.array(id).max(64).parse(JSON.parse(raw))
+      : null;
+  if (
+    exercise.kind === 'token_build' &&
+    tokens &&
+    (!exercise.sequences.some((s) => tokens.length >= s.length) ||
+      new Set(tokens).size !== tokens.length ||
+      tokens.some((t) => !exercise.tokens.some((x) => x.id === t)))
+  )
+    throw Error('Finish the construction.');
+
   const normalize = (v: string) => (choice ? v : normalizeResponse(v, lesson.normalization));
   if (
     raw !== null &&
@@ -97,6 +146,9 @@ export function evaluate(
   const keyed = (map?: Record<string, string>) =>
     Object.entries(map ?? {}).find(([k]) => normalize(k) === answer)?.[1];
   const fb = exercise.feedback;
+  const component = Object.entries(fb.contains ?? {}).find(([key]) =>
+    tokens ? tokens.includes(key) : answer.split(' ').includes(key),
+  )?.[1];
   const model = choice
     ? exercise.choices.find((c) => c.id === exercise.accepted[0])!.text
     : exercise.accepted[0];
@@ -104,7 +156,11 @@ export function evaluate(
   if (raw === null) {
     kind = 'not_sure';
     feedback = fb.notSure;
-  } else if (exercise.accepted.some((a) => normalize(a) === answer)) {
+  } else if (
+    exercise.kind === 'token_build'
+      ? exercise.sequences.some((seq) => JSON.stringify(seq) === JSON.stringify(tokens))
+      : exercise.accepted.some((a) => normalize(a) === answer)
+  ) {
     kind = 'accepted';
     feedback = fb.correct;
   } else if (keyed(fb.near)) {
@@ -113,9 +169,9 @@ export function evaluate(
   } else if (keyed(fb.otherValidForm)) {
     kind = 'alternative';
     feedback = keyed(fb.otherValidForm)!;
-  } else if (keyed(fb.specific) || choice) {
+  } else if (keyed(fb.specific) || component || choice || exercise.kind === 'token_build') {
     kind = 'conflict';
-    feedback = keyed(fb.specific) ?? model;
+    feedback = keyed(fb.specific) ?? component ?? fb.other ?? model;
   } else {
     kind = 'unresolved';
     feedback = fb.other ?? model;
@@ -127,9 +183,13 @@ export function evaluate(
       : 'written_recognition'
     : assisted
       ? 'supported_production'
-      : exercise.demand === 'cued recall'
-        ? 'cued_retrieval'
-        : 'independent_retrieval';
+      : exercise.kind === 'token_build'
+        ? 'guided_construction'
+        : exercise.kind === 'transform'
+          ? 'transformation'
+          : exercise.demand === 'cued recall'
+            ? 'cued_retrieval'
+            : 'independent_retrieval';
   const evidence =
     kind === 'accepted'
       ? 'demonstrated'
@@ -144,34 +204,160 @@ export function evaluate(
     assisted,
     revision,
     scorer: 1,
-    observations: exercise.scored.map((target) => ({ target, evidence, modality: mode, assisted })),
+    ...(exercise.capability
+      ? { capability: { turn: exercise.capability, result: evidence, assisted } }
+      : {}),
+    ...(exercise.awareness ? { awareness: true } : {}),
+    ...(raw !== null && exercise.dimensionsByAnswer?.[answer]
+      ? { dimensions: exercise.dimensionsByAnswer[answer] }
+      : {}),
+    observations: exercise.scored.map((target) => ({
+      target,
+      ...(exercise.scoredForm ? { form: exercise.scoredForm } : {}),
+      evidence,
+      modality: mode,
+      assisted,
+    })),
     canRetry: kind !== 'accepted',
     canContinue: true,
   };
 }
 
+export function shuffle<T>(items: T[]) {
+  const order = [...items];
+  for (let i = order.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [order[i], order[j]] = [order[j], order[i]];
+  }
+  return order;
+}
 export function enterStep(
   lesson: Lesson,
   stepId: string,
   child = 0,
   acknowledged: string[] = [],
   skipped: string[] = [],
+  variant?: Checkpoint['variant'],
 ): Checkpoint {
-  const exercise = exerciseAt(lesson, stepId, child);
-  const order = exercise?.kind === 'multiple_choice' ? exercise.choices.map((c) => c.id) : [];
-  for (let i = order.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [order[i], order[j]] = [order[j], order[i]];
-  }
-  return {
-    version: 1,
+  const step = lesson.steps.find((s) => s.id === stepId)!;
+  const route = step.kind === 'checkpoint' && step.parallel ? (variant ?? 'workshop') : undefined;
+  const ex = exerciseAt(lesson, stepId, child, route);
+  const cp: Checkpoint = {
+    version: lesson.revision ? 2 : 1,
     stepId,
     child,
-    order,
+    order: [],
     draft: '',
     responses: 0,
     pending: false,
     acknowledged,
     skipped,
+  };
+  if (route) cp.variant = route;
+  if (step.kind === 'checkpoint' && (route || step.facts)) {
+    cp.disclosed = (route === 'library' ? step.parallel! : step.children).slice(0, child);
+  }
+  if (ex?.kind === 'multiple_choice') cp.order = shuffle(ex.choices.map((c) => c.id));
+  if (ex?.kind === 'token_build') {
+    cp.order = ex.tokens.map((t) => t.id);
+    cp.tokens = [];
+  }
+  if (ex?.kind === 'matching') {
+    cp.order = [];
+    const right: string[] = [];
+    for (let i = 0; i < ex.pairs.length; i += ex.capacity) {
+      const page = ex.pairs.slice(i, i + ex.capacity);
+      cp.order.push(...shuffle(page.map((p) => p.left)));
+      right.push(...shuffle(page.map((p) => p.right)));
+    }
+    cp.board = { right, resolved: [], helped: [], selected: null };
+  }
+  return cp;
+}
+export type Matching = Extract<Exercise, { kind: 'matching' }>;
+export function boardPage(ex: Matching, cp: Checkpoint, pendingPair?: string) {
+  const board = cp.board!;
+  const first = cp.order.findIndex((left) => {
+    const id = ex.pairs.find((p) => p.left === left)!.id;
+    return pendingPair ? id === pendingPair : !board.resolved.includes(id);
+  });
+  const start = ex.capacity * Math.floor((first < 0 ? cp.order.length - 1 : first) / ex.capacity);
+  return {
+    left: cp.order.slice(start, start + ex.capacity),
+    right: board.right.slice(start, start + ex.capacity),
+  };
+}
+export function evaluatePair(
+  ex: Matching,
+  cp: Checkpoint,
+  raw: string,
+  revision: number,
+  priorHelp = false,
+): Outcome {
+  const { first, second } = pairAnswer.parse(JSON.parse(raw)),
+    board = cp.board!;
+  const page = boardPage(ex, cp),
+    other = first.side === 'left' ? 'right' : 'left';
+  const pair = ex.pairs.find((p) => p[first.side] === first.id);
+  if (!pair || !page[first.side].includes(first.id) || board.resolved.includes(pair.id))
+    throw Error('Unavailable pair');
+  if (
+    second !== null &&
+    (!page[other].includes(second) ||
+      ex.pairs.some((p) => p[other] === second && board.resolved.includes(p.id)))
+  )
+    throw Error('Unavailable endpoint');
+  const forced =
+    page.left.filter((left) => !board.resolved.includes(ex.pairs.find((p) => p.left === left)!.id))
+      .length === 1;
+  const kind = second === null ? 'not_sure' : pair[other] === second ? 'accepted' : 'conflict';
+  const assisted = forced || second === null || priorHelp || board.helped.includes(pair.id);
+  const mode = assisted ? 'supported_recognition' : 'written_recognition';
+  return {
+    classification: kind,
+    model: pair.leftText + ' — ' + pair.rightText,
+    feedback: kind === 'accepted' ? (pair.confirmation ?? ex.feedback.correct) : pair.feedback,
+    modality: mode,
+    assisted,
+    revision,
+    scorer: 1,
+    pair: { id: pair.id, sense: pair.sense, forced },
+    observations: pair.target
+      ? [
+          {
+            target: pair.target,
+            assisted,
+            modality: mode,
+            evidence:
+              kind === 'accepted'
+                ? 'demonstrated'
+                : kind === 'not_sure'
+                  ? 'unverified'
+                  : 'difficulty',
+          },
+        ]
+      : [],
+    canRetry: kind === 'conflict',
+    canContinue: true,
+  };
+}
+export function applyPair(ex: Matching, cp: Checkpoint, result: Outcome) {
+  const board = cp.board!,
+    id = result.pair!.id;
+  const helped = new Set(board.helped);
+  if (result.classification !== 'accepted') {
+    helped.add(id);
+    // The model names both endpoints. With two choices left it also identifies the other relation.
+    const page = boardPage(ex, cp);
+    const remaining = ex.pairs.filter(
+      (p) => page.left.includes(p.left) && !board.resolved.includes(p.id),
+    );
+    if (remaining.length === 2) for (const p of remaining) helped.add(p.id);
+  }
+  return {
+    ...board,
+    selected: null,
+    resolved: result.classification === 'conflict' ? board.resolved : [...board.resolved, id],
+    helped: [...helped],
   };
 }
