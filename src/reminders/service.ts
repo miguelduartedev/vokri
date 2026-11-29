@@ -33,6 +33,10 @@ function matches(request: NotificationRequest, desired: DailyReminder, zone?: st
 
 type Status = 'checking' | 'off' | 'scheduled' | 'quiet' | 'denied' | 'unrequested' | 'failed';
 
+// On Android 14 a system force-stop clears AlarmManager but keeps Expo's request
+// store. Only the first enabled reconciliation per process needs to rearm it.
+let confirmedAndroidAlarm = false;
+
 async function reconcile(desired: DailyReminder, ask: boolean): Promise<Status> {
   const api = notifications();
   const pending = async () => (await api.getAllScheduledNotificationsAsync()).filter(owned);
@@ -79,7 +83,7 @@ async function reconcile(desired: DailyReminder, ask: boolean): Promise<Status> 
   for (const extra of existing.filter(item => item.identifier !== identifier)) {
     await api.cancelScheduledNotificationAsync(extra.identifier);
   }
-  if (!existing.some(item => matches(item, desired, zone))) {
+  if ((Platform.OS === 'android' && !confirmedAndroidAlarm) || !existing.some(item => matches(item, desired, zone))) {
     await api.scheduleNotificationAsync({
       identifier, content: { title, body, sound: 'default', data: { kind: identifier, ...(zone && { zone }) } },
       trigger: { type: api.SchedulableTriggerInputTypes.DAILY, hour: desired.hour, minute: desired.minute, channelId },
@@ -87,6 +91,7 @@ async function reconcile(desired: DailyReminder, ask: boolean): Promise<Status> 
   }
   const actual = await pending();
   if (actual.length !== 1 || !matches(actual[0], desired, zone)) throw new Error('Schedule unconfirmed');
+  if (Platform.OS === 'android') confirmedAndroidAlarm = true;
   return quiet ? 'quiet' : 'scheduled';
 }
 

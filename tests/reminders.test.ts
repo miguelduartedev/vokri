@@ -69,6 +69,12 @@ it('honours a blocked Android channel and accepts native daily-trigger readback'
     api.setNotificationChannelAsync.mockResolvedValueOnce({ importance: 2 });
     await reminders.refresh(enabled);
     expect(reminders.snapshot()).toBe('denied');
+    pending.set('vokri.daily-study', {
+      identifier: 'vokri.daily-study',
+      content: { title: 'A little progress every day.', body: 'Take a few minutes to practise your Finnish or Swedish vocabulary.',
+        data: { kind: 'vokri.daily-study', zone: Intl.DateTimeFormat().resolvedOptions().timeZone } },
+      trigger: { type: 'daily', hour: 19, minute: 0 },
+    }); // Expo retained this request across a force-stop. The OS dropped the actual alarm.
     api.scheduleNotificationAsync.mockImplementationOnce(async request => {
       pending.set(request.identifier!, request);
       return request.identifier;
