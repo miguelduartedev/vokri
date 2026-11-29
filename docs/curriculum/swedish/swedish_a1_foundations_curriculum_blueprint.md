@@ -29,7 +29,7 @@ Only the supplied chapter overview is used for Rivstart sequencing. All situatio
 
 The enclosing unit is the parent. A number such as 4.3 is a display reference in this edition. The full semantic ID, scoped to Swedish, survives a change of order. The opening sentence sets the dominant objective and names the starting language. The practice paragraph gives the route from a meaningful model to a changed situation. **Exit** describes the last observation and where the target returns. A unit check expands its final lesson. Time ranges allow for reading, guided decisions, retrieval and feedback. They are estimates for one sitting, untested with novices. Split at the change from guided to unprompted work if a learner needs a pause.
 
-**P/R/↑** means first productive targets, first recognition-only introductions, and promotions already included in P. These are provisional lemma budgets. A displayed Swedish expression can contain a useful form outside the budget as supplied support. Each unit identifies representative candidates, recurring words, support and editorial gaps. The [Milestone 03 allocation](vocabulary/a1_foundations_vocabulary_allocation.md) now supplies the stable IDs, current lesson budgets and assessed forms. The estimates in the lesson headers and workload ledger below preserve the original planning baseline. Each lesson's speech note proposes a text observation or an audio/partner extension under the [speech evidence rules](#pronunciation-and-spoken-language).
+**P/R/↑** means first productive targets, first recognition-only introductions, and promotions already included in P. These are provisional lemma budgets. A displayed Swedish expression can contain a useful form outside the budget as supplied support. Each unit identifies representative candidates, recurring words, support and editorial gaps. The [Milestone 03 allocation](vocabulary/a1_foundations_vocabulary_allocation.md) now supplies the stable IDs, current lesson budgets and assessed forms. Units 4 and 5 use the allocated lesson budgets and manuscript duration estimates. Other lesson headers preserve the original planning baseline. Each lesson's speech note proposes a text observation or an audio/partner extension under the [speech evidence rules](#pronunciation-and-spoken-language).
 
 ## Unit 1 · Hello!
 
@@ -157,7 +157,7 @@ Choose the card that fits the answer. Remove the question cue, obtain the missin
 
 **Language boundary.** Teach each count noun with its article and one attested definite singular. Introduce *och/men* in linked statements. Notice *den/det* pointing back to a known thing. *Det är …* identifies something before its gender need be known. Reuse *har* first as a heard/read form. Defer full plural patterns, ownership agreement and independent choice of referential pronouns.
 
-**Vocabulary.** P candidates include *en nyckel, ett kort, en bok, en penna, ett rum, en, ett, ha, och, men*. Promote *här* and *ha*. R candidates include *ett kvitto, den, det* and extra labels at reception. Reuse *var, inte, jag* and the name frames. Supply names of desks, rooms and people. *Kort* here is a card. Its unrelated adjective sense would need separate treatment.
+**Vocabulary.** P candidates include *en nyckel, ett kort, en bok, en penna, ett rum, en, ett, ha, och, men*. Promote *här* and *ha*. R candidates include *ett kvitto, det* and extra labels at reception. Standalone *den* enters as pronoun-reference grammar. Reuse *var, inte, jag* and the name frames. Supply names of desks, rooms and people. *Kort* here is a card. Its unrelated adjective sense would need separate treatment.
 
 #### 3.1 · Identify an object on the desk
 
@@ -215,13 +215,13 @@ Match notes to objects, then hide the examples. Introduce another item and give 
 
 `unit.daily-timetable` · Order 4 · Chapter 3 · Requires U2 questions and U3 object reference · **I can confirm a place and time and tell someone when my routine starts.**
 
-**Language boundary.** Keep address numbers, clock readings, subject-first routines, time-first routines and arrival instructions in successive lessons. Introduce whole-hour time and a bounded imperative. Recognise *halv nio* with a clock face. *Hur dags?* can remain a fixed alternative to *När …?* Retrieve *den/det* with a clear object antecedent. Defer quarter-hours, general command formation and fronted clauses. Time spent here pays off again when a friend changes a plan in U7. The extra lesson gives the learner an intervening task between guided inversion and its independent transfer check.
+**Language boundary.** Keep address numbers, clock readings, subject-first routines, time-first routines and arrival instructions in successive lessons. Introduce whole-hour time and a bounded imperative. Recognise *halv nio* with a clock face. *Hur dags?* can remain a fixed alternative to *När …?* Rehearse and retrieve referring *den* with one clear en-word antecedent. Keep referring *det* receptive. Defer quarter-hours, general command formation and fronted clauses. Time spent here pays off again when a friend changes a plan in U7. The extra lesson gives the learner an intervening task between guided inversion and its independent transfer check.
 
 **Vocabulary.** P candidates include *en adress, en gata, börja, sluta, vänta, klocka, åtta, nio, hemma*. Promote *sju* and *jobba*. Practise referential *den* as a grammar target. R candidates include *tjugo, halv, läsa*, additional times and reception labels. Reuse *bo, här, ett kort, en nyckel*. Proper street names and unfamiliar suite numbers are support. *Klockan* in a time expression links to the clock lemma. Numerals serve the task and do not constitute a complete number syllabus.
 
 #### 4.1 · Find the right entrance
 
-`lesson.daily-timetable.find-the-address` · 5–7 min · P/R/↑ 5/2/0
+`lesson.daily-timetable.find-the-address` · 7–11 min · P/R/↑ 5/2/0
 
 Use U2 home and U3 identification frames to match a written address. Two entrances read *Storgatan 7* and *Storgatan 17*. Introduce a small digit–word set with a model, including *två* for retrieval and *sju* and *tjugo* for recognition. Supply other numbers as printed digits.
 
@@ -231,7 +231,7 @@ Match a short note to a door label. Switch street names while holding the number
 
 #### 4.2 · Check the start time
 
-`lesson.daily-timetable.check-a-start-time` · 6–8 min · P/R/↑ 5/2/1
+`lesson.daily-timetable.check-a-start-time` · 8–12 min · P/R/↑ 5/2/1
 
 Use 4.1 numbers with U2 direct questions to establish a whole-hour start. *När börjar du? – Klockan sju.* Promote *sju*. Pair *halv nio* with 08.30 on a visual morning clock. The hour named is the approaching hour.
 
@@ -241,7 +241,7 @@ Match times to clock faces, choose the fitting question, then write a new whole-
 
 #### 4.3 · Say when your working day begins
 
-`lesson.daily-timetable.describe-a-routine` · 6–8 min · P/R/↑ 5/2/1
+`lesson.daily-timetable.describe-a-routine` · 7–11 min · P/R/↑ 4/2/1
 
 Attach known clock phrases to an ordinary subject-first statement. *Jag börjar klockan åtta. Jag jobbar hemma.* Promote *jobba* from 2.1. Read *Jag läser hemma* on a second person's card. The time may come at the end.
 
@@ -251,27 +251,27 @@ Match a schedule to a speaker, build one subject-first line with a known verb, t
 
 #### 4.4 · Put an event under its time
 
-`lesson.daily-timetable.lead-with-the-time` · 7–9 min · P/R/↑ 3/1/0
+`lesson.daily-timetable.lead-with-the-time` · 8–13 min · P/R/↑ 2/1/0
 
 Reuse 4.3 words to organise two lines on a timetable by time. Compare *Jag börjar klockan åtta* and *Klockan åtta börjar jag*. Bracket [Klockan åtta] [börjar] [jag]. One group occupies the first place. The verb that carries the time of the action comes next.
 
-First move the whole time group as one token. Contrast a second subject, then complete a line with only its opening supplied. Retain only three new P slots and one R slot for this lesson. **Exit.** Given *Klockan nio …* and a new schedule, write the rest without verb/subject tokens. A natural subject-first response can serve a general time question. Recheck after 4.5.
+First move the whole time group as one token. Contrast a second subject, then complete a line with only its opening supplied. Keep the new lexical load to *slutar* and *nio* for production and *sent* for recognition. **Exit.** Given *Klockan nio …* and a new schedule, write the rest without verb/subject tokens. A natural subject-first response can serve a general time question. Recheck after 4.5.
 
 **Speech.** Pause after the full example and tap its stressed hour. Brackets show structure, not obligatory pauses in speech. **Editorial check.** Verify all token orders against the specified opening and the facts. Never use a literal ‘second word’ key.
 
 #### 4.5 · Act on a meeting instruction
 
-`lesson.daily-timetable.follow-arrival-instructions` · 6–8 min · P/R/↑ 6/3/1
+`lesson.daily-timetable.follow-arrival-instructions` · 9–13 min · P/R/↑ 4/2/0
 
 Use 3.3 known objects and 4.1 places to work out where to wait. *Vänta här. Nyckeln är på bordet. Den är här.* Practise referential *den* through the pronoun-reference task. Its catalogue determiner is allocated separately in 5.2. Supply *bordet* as a labelled location. Contrast the model instruction with *Jag väntar här*.
 
-Choose the waiting place, identify the noun *den* refers to, then give the rehearsed instruction for a different meeting spot using a supplied place. Allow pointing in the comprehension part. **Exit.** Follow an instruction with no new verb, then recall *Vänta här* as a whole direction. For the promoted pronoun, name the key and ask for a second line beginning with “it” without a pronoun choice. Carry it into 4.6 and later travel U13. Unfamiliar command forms stay supplied.
+Choose the waiting place, identify the noun *den* refers to, then give the rehearsed instruction for a different meeting spot using a supplied place. Allow pointing in the comprehension part. **Exit.** Follow an instruction with no new verb, then recall *Vänta här* as a whole direction. For the grammar check, name the key and ask for a second line beginning with “it” without a pronoun choice. Carry it into 4.6 and later travel U13. Unfamiliar command forms stay supplied.
 
-**Speech.** Optional pair task asks a listener to go to the indicated spot. Listen for the stressed location. **Editorial check.** Select a single plausible antecedent. Keep six P candidates concrete, including the promotion, and move unused labels to support if pacing slows.
+**Speech.** Optional pair task asks a listener to go to the indicated spot. Listen for the stressed location. **Editorial check.** Select a single plausible antecedent. Use the four allocated P targets *vänta, dörr, på, fem* and two R labels *port, plats*. Supply *väntar* and *bordet*.
 
 #### 4.6 · Confirm when and where to meet
 
-`lesson.daily-timetable.confirm-an-arrival` · 7–9 min · P/R/↑ 0/0/0
+`lesson.daily-timetable.confirm-an-arrival` · 7–11 min · P/R/↑ 0/0/0
 
 Combine the separate address, time and ordering tasks from 4.1–5. A schedule gives *Storgatan 8* and *09.00*. A classmate asks *När börjar du?* Give the time, then add one routine entry when the timetable provides its time-first opening.
 
@@ -291,7 +291,7 @@ Read the note and choose a meeting point. Hide the worked sentences and supply t
 
 #### 5.1 · Find a suitable item on a menu
 
-`lesson.cafe-and-market.read-a-menu` · 6–8 min · P/R/↑ 6/4/0
+`lesson.cafe-and-market.read-a-menu` · 7–11 min · P/R/↑ 4/3/0
 
 Bring U3 noun labels and U4 numeric labels to a café board. *kaffe med mjölk*, *vatten*, *en bulle*. Read a customer note *Jag vill köpa en bulle* as a supplied example. Compare *kaffe* on the board with an order *En kaffe, tack* for one serving.
 
@@ -301,7 +301,7 @@ Match a customer preference to a menu line. With a model, select the right item,
 
 #### 5.2 · Choose this item at the counter
 
-`lesson.cafe-and-market.point-to-an-item` · 6–8 min · P/R/↑ 6/3/0
+`lesson.cafe-and-market.point-to-an-item` · 8–12 min · P/R/↑ 3/2/0
 
 Use U3 second mentions and 5.1 café nouns to point out the intended item. *Den här bullen, tack. Det här brödet, tack.* The item is identifiable and takes its familiar definite form. Teach the two complete noun pairs before combining them with the pointer.
 
@@ -311,7 +311,7 @@ Choose the item nearest the indicated customer, then assemble a pointing phrase 
 
 #### 5.3 · Say how many you want
 
-`lesson.cafe-and-market.order-a-quantity` · 7–9 min · P/R/↑ 6/3/1
+`lesson.cafe-and-market.order-a-quantity` · 9–14 min · P/R/↑ 3/2/1
 
 Combine U4 small numbers with a 5.1 item to request a quantity. *Jag vill ha två bullar.* Compare *en bulle/två bullar* and *ett ägg/två ägg*. Promote *köpa* in *Jag vill köpa två ägg*. After *vill* the following verb stays in its base form. Offer *Jag skulle vilja ha …* as a whole alternative.
 
@@ -321,7 +321,7 @@ Match order slips to items, swap the quantity in a model and transform a single 
 
 #### 5.4 · Check the price and pay
 
-`lesson.cafe-and-market.check-price-and-pay` · 6–8 min · P/R/↑ 6/2/1
+`lesson.cafe-and-market.check-price-and-pay` · 10–15 min · P/R/↑ 5/2/1
 
 Use U2 questions, U3 *kort* and the U4 number set to finish a transaction. *Vad kostar det? – Tjugo kronor. Kan jag betala med kort? Ett kvitto, tack.* Promote *kvitto* from the reception label. After *kan* use *betala* in its base form.
 
@@ -331,7 +331,7 @@ Match quoted totals with price tags, choose the question about payment and build
 
 #### 5.5 · Complete a second purchase
 
-`lesson.cafe-and-market.make-a-purchase` · 7–9 min · P/R/↑ 0/0/0
+`lesson.cafe-and-market.make-a-purchase` · 8–12 min · P/R/↑ 0/0/0
 
 Use 5.1–4 with a different counter and a different quantity. A stall lists *ett ägg* and *en bulle*. A note asks for two buns. *Två bullar, tack* completes the order even without a full sentence.
 
@@ -583,24 +583,24 @@ Use the short stations below with a pause between situations. First identify the
 
 ## Stage workload ledger
 
-**Current allocation.** Milestone 03 resolves 183 distinct IDs across these lessons. The 106 direct productive introductions and 11 promotions yield 117 productive targets. Of the 77 recognition-first introductions, 66 stay receptive. For current unit and lesson figures, teaching forms and the decision on referential *den*, use the [allocation ledger and report](vocabulary/a1_foundations_vocabulary_allocation.md). The tables below record the Milestone 02 estimates.
+**Current allocation.** Milestone 03 resolves 183 distinct IDs across these lessons. The 106 direct productive introductions and 11 promotions yield 117 productive targets. Of the 77 recognition-first introductions, 66 stay receptive. For current unit and lesson figures, teaching forms and the decision on referential *den*, use the [allocation ledger and report](vocabulary/a1_foundations_vocabulary_allocation.md). The unit totals below follow the merged allocation. The per-lesson examples retain their planning context outside Units 4 and 5.
 
 A first production target enters the **teaching budget** when its meaning and form start to receive productive practice. Instruction still begins with meaning and guidance. R is the first time an item becomes a recognition target. A recognition-only word has a receptive check and no required spelling task. A promotion uses one P slot after an earlier R encounter. Previously used words can appear many times at zero new cost. Support such as a place name is available in the task and carries no recall expectation. One lemma underlies *jobbar/jobbade*, one noun underlies *nyckel/nyckeln*. Frames and sound observations have separate budgets.
 
 | Unit | Lessons | P incl. ↑ | R | ↑ | P to date | Recognition-only to date | Distinct to date |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 5 | 16 | 8 | 1 | 16 | 7 | 23 |
-| 2 | 5 | 20 | 10 | 1 | 36 | 16 | 52 |
-| 3 | 5 | 20 | 8 | 2 | 56 | 22 | 78 |
-| 4 | 6 | 24 | 10 | 3 | 80 | 29 | 109 |
-| 5 | 5 | 24 | 12 | 2 | 104 | 39 | 143 |
-| 6 | 5 | 22 | 10 | 2 | 126 | 47 | 173 |
-| 7 | 5 | 18 | 8 | 0 | 144 | 55 | 199 |
-| 8 | 5 | 22 | 10 | 1 | 166 | 64 | 230 |
-| 9 | 5 | 14 | 8 | 0 | 180 | 72 | 252 |
-| **Stage** | **46** | **180** | **84** | **12** | **180** | **72** | **252** |
+| 1 | 5 | 9 | 9 | 1 | 9 | 8 | 17 |
+| 2 | 5 | 17 | 11 | 1 | 26 | 18 | 44 |
+| 3 | 5 | 13 | 8 | 2 | 39 | 24 | 63 |
+| 4 | 6 | 20 | 9 | 2 | 59 | 31 | 90 |
+| 5 | 5 | 15 | 9 | 2 | 74 | 38 | 112 |
+| 6 | 5 | 14 | 8 | 2 | 88 | 44 | 132 |
+| 7 | 5 | 7 | 8 | 0 | 95 | 52 | 147 |
+| 8 | 5 | 15 | 9 | 1 | 110 | 60 | 170 |
+| 9 | 5 | 7 | 6 | 0 | 117 | 66 | 183 |
+| **Stage** | **46** | **117** | **77** | **11** | **117** | **66** | **183** |
 
-**Per lesson.** Candidate pairs illustrate the first productive and receptive roles in that lesson. Promotions are included on the P side. The next column gives material to retrieve and supplied context. Extra candidate words need their own meaningful introduction before any check. Numbers in the last column point to the construction roadmap. A dash means no new family or promotion. The budget does not require authors to fill a gap with an unreviewed word. Direct P introductions number 168. Together with 84 recognition-first introductions they make 252 distinct targets.
+**Per lesson.** Units 4 and 5 use the current allocation. Other rows are historical planning examples. Candidate pairs illustrate the first productive and receptive roles in that lesson. Promotions are included on the P side. The next column gives material to retrieve and supplied context. Extra candidate words need their own meaningful introduction before any check. Numbers in the last column point to the construction roadmap. A dash means no new family or promotion. The budget does not require authors to fill a gap with an unreviewed word. Use the allocation ledger for the current role and ID at every lesson.
 
 | Lesson | New P incl. ↑ | New R | Candidate promoted | Candidate P / R examples | Reuse / support | New frame families |
 |---|---:|---:|---|---|---|---|
@@ -616,19 +616,19 @@ A first production target enters the **teaching budget** when its meaning and fo
 | 2.5 | 0 | 0 | — | — | direct questions / badges | — |
 | 3.1 | 5 | 2 | *här* | en nyckel, här / ha | är, här / reception desk | 11 |
 | 3.2 | 5 | 2 | *ha* | ha, en bok / ett kvitto | noun–article pairs / claim labels | 12 |
-| 3.3 | 5 | 2 | — | där, ligga / den, det | known object / location key | — |
+| 3.3 | 5 | 2 | — | där, ligga / det | known object / location key | — |
 | 3.4 | 5 | 2 | — | men, sakna / borta | har, inte / checklist | 13 |
 | 3.5 | 0 | 0 | — | — | two mentions / claimant names | — |
 | 4.1 | 5 | 2 | — | en adress, två / sju, tjugo | bor / street names | — |
 | 4.2 | 5 | 2 | *sju* | sju, börja / halv | small numbers / clock faces | 14–15 |
-| 4.3 | 5 | 2 | *jobba* | jobba, hemma / läsa | present subjects / roster | — |
-| 4.4 | 3 | 1 | — | sluta, nio / sent | subject-first routine / pictograms | — |
-| 4.5 | 6 | 3 | *den* | vänta, den / en port | known objects / room label | 16 |
+| 4.3 | 4 | 2 | *jobba* | jobba, hemma / läsa | present subjects / roster | — |
+| 4.4 | 2 | 1 | — | sluta, nio / sent | subject-first routine / pictograms | — |
+| 4.5 | 4 | 2 | — | vänta, på / en port | known key / bordet | 16 |
 | 4.6 | 0 | 0 | — | — | arrival instruction / new address | — |
-| 5.1 | 6 | 4 | — | kaffe, vatten / köpa, en fika | articles / menu names | 17 |
-| 5.2 | 6 | 3 | — | en bulle, bröd / ost | known forms / stall diagram | — |
-| 5.3 | 6 | 3 | *köpa* | köpa, vilja / smör | two / order slip | 18–19 |
-| 5.4 | 6 | 2 | *kvitto* | betala, ett kvitto / pengar | card noun / higher figures | 20–21 |
+| 5.1 | 4 | 3 | — | kaffe, vatten / köpa, en fika | articles / menu names | 17 |
+| 5.2 | 3 | 2 | — | en bulle, bröd / ost | known forms / stall diagram | — |
+| 5.3 | 3 | 2 | *köpa* | köpa, vilja / dricka | two / order slip | 18–19 |
+| 5.4 | 5 | 2 | *kvitto* | betala, ett kvitto / pengar | card noun / higher figures | 20–21 |
 | 5.5 | 0 | 0 | — | — | orders and prices / stall name | — |
 | 6.1 | 6 | 3 | *läsa* | läsa, tycka / se | base verbs / activity icons | 22 |
 | 6.2 | 5 | 2 | — | rolig, ett spel / ny | gender and plurals / titles | — |
@@ -651,9 +651,9 @@ A first production target enters the **teaching budget** when its meaning and fo
 | 9.4 | 3 | 2 | — | fortfarande, också / en relation | object and owner / badge | — |
 | 9.5 | 0 | 0 | — | — | all nine units / station cards | — |
 
-**Promotion routes.** Proposed R → P paths are *bra* 1.1→1.3, *namn* 1.2→2.1, *här* 2.2→3.1, *ha* 3.1→3.2, *sju* 4.1→4.2, *jobba* 2.1→4.3, *den* 3.3→4.5, *köpa* 5.1→5.3, *kvitto* 3.2→5.4, *läsa* 4.3→6.1, *se* 6.1→6.4 and *vän* 2.1→8.1. Give the earlier word a receptive decision, such as locating the receipt among found objects or selecting the profile of a friend. At the later lesson provide a new model, prompt a change, then remove it before recording retrieval. If a sense fails editorial checking, replace its slot or lower the total in the next allocation.
+**Promotion routes.** The allocated R → P paths are *bra* 1.1→1.3, *namn* 1.2→2.1, *här* 2.2→3.1, *ha* 3.1→3.2, *sju* 4.1→4.2, *jobba* 2.1→4.3, *köpa* 5.1→5.3, *kvitto* 3.2→5.4, *läsa* 4.3→6.1, *se* 6.1→6.4 and *vän* 2.1→8.1. Give the earlier word a receptive decision, such as locating the receipt among found objects or selecting the profile of a friend. At the later lesson provide a new model, prompt a change, then remove it before recording retrieval. Referring *den* progresses from comprehension in 3.3 to bounded grammar production in 4.5. The lexical determiner starts in 5.2.
 
-**Pacing.** The 37 teaching lessons average 4.9 first productive targets. The nine transfer lessons introduce none. The U4 word-order lesson budgets three productive targets and reuses its two verbs. The U8 agreement lesson keeps the noun phrase available while the adjective changes. U9 uses 14 new P across its first four lessons and leaves its final stations free of new words. Start with a few model turns and two to four meaningful decisions before asking for recall. Count each match and each typed clause as learner work. If two tries still require seeing the model, shorten the set or plan a return. The word budgets are planning ceilings pending trials.
+**Pacing.** The 37 teaching lessons average about 3.2 first productive targets. The nine transfer lessons introduce none. The U4 word-order lesson adds two productive targets and reuses familiar verbs. The U8 agreement lesson keeps the noun phrase available while the adjective changes. U9 uses seven new P across its first four lessons and leaves its final stations free of new words. Start with a few model turns and two to four meaningful decisions before asking for recall. Count each match and each typed clause as learner work. If two tries still require seeing the model, shorten the set or plan a return. The word budgets are planning ceilings pending trials.
 
 ## Catalogue feasibility and unresolved senses
 
@@ -666,7 +666,7 @@ Read the 2,000-row Swedish source, its English and Swedish examples, POS, topics
 | *en bulle*, rank 892, and *en krona*, rank 1,070, lack enriched paradigms. *Kaffe*, rank 150, has a mass-noun display flag. | Verify *bullen/bullar* and price forms. Preserve the bare catalogue display for the substance. Teach *en kaffe* in the counter context of one serving. For bread distinguish a substance from a loaf. |
 | *En fika*, rank 143, is a noun in the catalogue. The verb *resa*, rank 172, has a gloss that also says “trip”. | Treat *ta en fika* as a noun construction. Do not attach the verb ‘have coffee’ to that row, or the noun ‘a trip’ to *resa*. SAOL records separate noun and verb entries for *fika*. [SAOL, fika](https://svenska.se/?activeTab=saol&q=Fikat) |
 | *Ett spel*, rank 757, and *spela*, rank 824, are separate entries. *Glasögon*, rank 1,003, has a plural-use flag. | Distinguish game and play. If glasses appear among found items, supply the plural or leave it out of early article questions. |
-| *Den*, rank 9, is labelled determiner and its gloss includes referring “it”. *Det* has several different uses. *Skola*, rank 129, is the school noun. | Review referential *den* before promotion. Explicitly mark identifying *det*, referring *det* and the demonstrative as different uses. Teach future *ska* as a construction. Never resolve it to the school noun by spelling. |
+| *Den*, rank 9, is labelled determiner and its gloss includes referring “it”. *Det* has several different uses. *Skola*, rank 129, is the school noun. | Teach referential *den* through grammar in 3.3 and 4.5. Allocate the determiner separately in 5.2. Explicitly mark identifying *det*, referring *det* and the demonstrative as different uses. Teach future *ska* as a construction. Never resolve it to the school noun by spelling. |
 | No exact lemma *stava*, *hej då*, *granne* or *ska* appears in the current CSV. *Igår* is the catalogue lemma for the time adverb. | The spelling question and the farewell can be taught as whole turns. Supply *granne* if a caption needs it. Preserve the catalogue identity when teaching *i går*. Check written variants, multiword entries and genuine gaps before linking. |
 
 Use each existing opaque word ID exactly as assigned once M03 resolves the intended sense. Keep noun gender attached to count-noun learning forms. Keep mass and plural-only uses natural. Raw CSV examples sometimes use more advanced grammar than the lesson, even where the word itself is suitable. Use original, reviewed course examples at the intended level. The examples here are proposed teaching contexts, independent of catalogue approval.
