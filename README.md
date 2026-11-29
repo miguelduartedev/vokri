@@ -2,6 +2,8 @@
 
 Vokri Cards is a local-first flashcards app for learners of Finnish and Swedish. Its interface is English. Today offers daily reviews and new words from your enrolled vocabulary. Each recall direction has its own offline schedule. Full Vokri, the future structured-course product, will reuse the vocabulary, learning-domain, persistence and design foundations.
 
+For standalone installation on a personal iPhone, see the [personal iPhone installation, renewal and update guide](docs/handoff/vokri-cards/personal-ios-installation.md).
+
 ## Run on a phone or emulator
 
 Use Node **24.22.2** and npm **11.19.1**. The lockfile resolves Expo **58.1.0**, React Native **0.88.1**, React **19.3.0** and Expo Router **58.0.33**. Install native packages with `npx expo install` so Expo selects compatible versions. Expo Router’s dependency tree uses the matching React DOM peer. Application targets are Android and iOS.
