@@ -1,3 +1,4 @@
+import { cardsRoutes } from '@/navigation/destinations';
 import { useEffect, useRef, useState } from 'react';
 import { BackHandler } from 'react-native';
 import { countLabel, FilePanel } from '@/cards/portability-panel';
@@ -135,7 +136,7 @@ export default function ImportVocabulary() {
           <Button
             label={target === language ? 'Open My Words' : 'Back to Settings'}
             onPress={() =>
-              target === language ? router.dismissTo('/my-words') : router.dismissTo('/settings')
+              target === language ? router.dismissTo(cardsRoutes.myWords) : router.dismissTo('/settings')
             }
           />
         </>

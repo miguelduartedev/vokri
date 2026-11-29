@@ -1,3 +1,5 @@
+import { bilingualInventory } from './backup-inventory';
+import { openingUnit } from '@/domain/course';
 import { testDatabase } from './learning-db';
 import path from 'node:path';
 import { AppState } from 'react-native';
@@ -64,8 +66,8 @@ it('shows no destination while hydrating, then restores Swedish directly', async
   await act(async () =>
     resolve(JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'dark' })),
   );
-  await screen.findByText('Explore Swedish words');
-  expect(screen).toHavePathname('/today');
+  await screen.findByText('Preview lesson');
+  expect(screen).toHavePathname('/home');
   expect(screen.queryByText('Continue with Finnish')).toBeNull();
 });
 
@@ -80,11 +82,12 @@ it('onboards, navigates three tabs, switches from Settings and the header, and r
   await screen.findByText(/could not be saved/);
   expect(screen).toHavePathname('/language-selection');
   await fireEvent.press(screen.getByText('Continue with Swedish'));
+  await fireEvent.press(await screen.findByLabelText('Cards'));
   await fireEvent.press(await screen.findByText('Explore Swedish words'));
-  expect(screen).toHavePathname('/discover');
+  expect(screen).toHavePathname('/cards/discover');
   expect(screen.getByText('Swedish Essentials')).toBeOnTheScreen();
   await fireEvent.press(screen.getByLabelText('My Words'));
-  expect(screen).toHavePathname('/my-words');
+  expect(screen).toHavePathname('/cards/my-words');
   expect(screen.getByText('Your Swedish words will live here.')).toBeOnTheScreen();
   await fireEvent.press(screen.getByLabelText('Settings'));
   await fireEvent.press(screen.getByLabelText('Appearance, System'));
@@ -94,7 +97,7 @@ it('onboards, navigates three tabs, switches from Settings and the header, and r
   await fireEvent.press(screen.getByLabelText('Learning language, Swedish · Svenska'));
   await fireEvent.press(await screen.findByRole('radio', { name: 'Finnish, Suomi' }));
   await fireEvent.press(await screen.findByLabelText('Back'));
-  expect(screen).toHavePathname('/my-words');
+  expect(screen).toHavePathname('/cards/my-words');
   await fireEvent.press(screen.getByLabelText('Learning language, Finnish'));
   await fireEvent.press(await screen.findByRole('radio', { name: 'Swedish, Svenska' }));
   await waitFor(() =>
@@ -113,8 +116,8 @@ it('retries a failed storage read and continues with Finnish on a fresh installa
   expect(AsyncStorage.setItem).not.toHaveBeenCalled();
   await fireEvent.press(screen.getByText('Try again'));
   await fireEvent.press(await screen.findByText('Continue with Finnish'));
-  expect(await screen.findByText('Explore Finnish words')).toBeOnTheScreen();
-  expect(screen).toHavePathname('/today');
+  expect(await screen.findByText('Preview lesson')).toBeOnTheScreen();
+  expect(screen).toHavePathname('/home');
 });
 
 it('opens a real curated deck, returns to its list, and preserves a catalogue query across word detail', async () => {
@@ -168,7 +171,7 @@ it('recovers from an unknown vocabulary reference without creating learner recor
     preferencesKey,
     JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'system' }),
   );
-  await renderRouter(routes, { initialUrl: '/discover/word/unknown?language=sv' });
+  await renderRouter(routes, { initialUrl: '/cards/discover/word/unknown?language=sv' });
   await fireEvent.press(await screen.findByText('Back to Discover'));
   expect(await screen.findByText('Swedish Essentials')).toBeOnTheScreen();
   expect(await AsyncStorage.getAllKeys()).toEqual([preferencesKey]);
@@ -241,7 +244,7 @@ it('studies an enrolled Swedish word in production and restores the actual compl
   expect(mockPlayCue.mock.calls.flat()).toEqual(['Almost', 'Knew It', 'complete']);
   expect(Haptics.notificationAsync).toHaveBeenCalledTimes(1);
   await fireEvent.press(screen.getByText('Back to Today'));
-  expect(screen).toHavePathname('/today');
+  expect(screen).toHavePathname('/cards/today');
   expect(
     mockDatabase.getAllSync(
       'SELECT direction,pass,rating FROM learning_evidence_v1 ORDER BY sequence',
@@ -714,7 +717,7 @@ it('opens Today for a reminder tap after hydration and preserves a revealed sess
   expect(notificationApi.clearLastNotificationResponse).not.toHaveBeenCalled();
   await act(async () => finish(JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'system' })));
   await screen.findByText('Explore Finnish words');
-  expect(screen).toHavePathname('/today');
+  expect(screen).toHavePathname('/cards/today');
   const store = await openLearningStore();
   await act(async () => {
     store.enrol('fi', ['vocab.hei']);
@@ -727,7 +730,7 @@ it('opens Today for a reminder tap after hydration and preserves a revealed sess
   const cards = store.cards(session.id);
   await act(async () => deliver(tapResponse(101)));
   await screen.findByText('Resume session');
-  expect(screen).toHavePathname('/today');
+  expect(screen).toHavePathname('/cards/today');
   expect(store.current('fi')).toEqual(session);
   expect(store.cards(session.id)).toEqual(cards);
   await fireEvent.press(await screen.findByLabelText('Settings'));
@@ -737,7 +740,7 @@ it('opens Today for a reminder tap after hydration and preserves a revealed sess
 
 it('keeps the switch off until opted in, shows external denial and reconciles on foreground', async () => {
   await AsyncStorage.setItem(preferencesKey, JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'system' }));
-  const changes = jest.spyOn(AppState, 'addEventListener');
+  const changes = jest.mocked(AppState.addEventListener);
   await renderRouter(routes, { initialUrl: '/settings' });
   const toggle = await screen.findByRole('switch', { name: 'Daily reminder' });
   expect(toggle.props.value).toBe(false);
@@ -755,5 +758,146 @@ it('keeps the switch off until opted in, shows external denial and reconciles on
   await fireEvent(screen.getByRole('switch', { name: 'Daily reminder' }), 'valueChange', false);
   await waitFor(() => expect(pending.size).toBe(0));
   expect(screen.queryByText('Reminder time')).toBeNull();
-  changes.mockRestore();
+
+});
+
+function databaseRows() {
+  const tables = mockDatabase.getAllSync<{ name: string }>(
+    "SELECT name FROM sqlite_master WHERE type='table' ORDER BY name",
+  );
+  return Object.fromEntries(tables.map(({ name }) => [
+    name, mockDatabase.getAllSync('SELECT * FROM "' + name + '" ORDER BY rowid'),
+  ]));
+}
+
+it('browses both previews and references without changing bilingual learning, sessions, or reminder settings', async () => {
+  const prefs = {
+    schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'dark',
+    dailyReminder: { enabled: true, hour: 9, minute: 25 }, directions: { fi: 'production', sv: 'mixed' },
+  };
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify(prefs));
+  const store = await openLearningStore();
+  bilingualInventory(store);
+  const before = databaseRows();
+  await renderRouter(routes);
+  expect(await screen.findByText('Resume session')).toBeOnTheScreen();
+  for (const tab of ['Home', 'Course', 'Cards', 'Review', 'Library']) {
+    expect(screen.getByLabelText(tab)).toBeOnTheScreen();
+  }
+  await fireEvent.press(screen.getByText('Preview lesson'));
+  expect(await screen.findByText('A few words you can use today.')).toBeOnTheScreen();
+  await fireEvent.press(screen.getByLabelText('Close lesson preview'));
+  expect(screen).toHavePathname('/home');
+  await fireEvent.press(screen.getByLabelText('Course'));
+  await fireEvent.press(screen.getByLabelText('Learning language, Finnish'));
+  await fireEvent.press(await screen.findByRole('radio', { name: 'Swedish, Svenska' }));
+  await screen.findByText('Meet at the door');
+  await fireEvent.press(screen.getByText('Preview lesson'));
+  expect(await screen.findByText(/In stressed tack/)).toBeOnTheScreen();
+  expect(screen.queryByText(openingUnit('sv').lesson.exercises[0].prompt)).toBeNull();
+  await fireEvent.press(screen.getByLabelText('Close lesson preview'));
+  expect(screen).toHavePathname('/course');
+  await fireEvent.press(screen.getByLabelText('Library'));
+  await fireEvent.press(await screen.findByText('Useful expressions'));
+  await screen.findByText('Hur mår du?');
+  await fireEvent.press(screen.getByLabelText('Home'));
+  await screen.findByText('View session summary');
+  await fireEvent.press(screen.getByLabelText('Learning language, Swedish'));
+  await fireEvent.press(await screen.findByRole('radio', { name: 'Finnish, Suomi' }));
+  await screen.findByText('Resume session');
+  expect(databaseRows()).toEqual(before);
+  expect(JSON.parse((await AsyncStorage.getItem(preferencesKey))!)).toEqual(prefs);
+});
+
+it('retains Discover when revisiting Cards, then overrides it for a Swedish reminder without writing study data', async () => {
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'system' }));
+  await renderRouter(routes, { initialUrl: '/discover' });
+  await screen.findByText('Swedish Essentials');
+  await fireEvent.press(screen.getByLabelText('Home'));
+  await fireEvent.press(screen.getByLabelText('Cards'));
+  await screen.findByText('Swedish Essentials');
+  const before = databaseRows();
+  await act(async () => deliver(tapResponse(202)));
+  await screen.findByText('Explore Swedish words');
+  expect(screen).toHavePathname('/cards/today');
+  expect(databaseRows()).toEqual(before);
+});
+
+it.each(['/lesson/sv/lesson.first-meetings.greet-a-classmate', '/lesson/fi/lesson.hello.i-am-you-are'])(
+  'returns an unavailable or foreign preview to the active course (%s)', async initialUrl => {
+    await AsyncStorage.setItem(preferencesKey, JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'system' }));
+    await renderRouter(routes, { initialUrl });
+    await screen.findByText('Preview lesson');
+    expect(screen).toHavePathname('/course');
+    expect(screen.queryByText('Meet at the door')).toBeNull();
+  },
+);
+
+it('counts distinct due words and resumes the same frozen review across Review and Home', async () => {
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'system' }));
+  const store = await openLearningStore();
+  store.enrol('fi', ['vocab.hei']);
+  store.start('fi', { kind: 'today' }, 'recognition');
+  const initial = store.current('fi')!.id;
+  const card = store.cards(initial)[0];
+  store.present('fi', initial, card);
+  store.reveal('fi', initial, card);
+  store.rate('fi', initial, card, 'Knew It');
+  store.next('fi', initial, card);
+  store.dismiss('fi', initial);
+  mockDatabase.execSync("UPDATE review_state SET dueAt=0 WHERE languageId='fi'");
+  expect(store.today('fi').due).toHaveLength(2);
+  await renderRouter(routes);
+  await screen.findByText('Review 1 word');
+  await fireEvent.press(screen.getByLabelText('Review'));
+  await screen.findByText('1 word');
+  await fireEvent.press(screen.getByText('Start review'));
+  await screen.findByLabelText('Close flashcards');
+  const review = store.current('fi')!;
+  expect(review.mode).toBe('review_due');
+  const frozen = store.cards(review.id);
+  await fireEvent.press(screen.getByLabelText('Close flashcards'));
+  await fireEvent.press(await screen.findByText('Leave session'));
+  expect(screen).toHavePathname('/review');
+  await fireEvent.press(screen.getByLabelText('Home'));
+  await fireEvent.press(await screen.findByText('Resume session'));
+  await screen.findByText('Resume flashcards');
+  expect(store.current('fi')).toEqual(review);
+  expect(store.cards(review.id)).toEqual(frozen);
+  await fireEvent.press(screen.getByLabelText('Close flashcards'));
+  expect(screen).toHavePathname('/home');
+});
+
+it.each([
+  ['/discover/word/sv-bok-9992bfa7?language=fi', '/cards/discover'],
+  ['/discover/deck/no-such-deck?language=sv', '/cards/discover'],
+  ['/my-words/deleted?language=fi', '/cards/my-words/collections'],
+])('resolves an invalid legacy link %s safely', async (initialUrl, safe) => {
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'system' }));
+  await renderRouter(routes, { initialUrl });
+  await waitFor(() => expect(screen).toHavePathname(safe));
+  expect(mockDatabase.getAllSync('SELECT * FROM sessions')).toEqual([]);
+});
+
+it('keeps the nested search when visiting another Cards destination or the global Library', async () => {
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'system' }));
+  await renderRouter(routes, { initialUrl: '/discover/all?language=sv' });
+  await fireEvent.changeText(await screen.findByLabelText('Search Swedish or English'), 'en bok');
+  await fireEvent.press(screen.getByLabelText('My Words'));
+  await fireEvent.press(screen.getByLabelText('Library'));
+  await fireEvent.press(screen.getByLabelText('Cards'));
+  expect(screen).toHavePathname('/cards/my-words');
+  await fireEvent.press(screen.getByLabelText('Discover'));
+  await screen.findByDisplayValue('en bok');
+  expect(screen).toHavePathname('/cards/discover/all');
+});
+
+it('lets an unconsumed Swedish reminder override ordinary cold startup at the root', async () => {
+  retain(tapResponse(303));
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'light' }));
+  await renderRouter(routes);
+  await screen.findByText('Explore Swedish words');
+  expect(screen).toHavePathname('/cards/today');
+  expect(notificationApi.clearLastNotificationResponse).toHaveBeenCalledTimes(1);
+  expect(mockDatabase.getAllSync('SELECT * FROM enrolments')).toEqual([]);
 });

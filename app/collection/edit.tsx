@@ -1,3 +1,4 @@
+import { cardsRoutes } from '@/navigation/destinations';
 import { useActionAlert } from '@/ui/alert';
 import { Redirect, router, useLocalSearchParams, usePreventRemove } from 'expo-router';
 import { useState, useRef } from 'react';
@@ -12,9 +13,9 @@ export default function EditCollection() {
   const p = useLocalSearchParams<{ language: string; id?: string; picker?: string }>(),
     language = useLanguage(),
     store = useCollectionStore();
-  if (!language || p.language !== language) return <Redirect href="/my-words/collections" />;
+  if (!language || p.language !== language) return <Redirect href={cardsRoutes.collections} />;
   const original = p.id ? store.collection(language, p.id) : undefined;
-  if (p.id && !original) return <Redirect href="/my-words/collections" />;
+  if (p.id && !original) return <Redirect href={cardsRoutes.collections} />;
   return (
     <Form
       key={language + (p.id ?? 'new')}
@@ -97,7 +98,7 @@ function Form({
         variant="secondary"
         label="Cancel"
         onPress={() =>
-          router.canGoBack() ? router.back() : router.replace('/my-words/collections')
+          router.canGoBack() ? router.back() : router.replace(cardsRoutes.collections)
         }
       />
     </PersonalPage>

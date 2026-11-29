@@ -6,7 +6,7 @@ import { Control, Icon, Wordmark } from '../ui/primitives';
 import { LanguageChip, LanguageSheet, useSheetTrigger } from '../ui/preferences';
 import { useTheme } from '../ui/theme';
 
-export function CardsHeader({ language }: { language: LearningLanguage }) {
+export function Masthead({ language }: { language: LearningLanguage }) {
   const { colors } = useTheme();
   const { store } = usePreferences();
   const sheet = useSheetTrigger();
@@ -21,7 +21,7 @@ export function CardsHeader({ language }: { language: LearningLanguage }) {
         paddingVertical: 8,
       }}
     >
-      <Wordmark />
+      <Wordmark unified />
       <View style={{ flexDirection: 'row', gap: 8, flexWrap: 'wrap' }}>
         <LanguageChip language={language} trigger={sheet.trigger} onPress={sheet.show} />
         <Control

@@ -1,3 +1,4 @@
+import { cardsRoutes } from '@/navigation/destinations';
 import { useActionAlert } from '@/ui/alert';
 import { Redirect, router, useLocalSearchParams, usePreventRemove } from 'expo-router';
 import { useMemo, useState } from 'react';
@@ -17,12 +18,12 @@ export default function PickerRoute() {
   const p = useLocalSearchParams<{ language: string; collectionId?: string; wordId?: string }>(),
     language = useLanguage(),
     store = useCollectionStore();
-  if (!language || language !== p.language) return <Redirect href="/my-words/collections" />;
-  if (!!p.collectionId === !!p.wordId) return <Redirect href="/my-words/collections" />;
+  if (!language || language !== p.language) return <Redirect href={cardsRoutes.collections} />;
+  if (!!p.collectionId === !!p.wordId) return <Redirect href={cardsRoutes.collections} />;
   const subject = p.collectionId
     ? store.collection(language, p.collectionId)?.name
     : store.resolve(language, p.wordId ?? '')?.content.displayForm;
-  if (!subject) return <Redirect href="/my-words/collections" />;
+  if (!subject) return <Redirect href={cardsRoutes.collections} />;
   return (
     <Picker
       key={language + (p.collectionId ?? p.wordId)}
@@ -102,7 +103,7 @@ function Picker({
   }
   function back() {
     if (router.canGoBack()) router.back();
-    else router.replace('/my-words/collections');
+    else router.replace(cardsRoutes.collections);
   }
   return (
     <SafeAreaView

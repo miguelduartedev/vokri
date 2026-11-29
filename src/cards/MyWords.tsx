@@ -1,3 +1,4 @@
+import { cardsRoutes } from '@/navigation/destinations';
 import { router } from 'expo-router';
 import { useMemo, useState, useSyncExternalStore } from 'react';
 import { FlatList, View } from 'react-native';
@@ -6,7 +7,6 @@ import { searchEntries, type EntryType } from '../domain/learning/personal';
 import { Button, Control, Surface, Type } from '../ui/primitives';
 import { useTheme } from '../ui/theme';
 import { useLearning } from '../learning/provider';
-import { CardsHeader } from './controls';
 import { DiscoverPage, useLanguage } from './discover-controls';
 import { Field, Chips, openEntry } from './personal-controls';
 
@@ -42,7 +42,7 @@ function List({ language }: { language: LearningLanguage }) {
         contentContainerStyle={{ paddingHorizontal: 24, paddingBottom: 24, gap: 10 }}
         ListHeaderComponent={
           <View style={{ gap: 14 }}>
-            <CardsHeader language={language} />
+
             <Type variant="eyebrow">YOUR VOCABULARY</Type>
             <Type variant="display" accessibilityRole="header">
               My Words.
@@ -111,7 +111,7 @@ function List({ language }: { language: LearningLanguage }) {
                 <Button
                   variant="secondary"
                   label={'Explore ' + name + ' words'}
-                  onPress={() => router.navigate('/discover')}
+                  onPress={() => router.navigate(cardsRoutes.discover)}
                 />
               </>
             )}

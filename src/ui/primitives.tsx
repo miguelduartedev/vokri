@@ -54,6 +54,12 @@ export function Type({
 }
 
 const icons = {
+  home: require('../../assets/icons/home.svg'),
+  course: require('../../assets/icons/course.svg'),
+  cards: require('../../assets/icons/cards.svg'),
+  review: require('../../assets/icons/review.svg'),
+  library: require('../../assets/icons/library.svg'),
+
   collectionArrow: require('../../assets/icons/collection-arrow.svg'),
   search: require('../../assets/icons/search.svg'),
   filter: require('../../assets/icons/filter.svg'),
@@ -198,20 +204,20 @@ export function Surface({
   );
 }
 
-export function Wordmark() {
+export function Wordmark({ unified = false }: { unified?: boolean }) {
   const { colors } = useTheme();
   return (
     <View
       accessible
-      accessibilityLabel="Vokri Cards"
+      accessibilityLabel={unified ? "Vokri" : "Vokri Cards"}
       style={{ flexDirection: 'row', alignItems: 'baseline', gap: 6 }}
     >
       <Type variant="title" style={{ fontSize: 30, lineHeight: 37 }}>
         vokri
       </Type>
-      <Type variant="eyebrow" color={colors.secondary} style={{ fontSize: 10 }}>
+      {!unified && <Type variant="eyebrow" color={colors.secondary} style={{ fontSize: 10 }}>
         CARDS
-      </Type>
+      </Type>}
     </View>
   );
 }

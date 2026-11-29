@@ -59,6 +59,8 @@ function Navigation({ fontsReady }: { fontsReady: boolean }) {
         </Stack.Protected>
         <Stack.Protected guard={selected}>
           <Stack.Screen name="(tabs)" />
+          <Stack.Screen name="(legacy)" />
+          <Stack.Screen name="lesson/[language]/[lessonId]" />
           <Stack.Screen name="settings" />
           <Stack.Screen name="backup" />
           <Stack.Screen name="portability/import" />

@@ -3,7 +3,6 @@ import { useState } from 'react';
 import { FlatList, View } from 'react-native';
 import { languages, type LearningLanguage } from '@/domain/languages';
 import { searchKey } from '@/domain/learning/personal';
-import { CardsHeader } from '@/cards/controls';
 import { DiscoverPage, useLanguage } from '@/cards/discover-controls';
 import {
   collectionRoute,
@@ -31,7 +30,7 @@ function Overview({ language }: { language: LearningLanguage }) {
         contentContainerStyle={{ paddingHorizontal: 24, paddingBottom: 24, gap: 12 }}
         ListHeaderComponent={
           <View style={{ gap: 12 }}>
-            <CardsHeader language={language} />
+
             <Type variant="eyebrow">YOUR COLLECTIONS</Type>
             <Type variant="display" accessibilityRole="header">
               Collections.

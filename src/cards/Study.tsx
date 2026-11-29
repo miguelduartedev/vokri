@@ -1,3 +1,4 @@
+import { cardsRoutes, callerRoutes, type StudyCaller } from '../navigation/destinations';
 import { useHapticFeedback } from '@/feedback/haptics';
 import { useStudyFeedback } from '@/feedback/study-feedback';
 import { router, useFocusEffect } from 'expo-router';
@@ -26,21 +27,21 @@ import { DirectionChoices } from '@/ui/preferences';
 import { useLearningAction } from '@/cards/study-controls';
 
 function returnTo(language: LearningLanguage, origin: Origin) {
-  if (origin.kind === 'today') return router.dismissTo('/today');
+  if (origin.kind === 'today') return router.dismissTo(cardsRoutes.today);
   if (origin.kind === 'collection') return router.dismissTo(collectionRoute(language, origin.id));
   if (origin.kind === 'deck' && getDeck(language, origin.id))
     return router.dismissTo({
-      pathname: '/discover/deck/[deckId]',
+      pathname: '/cards/discover/deck/[deckId]',
       params: { language, deckId: origin.id },
     });
   if (origin.kind === 'word' && origin.id.startsWith(personalPrefix))
     return router.dismissTo({ pathname: '/personal/[id]', params: { id: origin.id, language } });
   if (origin.kind === 'word' && getVocabularyItem({ languageId: language, wordId: origin.id }))
     return router.dismissTo({
-      pathname: '/discover/word/[wordId]',
+      pathname: '/cards/discover/word/[wordId]',
       params: { language, wordId: origin.id },
     });
-  router.dismissTo('/discover');
+  router.dismissTo(cardsRoutes.discover);
 }
 function sessionOrigin(session: Session): Origin {
   return session.originKind === 'today' || !session.originId
@@ -54,6 +55,7 @@ export function Study({
   initialChoice,
   mode,
   startedSessionId,
+  caller,
 }: {
   language: LearningLanguage;
   origin: Origin;
@@ -61,6 +63,7 @@ export function Study({
   initialChoice: DirectionChoice;
   mode: SessionMode;
   startedSessionId?: string;
+  caller?: StudyCaller;
 }) {
   const store = useLearning();
   const { session, eligible } = useInventory(language);
@@ -127,12 +130,19 @@ export function Study({
     source.kind === 'word' &&
     source.id.startsWith(personalPrefix) &&
     !store.personal(language, source.id);
-  function leave(destination: Origin = source) {
+  const unifiedCaller = caller === 'home' || caller === 'review';
+  const returnLabel = caller === 'home' ? 'Back to Home' : caller === 'review' ? 'Back to Review' : 'Back to Today';
+  function leave(explicit?: Origin) {
     run(() => {
       if (session?.phase === 'completed') store.dismiss(language, session.id);
+      if (!explicit && caller && caller !== 'origin') return router.dismissTo(callerRoutes[caller]);
+      const destination = explicit ?? (caller === 'origin' ? origin : source);
       if (destination.kind === 'collection' && !store.collection(language, destination.id))
-        router.dismissTo('/my-words/collections');
-      else if (destination === source && missingPersonalOrigin) router.dismissTo('/my-words');
+        router.dismissTo(cardsRoutes.collections);
+      else if (
+        destination.kind === 'word' && destination.id.startsWith(personalPrefix) &&
+        !store.personal(language, destination.id)
+      ) router.dismissTo(cardsRoutes.myWords);
       else returnTo(language, destination);
     });
   }
@@ -201,9 +211,9 @@ export function Study({
         onPress={() => run(() => startSession())}
       />
     ) : review ? (
-      <Button label="Back to Today" onPress={() => leave({ kind: 'today' })} />
+      <Button label={returnLabel} onPress={() => leave(unifiedCaller ? undefined : { kind: 'today' })} />
     ) : (
-      <Button label="Explore words" onPress={() => router.dismissTo('/discover')} />
+      <Button label="Explore words" onPress={() => router.dismissTo(cardsRoutes.discover)} />
     );
   } else if (view === 'leave') {
     title = 'Leave for now?';
@@ -349,12 +359,12 @@ export function Study({
             onPress={() =>
               run(() => {
                 store.dismiss(language, session.id);
-                router.dismissTo('/discover');
+                router.dismissTo(cardsRoutes.discover);
               })
             }
           />
         )}
-        {source.kind !== 'today' && (
+        {!unifiedCaller && source.kind !== 'today' && (
           <Button
             variant="secondary"
             label={
@@ -368,10 +378,10 @@ export function Study({
                     ? 'Back to My Words'
                     : 'Back to word'
             }
-            onPress={() => leave()}
+            onPress={() => leave(source)}
           />
         )}
-        <Button label="Back to Today" onPress={() => leave({ kind: 'today' })} />
+        <Button label={returnLabel} onPress={() => leave(unifiedCaller ? undefined : { kind: 'today' })} />
       </>
     );
   } else if (card && item) {

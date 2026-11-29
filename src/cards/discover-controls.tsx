@@ -1,4 +1,5 @@
-import { router } from 'expo-router';
+import { cardsRoutes } from '@/navigation/destinations';
+import { router, useSegments } from 'expo-router';
 import { useCallback, type ReactNode } from 'react';
 import { View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -14,16 +15,17 @@ export function useLanguage() {
 export function useOpenWord() {
   return useCallback((item: VocabularyItem) => {
     router.push({
-      pathname: '/discover/word/[wordId]',
+      pathname: '/cards/discover/word/[wordId]',
       params: { wordId: item.wordId, language: item.languageId },
     });
   }, []);
 }
 export function DiscoverPage({ children }: { children: ReactNode }) {
+  const withinCards = useSegments().some((segment) => segment === 'cards');
   const { colors } = useTheme();
   return (
     <SafeAreaView
-      edges={['top', 'left', 'right']}
+      edges={withinCards ? ['left', 'right'] : ['top', 'left', 'right']}
       style={{ flex: 1, backgroundColor: colors.background }}
     >
       {children}
@@ -35,7 +37,7 @@ export function BackLink({ label = 'Discover' }: { label?: string }) {
   return (
     <Control
       accessibilityLabel="Back"
-      onPress={() => (router.canGoBack() ? router.back() : router.replace('/discover'))}
+      onPress={() => (router.canGoBack() ? router.back() : router.replace(cardsRoutes.discover))}
       style={{ alignSelf: 'flex-start', flexDirection: 'row', alignItems: 'center', gap: 6 }}
     >
       <Icon name="back" tint={colors.secondary} />
@@ -48,7 +50,7 @@ export function MissingContent() {
     <DiscoverPage>
       <View style={{ padding: 24, gap: 16 }}>
         <Type variant="title">This item is unavailable.</Type>
-        <Control onPress={() => router.replace('/discover')}>
+        <Control onPress={() => router.replace(cardsRoutes.discover)}>
           <Type variant="label">Back to Discover</Type>
         </Control>
       </View>
