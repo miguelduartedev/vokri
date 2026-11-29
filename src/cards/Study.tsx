@@ -456,7 +456,7 @@ export function Study({
         })}
       />
     ) : (
-      <Button haptic="action" label="Show answer" disabled={!card.shownAt} onPress={reveal} />
+      <Button haptic="action" android_disableSound label="Show answer" disabled={!card.shownAt} onPress={reveal} />
     );
   }
   return (

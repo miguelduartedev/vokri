@@ -49,6 +49,7 @@ export function Flashcard({
     return (
       <Control
         haptic="action"
+        android_disableSound
         accessibilityLabel={prompt + ', Show answer'}
         onPress={reveal}
         style={{

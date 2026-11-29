@@ -123,6 +123,7 @@ export function Button({
   label,
   accessibilityLabel,
   accessibilityState,
+  android_disableSound,
   haptic,
   onPress,
   disabled,
@@ -132,6 +133,7 @@ export function Button({
   label: string;
   accessibilityLabel?: string;
   accessibilityState?: PressableProps['accessibilityState'];
+  android_disableSound?: boolean;
   onPress: () => void;
   haptic?: 'tap' | 'action';
   disabled?: boolean;
@@ -142,6 +144,7 @@ export function Button({
   return (
     <Control
       haptic={haptic}
+      android_disableSound={android_disableSound}
       accessibilityLabel={accessibilityLabel}
       onPress={onPress}
       disabled={disabled}
