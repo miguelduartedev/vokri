@@ -1,6 +1,6 @@
 # Who are you? · Coverage and editorial QA
 
-**Swedish A1 Foundations · revision 1.0 · `needs_review`**
+**Swedish A1 Foundations · revision 1.1 · `needs_review`**
 
 The [complete specification](unit-02-who-are-you-complete-specification.md) contains the exercise bank. A learner who can ask a memorised name question now needs to obtain a new fact and pass it on accurately.
 
@@ -54,3 +54,5 @@ The two direct questions use one familiar verb. *Var* requests a place. Negation
 **Validation and handoff.** The manuscript audit checked the five lesson IDs, exact word keys, formal roles, scored target scope, unique step and exercise IDs across Units 1–3, keys and variant counts. Vocabulary integrity, reproducibility, historical identities, Finnish curriculum references, vocabulary pipeline and registry tests passed. After human approval, *make-a-fresh-label* is a self-contained production candidate for *namn* and *confirm-the-edit* for *rätt*. Context-dependent profile observations remain in the course. [Unit 1 authoring conventions](unit-01-hello-complete-specification.md#how-to-encode-the-records) · [Course and Cards evidence](../../../handoff/vokri-cards/vokri-cards-data-and-review-contract.md)
 
 Teacher review should check the register of abbreviated confirmations, the clarity of the form-specific instructions and the pace of switching between home and origin. Recordings, intelligibility and novice timings remain unverified. Unit 3 can build on the verified manuscript prerequisites.
+
+**Milestone 05 review.** The fresh Mio introduction asks for the name before the occupation and accepts a natural coordinated sentence. In the studio and library files a displayed reply can support the same words in the introduction. The learner can still compose a new relationship or job fact independently. [Stage audit](foundations-editorial-and-pedagogical-audit.md)

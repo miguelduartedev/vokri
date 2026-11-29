@@ -1,6 +1,6 @@
 # Swedish A1 Foundations · Detailed curriculum blueprint
 
-**Milestone 02 blueprint · reconciled through Milestone 04E · `course.sv` · `stage.a1-foundations` · `needs_review` · No independent reviewer assigned**
+**Milestone 02 blueprint · reconciled through Milestone 05 · `course.sv` · `stage.a1-foundations` · `needs_review` · No independent reviewer assigned**
 
 A new learner meets someone at an evening class, loses a key, checks when the class starts and arranges coffee afterwards. Later they can introduce a friend and describe something the two of them did yesterday. These situations give the first nine units a common thread. Learners can use fictional people and places throughout. English carries the instructions and explanations. The production model is contemporary standard written Swedish. Oral practice targets broadly intelligible Swedish as used in Sweden.
 
@@ -181,7 +181,7 @@ Select the object mentioned, transform a known *har* statement into a question, 
 
 #### 3.3 · Tell someone where the item is
 
-`lesson.belongings.refer-to-the-same-item` · 8–12 min · P/R/↑ 2/2/0
+`lesson.belongings.refer-to-the-same-item` · 9–13 min · P/R/↑ 2/2/0
 
 Use the objects from 3.1–2 to distinguish first mention from a known item. *Jag har en nyckel. Nyckeln är här.* Compare *ett kort → kortet*. English often puts ‘the’ before a noun. Here the known form changes at the end. Read *Den är här* after *nyckeln* and *Det är här* after *kortet*.
 
@@ -391,7 +391,7 @@ Read two free times, choose a feasible activity, then swap the base verb in a *s
 
 #### 6.5 · Agree on an evening plan
 
-`lesson.leisure-plans.settle-an-evening` · 8–12 min · P/R/↑ 0/0/0
+`lesson.leisure-plans.settle-an-evening` · 9–13 min · P/R/↑ 0/0/0
 
 Combine the preference, frequency, description and future frames from 6.1–4. One friend writes *Jag kan inte på fredag*. Another is free on Saturday. *Ska vi se en film på lördag?* Accept this as a useful suggestion. The independently taught future form is a statement.
 
@@ -511,7 +511,7 @@ Select the caption that fits a written mood cue, move the description after *är
 
 #### 8.5 · Find the person being described
 
-`lesson.people-close-to-me.identify-a-person` · 9–14 min · P/R/↑ 0/0/0
+`lesson.people-close-to-me.identify-a-person` · 10–15 min · P/R/↑ 0/0/0
 
 Use 8.1–4 people, owner and object forms to distinguish two contacts. A caption reads *Här är en vän som bor i Lund*. Supply the whole *som* group and gloss ‘who lives in Lund’. Another contact lives elsewhere.
 
@@ -589,20 +589,20 @@ All **nine units and 46 lessons** have complete specifications with English inst
 |---|---:|---:|---:|---:|---:|
 | 1 · Exchange names and ask for a missed detail again | 5 | 59 | 51 | 44 | 29–42 |
 | 2 · Ask a personal question and correct a profile | 5 | 52 | 45 | 40 | 33–47 |
-| 3 · Identify and return a belonging to the right person | 5 | 55 | 47 | 42 | 33–48 |
+| 3 · Identify and return a belonging to the right person | 5 | 56 | 48 | 43 | 34–49 |
 | 4 · Confirm a meeting and use its timetable | 6 | 68 | 59 | 54 | 46–71 |
 | 5 · Order a quantity and understand the quoted price | 5 | 59 | 51 | 46 | 42–64 |
-| 6 · Agree on an activity and a time for two people | 5 | 58 | 51 | 46 | 41–62 |
+| 6 · Agree on an activity and a time for two people | 5 | 59 | 52 | 47 | 42–63 |
 | 7 · Report a finished event and distinguish the usual routine | 5 | 57 | 48 | 43 | 43–66 |
-| 8 · Introduce people and explain a connection | 5 | 52 | 43 | 39 | 49–74 |
+| 8 · Introduce people and explain a connection | 5 | 53 | 44 | 40 | 50–75 |
 | 9 · Introduce a person and describe a change | 5 | 46 | 53 | 42 | 49–76 |
-| **Foundations** | **46** | **506** | **448** | **396** | **365–550** |
+| **Foundations** | **46** | **509** | **451** | **399** | **368–553** |
 
-The stage bank comprises **223 text inputs, 130 multiple-choice items, 34 token builds, 36 transformations and 25 matching boards**. One route has 446 submissions when each matching pair is counted separately. A single typed submission can carry several decisions. The 6 h 5 min–9 h 10 min estimate covers one written pass, including short retries. Delayed Review, extra checkpoint versions and later audio practice add time.
+The stage bank comprises **226 text inputs, 130 multiple-choice items, 34 token builds, 36 transformations and 25 matching boards**. One route has 449 submissions when each matching pair is counted separately. A single typed submission can carry several decisions. The 6 h 8 min–9 h 13 min estimate covers one written pass, including short retries. Delayed Review, extra checkpoint versions and later audio practice add time.
 
 The allocation yields **183 Swedish IDs**, **117 productive** and **66 recognition-only** at stage end. There are **222 newly taught ID–form pairs**, **156 first prepared for production**. A new past tense, noun form or possessive can add to this load without adding a lemma. The [eleven promotion routes](#stage-workload-ledger) below culminate with *vän* in 8.1. The lesson specifications and their QA companions are authoritative for sources, staged reveals and answers. [Vocabulary allocation and original planning budgets](vocabulary/a1_foundations_vocabulary_allocation.md)
 
-**Milestone 05 entry conditions.** The authored sequence, identities, form transitions, routes and numerical inventory have been structurally verified. The author reviewed the contexts, prerequisites, answer keys and sample learner errors. Independent Sweden-Swedish teacher review, novice trials and reviewed audio are separate outstanding stages. Across the stage, prioritise the word-form loads in 3.3, 5.3–4, 6.2, 7.2 and 8.1–4; the role changes in 8.5; and station length and resume in 9.5. Sample later retrieval of *piggt*, *ditt*, *dem*, *fortfarande/också* and the guided relative, and revisit U4 clock coverage outside whole hours. Have a teacher review invitation and kinship register, short changed-event replies, additive focus and repeated names in open profiles. Have novice readers try the text diagrams and the four information gaps before commissioning the alternate speech scripts. Engineering still needs to preserve station progress, context, modality and help per observation and to settle which discrete results can enter shared Review. A completed lesson records participation. Each stronger practical claim requires the corresponding observed task.
+**Editorial and implementation status.** The authored sequence, identities, form transitions, routes and numerical inventory have been structurally verified. The author reviewed the contexts, prerequisites, answer keys and sample learner errors. Independent Sweden-Swedish teacher review, novice trials and reviewed audio are separate outstanding stages. Across the stage, prioritise the word-form loads in 3.3, 5.3–4, 6.2, 7.2 and 8.1–4; the role changes in 8.5; and station length and resume in 9.5. Sample later retrieval of *piggt*, *ditt*, *dem*, *fortfarande/också* and the guided relative, and revisit U4 clock coverage outside whole hours. Have a teacher review invitation and kinship register, short changed-event replies, additive focus and repeated names in open profiles. Have novice readers try the text diagrams and the four information gaps before commissioning the alternate speech scripts. Engineering still needs to preserve station progress, context, modality and help per observation and to settle which discrete results can enter shared Review. A completed lesson records participation. Each stronger practical claim requires the corresponding observed task. The editorial audit records the verified fixes and the requirements for personal-use written encoding. [Stage audit](authoring/foundations-editorial-and-pedagogical-audit.md)
 
 ## Stage workload ledger
 
@@ -810,7 +810,7 @@ Lesson 9.5 contains the sole exit bank. Its visitor and dated-update stations to
 
 A missing response to one station can be revisited in a parallel station. Report **understood**, **produced with support**, **communicated independently in writing**, or **still needs practice** for the relevant observation, with its source task and any hint. A learner who selects the correct two facts but needs a model to write them has demonstrated reading. Offer a later parallel attempt for written retrieval. A listener's correct read-back can add a separate interaction observation. Until recordings and a responsive listener exist, keep listening and speaking entries unverified. These are local Foundations capabilities. [Council of Europe, CEFR self-assessment grid, Table 2](https://book.coe.int/en/attachment?id_attachment=1870)
 
-## Milestone 05 review handoff
+## Review and implementation handoff
 
 | Review focus | Evidence to inspect before approval |
 |---|---|

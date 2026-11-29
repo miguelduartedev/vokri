@@ -1,6 +1,6 @@
 # Swedish A1 Foundations · People and things
 
-**Course** `course.sv` · **Stage** `stage.a1-foundations` · **Unit** `unit.belongings` · **Authoring revision** 1.0 · **Editorial status** `needs_review` for every record; reviewer and approval date unassigned.
+**Course** `course.sv` · **Stage** `stage.a1-foundations` · **Unit** `unit.belongings` · **Authoring revision** 1.1 · **Editorial status** `needs_review` for every record; reviewer and approval date unassigned.
 
 **I can introduce a found object and refer back to that same object.**
 
@@ -218,15 +218,6 @@ You hold a key. Build “I have a key”.
 
 **Du har ett kort. → Har du ett kort?** Change the statement “You have a card” into the question “Do you have a card?” **Har** comes before **du**, just as **talar** did in the language question.
 
-**ask-about-the-book** · `exercise` → `ex.belongings.ask-about-the-book` · `transform`
-
-Change **Du har en bok.** into a yes/no question addressed to the same person. Keep the book.
-
-**Accept** · Har du en bok<br>
-**Confirm** · You’ve asked who has the book by checking with one person.<br>
-**Feedback** · Du har en bok → This keeps statement order. Other → **Har du en bok?**<br>
-**Linked** · yes-no ha bok · **Scored** · yes-no
-
 **book-in-your-hands** · `exercise` → `ex.belongings.book-in-your-hands` · `text_input`
 
 A runner needs to know what you have with you. You’re holding a book. Write “I have a book” in Swedish.
@@ -235,6 +226,15 @@ A runner needs to know what you have with you. You’re holding a book. Write �
 **Confirm** · **Har** reports possession.<br>
 **Feedback** · Jag är en bok → **Är** identifies something. Use **har** to say what you have. En bok → The label is right. Include who has it. Other → **Jag har en bok.**<br>
 **Linked** · ha possess bok · **Scored** · ha
+
+**ask-about-the-book** · `exercise` → `ex.belongings.ask-about-the-book` · `transform`
+
+Change **Du har en bok.** into a yes/no question addressed to the same person. Keep the book.
+
+**Accept** · Har du en bok<br>
+**Confirm** · You’ve asked who has the book by checking with one person.<br>
+**Feedback** · Du har en bok → This keeps statement order. Other → **Har du en bok?**<br>
+**Linked** · yes-no ha bok · **Scored** · yes-no
 
 **label-the-room** · `exercise` → `ex.belongings.label-the-room` · `text_input`
 
@@ -259,7 +259,7 @@ A card is missing from the desk. Ask one volunteer in a full yes/no question whe
 
 ## 3.3 · Tell someone where the item is
 
-`lesson.belongings.refer-to-the-same-item` · 8–12 min
+`lesson.belongings.refer-to-the-same-item` · 9–13 min
 
 **Your objective** · Give the location of an item someone already knows about.<br>
 **Prerequisite** · The four article–noun pairs from 3.1–2 and familiar possession statements.
@@ -320,7 +320,7 @@ The key has already been logged. Point your colleague to its place over there. B
 
 **notice-a-short-vowel** · `spoken_note` · kort
 
-The word **tak** means “roof”. Look at **tak** and **tack** (“thanks”). In **tak** the vowel lasts longer. In **tack** the following consonant lasts longer. These two words are here to notice, not to memorise a spelling rule.
+The word **tak** means “roof”. Look at **tak** and **tack** (“thanks”). Listen for the different vowel quality and length in a future recording, and for the longer following consonant in **tack**. These two words are here to notice, not to memorise a spelling rule.
 
 **book-and-room-again** · `grammar_explanation` · known bok rum
 
@@ -369,6 +369,15 @@ A second finder lists **en nyckel** and **ett kort**. The follow-up is **Den lig
 **Confirm** · **Den** picks out the en-word, the key.<br>
 **Feedback** · b → The known card would take referring **det** in this exchange.<br>
 **Linked** · reference · **Scored** · reference
+
+**label-two-known-entries** · `exercise` → `ex.belongings.label-two-known-entries` · `text_input`
+
+The card and the room are already in the log. Write the Swedish labels for “the card” and “the room”, in that order. Separate them with a line break or a full stop. The previous Swedish labels are closed.
+
+**Accept** · Kortet. Rummet<br>
+**Confirm** · Each entry now points to an item already on the list.<br>
+**Feedback** · Ett kort or ett rum introduces a new item. Use kortet and rummet here. Keep any correct label.<br>
+**Linked** · known kort rum · **Scored** · known kort rum
 
 **tell-the-next-shift** · `exercise` → `ex.belongings.tell-the-next-shift` · `text_input`
 

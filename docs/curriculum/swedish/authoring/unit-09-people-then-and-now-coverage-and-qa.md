@@ -61,3 +61,5 @@ For Milestone 05, have a second reader solve each station using only the visible
 ## Verification
 
 The structural audit checked the semantic lesson sequence, uniquely scoped steps and exercises, source and generated Swedish IDs, allocated senses, form transitions, matching keys, checkpoint children and both route counts. Editorial walkthroughs checked model visibility, staged replies and partial answers against the facts actually available. Both consolidation ledgers add zero new assessed IDs, forms or constructions. Vocabulary integrity, reproducible generation, historical identities and Finnish curriculum references passed, as did the 14 pipeline tests and seven registry tests. Independent teacher review, novice trials and audio review are pending.
+
+**Milestone 05 review.** The visitor scene resets to the intended person after a selection correction. The missing reply opens only after the question attempt. The café quote follows an acknowledged correct or corrected order. Two well-resolved pronoun clauses can convey the dated change without separately demonstrating the ability to name the person. [Stage audit](foundations-editorial-and-pedagogical-audit.md)

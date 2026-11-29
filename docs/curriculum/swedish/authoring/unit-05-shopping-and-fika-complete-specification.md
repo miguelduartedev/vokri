@@ -1,6 +1,6 @@
 # Swedish A1 Foundations · Shopping and fika
 
-**Course** `course.sv` · **Stage** `stage.a1-foundations` · **Unit** `unit.cafe-and-market` · **Authoring revision** 1.0 · **Editorial status** `needs_review` for all records. Reviewer and approval date unassigned.
+**Course** `course.sv` · **Stage** `stage.a1-foundations` · **Unit** `unit.cafe-and-market` · **Authoring revision** 1.1 · **Editorial status** `needs_review` for all records. Reviewer and approval date unassigned.
 
 **I can buy a stated quantity and understand the quoted price.**
 
@@ -161,12 +161,12 @@ Your friend wants milk to drink on its own. Give the order to the cashier.
 
 At a station café you want one coffee with milk. Order it in Swedish. The menu is put away.
 
-**Accept** · En kaffe med mjölk, tack / Kaffe med mjölk, tack / En kaffe med mjölk / Kaffe med mjölk / En kopp kaffe med mjölk, tack<br>
+**Accept** · En kaffe med mjölk, tack / Kaffe med mjölk, tack / En kaffe med mjölk / Kaffe med mjölk / En kopp kaffe med mjölk, tack / En kopp kaffe med mjölk / Jag vill ha kaffe med mjölk / Jag vill ha en kaffe med mjölk<br>
 **Confirm** · The cashier knows the drink and the addition.<br>
 **Feedback** · En kaffe → Coffee is clear. Add med mjölk for this order. Mjölk → That is just the addition.<br>
 **Linked** · counter-order kaffe med mjölk · **Scored** · counter-order kaffe med
 
-**Lesson complete** · “You picked a drink from a menu and placed your own order.”<br>
+**Lesson complete** · “You practised reading a menu and ordering a drink.”<br>
 **Next retrieval** · Read a new tray label in 5.2. Köpa returns for independent ordering in 5.3.
 
 ## 5.2 · Choose this item at the counter
@@ -238,13 +238,13 @@ Two trays are in reach. Your finger is beside one bun: **Den här bullen, tack.*
 
 **identify-the-pointed-loaf** · `exercise` → `ex.cafe-and-market.identify-the-pointed-loaf` · `multiple_choice`
 
-There is a loaf by your hand, another loaf on the back shelf and a bun beside the cashier. You say **Det här brödet, tack** with your finger beside the near loaf. Which item should they wrap?
+At the front of the counter there is a loaf and a bun. There is another loaf at the back. Read **Det här brödet, tack**. Which item are you asking the seller to wrap?
 
-**Materials** · a The back loaf · b The bun · c The loaf beside your hand
+**Materials** · a The back loaf · b The bun · c The loaf at the front
 
 **Accept** · c<br>
-**Confirm** · Brödet gives the item. Det här picks out the one indicated here.<br>
-**Feedback** · a → The gesture is beside the near loaf. b → The bun would be bullen.<br>
+**Confirm** · Brödet gives the item. Det här selects the one close to the speaker.<br>
+**Feedback** · a → Det här points to the loaf here at the front. b → The bun would be bullen.<br>
 **Linked** · point bröd · **Scored** · point
 
 **build-the-near-bun-order** · `exercise` → `ex.cafe-and-market.build-the-near-bun-order` · `token_build`
@@ -298,7 +298,7 @@ At a bakery there are two loaves. You touch the label next to your chosen loaf. 
 **Feedback** · Den här brödet → Brödet needs det här. Det här bröd → Keep det här and use brödet. Den här → A gesture may work, but the requested loaf name is missing.<br>
 **Linked** · point bröd · **Scored** · point bröd
 
-**Lesson complete** · “You indicated a specific bun or loaf and used its known noun form.”<br>
+**Lesson complete** · “You practised asking for a specific bun or loaf.”<br>
 **Next retrieval** · Distinguish one known bun from several buns in 5.3. Reuse pointing for a new counter in 5.5.
 
 ## 5.3 · Say how many you want
@@ -422,7 +422,7 @@ A new table needs two eggs. Tell a colleague “I want to buy …” in a full S
 **Feedback** · Två ägg / Jag vill ha två ägg → The order works. This time say you want to buy. Jag vill köper / Jag vill att köpa → Use vill directly with köpa.<br>
 **Linked** · modal-want vilja köpa ägg · **Scored** · modal-want köpa
 
-**Lesson complete** · “You ordered a quantity and used a base verb to say what you want to buy.”<br>
+**Lesson complete** · “You practised ordering a quantity and saying what you want to buy.”<br>
 **Next retrieval** · Ask about paying in 5.4. Order a different quantity without seeing the seller’s reply in 5.5.
 
 ## 5.4 · Check the price and pay
@@ -550,7 +550,7 @@ The café has charged your card and is about to close the sale. Ask for a receip
 **Feedback** · Ett kort → That asks for a card. En kvitto → The receipt is clear. Its pair is ett kvitto.<br>
 **Linked** · kvitto counter-order · **Scored** · kvitto
 
-**Lesson complete** · “You read a quoted amount and asked about paying by card or getting a receipt.”<br>
+**Lesson complete** · “You practised reading a quoted total and asking about payment or a receipt.”<br>
 **Next retrieval** · Separate the number bought from the total due on the new purchase in 5.5.
 
 ## 5.5 · Complete a second purchase
@@ -588,14 +588,14 @@ A helper shows **Vill du dricka mer vatten?** Which reply declines more water po
 
 A line with a price is missing from a message. Ask the seller to give it again with a familiar Swedish repair request.
 
-**Accept** · Igen, tack / En gång till, tack / En gång till / Ursäkta, en gång till / Kan du säga det igen<br>
+**Accept** · En gång till, tack / Kan du säga det igen / En gång till / Ursäkta, en gång till / Igen, tack<br>
 **Confirm** · You can ask for the missing part before you pay.<br>
 **Feedback** · Ett kvitto, tack → That asks for a record after a purchase.<br>
 **Linked** · repeat · **Scored** · repeat
 
 **buy-at-a-new-stall** · `checkpoint` · purchase-check
 
-Read what is available. The seller will give you the total after you place your order. Then finish the transaction.
+Read what is available and place the order. If the product or count is wrong or unresolved, show the model and offer a retry or continuation with the corrected order. The next quote is for that corrected order. A learner who ordered with support can still read the quote independently.
 
 ### Community café checkpoint form
 
@@ -623,7 +623,7 @@ The café has the buns you need. Order two of them by name in Swedish.
 
 `ex.cafe-and-market.community-read-the-total` · `text_input`
 
-The seller now writes **Tjugo kronor** for the whole bag. What amount is due? Enter the amount in figures or Swedish words.
+Once the two-bun order is settled, the seller writes **Tjugo kronor** for the whole bag. What amount is due? Enter the amount in figures or Swedish words.
 
 **Accept** · 20 kr / 20 / Tjugo kronor / Tjugo / 20 kronor / Tjugo kr<br>
 **Confirm** · The full bag costs 20 kr.<br>
@@ -676,7 +676,7 @@ The seller has loose eggs. Ask for three eggs by name in Swedish.
 
 `ex.cafe-and-market.farm-read-the-total` · `text_input`
 
-The seller writes **Nio kronor** for the entire carton you ordered. Enter the total in figures or Swedish words.
+Once the three-egg order is settled, the seller writes **Nio kronor** for the whole carton. Enter the total in figures or Swedish words.
 
 **Accept** · 9 kr / 9 / Nio kronor / Nio / 9 kronor / Nio kr<br>
 **Confirm** · Nine kronor is the amount for the whole order.<br>

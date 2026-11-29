@@ -1,6 +1,6 @@
 # Swedish A1 Foundations · Hello!
 
-**Course** `course.sv` · **Stage** `stage.a1-foundations` · **Unit** `unit.first-meetings` · **Authoring revision** 1.0 · **Editorial status** `needs_review` on every record. Independent reviewer and approval date are unassigned.
+**Course** `course.sv` · **Stage** `stage.a1-foundations` · **Unit** `unit.first-meetings` · **Authoring revision** 1.1 · **Editorial status** `needs_review` on every record. Independent reviewer and approval date are unassigned.
 
 **I can exchange names and ask for a missed detail again.**
 
@@ -58,8 +58,8 @@ Each lesson section supplies the parent for **all** its steps and exercises. Eac
 - For choice and matching, letters are stable local option IDs. Use the displayed words without their IDs and shuffle choices or each column independently. Tap either side first. Three distinct correct pairs finish a board. Keep a matched pair visible, invite retry on a mismatch and preserve the first response per pair. The final forced match is assisted. Expose the highlighted target word explicitly to a screen reader. For token items, display each supplied token once, allow tap to add, remove and reorder, then **Check answer**. Correct token order ignores terminal punctuation. Free text has no tokens, hint or prefilled Swedish.
 - Multiple choice submits on selection. Text and token submission require a nonempty response or complete construction. **I’m not sure yet** always allows progress. Show the first listed correct response, or the keyed choice text, sequence or complete pairs, under **“One way to answer”**. Follow with **“You can look this over and continue.”** For a successful response after help show **“You used the model to complete this turn.”** After any correction offer **“Try again”** or **“Continue”**. A retry with the answer recently available is practice. A fresh parallel scenario gives a separate observation. Complete a required exercise after the feedback is acknowledged, including a reveal.
 - For unmatched typed responses use the authored **Other** message. Listed equivalent responses take precedence over correction. An explicitly near spelling gets **“Check the spelling”**. A different meaning gets **“Another look”**. A valid response outside a form-specific prompt gets **“That works in conversation”** and the targeted model. For an unlisted response to a communicative prompt, use **“Here is one way to say it”** with the model and leave independent success unverified. Do not label an unrecognised natural reply bad Swedish.
-- Use NFC, trim and collapse whitespace, and compare case-insensitively in these tasks. Permit final sentence punctuation and an ordinary separating comma in replies (*Bra, tack*). Treat punctuation between words as a boundary, preserve internal letters, and retain meaningful name punctuation. Require the target words and their order. Keep **å, ä, ö** distinct. No accent stripping, vocabulary stemming, edit-distance success or automatic name correction. Preserve original casing and spelling for display. Two different badge names remain distinct however similar they sound. Unconstrained personal-name practice is ungraded.
-- A first unassisted answer, an assisted attempt, a reveal and a post-feedback retry carry different evidence. For recognition-only targets record only reception. A correct token board cannot count as independent typing. Eligibility for future Review requires a real prior encounter, approval, an appropriate direction, a self-contained task and a compatible evidence contract. Only the independent items explicitly nominated in [Coverage and QA](unit-01-hello-coverage-and-qa.md) are candidates. Context-dependent checkpoint turns stay in the course. Cards history may help a learner move through familiar examples faster. Enrollment, self-ratings, optional Word Match and exposure never finish a course step or prove use of a phrase. Preserve the existing scheduler; any future adapter must retain source, direction, form, sense, assistance and first attempt without duplicate events on resume.
+- Use NFC, trim and collapse whitespace, and compare case-insensitively in these tasks. Permit final sentence punctuation and an ordinary separating comma in replies (*Bra, tack*). Treat sentence punctuation between words as a boundary. Preserve internal letters and meaningful name punctuation. Read a clock or price in its authored slot before treating punctuation as a separator. Only the slot-specific variants in the relevant exercise are equivalent. Require the target words and their order. Keep **å, ä, ö** distinct. Let ordinary joined and spaced variants share a result only where the relevant task has listed them. Preserve word boundaries and negation. No accent stripping, vocabulary stemming, edit-distance success or automatic name correction. Preserve original casing and spelling for display. Two different badge names remain distinct however similar they sound. Unconstrained personal-name practice is ungraded.
+- A first unassisted answer, an assisted attempt, a reveal and a post-feedback retry carry different evidence. Use the lesson’s participation copy at completion. Stronger copy depends on the specific observations recorded. For recognition-only targets record only reception. A correct token board cannot count as independent typing. Eligibility for future Review requires a real prior encounter, approval, an appropriate direction, a self-contained task and a compatible evidence contract. Only the independent items explicitly nominated in [Coverage and QA](unit-01-hello-coverage-and-qa.md) are candidates. Context-dependent checkpoint turns stay in the course. Cards history may help a learner move through familiar examples faster. Enrollment, self-ratings, optional Word Match and exposure never finish a course step or prove use of a phrase. Preserve the existing scheduler; any future adapter must retain source, direction, form, sense, assistance and first attempt without duplicate events on resume.
 
 
 ## 1.1 · Meet at the door
@@ -131,7 +131,7 @@ The guest replies **Bra, tack.** How does the guest say they feel?
 
 **notice-length** · `spoken_note` · tack
 
-Look at **tack**. The **a** is short and the following **k** sound is long. The letters **ck** give you a clue in this word. You can carry on using the written words.
+Look at **tack**. In stressed **tack**, the vowel is short and the following **k** sound lasts longer. Compare supported **tak** (“roof”), with a longer vowel of a different quality and a shorter **k**. The letters **ck** give you a clue in this word. You can carry on using the written words.
 
 **welcome-a-latecomer** · `exercise` → `ex.first-meetings.welcome-a-latecomer` · `text_input`
 
@@ -162,7 +162,7 @@ Class is over. You have already thanked your host. Choose the goodbye as you lea
 **Feedback** · a → **Tack** thanks the host. The goodbye here is **Hej då!**<br>
 **Linked** · farewell hej tack · **Scored** · farewell
 
-**Lesson complete** · “You used a greeting and a thank-you, and practised telling a welcome from a goodbye.”<br>
+**Lesson complete** · “You practised greeting a classmate, thanking a host and saying goodbye.”<br>
 **Next retrieval** · Greet the next badge holder in 1.2.
 
 ## 1.2 · Give your name
@@ -401,11 +401,11 @@ You’re writing a classmate’s badge. Use the familiar three-word question to 
 
 **catch-attention** · `vocabulary_intro` · ursäkta igen
 
-A classmate starts to turn away. **Ursäkta.** (“Excuse me.”) gets their attention. **Igen** means “again”. If you missed the name, **Igen, tack.** asks for another try.
+A classmate starts to turn away. **Ursäkta.** (“Excuse me.”) gets their attention. **Igen** means “again”. After a missed name, **En gång till, tack** is a friendly request for another try. **Igen, tack** also works as a brief prompt in an exchange that is already under way.
 
 **repeat-or-spell** · `phrase_intro` · repeat spell igen tack
 
-**En gång till, tack.** means “One more time, please.” **Igen, tack.** is a shorter prompt for a repeat. If you want the letters, use **Hur stavas det?** (“How is it spelled?”). Learn the spelling question as a whole.
+**En gång till, tack.** means “One more time, please.” Use it when the other person already knows what you missed. If you want the letters, use **Hur stavas det?** (“How is it spelled?”). Learn the spelling question as a whole.
 
 **letter-by-letter** · `example_set` · spell
 
@@ -474,7 +474,7 @@ Someone is about to walk away. Write the one-word “excuse me” you learned to
 
 **repeat-the-missed-line** · `exercise` → `ex.first-meetings.repeat-the-missed-line` · `text_input`
 
-A message with a name disappears before you can read it. Use the short “again, please” with the single word for “again”.
+The host knows you missed the name. Type the short prompt “Again, please” with the single word for “again”.
 
 **Accept** · Igen tack / Igen<br>
 **Confirm** · **Igen** asks for the name again.<br>
@@ -614,7 +614,7 @@ The visitor writes **Jag heter Tove.** Whose given name belongs on the visitor�
 
 Two family badges read **Hall** and **Hallin**. Only **Hall…** is legible on the visitor’s note. Use a familiar request to get the name again or ask for its spelling.
 
-**Accept** · En gång till tack / En gång till / Igen tack / Igen / Hur stavas det / Kan du skriva det<br>
+**Accept** · En gång till tack / En gång till / Igen tack / Igen / Hur stavas det / Kan du skriva det / Kan du säga det igen / Kan du upprepa det<br>
 **Confirm** · Your request tells the other person what would help.<br>
 **Feedback** · Ursäkta → You have their attention. Now ask for a repeat or the spelling. Tack → That thanks them before you have the detail. Other → One way to get the missing detail is **Hur stavas det?**<br>
 **Linked** · repeat spell igen ursäkta write-request exchange · **Scored** · —
@@ -685,7 +685,7 @@ The visitor writes **Jag heter Nils.** Whose given name belongs on the visitor�
 
 The volunteer sends a family name but the middle of **L…nd** is missing. The list has **Lind** and **Lund**. Ask them to send the name again or give the letters.
 
-**Accept** · En gång till tack / En gång till / Igen tack / Igen / Hur stavas det / Kan du skriva det<br>
+**Accept** · En gång till tack / En gång till / Igen tack / Igen / Hur stavas det / Kan du skriva det / Kan du säga det igen / Kan du upprepa det<br>
 **Confirm** · Your request tells the other person what would help.<br>
 **Feedback** · Ursäkta → You have their attention. Now ask for a repeat or the spelling. Tack → That thanks them before you have the detail. Other → One way to get the missing detail is **Hur stavas det?**<br>
 **Linked** · repeat spell igen ursäkta write-request exchange · **Scored** · —

@@ -10,10 +10,10 @@
 | 8.2 | 4 / 3 / 0 | 11 | 8 | 13 | 9 | 13 | 11–16 |
 | 8.3 | 5 / 1 / 0 | 7 | 6 | 12 | 8 | 8 | 10–15 |
 | 8.4 | 2 / 2 / 0 | 8 | 6 | 10 | 7 | 9 | 10–15 |
-| 8.5 | 0 / 0 / 0 | 0 | 0 | 3 | 5 | 5 | 9–14 |
-| **Unit** | 14 / 9 / 1 | 36 | 28 | 52 | 39 | 49 | 49–74 |
+| 8.5 | 0 / 0 / 0 | 0 | 0 | 4 | 6 | 6 | 10–15 |
+| **Unit** | 14 / 9 / 1 | 36 | 28 | 53 | 40 | 50 | 50–75 |
 
-The bank has **43 exercises**: 24 text inputs, 7 multiple-choice items, 2 token builds, 5 transformations and 5 matching boards. One route uses 39 exercises; the other 4 records provide an alternate checkpoint form. A matching board has three submissions. Several typed slots submitted together count as one response. The step count includes the optional spoken note and one container per checkpoint. Durations are unpiloted estimates for the written route.
+The bank has **44 exercises**: 25 text inputs, 7 multiple-choice items, 2 token builds, 5 transformations and 5 matching boards. One route uses 40 exercises; the other 4 records provide an alternate checkpoint form. A matching board has three submissions. Several typed slots submitted together count as one response. The step count includes the optional spoken note and one container per checkpoint. Durations are unpiloted estimates for the written route.
 
 ## Exact teaching-form transitions
 
@@ -37,7 +37,7 @@ The bank has **43 exercises**: 24 text inputs, 7 multiple-choice items, 2 token 
 
 ## Pacing, accessibility and references
 
-The provisional five durations were 6–8, 7–9, 7–9, 6–8 and 7–9 minutes. The actual 49–74 minute range includes reading fictional profiles, several three-pair matches, a change of viewpoint, composing short replies and ordinary feedback. A multi-slot answer is one submission but several form decisions. Pilot the ten new forms of 8.1 and the eleven of 8.2 on a phone. Pause after the relationships in 8.1, between *din* and the narrator labels in 8.2, after the door exchange in 8.3 and before the mood contrast in 8.4. Learners can revisit the other checkpoint form on another day.
+The provisional five durations were 6–8, 7–9, 7–9, 6–8 and 7–9 minutes. The actual 50–75 minute range includes reading fictional profiles, several three-pair matches, a change of viewpoint, composing short replies and ordinary feedback. A multi-slot answer is one submission but several form decisions. Pilot the ten new forms of 8.1 and the eleven of 8.2 on a phone. Pause after the relationships in 8.1, between *din* and the narrator labels in 8.2, after the door exchange in 8.3 and before the mood contrast in 8.4. Learners can revisit the other checkpoint form on another day.
 
 *En sambo* adds living together as a couple to the partner connection. Sharing an address alone leaves that relationship open. *Ett syskon* supplies a sibling without requiring a gender label. The source examples for *sambo* and *syskon* include grammar outside this lesson; the manuscript uses new examples and gives the relationships in words. [Swedish Government, meaning of a cohabiting partnership](https://www.regeringen.se/regeringens-politik/familjeratt/samboforhallande/)
 
@@ -50,3 +50,5 @@ SALDOm records *vän/vänner* under the friend noun, *pigg/piggt/pigga* under th
 ## Verification
 
 The structural audit checked the semantic lesson sequence, uniquely scoped steps and exercises, source and generated Swedish IDs, allocated senses, form transitions, matching keys, checkpoint children and both route counts. Editorial walkthroughs checked model visibility, staged replies and partial answers against the facts actually available. Both consolidation ledgers add zero new assessed IDs, forms or constructions. Vocabulary integrity, reproducible generation, historical identities and Finnish curriculum references passed, as did the 14 pipeline tests and seven registry tests. Independent teacher review, novice trials and audio review are pending.
+
+**Milestone 05 review.** The pre-check message revisits *ditt* and *piggt* with fresh facts. The optional contact glossary stays closed. Its reveal affects only wording it supplies. [Stage audit](foundations-editorial-and-pedagogical-audit.md)

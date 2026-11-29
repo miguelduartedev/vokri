@@ -1,6 +1,6 @@
 # Swedish A1 Foundations · Your everyday life
 
-**Course** `course.sv` · **Stage** `stage.a1-foundations` · **Unit** `unit.daily-timetable` · **Authoring revision** 1.0 · **Editorial status** `needs_review` for all records. Reviewer and approval date unassigned.
+**Course** `course.sv` · **Stage** `stage.a1-foundations` · **Unit** `unit.daily-timetable` · **Authoring revision** 1.1 · **Editorial status** `needs_review` for all records. Reviewer and approval date unassigned.
 
 **I can confirm a place and time and tell someone when my routine starts.**
 
@@ -183,7 +183,7 @@ Your colleague knows the street name but needs the full address. Your card says 
 **Feedback** · Bergsgatan 3 → That is a valid address. For the word practice, write tre. A → That labels the entrance.<br>
 **Linked** · gata tre adress · **Scored** · tre
 
-**Lesson complete** · “You found a street and its building number and passed an address on.”<br>
+**Lesson complete** · “You practised finding and passing on an address.”<br>
 **Next retrieval** · Use a recognised building number as a clock hour in 4.2 and read a new address in 4.6.
 
 ### Number lookup · optional support
@@ -290,7 +290,7 @@ The slip says **en tid**. What kind of information belongs in that field?
 
 The last part of a written message didn’t come through. Ask for the time again with a familiar repeat request.
 
-**Accept** · Igen, tack / En gång till, tack / Ursäkta, en gång till / En gång till / Igen<br>
+**Accept** · En gång till, tack / Kan du säga det igen / Ursäkta, en gång till / En gång till / Igen, tack / Igen<br>
 **Confirm** · You can ask again before agreeing to a time.<br>
 **Feedback** · Hur stavas det → That asks how something is spelled.<br>
 **Linked** · repeat igen · **Scored** · repeat
@@ -313,7 +313,7 @@ Your morning shift has moved from 07.00 to **08.00**. The coordinator knows it i
 **Feedback** · Klockan sju → That was the old time. 08.00 → Time conveyed in figures. Try åtta for the word.<br>
 **Linked** · åtta whole-hour · **Scored** · åtta
 
-**Lesson complete** · “You asked for a start time and confirmed a changed whole hour.”<br>
+**Lesson complete** · “You practised asking for a start time and giving a whole hour.”<br>
 **Next retrieval** · Use the time in a routine in 4.3. Half-hour interpretation returns with a morning roster.
 
 ### Clock lookup · optional support
@@ -401,7 +401,7 @@ Your diary has a picture of sunrise for a new part-of-day entry. Label it “a m
 
 **walk-to-the-shift** · `exercise` → `ex.daily-timetable.walk-to-the-shift` · `text_input`
 
-You walk to work. Complete your person-first note with the single missing action: **Jag ___ till jobbet.**
+You walk to work. Complete your person-first note with the single missing action: **Jag ___ till jobbet.** Here *till jobbet* is supplied as “to work”.
 
 **Accept** · går<br>
 **Confirm** · Går gives the journey on foot in this note.<br>
@@ -426,7 +426,7 @@ You are filling in a new course diary. Your evening class starts at **19.00**. W
 **Feedback** · Klockan sju → That gives the hour. For the diary, include who starts. Jag jobbar → The question is when you start.<br>
 **Linked** · routine whole-hour börja · **Scored** · routine
 
-**Lesson complete** · “You described where you work and when you start in a person-first sentence.”<br>
+**Lesson complete** · “You practised describing a work location and a start time.”<br>
 **Next retrieval** · Move the same routine under its time in 4.4. Keep läser receptive until 6.1.
 
 ## 4.4 · Put an event under its time
@@ -528,7 +528,7 @@ Your evening shift finishes at nine. Write a full line for the timetable. Start 
 **Feedback** · Jag slutar klockan nio → That communicates the finish. Begin this timetable line with the time. Klockan nio jag slutar → Keep the whole opening, then put slutar before jag. Börjar → That changes finish to start.<br>
 **Linked** · time-first sluta · **Scored** · time-first sluta
 
-**Lesson complete** · “You organised a timetable entry by time and kept the action next to the whole opening.”<br>
+**Lesson complete** · “You practised putting a time first in a timetable entry.”<br>
 **Next retrieval** · Recheck this without tiles after the arrival lesson, then with a dated past event in Unit 7.
 
 ## 4.5 · Act on a meeting instruction
@@ -663,7 +663,7 @@ You are at the new waiting spot with the next visitor. Ask them to wait right he
 **Feedback** · Jag väntar här → That reports what you are doing. Give the direction Vänta här.<br>
 **Linked** · wait vänta · **Scored** · wait vänta
 
-**Lesson complete** · “You followed a waiting instruction and referred back to the key.”<br>
+**Lesson complete** · “You practised following a waiting instruction and referring back to a key.”<br>
 **Next retrieval** · Follow the host’s instruction in 4.6. Reuse the known noun when pointing to a specific product in 5.2.
 
 ## 4.6 · Confirm when and where to meet
@@ -708,13 +708,13 @@ Someone says you work at home. Today you work at the centre instead. Give only t
 
 **use-the-known-card** · `exercise` → `ex.daily-timetable.use-the-known-card` · `multiple_choice`
 
-The host texts **Kortet ligger på bordet. Det är där.** Here bordet means “the table”. What should you look for on the table?
+The host mentions **nyckeln** and **kortet**, then sends **Det ligger på bordet**. Here *bordet* means “the table”. Which item does **det** point back to?
 
 **Materials** · a A key · b A card · c A receipt
 
 **Accept** · b<br>
 **Confirm** · Det refers back to kortet, the known card.<br>
-**Feedback** · a or c → The host named kortet.<br>
+**Feedback** · a → Nyckeln is the en-word. Use den to point back to it. c → The host has mentioned only the key and the card.<br>
 **Linked** · reference det kort på · **Scored** · reference
 
 **meeting-notice** · `checkpoint` · arrival-check

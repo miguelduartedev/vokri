@@ -1,6 +1,6 @@
 # Swedish A1 Foundations · Free time
 
-**Course** `course.sv` · **Stage** `stage.a1-foundations` · **Unit** `unit.leisure-plans` · **Authoring revision** 1.0 · **Editorial status** `needs_review` for all records. Reviewer and approval date unassigned.
+**Course** `course.sv` · **Stage** `stage.a1-foundations` · **Unit** `unit.leisure-plans` · **Authoring revision** 1.1 · **Editorial status** `needs_review` for all records. Reviewer and approval date unassigned.
 
 **I can agree on an activity and a time that suit two people.**
 
@@ -176,7 +176,7 @@ At another table, a reader asks what you enjoy doing. Say that you like to read,
 **Feedback** · Jag tycker om en bok → That names a book you like. Jag tycker om att läser → Use the base form läsa here.<br>
 **Linked** · like-action läsa · **Scored** · like-action läsa
 
-**Lesson complete** · “You shared a film interest and said which activity you enjoy.”<br>
+**Lesson complete** · “You practised sharing an interest and saying what you enjoy doing.”<br>
 **Next retrieval** · Use a preference to choose a real option in 6.2 and to find common ground in 6.5.
 
 ## 6.2 · Describe an appealing option
@@ -324,7 +324,7 @@ At a new games café, your friend wants an enjoyable game. Send a short positive
 **Feedback** · Ett rolig spel → The game and its appeal are clear. For the taught form say ett roligt spel. En rolig film → That recommends a different activity.<br>
 **Linked** · agree rolig spel · **Scored** · —
 
-**Lesson complete** · “You described one fun film, one fun game and two fun films.”<br>
+**Lesson complete** · “You practised describing a film, a game and more than one film.”<br>
 **Next retrieval** · Choose an appealing event for two people in 6.5. Return to descriptions after är only when Unit 8 teaches that use.
 
 ## 6.3 · Say how often you do something
@@ -359,7 +359,7 @@ Who is doing what? Match each person’s line to the activity.
 
 **unpack-the-swimmers-note** · `exercise` → `ex.leisure-plans.unpack-the-swimmers-note` · `multiple_choice`
 
-Lo says **Jag simmar sällan**. Liv says **Jag simmar alltid på fredag kväll** (on Friday evenings). Whose Friday swim can you count on as a regular appointment?
+Lo says **Jag simmar sällan**. Liv says **Jag simmar alltid på fredagskvällar** (*på fredagskvällar* is supplied as “on Friday evenings”). Who describes a regular Friday swim?
 
 **Materials** · a Lo’s · b Liv’s
 
@@ -432,7 +432,7 @@ A new week at home is shown below. The pattern is typical for you. A friend asks
 **Feedback** · Jag läser ibland → You read most evenings here. Jag läsa ofta → Use läser for your routine. Film as the frequent activity → The book marks most evenings.<br>
 **Linked** · frequency läsa ofta · **Scored** · frequency läsa ofta
 
-**Lesson complete** · “You told a friend what happens often and what happens only sometimes in your week.”<br>
+**Lesson complete** · “You practised describing how often you do something.”<br>
 **Next retrieval** · Compare an ordinary evening with a definite plan in 6.4 and a former routine in 7.3.
 
 ## 6.4 · Suggest a time and activity
@@ -547,7 +547,7 @@ You and a friend have decided to watch a film on Saturday at 19.00. Give a full 
 **Feedback** · Jag ska se → Make it a plan for both of you with vi. Vi ska ser → The plan is clear. Use se after ska. På fredag → The screening is on Saturday.<br>
 **Linked** · plan-frame future se lördag whole-hour · **Scored** · future se lördag
 
-**Lesson complete** · “You stated a plan, read an invitation and gave a day and time for an outing.”<br>
+**Lesson complete** · “You practised forming a plan and choosing a day and time.”<br>
 **Next retrieval** · Use the plan statement or a short suggestion when negotiating the two calendars in 6.5.
 
 ### Weekday lookup · optional support
@@ -566,7 +566,7 @@ You and a friend have decided to watch a film on Saturday at 19.00. Give a full 
 
 ## 6.5 · Agree on an evening plan
 
-`lesson.leisure-plans.settle-an-evening` · 8–12 min
+`lesson.leisure-plans.settle-an-evening` · 9–13 min
 
 **Your objective** · Suggest an evening that fits two people’s interests and availability.<br>
 **Prerequisite** · The preference, description, routine and plan turns from 6.1–4. Unit 4 clock times.
@@ -574,6 +574,15 @@ You and a friend have decided to watch a film on Saturday at 19.00. Give a full 
 **two-friends-browse** · `example_set` · like like-action frequency agree ny sällan alltid
 
 A new listing says **Ny film**. At the café Liv says **Jag tycker om att läsa. Jag läser alltid på kvällen.** Lo says **Jag spelar sällan, men jag tycker om film.** You can like something even if you seldom do it.
+
+**describe-a-new-film-night** · `exercise` → `ex.leisure-plans.describe-a-new-film-night` · `text_input`
+
+Tomorrow the film club wants a listing for a different double bill. Both films are funny. Write the whole Swedish label “two funny films”.
+
+**Accept** · Två roliga filmer<br>
+**Confirm** · Both the adjective and the noun fit two films.<br>
+**Feedback** · Två rolig filmer keeps the plural noun. Use roliga for the description. Två roliga film keeps the adjective. Use filmer for the noun.<br>
+**Linked** · agree rolig film · **Scored** · agree rolig film
 
 **read-the-evening-options** · `exercise` → `ex.leisure-plans.read-the-evening-options` · `matching`
 
@@ -695,7 +704,7 @@ Can both join the first Friday games group at 18.00?
 
 Send Ina a Swedish suggestion that gives the shared activity, day and start time. A short invitation works.
 
-**Accept** · Spel på fredag klockan sju / Ett spel på fredag klockan sju / Ska vi spela på fredag klockan sju / Vi kan spela på fredag klockan sju / Vi ska spela ett spel på fredag klockan sju<br>
+**Accept** · Spel på fredag klockan sju / Ett spel på fredag klockan sju / Ska vi spela på fredag klockan sju / Vi kan spela på fredag klockan sju / Vi ska spela ett spel på fredag klockan sju / Vi ska spela på fredag klockan sju / Spel på fredag kl. 19 / Spel kl. 19 på fredag<br>
 **Confirm** · The Friday games group at seven fits both calendars.<br>
 **Feedback** · Friday at six → Ina cannot join yet. Saturday games → Sam cannot come then. Film → Only Ina named that interest.<br>
 **Linked** · leisure-check plan-frame whole-hour · **Scored** · —
@@ -731,11 +740,11 @@ Use the cinema courtyard or the games café on a fresh attempt. Keep both friend
 |---|---|
 | Preference and availability | Identify the common interest. Separately check what the unavailable day or too-early slot rules out. In the games café, both people can come on Friday but only the later game starts after both are free. |
 | Activity, day and start | Primary: film, Saturday, 20.00. Parallel: games, Friday, 19.00. Preserve correct dimensions when another changes. A film on Friday in the primary form fits the interest and fails the day. An 18.00 game in the second form comes too early. |
-| Communicating the plan | Accept the keyed suggestion families in either day–hour or hour–day order with *på fredag/lördag*. For the primary form use *film/en film* or *se (en) film*. For the parallel use *spel/ett spel* or *spela (ett spel)*. Accept a short activity + day + hour, *Ska vi …?*, *Vill du …?*, *Vi kan …* or *Vi ska …* with the required facts and a base action where needed. If a short *En film på lördag?* identifies the sole Saturday screening, accept it as a workable suggestion. The programme fixes the slot, but the learner has not expressed its hour. Retain that distinction in the time observation. An explicitly evening schedule licenses *klockan sju/åtta*, *kl. 19/20* or *19.00/20.00* (also with a colon); allow equivalent figures in the 6.4 plan too. An explicit morning time changes the proposal. When two or more constraints fit, a different ordering of the same facts is a valid message. |
+| Communicating the plan | Accept the keyed suggestion families in either day–hour or hour–day order with *på fredag/lördag*. For the primary form use *film/en film* or *se (en) film*. For the parallel use *spel/ett spel* or *spela (ett spel)*. Accept a short activity + day + hour, *Ska vi …?*, *Vill du …?*, *Vi kan …* or *Vi ska …* with the required facts and a base action where needed. If a short *En film på lördag?* identifies the sole Saturday screening, accept it as a workable suggestion. The programme fixes the Saturday slot in that case. Leave its explicit hour unobserved. The parallel Friday reply needs an hour because the same activity is listed twice that day. An explicitly evening schedule licenses *klockan sju/åtta*, *kl. 19/20* or *19.00/20.00* (also with a colon); allow equivalent figures in the 6.4 plan too. An explicit morning time changes the proposal. When two or more constraints fit, a different ordering of the same facts is a valid message. |
 | Agreement and intention | A definite *ja* settles an outing. *Kanske* leaves it open even when the suggestion is feasible. In the second variant the friend later confirms. The final typed turn explicitly asks for a plan statement. Observe the correct subject, *ska* and the base verb separately. The probes ask about the speaker’s own reading or swimming plan to prevent copying the preceding shared suggestion. A fragment can settle the practical choice while leaving this grammar open. A question with *ska* receives no independent question-formation score. |
 | Assistance | Retain lookups, wrong attempts and reveals per turn. If a correction gave the shared interest or day, mark that dimension of the later plan assisted. The other facts and the separate writing probe may still be fresh. |
 
-**Unit completion** · “You practised finding a shared activity and agreeing when to go.” After a fresh unassisted form with the common preference, correct availability, unambiguous feasible suggestion and correct reading of the friend’s answer, add **“You used two schedules to agree on a workable written plan.”** Add **“You wrote a plan with ska and a base verb”** only for a successful independent form probe. Otherwise offer **“Try planning another evening.”**
+**Unit completion** · “You practised finding a shared activity and agreeing when to go.” After a fresh unassisted form with the common preference, correct availability, unambiguous feasible suggestion and correct reading of the friend’s answer, add **“You used two schedules to suggest a workable plan and understood the reply.”** The parallel form checks *kanske*. Its later confirmation is supplied as part of the scene. Add **“You wrote a plan with ska and a base verb”** only for a successful independent form probe. Otherwise offer **“Try planning another evening.”**
 
 ## Optional recordings and encoder handoff
 

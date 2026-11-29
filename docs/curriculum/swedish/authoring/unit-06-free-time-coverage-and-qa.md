@@ -10,10 +10,10 @@
 | 6.2 | 3 / 2 / 0 | 9 | 7 | 17 | 12 | 14 | 9–14 |
 | 6.3 | 3 / 2 / 0 | 7 | 6 | 12 | 8 | 10 | 8–12 |
 | 6.4 | 3 / 2 / 1 | 5 | 4 | 12 | 9 | 9 | 9–13 |
-| 6.5 | 0 / 0 / 0 | 0 | 0 | 5 | 8 | 10 | 8–12 |
-| **Unit** | 12 / 8 / 2 | 27 | 21 | 58 | 46 | 52 | **41–62** |
+| 6.5 | 0 / 0 / 0 | 0 | 0 | 6 | 9 | 11 | 9–13 |
+| **Unit** | 12 / 8 / 2 | 27 | 21 | 59 | 47 | 53 | **42–63** |
 
-The bank contains **51 exercises**, including the five exercises on the alternate checkpoint form. There are 23 text inputs, 16 multiple-choice items, 5 token builds, 4 transforms and 3 matching boards. The table counts one checkpoint form, one step for its five turns, one response for each submission and three for each matching board. It includes the optional spoken note. Reference tables and completion summaries are outside the step count.
+The bank contains **52 exercises**, including the five exercises on the alternate checkpoint form. There are 24 text inputs, 16 multiple-choice items, 5 token builds, 4 transforms and 3 matching boards. The table counts one checkpoint form, one step for its five turns, one response for each submission and three for each matching board. It includes the optional spoken note. Reference tables and completion summaries are outside the step count.
 
 ## Teaching-form accounting
 
@@ -63,7 +63,7 @@ Lexin documents *tycker om* with both a noun and *att* plus an action. The sourc
 
 The plan example uses *ska* with an intentional action. SAG’s discussion under Tempus §31 and its treatment of auxiliaries support the bare infinitive. The invitation uses the accompaniment sense of *följa med*. The catalogue examples for *ledig*, *fredag*, *ibland* and *ofta* support availability and both initial/postverbal frequency expressions in ordinary main clauses. The i/y brief uses rounded versus unrounded front vowels; *film/ny* alone would also vary length and consonants. [Svenska Akademiens grammatik, Tempus](https://svenska.se/SAG_Volym_4.pdf) · [Svenska Akademien, följa](https://svenska.se/?activeTab=alla&exactMatch=true&homografNr=0&id=9274954&q=f%C3%B6lja) · [Stockholm University, Swedish vowels](https://video.su.se/media/Vokaler/0_4zfdk0pd)
 
-**Planning baseline.** The original five lesson estimates were 6–8, 7–9, 6–8, 6–8 and 7–9 minutes (32–42 total), with 22 first productive and ten recognition-first targets. The merged allocation gives 14 first productive targets including promotions and eight recognition-first targets. The manuscript estimate is 41–62 minutes: adjective and count forms need separate turns, and comparing two calendars adds reading time.
+**Planning baseline.** The original five lesson estimates were 6–8, 7–9, 6–8, 6–8 and 7–9 minutes (32–42 total), with 22 first productive and ten recognition-first targets. The merged allocation gives 14 first productive targets including promotions and eight recognition-first targets. The manuscript estimate is 42–63 minutes: adjective and count forms need separate turns, and comparing two calendars adds reading time.
 
 **Pacing.** The estimates allow about 15–30 seconds per short card or choice, 35–60 seconds for a three-pair board or a guided change, and 35–75 seconds to read, type and check a new line. The final plan adds calendar comparison and checking a friend's answer. The upper range allows a pause, keyboard effort and brief retries. An optional recording or second checkpoint sitting would add time. Pilot whether seven first productive forms in 6.2 warrant a longer pause, whether the Swedish verb remains retrievable after hiding the model, and whether both weekend calendars work in a narrow display.
 
@@ -74,3 +74,5 @@ The six design references were inspected read-only. The shell, structured intera
 ## Structural validation
 
 The manuscript audit compared lesson identities with the blueprint, exact ID–form pairs with the occurrence ledger and IDs and senses with the source and generated Swedish registries. It checked step and exercise uniqueness across Units 1–7, both checkpoint forms, first productive lesson ordering, answer-key structure and local links. A manual read checked prerequisite placement, evidence on alternative answers and which facts are visible at each turn. Both consolidation ledgers contain zero new assessed IDs or forms. The Swedish and Finnish vocabulary integrity checks, generation comparison against the committed assets, historical identity checks against the PR base, Finnish curriculum references, 14 pipeline tests and seven registry tests passed. [Allocation report](../vocabulary/a1_foundations_vocabulary_allocation.md) · [Vocabulary validation contract](../../../architecture/vocabulary-engine-validation.md)
+
+**Milestone 05 review.** The new double-bill prompt retrieves both endings before the three-pair board displays them. The fresh Friday invitation still requires the hour. The parallel check samples understanding that *kanske* leaves the invitation open; the later yes is supplied, so the stronger copy claims a feasible proposal and understanding of the reply. [Stage audit](foundations-editorial-and-pedagogical-audit.md)

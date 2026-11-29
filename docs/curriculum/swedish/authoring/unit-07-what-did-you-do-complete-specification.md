@@ -1,6 +1,6 @@
 # Swedish A1 Foundations · What did you do?
 
-**Course** `course.sv` · **Stage** `stage.a1-foundations` · **Unit** `unit.finished-events` · **Authoring revision** 1.0 · **Editorial status** `needs_review` for all records. Reviewer and approval date unassigned.
+**Course** `course.sv` · **Stage** `stage.a1-foundations` · **Unit** `unit.finished-events` · **Authoring revision** 1.1 · **Editorial status** `needs_review` for all records. Reviewer and approval date unassigned.
 
 **I can describe a finished event and distinguish it from my usual routine.**
 
@@ -171,7 +171,7 @@ Your personal log gives **i går · klockan sju** for yesterday’s evening shif
 **Feedback** · Jag jobbade hemma i går → This gives the event accurately. Begin this entry with the date. I går jag jobbade hemma → Use [I går] [jobbade] [jag].<br>
 **Linked** · time-first finished jobba · **Scored** · time-first jobba
 
-**Lesson complete** · “You put a completed shift on the right day and used a past verb to describe it.”<br>
+**Lesson complete** · “You practised dating and describing a finished shift.”<br>
 **Next retrieval** · Reuse jobbade in the changed plan. Learn three other past forms individually in 7.2.
 
 ## 7.2 · Tell what happened
@@ -222,14 +222,14 @@ A cinema stub is **en biljett**, a ticket. Owning one tells you little about wha
 
 **read-the-cinema-evidence** · `exercise` → `ex.finished-events.read-the-cinema-evidence` · `multiple_choice`
 
-On a table are **en biljett** and a friend’s message **Jag såg en film**. Which evidence tells you the person actually watched the film?
+On a table are **en biljett** and a friend’s message **Jag såg en film**. What is on the table, and what establishes that the person watched the film?
 
-**Materials** · a The ticket alone · b The friend’s message · c The planned start time
+**Materials** · a A ticket that proves they watched the film · b A ticket, with the finished event reported by the message · c A timetable, with the finished event reported by the message
 
 **Accept** · b<br>
-**Confirm** · Såg reports watching as an event that happened.<br>
-**Feedback** · a → En biljett can go unused. c → A start time schedules an event but cannot tell you who saw it.<br>
-**Linked** · se biljett finished · **Scored** · se
+**Confirm** · En biljett names a ticket. Såg reports watching as an event that happened.<br>
+**Feedback** · a → You identified the ticket. It can go unused. c → The message does give the finished event. En biljett names a ticket.<br>
+**Linked** · se biljett finished · **Scored** · se biljett
 
 **caption-a-live-screening** · `exercise` → `ex.finished-events.caption-a-live-screening` · `text_input`
 
@@ -321,7 +321,7 @@ Today is Sunday. On Saturday evening you watched a film from start to finish. A 
 **Feedback** · Jag ska se en film → That gives a plan. Jag ser en film → For the finished screening, use såg. Sag → Keep å in såg.<br>
 **Linked** · finished se · **Scored** · finished se
 
-**Lesson complete** · “You asked what happened and used a past form to answer about an evening.”<br>
+**Lesson complete** · “You practised asking what happened and replying with a past form.”<br>
 **Next retrieval** · Use såg and var to separate a plan from an outcome in 7.4–5. The stage check in Unit 9 returns to these verb pairs.
 
 ## 7.3 · Describe a former routine
@@ -409,7 +409,7 @@ A former neighbour asks where you lived before and where you live now. Your old 
 **Feedback** · Förut bodde jag i Lund → Lund is the current city. Förut bor jag i Umeå → Keep the earlier city and use bodde. Only one city → Add the other period.<br>
 **Linked** · before-now bo förut nu · **Scored** · before-now bo förut nu
 
-**Lesson complete** · “You described a former home or routine and distinguished it from the situation now.”<br>
+**Lesson complete** · “You practised contrasting an earlier home or routine with the present.”<br>
 **Next retrieval** · Compare the usual situation with a one-off change in 7.5, then revisit a before-and-after profile in Unit 9.
 
 ## 7.4 · Explain a change of plan
@@ -517,7 +517,7 @@ Thursday’s chat says you and Noa plan to see a film on Friday. Saturday’s no
 **Feedback** · Vi ska se en film → That repeats the earlier intention. Vi såg inte filmen alone → You ruled out the film. Add what you did. A missing conjunction does not change the facts.<br>
 **Linked** · finished past-negative istället men · **Scored** · —
 
-**Lesson complete** · “You distinguished the plan from the outcome and said what happened instead.”<br>
+**Lesson complete** · “You practised correcting an old plan and saying what happened instead.”<br>
 **Next retrieval** · Use the finished action to answer a dated question in 7.5, even when the original invitation is still visible.
 
 ## 7.5 · Send a dated update
@@ -585,18 +585,18 @@ A friend texts **Vad gjorde du i går?** Which part of the calendar can answer t
 
 `ex.finished-events.screening-answer-the-friend` · `text_input`
 
-Reply as Elin to **Vad gjorde du i går?** Tell the friend whom you actually met. Yesterday is already clear from the question.
+Reply as Elin to **Vad gjorde du i går?** Tell the friend what actually happened. Yesterday is already clear from the question.
 
-**Accept** · Jag träffade Lo / Jag träffade Lo i går / I går träffade jag Lo / Jag träffade Lo på kaféet / Träffade Lo / Jag träffade Lo i stället<br>
+**Accept** · Jag träffade Lo / Jag träffade Lo i går / I går träffade jag Lo / Jag träffade Lo på kaféet / Träffade Lo / Jag träffade Lo i stället / Träffade Lo i går<br>
 **Confirm** · The friend learns what happened to you and who was there.<br>
 **Feedback** · Jag såg en film → That was the earlier outing or the later plan. Jag ska träffa Lo → You meant the meeting that already happened.<br>
 **Linked** · update-check finished · **Scored** · —
 
 `ex.finished-events.screening-deny-the-plan` · `text_input`
 
-The friend asks about the particular film that had been planned on the 14th. Tell them you did not see it. Give a person-first past sentence.
+The friend asks about the particular film that had been planned on the 14th. Tell them you did not see it. Give a short past reply. You can include the person explicitly.
 
-**Accept** · Jag såg inte filmen / Jag såg den inte / Nej, jag såg inte filmen / Jag såg inte filmen i går<br>
+**Accept** · Jag såg inte filmen / Jag såg den inte / Nej, jag såg inte filmen / Jag såg inte filmen i går / Såg inte filmen<br>
 **Confirm** · Your reply rules out the planned screening.<br>
 **Feedback** · Jag såg filmen → That confirms the screening. Jag inte såg filmen → Keep inte after the past verb in the taught noun pattern.<br>
 **Linked** · update-check past-negative · **Scored** · —
@@ -700,5 +700,7 @@ A dated calendar, the old plan and the actual outcome stay visible as facts thro
 | **Vi såg inte filmen. Vi träffade Lo i stället.** Alternate outcome: **Vi såg inte filmen. Vi jobbade i stället.** | Give the correction natural emphasis without exaggerating the ending. After an unseen take, choose the actual outcome from the same two alternatives. |
 
 Record each script at a natural Sweden-Swedish conversational pace and a clear, slower pace. In study mode offer transcript and replay. For a listening check hide the transcript, written verb pair and any dated cue that gives away the targeted contrast. Retain pace, replays and transcript reveal. Correct written discrimination of *ser/såg* remains written evidence. Optional repetition does not establish intelligibility.
+
+In 7.2, map the cinema choices separately. Choice a identifies the ticket only. Choice c identifies the message as the source of the finished event only. Choice b does both. Use the written evidence for each meaning.
 
 The same transformation view can preserve person and activity while varying a verb and day. Keep **I går** one movable group. A shared vocabulary lookup for *var* must retain its role and lemma. A future event model must preserve source, actor, time frame, form, word order and assistance, and distinguish a copied reply from independent retrieval after a new date. Context-bound calendar checks belong to the course. Unit 8 can reuse a person’s earlier/current home; Unit 9 can compare a few already learned pairs before discussing verb groups. [Coverage and QA](unit-07-what-did-you-do-coverage-and-qa.md)

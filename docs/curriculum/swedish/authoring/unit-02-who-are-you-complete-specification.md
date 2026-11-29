@@ -1,6 +1,6 @@
 # Swedish A1 Foundations · Who are you?
 
-**Course** `course.sv` · **Stage** `stage.a1-foundations` · **Unit** `unit.personal-profiles` · **Authoring revision** 1.0 · **Editorial status** `needs_review` for every record; reviewer and approval date unassigned.
+**Course** `course.sv` · **Stage** `stage.a1-foundations` · **Unit** `unit.personal-profiles` · **Authoring revision** 1.1 · **Editorial status** `needs_review` for every record; reviewer and approval date unassigned.
 
 **I can ask a basic personal question and correct a wrong detail.**
 
@@ -171,9 +171,9 @@ You are preparing a new contributor card. Above “Mio Sand”, write the genera
 
 **introduce-the-volunteer** · `exercise` → `ex.personal-profiles.introduce-the-volunteer` · `text_input`
 
-The coordinator needs the teacher. **Mio** (he) teaches. **Liv** (she) is a doctor. Give the teacher’s name and job in two short sentences. Start with the Swedish word for “he”.
+The coordinator needs the teacher. **Mio** (he) teaches. **Liv** (she) is a doctor. Tell the coordinator the teacher’s name, then his job. Begin with the Swedish word for “he”.
 
-**Accept** · Han heter Mio. Han är lärare / Han heter Mio. Mio är lärare / Han är lärare. Han heter Mio<br>
+**Accept** · Han heter Mio. Han är lärare / Han heter Mio. Mio är lärare / Han heter Mio och är lärare<br>
 **Confirm** · The coordinator can identify Mio and his job.<br>
 **Feedback** · Liv → Liv is the doctor. Han är lärare → The job is right. Give his name as well. Other → **Han heter Mio. Han är lärare.**<br>
 **Linked** · han vara lärare give-name occupation · **Scored** · occupation
