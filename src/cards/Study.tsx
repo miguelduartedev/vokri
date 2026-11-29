@@ -1,3 +1,5 @@
+import { useHapticFeedback } from '@/feedback/haptics';
+import { useStudyFeedback } from '@/feedback/study-feedback';
 import { router, useFocusEffect } from 'expo-router';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { BackHandler, ScrollView, View, useWindowDimensions } from 'react-native';
@@ -76,6 +78,8 @@ export function Study({
       ? 'resume'
       : 'study',
   );
+  const tap = useHapticFeedback();
+  const feedback = useStudyFeedback(view === 'study');
   const [presentError, setPresentError] = useState(false);
   const [retry, setRetry] = useState(0);
   const scroll = useRef<React.ComponentRef<typeof ScrollView>>(null);
@@ -286,8 +290,11 @@ export function Study({
       <>
         <Button
           variant="secondary"
+          haptic="action"
           label="Finish session"
-          onPress={() => run(() => store.chooseRevisit(language, session.id, false))}
+          onPress={() => run(() => {
+            if (store.chooseRevisit(language, session.id, false)) feedback('complete');
+          })}
         />
         <Button
           label={
@@ -380,7 +387,9 @@ export function Study({
           : 'LEARNING · FIRST PASS'
         : 'ANOTHER LOOK';
     progress = (index + (card.rating ? 1 : 0)) / total;
-    const reveal = () => run(() => store.reveal(language, session.id, card));
+    const reveal = () => run(() => {
+      if (store.reveal(language, session.id, card)) feedback('reveal');
+    });
     const originTitle =
       source.kind === 'collection'
         ? store.collection(language, source.id)?.name
@@ -436,13 +445,18 @@ export function Study({
       </>
     );
     actions = card.rating ? (
-      <Button label="Next card" onPress={() => run(() => store.next(language, session.id, card))} />
+      <Button haptic="action" label="Next card" onPress={() => run(() => {
+          if (store.next(language, session.id, card)) feedback('complete');
+          else tap();
+        })} />
     ) : card.revealedAt ? (
       <RatingActions
-        onRate={(rating) => run(() => store.rate(language, session.id, card, rating))}
+        onRate={(rating) => run(() => {
+          if (store.rate(language, session.id, card, rating)) feedback(rating);
+        })}
       />
     ) : (
-      <Button label="Show answer" disabled={!card.shownAt} onPress={reveal} />
+      <Button haptic="action" android_disableSound label="Show answer" disabled={!card.shownAt} onPress={reveal} />
     );
   }
   return (

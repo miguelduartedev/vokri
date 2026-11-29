@@ -1,3 +1,4 @@
+import { useHapticFeedback } from '@/feedback/haptics';
 import { router } from 'expo-router';
 import {
   KeyboardAvoidingView,
@@ -62,6 +63,7 @@ export function PersonalPage({
 }
 export function Field({ label, ...props }: TextInputProps & { label: string }) {
   const { colors, fonts } = useTheme();
+  const tap = useHapticFeedback();
   const id = useId();
   return (
     <View style={{ gap: 6 }}>
@@ -70,6 +72,10 @@ export function Field({ label, ...props }: TextInputProps & { label: string }) {
       </Type>
       <TextInput
         {...props}
+        onPress={(event) => {
+          if (props.editable !== false) tap();
+          props.onPress?.(event);
+        }}
         accessibilityLabel={label}
         accessibilityLabelledBy={id}
         placeholderTextColor={colors.secondary}

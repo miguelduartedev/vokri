@@ -19,8 +19,12 @@ export function PreferencesProvider({
   return <Context.Provider value={store}>{children}</Context.Provider>;
 }
 
+export function usePreferenceStore() {
+  return useContext(Context);
+}
+
 export function usePreferences() {
-  const store = useContext(Context);
+  const store = usePreferenceStore();
   if (!store) throw new Error('PreferencesProvider is required');
   return { state: useSyncExternalStore(store.subscribe, store.getSnapshot), store };
 }

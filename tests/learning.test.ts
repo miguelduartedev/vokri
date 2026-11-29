@@ -264,3 +264,21 @@ it('rejects wrong-language and stale card commands without advancing another cur
   expect(store.cards(id)[1]).toMatchObject({ rating: null, revealedAt: null, shownAt: null });
   expect(evidence()).toHaveLength(1);
 });
+
+it('acknowledges only the action that newly revealed, rated or finished the frozen occurrence', () => {
+  const id = start();
+  expect(store.enrol('fi', ['a'])).toBe(0);
+  expect(store.enrol('fi', ['a', 'b', 'b'])).toBe(1);
+  store.present('fi', id, key);
+  expect(store.reveal('fi', id, key)).toBe(true);
+  restart();
+  expect(store.reveal('fi', id, key)).toBe(false);
+  expect(store.rate('fi', id, key, 'Again')).toBe(true);
+  restart();
+  expect(store.rate('fi', id, key, 'Knew It')).toBe(false);
+  expect(store.next('fi', id, key)).toBe(false); // The revisit offer is still open.
+  expect(store.chooseRevisit('fi', id, false)).toBe(true);
+  restart();
+  expect(store.chooseRevisit('fi', id, false)).toBe(false);
+  expect(store.next('fi', id, key)).toBe(false);
+});

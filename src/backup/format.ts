@@ -11,6 +11,8 @@ export const strictPreferences = z.strictObject({
   schemaVersion: z.literal(1),
   activeLearningLanguage: z.enum(languageIds).nullable(),
   appearance: z.enum(appearances),
+  hapticFeedback: z.boolean().optional(),
+  soundEffects: z.boolean().optional(),
   directions: z
     .strictObject({ fi: z.enum(directions).optional(), sv: z.enum(directions).optional() })
     .optional(),

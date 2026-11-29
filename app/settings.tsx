@@ -1,6 +1,7 @@
+import { useHapticFeedback } from '@/feedback/haptics';
 import { layout } from '@/ui/layout';
 import { router } from 'expo-router';
-import { ScrollView, View } from 'react-native';
+import { ScrollView, Switch, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { languages } from '@/domain/languages';
 import { appearances, type AppearancePreference } from '@/preferences/store';
@@ -17,6 +18,11 @@ import {
 import { Control, Icon, Type } from '@/ui/primitives';
 import { useTheme } from '@/ui/theme';
 
+const feedbackSettings = [
+  { key: 'hapticFeedback', title: 'Haptic feedback', detail: 'Feel subtle taps on controls throughout Vokri.' },
+  { key: 'soundEffects', title: 'Sound effects', detail: 'Play gentle sounds for ratings and completed sessions.' },
+] as const;
+
 const labels: Record<AppearancePreference, string> = {
   system: 'System',
   light: 'Light',
@@ -28,6 +34,8 @@ export default function Settings() {
   const languageSheet = useSheetTrigger();
   const directionSheet = useSheetTrigger();
   const appearanceSheet = useSheetTrigger();
+  const tap = useHapticFeedback();
+  const feedbackAction = usePreferenceAction();
   const { saving, save, error } = usePreferenceAction();
   if (state.status !== 'ready' || !state.preferences.activeLearningLanguage) return null;
   const { appearance, activeLearningLanguage: language } = state.preferences;
@@ -85,6 +93,32 @@ export default function Settings() {
             value={labels[appearance]}
             onPress={appearanceSheet.show}
           />
+        </View>
+        <View style={{ marginTop: 24 }}>
+          <Type variant="eyebrow" accessibilityRole="header" color={colors.secondary}>
+            STUDY EXPERIENCE
+          </Type>
+          {feedbackSettings.map(({ key, title, detail }) => (
+            <View key={key} style={{
+              minHeight: 60, paddingVertical: 9, gap: 12, flexDirection: 'row',
+              alignItems: 'center', borderBottomWidth: 1, borderColor: colors.border,
+            }}>
+              <View style={{ flex: 1 }} accessible={false} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
+                <Type variant="label">{title}</Type>
+                <Type variant="caption" color={colors.secondary}>{detail}</Type>
+              </View>
+              <Switch
+                accessibilityLabel={title}
+                accessibilityHint={detail}
+                hitSlop={8}
+                disabled={feedbackAction.saving}
+                value={state.preferences[key] !== false}
+                trackColor={{ true: colors.focus, false: colors.fieldBorder }}
+                onValueChange={(enabled) => void feedbackAction.save(() => store.setFeedback(key, enabled), () => tap())}
+              />
+            </View>
+          ))}
+          {!!feedbackAction.error && <Type accessibilityRole="alert">{feedbackAction.error}</Type>}
         </View>
         <View style={{ marginTop: 24 }}>
           <Type variant="eyebrow" color={colors.secondary}>

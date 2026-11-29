@@ -1,3 +1,4 @@
+import { useHapticFeedback } from '@/feedback/haptics';
 import { layout } from '@/ui/layout';
 import { Tabs } from 'expo-router';
 import { Text, View, useWindowDimensions } from 'react-native';
@@ -7,6 +8,7 @@ import { useTheme } from '@/ui/theme';
 
 const tabs = { today: 'Today', discover: 'Discover', 'my-words': 'My Words' } as const;
 export default function TabLayout() {
+  const tap = useHapticFeedback();
   const { colors, fonts } = useTheme();
   const { bottom } = useSafeAreaInsets();
   const { width, fontScale } = useWindowDimensions();
@@ -15,6 +17,7 @@ export default function TabLayout() {
   return (
     <Tabs
       backBehavior="history"
+      screenListeners={{ tabPress: () => tap() }}
       screenOptions={{
         headerShown: false,
         tabBarHideOnKeyboard: true,

@@ -1,3 +1,4 @@
+import { useHapticFeedback } from '@/feedback/haptics';
 import { layout } from '@/ui/layout';
 import { Image } from 'expo-image';
 import { useState, type ComponentProps, type ReactNode } from 'react';
@@ -84,18 +85,26 @@ export function Icon({ name, tint }: { name: IconName; tint?: string }) {
 export function Control({
   children,
   style,
+  onPress,
+  haptic = 'tap',
   ...props
 }: Omit<PressableProps, 'style' | 'children'> & {
   children: ReactNode;
+  haptic?: 'tap' | 'action';
   style?: StyleProp<ViewStyle>;
   ref?: React.Ref<React.ComponentRef<typeof View>>;
 }) {
+  const pulse = useHapticFeedback();
   const [focused, setFocused] = useState(false);
   const { colors } = useTheme();
   return (
     <Pressable
       accessibilityRole="button"
       {...props}
+      onPress={onPress && ((event) => {
+        if (haptic === 'tap') pulse();
+        onPress(event);
+      })}
       onFocus={() => setFocused(true)}
       onBlur={() => setFocused(false)}
       style={({ pressed }) => [
@@ -114,6 +123,8 @@ export function Button({
   label,
   accessibilityLabel,
   accessibilityState,
+  android_disableSound,
+  haptic,
   onPress,
   disabled,
   align = 'center',
@@ -122,7 +133,9 @@ export function Button({
   label: string;
   accessibilityLabel?: string;
   accessibilityState?: PressableProps['accessibilityState'];
+  android_disableSound?: boolean;
   onPress: () => void;
+  haptic?: 'tap' | 'action';
   disabled?: boolean;
   align?: 'left' | 'center';
   variant?: 'primary' | 'secondary';
@@ -130,6 +143,8 @@ export function Button({
   const { colors } = useTheme();
   return (
     <Control
+      haptic={haptic}
+      android_disableSound={android_disableSound}
       accessibilityLabel={accessibilityLabel}
       onPress={onPress}
       disabled={disabled}

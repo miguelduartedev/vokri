@@ -1,6 +1,8 @@
+import { useActionAlert } from '@/ui/alert';
+import { useSaveConfirmation } from '@/feedback/haptics';
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
 import { useMemo, useState } from 'react';
-import { Alert, FlatList, View } from 'react-native';
+import { FlatList, View } from 'react-native';
 import { useLanguage, DiscoverPage } from '@/cards/discover-controls';
 import { useCollectionStore, MyWordsSections, SectionAction } from '@/cards/collection-controls';
 import { useDailyLearning } from '@/cards/use-daily-learning';
@@ -20,6 +22,8 @@ export default function DetailRoute() {
   );
 }
 function Detail({ language, id }: { language: LearningLanguage; id: string }) {
+  const alert = useActionAlert();
+  const confirmSave = useSaveConfirmation();
   const store = useCollectionStore(),
     daily = useDailyLearning(language),
     { run, error } = useLearningAction();
@@ -54,7 +58,7 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
       [content.displayForm, content.english].some((s) => searchKey(s).includes(searchKey(query))),
   );
   const remove = () =>
-    Alert.alert(
+    alert(
       'Delete collection?',
       'This removes the collection and its memberships. Your vocabulary, ratings and review dates stay saved.',
       [
@@ -110,8 +114,9 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
             {!!unenrolled.length && (
               <Button
                 variant="secondary"
+                haptic="action"
                 label={'Add ' + unenrolled.length + ' to study'}
-                onPress={() => run(() => store.enrol(language, unenrolled))}
+                onPress={() => run(() => confirmSave(store.enrol(language, unenrolled)))}
               />
             )}
             {current ? (

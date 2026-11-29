@@ -1,3 +1,4 @@
+import { useSaveConfirmation } from '@/feedback/haptics';
 import { OrganizeButton } from './collection-controls';
 import { useState } from 'react';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -12,6 +13,7 @@ import { StudyStart, useLearningAction } from './study-controls';
 
 export function WordEnrolment({ language, id }: { language: LearningLanguage; id: string }) {
   const store = useLearning();
+  const confirmSave = useSaveConfirmation();
   const { enrolled, eligible } = useInventory(language);
   const { run, error } = useLearningAction();
   return (
@@ -24,7 +26,7 @@ export function WordEnrolment({ language, id }: { language: LearningLanguage; id
           )}
         </>
       ) : (
-        <Button label="Add to study" onPress={() => run(() => store.enrol(language, [id]))} />
+        <Button haptic="action" label="Add to study" onPress={() => run(() => confirmSave(store.enrol(language, [id])))} />
       )}
       <OrganizeButton language={language} wordId={id} />
       {!!error && <Type accessibilityRole="alert">{error}</Type>}
@@ -33,6 +35,7 @@ export function WordEnrolment({ language, id }: { language: LearningLanguage; id
 }
 export function DeckEnrolment({ deck }: { deck: CuratedDeck }) {
   const store = useLearning();
+  const confirmSave = useSaveConfirmation();
   const { colors } = useTheme();
   const { enrolled, eligible } = useInventory(deck.languageId);
   const [selection, setSelection] = useState<string[] | null>(null);
@@ -94,12 +97,13 @@ export function DeckEnrolment({ deck }: { deck: CuratedDeck }) {
             })}
           </ScrollView>
           <Button
+            haptic="action"
             label={'Add ' + selection.length + ' to study'}
             disabled={!selection.length}
             onPress={() =>
               run(() => {
                 const ids = remaining.filter((id) => selection.includes(id));
-                store.enrol(deck.languageId, ids);
+                confirmSave(store.enrol(deck.languageId, ids));
                 setAdded(ids);
                 setSelection(null);
               })

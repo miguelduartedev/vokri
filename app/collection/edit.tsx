@@ -1,6 +1,6 @@
+import { useActionAlert } from '@/ui/alert';
 import { Redirect, router, useLocalSearchParams, usePreventRemove } from 'expo-router';
 import { useState, useRef } from 'react';
-import { Alert } from 'react-native';
 import { languages, type LearningLanguage } from '@/domain/languages';
 import type { Collection } from '@/learning/store';
 import { useLanguage } from '@/cards/discover-controls';
@@ -38,12 +38,13 @@ function Form({
     [name, setName] = useState(original?.name ?? ''),
     [description, setDescription] = useState(original?.description ?? ''),
     [error, setError] = useState('');
+  const alert = useActionAlert();
   const saving = useRef(false);
   const [saved, setSaved] = useState(false);
   const unguard = usePreventRemove(
     !saved && (name !== (original?.name ?? '') || description !== (original?.description ?? '')),
     ({ repeat }) =>
-      Alert.alert('Discard changes?', 'Your unsaved collection details will be lost.', [
+      alert('Discard changes?', 'Your unsaved collection details will be lost.', [
         { text: 'Keep editing', style: 'cancel' },
         {
           text: 'Discard',

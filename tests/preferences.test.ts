@@ -159,3 +159,17 @@ it('adds independent card directions to an existing preference record and preser
     },
   });
 });
+
+it('preserves independent global study switches across language and appearance writes and a restart', async () => {
+  const { store, storage } = memory(JSON.stringify({ ...defaults, activeLearningLanguage: 'fi' }));
+  await store.hydrate();
+  await Promise.all([store.setFeedback('soundEffects', false), store.setFeedback('hapticFeedback', false)]);
+  await store.setLanguage('sv');
+  await store.setAppearance('dark');
+  await store.setFeedback('hapticFeedback', true);
+  const reopened = new PreferenceStore(storage);
+  await reopened.hydrate();
+  expect(reopened.getSnapshot()).toMatchObject({
+    preferences: { activeLearningLanguage: 'sv', appearance: 'dark', soundEffects: false, hapticFeedback: true },
+  });
+});
