@@ -4,6 +4,8 @@ Vokri Cards is a local-first flashcards app for learners of Finnish and Swedish.
 
 To receive one offline study reminder for both languages, open **Settings → Reminders**, turn on **Daily reminder**, allow notifications and choose a local time. [Daily reminder behaviour](docs/handoff/vokri-cards/daily-reminders.md)
 
+For the transition to the bilingual structured courses, see the [unified architecture decisions and implementation roadmap](docs/architecture/unified-vokri-architecture-reconciliation.md).
+
 For standalone installation on a personal iPhone, see the [personal iPhone installation, renewal and update guide](docs/handoff/vokri-cards/personal-ios-installation.md).
 
 ## Run on a phone or emulator

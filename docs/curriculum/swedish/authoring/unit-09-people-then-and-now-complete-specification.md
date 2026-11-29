@@ -501,7 +501,7 @@ Noor’s note says **en lärare som jobbar här**. Which badge do you need?
 
 `ex.then-and-now.visitor-ask-the-home-question` · `text_input`
 
-Ask Vera her directly for the missing home town. The desk needs a question it can answer with a town name.
+Ask Vera directly for the missing home town. The desk needs a question it can answer with a town name.
 
 **Accept** · Hej, var bor du / Var bor du / Hej Vera, var bor du / I vilken stad bor du<br>
 **Confirm** · A direct place question obtains the missing field. Record greeting only when supplied.<br>
@@ -545,7 +545,7 @@ Max points out **en person som bor i Falun**. Here *en person* means “a person
 
 `ex.then-and-now.visitor-ask-about-swedish` · `text_input`
 
-Ask Asta her directly whether she speaks Swedish. Leave the field blank until she replies.
+Ask Asta directly whether she speaks Swedish. Leave the field blank until she replies.
 
 **Accept** · Hej, talar du svenska / Talar du svenska / Hej Asta, pratar du svenska / Pratar du svenska / Hej, pratar du svenska<br>
 **Confirm** · The question asks for the missing language detail. Record greeting separately.<br>

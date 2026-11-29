@@ -1,6 +1,6 @@
 # Vokri — Content + Learning Data Architecture Specification
 
-**Implementation order, November 2026.** The [Cards-first roadmap](./vokri-cards-first-implementation-plan.md) governs the first shipping product and its bilingual vocabulary infrastructure. The full-course specifications below continue to govern structured learning.
+**Implementation order, November 2026.** The [Cards-first roadmap](./vokri-cards-first-implementation-plan.md) governs the first shipping product and its bilingual vocabulary infrastructure. For full Vokri, use the [unified architecture reconciliation](unified-vokri-architecture-reconciliation.md) for navigation, bilingual content eligibility, learner storage, evidence, scheduling and release compatibility.
 
 This specification treats the [Finnish A1 Foundations curriculum blueprint](../curriculum/a1_foundations_curriculum_blueprint.md) as the pedagogical source of truth, the [curated Finnish 2,000-lemma CSV](../curriculum/vocabulary/finnish_2000_curated.csv) as the lexical backbone, and Nordic Editorial Figma plus the mobile handoff as the product/UI contract.
 
