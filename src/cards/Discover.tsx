@@ -1,3 +1,4 @@
+import { useHapticFeedback } from '@/feedback/haptics';
 import { router } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
@@ -134,6 +135,7 @@ export function Discover({
 }) {
   const { colors, fonts } = useTheme();
   const { height } = useWindowDimensions();
+  const tap = useHapticFeedback();
   const [keyboardHeight, setKeyboardHeight] = useState(0);
   useEffect(() => {
     const shown = Keyboard.addListener('keyboardDidShow', (e) =>
@@ -239,6 +241,7 @@ export function Discover({
         <Icon name="search" tint={colors.secondary} />
         <TextInput
           ref={input}
+          onPress={() => tap()}
           accessibilityLabel={'Search ' + name + ' or English'}
           placeholder={'Search ' + name + ' or English'}
           placeholderTextColor={colors.secondary}

@@ -1,3 +1,4 @@
+import { useHapticFeedback } from '@/feedback/haptics';
 import { useStudyFeedback } from '@/feedback/study-feedback';
 import { router, useFocusEffect } from 'expo-router';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
@@ -77,6 +78,7 @@ export function Study({
       ? 'resume'
       : 'study',
   );
+  const tap = useHapticFeedback();
   const feedback = useStudyFeedback(view === 'study');
   const [presentError, setPresentError] = useState(false);
   const [retry, setRetry] = useState(0);
@@ -288,6 +290,7 @@ export function Study({
       <>
         <Button
           variant="secondary"
+          haptic="action"
           label="Finish session"
           onPress={() => run(() => {
             if (store.chooseRevisit(language, session.id, false)) feedback('complete');
@@ -442,8 +445,9 @@ export function Study({
       </>
     );
     actions = card.rating ? (
-      <Button label="Next card" onPress={() => run(() => {
+      <Button haptic="action" label="Next card" onPress={() => run(() => {
           if (store.next(language, session.id, card)) feedback('complete');
+          else tap();
         })} />
     ) : card.revealedAt ? (
       <RatingActions
@@ -452,7 +456,7 @@ export function Study({
         })}
       />
     ) : (
-      <Button label="Show answer" disabled={!card.shownAt} onPress={reveal} />
+      <Button haptic="action" label="Show answer" disabled={!card.shownAt} onPress={reveal} />
     );
   }
   return (

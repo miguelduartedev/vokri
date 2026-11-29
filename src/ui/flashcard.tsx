@@ -48,6 +48,7 @@ export function Flashcard({
   if (!revealed)
     return (
       <Control
+        haptic="action"
         accessibilityLabel={prompt + ', Show answer'}
         onPress={reveal}
         style={{
@@ -114,6 +115,7 @@ export function RatingActions({ onRate }: { onRate: (rating: Rating) => void }) 
         {ratings.map((rating) => (
           <Control
             key={rating}
+            haptic="action"
             onPress={() => onRate(rating)}
             style={{
               flex: 1,

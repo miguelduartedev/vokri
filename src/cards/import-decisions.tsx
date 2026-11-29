@@ -1,4 +1,5 @@
-import { Alert, View } from 'react-native';
+import { useActionAlert } from '@/ui/alert';
+import { View } from 'react-native';
 import { PersonalPage } from './personal-controls';
 import { languages } from '../domain/languages';
 import { FilePanel } from './portability-panel';
@@ -58,6 +59,7 @@ export function ImportDecisions({
   update: (choices: Choices) => void;
   done: () => void;
 }) {
+  const alert = useActionAlert();
   const rows = preview.entries.filter((e) => e.status === 'similar' || e.status === 'conflict');
   const groups = preview.collections.filter((e) => e.status === 'conflict');
   const count = rows.length + groups.length;
@@ -193,7 +195,7 @@ export function ImportDecisions({
           label={'Keep all separately (' + remaining + ')'}
           variant="secondary"
           onPress={() =>
-            Alert.alert(
+            alert(
               'Keep remaining matches separately?',
               remaining +
                 ' unresolved similar entries will be saved independently. Your individual choices are preserved.',

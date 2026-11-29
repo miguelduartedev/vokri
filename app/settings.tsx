@@ -1,3 +1,4 @@
+import { useHapticFeedback } from '@/feedback/haptics';
 import { layout } from '@/ui/layout';
 import { router } from 'expo-router';
 import { ScrollView, Switch, View } from 'react-native';
@@ -18,7 +19,7 @@ import { Control, Icon, Type } from '@/ui/primitives';
 import { useTheme } from '@/ui/theme';
 
 const feedbackSettings = [
-  { key: 'hapticFeedback', title: 'Haptic feedback', detail: 'Feel subtle feedback while studying.' },
+  { key: 'hapticFeedback', title: 'Haptic feedback', detail: 'Feel subtle taps on controls throughout Vokri.' },
   { key: 'soundEffects', title: 'Sound effects', detail: 'Play gentle sounds for answers and completed sessions.' },
 ] as const;
 
@@ -33,6 +34,7 @@ export default function Settings() {
   const languageSheet = useSheetTrigger();
   const directionSheet = useSheetTrigger();
   const appearanceSheet = useSheetTrigger();
+  const tap = useHapticFeedback();
   const feedbackAction = usePreferenceAction();
   const { saving, save, error } = usePreferenceAction();
   if (state.status !== 'ready' || !state.preferences.activeLearningLanguage) return null;
@@ -112,7 +114,7 @@ export default function Settings() {
                 disabled={feedbackAction.saving}
                 value={state.preferences[key] !== false}
                 trackColor={{ true: colors.focus, false: colors.fieldBorder }}
-                onValueChange={(enabled) => void feedbackAction.save(() => store.setFeedback(key, enabled))}
+                onValueChange={(enabled) => void feedbackAction.save(() => store.setFeedback(key, enabled), () => tap())}
               />
             </View>
           ))}

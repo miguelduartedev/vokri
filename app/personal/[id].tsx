@@ -1,7 +1,7 @@
-import { useSaveConfirmation } from '@/feedback/study-feedback';
+import { useActionAlert } from '@/ui/alert';
+import { useSaveConfirmation } from '@/feedback/haptics';
 import { OrganizeButton } from '@/cards/collection-controls';
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
-import { Alert } from 'react-native';
 import { useLanguage } from '@/cards/discover-controls';
 import { PersonalPage } from '@/cards/personal-controls';
 import { useLearning, useInventory } from '@/learning/provider';
@@ -18,6 +18,7 @@ export default function DetailRoute() {
   );
 }
 function Detail({ language, id }: { language: LearningLanguage; id: string }) {
+  const alert = useActionAlert();
   const confirmSave = useSaveConfirmation();
   const store = useLearning(),
     { enrolled, eligible } = useInventory(language),
@@ -55,7 +56,7 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
             : 'Saved · Not in study'}
         </Type>
         {!learning ? (
-          <Button label="Add to study" onPress={() => run(() => confirmSave(store.enrol(language, [id])))} />
+          <Button haptic="action" label="Add to study" onPress={() => run(() => confirmSave(store.enrol(language, [id])))} />
         ) : eligible.includes(id) ? (
           <StudyStart language={language} origin={{ kind: 'word', id }} />
         ) : (
@@ -72,7 +73,7 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
         variant="secondary"
         label="Delete entry"
         onPress={() =>
-          Alert.alert(
+          alert(
             'Delete this entry?',
             'This removes it from My Words and scheduled study. Previously recorded ratings stay in your history.',
             [

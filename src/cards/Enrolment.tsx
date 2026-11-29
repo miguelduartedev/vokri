@@ -1,4 +1,4 @@
-import { useSaveConfirmation } from '@/feedback/study-feedback';
+import { useSaveConfirmation } from '@/feedback/haptics';
 import { OrganizeButton } from './collection-controls';
 import { useState } from 'react';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -26,7 +26,7 @@ export function WordEnrolment({ language, id }: { language: LearningLanguage; id
           )}
         </>
       ) : (
-        <Button label="Add to study" onPress={() => run(() => confirmSave(store.enrol(language, [id])))} />
+        <Button haptic="action" label="Add to study" onPress={() => run(() => confirmSave(store.enrol(language, [id])))} />
       )}
       <OrganizeButton language={language} wordId={id} />
       {!!error && <Type accessibilityRole="alert">{error}</Type>}
@@ -97,6 +97,7 @@ export function DeckEnrolment({ deck }: { deck: CuratedDeck }) {
             })}
           </ScrollView>
           <Button
+            haptic="action"
             label={'Add ' + selection.length + ' to study'}
             disabled={!selection.length}
             onPress={() =>

@@ -1,3 +1,4 @@
+import { useHapticFeedback } from '@/feedback/haptics';
 import { directions, type DirectionChoice } from '../domain/learning/model';
 import { layout } from '@/ui/layout';
 import { useRef, useState, type ReactNode, type RefObject } from 'react';
@@ -134,6 +135,7 @@ export function Sheet({
   const { colors } = useTheme();
   const { height } = useWindowDimensions();
   const insets = useSafeAreaInsets();
+  const tap = useHapticFeedback();
   const heading = useRef<React.ComponentRef<typeof View>>(null);
   return (
     <Modal
@@ -151,7 +153,7 @@ export function Sheet({
         <Pressable
           accessible={false}
           importantForAccessibility="no"
-          onPress={onClose}
+          onPress={() => { tap(); onClose(); }}
           style={{ flex: 1 }}
         />
         <View

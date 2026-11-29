@@ -629,6 +629,8 @@ it('emits feedback only after commit and keeps an acknowledged rating silent on 
   await fireEvent.press(await screen.findByText('Learn New'));
   await fireEvent.press(await screen.findByText('Start session'));
   await waitFor(() => expect(screen.getByRole('button', { name: 'Show answer' })).toBeEnabled());
+  expect(Haptics.selectionAsync).toHaveBeenCalledTimes(2); // Learn New and Start session.
+  jest.mocked(Haptics.selectionAsync).mockClear();
   await fireEvent.press(screen.getByText('Show answer'));
   expect(Haptics.selectionAsync).toHaveBeenCalledTimes(1);
   mockDatabase.execSync("CREATE TRIGGER fail_feedback BEFORE INSERT ON ratings BEGIN SELECT RAISE(ABORT,'full'); END");
@@ -643,15 +645,17 @@ it('emits feedback only after commit and keeps an acknowledged rating silent on 
   await fireEvent.press(screen.getByText('Again'));
   await screen.findByText('Again · Rating saved');
   expect(Haptics.impactAsync).toHaveBeenCalledWith(Haptics.ImpactFeedbackStyle.Soft);
+  expect(Haptics.selectionAsync).toHaveBeenCalledTimes(1); // Neither failed nor accepted ratings added a tap.
   await fireEvent.press(screen.getByLabelText('Close flashcards'));
   await fireEvent.press(await screen.findByText('Leave session'));
   jest.mocked(Haptics.impactAsync).mockClear();
+  jest.mocked(Haptics.selectionAsync).mockClear();
   await fireEvent.press(await screen.findByLabelText('Today'));
   await fireEvent.press(await screen.findByText('Resume session'));
   await fireEvent.press(await screen.findByText('Resume flashcards'));
   await screen.findByText('Again · Rating saved');
   expect(Haptics.impactAsync).not.toHaveBeenCalled();
-  expect(Haptics.selectionAsync).toHaveBeenCalledTimes(1);
+  expect(Haptics.selectionAsync).toHaveBeenCalledTimes(3); // Tab, Resume session, Resume flashcards.
   expect(mockPlayCue).not.toHaveBeenCalled();
 });
 
@@ -676,4 +680,24 @@ it('opens a persisted undismissed summary without replaying completion or rating
   await screen.findByText('New words studied · 1');
   expect(mockPlayCue).not.toHaveBeenCalled();
   expect(Haptics.notificationAsync).not.toHaveBeenCalled();
+});
+
+it('pulses once for an ordinary control, tab and input tap and applies the global switch immediately', async () => {
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify({
+    schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'system',
+  }));
+  await renderRouter(routes, { initialUrl: '/today' });
+  await fireEvent.press(await screen.findByLabelText('Discover'));
+  await fireEvent.press(await screen.findByLabelText('Search Finnish or English'));
+  expect(Haptics.selectionAsync).toHaveBeenCalledTimes(2);
+  await fireEvent.press(screen.getByLabelText('Settings'));
+  expect(Haptics.selectionAsync).toHaveBeenCalledTimes(3);
+  const toggle = await screen.findByRole('switch', { name: 'Haptic feedback' });
+  await fireEvent(toggle, 'valueChange', false);
+  await fireEvent.press(screen.getByLabelText('Appearance, System'));
+  await fireEvent.press(screen.getByRole('radio', { name: 'Dark' }));
+  expect(Haptics.selectionAsync).toHaveBeenCalledTimes(3);
+  await fireEvent(screen.getByRole('switch', { name: 'Haptic feedback' }), 'valueChange', true);
+  await waitFor(() => expect(Haptics.selectionAsync).toHaveBeenCalledTimes(4));
+  expect(mockPlayCue).not.toHaveBeenCalled();
 });

@@ -1,5 +1,6 @@
+import { useActionAlert } from '@/ui/alert';
 import { useEffect, useRef, useState } from 'react';
-import { ActivityIndicator, Alert, Platform } from 'react-native';
+import { ActivityIndicator, Platform } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import { PersonalPage } from '@/cards/personal-controls';
 import { FilePanel } from '@/cards/portability-panel';
@@ -12,6 +13,7 @@ import { languages } from '@/domain/languages';
 import { Type, Button } from '@/ui/primitives';
 
 export default function BackupPage() {
+  const alert = useActionAlert();
   const picking = useLocalSearchParams<{ mode?: string }>().mode === 'restore';
   const { store } = usePreferences(),
     restore = useRestore();
@@ -65,7 +67,7 @@ export default function BackupPage() {
   }
   function confirm() {
     if (!candidate || lock.current) return;
-    Alert.alert(
+    alert(
       'Replace your current data?',
       'Your current vocabulary, learning progress, review schedules and app settings will be replaced with this backup.',
       [

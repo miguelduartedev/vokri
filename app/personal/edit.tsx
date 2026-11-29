@@ -1,8 +1,9 @@
-import { useSaveConfirmation } from '@/feedback/study-feedback';
+import { useActionAlert } from '@/ui/alert';
+import { useSaveConfirmation, useHapticFeedback } from '@/feedback/haptics';
 import { CheckRow, useCollectionStore } from '@/cards/collection-controls';
 import { Redirect, router, useLocalSearchParams, usePreventRemove } from 'expo-router';
 import { useRef, useState } from 'react';
-import { Alert, Keyboard, View } from 'react-native';
+import { Keyboard, View } from 'react-native';
 import { languages, type LearningLanguage } from '@/domain/languages';
 import {
   blankDraft,
@@ -29,6 +30,8 @@ export default function EditorRoute() {
 function Editor({ language, entry }: { language: LearningLanguage; entry?: PersonalEntry }) {
   const store = useLearning();
   const confirmSave = useSaveConfirmation();
+  const alert = useActionAlert();
+  const tap = useHapticFeedback();
   const [original] = useState(entry),
     [id] = useState(() => entry?.wordId ?? store.newPersonalId());
   const initial: PersonalDraft = original ?? blankDraft;
@@ -46,7 +49,7 @@ function Editor({ language, entry }: { language: LearningLanguage; entry?: Perso
   const unguard = usePreventRemove(
     !done && (selected.length > 0 || JSON.stringify(initial) !== JSON.stringify(draft)),
     ({ repeat }) =>
-      Alert.alert('Discard changes?', 'Your unsaved text will be lost.', [
+      alert('Discard changes?', 'Your unsaved text will be lost.', [
         { text: 'Keep editing', style: 'cancel' },
         {
           text: 'Discard',
@@ -91,16 +94,19 @@ function Editor({ language, entry }: { language: LearningLanguage; entry?: Perso
     Keyboard.dismiss();
     setError('');
     if (articleOnly) {
+      tap();
       setError('Enter the noun after its article.');
       return;
     }
     if (!validDraft(draft)) {
+      tap();
       setError('Enter both the ' + name + ' expression and its English meaning.');
       return;
     }
     if (!keepSeparate && (!original || materialChange(original, draft))) {
       const matches = store.matches(language, draft, id);
       if (matches.length) {
+        tap();
         setDuplicates(matches);
         setCombined(enrol);
         return;
@@ -108,12 +114,13 @@ function Editor({ language, entry }: { language: LearningLanguage; entry?: Perso
     }
     setDuplicates([]);
     if (original && materialChange(original, draft) && store.hasStudyHistory(language, id)) {
-      Alert.alert(
+      tap();
+      alert(
         'Restart study progress?',
         'Changing the expression or meaning restarts both recall directions. Earlier ratings stay in your history and the edited entry can be learned again.',
         [
           { text: 'Keep editing', style: 'cancel' },
-          { text: 'Save and restart', onPress: () => commit(enrol, true) },
+          { text: 'Save and restart', haptic: 'action', onPress: () => commit(enrol, true) },
         ],
       );
     } else commit(enrol);
@@ -158,6 +165,7 @@ function Editor({ language, entry }: { language: LearningLanguage; entry?: Perso
           ))}
           <Button
             variant="secondary"
+            haptic="action"
             label={original ? 'Save changes to this entry' : 'Keep as a separate entry'}
             onPress={() => save(combined, true)}
           />
@@ -225,11 +233,12 @@ function Editor({ language, entry }: { language: LearningLanguage; entry?: Perso
           )}
           {!!error && <Type accessibilityRole="alert">{error}</Type>}
           <Button
+            haptic="action"
             label={original ? 'Save changes' : 'Save ' + draft.type.toLowerCase()}
             onPress={() => save(false)}
           />
           {!original && (
-            <Button variant="secondary" label="Save and add to study" onPress={() => save(true)} />
+            <Button haptic="action" variant="secondary" label="Save and add to study" onPress={() => save(true)} />
           )}
         </>
       )}

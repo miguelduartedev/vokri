@@ -1,6 +1,7 @@
+import { useActionAlert } from '@/ui/alert';
 import { Redirect, router, useLocalSearchParams, usePreventRemove } from 'expo-router';
 import { useMemo, useState } from 'react';
-import { Alert, FlatList, View } from 'react-native';
+import { FlatList, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { languages, type LearningLanguage } from '@/domain/languages';
 import { browseVocabulary } from '@/domain/vocabulary/catalogue';
@@ -46,10 +47,11 @@ function Picker({
   const store = useCollectionStore(),
     { colors } = useTheme(),
     { run, error } = useLearningAction();
+  const alert = useActionAlert();
   const [query, setQuery] = useState(''),
     [changes, setChanges] = useState(new Map<string, boolean>());
   const unguard = usePreventRemove(changes.size > 0, ({ repeat }) =>
-    Alert.alert('Discard membership changes?', 'Your previous selection will be kept.', [
+    alert('Discard membership changes?', 'Your previous selection will be kept.', [
       { text: 'Keep choosing', style: 'cancel' },
       {
         text: 'Discard',
