@@ -1,7 +1,7 @@
 import { z } from 'zod';
 import { languageIds } from '../domain/languages';
 import { directions } from '../domain/learning/model';
-import { appearances } from '../preferences/store';
+import { appearances, reminderSchema } from '../preferences/store';
 
 export const maxBackupBytes = 128 * 1024 * 1024;
 export const signature = 'VOKRI-CARDS-BACKUP\n';
@@ -12,6 +12,7 @@ export const strictPreferences = z.strictObject({
   activeLearningLanguage: z.enum(languageIds).nullable(),
   appearance: z.enum(appearances),
   hapticFeedback: z.boolean().optional(),
+  dailyReminder: reminderSchema.optional(),
   soundEffects: z.boolean().optional(),
   directions: z
     .strictObject({ fi: z.enum(directions).optional(), sv: z.enum(directions).optional() })

@@ -11,7 +11,9 @@ import { useEffect, useState } from 'react';
 import { ActivityIndicator, View } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { PreferencesProvider, usePreferences } from '@/preferences/context';
-import { PreferenceStore } from '@/preferences/store';
+import { reminders } from '@/reminders/service';
+import { ReminderRuntime } from '@/reminders/runtime';
+import { defaultReminder, PreferenceStore } from '@/preferences/store';
 import { Button, Type } from '@/ui/primitives';
 import { ThemeProvider, useTheme } from '@/ui/theme';
 
@@ -74,6 +76,10 @@ function Navigation({ fontsReady }: { fontsReady: boolean }) {
     <View style={{ flex: 1, backgroundColor: colors.background, justifyContent: 'center' }}>
       <StatusBar style={dark ? 'light' : 'dark'} />
       {content}
+      {fontsReady && state.status === 'ready' && (
+        <ReminderRuntime desired={state.preferences.dailyReminder ?? defaultReminder}
+          hasLanguage={state.preferences.activeLearningLanguage !== null} />
+      )}
     </View>
   );
 }
@@ -107,10 +113,19 @@ function Application() {
   );
 }
 
+// The recovery panel can remain visible until Continue. Reconcile the verified preference
+// record immediately, without adding notification work to the restore transaction.
+async function refreshRecoveredReminder() {
+  const store = new PreferenceStore(AsyncStorage);
+  await store.hydrate();
+  const snapshot = store.getSnapshot();
+  if (snapshot.status === 'ready') await reminders.refresh(snapshot.preferences.dailyReminder ?? defaultReminder);
+}
+
 export default function RootLayout() {
   return (
     <SafeAreaProvider>
-      <RecoveryBoundary>
+      <RecoveryBoundary onRecovered={refreshRecoveredReminder}>
         <Application />
       </RecoveryBoundary>
     </SafeAreaProvider>

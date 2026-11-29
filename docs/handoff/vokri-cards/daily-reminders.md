@@ -1,0 +1,23 @@
+# Daily study reminders
+
+Settings → Reminders controls one daily notification for both learning languages. It starts off, with 19:00 selected. Turning it off preserves the chosen hour and minute. The native time picker and displayed time use the device clock preferences. A tap on the notification opens Today, where an unfinished study session can be resumed.
+
+## Delivery
+
+The app submits one recurring DAILY trigger to the operating system. On iOS, Expo creates a repeating `UNCalendarNotificationTrigger` with an hour and minute and no fixed time zone. This follows the local clock. The operating system determines how to match a skipped or repeated wall time during a clock change. A pending trigger can be delivered with the app closed, the Mac disconnected and the phone offline. Focus, Scheduled Summary, sound settings and the device being powered off can affect presentation. There is no catch-up queue. [Apple local notification scheduling](https://developer.apple.com/documentation/usernotifications/scheduling-a-notification-locally-from-your-app)
+
+On Android, Expo schedules the next local calendar occurrence with AlarmManager and rearms it after delivery, boot and package replacement. The app uses a normal notification channel and requests no exact-alarm access. Delivery can be deferred. An alarm already armed during a time-zone change can follow its previous deadline until Vokri next opens or the alarm fires. Foreground reconciliation replaces a request carrying an earlier time zone. An Android system force-stop may require reopening the app. In-app sound and haptic switches control study interactions independently of system notification preferences. [Expo Notifications](https://docs.expo.dev/versions/latest/sdk/notifications/)
+
+## Ownership and recovery
+
+The stable request identifier and content tag are `vokri.daily-study`. The service serializes changes, checks the actual recurring trigger and repairs extra owned requests. Updating the same identifier replaces its pending schedule. Disabling reminders or losing authorization cancels owned requests. A scheduled confirmation requires native readback. If an operation fails, Settings shows a retry action and retains the desired preference.
+
+The normal runtime reconciles after preferences, learner storage and startup recovery open, after preference changes and when the app becomes active. Finalized restore and rollback also reconcile the recovered record while the result panel is visible. Only an explicit enabling or permission action can request permission. A restored enabled preference with no authorization offers that action. System Settings handles denial, and iOS provisional authorization supports quiet delivery.
+
+Foreground study reminders suppress banners, list entries, badges and sounds. Once protected navigation is ready, the handler listens for taps and reads the retained cold-start response. It clears the consumed response and recognizes repeated callbacks for that occurrence. Navigation opens Today without changing the selected language or writing to the study store.
+
+## Native signing and data
+
+The SDK 58 notifications plugin accepts `enableRemoteNotifications: false`. The Release verifier checks the generated entitlements and background modes. The Personal Team installer independently checks the signed entitlements. The Android notifications library includes remote messaging code in its distribution. Vokri supplies no Firebase project, push token, remote registration call or notification server.
+
+The optional preference v1 field `dailyReminder` contains `enabled`, `hour` (0–23) and `minute` (0–59). Legacy records use the effective defaults. New full backups carry explicit choices and omit native permission state, scheduled requests and channel identifiers. Older strict backup readers reject files containing the new field. Use build 7 or later for those files. SQLite stays at v4.

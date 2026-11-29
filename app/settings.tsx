@@ -1,3 +1,4 @@
+import { ReminderSettings } from '@/reminders/settings';
 import { useHapticFeedback } from '@/feedback/haptics';
 import { layout } from '@/ui/layout';
 import { router } from 'expo-router';
@@ -120,6 +121,7 @@ export default function Settings() {
           ))}
           {!!feedbackAction.error && <Type accessibilityRole="alert">{feedbackAction.error}</Type>}
         </View>
+        <ReminderSettings />
         <View style={{ marginTop: 24 }}>
           <Type variant="eyebrow" color={colors.secondary}>
             VOCABULARY FILES

@@ -1,11 +1,13 @@
 import path from 'node:path';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Alert } from 'react-native';
-import { act, fireEvent, renderRouter, screen } from 'expo-router/testing-library';
+import { act, fireEvent, renderRouter, screen, waitFor } from 'expo-router/testing-library';
 import { openDatabaseAsync } from 'expo-sqlite';
 import { testDatabase } from './learning-db';
 import { chooseBackup, restoreBackup, recoverStartup, type Candidate } from '@/backup/native';
+import { api as notificationApi, pending } from './reminder-native';
 import { preferencesKey } from '@/preferences/store';
+jest.mock('expo-notifications', () => require('./reminder-native').api);
 jest.mock('@react-native-async-storage/async-storage', () =>
   require('@react-native-async-storage/async-storage/jest/async-storage-mock'),
 );
@@ -26,10 +28,10 @@ it('gates both providers on recovery, previews before destructive confirmation a
   jest
     .mocked(openDatabaseAsync)
     .mockResolvedValue(db as Awaited<ReturnType<typeof openDatabaseAsync>>);
-  const incoming = { schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'dark' };
+  const incoming = { schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'dark', dailyReminder: { enabled: true, hour: 8, minute: 15 } };
   await AsyncStorage.setItem(
     preferencesKey,
-    JSON.stringify({ ...incoming, activeLearningLanguage: 'fi', appearance: 'light' }),
+    JSON.stringify({ ...incoming, activeLearningLanguage: 'fi', appearance: 'light', dailyReminder: undefined }),
   );
   jest.mocked(recoverStartup).mockRejectedValueOnce(Error('read error')).mockResolvedValue(null);
   const example = {
@@ -74,6 +76,11 @@ it('gates both providers on recovery, previews before destructive confirmation a
       confirm();
     });
     expect(restoreBackup).toHaveBeenCalledTimes(1);
+    await screen.findByText('Backup restored');
+    await waitFor(() => expect(pending.get('vokri.daily-study')).toMatchObject({
+      trigger: { dateComponents: { hour: 8, minute: 15 } },
+    }));
+    expect(notificationApi.requestPermissionsAsync).not.toHaveBeenCalled();
     await fireEvent.press(await screen.findByText('Continue'));
     const restored = await screen.findByLabelText(/Learning language, Swedish/);
     expect(restored).toBeOnTheScreen();
@@ -82,4 +89,20 @@ it('gates both providers on recovery, previews before destructive confirmation a
     await ui.unmount();
     db.closeSync();
   }
+});
+
+it('reconciles the recovered original preferences before leaving the rollback panel', async () => {
+  pending.set('vokri.daily-study', { identifier: 'vokri.daily-study', content: { data: {} } });
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify({
+    schemaVersion: 1, appearance: 'dark', activeLearningLanguage: 'sv',
+    dailyReminder: { enabled: false, hour: 21, minute: 5 },
+  }));
+  jest.mocked(recoverStartup).mockResolvedValueOnce('rolledBack');
+  const ui = await renderRouter(path.resolve(__dirname, '../app'));
+  try {
+    await screen.findByText('Your previous data is ready');
+    await waitFor(() => expect(pending.size).toBe(0));
+    expect(notificationApi.requestPermissionsAsync).not.toHaveBeenCalled();
+    expect(openDatabaseAsync).not.toHaveBeenCalled();
+  } finally { await ui.unmount(); }
 });
