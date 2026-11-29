@@ -1,11 +1,19 @@
 import { z } from 'zod';
-import { openingUnit } from '../domain/course';
+import { introductionForms, resolveLesson } from '../domain/course';
 import {
   checkpointSchema,
   evaluate,
+  evaluatePair,
+  applyPair,
+  boardPage,
+  pairAnswer,
+  type Checkpoint,
+  type Exercise,
+  type Outcome,
   exerciseAt,
   outcomeSchema,
 } from '../domain/course/interaction';
+import type { CourseUnit } from '../domain/course/schema';
 import type { LearningLanguage } from '../domain/languages';
 import type { LearningDatabase } from '../learning/database';
 import type { Attempt } from '../learning/course-store';
@@ -43,7 +51,7 @@ export function inspectCourse(db: Reader) {
       .length,
   );
   check(
-    !db.getAllSync(`SELECT 1 FROM lesson_attempts a WHERE (a.status='completed') != EXISTS
+    !db.getAllSync(`SELECT 1 FROM lesson_attempts a WHERE (a.status='completed' AND COALESCE(json_extract(a.checkpoint,'$.variant'),'')!='library') != EXISTS
     (SELECT 1 FROM course_completions c WHERE c.attemptId=a.id) LIMIT 1`).length,
   );
   check(
@@ -51,8 +59,10 @@ export function inspectCourse(db: Reader) {
     WHERE c.completedAt!=a.updatedAt LIMIT 1`).length,
   );
   const seen = new Set<string>();
+  const previousCompletions = new Set<string>();
+  const exposedModels = new Set<string>();
   for (const a of db.getEachSync<StoredAttempt>('SELECT * FROM lesson_attempts ORDER BY rowid')) {
-    const unit = openingUnit(a.languageId),
+    const unit = resolveLesson(a.languageId, a.lessonId),
       { lesson } = unit;
     check(
       a.courseId === unit.courseId &&
@@ -61,6 +71,22 @@ export function inspectCourse(db: Reader) {
         a.updatedAt >= 0,
     );
     const cp = checkpointSchema.parse(JSON.parse(a.checkpoint));
+    check(lesson.prerequisites.every((id) => previousCompletions.has(a.courseId + '/' + id)));
+    const completionKey = a.courseId + '/' + a.lessonId;
+    if (cp.variant === 'library') check(previousCompletions.has(completionKey));
+    else {
+      check(!previousCompletions.has(completionKey));
+      if (a.status === 'completed') previousCompletions.add(completionKey);
+    }
+    if (cp.version === 2) {
+      if (a.revision === unit.source.contentRevision) {
+        check(!!lesson.revision);
+        inspectInteraction(db, unit, a, cp, seen, exposedModels);
+      } else inspectArchivedInteraction(db, a, cp, seen, exposedModels, unit);
+      continue;
+    }
+    check(!lesson.revision || a.revision !== unit.source.contentRevision);
+    check([cp.tokens, cp.board, cp.disclosed, cp.edits, cp.variant].every((v) => v === undefined));
     const stepPrefix = 'step.' + unit.unitId.slice(5) + '.';
     const exPrefix = 'ex.' + unit.unitId.slice(5) + '.';
     check(
@@ -118,6 +144,13 @@ export function inspectCourse(db: Reader) {
       check(s.stepId.startsWith(stepPrefix) && s.exerciseId.startsWith(exPrefix));
       const result = outcomeSchema.parse(JSON.parse(s.outcome)),
         order = orderSchema.parse(JSON.parse(s.presented));
+      check(
+        result.awareness === undefined &&
+          result.capability === undefined &&
+          result.dimensions === undefined &&
+          result.pair === undefined &&
+          result.observations.every((o) => o.form === undefined),
+      );
       const prior = counts.get(s.exerciseId) ?? 0;
       check(
         s.revision === a.revision &&
@@ -239,6 +272,7 @@ export function inspectCourse(db: Reader) {
   }
   for (const e of db.getEachSync<{
     languageId: LearningLanguage;
+    lessonId: string;
     revision: number;
     stepId: string;
     target: string;
@@ -249,21 +283,344 @@ export function inspectCourse(db: Reader) {
   }>(
     'SELECT e.*,a.checkpoint FROM course_encounters e JOIN lesson_attempts a ON a.id=e.attemptId',
   )) {
-    const unit = openingUnit(e.languageId);
+    const unit = resolveLesson(e.languageId, e.lessonId);
     if (e.revision !== unit.source.contentRevision) continue;
     const index = unit.lesson.steps.findIndex((s) => s.id === e.stepId);
     const step = unit.lesson.steps[index];
     check(step && 'encounters' in step && step.encounters.includes(e.target));
     check(index <= unit.lesson.steps.findIndex((s) => s.id === JSON.parse(e.checkpoint).stepId));
-    const word = unit.vocabulary.find((w) => w.wordId === e.target);
-    const phrase = unit.phrases.find((p) => p.id === e.target);
     check(
-      word
-        ? word.form === e.form && word.sense === e.sense && word.role === e.role
-        : phrase &&
-            phrase.expression === e.form &&
-            phrase.english === e.sense &&
-            phrase.role === e.role,
+      introductionForms(unit, step).some(
+        (f) =>
+          f.target === e.target && f.form === e.form && f.sense === e.sense && f.role === e.role,
+      ),
     );
+  }
+}
+
+const boardOrder = z.strictObject({ left: orderSchema, right: orderSchema });
+function presentation(ex: Exercise, cp: Checkpoint, value: unknown) {
+  if (ex.kind === 'matching') {
+    const { left, right } = boardOrder.parse(value);
+    check(left.length === ex.pairs.length && right.length === ex.pairs.length);
+    for (let i = 0; i < left.length; i += ex.capacity) {
+      const page = ex.pairs.slice(i, i + ex.capacity);
+      check(
+        permutation(
+          left.slice(i, i + ex.capacity),
+          page.map((p) => p.left),
+        ) &&
+          permutation(
+            right.slice(i, i + ex.capacity),
+            page.map((p) => p.right),
+          ),
+      );
+    }
+    cp.order = left;
+    cp.board = { right, selected: null, resolved: [], helped: [] };
+  } else {
+    cp.order = orderSchema.parse(value);
+    const expected =
+      ex.kind === 'multiple_choice'
+        ? ex.choices.map((c) => c.id)
+        : ex.kind === 'token_build'
+          ? ex.tokens.map((t) => t.id)
+          : [];
+    check(ex.kind === 'token_build' ? equal(cp.order, expected) : permutation(cp.order, expected));
+  }
+}
+function remember(
+  course: string,
+  exercise: string,
+  o: Outcome,
+  seen: Set<string>,
+  exposed: Set<string>,
+) {
+  seen.add(course + '/' + exercise + (o.pair ? '/' + o.pair.id : ''));
+  if (o.capability && o.classification !== 'accepted')
+    exposed.add(JSON.stringify([course, o.capability.turn, o.model]));
+}
+function inspectInteraction(
+  db: Reader,
+  unit: CourseUnit,
+  a: StoredAttempt,
+  cp: Checkpoint,
+  seen: Set<string>,
+  exposed: Set<string>,
+) {
+  const { lesson } = unit,
+    done = a.status === 'completed',
+    steps = lesson.steps;
+  const cursor = steps.findIndex((step) => step.id === cp.stepId);
+  check(cursor >= 0);
+  const step = steps[cursor];
+  const route = step.kind === 'checkpoint' && step.parallel;
+  check(route ? !!cp.variant : cp.variant === undefined);
+  const children =
+    step.kind === 'checkpoint' ? (cp.variant === 'library' ? step.parallel! : step.children) : [];
+  check(cp.child < (children.length || 1));
+  const staged = step.kind === 'checkpoint' && (route || step.facts);
+  check(equal(cp.disclosed, staged ? children.slice(0, cp.child) : undefined));
+  const start = cp.variant === 'library' ? steps.length - 1 : 0;
+  check(cursor >= start);
+  check(
+    !done ||
+      (cursor === steps.length - 1 && cp.child === (children.length || 1) - 1 && !cp.pending),
+  );
+  check(
+    equal(
+      cp.acknowledged,
+      steps.slice(start, cursor + Number(done)).map((st) => st.id),
+    ),
+  );
+  check(
+    new Set(cp.skipped).size === cp.skipped.length &&
+      cp.skipped.every(
+        (id) => cp.acknowledged.includes(id) && steps.some((st) => st.id === id && !st.required),
+      ),
+  );
+  const current = exerciseAt(lesson, cp.stepId, cp.child, cp.variant);
+  check(
+    (cp.tokens !== undefined) === (current?.kind === 'token_build') &&
+      (cp.board !== undefined) === (current?.kind === 'matching'),
+  );
+  check(cp.edits === undefined || (!!cp.edits && (cp.tokens !== undefined || !!cp.board)));
+  check(!cp.draft || current?.kind === 'text_input' || current?.kind === 'transform');
+  if (cp.tokens)
+    check(
+      new Set(cp.tokens).size === cp.tokens.length &&
+        cp.tokens.every((id) => cp.order.includes(id)),
+    );
+  const iterator = db
+    .getEachSync<Answer>(
+      'SELECT * FROM course_submissions WHERE attemptId=? ORDER BY sequence',
+      a.id,
+    )
+    [Symbol.iterator]();
+  let item = iterator.next(),
+    sequence = 0;
+  const priorSeen = new Set(seen);
+  for (let i = start; i <= cursor; i++) {
+    const st = steps[i];
+    for (const f of introductionForms(unit, st))
+      check(
+        db.getAllSync(
+          'SELECT 1 FROM course_encounters WHERE courseId=? AND lessonId=? AND stepId=? AND target=? AND form=? AND sense=?',
+          a.courseId,
+          a.lessonId,
+          st.id,
+          f.target,
+          f.form,
+          f.sense,
+        ).length,
+      );
+    const childIds =
+      st.kind === 'checkpoint'
+        ? cp.variant === 'library'
+          ? st.parallel!
+          : st.children
+        : st.kind === 'exercise'
+          ? [st.exerciseId]
+          : [];
+    const limit = i === cursor ? cp.child + 1 : childIds.length || 1;
+    for (let j = 0; j < limit; j++) {
+      const here = i === cursor && j === cp.child;
+      const ex = lesson.exercises.find((e) => e.id === childIds[j]);
+      if (!ex) {
+        check(!childIds.length);
+        if (here) check(!cp.pending && !cp.responses && !cp.order.length);
+        if (!here || done) sequence++;
+        continue;
+      }
+      let responses = 0,
+        last: Outcome | undefined,
+        raw: string | null = null;
+      const savedOrder = here
+        ? cp.board
+          ? { left: cp.order, right: cp.board.right }
+          : cp.order
+        : undefined;
+      const order =
+        !item.done && item.value.exerciseId === ex.id
+          ? JSON.parse(item.value.presented)
+          : savedOrder;
+      const replay: Checkpoint = { ...cp, board: undefined };
+      presentation(ex, replay, order);
+      if (here) check(equal(order, savedOrder));
+      while (!item.done && item.value.exerciseId === ex.id) {
+        if (last) {
+          check(
+            last.canRetry ||
+              (ex.kind === 'matching' && replay.board!.resolved.length < ex.pairs.length),
+          );
+          sequence++;
+        }
+        const row = item.value;
+        check(
+          row.stepId === st.id &&
+            row.revision === a.revision &&
+            row.sequence === ++sequence &&
+            row.responseNumber === ++responses &&
+            equal(JSON.parse(row.presented), order),
+        );
+        raw = row.raw;
+        const key = a.courseId + '/' + ex.id;
+        if (ex.kind === 'matching') {
+          check(raw !== null);
+          const { first } = pairAnswer.parse(JSON.parse(raw));
+          const pair = ex.pairs.find((p) => p[first.side] === first.id);
+          check(pair);
+          last = evaluatePair(ex, replay, raw, a.revision, priorSeen.has(key + '/' + pair.id));
+          replay.board = applyPair(ex, replay, last);
+        } else {
+          const model =
+            ex.kind === 'multiple_choice'
+              ? ex.choices.find((c) => c.id === ex.accepted[0])!.text
+              : ex.accepted[0];
+          const earlier =
+            seen.has(key) || exposed.has(JSON.stringify([a.courseId, ex.capability, model]));
+          last = evaluate(lesson, ex, a.revision, ex.id, raw, earlier);
+        }
+        check(equal(outcomeSchema.parse(JSON.parse(row.outcome)), outcomeSchema.parse(last)));
+        remember(a.courseId, ex.id, last, seen, exposed);
+        item = iterator.next();
+      }
+      const partial = ex.kind === 'matching' && replay.board!.resolved.length < ex.pairs.length;
+      if (!here || done) check(last && !partial);
+      if (here) {
+        check(cp.responses === responses && (!cp.pending || !!last));
+        if (last && !cp.pending && !done) {
+          check(last.canRetry || partial);
+          sequence++;
+        }
+        if ((cp.pending || done) && raw !== null) {
+          if (ex.kind === 'token_build') check(equal(cp.tokens, JSON.parse(raw)));
+          if (ex.kind === 'text_input' || ex.kind === 'transform') check(cp.draft === raw);
+        }
+        if (cp.board && ex.kind === 'matching') {
+          check(
+            equal(cp.board.resolved, replay.board!.resolved) &&
+              equal(cp.board.helped, replay.board!.helped),
+          );
+          const selected = cp.board.selected;
+          if (selected) {
+            check(
+              !cp.pending && !done && boardPage(ex, replay)[selected.side].includes(selected.id),
+            );
+            check(
+              ex.pairs.some(
+                (p) => p[selected.side] === selected.id && !cp.board!.resolved.includes(p.id),
+              ),
+            );
+          }
+        }
+      }
+      if (!here || done) sequence++;
+    }
+  }
+  check(item.done && a.sequence === sequence);
+}
+
+// Historical revisions retain their original bounded receipts. Their authored order and answers may differ.
+function inspectArchivedInteraction(
+  db: Reader,
+  a: StoredAttempt,
+  cp: Checkpoint,
+  seen: Set<string>,
+  exposed: Set<string>,
+  unit: CourseUnit,
+) {
+  const prefix = unit.unitId.slice(5) + '.',
+    counts = new Map<string, number>();
+  check(
+    cp.stepId.startsWith('step.' + prefix) &&
+      cp.acknowledged.every((s) => s.startsWith('step.' + prefix)),
+  );
+  check(
+    new Set(cp.order).size === cp.order.length &&
+      new Set(cp.acknowledged).size === cp.acknowledged.length,
+  );
+  check(
+    cp.skipped.every((s) => cp.acknowledged.includes(s)) &&
+      (!cp.pending || cp.responses > 0) &&
+      (a.status !== 'completed' || !cp.pending),
+  );
+  const orders = new Map<string, unknown>();
+  check(!(cp.board && cp.tokens));
+  if (cp.tokens)
+    check(
+      new Set(cp.tokens).size === cp.tokens.length &&
+        cp.tokens.every((id) => cp.order.includes(id)),
+    );
+  if (cp.board) {
+    const { right, helped, resolved, selected } = cp.board;
+    check([right, helped, resolved].every((ids) => new Set(ids).size === ids.length));
+    check(
+      right.length === cp.order.length &&
+        resolved.length <= right.length &&
+        helped.length <= right.length,
+    );
+    if (selected)
+      check(!cp.pending && (selected.side === 'right' ? right : cp.order).includes(selected.id));
+  }
+  let previous = 0;
+  for (const row of db.getEachSync<Answer>(
+    'SELECT * FROM course_submissions WHERE attemptId=? ORDER BY sequence',
+    a.id,
+  )) {
+    const o = outcomeSchema.parse(JSON.parse(row.outcome)),
+      order = JSON.parse(row.presented);
+    check(
+      row.exerciseId.startsWith('ex.' + prefix) &&
+        row.stepId.startsWith('step.' + prefix) &&
+        row.revision === a.revision &&
+        o.revision === a.revision,
+    );
+    check(
+      row.sequence > previous &&
+        row.sequence <= a.sequence &&
+        row.responseNumber === (counts.get(row.exerciseId) ?? 0) + 1,
+    );
+    if (o.pair) {
+      const shown = boardOrder.parse(order);
+      check(
+        shown.left.length === shown.right.length &&
+          [shown.left, shown.right].every((ids) => new Set(ids).size === ids.length),
+      );
+      check(row.raw !== null);
+      const { first, second } = pairAnswer.parse(JSON.parse(row.raw));
+      check(
+        shown[first.side].includes(first.id) &&
+          (second === null || shown[first.side === 'left' ? 'right' : 'left'].includes(second)),
+      );
+      check(
+        (second === null) === (o.classification === 'not_sure') && (!o.pair.forced || o.assisted),
+      );
+    } else {
+      const shown = orderSchema.parse(order);
+      check(
+        new Set(shown).size === shown.length &&
+          (row.raw === null) === (o.classification === 'not_sure'),
+      );
+      if (row.raw !== null && shown.length) {
+        if (o.modality.endsWith('recognition')) check(shown.includes(row.raw));
+        else {
+          const selected = orderSchema.parse(JSON.parse(row.raw));
+          check(
+            new Set(selected).size === selected.length &&
+              selected.every((id) => shown.includes(id)),
+          );
+        }
+      }
+    }
+    check(o.assisted === o.modality.startsWith('supported_'));
+    check(!orders.has(row.exerciseId) || equal(order, orders.get(row.exerciseId)));
+    orders.set(row.exerciseId, order);
+    check(
+      o.observations.every((obs) => obs.modality === o.modality && obs.assisted === o.assisted),
+    );
+    remember(a.courseId, row.exerciseId, o, seen, exposed);
+    previous = row.sequence;
+    counts.set(row.exerciseId, row.responseNumber);
   }
 }

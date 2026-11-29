@@ -1,0 +1,2517 @@
+{
+  "packageRevision": 3,
+  "vocabulary": [
+    {
+      "languageId": "sv",
+      "wordId": "sv-hej-54d97fd3",
+      "form": "hej",
+      "sense": "hi, when meeting someone",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-tack-31604781",
+      "form": "tack",
+      "sense": "thank you",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-bra-99a1758c",
+      "form": "bra",
+      "sense": "fine, in a reply about wellbeing",
+      "role": "recognition"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-valkommen-6bd18500",
+      "form": "välkommen",
+      "sense": "welcome, addressed to one visitor",
+      "role": "recognition"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-jag-f0c08efd",
+      "form": "jag",
+      "sense": "I, the speaker",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-namn-3fcf931a",
+      "form": "namn",
+      "sense": "name on a badge or form",
+      "role": "recognition"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-fornamn-556ddc1e",
+      "form": "förnamn",
+      "sense": "given name",
+      "role": "recognition"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-heta-4e28a655",
+      "form": "heter",
+      "sense": "to be called (a name)",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "heter",
+          "sense": "to be called (a name)"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-du-50c060fc",
+      "form": "du",
+      "sense": "you, one person being addressed",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-vad-4fb92cc5",
+      "form": "vad",
+      "sense": "what, in the name question",
+      "role": "recognition"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-hur-70650dac",
+      "form": "hur",
+      "sense": "how, in a wellbeing question",
+      "role": "recognition"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-ja-c9c9672b",
+      "form": "ja",
+      "sense": "yes, confirming a detail",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-ma-e2ad2cef",
+      "form": "mår",
+      "sense": "to feel, when asking about wellbeing",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "mår",
+          "sense": "to feel, when asking about wellbeing"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-ursakta-d773693c",
+      "form": "ursäkta",
+      "sense": "excuse me, to get attention politely",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-skriva-89844e17",
+      "form": "skriva",
+      "sense": "to write down a name",
+      "role": "recognition"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-efternamn-5da1abc2",
+      "form": "efternamn",
+      "sense": "family name",
+      "role": "recognition"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-igen-1e1a515e",
+      "form": "igen",
+      "sense": "again, asking for a repeat",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-kunna-0b8ce1d6",
+      "form": "kan",
+      "sense": "can, in a supplied request",
+      "role": "support",
+      "teachingForms": [
+        {
+          "form": "kan",
+          "sense": "can, in a supplied request"
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase.ask-how-someone-feels",
+      "expression": "Hur mår du?",
+      "english": "How are you?",
+      "role": "recognition"
+    },
+    {
+      "id": "phrase.give-your-name",
+      "expression": "Jag heter …",
+      "english": "My name is …",
+      "role": "production"
+    },
+    {
+      "id": "phrase.ask-someones-name",
+      "expression": "Vad heter du?",
+      "english": "What is your name?",
+      "role": "production"
+    },
+    {
+      "id": "phrase.request-a-repeat",
+      "expression": "En gång till, tack",
+      "english": "One more time, please.",
+      "role": "production"
+    },
+    {
+      "id": "phrase.ask-for-spelling",
+      "expression": "Hur stavas det?",
+      "english": "How is it spelled?",
+      "role": "production"
+    },
+    {
+      "id": "phrase.say-goodbye",
+      "expression": "Hej då!",
+      "english": "Bye!",
+      "role": "recognition"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "example.request-writing",
+      "expression": "Kan du skriva det?",
+      "english": "Can you write it down?",
+      "role": "support"
+    },
+    {
+      "id": "capability.exchange-names-and-repair",
+      "expression": "Exchange names and ask for a missed detail again.",
+      "english": "Written meeting",
+      "role": "support"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson.first-meetings.give-your-name",
+      "title": "Give your name",
+      "objective": "Introduce yourself from a name badge.",
+      "minutes": [
+        5,
+        7
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.first-meetings.greet-a-classmate"
+      ],
+      "steps": [
+        {
+          "id": "step.first-meetings.greet-the-badge-holder",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.greet-the-badge-holder"
+        },
+        {
+          "id": "step.first-meetings.badge-speakers",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Jag heter Liv.** “My name is Liv.” **Jag** is “I”. **Heter** tells someone what you’re called. Liv is the person speaking."
+            }
+          ],
+          "linked": [
+            "sv-jag-f0c08efd",
+            "sv-heta-4e28a655"
+          ],
+          "encounters": [
+            "sv-jag-f0c08efd",
+            "sv-heta-4e28a655"
+          ]
+        },
+        {
+          "id": "step.first-meetings.swap-the-name",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Liv says **Jag heter Liv.** Bo says **Jag heter Bo.** Keep **Jag heter** and put your name at the end. You can use a fictional name throughout."
+            }
+          ],
+          "linked": [
+            "phrase.give-your-name",
+            "sv-jag-f0c08efd",
+            "sv-heta-4e28a655"
+          ],
+          "encounters": [
+            "phrase.give-your-name"
+          ]
+        },
+        {
+          "id": "step.first-meetings.seat-the-speakers",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.seat-the-speakers"
+        },
+        {
+          "id": "step.first-meetings.read-registration",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Namn** means “name”. You might see it above a badge. **Förnamn** means “given name”. If your full name is Liv Berg, your given name is Liv."
+            }
+          ],
+          "linked": [
+            "sv-namn-3fcf931a",
+            "sv-fornamn-556ddc1e"
+          ],
+          "encounters": [
+            "sv-namn-3fcf931a",
+            "sv-fornamn-556ddc1e"
+          ]
+        },
+        {
+          "id": "step.first-meetings.read-a-badge-label",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.read-a-badge-label"
+        },
+        {
+          "id": "step.first-meetings.field-headings",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.field-headings"
+        },
+        {
+          "id": "step.first-meetings.build-the-introduction",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.build-the-introduction"
+        },
+        {
+          "id": "step.first-meetings.another-badge",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.another-badge"
+        },
+        {
+          "id": "step.first-meetings.stress-in-heter",
+          "kind": "spoken_note",
+          "required": false,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Look at **he**-ter. The first syllable carries the stress. In writing, keep the word together: **heter**."
+            }
+          ],
+          "linked": [
+            "sv-heta-4e28a655"
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.first-meetings.personal-turn",
+          "kind": "explanation",
+          "required": false,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Now try it with the name you’d like someone to use. You can say it privately or write it on paper. If you prefer a fictional name, use Elin. You can also just continue."
+            }
+          ],
+          "linked": [
+            "phrase.give-your-name"
+          ],
+          "encounters": []
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.first-meetings.greet-the-badge-holder",
+          "lessonId": "lesson.first-meetings.give-your-name",
+          "kind": "text_input",
+          "prompt": "A new person comes to the badge table. Write the one-word hello from the door.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "sv-hej-54d97fd3"
+          ],
+          "scored": [
+            "sv-hej-54d97fd3"
+          ],
+          "accepted": [
+            "Hej"
+          ],
+          "feedback": {
+            "specific": {
+              "Hej då": "They have just arrived."
+            },
+            "correct": "You’ve opened the exchange.",
+            "notSure": "Hej",
+            "other": "Greet them with Hej!"
+          },
+          "demand": "controlled production",
+          "intent": "recall"
+        },
+        {
+          "id": "ex.first-meetings.seat-the-speakers",
+          "lessonId": "lesson.first-meetings.give-your-name",
+          "kind": "matching",
+          "prompt": "Match the introductions on the seating notes to the badges. Each speaker needs their own badge.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.give-your-name"
+          ],
+          "scored": [],
+          "accepted": [
+            "a",
+            "b",
+            "c"
+          ],
+          "feedback": {
+            "specific": {
+              "a": "Find Bo’s badge.",
+              "b": "Look for Liv.",
+              "c": "Look for Pia."
+            },
+            "correct": "The name at the end identifies the badge holder.",
+            "notSure": "Look at this pair, then continue."
+          },
+          "demand": "guided recognition",
+          "intent": "recognition",
+          "pairs": [
+            {
+              "id": "a",
+              "left": "a",
+              "right": "z",
+              "leftText": "Jag heter Bo.",
+              "rightText": "Bo",
+              "target": null,
+              "sense": "Bo",
+              "feedback": "Find Bo’s badge."
+            },
+            {
+              "id": "b",
+              "left": "b",
+              "right": "x",
+              "leftText": "Jag heter Liv.",
+              "rightText": "Liv",
+              "target": null,
+              "sense": "Liv",
+              "feedback": "Look for Liv."
+            },
+            {
+              "id": "c",
+              "left": "c",
+              "right": "y",
+              "leftText": "Jag heter Pia.",
+              "rightText": "Pia",
+              "target": null,
+              "sense": "Pia",
+              "feedback": "Look for Pia."
+            }
+          ],
+          "capacity": 3
+        },
+        {
+          "id": "ex.first-meetings.read-a-badge-label",
+          "lessonId": "lesson.first-meetings.give-your-name",
+          "kind": "multiple_choice",
+          "prompt": "A blank badge has just one heading, **Namn**. What information belongs on it?",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "sv-namn-3fcf931a"
+          ],
+          "scored": [
+            "sv-namn-3fcf931a"
+          ],
+          "accepted": [
+            "b"
+          ],
+          "feedback": {
+            "specific": {
+              "a": "This badge identifies the person. Namn means “name”."
+            },
+            "correct": "Namn tells you to put a name here.",
+            "notSure": "The person’s name"
+          },
+          "demand": "recognition",
+          "intent": "recognition",
+          "choices": [
+            {
+              "id": "a",
+              "text": "How the person feels"
+            },
+            {
+              "id": "b",
+              "text": "The person’s name"
+            }
+          ]
+        },
+        {
+          "id": "ex.first-meetings.field-headings",
+          "lessonId": "lesson.first-meetings.give-your-name",
+          "kind": "multiple_choice",
+          "prompt": "You know **Liv** is the given name. Which Swedish heading specifically asks for just that part?",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "sv-namn-3fcf931a",
+            "sv-fornamn-556ddc1e"
+          ],
+          "scored": [
+            "sv-fornamn-556ddc1e"
+          ],
+          "accepted": [
+            "b"
+          ],
+          "feedback": {
+            "specific": {
+              "a": "Namn means “name”. Choose the heading that specifically says “given name”."
+            },
+            "correct": "Förnamn asks for the given name.",
+            "notSure": "Förnamn"
+          },
+          "demand": "recognition",
+          "intent": "recognition",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Namn"
+            },
+            {
+              "id": "b",
+              "text": "Förnamn"
+            }
+          ]
+        },
+        {
+          "id": "ex.first-meetings.build-the-introduction",
+          "lessonId": "lesson.first-meetings.give-your-name",
+          "kind": "token_build",
+          "prompt": "Your badge reads **Kim**. Build the sentence “My name is Kim.”",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.give-your-name",
+            "sv-jag-f0c08efd",
+            "sv-heta-4e28a655"
+          ],
+          "scored": [
+            "phrase.give-your-name"
+          ],
+          "accepted": [
+            "Jag heter Kim"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "The speaker comes first and the name follows heter.",
+            "notSure": "Jag heter Kim",
+            "other": "Start with the person speaking, then use the naming word. The name goes last."
+          },
+          "demand": "controlled construction",
+          "intent": "recall",
+          "tokens": [
+            {
+              "id": "t1",
+              "text": "Kim"
+            },
+            {
+              "id": "t2",
+              "text": "heter"
+            },
+            {
+              "id": "t3",
+              "text": "Jag"
+            }
+          ],
+          "sequences": [
+            [
+              "t3",
+              "t2",
+              "t1"
+            ]
+          ]
+        },
+        {
+          "id": "ex.first-meetings.another-badge",
+          "lessonId": "lesson.first-meetings.give-your-name",
+          "kind": "text_input",
+          "prompt": "Your new badge reads **Sam**. Use the full three-word naming pattern you learned to introduce yourself.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "phrase.give-your-name",
+            "sv-jag-f0c08efd",
+            "sv-heta-4e28a655"
+          ],
+          "scored": [
+            "phrase.give-your-name"
+          ],
+          "accepted": [
+            "Jag heter Sam"
+          ],
+          "feedback": {
+            "specific": {
+              "Jag heta Sam": "You have the right verb. In this sentence use heter."
+            },
+            "correct": "Someone reading this knows what to call you.",
+            "notSure": "Jag heter Sam",
+            "otherValidForm": {
+              "Sam": "The name is clear. This time practise the full frame.",
+              "Jag är Sam": "That can identify you. This task asks for the naming frame."
+            },
+            "other": "Put Jag heter before Sam."
+          },
+          "demand": "controlled production",
+          "intent": "recall"
+        }
+      ],
+      "completion": {
+        "body": "You practised introducing yourself and finding a given name on a form.",
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true
+      }
+    },
+    {
+      "id": "lesson.first-meetings.ask-a-name",
+      "title": "Find out who someone is",
+      "objective": "Get a missing name from the person beside you.",
+      "minutes": [
+        6,
+        9
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.first-meetings.give-your-name"
+      ],
+      "steps": [
+        {
+          "id": "step.first-meetings.whose-badge",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.whose-badge"
+        },
+        {
+          "id": "step.first-meetings.turn-to-a-partner",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Vad heter du?** means “What’s your name?” Use the whole question when the other person’s name is missing. **Vad** means “what”, and **du** is the one person you’re speaking to. **Jag heter Alva** gives a name. **Alva** is also a natural short reply."
+            }
+          ],
+          "linked": [
+            "phrase.ask-someones-name",
+            "sv-vad-4fb92cc5",
+            "sv-heta-4e28a655",
+            "sv-du-50c060fc"
+          ],
+          "encounters": [
+            "sv-vad-4fb92cc5",
+            "sv-du-50c060fc",
+            "phrase.ask-someones-name"
+          ]
+        },
+        {
+          "id": "step.first-meetings.confirm-one-person",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Du** means “you” when you speak to one person. **Ja** means “yes”. Your badge reads Alva. Someone points to it and asks **Alva?** You can confirm with **Ja.**"
+            }
+          ],
+          "linked": [
+            "sv-du-50c060fc",
+            "sv-ja-c9c9672b"
+          ],
+          "encounters": [
+            "sv-ja-c9c9672b"
+          ]
+        },
+        {
+          "id": "step.first-meetings.feeling-well",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Hur mår du?** asks how you feel. **Hur** means “how” and **mår** is about how someone feels here. You saw **Bra, tack** at the door. Now try giving that reply yourself."
+            }
+          ],
+          "linked": [
+            "sv-hur-70650dac",
+            "sv-ma-e2ad2cef",
+            "sv-bra-99a1758c",
+            "phrase.ask-how-someone-feels"
+          ],
+          "encounters": [
+            "sv-hur-70650dac",
+            "sv-ma-e2ad2cef",
+            "sv-bra-99a1758c"
+          ],
+          "promotions": [
+            "sv-bra-99a1758c"
+          ]
+        },
+        {
+          "id": "step.first-meetings.match-two-replies",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.match-two-replies"
+        },
+        {
+          "id": "step.first-meetings.read-question-words",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.read-question-words"
+        },
+        {
+          "id": "step.first-meetings.assemble-a-question",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.assemble-a-question"
+        },
+        {
+          "id": "step.first-meetings.address-one-person",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.address-one-person"
+        },
+        {
+          "id": "step.first-meetings.confirm-the-badge",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.confirm-the-badge"
+        },
+        {
+          "id": "step.first-meetings.guide-the-wellbeing-reply",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.guide-the-wellbeing-reply"
+        },
+        {
+          "id": "step.first-meetings.reply-to-the-host",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.reply-to-the-host"
+        },
+        {
+          "id": "step.first-meetings.two-question-melodies",
+          "kind": "spoken_note",
+          "required": false,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Both questions can sound friendly. Look at the words that tell you what the speaker wants to know. You can try the two questions quietly if you like."
+            }
+          ],
+          "linked": [
+            "phrase.ask-someones-name",
+            "phrase.ask-how-someone-feels"
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.first-meetings.missing-detail",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.missing-detail"
+        },
+        {
+          "id": "step.first-meetings.meet-the-new-partner",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.meet-the-new-partner"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.first-meetings.whose-badge",
+          "lessonId": "lesson.first-meetings.ask-a-name",
+          "kind": "text_input",
+          "prompt": "Take the badge **Noor**. Greet the new partner if you like, then introduce yourself using the full naming pattern from the last lesson.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.give-your-name",
+            "sv-jag-f0c08efd",
+            "sv-heta-4e28a655",
+            "sv-hej-54d97fd3"
+          ],
+          "scored": [
+            "phrase.give-your-name"
+          ],
+          "accepted": [
+            "Jag heter Noor",
+            "Hej jag heter Noor"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "You’ve given the name on your badge.",
+            "notSure": "Jag heter Noor",
+            "other": "Put Jag heter before Noor.",
+            "otherValidForm": {
+              "Noor": "That identifies you. Try the full naming frame here."
+            }
+          },
+          "demand": "controlled production",
+          "intent": "recall"
+        },
+        {
+          "id": "ex.first-meetings.match-two-replies",
+          "lessonId": "lesson.first-meetings.ask-a-name",
+          "kind": "multiple_choice",
+          "prompt": "Someone asks **Vad heter du?** Which reply gives the detail they want?",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.ask-someones-name",
+            "phrase.ask-how-someone-feels",
+            "sv-bra-99a1758c"
+          ],
+          "scored": [
+            "phrase.ask-someones-name"
+          ],
+          "accepted": [
+            "b"
+          ],
+          "feedback": {
+            "specific": {
+              "a": "That tells someone how you feel. This person has asked for a name."
+            },
+            "correct": "Lo supplies a name.",
+            "notSure": "Jag heter Lo."
+          },
+          "demand": "recognition",
+          "intent": "recognition",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Bra, tack."
+            },
+            {
+              "id": "b",
+              "text": "Jag heter Lo."
+            }
+          ]
+        },
+        {
+          "id": "ex.first-meetings.read-question-words",
+          "lessonId": "lesson.first-meetings.ask-a-name",
+          "kind": "matching",
+          "prompt": "Match each highlighted word in its familiar question to its meaning here.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "sv-vad-4fb92cc5",
+            "sv-hur-70650dac",
+            "sv-ma-e2ad2cef"
+          ],
+          "scored": [
+            "sv-vad-4fb92cc5",
+            "sv-hur-70650dac",
+            "sv-ma-e2ad2cef"
+          ],
+          "accepted": [
+            "a",
+            "b",
+            "c"
+          ],
+          "feedback": {
+            "specific": {
+              "a": "Vad means “what”.",
+              "b": "Hur means “how”.",
+              "c": "Mår refers to how someone feels."
+            },
+            "correct": "Vad asks “what”. Hur asks “how”. Mår is about feeling.",
+            "notSure": "Look at this pair, then continue."
+          },
+          "demand": "guided recognition",
+          "intent": "recognition",
+          "pairs": [
+            {
+              "id": "a",
+              "left": "a",
+              "right": "y",
+              "leftText": "**Vad** heter du?",
+              "rightText": "what",
+              "target": "sv-vad-4fb92cc5",
+              "sense": "what",
+              "feedback": "Vad means “what”."
+            },
+            {
+              "id": "b",
+              "left": "b",
+              "right": "z",
+              "leftText": "**Hur** mår du?",
+              "rightText": "how",
+              "target": "sv-hur-70650dac",
+              "sense": "how",
+              "feedback": "Hur means “how”."
+            },
+            {
+              "id": "c",
+              "left": "c",
+              "right": "x",
+              "leftText": "Hur **mår** du?",
+              "rightText": "feel",
+              "target": "sv-ma-e2ad2cef",
+              "sense": "feel",
+              "feedback": "Mår refers to how someone feels."
+            }
+          ],
+          "capacity": 3
+        },
+        {
+          "id": "ex.first-meetings.assemble-a-question",
+          "lessonId": "lesson.first-meetings.ask-a-name",
+          "kind": "token_build",
+          "prompt": "Ask a new classmate their name. Put the whole question together.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.ask-someones-name",
+            "sv-vad-4fb92cc5",
+            "sv-heta-4e28a655",
+            "sv-du-50c060fc"
+          ],
+          "scored": [
+            "phrase.ask-someones-name"
+          ],
+          "accepted": [
+            "Vad heter du"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Vad heter du? gets the missing name.",
+            "notSure": "Vad heter du",
+            "other": "Keep Vad heter du? together as one question."
+          },
+          "demand": "controlled construction",
+          "intent": "recall",
+          "tokens": [
+            {
+              "id": "t1",
+              "text": "du"
+            },
+            {
+              "id": "t2",
+              "text": "Vad"
+            },
+            {
+              "id": "t3",
+              "text": "heter"
+            }
+          ],
+          "sequences": [
+            [
+              "t2",
+              "t3",
+              "t1"
+            ]
+          ]
+        },
+        {
+          "id": "ex.first-meetings.address-one-person",
+          "lessonId": "lesson.first-meetings.ask-a-name",
+          "kind": "text_input",
+          "prompt": "You’re reading both parts of the exchange. Write the Swedish word for “you” when you address one person.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "sv-du-50c060fc",
+            "sv-jag-f0c08efd"
+          ],
+          "scored": [
+            "sv-du-50c060fc"
+          ],
+          "accepted": [
+            "du"
+          ],
+          "feedback": {
+            "specific": {
+              "jag": "Jag is the person speaking. Use du for the person you’re speaking to."
+            },
+            "correct": "Du points to your partner.",
+            "notSure": "du",
+            "other": "The word is du."
+          },
+          "demand": "controlled production",
+          "intent": "recall"
+        },
+        {
+          "id": "ex.first-meetings.confirm-the-badge",
+          "lessonId": "lesson.first-meetings.ask-a-name",
+          "kind": "text_input",
+          "prompt": "Your badge reads **Lo**. Your partner checks “Lo?” Write the one-word “yes” you learned.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "sv-ja-c9c9672b"
+          ],
+          "scored": [
+            "sv-ja-c9c9672b"
+          ],
+          "accepted": [
+            "Ja"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Ja confirms the right name.",
+            "notSure": "Ja",
+            "otherValidForm": {
+              "Lo": "Repeating the name can confirm it. Here use the word for yes."
+            },
+            "other": "Ja means yes."
+          },
+          "demand": "controlled production",
+          "intent": "recall"
+        },
+        {
+          "id": "ex.first-meetings.guide-the-wellbeing-reply",
+          "lessonId": "lesson.first-meetings.ask-a-name",
+          "kind": "token_build",
+          "prompt": "Your classmate asks how you feel. Build “Fine, thanks.”",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "sv-bra-99a1758c",
+            "sv-tack-31604781",
+            "phrase.ask-how-someone-feels"
+          ],
+          "scored": [],
+          "accepted": [
+            "Bra tack"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Bra gives the answer and tack adds thanks.",
+            "notSure": "Bra tack",
+            "other": "Give how you feel first, then thank the person."
+          },
+          "demand": "controlled construction",
+          "intent": "recall",
+          "tokens": [
+            {
+              "id": "t1",
+              "text": "tack"
+            },
+            {
+              "id": "t2",
+              "text": "Bra"
+            }
+          ],
+          "sequences": [
+            [
+              "t2",
+              "t1"
+            ]
+          ]
+        },
+        {
+          "id": "ex.first-meetings.reply-to-the-host",
+          "lessonId": "lesson.first-meetings.ask-a-name",
+          "kind": "text_input",
+          "prompt": "The host asks **Hur mår du?** Give the short “fine” reply you learned. Add thanks if you like.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "sv-bra-99a1758c",
+            "sv-tack-31604781",
+            "phrase.ask-how-someone-feels"
+          ],
+          "scored": [
+            "sv-bra-99a1758c"
+          ],
+          "accepted": [
+            "Bra",
+            "Bra tack"
+          ],
+          "feedback": {
+            "specific": {
+              "Tack": "That thanks the host. Add how you feel."
+            },
+            "correct": "You’ve said you feel fine.",
+            "notSure": "Bra",
+            "other": "The reply practised here is Bra or Bra, tack."
+          },
+          "demand": "controlled production",
+          "intent": "recall"
+        },
+        {
+          "id": "ex.first-meetings.missing-detail",
+          "lessonId": "lesson.first-meetings.ask-a-name",
+          "kind": "multiple_choice",
+          "prompt": "A classmate has said how they feel. Their badge is blank. Which question will get the missing detail?",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.ask-someones-name",
+            "phrase.ask-how-someone-feels"
+          ],
+          "scored": [
+            "phrase.ask-someones-name"
+          ],
+          "accepted": [
+            "b"
+          ],
+          "feedback": {
+            "specific": {
+              "a": "You already know how they feel. Ask for their name."
+            },
+            "correct": "The name question will fill the badge.",
+            "notSure": "Vad heter du?"
+          },
+          "demand": "recognition",
+          "intent": "recognition",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Hur mår du?"
+            },
+            {
+              "id": "b",
+              "text": "Vad heter du?"
+            }
+          ]
+        },
+        {
+          "id": "ex.first-meetings.meet-the-new-partner",
+          "lessonId": "lesson.first-meetings.ask-a-name",
+          "kind": "text_input",
+          "prompt": "At another table, someone is ready to introduce themselves. Write the whole name question from this lesson.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.ask-someones-name",
+            "sv-du-50c060fc",
+            "sv-heta-4e28a655",
+            "sv-vad-4fb92cc5"
+          ],
+          "scored": [
+            "phrase.ask-someones-name"
+          ],
+          "accepted": [
+            "Vad heter du"
+          ],
+          "feedback": {
+            "specific": {
+              "Hur mår du": "That asks how they feel.",
+              "Jag heter": "That starts your own introduction."
+            },
+            "correct": "Now your partner can supply the name.",
+            "notSure": "Vad heter du",
+            "other": "Use Vad heter du? to ask the other person."
+          },
+          "demand": "controlled production",
+          "intent": "recall"
+        }
+      ],
+      "completion": {
+        "body": "You practised asking for a name and replying when someone asks how you are.",
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true
+      }
+    },
+    {
+      "id": "lesson.first-meetings.repair-a-name",
+      "title": "Ask for a repeat or spelling",
+      "objective": "Get the missing part of a name onto the right badge.",
+      "minutes": [
+        7,
+        10
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.first-meetings.ask-a-name"
+      ],
+      "steps": [
+        {
+          "id": "step.first-meetings.open-at-reception",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.open-at-reception"
+        },
+        {
+          "id": "step.first-meetings.catch-attention",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "A classmate starts to turn away. **Ursäkta.** (“Excuse me.”) gets their attention. **Igen** means “again”. After a missed name, **En gång till, tack** is a friendly request for another try. **Igen, tack** also works as a brief prompt in an exchange that is already under way."
+            }
+          ],
+          "linked": [
+            "sv-ursakta-d773693c",
+            "sv-igen-1e1a515e"
+          ],
+          "encounters": [
+            "sv-ursakta-d773693c",
+            "sv-igen-1e1a515e"
+          ]
+        },
+        {
+          "id": "step.first-meetings.repeat-or-spell",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**En gång till, tack.** means “One more time, please.” Use it when the other person already knows what you missed. If you want the letters, use **Hur stavas det?** (“How is it spelled?”). Learn the spelling question as a whole."
+            }
+          ],
+          "linked": [
+            "phrase.request-a-repeat",
+            "phrase.ask-for-spelling",
+            "sv-igen-1e1a515e",
+            "sv-tack-31604781"
+          ],
+          "encounters": [
+            "phrase.request-a-repeat",
+            "phrase.ask-for-spelling"
+          ]
+        },
+        {
+          "id": "step.first-meetings.letter-by-letter",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "The note shows **Ma…**. Two badges read **Maj** and **Maja**. You ask **Hur stavas det?** The reply is **M-a-j**. The last letter is j, so give the person the badge **Maj**."
+            }
+          ],
+          "linked": [
+            "phrase.ask-for-spelling"
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.first-meetings.write-it-down",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "The form heading is **Namn** (“Name”). Under it, **Förnamn** asks for the given name and **Efternamn** for the family name. If someone has a pen, you can point to the whole request **Kan du skriva det?** (“Can you write it down?”). **Skriva** means “write”."
+            }
+          ],
+          "linked": [
+            "sv-efternamn-5da1abc2",
+            "sv-fornamn-556ddc1e",
+            "sv-namn-3fcf931a",
+            "sv-skriva-89844e17",
+            "sv-kunna-0b8ce1d6",
+            "example.request-writing"
+          ],
+          "encounters": [
+            "sv-efternamn-5da1abc2",
+            "sv-skriva-89844e17"
+          ]
+        },
+        {
+          "id": "step.first-meetings.family-field",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.family-field"
+        },
+        {
+          "id": "step.first-meetings.recognise-the-pen-request",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.recognise-the-pen-request"
+        },
+        {
+          "id": "step.first-meetings.choose-a-repair",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.choose-a-repair"
+        },
+        {
+          "id": "step.first-meetings.guide-the-spelling-request",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.guide-the-spelling-request"
+        },
+        {
+          "id": "step.first-meetings.letters-on-a-badge",
+          "kind": "spoken_note",
+          "required": false,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Look at **a**, **å** and **ä**. They are different letters. Follow the spelling a person gives you. You only need the letters in the name in front of you."
+            }
+          ],
+          "linked": [
+            "phrase.ask-for-spelling"
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.first-meetings.stop-before-they-go",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.stop-before-they-go"
+        },
+        {
+          "id": "step.first-meetings.repeat-the-missed-line",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.repeat-the-missed-line"
+        },
+        {
+          "id": "step.first-meetings.ask-for-the-letters",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.ask-for-the-letters"
+        },
+        {
+          "id": "step.first-meetings.hand-over-the-badge",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.hand-over-the-badge"
+        },
+        {
+          "id": "step.first-meetings.thank-for-clarifying",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.thank-for-clarifying"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.first-meetings.open-at-reception",
+          "lessonId": "lesson.first-meetings.repair-a-name",
+          "kind": "text_input",
+          "prompt": "You’re writing a classmate’s badge. Use the familiar three-word question to ask their name.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.ask-someones-name",
+            "sv-du-50c060fc",
+            "sv-heta-4e28a655",
+            "sv-vad-4fb92cc5"
+          ],
+          "scored": [
+            "phrase.ask-someones-name"
+          ],
+          "accepted": [
+            "Vad heter du"
+          ],
+          "feedback": {
+            "specific": {
+              "Jag heter": "That would start your own introduction."
+            },
+            "correct": "That invites a name in reply.",
+            "notSure": "Vad heter du",
+            "other": "Ask Vad heter du?"
+          },
+          "demand": "controlled production",
+          "intent": "recall"
+        },
+        {
+          "id": "ex.first-meetings.family-field",
+          "lessonId": "lesson.first-meetings.repair-a-name",
+          "kind": "multiple_choice",
+          "prompt": "The card gives the name **Rita Lund** and tells you Lund is the family name. The field says **Efternamn**. What goes there?",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "sv-efternamn-5da1abc2",
+            "sv-fornamn-556ddc1e"
+          ],
+          "scored": [
+            "sv-efternamn-5da1abc2"
+          ],
+          "accepted": [
+            "b"
+          ],
+          "feedback": {
+            "specific": {
+              "a": "Rita is the given name. Efternamn asks for the family name."
+            },
+            "correct": "Lund goes in the family-name field.",
+            "notSure": "Lund"
+          },
+          "demand": "recognition",
+          "intent": "recognition",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Rita"
+            },
+            {
+              "id": "b",
+              "text": "Lund"
+            }
+          ]
+        },
+        {
+          "id": "ex.first-meetings.recognise-the-pen-request",
+          "lessonId": "lesson.first-meetings.repair-a-name",
+          "kind": "multiple_choice",
+          "prompt": "The next person sends just this request: **Kan du skriva det?** What action are they asking for?",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "sv-skriva-89844e17",
+            "example.request-writing"
+          ],
+          "scored": [
+            "sv-skriva-89844e17"
+          ],
+          "accepted": [
+            "a"
+          ],
+          "feedback": {
+            "specific": {
+              "b": "A repeat asks for the name again. With skriva, the person wants it in writing."
+            },
+            "correct": "Skriva means to write.",
+            "notSure": "Write it down"
+          },
+          "demand": "recognition",
+          "intent": "recognition",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Write it down"
+            },
+            {
+              "id": "b",
+              "text": "Say it again"
+            }
+          ]
+        },
+        {
+          "id": "ex.first-meetings.choose-a-repair",
+          "lessonId": "lesson.first-meetings.repair-a-name",
+          "kind": "matching",
+          "prompt": "Match each request to the kind of help it explicitly asks for.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.request-a-repeat",
+            "phrase.ask-for-spelling",
+            "example.request-writing"
+          ],
+          "scored": [
+            "phrase.request-a-repeat",
+            "phrase.ask-for-spelling"
+          ],
+          "accepted": [
+            "a",
+            "b",
+            "c"
+          ],
+          "feedback": {
+            "specific": {
+              "a": "The first request asks for one more time.",
+              "b": "The second asks for the spelling.",
+              "c": "The person with the pen can write it down."
+            },
+            "correct": "A repeat gives another chance. A spelling gives the letters.",
+            "notSure": "Look at this pair, then continue."
+          },
+          "demand": "guided recognition",
+          "intent": "recognition",
+          "pairs": [
+            {
+              "id": "a",
+              "left": "a",
+              "right": "y",
+              "leftText": "En gång till, tack.",
+              "rightText": "Repeat it",
+              "target": "phrase.request-a-repeat",
+              "sense": "Repeat it",
+              "feedback": "The first request asks for one more time."
+            },
+            {
+              "id": "b",
+              "left": "b",
+              "right": "x",
+              "leftText": "Hur stavas det?",
+              "rightText": "Give the spelling",
+              "target": "phrase.ask-for-spelling",
+              "sense": "Give the spelling",
+              "feedback": "The second asks for the spelling."
+            },
+            {
+              "id": "c",
+              "left": "c",
+              "right": "z",
+              "leftText": "Kan du skriva det?",
+              "rightText": "Write it down",
+              "target": null,
+              "sense": "Write it down",
+              "feedback": "The person with the pen can write it down."
+            }
+          ],
+          "capacity": 3
+        },
+        {
+          "id": "ex.first-meetings.guide-the-spelling-request",
+          "lessonId": "lesson.first-meetings.repair-a-name",
+          "kind": "token_build",
+          "prompt": "Build the question that asks for the letters of the name.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.ask-for-spelling"
+          ],
+          "scored": [
+            "phrase.ask-for-spelling"
+          ],
+          "accepted": [
+            "Hur stavas det"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "You have asked for the spelling.",
+            "notSure": "Hur stavas det",
+            "other": "Use the whole turn Hur stavas det?"
+          },
+          "demand": "controlled construction",
+          "intent": "recall",
+          "tokens": [
+            {
+              "id": "t1",
+              "text": "det"
+            },
+            {
+              "id": "t2",
+              "text": "Hur"
+            },
+            {
+              "id": "t3",
+              "text": "stavas"
+            }
+          ],
+          "sequences": [
+            [
+              "t2",
+              "t3",
+              "t1"
+            ]
+          ]
+        },
+        {
+          "id": "ex.first-meetings.stop-before-they-go",
+          "lessonId": "lesson.first-meetings.repair-a-name",
+          "kind": "text_input",
+          "prompt": "Someone is about to walk away. Write the one-word “excuse me” you learned to get their attention.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": true,
+          "linked": [
+            "sv-ursakta-d773693c"
+          ],
+          "scored": [
+            "sv-ursakta-d773693c"
+          ],
+          "accepted": [
+            "Ursäkta"
+          ],
+          "feedback": {
+            "specific": {
+              "Tack": "That gives thanks. Use Ursäkta to interrupt politely."
+            },
+            "correct": "Now you can ask for the missing detail.",
+            "notSure": "Ursäkta",
+            "near": {
+              "Ursakta": "Keep ä in ursäkta."
+            },
+            "other": "The attention-getter is Ursäkta."
+          },
+          "demand": "controlled production",
+          "intent": "recall"
+        },
+        {
+          "id": "ex.first-meetings.repeat-the-missed-line",
+          "lessonId": "lesson.first-meetings.repair-a-name",
+          "kind": "text_input",
+          "prompt": "The host knows you missed the name. Type the short prompt “Again, please” with the single word for “again”.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "sv-igen-1e1a515e",
+            "phrase.request-a-repeat",
+            "sv-tack-31604781"
+          ],
+          "scored": [
+            "sv-igen-1e1a515e"
+          ],
+          "accepted": [
+            "Igen tack",
+            "Igen"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "Igen asks for the name again.",
+            "notSure": "Igen tack",
+            "otherValidForm": {
+              "En gång till tack": "That also requests a repeat. This turn practises the single word igen."
+            },
+            "other": "Try Igen, tack."
+          },
+          "demand": "controlled production",
+          "intent": "recall"
+        },
+        {
+          "id": "ex.first-meetings.ask-for-the-letters",
+          "lessonId": "lesson.first-meetings.repair-a-name",
+          "kind": "text_input",
+          "prompt": "At the next desk two badge spellings look possible. Use the question from this lesson to ask how the name is spelled.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.ask-for-spelling"
+          ],
+          "scored": [
+            "phrase.ask-for-spelling"
+          ],
+          "accepted": [
+            "Hur stavas det"
+          ],
+          "feedback": {
+            "specific": {
+              "Igen tack": "That asks for a repeat. Ask for the letters with Hur stavas det?",
+              "En gång till tack": "That asks for a repeat. Ask for the letters with Hur stavas det?"
+            },
+            "correct": "The person can now give you the letters.",
+            "notSure": "Hur stavas det",
+            "other": "Use Hur stavas det?"
+          },
+          "demand": "controlled production",
+          "intent": "recall"
+        },
+        {
+          "id": "ex.first-meetings.hand-over-the-badge",
+          "lessonId": "lesson.first-meetings.repair-a-name",
+          "kind": "multiple_choice",
+          "prompt": "The person replies in writing: **L-i-n-n**. Which badge do you hand over?",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.ask-for-spelling"
+          ],
+          "scored": [],
+          "accepted": [
+            "b"
+          ],
+          "feedback": {
+            "specific": {
+              "a": "Follow the written reply all the way to the second n."
+            },
+            "correct": "The spelling ends with two n’s. The badge is Linn.",
+            "notSure": "Linn"
+          },
+          "demand": "recognition",
+          "intent": "recognition",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Lin"
+            },
+            {
+              "id": "b",
+              "text": "Linn"
+            }
+          ]
+        },
+        {
+          "id": "ex.first-meetings.thank-for-clarifying",
+          "lessonId": "lesson.first-meetings.repair-a-name",
+          "kind": "text_input",
+          "prompt": "They’ve helped you finish the badge. Give the one-word thank-you.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "sv-tack-31604781"
+          ],
+          "scored": [
+            "sv-tack-31604781"
+          ],
+          "accepted": [
+            "Tack"
+          ],
+          "feedback": {
+            "specific": {
+              "Ursäkta": "You already have their attention. Now thank them."
+            },
+            "correct": "That acknowledges the help.",
+            "notSure": "Tack",
+            "other": "Use Tack!"
+          },
+          "demand": "controlled production",
+          "intent": "recall"
+        }
+      ],
+      "completion": {
+        "body": "You practised asking again and using a written spelling to find the right name.",
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true
+      }
+    },
+    {
+      "id": "lesson.first-meetings.meet-a-new-partner",
+      "title": "Meet a new partner",
+      "objective": "Exchange names and recover an unclear detail at a new registration desk.",
+      "minutes": [
+        7,
+        10
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.first-meetings.repair-a-name"
+      ],
+      "steps": [
+        {
+          "id": "step.first-meetings.change-partners",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "You’re helping at a registration table. First warm up with a colleague. Then you’ll meet a visitor whose name tag is incomplete. You can pause between the two meetings."
+            }
+          ],
+          "linked": [
+            "capability.exchange-names-and-repair"
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.first-meetings.read-the-desk",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "The desk says **Välkommen!** The registration sheet says **Namn**, with spaces for **Förnamn** and **Efternamn**. A visitor points to a pen and the request **Kan du skriva det?** You can show the visitor where to write."
+            }
+          ],
+          "linked": [
+            "sv-valkommen-6bd18500",
+            "sv-namn-3fcf931a",
+            "sv-fornamn-556ddc1e",
+            "sv-efternamn-5da1abc2",
+            "sv-skriva-89844e17",
+            "example.request-writing"
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.first-meetings.set-out-the-forms",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.set-out-the-forms"
+        },
+        {
+          "id": "step.first-meetings.before-the-desk-opens",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.before-the-desk-opens"
+        },
+        {
+          "id": "step.first-meetings.check-a-label",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.check-a-label"
+        },
+        {
+          "id": "step.first-meetings.call-the-helper",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.first-meetings.call-the-helper"
+        },
+        {
+          "id": "step.first-meetings.register-a-new-partner",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Meet a new partner",
+          "instruction": "A visitor has arrived. Exchange names, then help them find the right badge. You’ll get the next piece of information after each turn.",
+          "linked": [
+            "capability.exchange-names-and-repair"
+          ],
+          "children": [
+            "ex.first-meetings.workshop-welcome",
+            "ex.first-meetings.workshop-your-badge",
+            "ex.first-meetings.workshop-ask-the-visitor",
+            "ex.first-meetings.workshop-read-the-reply",
+            "ex.first-meetings.workshop-recover-the-detail",
+            "ex.first-meetings.workshop-identify-the-person",
+            "ex.first-meetings.workshop-leave-the-table"
+          ],
+          "parallel": [
+            "ex.first-meetings.library-welcome",
+            "ex.first-meetings.library-your-badge",
+            "ex.first-meetings.library-ask-the-visitor",
+            "ex.first-meetings.library-read-the-reply",
+            "ex.first-meetings.library-recover-the-detail",
+            "ex.first-meetings.library-identify-the-person",
+            "ex.first-meetings.library-leave-the-table"
+          ],
+          "facts": {
+            "ex.first-meetings.workshop-your-badge": "Your badge · Ida",
+            "ex.first-meetings.workshop-read-the-reply": "Visitor · Tove",
+            "ex.first-meetings.workshop-identify-the-person": "Clarified badge · Tove Hallin",
+            "ex.first-meetings.library-your-badge": "Your badge · Olle",
+            "ex.first-meetings.library-read-the-reply": "Visitor · Nils",
+            "ex.first-meetings.library-identify-the-person": "Clarified badge · Nils Lind"
+          }
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.first-meetings.set-out-the-forms",
+          "lessonId": "lesson.first-meetings.meet-a-new-partner",
+          "kind": "matching",
+          "prompt": "Put the English guides beside the correct Swedish labels on the registration form.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "sv-namn-3fcf931a",
+            "sv-fornamn-556ddc1e",
+            "sv-efternamn-5da1abc2"
+          ],
+          "scored": [
+            "sv-efternamn-5da1abc2",
+            "sv-namn-3fcf931a",
+            "sv-fornamn-556ddc1e"
+          ],
+          "accepted": [
+            "a",
+            "b",
+            "c"
+          ],
+          "feedback": {
+            "specific": {
+              "a": "Efternamn is the family name.",
+              "b": "Namn is the general label.",
+              "c": "Förnamn specifies the given name."
+            },
+            "correct": "Visitors can now find the section for each name detail.",
+            "notSure": "Look at this pair, then continue."
+          },
+          "demand": "guided recognition",
+          "intent": "recognition",
+          "pairs": [
+            {
+              "id": "a",
+              "left": "a",
+              "right": "z",
+              "leftText": "Efternamn",
+              "rightText": "Family name",
+              "target": "sv-efternamn-5da1abc2",
+              "sense": "Family name",
+              "feedback": "Efternamn is the family name."
+            },
+            {
+              "id": "b",
+              "left": "b",
+              "right": "x",
+              "leftText": "Namn",
+              "rightText": "Name",
+              "target": "sv-namn-3fcf931a",
+              "sense": "Name",
+              "feedback": "Namn is the general label."
+            },
+            {
+              "id": "c",
+              "left": "c",
+              "right": "y",
+              "leftText": "Förnamn",
+              "rightText": "Given name",
+              "target": "sv-fornamn-556ddc1e",
+              "sense": "Given name",
+              "feedback": "Förnamn specifies the given name."
+            }
+          ],
+          "capacity": 3
+        },
+        {
+          "id": "ex.first-meetings.before-the-desk-opens",
+          "lessonId": "lesson.first-meetings.meet-a-new-partner",
+          "kind": "text_input",
+          "prompt": "Your colleague asks **Hur mår du?** Give the familiar short “fine” reply, with or without thanks.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.ask-how-someone-feels",
+            "sv-bra-99a1758c",
+            "sv-tack-31604781",
+            "sv-hur-70650dac",
+            "sv-ma-e2ad2cef"
+          ],
+          "scored": [
+            "sv-bra-99a1758c"
+          ],
+          "accepted": [
+            "Bra",
+            "Bra tack"
+          ],
+          "feedback": {
+            "specific": {
+              "Tack": "That gives thanks. Say how you feel too."
+            },
+            "correct": "You’ve answered the wellbeing question.",
+            "notSure": "Bra",
+            "other": "You can answer Bra, tack."
+          },
+          "demand": "controlled production",
+          "intent": "recall"
+        },
+        {
+          "id": "ex.first-meetings.check-a-label",
+          "lessonId": "lesson.first-meetings.meet-a-new-partner",
+          "kind": "text_input",
+          "prompt": "The name on your envelope is correct. Use the one-word “yes” to confirm it.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "sv-ja-c9c9672b"
+          ],
+          "scored": [
+            "sv-ja-c9c9672b"
+          ],
+          "accepted": [
+            "Ja"
+          ],
+          "feedback": {
+            "specific": {},
+            "correct": "You’ve confirmed the right envelope.",
+            "notSure": "Ja",
+            "other": "The confirmation word is Ja."
+          },
+          "demand": "controlled production",
+          "intent": "recall"
+        },
+        {
+          "id": "ex.first-meetings.call-the-helper",
+          "lessonId": "lesson.first-meetings.meet-a-new-partner",
+          "kind": "text_input",
+          "prompt": "The helper is passing your desk. Use the one-word “excuse me” to get their attention.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "sv-ursakta-d773693c"
+          ],
+          "scored": [
+            "sv-ursakta-d773693c"
+          ],
+          "accepted": [
+            "Ursäkta"
+          ],
+          "feedback": {
+            "specific": {
+              "Tack": "Use thanks after receiving help."
+            },
+            "correct": "The helper knows you want their attention.",
+            "notSure": "Ursäkta",
+            "near": {
+              "Ursakta": "Keep ä in ursäkta."
+            },
+            "other": "Start with Ursäkta."
+          },
+          "demand": "controlled production",
+          "intent": "recall"
+        },
+        {
+          "id": "ex.first-meetings.workshop-welcome",
+          "lessonId": "lesson.first-meetings.meet-a-new-partner",
+          "kind": "text_input",
+          "prompt": "The first evening workshop. A visitor arrives at your table. Start with the one-word “hi” from the course.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "sv-hej-54d97fd3",
+            "capability.exchange-names-and-repair"
+          ],
+          "scored": [],
+          "accepted": [
+            "Hej"
+          ],
+          "feedback": {
+            "specific": {
+              "Hej då": "The visitor is arriving."
+            },
+            "correct": "You’ve opened the meeting.",
+            "notSure": "Hej",
+            "other": "The one-word greeting you practised is Hej!"
+          },
+          "demand": "controlled production",
+          "intent": "recall",
+          "capability": "welcome"
+        },
+        {
+          "id": "ex.first-meetings.workshop-your-badge",
+          "lessonId": "lesson.first-meetings.meet-a-new-partner",
+          "kind": "text_input",
+          "prompt": "Your badge reads **Ida**. The visitor asks your name. Give your badge name alone or in a short introduction.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.give-your-name",
+            "sv-jag-f0c08efd",
+            "sv-heta-4e28a655",
+            "capability.exchange-names-and-repair"
+          ],
+          "scored": [],
+          "accepted": [
+            "Ida",
+            "Jag heter Ida",
+            "Jag är Ida",
+            "Mitt namn är Ida",
+            "Hej Ida",
+            "Hej Jag heter Ida",
+            "Hej Jag är Ida",
+            "Hej Mitt namn är Ida"
+          ],
+          "feedback": {
+            "specific": {
+              "Olle": "Check your own badge.",
+              "Nils": "Check your own badge.",
+              "Tove": "Check your own badge."
+            },
+            "correct": "The visitor can identify you as Ida.",
+            "notSure": "Ida",
+            "other": "A short answer such as Ida gives the information they need."
+          },
+          "demand": "controlled production",
+          "intent": "recall",
+          "capability": "your-badge"
+        },
+        {
+          "id": "ex.first-meetings.workshop-ask-the-visitor",
+          "lessonId": "lesson.first-meetings.meet-a-new-partner",
+          "kind": "text_input",
+          "prompt": "Their badge is turned over. Ask for the visitor’s name using the whole question you practised.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.ask-someones-name",
+            "sv-vad-4fb92cc5",
+            "sv-du-50c060fc",
+            "sv-heta-4e28a655",
+            "capability.exchange-names-and-repair"
+          ],
+          "scored": [],
+          "accepted": [
+            "Vad heter du"
+          ],
+          "feedback": {
+            "specific": {
+              "Hur mår du": "That asks how they feel."
+            },
+            "correct": "That asks the visitor to give their name.",
+            "notSure": "Vad heter du",
+            "other": "Use the name question Vad heter du?"
+          },
+          "demand": "controlled production",
+          "intent": "recall",
+          "capability": "ask-the-visitor"
+        },
+        {
+          "id": "ex.first-meetings.workshop-read-the-reply",
+          "lessonId": "lesson.first-meetings.meet-a-new-partner",
+          "kind": "multiple_choice",
+          "prompt": "The visitor writes **Jag heter Tove.** Whose given name belongs on the visitor’s card?",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.give-your-name",
+            "capability.exchange-names-and-repair"
+          ],
+          "scored": [],
+          "accepted": [
+            "b"
+          ],
+          "feedback": {
+            "specific": {
+              "a": "Ida is your badge. The visitor identifies themselves as Tove."
+            },
+            "correct": "The writer gives their own name, Tove.",
+            "notSure": "Tove",
+            "other": "Ida is your badge. The visitor identifies themselves as Tove."
+          },
+          "demand": "recognition",
+          "intent": "recognition",
+          "capability": "read-the-reply",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ida"
+            },
+            {
+              "id": "b",
+              "text": "Tove"
+            }
+          ]
+        },
+        {
+          "id": "ex.first-meetings.workshop-recover-the-detail",
+          "lessonId": "lesson.first-meetings.meet-a-new-partner",
+          "kind": "text_input",
+          "prompt": "Two family badges read **Hall** and **Hallin**. Only **Hall…** is legible on the visitor’s note. Use a familiar request to get the name again or ask for its spelling.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.request-a-repeat",
+            "phrase.ask-for-spelling",
+            "sv-igen-1e1a515e",
+            "sv-ursakta-d773693c",
+            "example.request-writing",
+            "capability.exchange-names-and-repair"
+          ],
+          "scored": [],
+          "accepted": [
+            "En gång till tack",
+            "En gång till",
+            "Igen tack",
+            "Igen",
+            "Hur stavas det",
+            "Kan du skriva det",
+            "Kan du säga det igen",
+            "Kan du upprepa det",
+            "Hur stavas det tack",
+            "Kan du skriva det tack",
+            "Ursäkta En gång till tack",
+            "Ursäkta En gång till",
+            "Ursäkta Igen tack",
+            "Ursäkta Igen",
+            "Ursäkta Hur stavas det",
+            "Ursäkta Kan du skriva det",
+            "Ursäkta Kan du säga det igen",
+            "Ursäkta Kan du upprepa det",
+            "Ursäkta Hur stavas det tack",
+            "Ursäkta Kan du skriva det tack"
+          ],
+          "feedback": {
+            "specific": {
+              "Ursäkta": "You have their attention. Now ask for a repeat or the spelling.",
+              "Tack": "That thanks them before you have the detail."
+            },
+            "correct": "Your request tells the other person what would help.",
+            "notSure": "En gång till tack",
+            "other": "One way to get the missing detail is Hur stavas det?"
+          },
+          "demand": "controlled production",
+          "intent": "recall",
+          "capability": "recover-the-detail"
+        },
+        {
+          "id": "ex.first-meetings.workshop-identify-the-person",
+          "lessonId": "lesson.first-meetings.meet-a-new-partner",
+          "kind": "multiple_choice",
+          "prompt": "The visitor sends the complete spelling **H-a-l-l-i-n**. Which badge belongs to your visitor?",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.ask-for-spelling",
+            "capability.exchange-names-and-repair"
+          ],
+          "scored": [],
+          "accepted": [
+            "a"
+          ],
+          "feedback": {
+            "specific": {
+              "b": "Hall stops too soon. Read the clarification again."
+            },
+            "correct": "Follow the spelling through the final i and n. The badge reads Hallin.",
+            "notSure": "Hallin",
+            "other": "Hall stops too soon. Read the clarification again."
+          },
+          "demand": "recognition",
+          "intent": "recognition",
+          "capability": "identify-the-person",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Hallin"
+            },
+            {
+              "id": "b",
+              "text": "Hall"
+            }
+          ]
+        },
+        {
+          "id": "ex.first-meetings.workshop-leave-the-table",
+          "lessonId": "lesson.first-meetings.meet-a-new-partner",
+          "kind": "multiple_choice",
+          "prompt": "The visitor has their badge. You’ve thanked each other. Choose the goodbye as they head into the workshop.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.say-goodbye",
+            "sv-tack-31604781",
+            "capability.exchange-names-and-repair"
+          ],
+          "scored": [],
+          "accepted": [
+            "b"
+          ],
+          "feedback": {
+            "specific": {
+              "a": "Tack gives thanks. You’re choosing a farewell now."
+            },
+            "correct": "Hej då! closes this meeting.",
+            "notSure": "Hej då!",
+            "other": "Tack gives thanks. You’re choosing a farewell now."
+          },
+          "demand": "recognition",
+          "intent": "recognition",
+          "capability": "leave-the-table",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tack!"
+            },
+            {
+              "id": "b",
+              "text": "Hej då!"
+            }
+          ]
+        },
+        {
+          "id": "ex.first-meetings.library-welcome",
+          "lessonId": "lesson.first-meetings.meet-a-new-partner",
+          "kind": "text_input",
+          "prompt": "A library conversation group. A visitor arrives at your table. Start with the one-word “hi” from the course.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "sv-hej-54d97fd3",
+            "capability.exchange-names-and-repair"
+          ],
+          "scored": [],
+          "accepted": [
+            "Hej"
+          ],
+          "feedback": {
+            "specific": {
+              "Hej då": "The visitor is arriving."
+            },
+            "correct": "You’ve opened the meeting.",
+            "notSure": "Hej",
+            "other": "The one-word greeting you practised is Hej!"
+          },
+          "demand": "controlled production",
+          "intent": "recall",
+          "capability": "welcome"
+        },
+        {
+          "id": "ex.first-meetings.library-your-badge",
+          "lessonId": "lesson.first-meetings.meet-a-new-partner",
+          "kind": "text_input",
+          "prompt": "Your badge reads **Olle**. The visitor asks your name. Give your badge name alone or in a short introduction.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.give-your-name",
+            "sv-jag-f0c08efd",
+            "sv-heta-4e28a655",
+            "capability.exchange-names-and-repair"
+          ],
+          "scored": [],
+          "accepted": [
+            "Olle",
+            "Jag heter Olle",
+            "Jag är Olle",
+            "Mitt namn är Olle",
+            "Hej Olle",
+            "Hej Jag heter Olle",
+            "Hej Jag är Olle",
+            "Hej Mitt namn är Olle"
+          ],
+          "feedback": {
+            "specific": {
+              "Ida": "Check your own badge.",
+              "Nils": "Check your own badge.",
+              "Tove": "Check your own badge."
+            },
+            "correct": "The visitor can identify you as Olle.",
+            "notSure": "Olle",
+            "other": "A short answer such as Olle gives the information they need."
+          },
+          "demand": "controlled production",
+          "intent": "recall",
+          "capability": "your-badge"
+        },
+        {
+          "id": "ex.first-meetings.library-ask-the-visitor",
+          "lessonId": "lesson.first-meetings.meet-a-new-partner",
+          "kind": "text_input",
+          "prompt": "Their badge is turned over. Ask for the visitor’s name using the whole question you practised.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.ask-someones-name",
+            "sv-vad-4fb92cc5",
+            "sv-du-50c060fc",
+            "sv-heta-4e28a655",
+            "capability.exchange-names-and-repair"
+          ],
+          "scored": [],
+          "accepted": [
+            "Vad heter du"
+          ],
+          "feedback": {
+            "specific": {
+              "Hur mår du": "That asks how they feel."
+            },
+            "correct": "That asks the visitor to give their name.",
+            "notSure": "Vad heter du",
+            "other": "Use the name question Vad heter du?"
+          },
+          "demand": "controlled production",
+          "intent": "recall",
+          "capability": "ask-the-visitor"
+        },
+        {
+          "id": "ex.first-meetings.library-read-the-reply",
+          "lessonId": "lesson.first-meetings.meet-a-new-partner",
+          "kind": "multiple_choice",
+          "prompt": "The visitor writes **Jag heter Nils.** Whose given name belongs on the visitor’s card?",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.give-your-name",
+            "capability.exchange-names-and-repair"
+          ],
+          "scored": [],
+          "accepted": [
+            "a"
+          ],
+          "feedback": {
+            "specific": {
+              "b": "Olle is your badge. The visitor identifies themselves as Nils."
+            },
+            "correct": "The writer gives their own name, Nils.",
+            "notSure": "Nils",
+            "other": "Olle is your badge. The visitor identifies themselves as Nils."
+          },
+          "demand": "recognition",
+          "intent": "recognition",
+          "capability": "read-the-reply",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Nils"
+            },
+            {
+              "id": "b",
+              "text": "Olle"
+            }
+          ]
+        },
+        {
+          "id": "ex.first-meetings.library-recover-the-detail",
+          "lessonId": "lesson.first-meetings.meet-a-new-partner",
+          "kind": "text_input",
+          "prompt": "The volunteer sends a family name but the middle of **L…nd** is missing. The list has **Lind** and **Lund**. Ask them to send the name again or give the letters.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.request-a-repeat",
+            "phrase.ask-for-spelling",
+            "sv-igen-1e1a515e",
+            "sv-ursakta-d773693c",
+            "example.request-writing",
+            "capability.exchange-names-and-repair"
+          ],
+          "scored": [],
+          "accepted": [
+            "En gång till tack",
+            "En gång till",
+            "Igen tack",
+            "Igen",
+            "Hur stavas det",
+            "Kan du skriva det",
+            "Kan du säga det igen",
+            "Kan du upprepa det",
+            "Hur stavas det tack",
+            "Kan du skriva det tack",
+            "Ursäkta En gång till tack",
+            "Ursäkta En gång till",
+            "Ursäkta Igen tack",
+            "Ursäkta Igen",
+            "Ursäkta Hur stavas det",
+            "Ursäkta Kan du skriva det",
+            "Ursäkta Kan du säga det igen",
+            "Ursäkta Kan du upprepa det",
+            "Ursäkta Hur stavas det tack",
+            "Ursäkta Kan du skriva det tack"
+          ],
+          "feedback": {
+            "specific": {
+              "Ursäkta": "You have their attention. Now ask for a repeat or the spelling.",
+              "Tack": "That thanks them before you have the detail."
+            },
+            "correct": "Your request tells the other person what would help.",
+            "notSure": "En gång till tack",
+            "other": "One way to get the missing detail is Hur stavas det?"
+          },
+          "demand": "controlled production",
+          "intent": "recall",
+          "capability": "recover-the-detail"
+        },
+        {
+          "id": "ex.first-meetings.library-identify-the-person",
+          "lessonId": "lesson.first-meetings.meet-a-new-partner",
+          "kind": "multiple_choice",
+          "prompt": "The volunteer sends a clearer note: **Nils Lind**. Which badge belongs to your visitor?",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.ask-for-spelling",
+            "capability.exchange-names-and-repair"
+          ],
+          "scored": [],
+          "accepted": [
+            "b"
+          ],
+          "feedback": {
+            "specific": {
+              "a": "Lund changes the vowel in the name. Read the clarification again."
+            },
+            "correct": "The missing vowel is i. The badge reads Lind.",
+            "notSure": "Lind",
+            "other": "Lund changes the vowel in the name. Read the clarification again."
+          },
+          "demand": "recognition",
+          "intent": "recognition",
+          "capability": "identify-the-person",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Lund"
+            },
+            {
+              "id": "b",
+              "text": "Lind"
+            }
+          ]
+        },
+        {
+          "id": "ex.first-meetings.library-leave-the-table",
+          "lessonId": "lesson.first-meetings.meet-a-new-partner",
+          "kind": "multiple_choice",
+          "prompt": "The visitor has their badge. You’ve thanked each other. Choose the goodbye as you leave the library table.",
+          "stimulus": null,
+          "hint": null,
+          "reviewCandidate": false,
+          "linked": [
+            "phrase.say-goodbye",
+            "sv-tack-31604781",
+            "capability.exchange-names-and-repair"
+          ],
+          "scored": [],
+          "accepted": [
+            "a"
+          ],
+          "feedback": {
+            "specific": {
+              "b": "Tack gives thanks. You’re choosing a farewell now."
+            },
+            "correct": "Hej då! closes this meeting.",
+            "notSure": "Hej då!",
+            "other": "Tack gives thanks. You’re choosing a farewell now."
+          },
+          "demand": "recognition",
+          "intent": "recognition",
+          "capability": "leave-the-table",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Hej då!"
+            },
+            {
+              "id": "b",
+              "text": "Tack!"
+            }
+          ]
+        }
+      ],
+      "completion": {
+        "body": "You practised a written exchange with a new partner, including a request for clarification.",
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true
+      }
+    }
+  ],
+  "reviewBank": [],
+  "completion": {
+    "heading": "Hello!",
+    "body": "Unit 1 complete. You practised exchanging names and asking for clarification.",
+    "fresh": "In this written meeting, you exchanged names, asked for clarification and found the right badge.",
+    "practice": "You can practise the exchange again with different names."
+  }
+}

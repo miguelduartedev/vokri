@@ -1,4 +1,6 @@
-import { openingUnit } from '@/domain/course';
+import { readFileSync } from 'node:fs';
+import { parse } from 'csv-parse/sync';
+import { unitLessons, reviewBank, introductionForms, openingUnit } from '@/domain/course';
 import { unitSchema, validateUnit, type CourseUnit } from '@/domain/course/schema';
 
 const inventories = {
@@ -62,7 +64,9 @@ it.each(['fi', 'sv'] as const)(
     expect(unit.lesson.exercises.filter((e) => e.kind === 'text_input')).toHaveLength(
       expected.text,
     );
-    const formal = unit.lesson.steps.flatMap((step) => 'encounters' in step ? step.encounters : []);
+    const formal = unit.lesson.steps.flatMap((step) =>
+      'encounters' in step ? step.encounters : [],
+    );
     const expectedFormal = [
       ...unit.vocabulary.filter((word) => word.role !== 'support').map((word) => word.wordId),
       ...unit.phrases.map((phrase) => phrase.id),
@@ -180,6 +184,136 @@ it.each(invalid)('rejects %s', (_label, corrupt) => {
 it('rejects an unsupported release state', () => {
   const unit = openingUnit('sv');
   expect(
-    unitSchema.safeParse({ ...unit, lesson: { ...unit.lesson, availability: 'scheduled' } }).success,
+    unitSchema.safeParse({ ...unit, lesson: { ...unit.lesson, availability: 'scheduled' } })
+      .success,
   ).toBe(false);
 });
+
+it.each(['fi', 'sv'] as const)(
+  'validates every %s unit lesson, encounter and independent review record',
+  (language) => {
+    const units = unitLessons(language),
+      ids = new Set<string>(),
+      bank = reviewBank(language);
+    const counts =
+      language === 'fi'
+        ? [
+            [13, 9],
+            [14, 8],
+            [12, 7],
+            [17, 11],
+            [9, 12],
+          ]
+        : [
+            [12, 7],
+            [11, 6],
+            [14, 10],
+            [15, 10],
+            [7, 18],
+          ];
+    expect(units.map((u) => [u.lesson.steps.length, u.lesson.exercises.length])).toEqual(counts);
+    units.forEach((u, i) => {
+      validateUnit(u);
+      expect(u.lesson.prerequisites).toEqual(i ? [units[i - 1].lesson.id] : []);
+      for (const record of [u.lesson, ...u.lesson.steps, ...u.lesson.exercises]) {
+        expect(ids.has(record.id)).toBe(false);
+        ids.add(record.id);
+      }
+      const encounters = u.lesson.steps.flatMap((s) => introductionForms(u, s));
+      expect(encounters.every((f) => f.role !== 'support' && f.form && f.sense)).toBe(true);
+    });
+    const optional = units.flatMap((u) =>
+      u.lesson.steps.filter((s) => !s.required).map((s) => s.id.split('.').at(-1)),
+    );
+    expect(optional).toEqual(
+      language === 'fi'
+        ? ['spoken-recognition']
+        : [
+            'notice-length',
+            'stress-in-heter',
+            'personal-turn',
+            'two-question-melodies',
+            'letters-on-a-badge',
+          ],
+    );
+    expect(bank).toHaveLength(language === 'fi' ? 6 : 0);
+    for (const e of bank) {
+      expect(ids.has(e.id)).toBe(false);
+      expect(units.some((u) => u.lesson.id === e.lessonId)).toBe(true);
+      expect(e.reviewCandidate && e.scored.length === 1).toBe(true);
+    }
+    const ex = units.flatMap((u) => u.lesson.exercises);
+    expect(ex.flatMap((e) => (e.kind === 'matching' ? [e.pairs.length] : []))).toEqual(
+      language === 'fi' ? [2, 5, 5, 8] : [3, 3, 3, 3],
+    );
+    expect(ex.reduce((n, e) => n + (e.kind === 'matching' ? e.pairs.length : 1), 0)).toBe(
+      language === 'fi' ? 63 : 59,
+    );
+  },
+);
+
+it('cross-checks Sweden-Swedish teaching forms and promotion timing against the allocation ledger', () => {
+  const records = parse(
+    readFileSync('docs/curriculum/swedish/vocabulary/a1_foundations_lexical_targets.csv', 'utf8'),
+    { columns: true },
+  ) as Record<string, string>[];
+  for (const u of unitLessons('sv')) {
+    for (const word of u.vocabulary) {
+      const row = records.find((row) => row.wordId === word.wordId)!;
+      const allowed = row.requiredTeachingForms.split(/\s*[|;]\s*/);
+      for (const form of [word.form, ...(word.teachingForms ?? []).map((f) => f.form)])
+        expect(allowed).toContain(form);
+    }
+    for (const st of u.lesson.steps)
+      for (const f of introductionForms(u, st).filter((f) => f.target.startsWith('sv-'))) {
+        const row = records.find((row) => row.wordId === f.target)!;
+        expect(row.requiredTeachingForms.split(/\s*[|;]\s*/)).toContain(f.form);
+        expect([row.firstFormalLessonId, row.promotionLessonId]).toContain(u.lesson.id);
+        expect(f.role).toBe(row.promotionLessonId === u.lesson.id ? 'production' : row.introRole);
+      }
+  }
+  const unit = unitLessons('fi')[1],
+    forms = unit.lesson.steps
+      .flatMap((s) => introductionForms(unit, s))
+      .filter((f) => f.target === 'vocab.olla')
+      .map((f) => f.form);
+  expect(forms).toEqual(['olen', 'olet']);
+  const manuscript = readFileSync(
+    'docs/curriculum/authoring/unit-01-hello-complete-specification.md',
+    'utf8',
+  );
+  expect(manuscript).toContain('produce **olen**, **olet**');
+});
+
+it.each(['fi', 'sv'] as const)(
+  'keeps every ordered %s step and exercise identity from the manuscript',
+  (language) => {
+    const file =
+      language === 'fi'
+        ? 'docs/curriculum/authoring/unit-01-hello-complete-specification.md'
+        : 'docs/curriculum/swedish/authoring/unit-01-hello-complete-specification.md';
+    const source = readFileSync(file, 'utf8');
+    const sections = source
+      .split(language === 'fi' ? /^## Lesson 1\.\d+ .*$/m : /^## 1\.\d+ · .*$/m)
+      .slice(1);
+    unitLessons(language).forEach(({ lesson }, i) => {
+      const section = sections[i].split(/^## (?:Part III|Reading the unit checkpoint)/m)[0];
+      const suffix =
+        language === 'fi'
+          ? /^\| \d+ \| \x60([^\x60]+)\x60 \/ /gm
+          : /^\*\*([\w-]+)\*\* · \x60(?:explanation|exercise|checkpoint|grammar_explanation|example_set|vocabulary_intro|phrase_intro|spoken_note)\x60/gm;
+      const prefix =
+        language === 'fi' ? lesson.id.replace('lesson.', 'step.') + '.' : 'step.first-meetings.';
+      expect(lesson.steps.map((s) => s.id)).toEqual(
+        [...section.matchAll(suffix)].map((m) => prefix + m[1]),
+      );
+      const exercise =
+        language === 'fi'
+          ? /^\*\*[GINYC]\d+ — \x60(ex\.[^\x60]+)\x60/gm
+          : /(?:→ |^)(?:\x60)(ex\.first-meetings\.[^\x60]+)\x60 · \x60/gm;
+      expect(lesson.exercises.map((e) => e.id)).toEqual(
+        [...section.matchAll(exercise)].map((m) => m[1]),
+      );
+    });
+  },
+);

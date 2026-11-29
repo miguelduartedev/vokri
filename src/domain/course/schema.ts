@@ -12,10 +12,18 @@ const block = z.object({
 const stepBase = z.object({ id: text, required: z.boolean() });
 const step = z.discriminatedUnion('kind', [
   stepBase.extend({
-    kind: z.enum(['explanation', 'example_set', 'vocabulary_intro', 'phrase_intro', 'spoken_note']),
+    kind: z.enum([
+      'explanation',
+      'example_set',
+      'vocabulary_intro',
+      'phrase_intro',
+      'spoken_note',
+      'grammar_explanation',
+    ]),
     blocks: z.array(block).min(1),
     linked: ids,
     encounters: ids,
+    promotions: ids.optional(),
   }),
   stepBase.extend({ kind: z.literal('exercise'), exerciseId: text }),
   stepBase.extend({
@@ -24,12 +32,20 @@ const step = z.discriminatedUnion('kind', [
     instruction: text,
     linked: ids,
     children: ids.min(1),
+    parallel: ids.min(1).optional(),
+    facts: z.record(text, text).optional(),
   }),
 ]);
 const exercise = z.object({
   id: text,
   lessonId: text,
-  intent: z.enum(['recognition', 'recall']),
+  intent: z.enum(['recognition', 'recall', 'grammar', 'phrase', 'cumulative']),
+  capability: text.optional(),
+  awareness: z.boolean().optional(),
+  scoredForm: text.optional(),
+  dimensionsByAnswer: z
+    .record(text, z.record(text, z.enum(['demonstrated', 'difficulty', 'unverified'])))
+    .optional(),
   demand: text,
   prompt: text,
   stimulus: text.nullable(),
@@ -38,15 +54,64 @@ const exercise = z.object({
   linked: ids,
   scored: ids,
   reviewCandidate: z.boolean(),
+  eligibility: z
+    .array(
+      z.enum([
+        'originating_encounter',
+        'source_lesson_attempted',
+        'approved_editorial_state',
+        'selected_due_target',
+      ]),
+    )
+    .optional(),
   feedback: z.object({
     correct: text,
     notSure: text,
     specific: z.record(text, text),
+    contains: z.record(text, text).optional(),
+
     near: z.record(text, text).optional(),
     otherValidForm: z.record(text, text).optional(),
     other: text.optional(),
   }),
 });
+const tile = z.object({ id: text, text });
+const concept = z.object({
+  id: text,
+  expression: text,
+  english: text,
+  role: z.enum(['recognition', 'production', 'support']),
+});
+export const exerciseSchema = z.discriminatedUnion('kind', [
+  exercise.extend({ kind: z.literal('multiple_choice'), choices: z.array(tile).min(2) }),
+  exercise.extend({ kind: z.literal('text_input') }),
+  exercise.extend({ kind: z.literal('transform'), preserve: text, dimensions: ids.min(1) }),
+  exercise.extend({
+    kind: z.literal('token_build'),
+    tokens: z.array(tile).min(2),
+    sequences: z.array(ids.min(1)).min(1),
+  }),
+  exercise.extend({
+    kind: z.literal('matching'),
+    capacity: z.int().min(1).max(12),
+    pairs: z
+      .array(
+        z.object({
+          id: text,
+          left: text,
+          right: text,
+          leftText: text,
+          rightText: text,
+          target: text.nullable(),
+          sense: text,
+          feedback: text,
+          confirmation: text.optional(),
+        }),
+      )
+      .min(2)
+      .max(24),
+  }),
+]);
 export const unitSchema = z.object({
   language: z.enum(['fi', 'sv']),
   courseId: text,
@@ -69,15 +134,16 @@ export const unitSchema = z.object({
     z.object({
       languageId: z.enum(['fi', 'sv']),
       wordId: text,
+      teachingForms: z.array(z.object({ form: text, sense: text })).optional(),
       sense: text,
       form: text,
       role: z.enum(['recognition', 'production', 'support']),
     }),
   ),
-  phrases: z.array(
-    z.object({ id: text, expression: text, english: text, role: z.literal('recognition') }),
-  ),
+  phrases: z.array(concept),
+  concepts: z.array(concept).optional(),
   lesson: z.object({
+    revision: z.int().positive().optional(),
     id: text,
     title: text,
     objective: text,
@@ -85,15 +151,7 @@ export const unitSchema = z.object({
     availability: z.enum(['preview', 'playable']),
     prerequisites: ids,
     steps: z.array(step).min(1),
-    exercises: z.array(
-      z.discriminatedUnion('kind', [
-        exercise.extend({
-          kind: z.literal('multiple_choice'),
-          choices: z.array(z.object({ id: text, text })).min(2),
-        }),
-        exercise.extend({ kind: z.literal('text_input') }),
-      ]),
-    ),
+    exercises: z.array(exerciseSchema),
     normalization: z.object({
       profile: text,
       unicode: z.literal('NFC'),
@@ -135,9 +193,6 @@ function unique(values: string[], label: string) {
   return set;
 }
 
-// This first package format identifies introductions by a bare target ID within a lesson.
-// Uniqueness here disambiguates those local references; a later package can name occurrences
-// of different forms or senses of one lexical identity. The curriculum may span many lessons.
 // Validate packaged references before release. Navigation never opens the learner database to validate content.
 export function validateUnit(unit: CourseUnit) {
   const { language, lesson } = unit;
@@ -155,10 +210,15 @@ export function validateUnit(unit: CourseUnit) {
       throw new Error('Invalid vocabulary reference ' + word.wordId);
     const forms = [item.lemma, item.displayForm];
     if (item.languageId === 'sv' && item.verb?.present) forms.push(item.verb.present);
+    forms.push(...(word.teachingForms ?? []).map((f) => f.form));
     if (!forms.includes(word.form)) throw new Error('Unknown taught form ' + word.form);
   }
   const targets = unique(
-    [...unit.vocabulary.map((w) => w.wordId), ...unit.phrases.map((p) => p.id)],
+    [
+      ...unit.vocabulary.map((w) => w.wordId),
+      ...unit.phrases.map((p) => p.id),
+      ...(unit.concepts ?? []).map((c) => c.id),
+    ],
     'target',
   );
   const support = new Set(unit.vocabulary.filter((w) => w.role === 'support').map((w) => w.wordId));
@@ -175,15 +235,31 @@ export function validateUnit(unit: CourseUnit) {
   for (const s of lesson.steps) {
     if (!s.id.startsWith('step.' + unitKey + '.'))
       throw new Error('Invalid step ownership ' + s.id);
-    if (!s.required && s.kind !== 'spoken_note')
+    if (!s.required && s.kind !== 'spoken_note' && s.kind !== 'explanation')
       throw new Error('Unexpected optional step ' + s.id);
     if ('linked' in s && s.linked.some((id) => !targets.has(id)))
       throw new Error('Unknown teaching target ' + s.id);
     if ('encounters' in s && s.encounters.some((id) => !s.linked.includes(id) || support.has(id)))
       throw new Error('Invalid encounter ' + s.id);
 
+    if (
+      'promotions' in s &&
+      s.promotions?.some(
+        (id) =>
+          !s.encounters.includes(id) ||
+          !unit.vocabulary.some((w) => w.wordId === id && w.role === 'recognition'),
+      )
+    )
+      throw Error('Invalid encounter promotion ' + s.id);
+    if (s.kind === 'checkpoint') {
+      if (s.parallel && s.parallel.length !== s.children.length)
+        throw Error('Unequal checkpoint routes');
+      const routeIds = [...s.children, ...(s.parallel ?? [])];
+      if (Object.keys(s.facts ?? {}).some((id) => !routeIds.includes(id)))
+        throw Error('Unknown disclosure turn');
+    }
     if (s.kind === 'exercise') used.push(s.exerciseId);
-    if (s.kind === 'checkpoint') used.push(...s.children);
+    if (s.kind === 'checkpoint') used.push(...s.children, ...(s.parallel ?? []));
   }
 
   if (unique(used, 'exercise use').size !== exercises.size || used.some((id) => !exercises.has(id)))
@@ -196,6 +272,36 @@ export function validateUnit(unit: CourseUnit) {
       e.scored.some((id) => !e.linked.includes(id) || support.has(id))
     )
       throw new Error('Invalid exercise target ' + e.id);
+    if (
+      e.scoredForm &&
+      (e.scored.length !== 1 ||
+        !unit.vocabulary
+          .find((w) => w.wordId === e.scored[0])
+          ?.teachingForms?.some((f) => f.form === e.scoredForm))
+    )
+      throw Error('Invalid scored form ' + e.id);
+    if (e.awareness && e.scored.length) throw Error('Awareness cannot award knowledge evidence');
+    if (e.kind === 'token_build') {
+      const bank = unique(
+        e.tokens.map((t) => t.id),
+        'token occurrence',
+      );
+      if (
+        e.sequences.some(
+          (seq) => new Set(seq).size !== seq.length || seq.some((id) => !bank.has(id)),
+        )
+      )
+        throw Error('Invalid token sequence');
+    }
+    if (e.kind === 'matching') {
+      for (const key of ['id', 'left', 'right'] as const)
+        unique(
+          e.pairs.map((p) => p[key]),
+          'matching endpoint',
+        );
+      if (e.pairs.some((p) => p.target && !e.scored.includes(p.target)))
+        throw Error('Invalid pair target');
+    }
     if (e.kind === 'multiple_choice') {
       const choices = unique(
         e.choices.map((c) => c.id),

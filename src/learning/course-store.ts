@@ -1,6 +1,10 @@
-import { openingUnit } from '../domain/course';
+import { openingUnit, resolveLesson, unitLessons, introductionForms } from '../domain/course';
 import {
   checkpointSchema,
+  evaluatePair,
+  applyPair,
+  boardPage,
+  type Endpoint,
   enterStep,
   evaluate,
   exerciseAt,
@@ -32,6 +36,8 @@ export type Submission = {
 type Row = Omit<Attempt, 'checkpoint'> & { checkpoint: string };
 export type CourseAction =
   | { type: 'submit'; raw: string | null }
+  | { type: 'tokens'; tokens: string[] }
+  | { type: 'endpoint'; endpoint: Endpoint }
   | { type: 'retry' | 'continue' | 'skip' };
 
 export class CourseStore {
@@ -41,16 +47,55 @@ export class CourseStore {
     private now: () => number,
   ) {}
 
-  current(language: LearningLanguage): Attempt | undefined {
+  current(language: LearningLanguage, lessonId?: string): Attempt | undefined {
     const unit = openingUnit(language);
     const row = this.db.getAllSync<Row>(
-      `SELECT * FROM lesson_attempts WHERE languageId=? AND courseId=? AND lessonId=?
-      AND status!='superseded' ORDER BY rowid DESC LIMIT 1`,
+      `SELECT * FROM lesson_attempts WHERE languageId=? AND courseId=? AND (? IS NULL OR lessonId=?)
+      AND status!='superseded' ORDER BY (status='active') DESC,rowid DESC LIMIT 1`,
       language,
       unit.courseId,
-      unit.lesson.id,
+      lessonId ?? null,
+      lessonId ?? null,
     )[0];
     return row && { ...row, checkpoint: checkpointSchema.parse(JSON.parse(row.checkpoint)) };
+  }
+  completed(language: LearningLanguage) {
+    return new Set(
+      this.db
+        .getAllSync<{
+          lessonId: string;
+        }>(
+          'SELECT lessonId FROM course_completions WHERE languageId=? AND courseId=?',
+          language,
+          openingUnit(language).courseId,
+        )
+        .map((r) => r.lessonId),
+    );
+  }
+  recommended(language: LearningLanguage) {
+    const active = this.current(language);
+    if (active?.status === 'active') return resolveLesson(language, active.lessonId);
+    const units = unitLessons(language),
+      done = this.completed(language);
+    return (
+      units.find(
+        (u) => !done.has(u.lesson.id) && u.lesson.prerequisites.every((id) => done.has(id)),
+      ) ?? units[units.length - 1]
+    );
+  }
+  freshCheckpoint(attempt: Attempt) {
+    const rows = this.db.getAllSync<{ outcome: string; responseNumber: number }>(
+      'SELECT outcome,responseNumber FROM course_submissions WHERE attemptId=? AND stepId=?',
+      attempt.id,
+      attempt.checkpoint.stepId,
+    );
+    return (
+      rows.length === 7 &&
+      rows.every((r) => {
+        const o = outcomeSchema.parse(JSON.parse(r.outcome));
+        return r.responseNumber === 1 && o.capability?.result === 'demonstrated' && !o.assisted;
+      })
+    );
   }
   encountered(language: LearningLanguage) {
     return new Set(
@@ -95,11 +140,7 @@ export class CourseStore {
   }
   private introduce(unit: CourseUnit, attemptId: string, cp: Checkpoint, now: number) {
     const step = unit.lesson.steps.find((s) => s.id === cp.stepId)!;
-    if (!('encounters' in step)) return;
-    for (const target of step.encounters) {
-      const w = unit.vocabulary.find((v) => v.wordId === target);
-      const p = unit.phrases.find((v) => v.id === target);
-      if (!w && !p) throw new Error('Unknown course introduction.');
+    for (const { target, form, sense, role } of introductionForms(unit, step)) {
       this.db.runSync(
         `INSERT INTO course_encounters(languageId,courseId,lessonId,revision,stepId,target,form,sense,role,attemptId,createdAt)
         VALUES(?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(languageId,courseId,stepId,target,form,sense) DO NOTHING`,
@@ -109,28 +150,59 @@ export class CourseStore {
         unit.source.contentRevision,
         step.id,
         target,
-        w?.form ?? p!.expression,
-        w?.sense ?? p!.english,
-        w?.role ?? p!.role,
+        form,
+        sense,
+        role,
         attemptId,
         now,
       );
     }
   }
   start(language: LearningLanguage, restartId?: string) {
+    return this.begin(language, openingUnit(language).lesson.id, { restartId });
+  }
+  begin(
+    language: LearningLanguage,
+    lessonId: string,
+    options: { restartId?: string; practice?: boolean } = {},
+  ) {
     return this.commit(() => {
-      const unit = openingUnit(language),
-        current = this.current(language);
+      const unit = resolveLesson(language, lessonId),
+        current = this.current(language, lessonId),
+        active = this.current(language);
+      const done = this.completed(language);
+      if (!unit.lesson.prerequisites.every((id) => done.has(id)))
+        throw Error('Complete the preceding lesson first.');
+      const final = unit.lesson.steps.at(-1);
+      const practice = options.practice === true;
+      if (practice && (!done.has(lessonId) || final?.kind !== 'checkpoint' || !final.parallel))
+        throw Error('Practice unavailable.');
+      if (
+        active?.status === 'active' &&
+        active.lessonId !== lessonId &&
+        current?.status !== 'completed'
+      )
+        throw Error('Resume your active lesson first.');
+      if (practice && active?.status === 'active') throw Error('Resume your active lesson first.');
       if (unit.lesson.availability !== 'playable') throw new Error('Lesson unavailable.');
-      if (current) {
+      if (current && !practice) {
         if (current.status === 'completed' || current.revision === unit.source.contentRevision)
           return current;
-        if (restartId !== current.id)
+        if (options.restartId !== current.id)
           throw new Error('This lesson has changed. Restart explicitly.');
         this.db.runSync("UPDATE lesson_attempts SET status='superseded' WHERE id=?", current.id);
       }
+      const library =
+        practice || (current?.checkpoint.variant === 'library' && options.restartId === current.id);
       const now = this.now(),
-        cp = enterStep(unit.lesson, unit.lesson.steps[0].id);
+        cp = enterStep(
+          unit.lesson,
+          library ? final!.id : unit.lesson.steps[0].id,
+          0,
+          [],
+          [],
+          library ? 'library' : undefined,
+        );
       const { id } = this.db.getAllSync<{ id: string }>('SELECT lower(hex(randomblob(16))) id')[0];
       this.db.runSync(
         'INSERT INTO course_progress VALUES(?,?,?) ON CONFLICT DO NOTHING',
@@ -149,7 +221,7 @@ export class CourseStore {
         JSON.stringify(cp),
       );
       this.introduce(unit, id, cp, now);
-      return this.current(language)!;
+      return this.current(language, lessonId)!;
     });
   }
   latest(attempt: Attempt, exerciseId: string): Submission | undefined {
@@ -166,7 +238,9 @@ export class CourseStore {
       current?.id !== expected.id ||
       current.status !== 'active' ||
       current.sequence !== expected.sequence ||
-      current.revision !== openingUnit(expected.languageId).source.contentRevision
+      current.checkpoint.edits !== expected.checkpoint.edits ||
+      current.revision !==
+        resolveLesson(expected.languageId, expected.lessonId).source.contentRevision
     )
       return;
     return current;
@@ -176,10 +250,12 @@ export class CourseStore {
       const a = this.match(expected);
       if (!a) return;
       const cp = a.checkpoint,
-        unit = openingUnit(a.languageId);
+        unit = resolveLesson(a.languageId, a.lessonId);
       if (
         cp.pending ||
-        exerciseAt(unit.lesson, cp.stepId, cp.child)?.kind !== 'text_input' ||
+        !['text_input', 'transform'].includes(
+          exerciseAt(unit.lesson, cp.stepId, cp.child, cp.variant)?.kind ?? '',
+        ) ||
         text.length > 2000
       )
         throw new Error('Draft unavailable.');
@@ -195,25 +271,95 @@ export class CourseStore {
     this.commit(() => {
       const a = this.match(expected);
       if (!a) return;
-      const unit = openingUnit(a.languageId),
+      const unit = resolveLesson(a.languageId, a.lessonId),
         { lesson } = unit,
         now = this.now();
       let cp = a.checkpoint;
       const index = lesson.steps.findIndex((s) => s.id === cp.stepId),
         step = lesson.steps[index];
-      const ex = exerciseAt(lesson, step.id, cp.child);
+      const ex = exerciseAt(lesson, step.id, cp.child, cp.variant);
       let status = a.status;
-      if (action.type === 'submit') {
+      const edit = (next: Checkpoint) => {
+        this.db.runSync(
+          'UPDATE lesson_attempts SET checkpoint=?,updatedAt=? WHERE id=?',
+          JSON.stringify({ ...next, edits: (cp.edits ?? 0) + 1 }),
+          now,
+          a.id,
+        );
+      };
+      if (action.type === 'tokens') {
+        if (
+          cp.pending ||
+          ex?.kind !== 'token_build' ||
+          new Set(action.tokens).size !== action.tokens.length ||
+          action.tokens.some((t) => !cp.order.includes(t))
+        )
+          throw Error('Invalid construction');
+        edit({ ...cp, tokens: action.tokens });
+        return;
+      }
+      let pairRaw: string | undefined;
+      if (action.type === 'endpoint') {
+        if (cp.pending || ex?.kind !== 'matching' || !cp.board) return;
+        const tile = action.endpoint,
+          selected = cp.board.selected,
+          page = boardPage(ex, cp);
+        const p = ex.pairs.find((p) => p[tile.side] === tile.id);
+        if (!p || !page[tile.side].includes(tile.id) || cp.board.resolved.includes(p.id)) return;
+        if (!selected || selected.side === tile.side) {
+          edit({ ...cp, board: { ...cp.board, selected: selected?.id === tile.id ? null : tile } });
+          return;
+        }
+        pairRaw = JSON.stringify({ first: selected, second: tile.id });
+      }
+      if (action.type === 'submit' || action.type === 'endpoint') {
         if (!ex || cp.pending) return;
-        const seen =
-          this.db.getAllSync(
-            `SELECT 1 FROM course_submissions s JOIN lesson_attempts a ON a.id=s.attemptId
-          WHERE a.languageId=? AND a.courseId=? AND s.exerciseId=? LIMIT 1`,
-            a.languageId,
-            a.courseId,
-            ex.id,
-          ).length > 0;
-        const result = evaluate(lesson, ex, a.revision, ex.id, action.raw, seen);
+        let raw = action.type === 'submit' ? action.raw : pairRaw!;
+        let result: Outcome;
+        if (ex.kind === 'matching') {
+          const board = cp.board!;
+          if (raw === null) {
+            const first = board.selected ?? {
+              side: 'left',
+              id: boardPage(ex, cp).left.find(
+                (left) => !board.resolved.includes(ex.pairs.find((p) => p.left === left)!.id),
+              )!,
+            };
+            raw = JSON.stringify({ first, second: null });
+          } else if (!pairRaw) throw Error('Select a pair.');
+          const first = JSON.parse(raw).first as Endpoint;
+          const pair = ex.pairs.find((p) => p[first.side] === first.id)!;
+          const past =
+            this.db.getAllSync(
+              "SELECT 1 FROM course_submissions s JOIN lesson_attempts a ON a.id=s.attemptId WHERE a.languageId=? AND a.courseId=? AND a.id!=? AND s.exerciseId=? AND json_extract(outcome,'$.pair.id')=? LIMIT 1",
+              a.languageId,
+              a.courseId,
+              a.id,
+              ex.id,
+              pair.id,
+            ).length > 0;
+          result = evaluatePair(ex, cp, raw, a.revision, past);
+          cp = { ...cp, board: applyPair(ex, cp, result) };
+        } else {
+          if (ex.kind === 'token_build' && raw !== null && raw !== JSON.stringify(cp.tokens))
+            throw Error('Construction changed');
+          const model =
+            ex.kind === 'multiple_choice'
+              ? ex.choices.find((c) => c.id === ex.accepted[0])!.text
+              : ex.accepted[0];
+          const seen =
+            this.db.getAllSync(
+              `SELECT 1 FROM course_submissions s JOIN lesson_attempts a ON a.id=s.attemptId
+            WHERE a.languageId=? AND a.courseId=? AND (s.exerciseId=? OR
+              (json_extract(outcome,'$.capability.turn')=? AND json_extract(outcome,'$.model')=? AND json_extract(outcome,'$.classification')!='accepted')) LIMIT 1`,
+              a.languageId,
+              a.courseId,
+              ex.id,
+              ex.capability ?? null,
+              model,
+            ).length > 0;
+          result = evaluate(lesson, ex, a.revision, ex.id, raw, seen);
+        }
         this.db.runSync(
           'INSERT INTO course_submissions VALUES(?,?,?,?,?,?,?,?,?,?)',
           a.id,
@@ -222,39 +368,43 @@ export class CourseStore {
           a.sequence + 1,
           cp.responses + 1,
           a.revision,
-          action.raw,
+          raw,
           JSON.stringify(result),
-          JSON.stringify(cp.order),
+          JSON.stringify(cp.board ? { left: cp.order, right: cp.board.right } : cp.order),
           now,
         );
         cp = {
           ...cp,
           pending: true,
           responses: cp.responses + 1,
-          draft: ex.kind === 'text_input' && action.raw !== null ? action.raw : cp.draft,
+          draft:
+            (ex.kind === 'text_input' || ex.kind === 'transform') && raw !== null ? raw : cp.draft,
         };
       } else if (action.type === 'retry') {
         if (!ex || !cp.pending || !this.latest(a, ex.id)?.outcome.canRetry) return;
-        cp = { ...cp, pending: false, draft: '' };
+        cp = { ...cp, pending: false, draft: '', ...(cp.tokens ? { tokens: [] } : {}) };
       } else {
         if ((action.type === 'skip' && step.required) || (ex && !cp.pending)) return;
-        if (step.kind === 'checkpoint' && cp.child + 1 < step.children.length) {
-          cp = enterStep(lesson, step.id, cp.child + 1, cp.acknowledged, cp.skipped);
+        if (ex?.kind === 'matching' && cp.board!.resolved.length < ex.pairs.length) {
+          cp = { ...cp, pending: false };
+        } else if (step.kind === 'checkpoint' && cp.child + 1 < step.children.length) {
+          cp = enterStep(lesson, step.id, cp.child + 1, cp.acknowledged, cp.skipped, cp.variant);
         } else {
           const acknowledged = [...cp.acknowledged, step.id];
           const skipped = action.type === 'skip' ? [...cp.skipped, step.id] : cp.skipped;
           if (index === lesson.steps.length - 1) {
             status = 'completed';
             cp = { ...cp, pending: false, acknowledged, skipped };
-            this.db.runSync(
-              'INSERT INTO course_completions VALUES(?,?,?,?,?,?)',
-              a.languageId,
-              a.courseId,
-              a.lessonId,
-              a.revision,
-              a.id,
-              now,
-            );
+            if (cp.variant !== 'library')
+              this.db.runSync(
+                'INSERT INTO course_completions VALUES(?,?,?,?,?,?)',
+                a.languageId,
+                a.courseId,
+                a.lessonId,
+                a.revision,
+                a.id,
+                now,
+              );
           } else {
             cp = enterStep(lesson, lesson.steps[index + 1].id, 0, acknowledged, skipped);
             this.introduce(unit, a.id, cp, now);

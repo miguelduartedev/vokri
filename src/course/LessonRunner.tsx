@@ -13,15 +13,43 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { languages, type LearningLanguage } from '../domain/languages';
-import { exerciseAt, type Outcome } from '../domain/course/interaction';
+import { exerciseAt, type Exercise, type Outcome } from '../domain/course/interaction';
 import type { CourseUnit } from '../domain/course/schema';
 import { useLearning } from '../learning/provider';
 import type { Attempt, CourseAction } from '../learning/course-store';
 import { Button, Control, Icon, Surface, Type } from '../ui/primitives';
 import { useTheme } from '../ui/theme';
+import { Construction, MatchBoard, emphasis } from './CourseManipulatives';
+import { introductionForms, unitLessons, unitCompletionCopy } from '../domain/course';
 import { useLesson } from './use-lesson';
 
 type Caller = 'home' | 'course';
+function stepLabel(
+  step: CourseUnit['lesson']['steps'][number],
+  ex: Exercise | undefined,
+  child: number,
+  language: LearningLanguage,
+) {
+  if (step.kind === 'checkpoint')
+    return 'Checkpoint · ' + (child + 1) + ' of ' + step.children.length;
+  if (step.kind === 'exercise' && ex)
+    return {
+      multiple_choice: 'Choose an answer',
+      text_input: 'Write in ' + languages[language].name,
+      token_build: 'Build the sentence',
+      transform: 'Change the sentence',
+      matching: 'Match the pairs',
+    }[ex.kind];
+  if (step.kind === 'exercise') throw Error('Missing exercise');
+  return {
+    explanation: step.required ? 'Getting started' : 'Optional · Private practice',
+    grammar_explanation: 'Grammar in use',
+    spoken_note: 'Optional · Spoken language',
+    vocabulary_intro: 'New words',
+    phrase_intro: 'Useful expression',
+    example_set: 'In conversation',
+  }[step.kind];
+}
 function feedbackTitle(
   kind: Outcome['classification'],
   copy: CourseUnit['lesson']['participation'],
@@ -35,12 +63,21 @@ function feedbackTitle(
     not_sure: copy.modelHeading ?? 'One way to answer',
   }[kind];
 }
-export function LessonRunner({ language, caller }: { language: LearningLanguage; caller: Caller }) {
-  const { unit, attempt } = useLesson(language);
+export function LessonRunner({
+  language,
+  lessonId,
+  caller,
+}: {
+  language: LearningLanguage;
+  lessonId: string;
+  caller: Caller;
+}) {
+  const { unit, attempt, open } = useLesson(language, lessonId);
   const { course } = useLearning();
   const { colors } = useTheme();
   const [error, setError] = useState('');
-  if (!attempt) return <Redirect href="/course" />;
+  if (!attempt || !unit.lesson.prerequisites.every((id) => course.completed(language).has(id)))
+    return <Redirect href="/course" />;
   if (attempt.status !== 'completed' && attempt.revision !== unit.source.contentRevision)
     return (
       <SafeAreaView style={{ flex: 1, backgroundColor: colors.background, padding: 24, gap: 20 }}>
@@ -52,7 +89,7 @@ export function LessonRunner({ language, caller }: { language: LearningLanguage;
           label="Restart updated lesson"
           onPress={() => {
             try {
-              course.start(language, attempt.id);
+              course.begin(language, lessonId, { restartId: attempt.id });
             } catch {
               setError('Could not restart. Try again.');
             }
@@ -71,6 +108,7 @@ export function LessonRunner({ language, caller }: { language: LearningLanguage;
       key={attempt.id + '/' + attempt.sequence}
       attempt={attempt}
       unit={unit}
+      open={open}
       caller={caller}
     />
   );
@@ -80,10 +118,12 @@ function Interaction({
   attempt: a,
   unit,
   caller,
+  open,
 }: {
   attempt: Attempt;
   unit: CourseUnit;
   caller: Caller;
+  open: ReturnType<typeof useLesson>['open'];
 }) {
   const { course } = useLearning();
   const { colors, fonts } = useTheme();
@@ -97,7 +137,7 @@ function Interaction({
   const summary = complete ? course.completionDetails(a) : undefined;
   const index = lesson.steps.findIndex((s) => s.id === cp.stepId),
     step = lesson.steps[index];
-  const ex = exerciseAt(lesson, cp.stepId, cp.child);
+  const ex = exerciseAt(lesson, cp.stepId, cp.child, cp.variant);
   const response = ex && cp.pending ? course.latest(a, ex.id) : undefined;
   const outcome = response?.outcome;
   const returnToCaller = () => router.dismissTo(caller === 'home' ? '/home' : '/course');
@@ -134,8 +174,37 @@ function Interaction({
     setPause(false);
     returnToCaller();
   }
+  const units = unitLessons(unit.language);
+  const lessonIndex = units.findIndex((u) => u.lesson.id === lesson.id);
+  const unitDone =
+    complete &&
+    lessonIndex === units.length - 1 &&
+    course.completed(unit.language).size === units.length;
+  const copy = unitCompletionCopy(unit.language);
+
+  const next = units[lessonIndex + 1];
+  const typed = ex?.kind === 'text_input' || ex?.kind === 'transform';
   const controls = complete ? (
-    <Button label="Back to Course" onPress={() => router.dismissTo('/course')} />
+    <View style={{ gap: 6 }}>
+      {next && (
+        <Button
+          label={'Continue to Lesson 1.' + (lessonIndex + 2)}
+          onPress={() => save(() => open(caller, next.lesson.id, true))}
+        />
+      )}
+      {unitDone && step.kind === 'checkpoint' && step.parallel && (
+        <Button
+          variant="secondary"
+          label="Practise Library checkpoint"
+          onPress={() => save(() => open(caller, lesson.id, true, true))}
+        />
+      )}
+      <Button
+        label="Back to Course"
+        variant={next ? 'secondary' : 'primary'}
+        onPress={() => router.dismissTo('/course')}
+      />
+    </View>
   ) : (
     <View style={{ gap: 6 }}>
       {ex && !cp.pending && (
@@ -148,17 +217,27 @@ function Interaction({
       {outcome?.canRetry && (
         <Button variant="secondary" label="Try again" onPress={() => act({ type: 'retry' })} />
       )}
-      {ex?.kind === 'text_input' && !cp.pending ? (
+      {(typed || ex?.kind === 'token_build') && !cp.pending ? (
         <Button
           label="Check answer"
-          disabled={!draft.trim()}
-          onPress={() => act({ type: 'submit', raw: draft })}
+          disabled={
+            ex?.kind === 'token_build'
+              ? !ex.sequences.some((seq) => cp.tokens!.length >= seq.length)
+              : !draft.trim()
+          }
+          onPress={() =>
+            act({
+              type: 'submit',
+              raw: ex?.kind === 'token_build' ? JSON.stringify(cp.tokens) : draft,
+            })
+          }
         />
       ) : (
         (!ex || cp.pending) && (
           <Button
             label={
               index === lesson.steps.length - 1 &&
+              (ex?.kind !== 'matching' || cp.board?.resolved.length === ex.pairs.length) &&
               (step.kind !== 'checkpoint' || cp.child === step.children.length - 1)
                 ? 'Finish lesson'
                 : 'Continue'
@@ -181,6 +260,9 @@ function Interaction({
     (y: number) => scroller.current?.scrollTo({ y: Math.max(0, y - 16), animated: false }),
     [],
   );
+  const practice = cp.variant === 'library' && step.kind === 'checkpoint';
+  const progressMax = practice ? step.parallel!.length : lesson.steps.length;
+  const progress = practice ? cp.child : cp.acknowledged.length;
   const inline = fontScale > 1.5 || height < 540;
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: colors.background }}>
@@ -209,21 +291,23 @@ function Interaction({
           </Type>
           {!complete && (
             <Type variant="caption">
-              {index + 1} of {lesson.steps.length}
+              {practice ? cp.child + 1 : index + 1} of {progressMax}
             </Type>
           )}
         </View>
         {!complete && (
           <View
             accessibilityRole="progressbar"
-            accessibilityLabel="Acknowledged lesson steps"
-            accessibilityValue={{ min: 0, max: lesson.steps.length, now: cp.acknowledged.length }}
+            accessibilityLabel={
+              practice ? 'Acknowledged checkpoint turns' : 'Acknowledged lesson steps'
+            }
+            accessibilityValue={{ min: 0, max: progressMax, now: progress }}
             style={{ height: 3, backgroundColor: colors.border, marginHorizontal: 24 }}
           >
             <View
               style={{
                 height: 3,
-                width: `${(100 * cp.acknowledged.length) / lesson.steps.length}%`,
+                width: `${(100 * progress) / progressMax}%`,
                 backgroundColor: colors.action,
               }}
             />
@@ -236,56 +320,57 @@ function Interaction({
         >
           {complete ? (
             <>
-              <Type variant="eyebrow">LESSON COMPLETE</Type>
+              <Type variant="eyebrow">{unitDone ? 'UNIT 1 COMPLETE' : 'LESSON COMPLETE'}</Type>
               <Type variant="display" accessibilityRole="header">
-                {lesson.completion.heading ?? lesson.title}
+                {unitDone ? copy.heading : (lesson.completion.heading ?? lesson.title)}
               </Type>
               <Type>{lesson.completion.body}</Type>
-              {summary && (
+              {unitDone && <Type>{copy.body}</Type>}
+              {unitDone && copy.fresh && (
+                <Type>{course.freshCheckpoint(a) ? copy.fresh : copy.practice}</Type>
+              )}
+              {!!summary?.forms.length && (
                 <Surface>
                   <Type variant="label">Words and expressions you met</Type>
                   <Type variant="section">{summary.forms.join(' · ')}</Type>
                 </Surface>
               )}
               <Type color={colors.secondary}>
-                Lesson 1.1 · {summary?.count} exercises practised
+                Lesson 1.{lessonIndex + 1} · {summary?.count} exercises practised
               </Type>
             </>
           ) : (
             <>
               <Type variant="eyebrow" color={colors.secondary}>
-                {(step.kind === 'checkpoint'
-                  ? 'Checkpoint · ' + (cp.child + 1) + ' of ' + step.children.length
-                  : step.kind === 'spoken_note'
-                    ? 'Optional · Spoken language'
-                    : ex?.kind === 'text_input'
-                      ? 'Write in ' + languages[unit.language].name
-                      : ex
-                        ? 'Choose an answer'
-                        : step.kind === 'vocabulary_intro'
-                          ? 'New words'
-                          : step.kind === 'phrase_intro'
-                            ? 'Useful expression'
-                            : step.kind === 'example_set'
-                              ? 'In conversation'
-                              : 'Getting started'
-                ).toUpperCase()}
+                {stepLabel(step, ex, cp.child, unit.language).toUpperCase()}
               </Type>
               {step.kind === 'checkpoint' && (
                 <View style={{ gap: 4 }}>
-                  <Type variant="section">{step.heading}</Type>
-                  <Type>{step.instruction}</Type>
+                  <Type variant="section">
+                    {cp.variant === 'library'
+                      ? 'Library · '
+                      : cp.variant === 'workshop'
+                        ? 'Workshop · '
+                        : ''}
+                    {step.heading}
+                  </Type>
+                  <Type>{emphasis(step.instruction)}</Type>
+                  {cp.disclosed
+                    ?.filter((id) => step.facts?.[id])
+                    .map((id) => (
+                      <Type variant="caption" key={id}>
+                        {step.facts![id]}
+                      </Type>
+                    ))}
                 </View>
               )}
               {'blocks' in step &&
                 step.blocks.every((block) => block.kind === 'text') &&
-                step.encounters.map((target) => {
-                  const word = unit.vocabulary.find((w) => w.wordId === target);
-                  const phrase = unit.phrases.find((p) => p.id === target);
+                introductionForms(unit, step).map(({ target, form, sense }) => {
                   return (
-                    <View key={target} style={{ gap: 4 }}>
-                      <Type variant="page">{word?.form ?? phrase?.expression}</Type>
-                      <Type color={colors.secondary}>{word?.sense ?? phrase?.english}</Type>
+                    <View key={target + form} style={{ gap: 4 }}>
+                      <Type variant="page">{form}</Type>
+                      <Type color={colors.secondary}>{sense}</Type>
                     </View>
                   );
                 })}
@@ -294,7 +379,7 @@ function Interaction({
                   <View key={i} style={{ gap: 5 }}>
                     {b.context && <Type variant="caption">{b.context}</Type>}
                     <Type variant={b.kind === 'heading' || b.kind === 'example' ? 'title' : 'body'}>
-                      {b.text}
+                      {emphasis(b.text)}
                     </Type>
                     {b.translation && <Type color={colors.secondary}>{b.translation}</Type>}
                   </View>
@@ -302,9 +387,9 @@ function Interaction({
               {ex && (
                 <>
                   <Type variant="title" accessibilityRole="header">
-                    {ex.prompt}
+                    {emphasis(ex.prompt)}
                   </Type>
-                  {ex.stimulus && <Type variant="section">{ex.stimulus}</Type>}
+                  {ex.stimulus && <Type variant="section">{emphasis(ex.stimulus)}</Type>}
                   {ex.kind === 'multiple_choice' ? (
                     cp.order.map((id) => {
                       const choice = ex.choices.find((c) => c.id === id)!;
@@ -314,12 +399,16 @@ function Interaction({
                           variant={response?.raw === id ? 'primary' : 'secondary'}
                           align="left"
                           disabled={cp.pending}
-                          label={choice.text}
+                          label={choice.text.replace(/\*\*/g, '')}
                           accessibilityState={{ selected: response?.raw === id }}
                           onPress={() => act({ type: 'submit', raw: id })}
                         />
                       );
                     })
+                  ) : ex.kind === 'token_build' ? (
+                    <Construction ex={ex} cp={cp} act={act} />
+                  ) : ex.kind === 'matching' ? (
+                    <MatchBoard ex={ex} cp={cp} act={act} pendingPair={outcome?.pair?.id} />
                   ) : (
                     <View style={{ gap: 6 }}>
                       <Type accessible={false} variant="label">
@@ -365,10 +454,10 @@ function Interaction({
                     <Type variant="section" accessibilityRole="header">
                       {feedbackTitle(outcome.classification, lesson.participation)}
                     </Type>
-                    <Type>{outcome.feedback}</Type>
+                    <Type>{emphasis(outcome.feedback)}</Type>
                     {outcome.classification !== 'accepted' &&
                       outcome.feedback !== outcome.model && (
-                        <Type variant="section">{outcome.model}</Type>
+                        <Type variant="section">{emphasis(outcome.model)}</Type>
                       )}
                     {outcome.classification === 'not_sure' &&
                       lesson.participation.modelAcknowledgement && (
@@ -376,8 +465,10 @@ function Interaction({
                       )}
                     {outcome.assisted && outcome.classification === 'accepted' && (
                       <Type>
-                        {lesson.participation.supportedFeedback ??
-                          'You used the model to complete this turn.'}
+                        {ex?.kind === 'matching'
+                          ? 'This match was supported.'
+                          : (lesson.participation.supportedFeedback ??
+                            'You used the model to complete this turn.')}
                       </Type>
                     )}
                   </Surface>
