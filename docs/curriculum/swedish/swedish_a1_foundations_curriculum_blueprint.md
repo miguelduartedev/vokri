@@ -1,6 +1,6 @@
 # Swedish A1 Foundations · Detailed curriculum blueprint
 
-**Milestone 02 · `course.sv` · `stage.a1-foundations` · `needs_review` · No independent reviewer assigned**
+**Milestone 02 blueprint · reconciled through Milestone 04E · `course.sv` · `stage.a1-foundations` · `needs_review` · No independent reviewer assigned**
 
 A new learner meets someone at an evening class, loses a key, checks when the class starts and arranges coffee afterwards. Later they can introduce a friend and describe something the two of them did yesterday. These situations give the first nine units a common thread. Learners can use fictional people and places throughout. English carries the instructions and explanations. The production model is contemporary standard written Swedish. Oral practice targets broadly intelligible Swedish as used in Sweden.
 
@@ -29,7 +29,7 @@ Only the supplied chapter overview is used for Rivstart sequencing. All situatio
 
 The enclosing unit is the parent. A number such as 4.3 is a display reference in this edition. The full semantic ID, scoped to Swedish, survives a change of order. The opening sentence sets the dominant objective and names the starting language. The practice paragraph gives the route from a meaningful model to a changed situation. **Exit** describes the last observation and where the target returns. A unit check expands its final lesson. Time ranges allow for reading, guided decisions, retrieval and feedback. They are estimates for one sitting, untested with novices. Split at the change from guided to unprompted work if a learner needs a pause.
 
-**P/R/↑** means first productive targets, first recognition-only introductions, and promotions already included in P. These are provisional lemma budgets. A displayed Swedish expression can contain a useful form outside the budget as supplied support. Each unit identifies representative candidates, recurring words, support and editorial gaps. The [Milestone 03 allocation](vocabulary/a1_foundations_vocabulary_allocation.md) now supplies the stable IDs, current lesson budgets and assessed forms. Units 4–7 use the allocated lesson budgets and manuscript duration estimates. Other lesson headers preserve the original planning baseline. Each lesson's speech note proposes a text observation or an audio/partner extension under the [speech evidence rules](#pronunciation-and-spoken-language).
+**P/R/↑** gives first productive IDs (including promotions), first recognition introductions, and promotions included in P. All 46 headers use the merged allocation and manuscript timings. The [allocation](vocabulary/a1_foundations_vocabulary_allocation.md) distinguishes a new lemma from a new teaching form. Earlier candidate examples retain their planning context. The [completion inventory](#foundations-completion-inventory) gives actual steps, exercise records and one-route workload.
 
 ## Unit 1 · Hello!
 
@@ -41,7 +41,7 @@ The enclosing unit is the parent. A number such as 4.3 is a display reference in
 
 #### 1.1 · Meet at the door
 
-`lesson.first-meetings.greet-a-classmate` · 4–6 min · P/R/↑ 3/2/0
+`lesson.first-meetings.greet-a-classmate` · 4–6 min · P/R/↑ 2/2/0
 
 Greet someone and leave politely. No Swedish prerequisite. Two people arrive separately, then one leaves. Compare *Hej, Noor!* with *Hej då, Noor!* A host adds *Hur mår du? – Bra, tack.* Gloss that exchange and ask how the person feels.
 
@@ -51,7 +51,7 @@ Match arrival and departure to the two turns. Let the learner greet a new arriva
 
 #### 1.2 · Give your name
 
-`lesson.first-meetings.give-your-name` · 5–7 min · P/R/↑ 4/2/0
+`lesson.first-meetings.give-your-name` · 5–7 min · P/R/↑ 2/2/0
 
 Use the greeting from 1.1 to introduce yourself. At a table with name badges, read *Hej! Jag heter Lo.* A second person says *Jag heter Sam.* The name is the part that changes.
 
@@ -61,7 +61,7 @@ Match speakers to badges, fill the slot with a supplied name, then hide the mode
 
 #### 1.3 · Find out who someone is
 
-`lesson.first-meetings.ask-a-name` · 5–7 min · P/R/↑ 4/2/1
+`lesson.first-meetings.ask-a-name` · 6–9 min · P/R/↑ 3/3/1
 
 Use *Jag heter …* to conduct both sides of a short exchange. *Vad heter du? – Jag heter Eli.* Revisit *Hur mår du? – Bra, tack.* The first asks for a name and the second for how the person feels. Promote *bra* from 1.1.
 
@@ -71,7 +71,7 @@ Choose which reply fits, rebuild one whole question with a model, then ask for a
 
 #### 1.4 · Ask for a repeat or spelling
 
-`lesson.first-meetings.repair-a-name` · 6–8 min · P/R/↑ 5/2/0
+`lesson.first-meetings.repair-a-name` · 7–10 min · P/R/↑ 2/2/0
 
 Use 1.2–3 name turns when two spellings remain possible. A written note is unclear. *En gång till, tack. Hur stavas det? – M-a-j.* The letters solve an actual name problem. Model *Tack!* after clarification.
 
@@ -81,7 +81,7 @@ First match two spellings with badges. With a repair prompt visible, ask again. 
 
 #### 1.5 · Meet a new partner
 
-`lesson.first-meetings.meet-a-new-partner` · 6–8 min · P/R/↑ 0/0/0
+`lesson.first-meetings.meet-a-new-partner` · 7–10 min · P/R/↑ 0/0/0
 
 Retrieve greetings, name turns and repair from 1.1–4 to identify the next classmate. Two badges say *Maj* and *Maja*. A reply reads *Jag heter Maja.* Use a greeting and one name question before revealing the reply.
 
@@ -101,7 +101,7 @@ Read a short introduction, choose the matching badge, then hide the sample and w
 
 #### 2.1 · Identify a classmate from a profile
 
-`lesson.personal-profiles.read-a-profile` · 6–8 min · P/R/↑ 5/3/1
+`lesson.personal-profiles.read-a-profile` · 7–10 min · P/R/↑ 5/4/1
 
 Retrieve U1 introductions to identify a person by name or job. *Jag heter Tea. Jag är lärare.* A second badge reads *Hon heter Ina. Hon är läkare.* Highlight the person and what the person does. Promote the label *namn*. Use it once with a model, then add the missing Swedish heading above a second person’s name without a word bank.
 
@@ -111,7 +111,7 @@ Match two profile lines to badges, replace a speaker token with a named person, 
 
 #### 2.2 · Say where you live and where you come from
 
-`lesson.personal-profiles.place-and-origin` · 6–8 min · P/R/↑ 5/3/0
+`lesson.personal-profiles.place-and-origin` · 6–9 min · P/R/↑ 5/3/0
 
 Use 2.1 subjects to give two different place details. *Jag bor i Lund. Jag kommer från Visby.* Compare *Hon bor i Lund* and *Vi bor i Lund*. The verb stays the same when the person changes. A host says *Jag bor här*. Ask whether the host lives in this town or another one.
 
@@ -121,7 +121,7 @@ Match home and origin fields, build a first-person reply with tokens, then write
 
 #### 2.3 · Find someone who speaks a shared language
 
-`lesson.personal-profiles.ask-about-languages` · 7–9 min · P/R/↑ 5/2/0
+`lesson.personal-profiles.ask-about-languages` · 7–10 min · P/R/↑ 4/3/0
 
 Starting from 2.2 *du bor* and U1 name questions, ask for missing information. Compare *Du talar svenska* and *Talar du svenska?* Then compare *Du bor i Lund* and *Var bor du?* Move the tensed verb ahead of the subject for these direct questions. A question word asks for a detail.
 
@@ -131,7 +131,7 @@ Choose yes/no or place as the expected reply. Transform a model, then switch to 
 
 #### 2.4 · Correct a mistaken profile
 
-`lesson.personal-profiles.correct-a-detail` · 6–8 min · P/R/↑ 5/2/0
+`lesson.personal-profiles.correct-a-detail` · 6–8 min · P/R/↑ 3/1/0
 
 Use familiar subjects and present verbs to reject one incorrect statement. A note puts a learner in Lund. *Nej, jag bor inte i Lund. Jag bor i Ystad.* In these subject-first statements *inte* follows the tensed verb.
 
@@ -141,7 +141,7 @@ Locate the mistaken fact, insert *inte* with guided tokens, then correct a diffe
 
 #### 2.5 · Introduce someone else
 
-`lesson.personal-profiles.introduce-a-classmate` · 7–9 min · P/R/↑ 0/0/0
+`lesson.personal-profiles.introduce-a-classmate` · 7–10 min · P/R/↑ 0/0/0
 
 Combine the question from 2.3 with verified profile details from 2.1–4. *Var bor du? – Jag bor i Mora.* Tell another person *Alex bor i Mora.* A fictional card specifies which pronoun, if any, the person uses.
 
@@ -161,7 +161,7 @@ Choose the card that fits the answer. Remove the question cue, obtain the missin
 
 #### 3.1 · Identify an object on the desk
 
-`lesson.belongings.identify-a-found-item` · 5–7 min · P/R/↑ 5/2/1
+`lesson.belongings.identify-a-found-item` · 6–9 min · P/R/↑ 5/2/1
 
 Use U2 *är* to identify a found object by its label. *Det är en nyckel. Det är ett kort.* Pair the article with each item. Use *här* from 2.2 when handing something over. Read *Jag har en bok* as an extra clue. Supply *Här är en nyckel* for handing it over.
 
@@ -171,7 +171,7 @@ Match a labelled picture to a spoken-style written turn, then choose *en nyckel*
 
 #### 3.2 · Say what you have found
 
-`lesson.belongings.declare-an-item` · 6–8 min · P/R/↑ 5/2/1
+`lesson.belongings.declare-an-item` · 6–8 min · P/R/↑ 3/2/1
 
 Use 3.1 articles to tell reception what you have. Promote *ha* from *Jag har en bok*. Compare *Jag har ett kort* with *Har du ett kort?* Show a receipt labelled *ett kvitto*. Ask which found item records a purchase.
 
@@ -181,7 +181,7 @@ Select the object mentioned, transform a known *har* statement into a question, 
 
 #### 3.3 · Tell someone where the item is
 
-`lesson.belongings.refer-to-the-same-item` · 7–9 min · P/R/↑ 5/2/0
+`lesson.belongings.refer-to-the-same-item` · 8–12 min · P/R/↑ 2/2/0
 
 Use the objects from 3.1–2 to distinguish first mention from a known item. *Jag har en nyckel. Nyckeln är här.* Compare *ett kort → kortet*. English often puts ‘the’ before a noun. Here the known form changes at the end. Read *Den är här* after *nyckeln* and *Det är här* after *kortet*.
 
@@ -191,7 +191,7 @@ Point to the same object in two lines, match first and second mentions, then sup
 
 #### 3.4 · Explain what is still missing
 
-`lesson.belongings.explain-what-is-missing` · 6–8 min · P/R/↑ 5/2/0
+`lesson.belongings.explain-what-is-missing` · 6–9 min · P/R/↑ 3/2/0
 
 Use *har*, U2 negation and 3.3 known objects to report a mismatch. *Jag har kortet, men jag har inte nyckeln.* Contrast adding a second item with *och* and correcting an expectation with *men*.
 
@@ -201,7 +201,7 @@ From a checklist, choose the accurate clause, link it to an existing clause and 
 
 #### 3.5 · Return a belonging to its owner
 
-`lesson.belongings.return-a-belonging` · 6–9 min · P/R/↑ 0/0/0
+`lesson.belongings.return-a-belonging` · 7–10 min · P/R/↑ 0/0/0
 
 Retrieve first and second mentions to match a found item with the right claimant. A message reads *Jag har en bok. Boken är här.* A second note asks *Har du nyckeln?* The return depends on both item type and reference.
 
@@ -467,13 +467,13 @@ Use two dated cards to choose the relevant event, then write a message for a new
 
 **Language boundary.** Teach possessives *min/mitt/mina* and *din/ditt/dina*, the noun in its indefinite form after them, selected subject/object pairs, and agreement after *är*. Recognise a short *som* description as one identifying clue. Retrieve known time frames and adjective forms. Use *de är glada* or *mina vänner är glada*, with *vänner* explicitly introduced. The original master example *Barnen är glada* can be read with *barnen* glossed as ‘the children’. Formation of the definite plural belongs to U10. Reflexive possessives, general relative-clause production and unfamiliar adjective patterns are deferred.
 
-**Vocabulary.** P candidates include *en vän, en syster, en bror, ett barn, min, din, känna, mig, dig, henne, glad*. Promote *vän*. R candidates include *en sambo, ett syskon, deras, hans, hennes* in uncomplicated contexts. Reuse selected *de*, *lärare*, *rolig* and familiar profile verbs. Supply fictional names, a diagram key and unassessed extra relatives. Avoid asking learners to infer kinship, gender or marital status from a photograph.
+**Vocabulary.** Fourteen direct productive introductions and nine recognition-first introductions. Promote *vän* from 2.1 in 8.1. Teach plural *vänner* in 8.2. Distribute *din/dina/ditt* across 8.2–4 while leaving *hans/hennes/deras* receptive. Teach the actual adjective forms on stated fictional reports. [Unit 8 manuscript](authoring/unit-08-family-and-relationships-complete-specification.md)
 
 #### 8.1 · Introduce someone close to you
 
-`lesson.people-close-to-me.introduce-someone` · 6–8 min · P/R/↑ 6/3/1
+`lesson.people-close-to-me.introduce-someone` · 9–14 min · P/R/↑ 4/3/1
 
-Use U1 introductions and U2 profile details to introduce a person chosen from a fictional circle. *Det här är en vän. Hon heter Liv.* Supply the first turn as an introduction frame. Promote *vän* from 2.1. Meet *en vän/vänner* before asking for any plural change.
+Use U1 introductions and U2 profile details to introduce a person chosen from a fictional circle. *Det här är en vän. Hon heter Liv.* Supply the first turn as an introduction frame. Promote *vän* from 2.1. Model *en vän/vän*. Supply any plural caption whole until *vänner* receives explicit teaching in 8.2.
 
 Read two introductions, identify the named person from an explicit diagram and assemble a new introduction. Remove the frame and introduce a different person with two familiar turns. **Exit.** Identify a person and their relationship accurately. In 8.2 replace *en vän* with an owner phrase. In 9.1 interpret a caption.
 
@@ -481,9 +481,9 @@ Read two introductions, identify the named person from an explicit diagram and a
 
 #### 8.2 · Say who is in someone's circle
 
-`lesson.people-close-to-me.say-whose-circle` · 7–9 min · P/R/↑ 5/2/0
+`lesson.people-close-to-me.say-whose-circle` · 11–16 min · P/R/↑ 4/3/0
 
-Use U3 noun gender, U5 number and 8.1 *vän/vänner* to express a relationship. Compare *min vän, mitt barn, mina vänner*. The form changes with the thing or people described. The noun follows without the definite ending. Then guide *din vän, ditt barn, dina vänner*.
+Use U3 noun gender, U5 number and 8.1 *en vän* to express a relationship. Compare *min vän, mitt barn, mina vänner*. The form changes with the thing or people described. The noun follows without the definite ending. Teach *din* with an en-word here. Return to *dina vänner* in 8.3 and *ditt barn* in 8.4.
 
 Match phrases to a labelled speaker's diagram. Change only the noun while keeping the speaker fixed, then switch speaker. Hide the choices before eliciting one familiar phrase. **Exit.** Correctly report the relationship for one new diagram. Retrieve in 8.5 and 9.1. Supply irregular plural nouns that have not been practised.
 
@@ -491,7 +491,7 @@ Match phrases to a labelled speaker's diagram. Change only the noun while keepin
 
 #### 8.3 · Say who knows whom
 
-`lesson.people-close-to-me.trace-who-knows-whom` · 7–9 min · P/R/↑ 6/3/0
+`lesson.people-close-to-me.trace-who-knows-whom` · 10–15 min · P/R/↑ 5/1/0
 
 Use U2 subjects and 8.1 people to follow a labelled arrow from a speaker to another person. *Hon känner mig. Jag känner henne.* A second strip uses *Du känner mig. Jag känner dig.* Add the model *Hon hjälper mig* on a card where only one person gives help. The person doing the action goes before the verb in these statements. The other person has the object form.
 
@@ -501,7 +501,7 @@ Point to each referent, match a line to its arrow, then reverse roles and transf
 
 #### 8.4 · Describe how people are
 
-`lesson.people-close-to-me.describe-how-people-are` · 6–8 min · P/R/↑ 5/2/0
+`lesson.people-close-to-me.describe-how-people-are` · 10–15 min · P/R/↑ 2/2/0
 
 Reuse the U6 adjective forms and 8.2 possessives to complete a caption. *Min vän är pigg. Mitt barn är piggt. Mina vänner är pigga.* Model the three forms with the noun supplied, then practise *Min vän är glad/Mina vänner är glada*. A caption *De är glada* works with two named people already identified.
 
@@ -511,7 +511,7 @@ Select the caption that fits a written mood cue, move the description after *är
 
 #### 8.5 · Find the person being described
 
-`lesson.people-close-to-me.identify-a-person` · 7–9 min · P/R/↑ 0/0/0
+`lesson.people-close-to-me.identify-a-person` · 9–14 min · P/R/↑ 0/0/0
 
 Use 8.1–4 people, owner and object forms to distinguish two contacts. A caption reads *Här är en vän som bor i Lund*. Supply the whole *som* group and gloss ‘who lives in Lund’. Another contact lives elsewhere.
 
@@ -519,7 +519,7 @@ Match the description to the diagram, then hide the supplied caption and introdu
 
 **Speech.** Read *de* in one caption and optionally hear the same line with spoken *dom*. **Editorial check.** Check that the relative clue uniquely identifies the person and that two short sentences suffice for the reply.
 
-**Unit check and parallel form.** Two fictional contacts share a first name. Give the learner a speaker-labelled contact diagram and a caption containing one glossed *som* clause. Identify the right person, report one relationship and say who knows whom. Supply the names and any untaught plural. Record identification, possessive agreement and pronoun role separately. For an unambiguous direction check, use the rehearsed help frame and show who hands the other person a bag. Reversing the pronouns changes the message even if both people are friends. A parallel changes the speaker and makes the other contact the match. This check samples recognition of a relative description and written production of simpler clauses.
+**Unit check and parallel form.** Two contacts share a first name. Vera identifies a friend through a glossed place clue and reports who carried the bag. Tim reads a different clue, identifies the listener’s brother and reports holding the door for her. Keep contact identity, relationship, possessive, pronoun, actor, recipient and assistance separate.
 
 ## Unit 9 · People, then and now
 
@@ -527,11 +527,11 @@ Match the description to the diagram, then hide the supplied caption and introdu
 
 **Language boundary.** Use familiar present and preterite pairs to notice families of forms. Recognise a resemblance across known verbs. Guide a subject-relative with *som* by joining two facts about the same person. Reinforce possessives, object pronouns, agreement and time-first order. Two independent clauses remain acceptable in a practical introduction. Defer unprompted relative-clause formation, general verb classification, present perfect and reports with embedded tense changes.
 
-**Vocabulary.** P candidates include *en bild, ett foto, flytta, en kollega, fortfarande*. R candidates include *ett område, en arbetsplats, en relation*. An absent role word such as *granne* can appear with a gloss as support. Reuse *bor/bodde*, *jobbar/jobbade*, *ser/såg*, *min vän*, *henne* and *glada*. Support names, dates and a photo legend. Cap new P at 14 across four teaching lessons, with zero new words in the exit assessment. Semantic duplicates among earlier time words are a reason to reduce allocation at M03.
+**Vocabulary.** Seven direct productive and six recognition-first introductions. The assessed moving form is *flyttade*. *Som* is a receptive lexical target in 9.3 and supplied in the guided joining task. All four exit stations retrieve language already taught. [Unit 9 manuscript and exit stations](authoring/unit-09-people-then-and-now-complete-specification.md)
 
 #### 9.1 · Read a pair of captions
 
-`lesson.then-and-now.read-two-captions` · 5–7 min · P/R/↑ 4/2/0
+`lesson.then-and-now.read-two-captions` · 7–11 min · P/R/↑ 2/2/0
 
 Use U7 time anchors and U8 relationships to decide which caption describes the current situation. *Det här är min vän Kim. Nu bor Kim i Umeå.* An older caption reads *Förut bodde Kim i Borås*. The year and the same name link the captions.
 
@@ -541,17 +541,17 @@ Place each caption beside the correct date, underline the place that changes, th
 
 #### 9.2 · Report what changed
 
-`lesson.then-and-now.locate-a-change` · 6–8 min · P/R/↑ 4/2/0
+`lesson.then-and-now.locate-a-change` · 8–13 min · P/R/↑ 2/1/0
 
-Retrieve 7.1 *jobbar/jobbade* and 7.3 *bor/bodde* to report a changed routine. *Då jobbade Ali i Lund. Nu jobbar Ali hemma.* Compare familiar stored pairs *jobba/jobbade*, *bo/bodde* and *se/såg*. Teach recognition of resemblances without deriving an unknown verb.
+Retrieve 7.1 *jobbar/jobbade* and 7.3 *bor/bodde* to report a changed routine. *Då jobbade Ali i Lund. Nu jobbar Ali hemma.* Compare the taught present/past pairs *jobbar/jobbade*, *bor/bodde* and *ser/såg*. Teach recognition of resemblances without deriving an unknown verb.
 
-Match known forms to a two-date log, sort the pairs by what changed, then remove the table and write one dated change with a familiar verb. A new profile may model *flyttade* with its base. **Exit.** Communicate one change. The pair grouping supplies awareness evidence. Revisit in 9.5 and later U11's experience questions.
+Match known forms to a two-date log, sort the pairs by what changed, then remove the table and write one dated change with a familiar verb. Model *flyttade* before its guided and independent uses. The dictionary form *flytta* is supplied. **Exit.** Communicate one change. The pair grouping supplies awareness evidence. Revisit in 9.5 and later U11's experience questions.
 
 **Speech.** Marked stems show where a listener can attend to the vowel or ending. Listen only with reviewed pairs. **Editorial check.** Check the English wording ‘used to’ against the stated time span. Do not infer that all regular pasts end in *-ade*.
 
 #### 9.3 · Identify someone by one extra fact
 
-`lesson.then-and-now.identify-by-a-shared-fact` · 6–8 min · P/R/↑ 3/2/0
+`lesson.then-and-now.identify-by-a-shared-fact` · 8–12 min · P/R/↑ 1/2/0
 
 Return to the identifying clue read in 8.5 and to ordinary statements about people. Start with *Här är en vän. Min vän jobbar här.* Join with support as *Här är en vän som jobbar här.* The person before *som* is the one doing the working.
 
@@ -561,7 +561,7 @@ Match an identifying fact to the correct person first. Join two supplied facts w
 
 #### 9.4 · Write a current profile
 
-`lesson.then-and-now.write-a-current-profile` · 6–8 min · P/R/↑ 3/2/0
+`lesson.then-and-now.write-a-current-profile` · 9–14 min · P/R/↑ 2/1/0
 
 Use U8 people, adjectives and object forms alongside 9.1 facts to write an introduction for a newcomer. *Det här är min vän Isa. Jag känner henne. Nu jobbar hon här.* Offer *Hon är glad* only where the card actually says so.
 
@@ -571,19 +571,42 @@ From a profile card choose the useful facts for the recipient, compose a model t
 
 #### 9.5 · Share a before-and-after profile
 
-`lesson.then-and-now.share-a-before-and-after-profile` · 9–13 min · P/R/↑ 0/0/0
+`lesson.then-and-now.share-a-before-and-after-profile` · 17–26 min · P/R/↑ 0/0/0
 
-Use 9.1–4 and earlier practical exchanges to introduce someone and convey one change. A class notice names *Liv*. A dated card says *I går jobbade Liv hemma*. Today's note says *I dag är hon här*. Keep profile facts visible while taking away completed answers.
+Use 9.1–4 to introduce a visitor and report a dated change. Supply the sources as labelled badges and factual notes. Keep the earlier caption, name and dates available while hiding model answers. Any wording exposed in a prior reply remains supported on the affected dimension.
 
 Use the short stations below with a pause between situations. First identify the person, then use familiar language to convey a current and a dated fact. Sample meeting and counter exchanges separately. **Exit.** Complete the unit check and the Foundations exit assessment as one set of short tasks. Return to person, place and past events in Stages 2–3.
 
 **Speech.** Future listen-only and partner versions use different names and times. Mark transcript use. **Editorial check.** Pilot time on task. Resume after a station if the full sequence would overrun a short sitting.
 
-**Unit check and parallel form.** For the profile station below, two dated notes, a contact diagram and a name badge give the evidence. Ask one basic question, identify the person and communicate one current and one finished fact. A simple past statement with a time cue is sufficient. Keep source facts visible and remove the model. Record time reference, pronoun reference and adjective agreement in descriptions where elicited. Confusing the former town with the current home changes the practical answer. In the parallel version change the person, time and which person moved. The remaining stage stations sample other contexts without repeating this unit check.
+**Unit check and parallel form.** Meet the visitor and Then and now together supply the Unit 9 capability evidence. The other two stations revisit class and café communication. Change the visitor, requested information, completed event and current fact on the parallel file. Record only the facts, reference, time frame and forms actually elicited. Each station can be resumed or repeated separately.
+
+## Foundations completion inventory
+
+All **nine units and 46 lessons** have complete specifications with English instructions and original Swedish tasks. The steps include optional spoken notes and checkpoint containers. Each bank counts both versions of a checkpoint. A normal route takes one version, includes the common practice and can be completed in several sittings.
+
+| Unit and practical capability | Lessons | Steps | Exercise bank | One route | Estimated minutes |
+|---|---:|---:|---:|---:|---:|
+| 1 · Exchange names and ask for a missed detail again | 5 | 59 | 51 | 44 | 29–42 |
+| 2 · Ask a personal question and correct a profile | 5 | 52 | 45 | 40 | 33–47 |
+| 3 · Identify and return a belonging to the right person | 5 | 55 | 47 | 42 | 33–48 |
+| 4 · Confirm a meeting and use its timetable | 6 | 68 | 59 | 54 | 46–71 |
+| 5 · Order a quantity and understand the quoted price | 5 | 59 | 51 | 46 | 42–64 |
+| 6 · Agree on an activity and a time for two people | 5 | 58 | 51 | 46 | 41–62 |
+| 7 · Report a finished event and distinguish the usual routine | 5 | 57 | 48 | 43 | 43–66 |
+| 8 · Introduce people and explain a connection | 5 | 52 | 43 | 39 | 49–74 |
+| 9 · Introduce a person and describe a change | 5 | 46 | 53 | 42 | 49–76 |
+| **Foundations** | **46** | **506** | **448** | **396** | **365–550** |
+
+The stage bank comprises **223 text inputs, 130 multiple-choice items, 34 token builds, 36 transformations and 25 matching boards**. One route has 446 submissions when each matching pair is counted separately. A single typed submission can carry several decisions. The 6 h 5 min–9 h 10 min estimate covers one written pass, including short retries. Delayed Review, extra checkpoint versions and later audio practice add time.
+
+The allocation yields **183 Swedish IDs**, **117 productive** and **66 recognition-only** at stage end. There are **222 newly taught ID–form pairs**, **156 first prepared for production**. A new past tense, noun form or possessive can add to this load without adding a lemma. The [eleven promotion routes](#stage-workload-ledger) below culminate with *vän* in 8.1. The lesson specifications and their QA companions are authoritative for sources, staged reveals and answers. [Vocabulary allocation and original planning budgets](vocabulary/a1_foundations_vocabulary_allocation.md)
+
+**Milestone 05 entry conditions.** The authored sequence, identities, form transitions, routes and numerical inventory have been structurally verified. The author reviewed the contexts, prerequisites, answer keys and sample learner errors. Independent Sweden-Swedish teacher review, novice trials and reviewed audio are separate outstanding stages. Across the stage, prioritise the word-form loads in 3.3, 5.3–4, 6.2, 7.2 and 8.1–4; the role changes in 8.5; and station length and resume in 9.5. Sample later retrieval of *piggt*, *ditt*, *dem*, *fortfarande/också* and the guided relative, and revisit U4 clock coverage outside whole hours. Have a teacher review invitation and kinship register, short changed-event replies, additive focus and repeated names in open profiles. Have novice readers try the text diagrams and the four information gaps before commissioning the alternate speech scripts. Engineering still needs to preserve station progress, context, modality and help per observation and to settle which discrete results can enter shared Review. A completed lesson records participation. Each stronger practical claim requires the corresponding observed task.
 
 ## Stage workload ledger
 
-**Current allocation.** Milestone 03 resolves 183 distinct IDs across these lessons. The 106 direct productive introductions and 11 promotions yield 117 productive targets. Of the 77 recognition-first introductions, 66 stay receptive. For current unit and lesson figures, teaching forms and the decision on referential *den*, use the [allocation ledger and report](vocabulary/a1_foundations_vocabulary_allocation.md). The unit totals below follow the merged allocation. The per-lesson examples retain their planning context outside Units 4–7.
+**Current allocation.** Milestone 03 resolves 183 distinct IDs across these lessons. The 106 direct productive introductions and 11 promotions yield 117 productive targets. Of the 77 recognition-first introductions, 66 stay receptive. For current unit and lesson figures, teaching forms and the decision on referential *den*, use the [allocation ledger and report](vocabulary/a1_foundations_vocabulary_allocation.md). The unit totals below follow the merged allocation. The per-lesson figures below come from that ledger.
 
 A first production target enters the **teaching budget** when its meaning and form start to receive productive practice. Instruction still begins with meaning and guidance. R is the first time an item becomes a recognition target. A recognition-only word has a receptive check and no required spelling task. A promotion uses one P slot after an earlier R encounter. Previously used words can appear many times at zero new cost. Support such as a place name is available in the task and carries no recall expectation. One lemma underlies *jobbar/jobbade*, one noun underlies *nyckel/nyckeln*. Frames and sound observations have separate budgets.
 
@@ -600,24 +623,24 @@ A first production target enters the **teaching budget** when its meaning and fo
 | 9 | 5 | 7 | 6 | 0 | 117 | 66 | 183 |
 | **Stage** | **46** | **117** | **77** | **11** | **117** | **66** | **183** |
 
-**Per lesson.** Units 4–7 use the current allocation. Other rows are historical planning examples. Candidate pairs illustrate the first productive and receptive roles in that lesson. Promotions are included on the P side. The next column gives material to retrieve and supplied context. Extra candidate words need their own meaningful introduction before any check. Numbers in the last column point to the construction roadmap. A dash means no new family or promotion. The budget does not require authors to fill a gap with an unreviewed word. Use the allocation ledger for the current role and ID at every lesson.
+**Per lesson.** P includes promotions. Examples in the P/R column are allocated teaching forms, bounded to their curricular senses. Reuse and support are separate from each lesson’s new budget. The last column points to the construction roadmap.
 
-| Lesson | New P incl. ↑ | New R | Candidate promoted | Candidate P / R examples | Reuse / support | New frame families |
+| Lesson | New P incl. ↑ | New R | Promoted | P / R examples | Reuse / support | New frame families |
 |---|---:|---:|---|---|---|---|
-| 1.1 | 3 | 2 | — | hej, tack / bra, välkommen | — / partner names | 1 |
-| 1.2 | 4 | 2 | — | jag, heta / ett namn, ett förnamn | greeting / badges | 2 |
-| 1.3 | 4 | 2 | *bra* | du, bra / hur, må | name frame / classmates | 3 |
-| 1.4 | 5 | 2 | — | igen, ursäkta / ett efternamn, skriva | thank-you / individual letters | 4–5 |
+| 1.1 | 2 | 2 | — | hej, tack / bra, välkommen | — / partner names | 1 |
+| 1.2 | 2 | 2 | — | jag, heter / namn, förnamn | greeting / badges | 2 |
+| 1.3 | 3 | 3 | *bra* | du, ja / hur, mår | name frame / classmates | 3 |
+| 1.4 | 2 | 2 | — | igen, ursäkta / efternamn, skriva | thank-you / individual letters | 4–5 |
 | 1.5 | 0 | 0 | — | — | repair and names / list | — |
-| 2.1 | 5 | 3 | *namn* | vara, ett namn / en vän, jobba | name turn / job labels | 6 |
-| 2.2 | 5 | 3 | — | bo, komma / här, ett land | subjects / towns and countries | 7–8 |
-| 2.3 | 5 | 2 | — | tala, var / ett språk | place verbs / profile labels | 9–10 |
-| 2.4 | 5 | 2 | — | inte, nej / ett fel | one-verb statements / fictional details | — |
+| 2.1 | 5 | 4 | *namn* | är, hon / en vän, jobbar | name turn / job labels | 6 |
+| 2.2 | 5 | 3 | — | bor, kommer / här, ett land | subjects / towns and countries | 7–8 |
+| 2.3 | 4 | 3 | — | talar, svenska / ett språk, pratar | place verbs / profile labels | 9–10 |
+| 2.4 | 3 | 1 | — | nej, inte / ett fel | one-verb statements / fictional details | — |
 | 2.5 | 0 | 0 | — | — | direct questions / badges | — |
-| 3.1 | 5 | 2 | *här* | en nyckel, här / ha | är, här / reception desk | 11 |
-| 3.2 | 5 | 2 | *ha* | ha, en bok / ett kvitto | noun–article pairs / claim labels | 12 |
-| 3.3 | 5 | 2 | — | där, ligga / det | known object / location key | — |
-| 3.4 | 5 | 2 | — | men, sakna / borta | har, inte / checklist | 13 |
+| 3.1 | 5 | 2 | *här* | en, ett / har, en penna | är, här / reception desk | 11 |
+| 3.2 | 3 | 2 | *ha* | en bok, ett rum / ett kvitto, en mobiltelefon | noun–article pairs / claim labels | 12 |
+| 3.3 | 2 | 2 | — | där, ligger / det, ett bord | known object / location key | — |
+| 3.4 | 3 | 2 | — | och, men / borta, en väska | har, inte / checklist | 13 |
 | 3.5 | 0 | 0 | — | — | two mentions / claimant names | — |
 | 4.1 | 5 | 2 | — | en adress, två / sju, tjugo | bor / street names | — |
 | 4.2 | 5 | 2 | *sju* | sju, börja / halv | small numbers / clock faces | 14–15 |
@@ -640,26 +663,26 @@ A first production target enters the **teaching budget** when its meaning and fo
 | 7.3 | 2 | 2 | — | förut, nu / tidigare, förr | habit and frequency / town names | 26 |
 | 7.4 | 2 | 2 | — | träffa, istället / ändra | plan and negation / diary | — |
 | 7.5 | 0 | 0 | — | — | past event / dated slip | — |
-| 8.1 | 6 | 3 | *vän* | en vän, en syster / en sambo | names and origin / contact key | 27 |
-| 8.2 | 5 | 2 | — | min, din / deras | noun forms / speaker labels | 28 |
-| 8.3 | 6 | 3 | — | känna, henne / dem | subject roles / arrows | 29 |
-| 8.4 | 5 | 2 | — | glad, pigg / trött | adjectives / written mood cues | — |
+| 8.1 | 4 | 3 | *vän* | en syster, en bror / en sambo, ett syskon | names and origin / contact key | 27 |
+| 8.2 | 4 | 3 | — | min, din / deras, hans | noun forms / speaker labels | 28 |
+| 8.3 | 5 | 1 | — | känner, henne / dem | subject roles / arrows | 29 |
+| 8.4 | 2 | 2 | — | glad, pigg / trött, ledsen | adjectives / written mood cues | — |
 | 8.5 | 0 | 0 | — | — | friends and reference / diagram | — |
-| 9.1 | 4 | 2 | — | en bild, ett foto / ett område | past and people / dates | — |
-| 9.2 | 4 | 2 | — | flytta, då / ett besök | time anchors / addresses | — |
-| 9.3 | 3 | 2 | — | en kollega / en arbetsplats | profile verbs / two names | 30 |
-| 9.4 | 3 | 2 | — | fortfarande, också / en relation | object and owner / badge | — |
+| 9.1 | 2 | 2 | — | en bild, ett foto / ett område, ett år | past and people / dates | — |
+| 9.2 | 2 | 1 | — | flyttade, då / ett besök | time anchors / addresses | — |
+| 9.3 | 1 | 2 | — | en kollega / en arbetsplats, som | profile verbs / two names | 30 |
+| 9.4 | 2 | 1 | — | fortfarande, också / en relation | object and owner / badge | — |
 | 9.5 | 0 | 0 | — | — | all nine units / station cards | — |
 
 **Promotion routes.** The allocated R → P paths are *bra* 1.1→1.3, *namn* 1.2→2.1, *här* 2.2→3.1, *ha* 3.1→3.2, *sju* 4.1→4.2, *jobba* 2.1→4.3, *köpa* 5.1→5.3, *kvitto* 3.2→5.4, *läsa* 4.3→6.1, *se* 6.1→6.4 and *vän* 2.1→8.1. Give the earlier word a receptive decision, such as locating the receipt among found objects or selecting the profile of a friend. At the later lesson provide a new model, prompt a change, then remove it before recording retrieval. Referring *den* progresses from comprehension in 3.3 to bounded grammar production in 4.5. The lexical determiner starts in 5.2.
 
-**Pacing.** The 37 teaching lessons average about 3.2 first productive targets. The nine transfer lessons introduce none. The U4 word-order lesson adds two productive targets and reuses familiar verbs. The U8 agreement lesson keeps the noun phrase available while the adjective changes. U9 uses seven new P across its first four lessons and leaves its final stations free of new words. Start with a few model turns and two to four meaningful decisions before asking for recall. Count each match and each typed clause as learner work. If two tries still require seeing the model, shorten the set or plan a return. The word budgets are planning ceilings pending trials.
+**Pacing.** The 37 teaching lessons average about 3.2 first productive targets. The nine transfer lessons introduce none. The U4 word-order lesson adds two productive targets and reuses familiar verbs. The U8 agreement lesson keeps the noun phrase available while the adjective changes. U9 uses seven new P across its first four lessons and leaves its final stations free of new words. Start with a few model turns and two to four meaningful decisions before asking for recall. Count each match and each typed clause as learner work. If two tries still require seeing the model, shorten the set or plan a return. The figures describe the authored inventory. Novice trials will test whether the form loads and pause points are manageable.
 
 ## Catalogue feasibility and unresolved senses
 
 Read the 2,000-row Swedish source, its English and Swedish examples, POS, topics, learner-facing forms, morphology and flags. There are 950 populated gender fields, 137 populated verb-past fields, 2,000 bilingual example pairs and 1,222 flagged rows. A structural pass establishes identity and reproducibility. It cannot validate a learner gloss, a sound or the appropriate construction. Core, Everyday, Independent and Extended each hold 500 editorially ranked entries. Usefulness in a beginner exchange can justify a later-ranked lemma. [Swedish CSV](../vocabulary/swedish_2000_curated.csv) · [Dataset README](../vocabulary/swedish_2000_curated_README.md) · [QA report](../vocabulary/swedish_2000_curated_QA.md)
 
-| Actual catalogue evidence | M03 decision to resolve |
+| Catalogue evidence at planning | M03 allocation question (historical) |
 |---|---|
 | *heta*, rank 1,129, is a verb with an English naming sense and missing inflection enrichment. | U1 needs *heter* immediately. Verify the teaching overlay and keep the existing lemma. The rank does not postpone introductions. [Svenska Akademiens grammatik, verb forms](https://svenska.se/SAG.pdf) |
 | *en nyckel*, rank 518, includes *nyckeln*. *Ett kort*, rank 160, has the card sense and lacks enriched noun inflections. Its example concerns payment. | U3 and U5 can share the card identity across finding and paying. Verify *kortet* before scoring. A short film or a photograph needs different sense treatment. |
@@ -669,7 +692,7 @@ Read the 2,000-row Swedish source, its English and Swedish examples, POS, topics
 | *Den*, rank 9, is labelled determiner and its gloss includes referring “it”. *Det* has several different uses. *Skola*, rank 129, is the school noun. | Teach referential *den* through grammar in 3.3 and 4.5. Allocate the determiner separately in 5.2. Explicitly mark identifying *det*, referring *det* and the demonstrative as different uses. Teach future *ska* as a construction. Never resolve it to the school noun by spelling. |
 | No exact lemma *stava*, *hej då*, *granne* or *ska* appears in the current CSV. *Igår* is the catalogue lemma for the time adverb. | The spelling question and the farewell can be taught as whole turns. Supply *granne* if a caption needs it. Preserve the catalogue identity when teaching *i går*. Check written variants, multiword entries and genuine gaps before linking. |
 
-Use each existing opaque word ID exactly as assigned once M03 resolves the intended sense. Keep noun gender attached to count-noun learning forms. Keep mass and plural-only uses natural. Raw CSV examples sometimes use more advanced grammar than the lesson, even where the word itself is suitable. Use original, reviewed course examples at the intended level. The examples here are proposed teaching contexts, independent of catalogue approval.
+The merged allocation records the existing opaque word ID and selected sense for each target. Keep noun gender attached to count-noun learning forms. Keep mass and plural-only uses natural. Raw CSV examples sometimes use more advanced grammar than the lesson, even where the word itself is suitable. Use original, reviewed course examples at the intended level. The examples here are proposed teaching contexts, independent of catalogue approval.
 
 ## Grammar dependency audit
 
@@ -692,15 +715,15 @@ A lesson number marks the **first planned opportunity** at that demand. “Indep
 | Imperative | 4.5 *Vänta här* | 4.5 instruction versus report | 4.5 vary supplied place | 4.5 familiar instruction only | 4.6, later travel | Understand an arrival direction if sampled |
 | Modal plus infinitive | 5.1 *vill köpa* supplied | 5.3 *vill*, 5.4 *kan* | 5.3 order, 5.4 payment | 5.3 familiar verb frame, 5.4 payment question | 6.4 plan | Modal request if learner chooses it |
 | Demonstrative + noun | 5.2 | 5.2 pointer with known singular | 5.2 complete noun pair | 5.2 one rehearsed combination | 5.5, later U10 | Optional specific product |
-| Indefinite plural | 5.3 | 5.3 *bullar/ägg* | 5.3 change the quantity | 5.3 taught pair | 6.2 explicitly supplied *filmer*, 8.1 *vänner* | Counted order |
+| Indefinite plural | 5.3 | 5.3 *bullar/ägg* | 5.3 change the quantity | 5.3 taught pair | 6.2 taught *filmer*, 8.2 taught *vänner* | Counted order |
 | Preferences with noun or activity | 6.1 | 6.1 *om* vs *om att* frame in context | 6.1 fill the appropriate slot | 6.1 new preference | 6.4–5 | Feasible suggestion |
 | Frequency | 6.3 | 6.3 *ofta/ibland* on calendar | 6.3 match then describe | 6.3 changed week | 7.3, 9.4 | Optional routine detail |
 | Planned future | 6.4 | 6.4 intention + base verb | 6.4 swap known action | 6.4 new schedule | 6.5, 7.4 | Plan for available time |
-| Attributive adjective | 6.2 | 6.2 forms before supplied en/ett/plural nouns | 6.2 with one known adjective | 6.2 specified noun | 6.5, 8.4 | Optional description, bounded form probe |
+| Attributive adjective | 6.2 | 6.2 forms before supplied en/ett/plural nouns | 6.2 with one known adjective | 6.2 specified noun | 6.5, 8.4 | Bounded form probe in 8.4; no required exit adjective |
 | Preterite | 7.1 | 7.1 finished time, 7.2 irregular pairs | 7.1 dated transform | 7.1 rehearsed *jobbade*, 7.2 irregular after model | 7.3–5, 9.2 | One finished event |
 | Possessives | 8.2 | 8.2 owner vs gender/number of possessed noun | 8.2 one owner, then change speaker | 8.2 changed diagram | 8.5, 9.4 | Relationship phrase |
-| Object pronouns | 8.3 | 8.3 who acts and who receives | 8.3 role reversal | 8.3 previously taught pair | 8.5, 9.4 | Named speaker and contact |
-| Predicative adjective | 8.4 | 8.4 description after *är* | 8.4 mood caption | 8.4 with known/supplied noun | 9.4 | Optional stated description |
+| Object pronouns | 8.3 | 8.3 who acts and who receives | 8.3 role reversal | 8.3 previously taught pair | 8.5, 9.4 | Sampled in 8.5 and 9.4; optional in the stage introduction |
+| Predicative adjective | 8.4 | 8.4 description after *är* | 8.4 mood caption | 8.4 with known/supplied noun | 9.4 | Stated description in 9.4; no required exit adjective |
 | Subject-relative *som* | 8.5 glossed clue | 9.3 join two facts about one person | 9.3 supplied frame | Later | 9.5 reading, U21 descriptions | Identify person receptively |
 | Verb-group awareness | 7.1, 7.2 familiar pairs | 9.2 group known pairs | 9.2 use a known pair in a dated message | 7.1 onward for taught forms, later for novel patterns | 9.5, U11 | Retrieve a known form, no classification test |
 
@@ -776,18 +799,18 @@ For deterministic prompts, document accepted strings, allowable spacing/punctuat
 
 ## Foundations exit assessment
 
-Embed the following short stations in 9.5. The learner can pause between them. Start with a clearly labelled worked turn during teaching and use fresh facts in the check. Keep source notes visible, hide response models, and allow a request for clarification. Aim for roughly two to four minutes per station, subject to novice trials. Each station yields separate observations, so an error in one does not contaminate the rest.
+Lesson 9.5 contains the sole exit bank. Its visitor and dated-update stations together provide the Unit 9 capstone. Each station has a primary and a parallel file. Both routes involve eleven responses in 17–26 estimated minutes including transitions. Keep the factual source visible and record the support available at each turn. Resume at the next unfinished turn; a later parallel attempt adds evidence. [Authoritative stations and answer contracts](authoring/unit-09-people-then-and-now-complete-specification.md#95--share-a-before-and-after-profile) · [Assessment coverage matrix](authoring/unit-09-people-then-and-now-coverage-and-qa.md#foundations-assessment-coverage)
 
-| Station and source available | Practical outcome and optional form probe | Parallel and evidence boundary |
+| Station | What the learner actually does | Changed circumstance in the parallel file |
 |---|---|---|
-| **Meet the visitor.** Two badges and short fictional profiles give a job, a contact and a town. One residence field is blank. A clue reads *en vän som bor i Lund*. | Identify the right visitor, ask the missing question, then introduce the person and relationship. Use a supplied diagram for *min vän* versus *hennes vän* meaning. An independent object-pronoun line is an optional sample. | Change the speaker and missing field. Record selection, direct question and actual wording used. Gloss the relative clue if needed and mark that assistance. |
-| **Arrive at class.** A notice gives a street, a whole-hour start and a found card. A timetable gives one morning activity. | Confirm the meeting time, identify the object and describe the routine. In a separate controlled line, supply the rest after *Klockan nio …*. | Change both the street number and time. A feasible meeting establishes practical comprehension. The second line can establish time-led ordering. |
-| **Arrange a break.** A menu gives two taught products and an order price. Two availability cards show one shared time. | Request the specified quantity, recognise the quoted price and suggest an activity at the shared time. One or two short turns suffice. | Change quantity, product and free day. Record the outcome and any independently demonstrated modal, plural or plan frame. No arithmetic beyond reading a price is needed. |
-| **Then and now.** A new dated note describes a past shift. Today's profile gives the current location. | Tell the visitor one finished event and one current fact. A past-time line and a separate present line suffice. The profile station and this station together are the U9 capstone. | Change whose shift it was and which place is current. Record accuracy of person and time and the sampled forms. An unsupported *som* clause is optional. |
+| Meet the visitor | Choose a visitor, ask for the missing town, interpret the reply, then introduce a friend. | A different speaker introduces a sister and asks about a language. |
+| Arrive at class | Send the address and time, interpret the waiting instruction and found item, then complete a supplied time opening. | Different street, number and hour; a distant entrance, a card and a finishing-time verb. |
+| Arrange a break | Order two buns, read the seller’s total and suggest a feasible film time. | Three eggs, a different quote and two Friday game sessions; only one fits both schedules. |
+| Then and now | Tell a former classmate about Vera’s completed move and current work routine. | Asta completed a shift at home and now lives in a different town. |
 
 A missing response to one station can be revisited in a parallel station. Report **understood**, **produced with support**, **communicated independently in writing**, or **still needs practice** for the relevant observation, with its source task and any hint. A learner who selects the correct two facts but needs a model to write them has demonstrated reading. Offer a later parallel attempt for written retrieval. A listener's correct read-back can add a separate interaction observation. Until recordings and a responsive listener exist, keep listening and speaking entries unverified. These are local Foundations capabilities. [Council of Europe, CEFR self-assessment grid, Table 2](https://book.coe.int/en/attachment?id_attachment=1870)
 
-## Editorial review and the next authoring milestone
+## Milestone 05 review handoff
 
 | Review focus | Evidence to inspect before approval |
 |---|---|
@@ -799,9 +822,5 @@ A missing response to one station can be revisited in a parallel station. Report
 | Assessment claims | Sample a later return with changed facts. Check that completion, exposure, comprehension, cued construction and independent production are distinguishable. |
 
 **Engineering handoff.** The architecture already distinguishes vocabulary, phrases, grammar concepts, spoken notes, examples, exercises and capabilities. Persist the course or language with each semantic content reference. Reuse the shared lexical reference pair when an occurrence needs a word. A course occurrence can supply an approved sense, form, learning role and prerequisite without creating a new lexical item. Link context words for explanation. Score only the target actually elicited. A reached-unit Cards deck can reuse encountered references. Prior Cards recognition can make an introductory check easier without demonstrating noun agreement, V2 or completion of a lesson. Keep modality, direction, assistance and provenance available for later reconciliation with shared contextual review. This plan leaves scheduling and cross-surface evidence policy open. [Learning architecture](../../architecture/content_learning_data_architecture_specification.md) · [Vocabulary engine](../../architecture/vocabulary-engine.md) · [Cards-first plan](../../architecture/vokri-cards-first-implementation-plan.md)
-
-**M03 preparation.** For each proposed occurrence, resolve the exact existing Swedish ID and POS, intended sense, learner-facing form, article or reason for a bare display, role, first exposure, guided use, independent retrieval if appropriate and delayed return. Check each promotion against its earlier R encounter. Record lexical gaps and missing morphology with the phrase or teaching overlay that needs review. Reconcile actual distinct IDs and revised budgets after deduplication. Use the 30 construction families to avoid counting the same greeting, inflection or phrase twice. These are allocation instructions, not completed allocations.
-
-**M04 preparation.** Begin with the five U1 lessons after M03 has resolved their lexical targets. Author the English explanations, reviewed Swedish examples, exact answer alternatives, prerequisite checks and contextual returns. Validate one full unit before extending the format. Keep new Swedish documents outside the Finnish eight-specification authoring directory. [Existing vocabulary validation contract](../../architecture/vocabulary-engine-validation.md)
 
 **Provenance.** Unit order and chapter anchors come from Vokri's approved master and its supplied Rivstart overview. The Finnish units provide an authoring model. The Swedish catalogue incorporates the Swedish Kelly List by Elena Volodina and Sofie Johansson Kokkinakis, Språkbanken Text, University of Gothenburg. Catalogue-derived findings above concern the checked-in Vokri edition. The grammar, dictionary, pronunciation and CEFR sources cited at the relevant decisions support particular facts or evidence distinctions. The lesson timings, examples, budgets, promotion choices and assessment proposals are original editorial decisions awaiting independent review. [Master blueprint](swedish_a1_a2_curriculum_blueprint.md) · [Swedish dataset attribution](../vocabulary/swedish_2000_curated_README.md)
