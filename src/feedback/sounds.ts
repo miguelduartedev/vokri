@@ -18,7 +18,7 @@ export function prepareStudySounds() {
   let current: AudioPlayer | undefined;
 
   async function prepare() {
-    // Resolve the native module inside the guarded study path, including on older runtimes.
+    // eslint-disable-next-line @typescript-eslint/no-require-imports -- Resolve optional native audio inside the guarded setup.
     const audio: typeof import('expo-audio') = require('expo-audio');
     await audio.setAudioModeAsync({
       playsInSilentMode: false,
