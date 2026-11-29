@@ -21,3 +21,15 @@ Foreground study reminders suppress banners, list entries, badges and sounds. On
 The SDK 58 notifications plugin accepts `enableRemoteNotifications: false`. The Release verifier checks the generated entitlements and background modes. The Personal Team installer independently checks the signed entitlements. The Android notifications library includes remote messaging code in its distribution. Vokri supplies no Firebase project, push token, remote registration call or notification server.
 
 The optional preference v1 field `dailyReminder` contains `enabled`, `hour` (0–23) and `minute` (0–59). Legacy records use the effective defaults. New full backups carry explicit choices and omit native permission state, scheduled requests and channel identifiers. Older strict backup readers reject files containing the new field. Use build 7 or later for those files. SQLite stays at v4.
+
+## Verification
+
+The merged baseline had 177 passing checks across Jest, the vocabulary pipeline and the personal-device installer. The reminder branch has 187 (166 Jest, 14 pipeline and 7 installer). Tests include a cold tap held during preference hydration, a warm tap with a revealed flashcard, duplicate native responses, channel denial, quiet permission, a failed write or cancellation, both native trigger shapes and reconciliation at the finalized recovery panel. SDK dependency checks and Expo Doctor passed all 20 Doctor checks. Both platforms exported production Hermes bundles.
+
+Android API 34 emulator checks used the SDK 58 Expo client. The native Settings switch, 12-hour clock, time picker, dark appearance and a narrow screen at 130% font size were exercised. This client rejected its native notification channel calls. The UI retained the desired time and offered Retry. Android delivery is unverified in this client. The standalone Android export contains the notification module, but an export does not exercise AlarmManager.
+
+[Disabled reminder](screenshots/reminders/disabled.png) · [Dark appearance and large text](screenshots/reminders/dark-large-text.png) · [Native time picker](screenshots/reminders/time-picker.png)
+
+On the iPhone 14 Pro, Xcode installed standalone ARM64 Release 0.1.0 build 7 over build 6 via Wi-Fi using the existing free Personal Team. IPA verification checked Hermes, 4,000 vocabulary IDs, bundled assets, native pods, generated entitlements and background modes. The installer verified the signed entitlement allowlist, app identity, provisioning profile and device acknowledgement. After a cold launch, all eight learner-table fingerprints and the preference file matched the immediate pre-update inventory, including 70 ratings. The weekly renewal receipt pins the same SHA-256 as the verified installed Release. The real iPhone Settings screen showed the reminder disabled.
+
+[Settings on iPhone 14 Pro](screenshots/reminders/iphone-settings.png)
