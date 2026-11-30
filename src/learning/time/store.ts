@@ -114,11 +114,16 @@ export class StudyTimeStore {
     for (const row of rows) totals[row.languageId] = row.ms;
     return totals;
   }
+  hasHistory(today: string) {
+    return !!this.db.getAllSync('SELECT 1 FROM study_time WHERE day<=? AND ms>0 LIMIT 1', today)
+      .length;
+  }
   history(
     period: 'day' | 'week' | 'month' | 'all',
     anchor: string,
     today: string,
     scope: LearningLanguage | 'both' = 'both',
+    clip?: { start: string; end: string },
   ) {
     const s = this.state();
     const first = this.db.getAllSync<{ day: string | null }>(
@@ -126,7 +131,9 @@ export class StudyTimeStore {
     )[0].day;
     const earliest =
       [s?.coverageStart, s?.openDay, first].filter((d): d is string => !!d).sort()[0] ?? today;
-    const { start, end } = periodBounds(period, period === 'all' ? today : anchor, earliest);
+    const bounds = periodBounds(period, period === 'all' ? today : anchor, earliest);
+    const start = clip && clip.start > bounds.start ? clip.start : bounds.start;
+    const end = clip && clip.end < bounds.end ? clip.end : bounds.end;
     const ranges = this.db.getAllSync<Period>(
       'SELECT * FROM study_goal_history WHERE endDay>=? AND startDay<=? ORDER BY startDay',
       start,
@@ -187,7 +194,7 @@ export class StudyTimeStore {
     return {
       start,
       end,
-      coverageStart: s?.coverageStart ?? null,
+      coverageStart: s ? earliest : null,
       days,
       totals,
       activity,

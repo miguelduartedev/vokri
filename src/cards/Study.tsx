@@ -18,7 +18,7 @@ import {
   type Session,
   type SessionMode,
 } from '@/domain/learning/model';
-import { localDueTime } from './use-daily-learning';
+import { localDueTime, useDailyLearning } from './use-daily-learning';
 import { reviewBatchSize } from '../domain/learning/review';
 import { useLearning, useInventory } from '@/learning/provider';
 import { Type, Button, Control, Icon, Surface } from '@/ui/primitives';
@@ -68,6 +68,7 @@ export function Study({
 }) {
   const store = useLearning();
   const { session, eligible } = useInventory(language);
+  const daily = useDailyLearning(language);
   const review = (session?.mode ?? mode) === 'review_due';
   const { colors } = useTheme();
   const { width, fontScale } = useWindowDimensions();
@@ -331,8 +332,12 @@ export function Study({
     );
   } else if (session.phase === 'completed') {
     title =
-      studied === 0 ? 'Session finished.' : review ? 'Review complete.' : 'New words to return to.';
-    stage = 'SESSION FINISHED';
+      studied === 0
+        ? 'Session finished.'
+        : review
+          ? 'Session complete.'
+          : 'New words to return to.';
+    stage = review ? 'SCHEDULED REVIEW' : 'SESSION FINISHED';
     counter = studied + ' studied';
     progress = 1;
     body = (
@@ -349,16 +354,52 @@ export function Study({
             {review ? 'Cards reviewed' : 'New words studied'} · {studied}
           </Type>
           {review && (
+            <Type variant="title">
+              {[
+                ...new Set(
+                  first
+                    .filter((c) => c.rating)
+                    .map(
+                      (c) =>
+                        c.targetSnapshot ?? store.resolve(language, c.wordId)?.content.displayForm,
+                    )
+                    .filter(Boolean),
+                ),
+              ].join(' · ')}
+            </Type>
+          )}
+          {review && (
             <Type>
               Distinct words · {new Set(first.filter((c) => c.rating).map((c) => c.wordId)).size}
             </Type>
           )}
+          {review && studied > 0 && (
+            <Type variant="caption">
+              {(['Knew It', 'Almost', 'Again'] as const)
+                .map((rating) => rating + ' · ' + first.filter((c) => c.rating === rating).length)
+                .join('   /   ')}
+            </Type>
+          )}
           <Type>Items revisited · {revisited}</Type>
+          {review && (
+            <Type>
+              {daily.dueWords
+                ? daily.dueWords +
+                  (daily.dueWords === 1 ? ' word remains due.' : ' words remain due.')
+                : 'No vocabulary is due now.'}
+            </Type>
+          )}
         </Surface>
       </>
     );
     actions = (
       <>
+        {review && daily.dueWords > 0 && (
+          <Button
+            label="Continue reviewing"
+            onPress={() => run(() => store.continueReview(language, session.id))}
+          />
+        )}
         {review && (
           <Button
             variant="secondary"
@@ -388,7 +429,10 @@ export function Study({
             onPress={() => leave(source)}
           />
         )}
-        <Button label={returnLabel} onPress={() => leave(unifiedCaller ? undefined : { kind: 'today' })} />
+        <Button
+          label={returnLabel}
+          onPress={() => leave(unifiedCaller ? undefined : { kind: 'today' })}
+        />
       </>
     );
   } else if (card && item) {
@@ -501,7 +545,8 @@ export function Study({
         )}
       </View>
       <ScrollView
-        ref={scroll} onScrollBeginDrag={interact}
+        ref={scroll}
+        onScrollBeginDrag={interact}
         contentContainerStyle={{
           flexGrow: 1,
           paddingHorizontal: 24,
@@ -525,7 +570,7 @@ export function Study({
             {counter}
           </Type>
         </View>
-        {!!counter && (
+        {!!counter && !(review && session?.phase === 'completed') && (
           <View
             accessibilityRole="progressbar"
             accessibilityValue={{ min: 0, max: 100, now: Math.round(progress * 100) }}
@@ -541,7 +586,7 @@ export function Study({
             />
           </View>
         )}
-        {session?.phase === 'completed' && (
+        {session?.phase === 'completed' && !review && (
           <View
             accessible={false}
             importantForAccessibility="no"

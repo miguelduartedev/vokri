@@ -1,6 +1,6 @@
 # Unified Vokri architecture and implementation roadmap
 
-V04 completed the ten offline Hello lessons. V04.5 adds measured daily study, one optional target applied independently to each language, SQLite v6 and backup v3. V05 builds the historical Learning time interface on these records. [V04 handoff](../handoff/unified-vokri/v04-complete-bilingual-hello-units.md) · [V04.5 implementation and QA](../handoff/unified-vokri/v04-5-learning-time-and-daily-goals.md)
+V04 completed the ten offline Hello lessons. V04.5 adds measured daily study, one optional target applied independently to each language, SQLite v6 and backup v3. V05 uses these records for bilingual history and connects Course, reached vocabulary, Library, practical Progress and the shared Review queue. [V05 implementation and verification](../handoff/unified-vokri/v05-review-library-progress-history.md) [V04 handoff](../handoff/unified-vokri/v04-complete-bilingual-hello-units.md) · [V04.5 implementation and QA](../handoff/unified-vokri/v04-5-learning-time-and-daily-goals.md)
 
 **V01 decision record · baseline `ff25a28` (includes PR #37 and the merged build-7 reminder implementation, PR #28) · 29 November 2026**
 

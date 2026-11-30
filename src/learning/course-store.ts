@@ -1,3 +1,4 @@
+import type { Encounter } from '../domain/course/references';
 import { openingUnit, resolveLesson, unitLessons, introductionForms } from '../domain/course';
 import {
   checkpointSchema,
@@ -96,6 +97,41 @@ export class CourseStore {
         return r.responseNumber === 1 && o.capability?.result === 'demonstrated' && !o.assisted;
       })
     );
+  }
+  encounters(language: LearningLanguage) {
+    return this.db.getAllSync<Encounter>(
+      'SELECT lessonId,stepId,target,form,sense FROM course_encounters WHERE languageId=? AND courseId=? ORDER BY rowid',
+      language,
+      openingUnit(language).courseId,
+    );
+  }
+  readSteps(language: LearningLanguage) {
+    const result = new Set<string>();
+    for (const row of this.db.getAllSync<{ checkpoint: string }>(
+      'SELECT checkpoint FROM lesson_attempts WHERE languageId=? AND courseId=?',
+      language,
+      openingUnit(language).courseId,
+    )) {
+      const cp = checkpointSchema.parse(JSON.parse(row.checkpoint));
+      for (const id of cp.acknowledged) if (!cp.skipped.includes(id)) result.add(id);
+    }
+    return result;
+  }
+  responses(language: LearningLanguage) {
+    return this.db
+      .getAllSync<{
+        lessonId: string;
+        exerciseId: string;
+        raw: string | null;
+        outcome: string;
+        createdAt: number;
+      }>(
+        `SELECT a.lessonId,s.exerciseId,s.raw,s.outcome,s.createdAt FROM course_submissions s JOIN lesson_attempts a ON a.id=s.attemptId
+      WHERE a.languageId=? AND a.courseId=? ORDER BY s.createdAt DESC,s.rowid DESC`,
+        language,
+        openingUnit(language).courseId,
+      )
+      .map((row) => ({ ...row, outcome: outcomeSchema.parse(JSON.parse(row.outcome)) }));
   }
   encountered(language: LearningLanguage) {
     return new Set(

@@ -1,4 +1,8 @@
 import { useHapticFeedback } from '@/feedback/haptics';
+import { courseWordsRoute } from '../navigation/destinations';
+import { openingUnit } from '../domain/course';
+import { reachedWords } from '../domain/course/references';
+import { ActionRow } from '../ui/CoursePage';
 import { router } from 'expo-router';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
@@ -16,7 +20,7 @@ import { getVocabularyCount } from '../domain/vocabulary/registry';
 import { tiers, type VocabularyTier } from '../domain/vocabulary/schema';
 import { Control, Icon, Type } from '../ui/primitives';
 import { Sheet } from '../ui/preferences';
-import { useInventory } from '../learning/provider';
+import { useInventory, useLearning } from '../learning/provider';
 import { VocabularyRow } from '../ui/vocabulary';
 import { useTheme } from '../ui/theme';
 import { BackLink, DiscoverPage, useOpenWord } from './discover-controls';
@@ -146,6 +150,8 @@ export function Discover({
       hidden.remove();
     };
   }, []);
+  const store = useLearning(),
+    unit = openingUnit(language);
   const name = languages[language].name;
   const [query, setQuery] = useState('');
   const [focused, setFocused] = useState(false);
@@ -327,6 +333,16 @@ export function Discover({
       {!resultsMode && (
         <>
           <DeckCard deck={decks[0]} featured />
+          <ActionRow
+            title="Course vocabulary"
+            detail={
+              unit.unitTitle +
+              ' · ' +
+              reachedWords(language, unit.unitId, store.course.encounters(language)).length +
+              ' reached'
+            }
+            onPress={() => router.push(courseWordsRoute(language, unit.unitId, 'discover'))}
+          />
           <View style={{ gap: 8, marginTop: 4 }}>
             <Type variant="eyebrow" color={colors.secondary}>
               HANDPICKED COLLECTIONS

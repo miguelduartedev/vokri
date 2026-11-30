@@ -1102,3 +1102,184 @@ it('instruments real session modes from Cards and Review and excludes the picker
     leave.mockRestore();
   }
 });
+
+it('preserves a filtered Library list and times only its focused authored detail', async () => {
+  await AsyncStorage.setItem(
+    preferencesKey,
+    JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'light' }),
+  );
+  const store = await openLearningStore(),
+    before = databaseRows(),
+    enter = jest.spyOn(store.tracker, 'enter'),
+    leave = jest.spyOn(store.tracker, 'leave');
+  try {
+    await renderRouter(routes, { initialUrl: '/library' });
+    await fireEvent.press(await screen.findByText('Grammar'));
+    const field = await screen.findByLabelText('Search grammar');
+    await fireEvent.changeText(field, 'harmony');
+    await screen.findByText('A first look at vowel harmony');
+    expect(screen.queryByText('Personal pronouns')).toBeNull();
+    expect(enter).not.toHaveBeenCalled();
+    await fireEvent.press(screen.getByText('A first look at vowel harmony'));
+    await screen.findByText(/Compounds and borrowed words/);
+    expect(enter).toHaveBeenCalledTimes(1);
+    const focus = enter.mock.calls[0][0];
+    expect(focus).toMatchObject({ language: 'fi', activity: 'library' });
+    await fireEvent.press(screen.getByLabelText('Back to Grammar'));
+    expect(await screen.findByDisplayValue('harmony')).toBeOnTheScreen();
+    expect(leave).toHaveBeenCalledWith(focus.owner);
+    expect(databaseRows()).toEqual(before);
+    await fireEvent.press(screen.getByLabelText('Clear search'));
+    await screen.findByText('Personal pronouns');
+  } finally {
+    enter.mockRestore();
+    leave.mockRestore();
+  }
+});
+it.each([
+  ['/reference?language=sv&category=grammar&id=grammar.personal-pronouns-mina-sina', '/library'],
+  ['/reference?language=fi&category=grammar&id=unknown', '/library/category'],
+  ['/library/category?language=fi&category=foreign', '/library'],
+])(
+  'recovers a stale reference %s without starting a reading window',
+  async (initialUrl, expected) => {
+    await AsyncStorage.setItem(
+      preferencesKey,
+      JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'system' }),
+    );
+    const enter = jest.spyOn((await openLearningStore()).tracker, 'enter');
+    try {
+      await renderRouter(routes, { initialUrl });
+      await waitFor(() => expect(screen).toHavePathname(expected));
+      expect(enter).not.toHaveBeenCalled();
+    } finally {
+      enter.mockRestore();
+    }
+  },
+);
+it('keeps the period, anchor and scope when returning from clipped dates and day detail', async () => {
+  await AsyncStorage.setItem(
+    preferencesKey,
+    JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'light' }),
+  );
+  const store = await openLearningStore(),
+    clock = jest.spyOn(store, 'now').mockImplementation(() => +new Date('2026-11-29T15:00:00'));
+  const enter = jest.spyOn(store.tracker, 'enter');
+  try {
+    mockDatabase.execSync(
+      'DELETE FROM study_clock; DELETE FROM study_goal_history; DELETE FROM study_time;',
+    );
+    const { historyFixture } = require('./history-fixture');
+    historyFixture(store.time);
+    await renderRouter(routes, { initialUrl: '/progress' });
+    await fireEvent.press(await screen.findByText('Learning time'));
+    await screen.findByText('3 h 9 min');
+    await fireEvent.press(screen.getByText('Month'));
+    await screen.findByText('13 h 57 min');
+    await fireEvent.press(screen.getByLabelText('Language filter, Both'));
+    await fireEvent.press(await screen.findByRole('radio', { name: 'Swedish' }));
+    await screen.findByText('5 h 9 min');
+    await fireEvent.press(
+      screen.getByLabelText(/23–29 November 2026\. Swedish, 1 hour 22 minutes/),
+    );
+    await fireEvent.press(
+      await screen.findByLabelText(/Tuesday 24 November\. Swedish, 21 minutes/),
+    );
+    await screen.findByText('Target that day · 20 min per language');
+    expect(screen.queryByText('Finnish')).toBeNull();
+    await fireEvent.press(screen.getByLabelText('Back to Learning time'));
+    await screen.findByLabelText(/Tuesday 24 November\. Swedish, 21 minutes/);
+    await fireEvent.press(screen.getByLabelText('Back to Learning time'));
+    await screen.findByText('5 h 9 min');
+    expect(screen.getByRole('tab', { name: 'Month', selected: true })).toBeOnTheScreen();
+    await fireEvent.press(screen.getByLabelText('Previous period'));
+    await screen.findByText('October 2026');
+    expect(enter).not.toHaveBeenCalled();
+    expect(JSON.parse((await AsyncStorage.getItem(preferencesKey))!).activeLearningLanguage).toBe(
+      'fi',
+    );
+  } finally {
+    clock.mockRestore();
+    enter.mockRestore();
+  }
+});
+
+it.each([
+  ['/home', 'Home'],
+  ['/review', 'Review'],
+  ['/cards/today', 'Today'],
+])(
+  'returns a completed frozen review to %s and releases only that summary',
+  async (initialUrl, label) => {
+    await AsyncStorage.setItem(
+      preferencesKey,
+      JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'light' }),
+    );
+    const store = await openLearningStore();
+    store.enrol('fi', ['vocab.hei']);
+    store.start('fi', { kind: 'today' }, 'recognition');
+    const learn = store.current('fi')!.id,
+      first = store.cards(learn)[0];
+    store.present('fi', learn, first);
+    store.reveal('fi', learn, first);
+    store.rate('fi', learn, first, 'Knew It');
+    store.next('fi', learn, first);
+    store.dismiss('fi', learn);
+    mockDatabase.execSync("UPDATE review_state SET dueAt=0 WHERE languageId='fi'");
+    store.startReview('fi');
+    const review = store.current('fi')!.id;
+    for (const card of store.cards(review)) {
+      store.present('fi', review, card);
+      store.reveal('fi', review, card);
+      store.rate('fi', review, card, 'Knew It');
+      store.next('fi', review, card);
+    }
+    const evidence = mockDatabase.getAllSync('SELECT * FROM ratings');
+    await renderRouter(routes, { initialUrl });
+    await fireEvent.press(await screen.findByText('View session summary'));
+    await screen.findByText('No vocabulary is due now.');
+    await fireEvent.press(screen.getByText('Back to ' + label));
+    expect(screen).toHavePathname(initialUrl);
+    expect(store.current('fi')).toBeUndefined();
+    expect(mockDatabase.getAllSync('SELECT * FROM ratings')).toEqual(evidence);
+  },
+);
+it('returns from a reached word to the same Discover query and explicitly adds its canonical item', async () => {
+  await AsyncStorage.setItem(
+    preferencesKey,
+    JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'light' }),
+  );
+  const store = await openLearningStore();
+  store.course.act(store.course.start('fi'), { type: 'continue' });
+  await renderRouter(routes, { initialUrl: '/course' });
+  await fireEvent.press(await screen.findByText('Course vocabulary'));
+  await screen.findByText('2 words introduced in Hello.');
+  await fireEvent.changeText(screen.getByLabelText('Search course words'), 'hei');
+  await fireEvent.press(await screen.findByText('hei'));
+  await screen.findByText('Add to study');
+  await fireEvent.press(screen.getByLabelText('Back'));
+  expect(await screen.findByDisplayValue('hei')).toBeOnTheScreen();
+  await fireEvent.press(screen.getByLabelText('Add hei to Cards'));
+  await screen.findByText('In your study words');
+  await fireEvent.press(screen.getByText('Back to Course'));
+  expect(screen).toHavePathname('/course');
+  expect(store.inventory('fi').enrolled.has('vocab.hei')).toBe(true);
+  expect(mockDatabase.getAllSync('SELECT * FROM ratings')).toHaveLength(0);
+});
+
+it('returns directly opened category, Progress and history pages to their labelled parents', async () => {
+  await AsyncStorage.setItem(
+    preferencesKey,
+    JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'light' }),
+  );
+  await renderRouter(routes, { initialUrl: '/library/category?language=fi&category=grammar' });
+  await fireEvent.press(await screen.findByLabelText('Back to Library'));
+  await waitFor(() => expect(screen).toHavePathname('/library'));
+  await fireEvent.press(screen.getByLabelText('Course'));
+  await fireEvent.press(await screen.findByText('Your progress'));
+  await fireEvent.press(await screen.findByText('Learning time'));
+  await fireEvent.press(await screen.findByLabelText('Back to Your progress'));
+  await waitFor(() => expect(screen).toHavePathname('/progress'));
+  await fireEvent.press(screen.getByLabelText('Back to Course'));
+  await waitFor(() => expect(screen).toHavePathname('/course'));
+});
