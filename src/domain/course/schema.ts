@@ -14,6 +14,10 @@ export const checkpointVariant = z.enum([
   'evening-rehearsal',
   'community-cafe',
   'farm-stand',
+  'cinema-courtyard',
+  'games-cafe',
+  'missed-screening',
+  'free-evening',
 ]);
 const namedRoute = z.object({ id: checkpointVariant, label: text });
 const block = z.object({
@@ -67,6 +71,7 @@ const exercise = z.object({
   capability: text.optional(),
   capabilityDimension: text.optional(),
   purchaseOrder: z.literal(true).optional(),
+  dimensionSupport: z.array(z.object({ exerciseId: text, dimensions: ids.min(1) })).optional(),
   nounSupportFrom: text.optional(),
   supportFrom: z.object({ exerciseId: text, dimension: text }).optional(),
   awareness: z.boolean().optional(),
@@ -119,6 +124,17 @@ export const exerciseSchema = z.discriminatedUnion('kind', [
   exercise.extend({ kind: z.literal('multiple_choice'), choices: z.array(tile).min(2) }),
   exercise.extend({
     kind: z.literal('text_input'),
+    lineCount: z.int().min(2).max(6).optional(),
+    guidedInput: z.literal(true).optional(),
+    planSuggestion: z
+      .object({
+        activity: z.enum(['film', 'games']),
+        day: z.enum(['fredag', 'lördag']),
+        hour: z.union([z.literal(19), z.literal(20)]),
+        implicitHour: z.boolean(),
+        statementOnly: z.literal(true).optional(),
+      })
+      .optional(),
     meetingReply: z
       .object({
         street: text,
@@ -137,6 +153,7 @@ export const exerciseSchema = z.discriminatedUnion('kind', [
   exercise.extend({ kind: z.literal('transform'), preserve: text, dimensions: ids.min(1) }),
   exercise.extend({
     kind: z.literal('token_build'),
+    capitalizeFirst: z.literal(true).optional(),
     tokens: z.array(tile).min(2),
     sequences: z.array(ids.min(1)).min(1),
   }),
@@ -245,6 +262,7 @@ export const unitSchema = z.object({
       nextLabel: text.optional(),
       returnLabel: text.optional(),
       nextRetrieval: text.optional(),
+      references: z.array(z.object({ title: text, lines: ids.min(1) })).optional(),
     }),
   }),
 });
@@ -298,7 +316,12 @@ export function validateUnit(unit: CourseUnit) {
   for (const s of lesson.steps) {
     if (!s.id.startsWith('step.' + unitKey + '.'))
       throw new Error('Invalid step ownership ' + s.id);
-    if (!s.required && s.kind !== 'spoken_note' && s.kind !== 'explanation')
+    if (
+      !s.required &&
+      s.kind !== 'spoken_note' &&
+      s.kind !== 'explanation' &&
+      s.kind !== 'phrase_intro'
+    )
       throw new Error('Unexpected optional step ' + s.id);
     if ('linked' in s && s.linked.some((id) => !targets.has(id)))
       throw new Error('Unknown teaching target ' + s.id);
@@ -390,16 +413,20 @@ export function validateUnit(unit: CourseUnit) {
         )
           throw Error('Invalid taught label in ' + e.id);
     }
-    const supportSource = e.supportFrom?.exerciseId ?? e.nounSupportFrom;
+    const legacySupport = e.supportFrom?.exerciseId ?? e.nounSupportFrom;
+    const supportSources = [
+      ...(legacySupport ? [legacySupport] : []),
+      ...(e.dimensionSupport ?? []).map((rule) => rule.exerciseId),
+    ];
     if (
-      supportSource &&
-      !lesson.steps.some(
-        (step) =>
-          step.kind === 'checkpoint' &&
-          [step.children, step.parallel ?? []].some(
-            (route) =>
-              route.includes(supportSource) && route.indexOf(e.id) > route.indexOf(supportSource),
-          ),
+      supportSources.some((source) =>
+        !lesson.steps.some(
+          (step) =>
+            step.kind === 'checkpoint' &&
+            [step.children, step.parallel ?? []].some(
+              (route) => route.includes(source) && route.indexOf(e.id) > route.indexOf(source),
+            ),
+        ),
       )
     )
       throw Error('Invalid support source ' + e.id);
@@ -412,19 +439,26 @@ export function validateUnit(unit: CourseUnit) {
       )
         throw Error('Invalid target form ' + e.id);
     }
+    const plan = e.kind === 'text_input' ? e.planSuggestion : undefined;
+    const planDimensions = plan ? ['Activity', 'Day', 'Hour', 'Feasible suggestion'] : [];
+    if (plan?.statementOnly) planDimensions.push('Plan statement', 'Base action');
+    const hasDimension = (dimension: string) =>
+      planDimensions.includes(dimension) ||
+      Object.values(e.dimensionsByAnswer ?? {}).some((d) => dimension in d);
     for (const [target, dimension] of Object.entries(e.targetDimensions ?? {})) {
-      if (
-        !e.scored.includes(target) ||
-        !Object.values(e.dimensionsByAnswer ?? {}).some((d) => dimension in d)
-      )
+      if (!e.scored.includes(target) || !hasDimension(dimension))
         throw Error('Invalid target dimension ' + e.id);
     }
-    if (
-      e.capabilityDimension &&
-      (!e.capability ||
-        !Object.values(e.dimensionsByAnswer ?? {}).some((d) => e.capabilityDimension! in d))
-    )
+    if (e.capabilityDimension && (!e.capability || !hasDimension(e.capabilityDimension)))
       throw Error('Invalid capability dimension ' + e.id);
+    if (e.dimensionSupport?.some((rule) => rule.dimensions.some((d) => !hasDimension(d))))
+      throw Error('Invalid supported dimension ' + e.id);
+    if (e.kind === 'text_input' && e.lineCount) {
+      if (e.accepted.some((answer) => answer.split(/\r\n|[\r\n]/u).length !== e.lineCount))
+        throw Error('Invalid number of accepted lines ' + e.id);
+      if (e.guidedInput && e.scored.length)
+        throw Error('Guided multiline answers cannot score lexical targets ' + e.id);
+    }
     if (e.awareness && e.scored.length) throw Error('Awareness cannot award knowledge evidence');
     if (e.kind === 'token_build') {
       const bank = unique(

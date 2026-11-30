@@ -304,7 +304,7 @@ All records have `sourceType: original`, `editorialStatus: needs_review`, `revie
 
 ### Lesson completion
 
-**Headline:** “Family words, in Finnish.” **Copy:** “You can name basic family relationships and recognise a few more people words. Next you'll learn how to say someone has—or doesn't have—a particular person in their life.” **Required steps:** 19; **required exercises:** 14; **matching pair decisions:** 4. No personal disclosure and no unintroduced possession grammar. **Next:** 7.2 People close to you.
+**Headline:** “Family words, in Finnish.” **Copy:** “You practised naming basic family relationships and recognising a few more people words. Next you'll learn how to say someone has—or doesn't have—a particular person in their life.” **Required steps:** 19; **required exercises:** 14; **matching pair decisions:** 4. No personal disclosure and no unintroduced possession grammar. **Next:** 7.2 People close to you.
 
 ## Lesson 7.2 — People close to you
 
@@ -544,7 +544,7 @@ All exercises: `sourceType: original`, `editorialStatus: needs_review`, `reviewe
 
 ### Lesson completion
 
-**Headline:** “A useful way to say ‘have’.” **Copy:** “You can say someone has a sibling or partner, and make specific taught possession sentences negative.” **Steps:** 24 total (23 required), **exercises:** 18, **matching pair decisions:** 2. **Next:** Lesson 7.3 — Whose? And with whom? **Native QA:** Finnish ä/long vowels, negative case forms and a mid-lesson resume boundary.
+**Headline:** “A useful way to say ‘have’.” **Copy:** “You practised saying someone has a sibling or partner and making taught possession sentences negative.” **Steps:** 24 total (23 required), **exercises:** 18, **matching pair decisions:** 2. **Next:** Lesson 7.3 — Whose? And with whom? **Native QA:** Finnish ä/long vowels, negative case forms and a mid-lesson resume boundary.
 
 ## Lesson 7.3 — Whose? And with whom?
 
@@ -773,7 +773,7 @@ Each record: `fi`, `sourceType: original`, `editorialStatus: needs_review`, full
 
 ### Lesson completion
 
-**Headline:** “Whose, and with whom.” **Copy:** “You can recognise a few genitive forms and say that you live with a friend or partner.” **Required steps:** 22; **optional spoken note:** 1; **exercises:** 17; **matching pair decisions:** 3. **Next:** Lesson 7.4 — Describing someone. Genitive recognition is not mastery of arbitrary noun inflections.
+**Headline:** “Whose, and with whom.” **Copy:** “You practised recognising a few possessive forms and saying that you live with a friend or partner.” **Required steps:** 22; **optional spoken note:** 1; **exercises:** 17; **matching pair decisions:** 3. **Next:** Lesson 7.4 — Describing someone. Genitive recognition is not mastery of arbitrary noun inflections.
 
 ## Lesson 7.4 — Describing someone
 
@@ -981,7 +981,7 @@ All exercises use standard Finnish, the existing N1 grader, explicit target scop
 
 ### Lesson completion
 
-**Headline:** “Describe someone or something.” **Copy:** “You can use familiar on-sentences with basic adjectives to describe a person or object.” **Steps:** 20 required; **exercises:** 16; **matching pairs:** 6. **Next:** Lesson 7.5 — Basic colours. No adjectives are promoted from recognition-only unless explicitly in the new production list.
+**Headline:** “Describe someone or something.” **Copy:** “You practised using familiar on-sentences and basic adjectives to describe a person or object.” **Steps:** 20 required; **exercises:** 16; **matching pairs:** 6. **Next:** Lesson 7.5 — Basic colours. No adjectives are promoted from recognition-only unless explicitly in the new production list.
 
 ## Lesson 7.5 — Basic colours
 
@@ -1178,7 +1178,7 @@ Each exercise uses the inherited N1/feedback contract, stable options and exact 
 
 ### Lesson completion
 
-**Headline:** “Colours in everyday sentences.” **Copy:** “You can name four colours and describe the colour of familiar singular objects.” **Steps:** 19, **required exercises:** 15, **matching pairs:** 4. Colour nouns are new, but house and room remain earlier vocabulary. **Next:** Lesson 7.6 — People review.
+**Headline:** “Colours in everyday sentences.” **Copy:** “You practised naming four colours and describing the colour of familiar singular objects.” **Steps:** 19, **required exercises:** 15, **matching pairs:** 4. Colour nouns are new, but house and room remain earlier vocabulary. **Next:** Lesson 7.6 — People review.
 
 ## Lesson 7.6 — People review
 
@@ -1388,7 +1388,7 @@ Ainon talo on sininen.`. Three separately evaluated lines; `knowledgeScoring: fa
 
 ### End-of-unit capability and completion
 
-**Blueprint ability trace:** F02 = independently say “I have a sister”; F04/F05 = make affirmative possession negative with exact taught siskoa/veljeä; F11 = say someone is young and F10 tall; F06/F07/F14 = recognise or independently retrieve simple genitives; F12 = type a colour statement about a familiar object. **F15** integrates the finite curriculum in a three-sentence fictional profile, evaluated as one capability outcome without automatic lexical mastery. F16 provides a fresh negative-partner scenario. **Final headline:** “People and places, in simple Finnish.” **Copy:** “You can say someone has—or doesn't have—a sibling, describe a person, recognise whose relative is being discussed and describe an object by colour. The words will return in scheduled Review as they become due.” **Required steps:** 16; **exercises:** 16. **Next:** Unit 8 — Getting Around. Completion doesn't imply spontaneous speaking, human teacher assessment or permanent familiarity.
+**Blueprint ability trace:** F02 = independently say “I have a sister”; F04/F05 = make affirmative possession negative with exact taught siskoa/veljeä; F11 = say someone is young and F10 tall; F06/F07/F14 = recognise or independently retrieve simple genitives; F12 = type a colour statement about a familiar object. **F15** integrates the finite curriculum in a three-sentence fictional profile, evaluated as one capability outcome without automatic lexical mastery. F16 provides a fresh negative-partner scenario. **Final headline:** “People and places, in simple Finnish.” **Copy:** “You practised saying who has a sibling, describing people and objects, and recognising whose relative is being discussed. You can revisit taught words and phrases in the Library.” **Required steps:** 16; **exercises:** 16. **Next:** Unit 8 — Getting Around. Completion doesn't imply spontaneous speaking, human teacher assessment or permanent familiarity.
 
 ## Part III — Independently authored scheduled-Review variants
 

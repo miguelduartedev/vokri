@@ -92,7 +92,7 @@ export class CourseStore {
       ) ?? units[units.length - 1]
     );
   }
-  freshCheckpoint(attempt: Attempt, separateTurn?: string) {
+  freshCheckpoint(attempt: Attempt, separateTurn?: string, dimension?: string) {
     const { lesson } = resolveLesson(attempt.languageId, attempt.lessonId);
     const step = lesson.steps.find((s) => s.id === attempt.checkpoint.stepId);
     if (attempt.status !== 'completed' || step?.kind !== 'checkpoint') return false;
@@ -114,11 +114,11 @@ export class CourseStore {
         const row = rows.find((r) => r.exerciseId === id);
         if (!row) return false;
         const result = outcomeSchema.parse(JSON.parse(row.outcome));
-        return (
-          result.capability?.result === 'demonstrated' &&
-          !result.assisted &&
-          !result.assistedDimensions?.length
-        );
+        const independent = dimension
+          ? result.dimensions?.[dimension] === 'demonstrated' &&
+            !result.assistedDimensions?.includes(dimension)
+          : !result.assistedDimensions?.length;
+        return result.capability?.result === 'demonstrated' && !result.assisted && independent;
       })
     );
   }
@@ -440,14 +440,24 @@ export class CourseStore {
               ex.capability ?? null,
               model,
             ).length > 0;
-          const supportSource = ex.supportFrom?.exerciseId ?? ex.nounSupportFrom;
-          const priorSupport =
-            !!supportSource &&
+          const wasRevealed = (exerciseId: string) =>
             this.db.getAllSync(
               "SELECT 1 FROM course_submissions WHERE exerciseId=? AND json_extract(outcome,'$.classification') != 'accepted' LIMIT 1",
-              supportSource,
+              exerciseId,
             ).length > 0;
-          result = evaluate(lesson, ex, a.revision, ex.id, raw, seen, priorSupport);
+          const supportSource = ex.supportFrom?.exerciseId ?? ex.nounSupportFrom;
+          result = evaluate(
+            lesson,
+            ex,
+            a.revision,
+            ex.id,
+            raw,
+            seen,
+            !!supportSource && wasRevealed(supportSource),
+            ex.dimensionSupport?.flatMap(({ exerciseId, dimensions }) =>
+              wasRevealed(exerciseId) ? dimensions : [],
+            ),
+          );
         }
         this.db.runSync(
           'INSERT INTO course_submissions VALUES(?,?,?,?,?,?,?,?,?,?)',

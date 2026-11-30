@@ -25,7 +25,7 @@ it.each(['fi', 'sv'] as const)(
     expect(fresh.every((r) => !r.met && r.category !== 'vocabulary')).toBe(true);
     expect(
       ['grammar', 'expressions', 'spoken'].map((c) => fresh.filter((r) => r.category === c).length),
-    ).toEqual(language === 'fi' ? [19, 32, 10] : [11, 22, 8]);
+    ).toEqual(language === 'fi' ? [30, 39, 14] : [18, 27, 10]);
     for (const unit of units)
       walkLesson(store.course, store.course.begin(language, unit.lesson.id));
     const encounters = store.course.encounters(language),
@@ -40,9 +40,9 @@ it.each(['fi', 'sv'] as const)(
       new Set(expected.map((r) => r.target)),
     );
     expect(reached).toHaveLength(language === 'fi' ? 24 : 17);
-    expect(new Set(refs.flatMap((r) => r.sources.map((s) => s.lessonId)))).toEqual(
-      new Set(courseLessons(language).map((u) => u.lesson.id)),
-    );
+    const sources = new Set(refs.flatMap((r) => r.sources.map((s) => s.lessonId)));
+    const withoutReadAhead = courseLessons(language).map((u) => u.lesson.id).filter((id) => !sources.has(id));
+    expect(withoutReadAhead).toEqual(language === 'fi' ? ['lesson.people-and-descriptions.your-family'] : []);
     expect(new Set(refs.map((r) => r.id)).size).toBe(refs.length);
     const subset = refs.filter((r) => r.category === 'vocabulary');
     expect(subset.every((r) => r.met)).toBe(true);

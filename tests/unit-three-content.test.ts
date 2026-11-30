@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { parse } from 'csv-parse/sync';
-import { courseLessons, introductionForms, reviewBank, unitLessons } from '@/domain/course';
+import { courseLessons, introductionForms, lessonNumber, reviewBank, unitLessons } from '@/domain/course';
 import { evaluate } from '@/domain/course/interaction';
 import { validateUnit } from '@/domain/course/schema';
 
@@ -208,7 +208,7 @@ it('joins every allocated Swedish occurrence and tracks formal teaching under on
       (k) => ledger.filter((r) => r.event === k).length,
     ),
   ).toEqual([19, 2, 39, 1]);
-  const forms = courseLessons('sv').filter((u) => !['unit.daily-timetable', 'unit.cafe-and-market'].includes(u.unitId)).flatMap((u) =>
+  const forms = courseLessons('sv').filter((u) => lessonNumber(u).unit <= 3).flatMap((u) =>
     u.lesson.steps.flatMap((s) =>
       introductionForms(u, s).map((f) => ({ ...f, lesson: u.lesson.id })),
     ),

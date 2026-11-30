@@ -1,0 +1,3814 @@
+{
+  "language": "sv",
+  "courseId": "course.sv",
+  "stageId": "stage.a1-foundations",
+  "unitId": "unit.finished-events",
+  "unitTitle": "What did you do?",
+  "source": {
+    "manuscript": "docs/curriculum/swedish/authoring/unit-07-what-did-you-do-complete-specification.md",
+    "manuscriptRevision": "1.1",
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri What did you do? manuscript and curated Swedish vocabulary registry."
+  },
+  "vocabulary": [
+    {
+      "languageId": "sv",
+      "wordId": "sv-igar-6772e224",
+      "form": "i går",
+      "sense": "yesterday",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "i går",
+          "sense": "yesterday",
+          "role": "production",
+          "stepId": "step.finished-events.find-the-two-dates"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-idag-dd2154a6",
+      "form": "i dag",
+      "sense": "today",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "i dag",
+          "sense": "today",
+          "role": "production",
+          "stepId": "step.finished-events.find-the-two-dates"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-forrgar-99545ba1",
+      "form": "i förrgår",
+      "sense": "the day before yesterday",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "i förrgår",
+          "sense": "the day before yesterday",
+          "role": "recognition",
+          "stepId": "step.finished-events.find-the-two-dates"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-dag-a5baa8fe",
+      "form": "en dag",
+      "sense": "day on a calendar",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en dag",
+          "sense": "day on a calendar",
+          "role": "recognition",
+          "stepId": "step.finished-events.find-the-two-dates"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-gora-e132b6a9",
+      "form": "gör",
+      "sense": "to do an activity",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "gör",
+          "sense": "to do an activity",
+          "role": "production",
+          "stepId": "step.finished-events.ask-about-the-activity"
+        },
+        {
+          "form": "gjorde",
+          "sense": "to do an activity",
+          "role": "production",
+          "stepId": "step.finished-events.ask-about-the-activity"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-nyss-ee56e85a",
+      "form": "nyss",
+      "sense": "just now, shortly before speaking",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "nyss",
+          "sense": "just now, shortly before speaking",
+          "role": "recognition",
+          "stepId": "step.finished-events.a-recent-event"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-biljett-6072b47d",
+      "form": "en biljett",
+      "sense": "ticket to an event",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en biljett",
+          "sense": "ticket to an event",
+          "role": "recognition",
+          "stepId": "step.finished-events.watching-now-or-then"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-forut-f20aa53d",
+      "form": "förut",
+      "sense": "before, at an earlier time in one's life",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "förut",
+          "sense": "before, at an earlier time in one's life",
+          "role": "production",
+          "stepId": "step.finished-events.then-and-now"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-nu-7767d453",
+      "form": "nu",
+      "sense": "now, at present",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "nu",
+          "sense": "now, at present",
+          "role": "production",
+          "stepId": "step.finished-events.then-and-now"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-tidigare-ca8e9bab",
+      "form": "tidigare",
+      "sense": "earlier than now",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "tidigare",
+          "sense": "earlier than now",
+          "role": "recognition",
+          "stepId": "step.finished-events.two-older-time-labels"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-forr-c23719e2",
+      "form": "förr",
+      "sense": "formerly, in the past",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "förr",
+          "sense": "formerly, in the past",
+          "role": "recognition",
+          "stepId": "step.finished-events.two-older-time-labels"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-istallet-e42092fc",
+      "form": "i stället",
+      "sense": "instead of the original plan",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "i stället",
+          "sense": "instead of the original plan",
+          "role": "production",
+          "stepId": "step.finished-events.meet-someone-instead"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-traffa-37fdfb29",
+      "form": "träffade",
+      "sense": "to meet someone",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "träffade",
+          "sense": "to meet someone",
+          "role": "production",
+          "stepId": "step.finished-events.meet-someone-instead"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-andra-53b2462b",
+      "form": "ändra",
+      "sense": "to change a plan",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "ändra",
+          "sense": "to change a plan",
+          "role": "recognition",
+          "stepId": "step.finished-events.when-the-plan-changes"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-plan-432ec6b9",
+      "form": "en plan",
+      "sense": "an intended arrangement",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en plan",
+          "sense": "an intended arrangement",
+          "role": "recognition",
+          "stepId": "step.finished-events.when-the-plan-changes"
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase.ask-what-someone-did",
+      "expression": "Vad gjorde du i går?",
+      "english": "What did you do yesterday?",
+      "role": "production"
+    },
+    {
+      "id": "phrase.contrast-an-earlier-and-current-situation",
+      "expression": "Förut bodde jag … Nu bor jag …",
+      "english": "I used to live … Now I live …",
+      "role": "production"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "grammar.report-a-completed-event",
+      "expression": "Jag jobbar. / Jag jobbade.",
+      "english": "I work. / I worked.",
+      "role": "production"
+    },
+    {
+      "id": "grammar.locate-a-person-in-the-past",
+      "expression": "Lo är hemma. / Lo var hemma.",
+      "english": "Lo is at home. / Lo was at home.",
+      "role": "production"
+    },
+    {
+      "id": "grammar.negate-a-finished-event",
+      "expression": "Jag såg inte filmen.",
+      "english": "I didn’t see the film.",
+      "role": "production"
+    },
+    {
+      "id": "capability.report-a-finished-event-and-routine",
+      "expression": "Send a dated update",
+      "english": "Describe a finished event and distinguish it from a usual routine.",
+      "role": "support"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson.finished-events.date-an-event",
+      "title": "Place an event yesterday",
+      "revision": 1,
+      "minutes": [
+        8,
+        12
+      ],
+      "objective": "Tell a friend what happened yesterday and what belongs to today.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.leisure-plans.settle-an-evening"
+      ],
+      "steps": [
+        {
+          "id": "step.finished-events.start-from-the-familiar-routine",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.start-from-the-familiar-routine"
+        },
+        {
+          "id": "step.finished-events.find-the-two-dates",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-idag-dd2154a6",
+            "sv-igar-6772e224",
+            "sv-forrgar-99545ba1",
+            "sv-dag-a5baa8fe"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "In this diary today is **12 March**. **I dag** means today, the 12th. **I går** means yesterday, the 11th. **I förrgår** means the day before yesterday, the 10th. **En dag** means one day. You may also see **idag** and **igår**."
+            }
+          ],
+          "encounters": [
+            "sv-igar-6772e224",
+            "sv-idag-dd2154a6",
+            "sv-forrgar-99545ba1",
+            "sv-dag-a5baa8fe"
+          ]
+        },
+        {
+          "id": "step.finished-events.read-a-dated-caption",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.read-a-dated-caption"
+        },
+        {
+          "id": "step.finished-events.read-the-day-pass",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.read-the-day-pass"
+        },
+        {
+          "id": "step.finished-events.one-finished-shift",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "grammar.report-a-completed-event",
+            "sv-jobba-c1819b20"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "On 12 March the speaker is working now: **Jag jobbar hemma i dag**. The shift on 11 March is over: **Jag jobbade hemma i går**. In this pair, *jobbar* becomes **jobbade** for the past. This past form is also called the *preterite*. Learn the pair with the shift it describes."
+            }
+          ],
+          "encounters": [
+            "grammar.report-a-completed-event",
+            "sv-jobba-c1819b20"
+          ]
+        },
+        {
+          "id": "step.finished-events.choose-the-finished-shift",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.choose-the-finished-shift"
+        },
+        {
+          "id": "step.finished-events.move-the-shift-back-a-day",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.move-the-shift-back-a-day"
+        },
+        {
+          "id": "step.finished-events.write-todays-label",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.write-todays-label"
+        },
+        {
+          "id": "step.finished-events.send-a-colleagues-recap",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.send-a-colleagues-recap"
+        },
+        {
+          "id": "step.finished-events.yesterday-in-first-position",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "grammar.time-first-main-clause",
+            "sv-jobba-c1819b20",
+            "sv-igar-6772e224"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "File the line under its date: **I dag | jobbar | jag hemma. I går | jobbade | jag hemma.** Each two-word opening takes one place. The verb comes next in either time frame."
+            }
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.finished-events.guide-the-dated-entry",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.guide-the-dated-entry"
+        },
+        {
+          "id": "step.finished-events.date-your-own-evening-shift",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.date-your-own-evening-shift"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.finished-events.start-from-the-familiar-routine",
+          "lessonId": "lesson.finished-events.date-an-event",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "You usually work at home. Give the familiar Swedish “I work at home” statement.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag jobbar hemma",
+            "Jag arbetar hemma"
+          ],
+          "linked": [
+            "grammar.subject-first-routine",
+            "sv-jobba-c1819b20",
+            "sv-hemma-10a61d0c"
+          ],
+          "scored": [
+            "grammar.subject-first-routine"
+          ],
+          "feedback": {
+            "correct": "That gives the present routine you are about to put on a calendar.",
+            "notSure": "Jag jobbar hemma",
+            "specific": {
+              "Jag ska jobba hemma": "That gives a plan. Begin with the present routine."
+            }
+          },
+          "reviewCandidate": false
+        },
+        {
+          "id": "ex.finished-events.read-a-dated-caption",
+          "lessonId": "lesson.finished-events.date-an-event",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "The diary is open on 12 March. A photo is marked **i förrgår**. Which date does that give?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-forrgar-99545ba1",
+            "sv-dag-a5baa8fe"
+          ],
+          "scored": [
+            "sv-forrgar-99545ba1"
+          ],
+          "feedback": {
+            "correct": "Go back two days from the 12th.",
+            "notSure": "10 March",
+            "specific": {
+              "b": "That was i går.",
+              "c": "That is i dag."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "10 March"
+            },
+            {
+              "id": "b",
+              "text": "11 March"
+            },
+            {
+              "id": "c",
+              "text": "12 March"
+            }
+          ]
+        },
+        {
+          "id": "ex.finished-events.read-the-day-pass",
+          "lessonId": "lesson.finished-events.date-an-event",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "The centre marks a pass **en dag**. For how long is it valid?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-dag-a5baa8fe"
+          ],
+          "scored": [
+            "sv-dag-a5baa8fe"
+          ],
+          "feedback": {
+            "correct": "En dag gives one day of entry.",
+            "notSure": "One day",
+            "specific": {
+              "a": "A week is longer.",
+              "c": "En kväll would specify one evening."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "One week"
+            },
+            {
+              "id": "b",
+              "text": "One day"
+            },
+            {
+              "id": "c",
+              "text": "One evening only"
+            }
+          ]
+        },
+        {
+          "id": "ex.finished-events.choose-the-finished-shift",
+          "lessonId": "lesson.finished-events.date-an-event",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "It is 12 March. Which message reports the completed shift on the 11th?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "c"
+          ],
+          "linked": [
+            "grammar.report-a-completed-event",
+            "sv-jobba-c1819b20",
+            "sv-igar-6772e224"
+          ],
+          "scored": [
+            "grammar.report-a-completed-event"
+          ],
+          "feedback": {
+            "correct": "Jobbade and i går place the work on the previous day.",
+            "notSure": "Jag jobbade hemma i går.",
+            "specific": {
+              "a": "That is today’s work.",
+              "b": "That is an intention for tonight."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Jag jobbar hemma i dag."
+            },
+            {
+              "id": "b",
+              "text": "Jag ska jobba hemma i kväll."
+            },
+            {
+              "id": "c",
+              "text": "Jag jobbade hemma i går."
+            }
+          ]
+        },
+        {
+          "id": "ex.finished-events.move-the-shift-back-a-day",
+          "lessonId": "lesson.finished-events.date-an-event",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "constrained transformation",
+          "prompt": "Keep the speaker, activity and location. Change the date from today to yesterday and use the newly taught past form. Keep the person first.",
+          "stimulus": "Jag jobbar hemma i dag.",
+          "hint": null,
+          "accepted": [
+            "Jag jobbade hemma i går",
+            "Jag jobbade hemma igår"
+          ],
+          "linked": [
+            "grammar.report-a-completed-event",
+            "sv-jobba-c1819b20",
+            "sv-igar-6772e224"
+          ],
+          "scored": [
+            "grammar.report-a-completed-event",
+            "sv-jobba-c1819b20"
+          ],
+          "feedback": {
+            "correct": "Both the day and the verb have moved back.",
+            "notSure": "Jag jobbade hemma i går",
+            "specific": {
+              "Jag jobbar hemma i går": "The day is correct. For this finished shift use jobbade.",
+              "Jag jobbade hemma i dag": "The verb is past. Change the day too.",
+              "Jag jobbar hemma igår": "The day is correct. For this finished shift use jobbade.",
+              "Jag jobbade hemma idag": "The verb is past. Change the day too."
+            }
+          },
+          "reviewCandidate": false,
+          "preserve": "Keep the person, work and location.",
+          "dimensions": [
+            "date",
+            "past verb"
+          ],
+          "targetForms": {
+            "sv-jobba-c1819b20": "jobbade"
+          }
+        },
+        {
+          "id": "ex.finished-events.write-todays-label",
+          "lessonId": "lesson.finished-events.date-an-event",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "A calendar square is highlighted as the current day. Give the Swedish label meaning “today”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "I dag",
+            "Idag",
+            "idag"
+          ],
+          "linked": [
+            "sv-idag-dd2154a6"
+          ],
+          "scored": [
+            "sv-idag-dd2154a6"
+          ],
+          "feedback": {
+            "correct": "This identifies the current day.",
+            "notSure": "I dag",
+            "specific": {
+              "I går": "That would be the preceding day.",
+              "igår": "That would be the preceding day."
+            }
+          },
+          "reviewCandidate": false,
+          "targetForms": {
+            "sv-idag-dd2154a6": "i dag"
+          }
+        },
+        {
+          "id": "ex.finished-events.send-a-colleagues-recap",
+          "lessonId": "lesson.finished-events.date-an-event",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "Today is 8 May. Liv’s completed home shift is on 7 May. Tell a friend “She worked at home yesterday”. Use Swedish words for the day.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Hon jobbade hemma i går",
+            "I går jobbade hon hemma",
+            "Hon arbetade hemma i går",
+            "I går arbetade hon hemma",
+            "Hon jobbade hemma igår",
+            "igår jobbade hon hemma",
+            "Hon arbetade hemma igår",
+            "igår arbetade hon hemma"
+          ],
+          "linked": [
+            "grammar.report-a-completed-event",
+            "sv-igar-6772e224",
+            "sv-jobba-c1819b20"
+          ],
+          "scored": [
+            "grammar.report-a-completed-event",
+            "sv-igar-6772e224",
+            "sv-jobba-c1819b20"
+          ],
+          "feedback": {
+            "correct": "Your friend knows who worked, where and on which day.",
+            "notSure": "Hon jobbade hemma i går",
+            "specific": {
+              "Hon jobbar hemma i går": "The day is clear. Use jobbade for the finished shift.",
+              "Jag jobbade": "That changes the worker.",
+              "Hon jobbar hemma igår": "The day is clear. Use jobbade for the finished shift."
+            }
+          },
+          "reviewCandidate": false
+        },
+        {
+          "id": "ex.finished-events.guide-the-dated-entry",
+          "lessonId": "lesson.finished-events.date-an-event",
+          "kind": "token_build",
+          "intent": "recall",
+          "demand": "guided construction",
+          "prompt": "Group the worker’s completed shift under yesterday. The time expression moves as one tile.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "I går jobbade hon hemma"
+          ],
+          "linked": [
+            "grammar.time-first-main-clause",
+            "grammar.report-a-completed-event"
+          ],
+          "scored": [
+            "grammar.time-first-main-clause"
+          ],
+          "feedback": {
+            "correct": "[I går] [jobbade] [hon] keeps the new verb beside the date.",
+            "notSure": "I går jobbade hon hemma",
+            "specific": {},
+            "other": "I går hon jobbade → After the whole date group, place jobbade before hon."
+          },
+          "reviewCandidate": false,
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "hemma"
+            },
+            {
+              "id": "tile-2",
+              "text": "hon"
+            },
+            {
+              "id": "tile-3",
+              "text": "I går"
+            },
+            {
+              "id": "tile-4",
+              "text": "jobbade"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-3",
+              "tile-4",
+              "tile-2",
+              "tile-1"
+            ]
+          ],
+          "capitalizeFirst": true
+        },
+        {
+          "id": "ex.finished-events.date-your-own-evening-shift",
+          "lessonId": "lesson.finished-events.date-an-event",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "Your personal log gives **i går · klockan sju** for yesterday’s evening shift. It was at home. File just the fact that you worked at home. Begin with **I går**.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "I går jobbade jag hemma",
+            "I går arbetade jag hemma",
+            "igår jobbade jag hemma",
+            "igår arbetade jag hemma"
+          ],
+          "linked": [
+            "grammar.time-first-main-clause",
+            "grammar.report-a-completed-event",
+            "sv-jobba-c1819b20"
+          ],
+          "scored": [
+            "grammar.time-first-main-clause",
+            "sv-jobba-c1819b20"
+          ],
+          "feedback": {
+            "correct": "The dated entry records the completed work.",
+            "notSure": "I går jobbade jag hemma",
+            "specific": {
+              "Jag jobbade hemma i går": "This gives the event accurately. Begin this entry with the date.",
+              "I går jag jobbade hemma": "Use [I går] [jobbade] [jag].",
+              "Jag jobbade hemma igår": "This gives the event accurately. Begin this entry with the date.",
+              "igår jag jobbade hemma": "Use [I går] [jobbade] [jag]."
+            }
+          },
+          "reviewCandidate": false
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised dating and describing a finished shift.",
+        "nextRetrieval": "Reuse jobbade in the changed plan. Learn three other past forms individually in 7.2."
+      }
+    },
+    {
+      "id": "lesson.finished-events.say-what-happened",
+      "title": "Tell what happened",
+      "revision": 1,
+      "minutes": [
+        11,
+        16
+      ],
+      "objective": "Ask about yesterday and reply with one accurate detail about a finished evening.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.finished-events.date-an-event"
+      ],
+      "steps": [
+        {
+          "id": "step.finished-events.ask-about-the-activity",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "sv-gora-e132b6a9",
+            "phrase.ask-what-someone-did"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Vad gör du nu?** means “What are you doing now?” (*nu* means “now” here). **Vad gjorde du i går?** asks “What did you do yesterday?” Learn **gör → gjorde** as a pair. The question has an action, then the person: **Vad | gjorde | du …?**"
+            }
+          ],
+          "encounters": [
+            "phrase.ask-what-someone-did",
+            "sv-gora-e132b6a9"
+          ]
+        },
+        {
+          "id": "step.finished-events.understand-the-first-question",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.understand-the-first-question"
+        },
+        {
+          "id": "step.finished-events.ask-about-a-finished-day",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.ask-about-a-finished-day"
+        },
+        {
+          "id": "step.finished-events.ask-what-is-happening",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.ask-what-is-happening"
+        },
+        {
+          "id": "step.finished-events.watching-now-or-then",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-se-1741e600",
+            "sv-film-a71ce3f1",
+            "sv-biljett-6072b47d"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "A cinema stub is **en biljett**, a ticket. Owning one tells you little about what actually happened. In a live message, **Jag ser en film** means “I’m watching a film”. Afterwards, **Jag såg en film** means “I watched a film”. You used *se* in a plan. Now practise **ser → såg**. The stamp **en dag** means the ticket is valid for one day."
+            }
+          ],
+          "encounters": [
+            "sv-biljett-6072b47d",
+            "sv-se-1741e600"
+          ]
+        },
+        {
+          "id": "step.finished-events.read-the-cinema-evidence",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.read-the-cinema-evidence"
+        },
+        {
+          "id": "step.finished-events.caption-a-live-screening",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.caption-a-live-screening"
+        },
+        {
+          "id": "step.finished-events.at-home-now-or-then",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "sv-vara-a02d9458",
+            "grammar.locate-a-person-in-the-past"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Lo är hemma** means “Lo is at home”. **Lo var hemma** means “Lo was at home”. Learn **är → var** for this change. Read **Var bor du?** as “Where do you live?” Here *var* asks for a place. In **Jag var hemma** the same spelling supplies the past of *är*."
+            }
+          ],
+          "encounters": [
+            "grammar.locate-a-person-in-the-past",
+            "sv-vara-a02d9458"
+          ]
+        },
+        {
+          "id": "step.finished-events.separate-the-two-vars",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.separate-the-two-vars"
+        },
+        {
+          "id": "step.finished-events.tell-where-lo-was",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.tell-where-lo-was"
+        },
+        {
+          "id": "step.finished-events.a-recent-event",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-nyss-ee56e85a",
+            "sv-kvall-156bfd99"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Jag såg en film nyss** means “I watched a film just now”. **Nyss** puts it shortly before the message. **I går kväll** means “yesterday evening”. In this time expression use **kväll** without *en*."
+            }
+          ],
+          "encounters": [
+            "sv-nyss-ee56e85a",
+            "sv-kvall-156bfd99"
+          ]
+        },
+        {
+          "id": "step.finished-events.which-event-just-ended",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.which-event-just-ended"
+        },
+        {
+          "id": "step.finished-events.find-the-missing-time-word",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.find-the-missing-time-word"
+        },
+        {
+          "id": "step.finished-events.ask-the-projectionist",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.ask-the-projectionist"
+        },
+        {
+          "id": "step.finished-events.hear-a-finished-evening",
+          "required": false,
+          "kind": "spoken_note",
+          "linked": [
+            "sv-se-1741e600",
+            "sv-gora-e132b6a9"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "When you later hear **ser** and **såg**, listen to the vowel as well as the end of the word. With **gör** and **gjorde**, listen to the rhythm of the whole verb. You can answer the diary questions from the written facts today."
+            }
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.finished-events.locate-the-absent-friend",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.locate-the-absent-friend"
+        },
+        {
+          "id": "step.finished-events.reply-after-a-film",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.reply-after-a-film"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.finished-events.understand-the-first-question",
+          "lessonId": "lesson.finished-events.say-what-happened",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "A friend texts **Vad gjorde du i går?** What sort of reply would help?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-gora-e132b6a9",
+            "phrase.ask-what-someone-did"
+          ],
+          "scored": [
+            "phrase.ask-what-someone-did"
+          ],
+          "feedback": {
+            "correct": "Gjorde asks about the completed activity.",
+            "notSure": "The activity you did yesterday",
+            "specific": {
+              "a": "That would be a future plan.",
+              "c": "A home address would answer a different question."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "A suggestion for tomorrow"
+            },
+            {
+              "id": "b",
+              "text": "The activity you did yesterday"
+            },
+            {
+              "id": "c",
+              "text": "Your present address"
+            }
+          ]
+        },
+        {
+          "id": "ex.finished-events.ask-about-a-finished-day",
+          "lessonId": "lesson.finished-events.say-what-happened",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "constrained transformation",
+          "prompt": "Keep the question word and the other person. Change the question about now to a question about yesterday. Here nu means “now”.",
+          "stimulus": "Vad gör du nu?",
+          "hint": null,
+          "accepted": [
+            "Vad gjorde du i går",
+            "Vad gjorde du igår"
+          ],
+          "linked": [
+            "phrase.ask-what-someone-did",
+            "sv-gora-e132b6a9"
+          ],
+          "scored": [
+            "phrase.ask-what-someone-did",
+            "sv-gora-e132b6a9"
+          ],
+          "feedback": {
+            "correct": "Gjorde and i går put the question in the past.",
+            "notSure": "Vad gjorde du i går",
+            "specific": {
+              "Vad gör du i går": "You have changed the time. Use gjorde to ask about the completed day.",
+              "Vad gör du igår": "You have changed the time. Use gjorde to ask about the completed day."
+            }
+          },
+          "reviewCandidate": false,
+          "preserve": "Ask about the same person and activity.",
+          "dimensions": [
+            "past question"
+          ],
+          "targetForms": {
+            "sv-gora-e132b6a9": "gjorde"
+          }
+        },
+        {
+          "id": "ex.finished-events.ask-what-is-happening",
+          "lessonId": "lesson.finished-events.say-what-happened",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "Your friend is online right now. Complete the Swedish question about their current activity: **Vad ___ du nu?**",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "gör"
+          ],
+          "linked": [
+            "sv-gora-e132b6a9"
+          ],
+          "scored": [
+            "sv-gora-e132b6a9"
+          ],
+          "feedback": {
+            "correct": "Gör asks what is happening now.",
+            "notSure": "gör",
+            "specific": {
+              "Gjorde": "That would ask what they did.",
+              "Gor": "Keep ö."
+            }
+          },
+          "reviewCandidate": false
+        },
+        {
+          "id": "ex.finished-events.read-the-cinema-evidence",
+          "lessonId": "lesson.finished-events.say-what-happened",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "On a table are **en biljett** and a friend’s message **Jag såg en film**. What is on the table, and what establishes that the person watched the film?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-se-1741e600",
+            "sv-biljett-6072b47d",
+            "grammar.report-a-completed-event"
+          ],
+          "scored": [
+            "sv-se-1741e600",
+            "sv-biljett-6072b47d"
+          ],
+          "feedback": {
+            "correct": "En biljett names a ticket. Såg reports watching as an event that happened.",
+            "notSure": "A ticket, with the finished event reported by the message",
+            "specific": {
+              "a": "You identified the ticket. It can go unused.",
+              "c": "The message does give the finished event. En biljett names a ticket."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "A ticket that proves they watched the film"
+            },
+            {
+              "id": "b",
+              "text": "A ticket, with the finished event reported by the message"
+            },
+            {
+              "id": "c",
+              "text": "A timetable, with the finished event reported by the message"
+            }
+          ],
+          "dimensionsByAnswer": {
+            "a": {
+              "Ticket identity": "demonstrated",
+              "Source of finished event": "difficulty"
+            },
+            "b": {
+              "Ticket identity": "demonstrated",
+              "Source of finished event": "demonstrated"
+            },
+            "c": {
+              "Ticket identity": "difficulty",
+              "Source of finished event": "demonstrated"
+            }
+          },
+          "targetDimensions": {
+            "sv-biljett-6072b47d": "Ticket identity",
+            "sv-se-1741e600": "Source of finished event"
+          },
+          "targetForms": {
+            "sv-biljett-6072b47d": "en biljett",
+            "sv-se-1741e600": "såg"
+          }
+        },
+        {
+          "id": "ex.finished-events.caption-a-live-screening",
+          "lessonId": "lesson.finished-events.say-what-happened",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "A friend asks what you are doing while the film is on. Complete **Jag ___ en film** with the present form of “watch”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "ser"
+          ],
+          "linked": [
+            "sv-se-1741e600"
+          ],
+          "scored": [
+            "sv-se-1741e600"
+          ],
+          "feedback": {
+            "correct": "Ser gives the activity in progress. You can pause here before looking at where someone was.",
+            "notSure": "ser",
+            "specific": {
+              "Se": "That is the base action in ska se.",
+              "Såg": "That places it in the past."
+            }
+          },
+          "reviewCandidate": false,
+          "targetForms": {
+            "sv-se-1741e600": "ser"
+          }
+        },
+        {
+          "id": "ex.finished-events.separate-the-two-vars",
+          "lessonId": "lesson.finished-events.say-what-happened",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "Read both messages in order: **Var bor du? Jag var hemma.** What does var do in each?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "grammar.locate-a-person-in-the-past",
+            "sv-vara-a02d9458",
+            "phrase.ask-where-someone-lives"
+          ],
+          "scored": [
+            "grammar.locate-a-person-in-the-past"
+          ],
+          "feedback": {
+            "correct": "The first var asks for a place. The second var supplies the past of är.",
+            "notSure": "Asks “where”, then tells where someone was",
+            "specific": {
+              "b": "Var bor du? asks where someone lives.",
+              "c": "Jag var hemma reports an earlier location."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Asks “where”, then tells where someone was"
+            },
+            {
+              "id": "b",
+              "text": "Tells where someone was both times"
+            },
+            {
+              "id": "c",
+              "text": "Asks “where” both times"
+            }
+          ]
+        },
+        {
+          "id": "ex.finished-events.tell-where-lo-was",
+          "lessonId": "lesson.finished-events.say-what-happened",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "constrained transformation",
+          "prompt": "Keep Lo and the location. Change this report to the past, for yesterday’s finished evening.",
+          "stimulus": "Lo är hemma.",
+          "hint": null,
+          "accepted": [
+            "Lo var hemma",
+            "Lo var hemma i går",
+            "Lo var hemma igår"
+          ],
+          "linked": [
+            "sv-vara-a02d9458",
+            "grammar.locate-a-person-in-the-past"
+          ],
+          "scored": [
+            "grammar.locate-a-person-in-the-past",
+            "sv-vara-a02d9458"
+          ],
+          "feedback": {
+            "correct": "Var places Lo at home at that earlier time.",
+            "notSure": "Lo var hemma",
+            "specific": {
+              "Lo var bor": "Use the verb var with the location.",
+              "Lo är hemma": "That reports the present."
+            }
+          },
+          "reviewCandidate": false,
+          "preserve": "Keep Lo and the place.",
+          "dimensions": [
+            "past of vara"
+          ],
+          "targetForms": {
+            "sv-vara-a02d9458": "var"
+          }
+        },
+        {
+          "id": "ex.finished-events.which-event-just-ended",
+          "lessonId": "lesson.finished-events.say-what-happened",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "One friend says **Jag såg en film i går kväll**. Another says **Jag såg en film nyss**. Who has only just finished?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-nyss-ee56e85a",
+            "sv-kvall-156bfd99"
+          ],
+          "scored": [
+            "sv-nyss-ee56e85a"
+          ],
+          "feedback": {
+            "correct": "Nyss places the event shortly before the message.",
+            "notSure": "The second friend",
+            "specific": {
+              "a": "I går kväll places it yesterday evening."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "The first friend"
+            },
+            {
+              "id": "b",
+              "text": "The second friend"
+            }
+          ]
+        },
+        {
+          "id": "ex.finished-events.find-the-missing-time-word",
+          "lessonId": "lesson.finished-events.say-what-happened",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "You know the film was yesterday evening. Finish the time expression **i går ___** with the word for evening.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "kväll"
+          ],
+          "linked": [
+            "sv-kvall-156bfd99"
+          ],
+          "scored": [
+            "sv-kvall-156bfd99"
+          ],
+          "feedback": {
+            "correct": "I går kväll gives the part of yesterday.",
+            "notSure": "kväll",
+            "specific": {
+              "En kväll": "In this expression use bare kväll."
+            }
+          },
+          "reviewCandidate": false
+        },
+        {
+          "id": "ex.finished-events.ask-the-projectionist",
+          "lessonId": "lesson.finished-events.say-what-happened",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "The screening was yesterday. Ask the projectionist directly what they did yesterday.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vad gjorde du i går",
+            "Vad gjorde du igår"
+          ],
+          "linked": [
+            "phrase.ask-what-someone-did",
+            "sv-gora-e132b6a9"
+          ],
+          "scored": [
+            "phrase.ask-what-someone-did",
+            "sv-gora-e132b6a9"
+          ],
+          "feedback": {
+            "correct": "They can now tell you what they actually did.",
+            "notSure": "Vad gjorde du i går",
+            "specific": {
+              "Vad gör du nu": "That asks about now.",
+              "Gjorde du": "Ask for the activity with vad."
+            }
+          },
+          "reviewCandidate": false
+        },
+        {
+          "id": "ex.finished-events.locate-the-absent-friend",
+          "lessonId": "lesson.finished-events.say-what-happened",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "Your friend Mira stayed at home yesterday. Someone asks where Mira was. Reply with her name and a complete Swedish statement.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Mira var hemma",
+            "Mira var hemma i går",
+            "I går var Mira hemma",
+            "Mira var hemma igår",
+            "igår var Mira hemma"
+          ],
+          "linked": [
+            "sv-vara-a02d9458",
+            "grammar.locate-a-person-in-the-past"
+          ],
+          "scored": [
+            "grammar.locate-a-person-in-the-past",
+            "sv-vara-a02d9458"
+          ],
+          "feedback": {
+            "correct": "The reply locates Mira at the time in question.",
+            "notSure": "Mira var hemma",
+            "specific": {
+              "Var bor Mira": "That asks where she lives.",
+              "Mira är hemma": "Use var for the finished evening."
+            }
+          },
+          "reviewCandidate": false
+        },
+        {
+          "id": "ex.finished-events.reply-after-a-film",
+          "lessonId": "lesson.finished-events.say-what-happened",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "Today is Sunday. On Saturday evening you watched a film from start to finish. A friend asks what you did. Reply in the first person with the taught past form for watching.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag såg en film",
+            "Jag såg en film i går",
+            "Jag såg en film i går kväll",
+            "I går kväll såg jag en film",
+            "Jag såg film",
+            "Jag såg en film igår",
+            "Jag såg en film igår kväll",
+            "igår kväll såg jag en film"
+          ],
+          "linked": [
+            "grammar.report-a-completed-event",
+            "sv-se-1741e600"
+          ],
+          "scored": [
+            "grammar.report-a-completed-event",
+            "sv-se-1741e600"
+          ],
+          "feedback": {
+            "correct": "Your reply tells your friend what happened.",
+            "notSure": "Jag såg en film",
+            "specific": {
+              "Jag ska se en film": "That gives a plan.",
+              "Jag ser en film": "For the finished screening, use såg.",
+              "Sag": "Keep å in såg."
+            }
+          },
+          "reviewCandidate": false
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised asking what happened and replying with a past form.",
+        "nextRetrieval": "Use såg and var to separate a plan from an outcome in 7.4–5. The stage check in Unit 9 returns to these verb pairs."
+      }
+    },
+    {
+      "id": "lesson.finished-events.describe-a-former-habit",
+      "title": "Describe a former routine",
+      "revision": 1,
+      "minutes": [
+        8,
+        12
+      ],
+      "objective": "Help an old acquaintance distinguish your earlier home or routine from the current one.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.finished-events.say-what-happened"
+      ],
+      "steps": [
+        {
+          "id": "step.finished-events.then-and-now",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-forut-f20aa53d",
+            "sv-nu-7767d453",
+            "sv-bo-fa2044ca"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "A friend has moved. **Förut** points to an earlier period; **nu** means “now”. **Jag bor i Lund** is the current home. **Jag bodde i Gävle** gives an earlier home. Learn **bor → bodde** with the place it describes."
+            }
+          ],
+          "encounters": [
+            "sv-forut-f20aa53d",
+            "sv-nu-7767d453",
+            "sv-bo-fa2044ca"
+          ]
+        },
+        {
+          "id": "step.finished-events.compare-two-homes",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "phrase.contrast-an-earlier-and-current-situation",
+            "grammar.time-first-main-clause",
+            "sv-bo-fa2044ca"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Förut bodde jag i Gävle. Nu bor jag i Lund.** The first line looks back; the second places you now. English might say “I used to live in Gävle”. In Swedish, the earlier period and the past verb do that work together."
+            }
+          ],
+          "encounters": [
+            "phrase.contrast-an-earlier-and-current-situation"
+          ]
+        },
+        {
+          "id": "step.finished-events.find-the-current-home",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.find-the-current-home"
+        },
+        {
+          "id": "step.finished-events.two-older-time-labels",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-tidigare-ca8e9bab",
+            "sv-forr-c23719e2"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Tidigare jobbade jag ofta hemma** means “I often worked at home earlier”. **Förr bodde jag i Lund** means “I lived in Lund in the past”. Read both as looking back in these accounts."
+            }
+          ],
+          "encounters": [
+            "sv-tidigare-ca8e9bab",
+            "sv-forr-c23719e2"
+          ]
+        },
+        {
+          "id": "step.finished-events.read-life-periods",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.read-life-periods"
+        },
+        {
+          "id": "step.finished-events.turn-a-current-address-into-history",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.turn-a-current-address-into-history"
+        },
+        {
+          "id": "step.finished-events.give-an-old-routine",
+          "required": true,
+          "kind": "phrase_intro",
+          "linked": [
+            "phrase.contrast-an-earlier-and-current-situation",
+            "sv-ofta-8b49fcb5",
+            "sv-jobba-c1819b20",
+            "sv-ga-0dffbd99",
+            "sv-hemma-10a61d0c",
+            "sv-morgon-fc9ee3ec"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Förut jobbade jag ofta på kvällen. Nu jobbar jag på morgonen.** “I often worked in the evening before. Now I work in the morning.” You can also use the person first: **Jag går till jobbet nu** (“I walk to work now”). The diary picture marked **en morgon** means “a morning”."
+            }
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.finished-events.state-the-former-habit",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.state-the-former-habit"
+        },
+        {
+          "id": "step.finished-events.give-the-old-work-location",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.give-the-old-work-location"
+        },
+        {
+          "id": "step.finished-events.two-postcards-after-a-move",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.two-postcards-after-a-move"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.finished-events.find-the-current-home",
+          "lessonId": "lesson.finished-events.describe-a-former-habit",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "A friend writes **Förut bodde jag i Lund. Nu bor jag i Gävle.** Which city should you visit to see them at home now?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-forut-f20aa53d",
+            "sv-nu-7767d453",
+            "sv-bo-fa2044ca",
+            "phrase.contrast-an-earlier-and-current-situation"
+          ],
+          "scored": [
+            "phrase.contrast-an-earlier-and-current-situation"
+          ],
+          "feedback": {
+            "correct": "Nu bor jag gives the current home, Gävle.",
+            "notSure": "Gävle",
+            "specific": {
+              "a": "Förut bodde jag places Lund in the earlier period."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Lund"
+            },
+            {
+              "id": "b",
+              "text": "Gävle"
+            }
+          ]
+        },
+        {
+          "id": "ex.finished-events.read-life-periods",
+          "lessonId": "lesson.finished-events.describe-a-former-habit",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "pair recognition",
+          "prompt": "Pair the beginnings of these captions with the supplied meaning.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a",
+            "b",
+            "c"
+          ],
+          "linked": [
+            "sv-nu-7767d453",
+            "sv-forr-c23719e2",
+            "sv-tidigare-ca8e9bab",
+            "sv-bo-fa2044ca"
+          ],
+          "scored": [
+            "sv-nu-7767d453",
+            "sv-forr-c23719e2",
+            "sv-tidigare-ca8e9bab"
+          ],
+          "feedback": {
+            "correct": "The time expression and verb together identify the period.",
+            "notSure": "a–y, b–z, c–x",
+            "specific": {}
+          },
+          "reviewCandidate": false,
+          "capacity": 3,
+          "feedbackSide": "left",
+          "showBoardSummary": true,
+          "pairs": [
+            {
+              "id": "a",
+              "left": "a",
+              "right": "y",
+              "leftText": "Nu bor jag här",
+              "rightText": "I live here now",
+              "target": "sv-nu-7767d453",
+              "sense": "I live here now",
+              "feedback": "current home.",
+              "reveal": "Nu bor jag här — I live here now",
+              "form": "nu"
+            },
+            {
+              "id": "b",
+              "left": "b",
+              "right": "z",
+              "leftText": "Förr bodde jag här",
+              "rightText": "I lived here in the past",
+              "target": "sv-forr-c23719e2",
+              "sense": "I lived here in the past",
+              "feedback": "former home.",
+              "reveal": "Förr bodde jag här — I lived here in the past",
+              "form": "förr"
+            },
+            {
+              "id": "c",
+              "left": "c",
+              "right": "x",
+              "leftText": "Jag jobbade här tidigare",
+              "rightText": "I worked here earlier",
+              "target": "sv-tidigare-ca8e9bab",
+              "sense": "I worked here earlier",
+              "feedback": "earlier work.",
+              "reveal": "Jag jobbade här tidigare — I worked here earlier",
+              "form": "tidigare"
+            }
+          ]
+        },
+        {
+          "id": "ex.finished-events.turn-a-current-address-into-history",
+          "lessonId": "lesson.finished-events.describe-a-former-habit",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "constrained transformation",
+          "prompt": "The speaker has moved away. Keep the person and city. Rewrite the statement beginning with Förut and reporting their former home.",
+          "stimulus": "Jag bor i Visby.",
+          "hint": null,
+          "accepted": [
+            "Förut bodde jag i Visby"
+          ],
+          "linked": [
+            "phrase.contrast-an-earlier-and-current-situation",
+            "sv-bo-fa2044ca",
+            "grammar.time-first-main-clause"
+          ],
+          "scored": [
+            "phrase.contrast-an-earlier-and-current-situation",
+            "sv-bo-fa2044ca"
+          ],
+          "feedback": {
+            "correct": "Förut is followed by bodde and then jag.",
+            "notSure": "Förut bodde jag i Visby",
+            "specific": {
+              "Förut bor jag": "Use the taught past form bodde.",
+              "Förut jag bodde": "Keep [Förut] [bodde] [jag]."
+            }
+          },
+          "reviewCandidate": false,
+          "preserve": "Keep the person and place.",
+          "dimensions": [
+            "past of bo"
+          ],
+          "targetForms": {
+            "sv-bo-fa2044ca": "bodde"
+          }
+        },
+        {
+          "id": "ex.finished-events.state-the-former-habit",
+          "lessonId": "lesson.finished-events.describe-a-former-habit",
+          "kind": "token_build",
+          "intent": "recall",
+          "demand": "guided construction",
+          "prompt": "Give the earlier work habit with the period first. Each time expression stays together.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Förut jobbade jag ofta på kvällen"
+          ],
+          "linked": [
+            "phrase.contrast-an-earlier-and-current-situation",
+            "sv-ofta-8b49fcb5",
+            "grammar.time-first-main-clause"
+          ],
+          "scored": [
+            "grammar.time-first-main-clause"
+          ],
+          "feedback": {
+            "correct": "Förut sets the period and ofta gives the frequency.",
+            "notSure": "Förut jobbade jag ofta på kvällen",
+            "specific": {},
+            "other": "Place jobbade after Förut and put ofta after jag in this line."
+          },
+          "reviewCandidate": false,
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "på kvällen"
+            },
+            {
+              "id": "tile-2",
+              "text": "jag"
+            },
+            {
+              "id": "tile-3",
+              "text": "Förut"
+            },
+            {
+              "id": "tile-4",
+              "text": "ofta"
+            },
+            {
+              "id": "tile-5",
+              "text": "jobbade"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-3",
+              "tile-5",
+              "tile-2",
+              "tile-4",
+              "tile-1"
+            ]
+          ],
+          "capitalizeFirst": true
+        },
+        {
+          "id": "ex.finished-events.give-the-old-work-location",
+          "lessonId": "lesson.finished-events.describe-a-former-habit",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "You often worked at home during your earlier job. Tell your friend that fact in Swedish.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Förut jobbade jag ofta hemma",
+            "Jag jobbade ofta hemma förut",
+            "Tidigare jobbade jag ofta hemma",
+            "Jag jobbade ofta hemma tidigare"
+          ],
+          "linked": [
+            "phrase.contrast-an-earlier-and-current-situation",
+            "sv-jobba-c1819b20",
+            "sv-ofta-8b49fcb5"
+          ],
+          "scored": [
+            "phrase.contrast-an-earlier-and-current-situation"
+          ],
+          "feedback": {
+            "correct": "Your friend has the earlier work pattern.",
+            "notSure": "Förut jobbade jag ofta hemma",
+            "specific": {
+              "Nu jobbar jag ofta hemma": "That describes now.",
+              "Jag jobbade hemma": "Add often to give the frequency."
+            }
+          },
+          "reviewCandidate": false
+        },
+        {
+          "id": "ex.finished-events.two-postcards-after-a-move",
+          "lessonId": "lesson.finished-events.describe-a-former-habit",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "A former neighbour asks where you lived before and where you live now. Your old address was in Umeå. Your current address is in Lund. Reply in one or two Swedish statements with both period and place clear.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Förut bodde jag i Umeå. Nu bor jag i Lund",
+            "Jag bodde i Umeå förut. Nu bor jag i Lund",
+            "Förut bodde jag i Umeå men nu bor jag i Lund",
+            "Jag bor i Lund nu. Förut bodde jag i Umeå",
+            "Jag bodde i Umeå och nu bor jag i Lund",
+            "Jag bodde i Umeå. Nu bor jag i Lund"
+          ],
+          "linked": [
+            "phrase.contrast-an-earlier-and-current-situation",
+            "sv-bo-fa2044ca",
+            "sv-forut-f20aa53d",
+            "sv-nu-7767d453"
+          ],
+          "scored": [
+            "phrase.contrast-an-earlier-and-current-situation",
+            "sv-bo-fa2044ca",
+            "sv-forut-f20aa53d",
+            "sv-nu-7767d453"
+          ],
+          "feedback": {
+            "correct": "The reader can distinguish the old address from the present home.",
+            "notSure": "Förut bodde jag i Umeå. Nu bor jag i Lund",
+            "specific": {
+              "Förut bodde jag i Lund": "Lund is the current city.",
+              "Förut bor jag i Umeå": "Keep the earlier city and use bodde.",
+              "Only one city": "Add the other period."
+            }
+          },
+          "reviewCandidate": false
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised contrasting an earlier home or routine with the present.",
+        "nextRetrieval": "Compare the usual situation with a one-off change in 7.5, then revisit a before-and-after profile in Unit 9."
+      }
+    },
+    {
+      "id": "lesson.finished-events.explain-a-changed-plan",
+      "title": "Explain a change of plan",
+      "revision": 1,
+      "minutes": [
+        8,
+        13
+      ],
+      "objective": "Tell a friend which part of an outing fell through and what happened instead.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.finished-events.describe-a-former-habit"
+      ],
+      "steps": [
+        {
+          "id": "step.finished-events.when-the-plan-changes",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-plan-432ec6b9",
+            "sv-andra-53b2462b"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**En plan** is an arrangement you intend to carry out. A message before Friday says **Vi ska se en film på fredag**. Then someone asks **Kan vi ändra tiden?** (“Can we change the time?”). **Ändra** means “change”. The messages still tell us only what people were planning."
+            }
+          ],
+          "encounters": [
+            "sv-andra-53b2462b",
+            "sv-plan-432ec6b9"
+          ]
+        },
+        {
+          "id": "step.finished-events.read-a-change-request",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.read-a-change-request"
+        },
+        {
+          "id": "step.finished-events.refer-to-the-planned-film",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "sv-film-a71ce3f1",
+            "grammar.known-singular-reference"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**En film → filmen.** First someone mentions a film; afterwards everyone knows which film. **Vi såg filmen** means “We saw the film”. You have used *filmer* for more than one; **filmen** is this one known film."
+            }
+          ],
+          "encounters": [
+            "sv-film-a71ce3f1"
+          ]
+        },
+        {
+          "id": "step.finished-events.make-the-film-known",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.make-the-film-known"
+        },
+        {
+          "id": "step.finished-events.report-what-fell-through",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "grammar.negate-a-finished-event",
+            "grammar.subject-first-negation",
+            "sv-se-1741e600"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Before Friday: **Vi ska se en film**. After Friday: **Vi såg inte filmen. Vi jobbade.** “We didn’t see the film. We worked.” In a sentence starting with *vi*, put **inte** after the past verb, just as you did after a present verb."
+            }
+          ],
+          "encounters": [
+            "grammar.negate-a-finished-event"
+          ]
+        },
+        {
+          "id": "step.finished-events.deny-the-screening",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.deny-the-screening"
+        },
+        {
+          "id": "step.finished-events.meet-someone-instead",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-traffa-37fdfb29",
+            "sv-istallet-e42092fc",
+            "sv-men-154f6e0c"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Träffa** means “meet someone”. A supplied present example is **Jag träffar Lo**. For a finished meeting, say **Jag träffade Lo**. If that happened instead of the film, say **Jag träffade Lo i stället**. The words **i stället** tell the reader this was the replacement. You can link the facts: **Vi såg inte filmen, men vi träffade Lo.**"
+            }
+          ],
+          "encounters": [
+            "sv-istallet-e42092fc",
+            "sv-traffa-37fdfb29"
+          ]
+        },
+        {
+          "id": "step.finished-events.identify-the-real-outing",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.identify-the-real-outing"
+        },
+        {
+          "id": "step.finished-events.replace-work-with-a-meeting",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.replace-work-with-a-meeting"
+        },
+        {
+          "id": "step.finished-events.correct-a-rumour",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.correct-a-rumour"
+        },
+        {
+          "id": "step.finished-events.tell-the-friend-what-replaced-it",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.tell-the-friend-what-replaced-it"
+        },
+        {
+          "id": "step.finished-events.reply-to-the-old-invitation",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.reply-to-the-old-invitation"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.finished-events.read-a-change-request",
+          "lessonId": "lesson.finished-events.explain-a-changed-plan",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "Before the outing a friend asks **Kan vi ändra tiden?** What do you know?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-andra-53b2462b",
+            "sv-plan-432ec6b9"
+          ],
+          "scored": [
+            "sv-andra-53b2462b"
+          ],
+          "feedback": {
+            "correct": "Ändra tiden is a request about changing the time. The result is still unknown.",
+            "notSure": "Someone wants to change the time",
+            "specific": {
+              "a": "A request before the outing does not settle what happened.",
+              "c": "A request before the outing does not settle what happened."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "The film was cancelled"
+            },
+            {
+              "id": "b",
+              "text": "Someone wants to change the time"
+            },
+            {
+              "id": "c",
+              "text": "Everyone already saw the film"
+            }
+          ]
+        },
+        {
+          "id": "ex.finished-events.make-the-film-known",
+          "lessonId": "lesson.finished-events.explain-a-changed-plan",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "constrained transformation",
+          "prompt": "Keep the same people, action and finished event. Change “a film” into “the film” both speakers already know.",
+          "stimulus": "Vi såg en film.",
+          "hint": null,
+          "accepted": [
+            "Vi såg filmen"
+          ],
+          "linked": [
+            "sv-film-a71ce3f1",
+            "grammar.known-singular-reference",
+            "sv-se-1741e600"
+          ],
+          "scored": [
+            "sv-film-a71ce3f1",
+            "grammar.known-singular-reference"
+          ],
+          "feedback": {
+            "correct": "Filmen points back to the particular film.",
+            "notSure": "Vi såg filmen",
+            "specific": {
+              "Vi såg filmer": "That would be several films.",
+              "Vi såg film": "Use filmen for the one already mentioned."
+            }
+          },
+          "reviewCandidate": false,
+          "preserve": "Keep the same film.",
+          "dimensions": [
+            "known form"
+          ],
+          "targetForms": {
+            "sv-film-a71ce3f1": "filmen"
+          }
+        },
+        {
+          "id": "ex.finished-events.deny-the-screening",
+          "lessonId": "lesson.finished-events.explain-a-changed-plan",
+          "kind": "token_build",
+          "intent": "recall",
+          "demand": "guided construction",
+          "prompt": "Tell your friend you did not see that film. Start with the people.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vi såg inte filmen"
+          ],
+          "linked": [
+            "grammar.negate-a-finished-event",
+            "grammar.subject-first-negation",
+            "sv-film-a71ce3f1"
+          ],
+          "scored": [
+            "grammar.negate-a-finished-event"
+          ],
+          "feedback": {
+            "correct": "Vi names the people, såg gives past time and inte rules out seeing the film.",
+            "notSure": "Vi såg inte filmen",
+            "specific": {},
+            "other": "Vi inte såg filmen → Put inte after såg here."
+          },
+          "reviewCandidate": false,
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "filmen"
+            },
+            {
+              "id": "tile-2",
+              "text": "inte"
+            },
+            {
+              "id": "tile-3",
+              "text": "Vi"
+            },
+            {
+              "id": "tile-4",
+              "text": "såg"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-3",
+              "tile-4",
+              "tile-2",
+              "tile-1"
+            ]
+          ],
+          "capitalizeFirst": true
+        },
+        {
+          "id": "ex.finished-events.identify-the-real-outing",
+          "lessonId": "lesson.finished-events.explain-a-changed-plan",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "Thursday plan: **Vi ska se en film på fredag.** Saturday message: **Vi såg inte filmen. Vi träffade Lo i stället.** What actually happened on Friday?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-traffa-37fdfb29",
+            "sv-istallet-e42092fc",
+            "grammar.negate-a-finished-event"
+          ],
+          "scored": [
+            "sv-traffa-37fdfb29",
+            "sv-istallet-e42092fc"
+          ],
+          "feedback": {
+            "correct": "Träffade reports the meeting. Inte rules out the film.",
+            "notSure": "They met Lo in place of seeing the film",
+            "specific": {
+              "a": "The film is explicitly ruled out.",
+              "c": "Träffade reports a finished meeting."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "They watched the film with Lo"
+            },
+            {
+              "id": "b",
+              "text": "They met Lo in place of seeing the film"
+            },
+            {
+              "id": "c",
+              "text": "They only plan to meet Lo later"
+            }
+          ]
+        },
+        {
+          "id": "ex.finished-events.replace-work-with-a-meeting",
+          "lessonId": "lesson.finished-events.explain-a-changed-plan",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "constrained transformation",
+          "prompt": "Keep yesterday, the two speakers and the replacement meaning. Change their completed activity from working to meeting Sam. Use träffade.",
+          "stimulus": "I går jobbade vi i stället.",
+          "hint": null,
+          "accepted": [
+            "I går träffade vi Sam i stället",
+            "Vi träffade Sam i stället i går",
+            "igår träffade vi Sam i stället",
+            "I går träffade vi Sam istället",
+            "igår träffade vi Sam istället",
+            "Vi träffade Sam i stället igår",
+            "Vi träffade Sam istället i går",
+            "Vi träffade Sam istället igår"
+          ],
+          "linked": [
+            "grammar.report-a-completed-event",
+            "sv-traffa-37fdfb29",
+            "sv-istallet-e42092fc"
+          ],
+          "scored": [
+            "grammar.report-a-completed-event"
+          ],
+          "feedback": {
+            "correct": "The new outcome is a completed meeting with Sam.",
+            "notSure": "I går träffade vi Sam i stället",
+            "specific": {
+              "Vi ska träffa Sam": "That makes a new plan.",
+              "I går vi träffade": "Keep the verb beside the opening.",
+              "igår vi träffade": "Keep the verb beside the opening."
+            }
+          },
+          "reviewCandidate": false,
+          "preserve": "Keep the speakers.",
+          "dimensions": [
+            "actual event",
+            "past verb"
+          ]
+        },
+        {
+          "id": "ex.finished-events.correct-a-rumour",
+          "lessonId": "lesson.finished-events.explain-a-changed-plan",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "Someone thinks you and Kim saw the film you had arranged to see. Tell them “We didn’t see the film”. Start with “we” and name the known film.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vi såg inte filmen"
+          ],
+          "linked": [
+            "grammar.negate-a-finished-event",
+            "sv-film-a71ce3f1",
+            "grammar.known-singular-reference"
+          ],
+          "scored": [
+            "grammar.negate-a-finished-event",
+            "sv-film-a71ce3f1"
+          ],
+          "feedback": {
+            "correct": "You ruled out the particular screening with a past negative.",
+            "notSure": "Vi såg inte filmen",
+            "specific": {
+              "Vi inte såg filmen": "Vi såg inte … .",
+              "Vi såg inte en film": "Both people know the film. Use filmen."
+            }
+          },
+          "reviewCandidate": false
+        },
+        {
+          "id": "ex.finished-events.tell-the-friend-what-replaced-it",
+          "lessonId": "lesson.finished-events.explain-a-changed-plan",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "Yesterday you had planned to watch a film. In fact, you met Mira instead. In Swedish tell a friend what you actually did, using the expression for “instead”. A single sentence is enough.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag träffade Mira i stället",
+            "I stället träffade jag Mira",
+            "Jag såg inte filmen. Jag träffade Mira i stället",
+            "Jag träffade Mira i stället i går",
+            "Jag träffade Mira istället",
+            "istället träffade jag Mira",
+            "Jag såg inte filmen. Jag träffade Mira istället",
+            "Jag träffade Mira i stället igår",
+            "Jag träffade Mira istället i går",
+            "Jag träffade Mira istället igår"
+          ],
+          "linked": [
+            "grammar.report-a-completed-event",
+            "sv-traffa-37fdfb29",
+            "sv-istallet-e42092fc"
+          ],
+          "scored": [
+            "grammar.report-a-completed-event",
+            "sv-traffa-37fdfb29",
+            "sv-istallet-e42092fc"
+          ],
+          "feedback": {
+            "correct": "Your friend knows what replaced the outing.",
+            "notSure": "Jag träffade Mira i stället",
+            "specific": {
+              "Jag ska träffa Mira": "That leaves the meeting in the future.",
+              "Jag såg filmen": "That repeats the intended activity.",
+              "Jag träffade Mira": "The event works. Add i stället for the requested contrast."
+            }
+          },
+          "reviewCandidate": false
+        },
+        {
+          "id": "ex.finished-events.reply-to-the-old-invitation",
+          "lessonId": "lesson.finished-events.explain-a-changed-plan",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "Thursday’s chat says you and Noa plan to see a film on Friday. Saturday’s note says the screening fell through and both of you worked. A friend asks what happened. Send a correction in Swedish. One or two short statements work.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vi såg inte filmen. Vi jobbade",
+            "Vi jobbade i stället",
+            "Vi jobbade",
+            "Vi såg inte filmen utan jobbade i stället",
+            "Vi såg inte filmen, men vi jobbade",
+            "Vi arbetade i stället",
+            "Vi jobbade istället",
+            "Vi såg inte filmen utan jobbade istället",
+            "Vi arbetade istället"
+          ],
+          "linked": [
+            "grammar.report-a-completed-event",
+            "grammar.negate-a-finished-event",
+            "sv-istallet-e42092fc",
+            "sv-men-154f6e0c"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "Your friend knows that work took the place of the outing.",
+            "notSure": "Vi såg inte filmen. Vi jobbade",
+            "specific": {
+              "Vi ska se en film": "That repeats the earlier intention.",
+              "Vi såg inte filmen alone": "You ruled out the film. Add what you did. A missing conjunction does not change the facts."
+            }
+          },
+          "reviewCandidate": false
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised correcting an old plan and saying what happened instead.",
+        "nextRetrieval": "Use the finished action to answer a dated question in 7.5, even when the original invitation is still visible."
+      }
+    },
+    {
+      "id": "lesson.finished-events.send-a-dated-update",
+      "title": "Send a dated update",
+      "revision": 1,
+      "minutes": [
+        8,
+        13
+      ],
+      "objective": "Answer a friend’s dated question with the finished event and distinguish it from the usual routine.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.finished-events.explain-a-changed-plan"
+      ],
+      "steps": [
+        {
+          "id": "step.finished-events.read-a-friends-timeline",
+          "required": true,
+          "kind": "example_set",
+          "linked": [
+            "sv-forrgar-99545ba1",
+            "sv-kvall-156bfd99",
+            "sv-biljett-6072b47d",
+            "sv-plan-432ec6b9",
+            "sv-andra-53b2462b",
+            "sv-nyss-ee56e85a"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "A photo collection is called **En kväll i maj** (“An evening in May”). Lo labels a newer photo **I förrgår kväll** (“the evening before yesterday”). An older chat has **en plan** and **en biljett** (a plan and a ticket), and the question **Kan vi ändra tiden?** A later message, **Jag träffade Liv nyss**, reports a recent meeting."
+            }
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.finished-events.give-a-short-home-history",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.give-a-short-home-history"
+        },
+        {
+          "id": "step.finished-events.one-activity-three-times",
+          "required": true,
+          "kind": "example_set",
+          "linked": [
+            "grammar.subject-first-routine",
+            "grammar.ska-plus-infinitive",
+            "grammar.report-a-completed-event",
+            "sv-jobba-c1819b20"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Three messages from a friend who works at home. **Jag jobbar hemma. Jag ska jobba hemma. Jag jobbade hemma.** “I work at home. I plan to work at home. I worked at home.”"
+            }
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.finished-events.read-a-day-at-home",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.read-a-day-at-home"
+        },
+        {
+          "id": "step.finished-events.replace-the-expected-plan",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.finished-events.replace-the-expected-plan"
+        },
+        {
+          "id": "step.finished-events.send-the-finished-update",
+          "required": true,
+          "kind": "checkpoint",
+          "linked": [
+            "capability.report-a-finished-event-and-routine"
+          ],
+          "heading": "Send a dated update",
+          "instruction": "An old invitation is still in the chat. Use the dates and what actually happened to answer your friend. You can refer to the calendar while you write.",
+          "children": [
+            "ex.finished-events.screening-pick-the-day",
+            "ex.finished-events.screening-answer-the-friend",
+            "ex.finished-events.screening-deny-the-plan",
+            "ex.finished-events.screening-give-the-routine",
+            "ex.finished-events.screening-date-the-recap"
+          ],
+          "parallel": [
+            "ex.finished-events.free-evening-pick-the-day",
+            "ex.finished-events.free-evening-answer-the-friend",
+            "ex.finished-events.free-evening-deny-the-meeting",
+            "ex.finished-events.free-evening-give-the-routine",
+            "ex.finished-events.free-evening-date-the-recap"
+          ],
+          "routes": {
+            "primary": {
+              "id": "missed-screening",
+              "label": "After the missed screening"
+            },
+            "parallel": {
+              "id": "free-evening",
+              "label": "After a free evening"
+            },
+            "alternateInPractice": true
+          },
+          "facts": {
+            "ex.finished-events.screening-pick-the-day": "It is 15 September. You are Elin. Usual evenings: you work at home. 13 September, finished: you watched a film. 14 September, plan: watch a different film at the cinema. 14 September, finished: the screening was cancelled and you met Lo at the café.",
+            "ex.finished-events.free-evening-pick-the-day": "It is 6 December. You are telling a friend about Mira. Her usual evenings: she reads at home. 4 December, finished: Mira met Sam. 5 December, plan: meet Sam again. 5 December, finished: Sam cancelled and Mira watched a film. The old plan is still on her calendar."
+          },
+          "freshTurns": [
+            "dated-record",
+            "actual-event",
+            "usual-routine"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.finished-events.give-a-short-home-history",
+          "lessonId": "lesson.finished-events.send-a-dated-update",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "Your friend remembers your old home in Visby. Say that you lived in Visby before and live in Lund now.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Förut bodde jag i Visby. Nu bor jag i Lund",
+            "Jag bodde i Visby förut men nu bor jag i Lund",
+            "Jag bor i Lund nu. Förut bodde jag i Visby",
+            "Jag bodde i Visby. Nu bor jag i Lund"
+          ],
+          "linked": [
+            "phrase.contrast-an-earlier-and-current-situation",
+            "sv-bo-fa2044ca",
+            "sv-nu-7767d453",
+            "sv-forut-f20aa53d"
+          ],
+          "scored": [
+            "phrase.contrast-an-earlier-and-current-situation"
+          ],
+          "feedback": {
+            "correct": "The two homes have their own time frames.",
+            "notSure": "Förut bodde jag i Visby. Nu bor jag i Lund",
+            "specific": {
+              "Both homes in the present": "Use bodde for the former home and bor for the current one."
+            }
+          },
+          "reviewCandidate": false
+        },
+        {
+          "id": "ex.finished-events.read-a-day-at-home",
+          "lessonId": "lesson.finished-events.send-a-dated-update",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "Liv’s message says **I dag är jag på jobbet. I går var jag hemma.** Here på jobbet means “at work”. Where was Liv yesterday?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "grammar.locate-a-person-in-the-past",
+            "sv-vara-a02d9458",
+            "sv-idag-dd2154a6",
+            "sv-igar-6772e224"
+          ],
+          "scored": [
+            "grammar.locate-a-person-in-the-past"
+          ],
+          "feedback": {
+            "correct": "Var hemma describes yesterday.",
+            "notSure": "At home",
+            "specific": {
+              "b": "The workplace belongs to today.",
+              "c": "No screening appears in the message."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "At home"
+            },
+            {
+              "id": "b",
+              "text": "At work"
+            },
+            {
+              "id": "c",
+              "text": "At the cinema"
+            }
+          ]
+        },
+        {
+          "id": "ex.finished-events.replace-the-expected-plan",
+          "lessonId": "lesson.finished-events.send-a-dated-update",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "Your friends planned to go out. They ask what you did in place of going out. Tell them briefly that you worked instead.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag jobbade i stället",
+            "I stället jobbade jag",
+            "Jag arbetade i stället",
+            "Jag jobbade istället",
+            "istället jobbade jag",
+            "Jag arbetade istället"
+          ],
+          "linked": [
+            "grammar.report-a-completed-event",
+            "sv-istallet-e42092fc",
+            "sv-jobba-c1819b20"
+          ],
+          "scored": [
+            "sv-istallet-e42092fc"
+          ],
+          "feedback": {
+            "correct": "Your reply gives the actual replacement.",
+            "notSure": "Jag jobbade i stället",
+            "specific": {
+              "Jag ska jobba": "That states an intention.",
+              "Jag jobbade": "That gives the action; add i stället for the requested contrast."
+            }
+          },
+          "reviewCandidate": false
+        },
+        {
+          "id": "ex.finished-events.screening-pick-the-day",
+          "lessonId": "lesson.finished-events.send-a-dated-update",
+          "kind": "multiple_choice",
+          "intent": "cumulative",
+          "demand": "written recognition",
+          "prompt": "A friend texts **Vad gjorde du i går?** Which part of the calendar can answer the question?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "c"
+          ],
+          "linked": [
+            "capability.report-a-finished-event-and-routine",
+            "sv-igar-6772e224"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "The question on the 15th asks what actually happened on the 14th.",
+            "notSure": "The finished event on the 14th",
+            "specific": {
+              "a": "Right date, but only an intention.",
+              "b": "That was two days ago."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "The intended outing on the 14th"
+            },
+            {
+              "id": "b",
+              "text": "The finished event on the 13th"
+            },
+            {
+              "id": "c",
+              "text": "The finished event on the 14th"
+            }
+          ],
+          "capability": "dated-record",
+          "dimensionsByAnswer": {
+            "a": {
+              "Date": "demonstrated",
+              "Record type": "difficulty"
+            },
+            "b": {
+              "Date": "difficulty",
+              "Record type": "demonstrated"
+            },
+            "c": {
+              "Date": "demonstrated",
+              "Record type": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.finished-events.screening-answer-the-friend",
+          "lessonId": "lesson.finished-events.send-a-dated-update",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "Reply as Elin to **Vad gjorde du i går?** Tell the friend what actually happened. Yesterday is already clear from the question.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag träffade Lo",
+            "Jag träffade Lo i går",
+            "I går träffade jag Lo",
+            "Jag träffade Lo på kaféet",
+            "Träffade Lo",
+            "Jag träffade Lo i stället",
+            "Träffade Lo i går",
+            "Jag träffade Lo på kaféet i går",
+            "I går träffade jag Lo på kaféet",
+            "Jag träffade Lo igår",
+            "igår träffade jag Lo",
+            "Jag träffade Lo istället",
+            "Träffade Lo igår",
+            "Jag träffade Lo på kaféet igår",
+            "igår träffade jag Lo på kaféet"
+          ],
+          "linked": [
+            "capability.report-a-finished-event-and-routine",
+            "grammar.report-a-completed-event"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "The friend learns what happened to you and who was there.",
+            "notSure": "Jag träffade Lo",
+            "specific": {
+              "Jag såg en film": "That was the earlier outing or the later plan.",
+              "Jag ska träffa Lo": "You meant the meeting that already happened."
+            }
+          },
+          "reviewCandidate": false,
+          "capability": "actual-event",
+          "capabilityDimension": "Usable update",
+          "dimensionSupport": [
+            {
+              "exerciseId": "ex.finished-events.screening-pick-the-day",
+              "dimensions": [
+                "Time"
+              ]
+            }
+          ],
+          "dimensionsByAnswer": {
+            "jag träffade lo": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · träffade": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "jag träffade lo i går": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · träffade": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "i går träffade jag lo": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · träffade": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "jag träffade lo på kaféet": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · träffade": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "träffade lo": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "unverified",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · träffade": "demonstrated",
+              "Produced pronoun": "unverified"
+            },
+            "jag träffade lo i stället": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · träffade": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "träffade lo i går": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "unverified",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · träffade": "demonstrated",
+              "Produced pronoun": "unverified"
+            },
+            "jag träffade lo på kaféet i går": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · träffade": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "i går träffade jag lo på kaféet": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · träffade": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "jag såg en film": {
+              "Event": "difficulty",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "difficulty",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "jag såg filmen": {
+              "Event": "difficulty",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "difficulty",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "jag ska träffa lo": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "difficulty",
+              "Past form": "difficulty",
+              "Usable update": "difficulty",
+              "Produced pronoun": "demonstrated"
+            },
+            "jag träffade lo i förrgår": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "difficulty",
+              "Past form": "demonstrated",
+              "Usable update": "difficulty",
+              "Past form · träffade": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "i förrgår träffade jag lo": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "difficulty",
+              "Past form": "demonstrated",
+              "Usable update": "difficulty",
+              "Past form · träffade": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "jag träffade lo igår": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · träffade": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "igår träffade jag lo": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · träffade": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "jag träffade lo istället": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · träffade": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "träffade lo igår": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "unverified",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · träffade": "demonstrated",
+              "Produced pronoun": "unverified"
+            },
+            "jag träffade lo på kaféet igår": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · träffade": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "igår träffade jag lo på kaféet": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · träffade": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.finished-events.screening-deny-the-plan",
+          "lessonId": "lesson.finished-events.send-a-dated-update",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "The friend asks about the particular film that had been planned on the 14th. Tell them you did not see it. Give a short past reply. You can include the person explicitly.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag såg inte filmen",
+            "Jag såg den inte",
+            "Nej, jag såg inte filmen",
+            "Jag såg inte filmen i går",
+            "Såg inte filmen",
+            "Jag såg inte filmen igår"
+          ],
+          "linked": [
+            "capability.report-a-finished-event-and-routine",
+            "grammar.negate-a-finished-event"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "Your reply rules out the planned screening.",
+            "notSure": "Jag såg inte filmen",
+            "specific": {
+              "Jag såg filmen": "That confirms the screening.",
+              "Jag inte såg filmen": "Keep inte after the past verb in the taught noun pattern.",
+              "Jag såg inte film": "The denial is clear. Use filmen when referring to the particular film.",
+              "Jag såg inte filmet": "Use filmen for the particular film."
+            }
+          },
+          "reviewCandidate": false,
+          "capability": "past-denial",
+          "dimensionsByAnswer": {
+            "jag såg inte filmen": {
+              "Denial": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Named object": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "jag såg den inte": {
+              "Denial": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Named object": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "nej jag såg inte filmen": {
+              "Denial": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Named object": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "jag såg inte filmen i går": {
+              "Denial": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Named object": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "såg inte filmen": {
+              "Denial": "demonstrated",
+              "Explicit actor": "unverified",
+              "Named object": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "jag såg filmen": {
+              "Denial": "difficulty",
+              "Explicit actor": "demonstrated",
+              "Named object": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "jag inte såg filmen": {
+              "Denial": "difficulty",
+              "Explicit actor": "demonstrated",
+              "Named object": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "jag såg inte film": {
+              "Denial": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Named object": "difficulty",
+              "Past form": "demonstrated"
+            },
+            "jag såg inte filmet": {
+              "Denial": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Named object": "difficulty",
+              "Past form": "demonstrated"
+            },
+            "jag såg inte filmen igår": {
+              "Denial": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Named object": "demonstrated",
+              "Past form": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.finished-events.screening-give-the-routine",
+          "lessonId": "lesson.finished-events.send-a-dated-update",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "Now your friend asks what you normally do in the evenings. Give your usual activity and location as a Swedish statement.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag jobbar hemma",
+            "Jag brukar jobba hemma",
+            "Jag jobbar hemma på kvällarna",
+            "Jag arbetar hemma"
+          ],
+          "linked": [
+            "capability.report-a-finished-event-and-routine",
+            "grammar.subject-first-routine"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "The routine is working at home.",
+            "notSure": "Jag jobbar hemma",
+            "specific": {
+              "Jag jobbade hemma i går": "That changes yesterday’s real event.",
+              "Jag träffade Lo": "That was the exceptional outing.",
+              "Jag jobbade hemma igår": "That changes yesterday’s real event."
+            }
+          },
+          "reviewCandidate": false,
+          "capability": "usual-routine",
+          "dimensionsByAnswer": {
+            "jag jobbar hemma": {
+              "Usual activity": "demonstrated",
+              "Routine location": "demonstrated"
+            },
+            "jag brukar jobba hemma": {
+              "Usual activity": "demonstrated",
+              "Routine location": "demonstrated"
+            },
+            "jag jobbar hemma på kvällarna": {
+              "Usual activity": "demonstrated",
+              "Routine location": "demonstrated"
+            },
+            "jag arbetar hemma": {
+              "Usual activity": "demonstrated",
+              "Routine location": "demonstrated"
+            },
+            "jag jobbade hemma i går": {
+              "Usual activity": "difficulty",
+              "Routine location": "demonstrated"
+            },
+            "jag träffade lo": {
+              "Usual activity": "difficulty",
+              "Routine location": "unverified"
+            },
+            "jag jobbar": {
+              "Usual activity": "demonstrated",
+              "Routine location": "unverified"
+            },
+            "jag jobbade hemma igår": {
+              "Usual activity": "difficulty",
+              "Routine location": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.finished-events.screening-date-the-recap",
+          "lessonId": "lesson.finished-events.send-a-dated-update",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "Now file your other finished event, on the 13th. Start with the supplied **I förrgår** (“the day before yesterday”). Write a full line saying what you watched.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "I förrgår såg jag en film",
+            "I förrgår såg jag film"
+          ],
+          "linked": [
+            "capability.report-a-finished-event-and-routine",
+            "grammar.time-first-main-clause"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "[I förrgår] [såg] [jag] [en film] gives the earlier screening.",
+            "notSure": "I förrgår såg jag en film",
+            "specific": {
+              "Jag såg en film i förrgår": "The event is right. File it under the date.",
+              "I förrgår jag såg en film": "Keep the whole opening together and put såg before jag.",
+              "Träffade Lo": "That meeting was on the 14th."
+            }
+          },
+          "reviewCandidate": false,
+          "capability": "date-first-recap",
+          "dimensionSupport": [
+            {
+              "exerciseId": "ex.finished-events.screening-deny-the-plan",
+              "dimensions": [
+                "Past form"
+              ]
+            }
+          ],
+          "dimensionsByAnswer": {
+            "i förrgår såg jag en film": {
+              "Event": "demonstrated",
+              "Date-first order": "demonstrated",
+              "Time": "demonstrated",
+              "Actor": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "i förrgår såg jag film": {
+              "Event": "demonstrated",
+              "Date-first order": "demonstrated",
+              "Time": "demonstrated",
+              "Actor": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "jag såg en film i förrgår": {
+              "Event": "demonstrated",
+              "Date-first order": "difficulty",
+              "Time": "demonstrated",
+              "Actor": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "i förrgår jag såg en film": {
+              "Event": "demonstrated",
+              "Date-first order": "difficulty",
+              "Time": "demonstrated",
+              "Actor": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "träffade lo": {
+              "Event": "difficulty",
+              "Date-first order": "unverified",
+              "Time": "unverified",
+              "Actor": "unverified",
+              "Past form": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.finished-events.free-evening-pick-the-day",
+          "lessonId": "lesson.finished-events.send-a-dated-update",
+          "kind": "multiple_choice",
+          "intent": "cumulative",
+          "demand": "written recognition",
+          "prompt": "The friend asks **Vad gjorde Mira i går?** Which record should you use?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "capability.report-a-finished-event-and-routine",
+            "phrase.ask-what-someone-did"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "From the 6th, yesterday is the 5th. Use the finished entry.",
+            "notSure": "The finished entry on the 5th",
+            "specific": {
+              "b": "That records what was intended.",
+              "c": "That event happened the day before yesterday."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "The finished entry on the 5th"
+            },
+            {
+              "id": "b",
+              "text": "The plan on the 5th"
+            },
+            {
+              "id": "c",
+              "text": "The finished entry on the 4th"
+            }
+          ],
+          "capability": "dated-record",
+          "dimensionsByAnswer": {
+            "a": {
+              "Date": "demonstrated",
+              "Record type": "demonstrated"
+            },
+            "b": {
+              "Date": "demonstrated",
+              "Record type": "difficulty"
+            },
+            "c": {
+              "Date": "difficulty",
+              "Record type": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.finished-events.free-evening-answer-the-friend",
+          "lessonId": "lesson.finished-events.send-a-dated-update",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "Reply to **Vad gjorde Mira i går?** Say what Mira actually did. You may use her name, “she”, or a brief chat reply if the subject is already clear.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Mira såg en film",
+            "Hon såg en film",
+            "Mira såg en film i går",
+            "I går såg hon en film",
+            "Såg en film",
+            "Hon såg film",
+            "Mira såg en film i stället",
+            "I går såg Mira en film",
+            "Hon såg en film i går",
+            "Mira såg film",
+            "Hon såg en film i stället",
+            "Såg en film i går",
+            "Mira såg en film igår",
+            "igår såg hon en film",
+            "Mira såg en film istället",
+            "igår såg Mira en film",
+            "Hon såg en film igår",
+            "Hon såg en film istället",
+            "Såg en film igår"
+          ],
+          "linked": [
+            "capability.report-a-finished-event-and-routine",
+            "grammar.report-a-completed-event"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "The friend can identify Mira’s finished activity.",
+            "notSure": "Mira såg en film",
+            "specific": {
+              "Hon träffade Sam": "That was the old plan and an earlier event.",
+              "Hon ska se en film": "This reports an intention.",
+              "Jag såg en film": "That changes the person."
+            }
+          },
+          "reviewCandidate": false,
+          "capability": "actual-event",
+          "capabilityDimension": "Usable update",
+          "dimensionSupport": [
+            {
+              "exerciseId": "ex.finished-events.free-evening-pick-the-day",
+              "dimensions": [
+                "Time"
+              ]
+            }
+          ],
+          "dimensionsByAnswer": {
+            "mira såg en film": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "unverified"
+            },
+            "hon såg en film": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "mira såg en film i går": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "unverified"
+            },
+            "i går såg hon en film": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "såg en film": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "unverified",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "unverified"
+            },
+            "hon såg film": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "mira såg en film i stället": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "unverified"
+            },
+            "i går såg mira en film": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "unverified"
+            },
+            "hon såg en film i går": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "mira såg film": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "unverified"
+            },
+            "hon såg en film i stället": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "såg en film i går": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "unverified",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "unverified"
+            },
+            "hon träffade sam": {
+              "Event": "difficulty",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "difficulty",
+              "Past form · träffade": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "hon ska se en film": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "difficulty",
+              "Past form": "difficulty",
+              "Usable update": "difficulty",
+              "Produced pronoun": "demonstrated"
+            },
+            "jag såg en film": {
+              "Event": "demonstrated",
+              "Actor": "difficulty",
+              "Explicit actor": "difficulty",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "difficulty",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "unverified"
+            },
+            "mira såg en film i förrgår": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "difficulty",
+              "Past form": "demonstrated",
+              "Usable update": "difficulty",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "unverified"
+            },
+            "i förrgår såg hon en film": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "difficulty",
+              "Past form": "demonstrated",
+              "Usable update": "difficulty",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "film": {
+              "Event": "unverified",
+              "Actor": "demonstrated",
+              "Explicit actor": "unverified",
+              "Time": "demonstrated",
+              "Past form": "unverified",
+              "Usable update": "difficulty",
+              "Produced pronoun": "unverified"
+            },
+            "mira såg en film igår": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "unverified"
+            },
+            "igår såg hon en film": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "mira såg en film istället": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "unverified"
+            },
+            "igår såg mira en film": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "unverified"
+            },
+            "hon såg en film igår": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "hon såg en film istället": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "demonstrated"
+            },
+            "såg en film igår": {
+              "Event": "demonstrated",
+              "Actor": "demonstrated",
+              "Explicit actor": "unverified",
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Usable update": "demonstrated",
+              "Past form · såg": "demonstrated",
+              "Produced pronoun": "unverified"
+            }
+          }
+        },
+        {
+          "id": "ex.finished-events.free-evening-deny-the-meeting",
+          "lessonId": "lesson.finished-events.send-a-dated-update",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "The friend assumes Mira met Sam on the 5th. Correct that assumption with a person-first past sentence naming Sam.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Hon träffade inte Sam",
+            "Mira träffade inte Sam",
+            "Nej, hon träffade inte Sam",
+            "Hon träffade inte Sam i går",
+            "Hon träffade inte Sam igår"
+          ],
+          "linked": [
+            "capability.report-a-finished-event-and-routine",
+            "grammar.negate-a-finished-event"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "The friend can rule out the intended meeting.",
+            "notSure": "Hon träffade inte Sam",
+            "specific": {
+              "Hon träffade Sam": "That confirms the mistaken assumption.",
+              "Hon inte träffade Sam": "Put inte after träffade when you start with hon.",
+              "Hon träffade inte": "The denial is clear. Include Sam’s name in this reply.",
+              "Hon träffade inte Lo": "Name Sam, the person in the old plan."
+            }
+          },
+          "reviewCandidate": false,
+          "capability": "past-denial",
+          "dimensionsByAnswer": {
+            "hon träffade inte sam": {
+              "Denial": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Named object": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "mira träffade inte sam": {
+              "Denial": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Named object": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "nej hon träffade inte sam": {
+              "Denial": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Named object": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "hon träffade inte sam i går": {
+              "Denial": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Named object": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "hon träffade sam": {
+              "Denial": "difficulty",
+              "Explicit actor": "demonstrated",
+              "Named object": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "hon inte träffade sam": {
+              "Denial": "difficulty",
+              "Explicit actor": "demonstrated",
+              "Named object": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "hon träffade inte": {
+              "Denial": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Named object": "unverified",
+              "Past form": "demonstrated"
+            },
+            "hon träffade inte lo": {
+              "Denial": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Named object": "difficulty",
+              "Past form": "demonstrated"
+            },
+            "hon träffade inte sam igår": {
+              "Denial": "demonstrated",
+              "Explicit actor": "demonstrated",
+              "Named object": "demonstrated",
+              "Past form": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.finished-events.free-evening-give-the-routine",
+          "lessonId": "lesson.finished-events.send-a-dated-update",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "What does Mira usually do at home in the evenings? Reply with her usual activity and its location.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Hon läser hemma",
+            "Mira läser hemma",
+            "Hon brukar läsa hemma",
+            "Hon läser hemma på kvällen"
+          ],
+          "linked": [
+            "capability.report-a-finished-event-and-routine",
+            "grammar.subject-first-routine"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "The reader can distinguish her home reading from the finished film outing.",
+            "notSure": "Hon läser hemma",
+            "specific": {
+              "Hon såg en film": "That reports one finished evening.",
+              "Hon läser": "Add where she usually reads."
+            }
+          },
+          "reviewCandidate": false,
+          "capability": "usual-routine",
+          "dimensionsByAnswer": {
+            "hon läser hemma": {
+              "Usual activity": "demonstrated",
+              "Routine location": "demonstrated"
+            },
+            "mira läser hemma": {
+              "Usual activity": "demonstrated",
+              "Routine location": "demonstrated"
+            },
+            "hon brukar läsa hemma": {
+              "Usual activity": "demonstrated",
+              "Routine location": "demonstrated"
+            },
+            "hon läser hemma på kvällen": {
+              "Usual activity": "demonstrated",
+              "Routine location": "demonstrated"
+            },
+            "hon såg en film": {
+              "Usual activity": "difficulty",
+              "Routine location": "unverified"
+            },
+            "hon läser": {
+              "Usual activity": "demonstrated",
+              "Routine location": "unverified"
+            }
+          }
+        },
+        {
+          "id": "ex.finished-events.free-evening-date-the-recap",
+          "lessonId": "lesson.finished-events.send-a-dated-update",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "Finish the diary with Mira’s meeting on the 4th. Start with the supplied **I förrgår**. Include Mira or “she”, what she did and whom she met.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "I förrgår träffade Mira Sam",
+            "I förrgår träffade hon Sam"
+          ],
+          "linked": [
+            "capability.report-a-finished-event-and-routine",
+            "grammar.time-first-main-clause"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "[I förrgår] [träffade] [Mira] [Sam] gives the earlier meeting.",
+            "notSure": "I förrgår träffade Mira Sam",
+            "specific": {
+              "Hon träffade Sam i förrgår": "The event is clear. File it under the date.",
+              "I förrgår hon träffade Sam": "Put träffade before hon.",
+              "Såg en film": "That was the 5th."
+            }
+          },
+          "reviewCandidate": false,
+          "capability": "date-first-recap",
+          "dimensionSupport": [
+            {
+              "exerciseId": "ex.finished-events.free-evening-deny-the-meeting",
+              "dimensions": [
+                "Past form"
+              ]
+            }
+          ],
+          "dimensionsByAnswer": {
+            "i förrgår träffade mira sam": {
+              "Event": "demonstrated",
+              "Date-first order": "demonstrated",
+              "Time": "demonstrated",
+              "Actor": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "i förrgår träffade hon sam": {
+              "Event": "demonstrated",
+              "Date-first order": "demonstrated",
+              "Time": "demonstrated",
+              "Actor": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "hon träffade sam i förrgår": {
+              "Event": "demonstrated",
+              "Date-first order": "difficulty",
+              "Time": "demonstrated",
+              "Actor": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "i förrgår hon träffade sam": {
+              "Event": "demonstrated",
+              "Date-first order": "difficulty",
+              "Time": "demonstrated",
+              "Actor": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "såg en film": {
+              "Event": "difficulty",
+              "Date-first order": "unverified",
+              "Time": "unverified",
+              "Actor": "unverified",
+              "Past form": "demonstrated"
+            }
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised reporting a finished event and distinguishing it from a plan and a routine.",
+        "nextRetrieval": "Use those distinctions when introducing family members in Unit 8 and when comparing present and past profiles in Unit 9."
+      }
+    }
+  ],
+  "reviewBank": [],
+  "participation": {},
+  "teachingFormExtensions": {
+    "sv-jobba-c1819b20": [
+      {
+        "form": "jobbade",
+        "sense": "to work, at one's job",
+        "role": "production",
+        "stepId": "step.finished-events.one-finished-shift"
+      }
+    ],
+    "sv-se-1741e600": [
+      {
+        "form": "ser",
+        "sense": "to see or watch a film",
+        "role": "production",
+        "stepId": "step.finished-events.watching-now-or-then"
+      },
+      {
+        "form": "såg",
+        "sense": "to see or watch a film",
+        "role": "production",
+        "stepId": "step.finished-events.watching-now-or-then"
+      }
+    ],
+    "sv-vara-a02d9458": [
+      {
+        "form": "var",
+        "sense": "to be, identifying a person or describing their state",
+        "role": "production",
+        "stepId": "step.finished-events.at-home-now-or-then"
+      }
+    ],
+    "sv-kvall-156bfd99": [
+      {
+        "form": "kväll",
+        "sense": "evening",
+        "role": "production",
+        "stepId": "step.finished-events.a-recent-event"
+      }
+    ],
+    "sv-bo-fa2044ca": [
+      {
+        "form": "bodde",
+        "sense": "to live in a place",
+        "role": "production",
+        "stepId": "step.finished-events.then-and-now"
+      }
+    ],
+    "sv-film-a71ce3f1": [
+      {
+        "form": "filmen",
+        "sense": "film as an interest or a particular movie",
+        "role": "production",
+        "stepId": "step.finished-events.refer-to-the-planned-film"
+      }
+    ]
+  },
+  "completion": {
+    "heading": "What did you do?",
+    "body": "You practised telling a friend what happened and what usually happens.",
+    "fresh": "You distinguished a finished event from a plan and a routine in a written update.",
+    "practice": "Try a different dated update.",
+    "independentTurns": [
+      {
+        "turn": "past-denial",
+        "copy": "You wrote a past-tense reply to rule out the old plan."
+      },
+      {
+        "turn": "date-first-recap",
+        "dimension": "Date-first order",
+        "copy": "You used date-first word order to report an earlier event."
+      }
+    ]
+  },
+  "reuseVocabulary": [
+    "sv-bo-fa2044ca",
+    "sv-film-a71ce3f1",
+    "sv-fredag-60081bb2",
+    "sv-ga-0dffbd99",
+    "sv-hemma-10a61d0c",
+    "sv-hon-080b381c",
+    "sv-inte-5626e0a3",
+    "sv-jag-f0c08efd",
+    "sv-jobba-c1819b20",
+    "sv-klocka-890ad54d",
+    "sv-kvall-156bfd99",
+    "sv-men-154f6e0c",
+    "sv-morgon-fc9ee3ec",
+    "sv-ofta-8b49fcb5",
+    "sv-se-1741e600",
+    "sv-vara-a02d9458",
+    "sv-vi-37a00f07"
+  ],
+  "reusePhrases": [
+    "phrase.ask-where-someone-lives"
+  ],
+  "reuseConcepts": [
+    "grammar.known-singular-reference",
+    "grammar.ska-plus-infinitive",
+    "grammar.subject-first-negation",
+    "grammar.subject-first-routine",
+    "grammar.time-first-main-clause"
+  ]
+}

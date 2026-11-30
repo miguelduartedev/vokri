@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { parse } from 'csv-parse/sync';
-import { courseLessons, introductionForms, reviewBank, unitLessons } from '@/domain/course';
+import { courseLessons, introductionForms, lessonNumber, reviewBank, unitLessons } from '@/domain/course';
 import { evaluate } from '@/domain/course/interaction';
 import { validateUnit } from '@/domain/course/schema';
 
@@ -228,7 +228,7 @@ it.each(sv.map((u, i) => [i + 1, u] as const))(
 
 it('reconciles the Swedish Unit 4 ledger, exact introductions and both promotions', () => {
   const ledger = csv('vocabulary_occurrences').filter((r) => r.unitId === 'unit.daily-timetable');
-  const forms = courseLessons('sv').filter((u) => u.unitId !== 'unit.cafe-and-market').flatMap((u) =>
+  const forms = courseLessons('sv').filter((u) => lessonNumber(u).unit <= 4).flatMap((u) =>
     u.lesson.steps.flatMap((s) =>
       introductionForms(u, s).map((f) => ({
         ...f,
