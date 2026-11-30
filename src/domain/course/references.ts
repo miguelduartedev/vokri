@@ -35,6 +35,9 @@ export type Reference = {
   sources: Source[];
 };
 const titles: Record<string, string> = {
+  'grammar.direct-yes-no-question': 'Asking a direct question',
+  'grammar.subject-first-negation': 'Using inte after the verb',
+  'step.personal-profiles.stress-the-missing-detail': 'Stress on the missing detail',
   'grammar.demonstratives-tama-tuo-se': 'Pointing and referring back',
   'grammar.kuka-mika-distinction': 'Asking who or what',
   'grammar.han-person-reference': 'Referring to a person with hän',

@@ -30,9 +30,12 @@ it('keeps both Hello packages intact and orders stages, units, lessons and recov
   const fi = courseLessons('fi'),
     sv = courseLessons('sv');
   expect(courseUnits('fi').map((u) => u.unitId)).toEqual(['unit.hello', content.unitId]);
-  expect(courseUnits('sv').map((u) => u.unitId)).toEqual(['unit.first-meetings']);
+  expect(courseUnits('sv').map((u) => u.unitId)).toEqual([
+    'unit.first-meetings',
+    'unit.personal-profiles',
+  ]);
   expect([fi.length, sv.length, packageRevision('fi'), packageRevision('sv')]).toEqual([
-    10, 5, 4, 3,
+    10, 10, 4, 4,
   ]);
   for (const lessons of [fi, sv]) {
     lessons.forEach((u, i) => {
@@ -55,8 +58,8 @@ it('keeps both Hello packages intact and orders stages, units, lessons and recov
     [13, 13, 9],
     [16, 16, 16],
   ]);
-  expect([fi, sv].flat().flatMap((u) => u.lesson.steps)).toHaveLength(211);
-  expect([fi, sv].flat().flatMap((u) => u.lesson.exercises)).toHaveLength(160);
+  expect([fi, sv].flat().flatMap((u) => u.lesson.steps)).toHaveLength(263);
+  expect([fi, sv].flat().flatMap((u) => u.lesson.exercises)).toHaveLength(205);
   expect(
     units.reduce(([a, b], u) => [a + u.lesson.minutes[0], b + u.lesson.minutes[1]], [0, 0]),
   ).toEqual([41, 61]);

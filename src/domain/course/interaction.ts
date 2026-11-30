@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import type { CourseUnit } from './schema';
+import { checkpointVariant, type CourseUnit } from './schema';
 
 export type Lesson = CourseUnit['lesson'];
 export type Exercise = Lesson['exercises'][number];
@@ -20,7 +20,8 @@ export const checkpointSchema = z.strictObject({
       selected: endpoint.nullable(),
     })
     .optional(),
-  variant: z.enum(['workshop', 'library']).optional(),
+  variant: checkpointVariant.optional(),
+  practice: z.literal(true).optional(),
   disclosed: shortIds.optional(),
   stepId: z.string().min(1).max(200),
   child: z.int().min(0).max(100),
@@ -33,6 +34,27 @@ export const checkpointSchema = z.strictObject({
 });
 export type Checkpoint = z.infer<typeof checkpointSchema>;
 
+type CheckpointStep = Extract<Lesson['steps'][number], { kind: 'checkpoint' }>;
+export function checkpointRoutes(step: CheckpointStep) {
+  if (!step.routes) throw Error('Missing checkpoint route configuration.');
+  return step.routes;
+}
+export function parallelRoute(
+  step: Lesson['steps'][number] | undefined,
+  variant: Checkpoint['variant'],
+) {
+  return (
+    step?.kind === 'checkpoint' && !!step.parallel && variant === checkpointRoutes(step).parallel.id
+  );
+}
+
+export function nextPracticeRoute(step: CheckpointStep, previous: Checkpoint['variant']) {
+  const routes = checkpointRoutes(step);
+  return routes.alternateInPractice && previous === routes.parallel.id
+    ? routes.primary
+    : routes.parallel;
+}
+
 export function exerciseAt(
   lesson: Lesson,
   stepId: string,
@@ -44,7 +66,7 @@ export function exerciseAt(
     step?.kind === 'exercise'
       ? step.exerciseId
       : step?.kind === 'checkpoint'
-        ? (variant === 'library' ? step.parallel : step.children)?.[child]
+        ? (parallelRoute(step, variant) ? step.parallel : step.children)?.[child]
         : undefined;
   return id ? lesson.exercises.find((e) => e.id === id) : undefined;
 }
@@ -238,9 +260,13 @@ export function enterStep(
   acknowledged: string[] = [],
   skipped: string[] = [],
   variant?: Checkpoint['variant'],
+  practice?: true,
 ): Checkpoint {
   const step = lesson.steps.find((s) => s.id === stepId)!;
-  const route = step.kind === 'checkpoint' && step.parallel ? (variant ?? 'workshop') : undefined;
+  const route =
+    step.kind === 'checkpoint' && step.parallel
+      ? (variant ?? checkpointRoutes(step).primary.id)
+      : undefined;
   const ex = exerciseAt(lesson, stepId, child, route);
   const cp: Checkpoint = {
     version: lesson.revision ? 2 : 1,
@@ -254,8 +280,9 @@ export function enterStep(
     skipped,
   };
   if (route) cp.variant = route;
+  if (practice) cp.practice = true;
   if (step.kind === 'checkpoint' && (route || step.facts)) {
-    cp.disclosed = (route === 'library' ? step.parallel! : step.children).slice(0, child);
+    cp.disclosed = (parallelRoute(step, route) ? step.parallel! : step.children).slice(0, child);
   }
   if (ex?.kind === 'multiple_choice') cp.order = shuffle(ex.choices.map((c) => c.id));
   if (ex?.kind === 'token_build') {
@@ -287,6 +314,12 @@ export function boardPage(ex: Matching, cp: Checkpoint, pendingPair?: string) {
     right: board.right.slice(start, start + ex.capacity),
   };
 }
+// Some manuscripts attach mismatch feedback and evidence to the highlighted left item.
+export function assessedPair(ex: Matching, first: Endpoint, second: string | null) {
+  return ex.feedbackSide === 'left' && first.side === 'right' && second !== null
+    ? ex.pairs.find((p) => p.left === second)
+    : ex.pairs.find((p) => p[first.side] === first.id);
+}
 export function evaluatePair(
   ex: Matching,
   cp: Checkpoint,
@@ -298,8 +331,14 @@ export function evaluatePair(
     board = cp.board!;
   const page = boardPage(ex, cp),
     other = first.side === 'left' ? 'right' : 'left';
-  const pair = ex.pairs.find((p) => p[first.side] === first.id);
-  if (!pair || !page[first.side].includes(first.id) || board.resolved.includes(pair.id))
+  const selected = ex.pairs.find((p) => p[first.side] === first.id);
+  const pair = assessedPair(ex, first, second);
+  if (
+    !pair ||
+    !selected ||
+    !page[first.side].includes(first.id) ||
+    board.resolved.includes(selected.id)
+  )
     throw Error('Unavailable pair');
   if (
     second !== null &&
@@ -310,7 +349,7 @@ export function evaluatePair(
   const forced =
     page.left.filter((left) => !board.resolved.includes(ex.pairs.find((p) => p.left === left)!.id))
       .length === 1;
-  const kind = second === null ? 'not_sure' : pair[other] === second ? 'accepted' : 'conflict';
+  const kind = second === null ? 'not_sure' : selected[other] === second ? 'accepted' : 'conflict';
   const assisted = forced || second === null || priorHelp || board.helped.includes(pair.id);
   const mode = assisted ? 'supported_recognition' : 'written_recognition';
   return {

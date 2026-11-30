@@ -14,7 +14,14 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { languages, type LearningLanguage } from '../domain/languages';
-import { exerciseAt, type Exercise, type Outcome } from '../domain/course/interaction';
+import {
+  checkpointRoutes,
+  nextPracticeRoute,
+  parallelRoute,
+  exerciseAt,
+  type Exercise,
+  type Outcome,
+} from '../domain/course/interaction';
 import type { CourseUnit } from '../domain/course/schema';
 import { useLearning } from '../learning/provider';
 import type { Attempt, CourseAction } from '../learning/course-store';
@@ -191,6 +198,12 @@ function Interaction({
     completed && lessonIndex === units.length - 1 && units.every((u) => completed.has(u.lesson.id));
   const copy = unitCompletionCopy(unit.language, unit.unitId);
 
+  const fresh = unitDone && copy.fresh && course.freshCheckpoint(a);
+  const practiceAction =
+    step.kind === 'checkpoint' && step.routes?.alternateInPractice && !fresh
+      ? copy.practice
+      : undefined;
+
   const all = courseLessons(unit.language);
   const next = all[all.indexOf(unit) + 1];
   const following = next && lessonNumber(next);
@@ -206,7 +219,10 @@ function Interaction({
       {unitDone && step.kind === 'checkpoint' && step.parallel && (
         <Button
           variant="secondary"
-          label="Practise Library checkpoint"
+          label={
+            practiceAction ??
+            'Practise ' + nextPracticeRoute(step, cp.variant).label + ' checkpoint'
+          }
           onPress={() => save(() => open(caller, lesson.id, true, true))}
         />
       )}
@@ -271,7 +287,7 @@ function Interaction({
     (y: number) => scroller.current?.scrollTo({ y: Math.max(0, y - 16), animated: false }),
     [],
   );
-  const practice = cp.variant === 'library' && step.kind === 'checkpoint';
+  const practice = step.kind === 'checkpoint' && (cp.practice || parallelRoute(step, cp.variant));
   const progressMax = practice ? step.parallel!.length : lesson.steps.length;
   const progress = practice ? cp.child : cp.acknowledged.length;
   const inline = fontScale > 1.5 || height < 540;
@@ -342,8 +358,8 @@ function Interaction({
                 <Type>{emphasis(lesson.completion.body)}</Type>
               )}
               {unitDone && <Type>{copy.body}</Type>}
-              {unitDone && copy.fresh && (
-                <Type>{course.freshCheckpoint(a) ? copy.fresh : copy.practice}</Type>
+              {unitDone && copy.fresh && !practiceAction && (
+                <Type>{fresh ? copy.fresh : copy.practice}</Type>
               )}
               {!!summary?.forms.length && (
                 <Surface>
@@ -363,11 +379,10 @@ function Interaction({
               {step.kind === 'checkpoint' && (
                 <View style={{ gap: 4 }}>
                   <Type variant="section">
-                    {cp.variant === 'library'
-                      ? 'Library · '
-                      : cp.variant === 'workshop'
-                        ? 'Workshop · '
-                        : ''}
+                    {cp.variant &&
+                      checkpointRoutes(step)[
+                        parallelRoute(step, cp.variant) ? 'parallel' : 'primary'
+                      ].label + ' · '}
                     {step.heading}
                   </Type>
                   <Type>{emphasis(step.instruction)}</Type>

@@ -51,6 +51,15 @@ it.each([false, true])(
           expect(() => course.begin(language, unit.lesson.id, { practice: true })).toThrow();
           const finished = walkLesson(course, later);
           expect(finished.checkpoint.acknowledged).toHaveLength(1);
+          const laterTurns = course.responses('sv');
+          expect(
+            laterTurns.find((r) => r.exerciseId === 'ex.first-meetings.library-ask-the-visitor')
+              ?.outcome.assisted,
+          ).toBe(reveal);
+          expect(
+            laterTurns.find((r) => r.exerciseId === 'ex.first-meetings.library-your-badge')?.outcome
+              .assisted,
+          ).toBe(false);
           expect(course.freshCheckpoint(finished)).toBe(!reveal);
           expect(course.completed(language).size).toBe(5);
           inspectCourse(db);
