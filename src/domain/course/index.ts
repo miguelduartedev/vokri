@@ -4,14 +4,16 @@ import fiHello from '../../content/course/fi-hello-unit.json';
 import svHello from '../../content/course/sv-hello-unit.json';
 import fiPeople from '../../content/course/fi-people-and-things.json';
 import svProfiles from '../../content/course/sv-who-are-you.json';
+import fiActions from '../../content/course/fi-everyday-actions.json';
+import svBelongings from '../../content/course/sv-people-and-things.json';
 import type { LearningLanguage } from '../languages';
 import { unitSchema, exerciseSchema, type CourseUnit } from './schema';
 
 const openings = { fi: finnish, sv: swedish };
 const hello = { fi: fiHello, sv: svHello };
 const manifests = {
-  fi: { revision: 4, following: [fiPeople] },
-  sv: { revision: 4, following: [svProfiles] },
+  fi: { revision: 5, following: [fiPeople, fiActions] },
+  sv: { revision: 5, following: [svProfiles, svBelongings] },
 };
 type Completion = { heading: string; body: string; fresh?: string; practice?: string };
 type UnitPackage = {
@@ -47,6 +49,7 @@ export function courseUnits(language: LearningLanguage): UnitPackage[] {
   };
   const built: UnitPackage[] = [];
   const vocabulary = new Map(first.vocabulary.map((w) => [w.wordId, w]));
+  const concepts = new Map((first.concepts ?? []).map((c) => [c.id, c]));
   const phrases = new Map(first.phrases.map((p) => [p.id, p]));
 
   // The original opening lessons retain their own recovery contract. Later packages
@@ -66,7 +69,10 @@ export function courseUnits(language: LearningLanguage): UnitPackage[] {
         laterLessonTitles: pkg === initial ? first.laterLessonTitles : [],
         vocabulary: words,
         phrases: expressions,
-        concepts: pkg.concepts,
+        concepts: [
+          ...pkg.concepts,
+          ...('reuseConcepts' in pkg ? pkg.reuseConcepts : []).map((id) => lookup(concepts, id)),
+        ],
         source: { ...pkg.source, contentRevision: lesson.revision },
         lesson: {
           ...lesson,
@@ -75,6 +81,7 @@ export function courseUnits(language: LearningLanguage): UnitPackage[] {
         },
       }),
     );
+    for (const c of lessons[0].concepts ?? []) concepts.set(c.id, c);
     for (const w of lessons[0].vocabulary) vocabulary.set(w.wordId, w);
     for (const p of lessons[0].phrases) phrases.set(p.id, p);
     if (pkg === initial) lessons.unshift(first);

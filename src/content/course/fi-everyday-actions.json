@@ -1,0 +1,5730 @@
+{
+  "language": "fi",
+  "courseId": "course.fi",
+  "stageId": "stage.a1-foundations",
+  "unitId": "unit.everyday-actions",
+  "unitTitle": "Everyday Actions",
+  "source": {
+    "manuscript": "docs/curriculum/authoring/unit-03-everyday-actions-complete-specification.md",
+    "manuscriptRevision": "1.0-authoring",
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri Everyday Actions manuscript and curated Finnish vocabulary registry."
+  },
+  "vocabulary": [
+    {
+      "languageId": "fi",
+      "wordId": "vocab.mutta",
+      "form": "mutta",
+      "sense": "but",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "mutta",
+          "sense": "but"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.tulla",
+      "form": "tulla",
+      "sense": "to come",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "tulla",
+          "sense": "to come",
+          "stepId": "step.everyday-actions.going-coming.movement"
+        },
+        {
+          "form": "tulen",
+          "sense": "I come / I'm coming",
+          "stepId": "step.everyday-actions.going-coming.movement"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.menna",
+      "form": "mennä",
+      "sense": "to go",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "mennä",
+          "sense": "to go",
+          "stepId": "step.everyday-actions.going-coming.movement"
+        },
+        {
+          "form": "menen",
+          "sense": "I go / I'm going",
+          "stepId": "step.everyday-actions.going-coming.movement"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.tehda",
+      "form": "tehdä",
+      "sense": "to do or make",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "tehdä",
+          "sense": "to do or make",
+          "stepId": "step.everyday-actions.can-do.tehda"
+        },
+        {
+          "form": "teen",
+          "sense": "I do / I make",
+          "stepId": "step.everyday-actions.can-do.tehda"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.voida",
+      "form": "voida",
+      "sense": "to be able to",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "voida",
+          "sense": "to be able to",
+          "stepId": "step.everyday-actions.can-do.voida"
+        },
+        {
+          "form": "voin",
+          "sense": "I can",
+          "stepId": "step.everyday-actions.can-do.voida"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.haluta",
+      "form": "haluta",
+      "sense": "to want",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "haluta",
+          "sense": "to want",
+          "stepId": "step.everyday-actions.want-and-need.haluta"
+        },
+        {
+          "form": "haluan",
+          "sense": "I want",
+          "stepId": "step.everyday-actions.want-and-need.haluta"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.tarvita",
+      "form": "tarvita",
+      "sense": "to need",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "tarvita",
+          "sense": "to need",
+          "stepId": "step.everyday-actions.want-and-need.tarvita"
+        },
+        {
+          "form": "tarvitsen",
+          "sense": "I need",
+          "stepId": "step.everyday-actions.want-and-need.tarvita"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.sanoa",
+      "form": "sanoa",
+      "sense": "to say",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "sanoa",
+          "sense": "to say",
+          "stepId": "step.everyday-actions.ask-answer-say.say"
+        },
+        {
+          "form": "sanon",
+          "sense": "I say",
+          "stepId": "step.everyday-actions.ask-answer-say.say"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kysya",
+      "form": "kysyä",
+      "sense": "to ask",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "kysyä",
+          "sense": "to ask",
+          "stepId": "step.everyday-actions.ask-answer-say.ask"
+        },
+        {
+          "form": "kysyn",
+          "sense": "I ask",
+          "stepId": "step.everyday-actions.ask-answer-say.ask"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.vastata",
+      "form": "vastata",
+      "sense": "to answer",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "vastata",
+          "sense": "to answer",
+          "stepId": "step.everyday-actions.ask-answer-say.answer"
+        },
+        {
+          "form": "vastaan",
+          "sense": "I answer",
+          "stepId": "step.everyday-actions.ask-answer-say.answer"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.tietaa",
+      "form": "tietää",
+      "sense": "to know a fact",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "tietää",
+          "sense": "to know a fact",
+          "stepId": "step.everyday-actions.know-understand.know-verb"
+        },
+        {
+          "form": "tiedän",
+          "sense": "I know",
+          "stepId": "step.everyday-actions.know-understand.know-verb"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.ymmartaa",
+      "form": "ymmärtää",
+      "sense": "to understand",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "ymmärtää",
+          "sense": "to understand",
+          "stepId": "step.everyday-actions.know-understand.understand-verb"
+        },
+        {
+          "form": "ymmärrän",
+          "sense": "I understand",
+          "stepId": "step.everyday-actions.know-understand.understand-verb"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.lukea",
+      "form": "lukea",
+      "sense": "to read",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "lukea",
+          "sense": "to read",
+          "stepId": "step.everyday-actions.read-write-study.lukea"
+        },
+        {
+          "form": "luen",
+          "sense": "I read / I'm reading",
+          "stepId": "step.everyday-actions.read-write-study.lukea"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kirjoittaa",
+      "form": "kirjoittaa",
+      "sense": "to write",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "kirjoittaa",
+          "sense": "to write",
+          "stepId": "step.everyday-actions.read-write-study.kirjoittaa"
+        },
+        {
+          "form": "kirjoitan",
+          "sense": "I write / I'm writing",
+          "stepId": "step.everyday-actions.read-write-study.kirjoittaa"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.opiskella",
+      "form": "opiskella",
+      "sense": "to study",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "opiskella",
+          "sense": "to study",
+          "stepId": "step.everyday-actions.read-write-study.opiskella"
+        },
+        {
+          "form": "opiskelen",
+          "sense": "I study / I'm studying",
+          "stepId": "step.everyday-actions.read-write-study.opiskella"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.saada",
+      "form": "saada",
+      "sense": "to get or receive",
+      "role": "recognition"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.pitaa",
+      "form": "pitää",
+      "sense": "to have to (necessity)",
+      "role": "recognition"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.nahda",
+      "form": "nähdä",
+      "sense": "to see",
+      "role": "recognition"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kuulla",
+      "form": "kuulla",
+      "sense": "to hear",
+      "role": "recognition"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.auttaa",
+      "form": "auttaa",
+      "sense": "to help",
+      "role": "recognition"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase.haluan-slot",
+      "expression": "Haluan puhua.",
+      "english": "I want to speak.",
+      "role": "production"
+    },
+    {
+      "id": "phrase.tarvitsen-slot",
+      "expression": "Tarvitsen apua.",
+      "english": "I need help.",
+      "role": "production"
+    },
+    {
+      "id": "phrase.en-tieda",
+      "expression": "En tiedä.",
+      "english": "I don’t know.",
+      "role": "production"
+    },
+    {
+      "id": "phrase.en-ymmarra",
+      "expression": "En ymmärrä.",
+      "english": "I don’t understand.",
+      "role": "production"
+    },
+    {
+      "id": "phrase.voin-slot",
+      "expression": "Voin puhua.",
+      "english": "I can speak.",
+      "role": "production"
+    },
+    {
+      "id": "phrase.voinko-slot",
+      "expression": "Voinko puhua?",
+      "english": "May I speak?",
+      "role": "production"
+    },
+    {
+      "id": "phrase.opiskelen-suomea",
+      "expression": "Opiskelen suomea.",
+      "english": "I study Finnish.",
+      "role": "production"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "grammar.first-person-forms",
+      "expression": "haluan · tarvitsen",
+      "english": "Learn the first-person form with its verb.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.verb-type-1-preview",
+      "expression": "puhua → puhun · asua → asun",
+      "english": "A familiar first-person pattern",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.verb-plus-infinitive",
+      "expression": "Voin puhua.",
+      "english": "Using a dictionary-form verb after voin or haluan",
+      "role": "recognition"
+    },
+    {
+      "id": "spoken.haluan-haluun",
+      "expression": "haluan → haluun",
+      "english": "Recognise the everyday spoken form.",
+      "role": "recognition"
+    },
+    {
+      "id": "spoken.tiedan-tiian",
+      "expression": "tiedän → tiiän",
+      "english": "Recognise the everyday spoken form.",
+      "role": "recognition"
+    },
+    {
+      "id": "spoken.menen-meen",
+      "expression": "menen → meen",
+      "english": "Recognise the everyday spoken form.",
+      "role": "recognition"
+    },
+    {
+      "id": "spoken.tulen-tuun",
+      "expression": "tulen → tuun",
+      "english": "Recognise the everyday spoken form.",
+      "role": "recognition"
+    },
+    {
+      "id": "spoken.mutta-mut",
+      "expression": "mutta → mut",
+      "english": "Recognise the everyday spoken form.",
+      "role": "recognition"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson.everyday-actions.want-and-need",
+      "title": "What you want and need",
+      "revision": 1,
+      "minutes": [
+        6,
+        9
+      ],
+      "objective": "Express a want or need using the taught I-forms.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.people-and-things.questions-and-no"
+      ],
+      "steps": [
+        {
+          "id": "step.everyday-actions.want-and-need.open",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Two useful intentions.** “You can already say what you do. Now say what you want — or what you need.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.everyday-actions.want-and-need.haluta",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**haluta** — to want; **haluan** — I want. “Learn the full useful form. Not all verbs change like puhun.”"
+            }
+          ],
+          "linked": [
+            "vocab.haluta"
+          ],
+          "encounters": [
+            "vocab.haluta"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.want-and-need.recognise-want",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.want-and-need.recognise-haluta"
+        },
+        {
+          "id": "step.everyday-actions.want-and-need.tarvita",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**tarvita** — to need; **tarvitsen** — I need. “Use it when you require something.”"
+            }
+          ],
+          "linked": [
+            "vocab.tarvita"
+          ],
+          "encounters": [
+            "vocab.tarvita"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.want-and-need.recognise-need",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.want-and-need.recognise-tarvita"
+        },
+        {
+          "id": "step.everyday-actions.want-and-need.form-explanation",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**A first verb pattern — and its limits.** “The familiar **puhua → puhun** and **asua → asun** show a transparent *verb type 1* pattern: in these taught verbs, the final dictionary-form -a is removed and the first-person form ends in -n. But this is **not a rule for all Finnish verbs**. **haluta → haluan** and **tarvita → tarvitsen** work differently. Learn their full forms now; the verb-type tables can wait.”"
+            }
+          ],
+          "linked": [
+            "grammar.first-person-forms",
+            "grammar.verb-type-1-preview"
+          ],
+          "encounters": [
+            "grammar.first-person-forms",
+            "grammar.verb-type-1-preview"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.want-and-need.match-intentions",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.want-and-need.match-first-person"
+        },
+        {
+          "id": "step.everyday-actions.want-and-need.write-want",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.want-and-need.type-haluan"
+        },
+        {
+          "id": "step.everyday-actions.want-and-need.spoken-haluan",
+          "kind": "spoken_note",
+          "required": false,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "In everyday speech, you may hear **haluun** for standard **haluan**. Recognise it, but write haluan in your own answers."
+            }
+          ],
+          "linked": [
+            "spoken.haluan-haluun"
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.everyday-actions.want-and-need.write-need",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.want-and-need.type-tarvitsen"
+        },
+        {
+          "id": "step.everyday-actions.want-and-need.phrases",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Haluan puhua.** — “I want to speak.” “The second action, puhua, stays in its dictionary form here.” **Tarvitsen apua.** — “I need help.” “Learn this fixed phrase; apua is supplied context, not a new word to inflect yourself.”"
+            }
+          ],
+          "linked": [
+            "phrase.haluan-slot",
+            "phrase.tarvitsen-slot"
+          ],
+          "encounters": [
+            "phrase.haluan-slot",
+            "phrase.tarvitsen-slot"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.want-and-need.model",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**At a meeting:** “Haluan puhua.” **When you need assistance:** “Tarvitsen apua.” “The first expresses a wish to speak; the second expresses a need for help.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.everyday-actions.want-and-need.choose",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.want-and-need.need-help"
+        },
+        {
+          "id": "step.everyday-actions.want-and-need.build-want",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.want-and-need.build-want-to-speak"
+        },
+        {
+          "id": "step.everyday-actions.want-and-need.recall-want",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.want-and-need.recall-want-to-speak"
+        },
+        {
+          "id": "step.everyday-actions.want-and-need.build-need",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.want-and-need.build-need-help"
+        },
+        {
+          "id": "step.everyday-actions.want-and-need.checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Use what you know.",
+          "instruction": "Choose the correct response, then retrieve one I-form without a word bank.",
+          "children": [
+            "ex.everyday-actions.want-and-need.checkpoint-want",
+            "ex.everyday-actions.want-and-need.checkpoint-need"
+          ],
+          "linked": [
+            "phrase.haluan-slot",
+            "phrase.tarvitsen-slot",
+            "vocab.tarvita"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.everyday-actions.want-and-need.recognise-haluta",
+          "kind": "multiple_choice",
+          "prompt": "What does the Finnish dictionary verb haluta mean?",
+          "stimulus": "haluta",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "recognition",
+          "linked": [
+            "vocab.haluta"
+          ],
+          "scored": [
+            "vocab.haluta"
+          ],
+          "feedback": {
+            "correct": "Haluta means to want; the I-form is haluan.",
+            "notSure": "Haluta means to want.",
+            "specific": {
+              "a": "To speak is puhua, learned in Unit 2.",
+              "c": "To need is tarvita, introduced next."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "to speak"
+            },
+            {
+              "id": "b",
+              "text": "to want"
+            },
+            {
+              "id": "c",
+              "text": "to need"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.everyday-actions.want-and-need",
+          "scoredForm": "haluta"
+        },
+        {
+          "id": "ex.everyday-actions.want-and-need.recognise-tarvita",
+          "kind": "multiple_choice",
+          "prompt": "What does tarvita mean?",
+          "stimulus": "tarvita",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "recognition",
+          "linked": [
+            "vocab.tarvita"
+          ],
+          "scored": [
+            "vocab.tarvita"
+          ],
+          "feedback": {
+            "correct": "Tarvita means to need. Its I-form is tarvitsen.",
+            "notSure": "Tarvita means to need.",
+            "specific": {
+              "a": "Wanting is haluta. Tarvita means to need.",
+              "c": "Being able to do something is not the same as needing something."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "to want"
+            },
+            {
+              "id": "b",
+              "text": "to need"
+            },
+            {
+              "id": "c",
+              "text": "to be able to"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.everyday-actions.want-and-need",
+          "scoredForm": "tarvita"
+        },
+        {
+          "id": "ex.everyday-actions.want-and-need.match-first-person",
+          "kind": "matching",
+          "prompt": "Match the two first-person forms to their meanings.",
+          "stimulus": "Two independent pairs.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.haluta",
+            "vocab.tarvita"
+          ],
+          "scored": [
+            "vocab.haluta",
+            "vocab.tarvita"
+          ],
+          "feedback": {
+            "correct": "Haluan expresses wanting; tarvitsen expresses needing.",
+            "notSure": "Haluan = I want; tarvitsen = I need.",
+            "specific": {
+              "haluan": "Haluan means I want.",
+              "tarvitsen": "Tarvitsen means I need."
+            }
+          },
+          "reviewCandidate": false,
+          "pairs": [
+            {
+              "id": "haluta",
+              "left": "left-haluta",
+              "right": "right-haluta",
+              "leftText": "haluan",
+              "rightText": "I want",
+              "target": "vocab.haluta",
+              "sense": "I want",
+              "feedback": "Haluan means I want.",
+              "confirmation": "haluan — I want",
+              "form": "haluan"
+            },
+            {
+              "id": "tarvita",
+              "left": "left-tarvita",
+              "right": "right-tarvita",
+              "leftText": "tarvitsen",
+              "rightText": "I need",
+              "target": "vocab.tarvita",
+              "sense": "I need",
+              "feedback": "Tarvitsen means I need.",
+              "confirmation": "tarvitsen — I need",
+              "form": "tarvitsen"
+            }
+          ],
+          "capacity": 2,
+          "accepted": [
+            "haluta",
+            "tarvita"
+          ],
+          "feedbackSide": "left",
+          "lessonId": "lesson.everyday-actions.want-and-need"
+        },
+        {
+          "id": "ex.everyday-actions.want-and-need.type-haluan",
+          "kind": "text_input",
+          "prompt": "Type the taught Finnish word meaning ‘I want’.",
+          "stimulus": "I want (one word)",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.haluta",
+            "grammar.first-person-forms"
+          ],
+          "scored": [
+            "vocab.haluta"
+          ],
+          "feedback": {
+            "correct": "Haluan is the I-form of haluta.",
+            "notSure": "Write haluan.",
+            "specific": {},
+            "other": "The full form is haluan; not a direct copy of the puhun pattern.",
+            "near": {
+              "halun": "The standard form is haluan, with a after u."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "haluan"
+          ],
+          "scoredForm": "haluan",
+          "lessonId": "lesson.everyday-actions.want-and-need"
+        },
+        {
+          "id": "ex.everyday-actions.want-and-need.type-tarvitsen",
+          "kind": "text_input",
+          "prompt": "Type the taught Finnish word meaning ‘I need’.",
+          "stimulus": "I need (one word)",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.tarvita",
+            "grammar.first-person-forms"
+          ],
+          "scored": [
+            "vocab.tarvita"
+          ],
+          "feedback": {
+            "correct": "Tarvitsen is the I-form of tarvita.",
+            "notSure": "Write tarvitsen.",
+            "specific": {},
+            "other": "Write tarvitsen. The standard form contains -tsen.",
+            "near": {
+              "tarvitan": "Use tarvitsen, not a guessed pattern."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "tarvitsen"
+          ],
+          "scoredForm": "tarvitsen",
+          "lessonId": "lesson.everyday-actions.want-and-need"
+        },
+        {
+          "id": "ex.everyday-actions.want-and-need.need-help",
+          "kind": "multiple_choice",
+          "prompt": "You need help. Which taught Finnish sentence says exactly ‘I need help’?",
+          "stimulus": "I need help.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "contextual selection",
+          "linked": [
+            "phrase.tarvitsen-slot",
+            "phrase.haluan-slot"
+          ],
+          "scored": [
+            "phrase.tarvitsen-slot"
+          ],
+          "feedback": {
+            "correct": "Tarvitsen apua. is a useful request for help.",
+            "notSure": "Choose Tarvitsen apua.",
+            "specific": {
+              "a": "Haluan puhua. says I want to speak.",
+              "b": "Puhun suomea. says I speak Finnish."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "Haluan puhua."
+            },
+            {
+              "id": "b",
+              "text": "Puhun suomea."
+            },
+            {
+              "id": "c",
+              "text": "Tarvitsen apua."
+            }
+          ],
+          "accepted": [
+            "c"
+          ],
+          "lessonId": "lesson.everyday-actions.want-and-need"
+        },
+        {
+          "id": "ex.everyday-actions.want-and-need.build-want-to-speak",
+          "kind": "token_build",
+          "prompt": "Arrange the supplied words to say ‘I want to speak’.",
+          "stimulus": "I want to speak.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled construction",
+          "linked": [
+            "phrase.haluan-slot",
+            "vocab.puhua",
+            "vocab.haluta"
+          ],
+          "scored": [
+            "phrase.haluan-slot"
+          ],
+          "feedback": {
+            "correct": "Haluan puhua. keeps the second action in its dictionary form.",
+            "notSure": "Arrange Haluan → puhua.",
+            "specific": {},
+            "other": "Put Haluan first, then puhua. Do not use puhun after haluan here."
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "puhua"
+            },
+            {
+              "id": "tile-2",
+              "text": "Haluan"
+            }
+          ],
+          "accepted": [
+            "Haluan puhua."
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-1"
+            ]
+          ],
+          "lessonId": "lesson.everyday-actions.want-and-need"
+        },
+        {
+          "id": "ex.everyday-actions.want-and-need.recall-want-to-speak",
+          "kind": "text_input",
+          "prompt": "Without tiles, type ‘I want to speak’ in Finnish.",
+          "stimulus": "I want to speak.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "phrase recall",
+          "linked": [
+            "phrase.haluan-slot",
+            "vocab.haluta",
+            "vocab.puhua"
+          ],
+          "scored": [
+            "phrase.haluan-slot"
+          ],
+          "feedback": {
+            "correct": "Haluan puhua. is a useful way to express that intention.",
+            "notSure": "Write Haluan puhua.",
+            "specific": {},
+            "other": "Write Haluan puhua. The second verb stays puhua.",
+            "near": {
+              "haluan puhun": "After haluan use puhua, not puhun."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Haluan puhua.",
+            "Minä haluan puhua."
+          ],
+          "lessonId": "lesson.everyday-actions.want-and-need"
+        },
+        {
+          "id": "ex.everyday-actions.want-and-need.build-need-help",
+          "kind": "token_build",
+          "prompt": "Arrange the supplied words to say ‘I need help’.",
+          "stimulus": "I need help.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled construction",
+          "linked": [
+            "phrase.tarvitsen-slot",
+            "vocab.tarvita"
+          ],
+          "scored": [
+            "phrase.tarvitsen-slot"
+          ],
+          "feedback": {
+            "correct": "Tarvitsen apua. is a complete expression; apua was provided.",
+            "notSure": "Tarvitsen → apua.",
+            "specific": {},
+            "other": "Arrange Tarvitsen first, then apua. You are not asked to form apua."
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "apua"
+            },
+            {
+              "id": "tile-2",
+              "text": "Tarvitsen"
+            }
+          ],
+          "accepted": [
+            "Tarvitsen apua."
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-1"
+            ]
+          ],
+          "lessonId": "lesson.everyday-actions.want-and-need"
+        },
+        {
+          "id": "ex.everyday-actions.want-and-need.checkpoint-want",
+          "kind": "multiple_choice",
+          "prompt": "At a meeting you want to speak. Which sentence expresses that wish?",
+          "stimulus": "I want to speak.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "contextual application",
+          "linked": [
+            "phrase.haluan-slot",
+            "phrase.tarvitsen-slot"
+          ],
+          "scored": [
+            "phrase.haluan-slot"
+          ],
+          "feedback": {
+            "correct": "Haluan puhua. states that you want to speak.",
+            "notSure": "Use Haluan puhua.",
+            "specific": {
+              "a": "Tarvitsen apua. asks for help instead.",
+              "c": "Asun Suomessa. tells where you live."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tarvitsen apua."
+            },
+            {
+              "id": "b",
+              "text": "Haluan puhua."
+            },
+            {
+              "id": "c",
+              "text": "Asun Suomessa."
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.everyday-actions.want-and-need"
+        },
+        {
+          "id": "ex.everyday-actions.want-and-need.checkpoint-need",
+          "kind": "text_input",
+          "prompt": "Recall the one-word Finnish form meaning ‘I need’.",
+          "stimulus": "I need",
+          "hint": null,
+          "intent": "recall",
+          "demand": "independent recall",
+          "linked": [
+            "vocab.tarvita"
+          ],
+          "scored": [
+            "vocab.tarvita"
+          ],
+          "feedback": {
+            "correct": "Tarvitsen is the taught I-form.",
+            "notSure": "Write tarvitsen.",
+            "specific": {},
+            "other": "Write tarvitsen — remember -tsen."
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "tarvitsen"
+          ],
+          "scoredForm": "tarvitsen",
+          "lessonId": "lesson.everyday-actions.want-and-need"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "heading": "Two useful intentions.",
+        "body": "You practised saying **Haluan puhua** and **Tarvitsen apua**. Next, learn to say what you know and understand."
+      }
+    },
+    {
+      "id": "lesson.everyday-actions.know-understand",
+      "title": "I know / I don’t know",
+      "revision": 1,
+      "minutes": [
+        7,
+        10
+      ],
+      "objective": "Distinguish knowing information from understanding an explanation and use correct negative replies.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.everyday-actions.want-and-need"
+      ],
+      "steps": [
+        {
+          "id": "step.everyday-actions.know-understand.opening",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Knowing and understanding.** “Sometimes you know an answer; sometimes you understand an explanation. You can express both in Finnish, including when the answer is no.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.everyday-actions.know-understand.know-verb",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**tietää** — to know (information or a fact). **tiedän** — I know. “You can say **Tiedän.** when you know the answer.”"
+            }
+          ],
+          "linked": [
+            "vocab.tietaa"
+          ],
+          "encounters": [
+            "vocab.tietaa"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.know-understand.recognise-know",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.know-understand.recognise-tietaa"
+        },
+        {
+          "id": "step.everyday-actions.know-understand.understand-verb",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**ymmärtää** — to understand. **ymmärrän** — I understand. “Use it when something makes sense to you. It is not just another word for knowing a fact.”"
+            }
+          ],
+          "linked": [
+            "vocab.ymmartaa"
+          ],
+          "encounters": [
+            "vocab.ymmartaa"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.know-understand.recognise-understand",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.know-understand.recognise-ymmartaa"
+        },
+        {
+          "id": "step.everyday-actions.know-understand.contrast",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Someone asks whether you know a fact:** Tiedän. — “I know.” **Someone explains something clearly:** Ymmärrän. — “I understand.” “Both are useful complete replies in the right situation.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.everyday-actions.know-understand.match",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.know-understand.match-know-understand"
+        },
+        {
+          "id": "step.everyday-actions.know-understand.recall-know",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.know-understand.type-tiedan"
+        },
+        {
+          "id": "step.everyday-actions.know-understand.spoken-tiedan",
+          "kind": "spoken_note",
+          "required": false,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "In casual speech, standard **tiedän** often sounds like **tiiän**. Recognise the form; continue writing **tiedän**."
+            }
+          ],
+          "linked": [
+            "spoken.tiedan-tiian"
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.everyday-actions.know-understand.recall-understand",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.know-understand.type-ymmarran"
+        },
+        {
+          "id": "step.everyday-actions.know-understand.negative-recall",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**You already know en puhu.** “The same everyday negative pattern works here: **tiedän → en tiedä**, and **ymmärrän → en ymmärrä**. After **en**, the other verb does not keep the first-person -n. Do not write *en tiedän* or *en ymmärrän*.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.everyday-actions.know-understand.negative-phrases",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**En tiedä.** — “I don't know.” **En ymmärrä.** — “I don't understand.” “These are especially useful when you are learning: say which one you really mean.”"
+            }
+          ],
+          "linked": [
+            "phrase.en-tieda",
+            "phrase.en-ymmarra"
+          ],
+          "encounters": [
+            "phrase.en-tieda",
+            "phrase.en-ymmarra"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.know-understand.recognise-negation",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.know-understand.recognise-en-tieda"
+        },
+        {
+          "id": "step.everyday-actions.know-understand.transform-know",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.know-understand.negate-tiedan"
+        },
+        {
+          "id": "step.everyday-actions.know-understand.transform-understand",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.know-understand.negate-ymmarran"
+        },
+        {
+          "id": "step.everyday-actions.know-understand.type-dont-know",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.know-understand.recall-en-tieda"
+        },
+        {
+          "id": "step.everyday-actions.know-understand.type-dont-understand",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.know-understand.recall-en-ymmarra"
+        },
+        {
+          "id": "step.everyday-actions.know-understand.checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "A little more independent.",
+          "instruction": "Use the right expression for the situation, then retrieve a negative sentence.",
+          "children": [
+            "ex.everyday-actions.know-understand.checkpoint-know-context",
+            "ex.everyday-actions.know-understand.checkpoint-understand-context"
+          ],
+          "linked": [
+            "phrase.en-tieda",
+            "vocab.tietaa",
+            "vocab.ymmartaa",
+            "phrase.en-ymmarra",
+            "grammar.negative-en"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.everyday-actions.know-understand.recognise-tietaa",
+          "kind": "multiple_choice",
+          "prompt": "Which English meaning belongs to tietää?",
+          "stimulus": "tietää",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "recognition",
+          "linked": [
+            "vocab.tietaa"
+          ],
+          "scored": [
+            "vocab.tietaa"
+          ],
+          "feedback": {
+            "correct": "Tietää means to know information or a fact.",
+            "notSure": "Tietää means to know.",
+            "specific": {
+              "b": "To speak is puhua, learned earlier.",
+              "c": "To need is tarvita. Here, tietää means to know."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "to know"
+            },
+            {
+              "id": "b",
+              "text": "to speak"
+            },
+            {
+              "id": "c",
+              "text": "to need"
+            }
+          ],
+          "accepted": [
+            "a"
+          ],
+          "lessonId": "lesson.everyday-actions.know-understand",
+          "scoredForm": "tietää"
+        },
+        {
+          "id": "ex.everyday-actions.know-understand.recognise-ymmartaa",
+          "kind": "multiple_choice",
+          "prompt": "What does ymmärtää mean?",
+          "stimulus": "ymmärtää",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "recognition",
+          "linked": [
+            "vocab.ymmartaa"
+          ],
+          "scored": [
+            "vocab.ymmartaa"
+          ],
+          "feedback": {
+            "correct": "Ymmärtää means to understand.",
+            "notSure": "Ymmärtää means to understand.",
+            "specific": {
+              "a": "To say is sanoa, which comes later.",
+              "c": "To want is haluta."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "to say"
+            },
+            {
+              "id": "b",
+              "text": "to understand"
+            },
+            {
+              "id": "c",
+              "text": "to want"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.everyday-actions.know-understand",
+          "scoredForm": "ymmärtää"
+        },
+        {
+          "id": "ex.everyday-actions.know-understand.match-know-understand",
+          "kind": "matching",
+          "prompt": "Match the first-person forms to the kinds of reply they make.",
+          "stimulus": "Two different contexts.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.tietaa",
+            "vocab.ymmartaa"
+          ],
+          "scored": [
+            "vocab.tietaa",
+            "vocab.ymmartaa"
+          ],
+          "feedback": {
+            "correct": "Tiedän replies about knowing; ymmärrän replies about understanding.",
+            "notSure": "tiedän = I know; ymmärrän = I understand.",
+            "specific": {
+              "tiedän": "Tiedän means I know.",
+              "ymmärrän": "Ymmärrän means I understand."
+            }
+          },
+          "reviewCandidate": false,
+          "pairs": [
+            {
+              "id": "tietaa",
+              "left": "left-tietaa",
+              "right": "right-tietaa",
+              "leftText": "tiedän",
+              "rightText": "I know a fact",
+              "target": "vocab.tietaa",
+              "sense": "I know a fact",
+              "feedback": "Tiedän means I know.",
+              "confirmation": "tiedän — I know a fact",
+              "form": "tiedän"
+            },
+            {
+              "id": "ymmartaa",
+              "left": "left-ymmartaa",
+              "right": "right-ymmartaa",
+              "leftText": "ymmärrän",
+              "rightText": "I understand what was explained",
+              "target": "vocab.ymmartaa",
+              "sense": "I understand what was explained",
+              "feedback": "Ymmärrän means I understand.",
+              "confirmation": "ymmärrän — I understand what was explained",
+              "form": "ymmärrän"
+            }
+          ],
+          "capacity": 2,
+          "accepted": [
+            "tietaa",
+            "ymmartaa"
+          ],
+          "feedbackSide": "left",
+          "lessonId": "lesson.everyday-actions.know-understand"
+        },
+        {
+          "id": "ex.everyday-actions.know-understand.type-tiedan",
+          "kind": "text_input",
+          "prompt": "Type the standard Finnish word meaning ‘I know’.",
+          "stimulus": "I know (one word)",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.tietaa"
+          ],
+          "scored": [
+            "vocab.tietaa"
+          ],
+          "feedback": {
+            "correct": "Tiedän is the I-form of tietää.",
+            "notSure": "Write tiedän.",
+            "specific": {},
+            "other": "Write tiedän, including ä.",
+            "near": {
+              "tiedan": "Standard Finnish writes tiedän with ä."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "tiedän"
+          ],
+          "scoredForm": "tiedän",
+          "lessonId": "lesson.everyday-actions.know-understand"
+        },
+        {
+          "id": "ex.everyday-actions.know-understand.type-ymmarran",
+          "kind": "text_input",
+          "prompt": "Type the Finnish one-word reply ‘I understand’.",
+          "stimulus": "I understand (one word)",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.ymmartaa"
+          ],
+          "scored": [
+            "vocab.ymmartaa"
+          ],
+          "feedback": {
+            "correct": "Ymmärrän means I understand.",
+            "notSure": "Write ymmärrän.",
+            "specific": {},
+            "other": "Write ymmärrän. Both ä vowels are part of the spelling.",
+            "near": {
+              "ymmarran": "Standard Finnish writes ymmärrän with ä."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "ymmärrän"
+          ],
+          "scoredForm": "ymmärrän",
+          "lessonId": "lesson.everyday-actions.know-understand"
+        },
+        {
+          "id": "ex.everyday-actions.know-understand.recognise-en-tieda",
+          "kind": "multiple_choice",
+          "prompt": "Someone says En tiedä. What are they telling you?",
+          "stimulus": "En tiedä.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "recognition",
+          "linked": [
+            "phrase.en-tieda",
+            "vocab.tietaa"
+          ],
+          "scored": [
+            "phrase.en-tieda"
+          ],
+          "feedback": {
+            "correct": "En tiedä means I don't know.",
+            "notSure": "En tiedä means I don't know.",
+            "specific": {
+              "a": "I understand is Ymmärrän. These phrases describe different situations.",
+              "c": "I need help is Tarvitsen apua."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "I understand."
+            },
+            {
+              "id": "b",
+              "text": "I don't know."
+            },
+            {
+              "id": "c",
+              "text": "I need help."
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.everyday-actions.know-understand"
+        },
+        {
+          "id": "ex.everyday-actions.know-understand.negate-tiedan",
+          "kind": "transform",
+          "prompt": "Make the taught statement negative. Keep the meaning ‘know’.",
+          "stimulus": "Tiedän. → I don't know.",
+          "hint": null,
+          "intent": "grammar",
+          "demand": "controlled construction",
+          "linked": [
+            "grammar.negative-en",
+            "vocab.tietaa",
+            "phrase.en-tieda"
+          ],
+          "scored": [
+            "grammar.negative-en"
+          ],
+          "feedback": {
+            "correct": "En tiedä. uses en and the form tiedä without first-person -n.",
+            "notSure": "Write En tiedä.",
+            "specific": {},
+            "other": "After en, use tiedä, not tiedän.",
+            "near": {
+              "en tiedän": "After en, use tiedä, without the -n."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "En tiedä.",
+            "Minä en tiedä."
+          ],
+          "preserve": "Keep the speaker and verb.",
+          "dimensions": [
+            "first-person negative"
+          ],
+          "lessonId": "lesson.everyday-actions.know-understand"
+        },
+        {
+          "id": "ex.everyday-actions.know-understand.negate-ymmarran",
+          "kind": "transform",
+          "prompt": "Turn this sentence into ‘I don't understand’.",
+          "stimulus": "Ymmärrän. → I don't understand.",
+          "hint": null,
+          "intent": "grammar",
+          "demand": "controlled construction",
+          "linked": [
+            "grammar.negative-en",
+            "vocab.ymmartaa",
+            "phrase.en-ymmarra"
+          ],
+          "scored": [
+            "grammar.negative-en"
+          ],
+          "feedback": {
+            "correct": "En ymmärrä. is the negative of Ymmärrän.",
+            "notSure": "Write En ymmärrä.",
+            "specific": {},
+            "other": "After en, use ymmärrä, not ymmärrän.",
+            "near": {
+              "en ymmärrän": "After en, use ymmärrä, without the -n."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "En ymmärrä.",
+            "Minä en ymmärrä."
+          ],
+          "preserve": "Keep the speaker and verb.",
+          "dimensions": [
+            "first-person negative"
+          ],
+          "lessonId": "lesson.everyday-actions.know-understand"
+        },
+        {
+          "id": "ex.everyday-actions.know-understand.recall-en-tieda",
+          "kind": "text_input",
+          "prompt": "Without tiles, type the complete Finnish sentence ‘I don't know’.",
+          "stimulus": "I don't know.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "phrase recall",
+          "linked": [
+            "phrase.en-tieda",
+            "vocab.tietaa"
+          ],
+          "scored": [
+            "phrase.en-tieda"
+          ],
+          "feedback": {
+            "correct": "En tiedä. is one of the most useful beginner responses.",
+            "notSure": "Write En tiedä.",
+            "specific": {},
+            "other": "Use En tiedä — two words, with ä.",
+            "near": {
+              "en tiedän": "The negative is en tiedä, not en tiedän."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "En tiedä.",
+            "Minä en tiedä."
+          ],
+          "lessonId": "lesson.everyday-actions.know-understand"
+        },
+        {
+          "id": "ex.everyday-actions.know-understand.recall-en-ymmarra",
+          "kind": "text_input",
+          "prompt": "Type the Finnish sentence ‘I don't understand’.",
+          "stimulus": "I don't understand.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "phrase recall",
+          "linked": [
+            "phrase.en-ymmarra",
+            "vocab.ymmartaa"
+          ],
+          "scored": [
+            "phrase.en-ymmarra"
+          ],
+          "feedback": {
+            "correct": "En ymmärrä. means I don't understand.",
+            "notSure": "Write En ymmärrä.",
+            "specific": {},
+            "other": "Use En ymmärrä, not En ymmärrän.",
+            "near": {
+              "en ymmärrän": "The negative is en ymmärrä, not en ymmärrän."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "En ymmärrä.",
+            "Minä en ymmärrä."
+          ],
+          "lessonId": "lesson.everyday-actions.know-understand"
+        },
+        {
+          "id": "ex.everyday-actions.know-understand.checkpoint-know-context",
+          "kind": "multiple_choice",
+          "prompt": "You are asked for an answer to a fact, but you do not know it. Which reply fits?",
+          "stimulus": "You genuinely do not know the answer.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "contextual application",
+          "linked": [
+            "phrase.en-tieda",
+            "vocab.tietaa",
+            "vocab.ymmartaa"
+          ],
+          "scored": [
+            "phrase.en-tieda"
+          ],
+          "feedback": {
+            "correct": "En tiedä. tells the other person you don't know the answer.",
+            "notSure": "Choose En tiedä.",
+            "specific": {
+              "a": "Ymmärrän. says you understand, not that you lack a fact.",
+              "b": "Tiedän. says you know the answer, which contradicts the situation."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ymmärrän."
+            },
+            {
+              "id": "b",
+              "text": "Tiedän."
+            },
+            {
+              "id": "c",
+              "text": "En tiedä."
+            }
+          ],
+          "accepted": [
+            "c"
+          ],
+          "lessonId": "lesson.everyday-actions.know-understand"
+        },
+        {
+          "id": "ex.everyday-actions.know-understand.checkpoint-understand-context",
+          "kind": "text_input",
+          "prompt": "Someone explains something, but you still don't understand. What complete Finnish reply can you use?",
+          "stimulus": "I don't understand.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "contextual application",
+          "linked": [
+            "phrase.en-ymmarra",
+            "grammar.negative-en"
+          ],
+          "scored": [
+            "phrase.en-ymmarra"
+          ],
+          "feedback": {
+            "correct": "En ymmärrä. is a polite, useful way to say you do not understand.",
+            "notSure": "Write En ymmärrä.",
+            "specific": {},
+            "other": "Write En ymmärrä. The word after en is ymmärrä."
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "En ymmärrä.",
+            "Minä en ymmärrä."
+          ],
+          "lessonId": "lesson.everyday-actions.know-understand"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "heading": "Two answers you can use.",
+        "body": "You practised saying **En tiedä** when you don't know and **En ymmärrä** when something isn't clear. Next you'll learn to say what you can do."
+      }
+    },
+    {
+      "id": "lesson.everyday-actions.can-do",
+      "title": "What you can do",
+      "revision": 1,
+      "minutes": [
+        8,
+        11
+      ],
+      "objective": "Express ability and ask a simple permission question using taught verbs.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.everyday-actions.know-understand"
+      ],
+      "steps": [
+        {
+          "id": "step.everyday-actions.can-do.opening",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Being able to do something.** “You can say what you want or need. Now say what you can do — and ask whether you may do it.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.everyday-actions.can-do.voida",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**voida** — can / to be able to. **voin** — I can. “Depending on context, it can express possibility or ability; in a question it can ask permission.”"
+            }
+          ],
+          "linked": [
+            "vocab.voida"
+          ],
+          "encounters": [
+            "vocab.voida"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.can-do.recognise-voida",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.can-do.recognise-voida"
+        },
+        {
+          "id": "step.everyday-actions.can-do.tehda",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**tehdä** — to do or make. **teen** — I do / I make. “Learn the useful form teen directly. The change from tehdä is not the same as puhua → puhun.”"
+            }
+          ],
+          "linked": [
+            "vocab.tehda"
+          ],
+          "encounters": [
+            "vocab.tehda"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.can-do.recognise-tehda",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.can-do.recognise-tehda"
+        },
+        {
+          "id": "step.everyday-actions.can-do.compare-forms",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Voin puhua.** — “I can speak.” **Teen ruokaa.** — “I'm making food / cooking.” “Ruokaa is supplied here as part of a fixed example, not a new word you must inflect.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.everyday-actions.can-do.match",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.can-do.match-voin-teen"
+        },
+        {
+          "id": "step.everyday-actions.can-do.write-voin",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.can-do.type-voin"
+        },
+        {
+          "id": "step.everyday-actions.can-do.write-teen",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.can-do.type-teen"
+        },
+        {
+          "id": "step.everyday-actions.can-do.two-verbs",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Voin + another action.** “After voin, the other verb can stay in its dictionary form: **Voin puhua.** (‘I can speak.’) **Voin tehdä ruokaa.** (‘I can make food.’) You have already seen a similar pattern with **Haluan puhua**.”"
+            }
+          ],
+          "linked": [
+            "grammar.verb-plus-infinitive"
+          ],
+          "encounters": [
+            "grammar.verb-plus-infinitive"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.can-do.phrase-voin",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Voin …** — “I can …”. Learn **Voin puhua.** as the main example. “The action after voin is supplied or already familiar; we are not changing the second verb.”"
+            }
+          ],
+          "linked": [
+            "phrase.voin-slot"
+          ],
+          "encounters": [
+            "phrase.voin-slot"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.can-do.meaning-voin",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.can-do.recognise-voin-puhua"
+        },
+        {
+          "id": "step.everyday-actions.can-do.build-voin",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.can-do.build-voin-puhua"
+        },
+        {
+          "id": "step.everyday-actions.can-do.question-voinko",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Voinko …?** — “Can I …?” “This follows the question pattern you learned in Unit 2: voin → voinko. **Voinko puhua?** — ‘Can I speak?’ In this situation the speaker is asking permission.”"
+            }
+          ],
+          "linked": [
+            "phrase.voinko-slot"
+          ],
+          "encounters": [
+            "phrase.voinko-slot"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.can-do.write-voinko",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.can-do.type-voinko-puhua"
+        },
+        {
+          "id": "step.everyday-actions.can-do.build-teen-ruokaa",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.can-do.build-teen-ruokaa"
+        },
+        {
+          "id": "step.everyday-actions.can-do.recognition-helpers",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**saada** — to get/receive in **Saan apua.** (‘I receive help.’). **auttaa** — to help, recognised in **Voinko auttaa?** (‘Can I help?’). “These are recognition expressions only. Saada has other uses, including permission, which we are not testing now.”"
+            }
+          ],
+          "linked": [
+            "vocab.saada",
+            "vocab.auttaa"
+          ],
+          "encounters": [
+            "vocab.saada",
+            "vocab.auttaa"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.can-do.helper-match",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.can-do.match-recognition-helpers"
+        },
+        {
+          "id": "step.everyday-actions.can-do.checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "You can ask.",
+          "instruction": "Choose a request for permission, then turn a statement into the corresponding taught question.",
+          "children": [
+            "ex.everyday-actions.can-do.checkpoint-permission",
+            "ex.everyday-actions.can-do.checkpoint-transform-voin"
+          ],
+          "linked": [
+            "phrase.voinko-slot",
+            "phrase.voin-slot",
+            "phrase.haluan-slot",
+            "grammar.yes-no-ko-ko",
+            "vocab.voida"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.everyday-actions.can-do.recognise-voida",
+          "kind": "multiple_choice",
+          "prompt": "What does voida express in its basic use here?",
+          "stimulus": "voida",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "recognition",
+          "linked": [
+            "vocab.voida"
+          ],
+          "scored": [
+            "vocab.voida"
+          ],
+          "feedback": {
+            "correct": "Voida is a verb used to express ability or possibility.",
+            "notSure": "Voida means can / be able to.",
+            "specific": {
+              "a": "Haluta means to want.",
+              "c": "Ymmärtää means to understand."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "to want"
+            },
+            {
+              "id": "b",
+              "text": "to be able to / can"
+            },
+            {
+              "id": "c",
+              "text": "to understand"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.everyday-actions.can-do",
+          "scoredForm": "voida"
+        },
+        {
+          "id": "ex.everyday-actions.can-do.recognise-tehda",
+          "kind": "multiple_choice",
+          "prompt": "What does tehdä mean?",
+          "stimulus": "tehdä",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "recognition",
+          "linked": [
+            "vocab.tehda"
+          ],
+          "scored": [
+            "vocab.tehda"
+          ],
+          "feedback": {
+            "correct": "Tehdä means to do or make.",
+            "notSure": "Tehdä means to do/make.",
+            "specific": {
+              "a": "Mennä means to go; it comes later.",
+              "b": "Kysyä means to ask, taught later."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "to go"
+            },
+            {
+              "id": "b",
+              "text": "to ask"
+            },
+            {
+              "id": "c",
+              "text": "to do or make"
+            }
+          ],
+          "accepted": [
+            "c"
+          ],
+          "lessonId": "lesson.everyday-actions.can-do",
+          "scoredForm": "tehdä"
+        },
+        {
+          "id": "ex.everyday-actions.can-do.match-voin-teen",
+          "kind": "matching",
+          "prompt": "Match the two first-person forms to their meanings.",
+          "stimulus": "Two independent verb forms.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.voida",
+            "vocab.tehda"
+          ],
+          "scored": [
+            "vocab.voida",
+            "vocab.tehda"
+          ],
+          "feedback": {
+            "correct": "Voin means I can, and teen means I do or make.",
+            "notSure": "Voin = I can; teen = I do or make.",
+            "specific": {
+              "voin": "Voin is I can.",
+              "teen": "Teen is I do or make."
+            }
+          },
+          "reviewCandidate": false,
+          "pairs": [
+            {
+              "id": "voida",
+              "left": "left-voida",
+              "right": "right-voida",
+              "leftText": "voin",
+              "rightText": "I can",
+              "target": "vocab.voida",
+              "sense": "I can",
+              "feedback": "Voin is I can.",
+              "confirmation": "voin — I can",
+              "form": "voin"
+            },
+            {
+              "id": "tehda",
+              "left": "left-tehda",
+              "right": "right-tehda",
+              "leftText": "teen",
+              "rightText": "I do/make",
+              "target": "vocab.tehda",
+              "sense": "I do/make",
+              "feedback": "Teen is I do or make.",
+              "confirmation": "teen — I do/make",
+              "form": "teen"
+            }
+          ],
+          "capacity": 2,
+          "accepted": [
+            "voida",
+            "tehda"
+          ],
+          "feedbackSide": "left",
+          "lessonId": "lesson.everyday-actions.can-do"
+        },
+        {
+          "id": "ex.everyday-actions.can-do.type-voin",
+          "kind": "text_input",
+          "prompt": "Type the taught Finnish I-form meaning ‘I can’.",
+          "stimulus": "I can (one word)",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.voida"
+          ],
+          "scored": [
+            "vocab.voida"
+          ],
+          "feedback": {
+            "correct": "Voin is the useful I-form of voida.",
+            "notSure": "Write voin.",
+            "specific": {},
+            "other": "Write voin, not a form guessed from puhua.",
+            "near": {
+              "voiin": "The standard form is voin, with one i."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "voin"
+          ],
+          "scoredForm": "voin",
+          "lessonId": "lesson.everyday-actions.can-do"
+        },
+        {
+          "id": "ex.everyday-actions.can-do.type-teen",
+          "kind": "text_input",
+          "prompt": "Type the taught Finnish word meaning ‘I do’ or ‘I make’.",
+          "stimulus": "I do / I make (one word)",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.tehda"
+          ],
+          "scored": [
+            "vocab.tehda"
+          ],
+          "feedback": {
+            "correct": "Teen is the I-form of tehdä.",
+            "notSure": "Write teen.",
+            "specific": {},
+            "other": "The correct form is teen, not tehdän.",
+            "near": {
+              "tehän": "The taught form is teen; tehdä changes its stem."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "teen"
+          ],
+          "scoredForm": "teen",
+          "lessonId": "lesson.everyday-actions.can-do"
+        },
+        {
+          "id": "ex.everyday-actions.can-do.recognise-voin-puhua",
+          "kind": "multiple_choice",
+          "prompt": "What does Voin puhua. mean?",
+          "stimulus": "Voin puhua.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "phrase recognition",
+          "linked": [
+            "phrase.voin-slot",
+            "phrase.haluan-slot",
+            "vocab.puhua"
+          ],
+          "scored": [
+            "phrase.voin-slot"
+          ],
+          "feedback": {
+            "correct": "Voin puhua. says that speaking is possible for you.",
+            "notSure": "It means I can speak.",
+            "specific": {
+              "a": "Haluan puhua. means I want to speak.",
+              "c": "En puhu. means I do not speak."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "I want to speak."
+            },
+            {
+              "id": "b",
+              "text": "I can speak."
+            },
+            {
+              "id": "c",
+              "text": "I don't speak."
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.everyday-actions.can-do"
+        },
+        {
+          "id": "ex.everyday-actions.can-do.build-voin-puhua",
+          "kind": "token_build",
+          "prompt": "Arrange the supplied tiles to say ‘I can speak’.",
+          "stimulus": "I can speak.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled construction",
+          "linked": [
+            "phrase.voin-slot",
+            "vocab.voida",
+            "vocab.puhua"
+          ],
+          "scored": [
+            "phrase.voin-slot"
+          ],
+          "feedback": {
+            "correct": "Voin puhua. puts the other action after voin.",
+            "notSure": "Arrange Voin → puhua.",
+            "specific": {},
+            "other": "Put Voin first, followed by the unchanged infinitive puhua."
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "puhua"
+            },
+            {
+              "id": "tile-2",
+              "text": "Voin"
+            }
+          ],
+          "accepted": [
+            "Voin puhua."
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-1"
+            ]
+          ],
+          "lessonId": "lesson.everyday-actions.can-do"
+        },
+        {
+          "id": "ex.everyday-actions.can-do.type-voinko-puhua",
+          "kind": "text_input",
+          "prompt": "Ask for permission to speak. Type the complete taught Finnish question.",
+          "stimulus": "Can I speak?",
+          "hint": null,
+          "intent": "recall",
+          "demand": "phrase recall",
+          "linked": [
+            "phrase.voinko-slot",
+            "grammar.yes-no-ko-ko",
+            "vocab.voida",
+            "vocab.puhua"
+          ],
+          "scored": [
+            "phrase.voinko-slot"
+          ],
+          "feedback": {
+            "correct": "Voinko puhua? asks whether you can or may speak.",
+            "notSure": "Write Voinko puhua?",
+            "specific": {},
+            "other": "Use Voinko puhua? Put -ko on voin, and keep puhua in its dictionary form.",
+            "near": {
+              "voin puhua": "Voin puhua is a statement; the question is Voinko puhua."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Voinko puhua?"
+          ],
+          "lessonId": "lesson.everyday-actions.can-do"
+        },
+        {
+          "id": "ex.everyday-actions.can-do.build-teen-ruokaa",
+          "kind": "token_build",
+          "prompt": "Arrange the supplied words to say ‘I'm making food’.",
+          "stimulus": "I make food / I'm cooking. The object word is supplied.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled construction",
+          "linked": [
+            "vocab.tehda"
+          ],
+          "scored": [
+            "vocab.tehda"
+          ],
+          "feedback": {
+            "correct": "Teen ruokaa. is a natural sentence meaning I cook or make food.",
+            "notSure": "Arrange Teen → ruokaa.",
+            "specific": {},
+            "other": "Put Teen before ruokaa. The object form is provided, not generated."
+          },
+          "reviewCandidate": false,
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "ruokaa"
+            },
+            {
+              "id": "tile-2",
+              "text": "Teen"
+            }
+          ],
+          "accepted": [
+            "Teen ruokaa."
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-1"
+            ]
+          ],
+          "lessonId": "lesson.everyday-actions.can-do",
+          "scoredForm": "teen"
+        },
+        {
+          "id": "ex.everyday-actions.can-do.match-recognition-helpers",
+          "kind": "matching",
+          "prompt": "Match these two words to their meanings; do not type Finnish forms.",
+          "stimulus": "Two recognition-only verbs.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "recognition only",
+          "linked": [
+            "vocab.saada",
+            "vocab.auttaa"
+          ],
+          "scored": [
+            "vocab.saada",
+            "vocab.auttaa"
+          ],
+          "feedback": {
+            "correct": "Saada can mean to receive/get; auttaa means to help.",
+            "notSure": "Saada = get/receive; auttaa = help.",
+            "specific": {
+              "saada": "Saada means get or receive in this context.",
+              "auttaa": "Auttaa means help."
+            }
+          },
+          "reviewCandidate": false,
+          "pairs": [
+            {
+              "id": "saada",
+              "left": "left-saada",
+              "right": "right-saada",
+              "leftText": "saada",
+              "rightText": "to get/receive",
+              "target": "vocab.saada",
+              "sense": "to get/receive",
+              "feedback": "Saada means get or receive in this context.",
+              "confirmation": "saada — to get/receive",
+              "form": "saada"
+            },
+            {
+              "id": "auttaa",
+              "left": "left-auttaa",
+              "right": "right-auttaa",
+              "leftText": "auttaa",
+              "rightText": "to help",
+              "target": "vocab.auttaa",
+              "sense": "to help",
+              "feedback": "Auttaa means help.",
+              "confirmation": "auttaa — to help",
+              "form": "auttaa"
+            }
+          ],
+          "capacity": 2,
+          "accepted": [
+            "saada",
+            "auttaa"
+          ],
+          "feedbackSide": "left",
+          "lessonId": "lesson.everyday-actions.can-do"
+        },
+        {
+          "id": "ex.everyday-actions.can-do.checkpoint-permission",
+          "kind": "multiple_choice",
+          "prompt": "At a meeting, you want to ask whether you may speak. Which option does that?",
+          "stimulus": "You are asking permission.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "contextual application",
+          "linked": [
+            "phrase.voinko-slot",
+            "phrase.voin-slot",
+            "phrase.haluan-slot"
+          ],
+          "scored": [
+            "phrase.voinko-slot"
+          ],
+          "feedback": {
+            "correct": "Voinko puhua? is the question that can ask permission here.",
+            "notSure": "Choose Voinko puhua?",
+            "specific": {
+              "a": "Voin puhua. states ability rather than asking.",
+              "b": "Haluan puhua. states a wish but does not ask permission."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "Voin puhua."
+            },
+            {
+              "id": "b",
+              "text": "Haluan puhua."
+            },
+            {
+              "id": "c",
+              "text": "Voinko puhua?"
+            }
+          ],
+          "accepted": [
+            "c"
+          ],
+          "lessonId": "lesson.everyday-actions.can-do"
+        },
+        {
+          "id": "ex.everyday-actions.can-do.checkpoint-transform-voin",
+          "kind": "transform",
+          "prompt": "Change the statement into the taught yes/no question. Keep the action unchanged.",
+          "stimulus": "Voin puhua. → Can I speak?",
+          "hint": null,
+          "intent": "grammar",
+          "demand": "controlled application",
+          "linked": [
+            "grammar.yes-no-ko-ko",
+            "phrase.voinko-slot",
+            "vocab.voida"
+          ],
+          "scored": [
+            "grammar.yes-no-ko-ko"
+          ],
+          "feedback": {
+            "correct": "Voinko puhua? uses -ko on voin and keeps puhua.",
+            "notSure": "Write Voinko puhua?",
+            "specific": {},
+            "other": "Change voin to voinko; don't change puhua.",
+            "near": {
+              "voin puhua": "This is the statement. Add -ko to voin to form Voinko."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Voinko puhua?"
+          ],
+          "preserve": "Keep the speaker and action.",
+          "dimensions": [
+            "permission question"
+          ],
+          "lessonId": "lesson.everyday-actions.can-do"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "heading": "A little more possible.",
+        "body": "You practised saying **Voin puhua** and asking **Voinko puhua?**. You also met two useful helping/receiving words to recognise."
+      }
+    },
+    {
+      "id": "lesson.everyday-actions.going-coming",
+      "title": "Going and coming",
+      "revision": 1,
+      "minutes": [
+        10,
+        14
+      ],
+      "objective": "Distinguish going and coming using a clear viewpoint, say now/maybe and combine familiar modal/want phrases.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.everyday-actions.can-do"
+      ],
+      "steps": [
+        {
+          "id": "step.everyday-actions.going-coming.opening",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Going and coming.** “When you describe a move, it matters whether you are leaving or coming towards the person or place in focus. Add two useful words about time and uncertainty.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.everyday-actions.going-coming.movement",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**mennä** — to go; **menen** — I go / I'm going. **tulla** — to come; **tulen** — I come / I'm coming. “Learn these complete I-forms, not a guess from puhun. A person leaving says **Menen nyt.** To a person waiting for you, you may reply **Tulen nyt.**”"
+            }
+          ],
+          "linked": [
+            "vocab.menna",
+            "vocab.tulla"
+          ],
+          "encounters": [
+            "vocab.menna",
+            "vocab.tulla"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.going-coming.moving-contrast",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**You are leaving a room:** “Menen nyt.” — “I'm going now.” **A friend is waiting for you at their place and you are on your way to them:** “Tulen nyt.” — “I'm coming now.” “The reference point explains the verb; sometimes English uses ‘go’ and ‘come’ differently, so follow the actual scene.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.everyday-actions.going-coming.recognise-menna",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.going-coming.mennä-meaning"
+        },
+        {
+          "id": "step.everyday-actions.going-coming.recognise-tulla",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.going-coming.tulla-meaning"
+        },
+        {
+          "id": "step.everyday-actions.going-coming.match-movement",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.going-coming.pair-directions"
+        },
+        {
+          "id": "step.everyday-actions.going-coming.forms",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Two more I-forms.** “From mennä comes menen; from tulla comes tulen. They do not form like the old puhua → puhun example. The first-person ending still tells you who is acting.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.everyday-actions.going-coming.write-menen",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.going-coming.write-menen"
+        },
+        {
+          "id": "step.everyday-actions.going-coming.write-tulen",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.going-coming.write-tulen"
+        },
+        {
+          "id": "step.everyday-actions.going-coming.spoken-movement",
+          "kind": "spoken_note",
+          "required": false,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "In casual speech **menen** may sound like **meen**, and **tulen** may sound like **tuun**. Recognise them; use the standard spellings in your answers."
+            }
+          ],
+          "linked": [
+            "spoken.menen-meen",
+            "spoken.tulen-tuun"
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.everyday-actions.going-coming.now-maybe",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**nyt** — now. **ehkä** — maybe / perhaps. “You have seen these before as support words. Here you begin using them yourself: **Menen nyt.** (‘I'm going now.’) **Ehkä tulen.** (‘Maybe I'll come.’)”"
+            }
+          ],
+          "linked": [
+            "vocab.nyt",
+            "vocab.ehka"
+          ],
+          "encounters": [
+            "vocab.nyt",
+            "vocab.ehka"
+          ],
+          "promotions": [
+            "vocab.nyt",
+            "vocab.ehka"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.going-coming.when-to-use",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.going-coming.choose-uncertain-coming"
+        },
+        {
+          "id": "step.everyday-actions.going-coming.retrieve-nyt",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.going-coming.write-nyt"
+        },
+        {
+          "id": "step.everyday-actions.going-coming.retrieve-ehka",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.going-coming.write-ehka"
+        },
+        {
+          "id": "step.everyday-actions.going-coming.reuse-want-can",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Haluan mennä.** — “I want to go.” **Voin tulla.** — “I can come.” “These reuse the earlier **haluan/voin + dictionary verb** pattern. Mennä and tulla are now familiar actions; you are not learning a new verb type chart.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.everyday-actions.going-coming.maybe-come",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.going-coming.build-ehka-tulen"
+        },
+        {
+          "id": "step.everyday-actions.going-coming.build-want-go",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.going-coming.build-haluan-menna"
+        },
+        {
+          "id": "step.everyday-actions.going-coming.build-can-come",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.going-coming.build-voin-tulla"
+        },
+        {
+          "id": "step.everyday-actions.going-coming.recognise-pitaa",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**pitää** — a common verb with several meanings. Here recognise the fixed sentence **Minun pitää mennä nyt.** — “I have to go now.” “This is about necessity, not simply wanting to go. We will study the other meanings and the form minun later.”"
+            }
+          ],
+          "linked": [
+            "vocab.pitaa"
+          ],
+          "encounters": [
+            "vocab.pitaa"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.going-coming.recognise-must-go",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.going-coming.recognise-must"
+        },
+        {
+          "id": "step.everyday-actions.going-coming.checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Two directions.",
+          "instruction": "Tell someone you are coming now, then express that you might go.",
+          "children": [
+            "ex.everyday-actions.going-coming.checkpoint-coming-now",
+            "ex.everyday-actions.going-coming.checkpoint-maybe-go"
+          ],
+          "linked": [
+            "vocab.tulla",
+            "vocab.nyt",
+            "vocab.ehka",
+            "vocab.menna"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.everyday-actions.going-coming.mennä-meaning",
+          "kind": "multiple_choice",
+          "prompt": "What does the dictionary verb mennä mean?",
+          "stimulus": "mennä",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "recognition",
+          "linked": [
+            "vocab.menna"
+          ],
+          "scored": [
+            "vocab.menna"
+          ],
+          "feedback": {
+            "correct": "Mennä means to go.",
+            "notSure": "Mennä means to go.",
+            "specific": {
+              "b": "To come is tulla. The direction differs.",
+              "c": "To know is tietää."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "to go"
+            },
+            {
+              "id": "b",
+              "text": "to come"
+            },
+            {
+              "id": "c",
+              "text": "to know"
+            }
+          ],
+          "accepted": [
+            "a"
+          ],
+          "lessonId": "lesson.everyday-actions.going-coming",
+          "scoredForm": "mennä"
+        },
+        {
+          "id": "ex.everyday-actions.going-coming.tulla-meaning",
+          "kind": "multiple_choice",
+          "prompt": "What does tulla mean in a basic movement context?",
+          "stimulus": "tulla",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "recognition",
+          "linked": [
+            "vocab.tulla"
+          ],
+          "scored": [
+            "vocab.tulla"
+          ],
+          "feedback": {
+            "correct": "Tulla means to come in this movement context.",
+            "notSure": "Tulla means to come.",
+            "specific": {
+              "a": "To need is tarvita.",
+              "b": "To go is mennä; tulla often moves towards a person or point of reference."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "to need"
+            },
+            {
+              "id": "b",
+              "text": "to go"
+            },
+            {
+              "id": "c",
+              "text": "to come"
+            }
+          ],
+          "accepted": [
+            "c"
+          ],
+          "lessonId": "lesson.everyday-actions.going-coming",
+          "scoredForm": "tulla"
+        },
+        {
+          "id": "ex.everyday-actions.going-coming.pair-directions",
+          "kind": "matching",
+          "prompt": "Match these two expressions to the speaker's situation.",
+          "stimulus": "The first speaker is leaving. The second is heading towards a friend who is waiting.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.menna",
+            "vocab.tulla",
+            "vocab.nyt"
+          ],
+          "scored": [
+            "vocab.menna",
+            "vocab.tulla"
+          ],
+          "feedback": {
+            "correct": "Menen nyt is leaving; Tulen nyt is coming to the waiting friend.",
+            "notSure": "Menen nyt = I'm going now; Tulen nyt = I'm coming now.",
+            "specific": {
+              "menen": "Menen nyt fits the speaker leaving.",
+              "tulen": "Tulen nyt fits heading towards the waiting person."
+            }
+          },
+          "reviewCandidate": false,
+          "pairs": [
+            {
+              "id": "menna",
+              "left": "left-menna",
+              "right": "right-menna",
+              "leftText": "Menen nyt.",
+              "rightText": "I'm going now — leaving",
+              "target": "vocab.menna",
+              "sense": "I'm going now — leaving",
+              "feedback": "Menen nyt fits the speaker leaving.",
+              "confirmation": "Menen nyt. — I'm going now — leaving",
+              "form": "menen"
+            },
+            {
+              "id": "tulla",
+              "left": "left-tulla",
+              "right": "right-tulla",
+              "leftText": "Tulen nyt.",
+              "rightText": "I'm coming now — to the waiting friend",
+              "target": "vocab.tulla",
+              "sense": "I'm coming now — to the waiting friend",
+              "feedback": "Tulen nyt fits heading towards the waiting person.",
+              "confirmation": "Tulen nyt. — I'm coming now — to the waiting friend",
+              "form": "tulen"
+            }
+          ],
+          "capacity": 2,
+          "accepted": [
+            "menna",
+            "tulla"
+          ],
+          "feedbackSide": "left",
+          "lessonId": "lesson.everyday-actions.going-coming"
+        },
+        {
+          "id": "ex.everyday-actions.going-coming.write-menen",
+          "kind": "text_input",
+          "prompt": "Type the taught one-word form for ‘I'm going’.",
+          "stimulus": "I go / I'm going — one word",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.menna"
+          ],
+          "scored": [
+            "vocab.menna"
+          ],
+          "feedback": {
+            "correct": "Menen is the first-person form of mennä.",
+            "notSure": "Write menen.",
+            "specific": {},
+            "other": "Write menen, not a form guessed from puhua.",
+            "near": {
+              "mennen": "The taught form is menen, with one n in the middle."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "menen"
+          ],
+          "scoredForm": "menen",
+          "lessonId": "lesson.everyday-actions.going-coming"
+        },
+        {
+          "id": "ex.everyday-actions.going-coming.write-tulen",
+          "kind": "text_input",
+          "prompt": "Type the taught one-word form for ‘I'm coming’.",
+          "stimulus": "I come / I'm coming — one word",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.tulla"
+          ],
+          "scored": [
+            "vocab.tulla"
+          ],
+          "feedback": {
+            "correct": "Tulen is the I-form of tulla.",
+            "notSure": "Write tulen.",
+            "specific": {},
+            "other": "Write tulen; the stem changes before the first-person ending.",
+            "near": {
+              "tullun": "The standard form is tulen."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "tulen"
+          ],
+          "scoredForm": "tulen",
+          "lessonId": "lesson.everyday-actions.going-coming"
+        },
+        {
+          "id": "ex.everyday-actions.going-coming.choose-uncertain-coming",
+          "kind": "multiple_choice",
+          "prompt": "A friend asks whether you will come. You aren't certain. Which Finnish sentence means “Maybe I'll come”?",
+          "stimulus": "You may come, but you are not sure yet.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided contextual recognition",
+          "linked": [
+            "vocab.ehka",
+            "vocab.tulla",
+            "vocab.menna",
+            "vocab.nyt"
+          ],
+          "scored": [
+            "vocab.ehka"
+          ],
+          "feedback": {
+            "correct": "Ehkä tulen. uses ehkä to express uncertainty.",
+            "notSure": "The uncertain reply is Ehkä tulen.",
+            "specific": {
+              "b": "Menen nyt. says you're going now, not that you might come.",
+              "c": "Tulen nyt. says you're coming now, without maybe."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ehkä tulen."
+            },
+            {
+              "id": "b",
+              "text": "Menen nyt."
+            },
+            {
+              "id": "c",
+              "text": "Tulen nyt."
+            }
+          ],
+          "accepted": [
+            "a"
+          ],
+          "lessonId": "lesson.everyday-actions.going-coming"
+        },
+        {
+          "id": "ex.everyday-actions.going-coming.write-nyt",
+          "kind": "text_input",
+          "prompt": "Type the Finnish word for ‘now’.",
+          "stimulus": "now (one word)",
+          "hint": null,
+          "intent": "recall",
+          "demand": "independent recall",
+          "linked": [
+            "vocab.nyt"
+          ],
+          "scored": [
+            "vocab.nyt"
+          ],
+          "feedback": {
+            "correct": "Nyt means now.",
+            "notSure": "Write nyt.",
+            "specific": {},
+            "other": "The word is nyt."
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "nyt"
+          ],
+          "scoredForm": "nyt",
+          "lessonId": "lesson.everyday-actions.going-coming"
+        },
+        {
+          "id": "ex.everyday-actions.going-coming.write-ehka",
+          "kind": "text_input",
+          "prompt": "Type the Finnish word for ‘maybe’.",
+          "stimulus": "maybe / perhaps (one word)",
+          "hint": null,
+          "intent": "recall",
+          "demand": "independent recall",
+          "linked": [
+            "vocab.ehka"
+          ],
+          "scored": [
+            "vocab.ehka"
+          ],
+          "feedback": {
+            "correct": "Ehkä means maybe.",
+            "notSure": "Write ehkä.",
+            "specific": {},
+            "other": "Write ehkä, with ä.",
+            "near": {
+              "ehka": "The correct letter is ä: ehkä."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "ehkä"
+          ],
+          "scoredForm": "ehkä",
+          "lessonId": "lesson.everyday-actions.going-coming"
+        },
+        {
+          "id": "ex.everyday-actions.going-coming.build-ehka-tulen",
+          "kind": "token_build",
+          "prompt": "Arrange the tiles to say ‘Maybe I'll come’.",
+          "stimulus": "Maybe I'll come.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled construction",
+          "linked": [
+            "vocab.ehka",
+            "vocab.tulla"
+          ],
+          "scored": [
+            "vocab.ehka"
+          ],
+          "feedback": {
+            "correct": "Ehkä tulen. says the arrival is possible but not certain.",
+            "notSure": "Ehkä → tulen.",
+            "specific": {},
+            "other": "Put Ehkä before tulen in the taught sentence."
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "tulen"
+            },
+            {
+              "id": "tile-2",
+              "text": "Ehkä"
+            }
+          ],
+          "accepted": [
+            "Ehkä tulen."
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-1"
+            ]
+          ],
+          "lessonId": "lesson.everyday-actions.going-coming"
+        },
+        {
+          "id": "ex.everyday-actions.going-coming.build-haluan-menna",
+          "kind": "token_build",
+          "prompt": "Build ‘I want to go’ using two taught verbs.",
+          "stimulus": "I want to go.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "phrase construction",
+          "linked": [
+            "phrase.haluan-slot",
+            "vocab.menna",
+            "grammar.verb-plus-infinitive"
+          ],
+          "scored": [
+            "grammar.verb-plus-infinitive"
+          ],
+          "feedback": {
+            "correct": "Haluan mennä. keeps the second verb in its dictionary form.",
+            "notSure": "Haluan → mennä.",
+            "specific": {},
+            "other": "Put Haluan first and mennä after it, not menen.",
+            "near": {
+              "haluan menen": "After haluan, use mennä, not menen."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "mennä"
+            },
+            {
+              "id": "tile-2",
+              "text": "Haluan"
+            }
+          ],
+          "accepted": [
+            "Haluan mennä."
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-1"
+            ]
+          ],
+          "lessonId": "lesson.everyday-actions.going-coming"
+        },
+        {
+          "id": "ex.everyday-actions.going-coming.build-voin-tulla",
+          "kind": "token_build",
+          "prompt": "Build ‘I can come’ using two taught verbs.",
+          "stimulus": "I can come.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "phrase construction",
+          "linked": [
+            "phrase.voin-slot",
+            "vocab.tulla",
+            "grammar.verb-plus-infinitive"
+          ],
+          "scored": [
+            "phrase.voin-slot"
+          ],
+          "feedback": {
+            "correct": "Voin tulla. is a useful two-verb sentence.",
+            "notSure": "Voin → tulla.",
+            "specific": {},
+            "other": "After Voin, keep tulla in the dictionary form.",
+            "near": {
+              "voin tulen": "After voin, use tulla, not tulen."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "tulla"
+            },
+            {
+              "id": "tile-2",
+              "text": "Voin"
+            }
+          ],
+          "accepted": [
+            "Voin tulla."
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-1"
+            ]
+          ],
+          "lessonId": "lesson.everyday-actions.going-coming"
+        },
+        {
+          "id": "ex.everyday-actions.going-coming.recognise-must",
+          "kind": "multiple_choice",
+          "prompt": "What does the fixed sentence Minun pitää mennä nyt. mean here?",
+          "stimulus": "Minun pitää mennä nyt.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "recognition only",
+          "linked": [
+            "vocab.pitaa",
+            "vocab.menna",
+            "vocab.nyt"
+          ],
+          "scored": [
+            "vocab.pitaa"
+          ],
+          "feedback": {
+            "correct": "In this context pitää expresses necessity: ‘have to’.",
+            "notSure": "It means I have to go now.",
+            "specific": {
+              "a": "Wanting to go is Haluan mennä. Here the speaker says going is necessary.",
+              "c": "Voin tulla. expresses ability to come, not an obligation to go."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "I want to go now."
+            },
+            {
+              "id": "b",
+              "text": "I have to go now."
+            },
+            {
+              "id": "c",
+              "text": "I can come now."
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.everyday-actions.going-coming",
+          "scoredForm": "pitää"
+        },
+        {
+          "id": "ex.everyday-actions.going-coming.checkpoint-coming-now",
+          "kind": "text_input",
+          "prompt": "A friend is waiting for you at their place. Tell them in Finnish: ‘I'm coming now’.",
+          "stimulus": "Message to the waiting friend: I'm coming now.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "contextual application",
+          "linked": [
+            "vocab.tulla",
+            "vocab.nyt"
+          ],
+          "scored": [
+            "vocab.tulla"
+          ],
+          "feedback": {
+            "correct": "Tulen nyt. fits movement towards the waiting friend.",
+            "notSure": "Write Tulen nyt.",
+            "specific": {
+              "Menen nyt": "Use Tulen nyt. The speaker is heading towards the friend, not leaving them."
+            },
+            "other": "Use Tulen nyt. The speaker is heading towards the friend, not leaving them."
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Tulen nyt.",
+            "Minä tulen nyt."
+          ],
+          "lessonId": "lesson.everyday-actions.going-coming",
+          "scoredForm": "tulen"
+        },
+        {
+          "id": "ex.everyday-actions.going-coming.checkpoint-maybe-go",
+          "kind": "text_input",
+          "prompt": "You're uncertain whether you'll go. Say ‘Maybe I'll go’ in Finnish.",
+          "stimulus": "Maybe I'll go. (No destination specified.)",
+          "hint": null,
+          "intent": "recall",
+          "demand": "contextual application",
+          "linked": [
+            "vocab.ehka",
+            "vocab.menna"
+          ],
+          "scored": [
+            "vocab.ehka"
+          ],
+          "feedback": {
+            "correct": "Ehkä menen. expresses uncertainty about going.",
+            "notSure": "Write Ehkä menen.",
+            "specific": {},
+            "other": "Use Ehkä menen. The word ehkä signals maybe."
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Ehkä menen.",
+            "Ehkä minä menen.",
+            "Minä ehkä menen."
+          ],
+          "lessonId": "lesson.everyday-actions.going-coming"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "heading": "Two directions, more possibilities.",
+        "body": "You practised saying **Menen nyt**, **Tulen nyt**, **Ehkä tulen**, **Haluan mennä** and **Voin tulla** in the taught situations. Next, read, write and study."
+      }
+    },
+    {
+      "id": "lesson.everyday-actions.read-write-study",
+      "title": "Read, write, study",
+      "revision": 1,
+      "minutes": [
+        9,
+        12
+      ],
+      "objective": "Express basic reading, writing and studying activities.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.everyday-actions.going-coming"
+      ],
+      "steps": [
+        {
+          "id": "step.everyday-actions.read-write-study.opening",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Three ways to learn.** “You can already say what you want or can do. Now talk about reading, writing and studying — common activities in everyday life.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.everyday-actions.read-write-study.lukea",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**lukea** — to read. **luen** — I read / I'm reading. “Notice that luen does not simply copy the dictionary form. Learn the actual useful I-form.”"
+            }
+          ],
+          "linked": [
+            "vocab.lukea"
+          ],
+          "encounters": [
+            "vocab.lukea"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.read-write-study.recognise-lukea",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.read-write-study.recognise-lukea"
+        },
+        {
+          "id": "step.everyday-actions.read-write-study.kirjoittaa",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**kirjoittaa** — to write. **kirjoitan** — I write / I'm writing. “It is one verb with two useful forms: dictionary form and the I-form.”"
+            }
+          ],
+          "linked": [
+            "vocab.kirjoittaa"
+          ],
+          "encounters": [
+            "vocab.kirjoittaa"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.read-write-study.recognise-kirjoittaa",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.read-write-study.recognise-kirjoittaa"
+        },
+        {
+          "id": "step.everyday-actions.read-write-study.opiskella",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**opiskella** — to study. **opiskelen** — I study / I'm studying. “Keep the full form in memory; not every verb changes like the earlier ones.”"
+            }
+          ],
+          "linked": [
+            "vocab.opiskella"
+          ],
+          "encounters": [
+            "vocab.opiskella"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.read-write-study.recognise-opiskella",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.read-write-study.recognise-opiskella"
+        },
+        {
+          "id": "step.everyday-actions.read-write-study.three-contexts",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**You are reading:** “Luen nyt.” — “I'm reading now.” **You are writing:** “Kirjoitan nyt.” — “I'm writing now.” **You are studying the language:** “Opiskelen suomea.” — “I study Finnish.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.everyday-actions.read-write-study.forms-note",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Useful I-forms, not one rule for every verb.** “Puhun and asun were transparent. Luen, kirjoitan and opiskelen need different stems. Learn these complete forms first. The detailed verb classes come later.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.everyday-actions.read-write-study.match-forms",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.read-write-study.matching-learning-actions"
+        },
+        {
+          "id": "step.everyday-actions.read-write-study.retrieve-luen",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.read-write-study.type-luen"
+        },
+        {
+          "id": "step.everyday-actions.read-write-study.retrieve-kirjoitan",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.read-write-study.type-kirjoitan"
+        },
+        {
+          "id": "step.everyday-actions.read-write-study.retrieve-opiskelen",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.read-write-study.type-opiskelen"
+        },
+        {
+          "id": "step.everyday-actions.read-write-study.study-phrase",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Opiskelen suomea.** — “I study Finnish.” “The language word is the same familiar form as in Puhun suomea. You do not need a new case explanation here.”"
+            }
+          ],
+          "linked": [
+            "phrase.opiskelen-suomea"
+          ],
+          "encounters": [
+            "phrase.opiskelen-suomea"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.read-write-study.build-study",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.read-write-study.build-opiskelen-suomea"
+        },
+        {
+          "id": "step.everyday-actions.read-write-study.recall-study",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.read-write-study.recall-opiskelen-suomea"
+        },
+        {
+          "id": "step.everyday-actions.read-write-study.read-or-write",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.read-write-study.read-or-write-now"
+        },
+        {
+          "id": "step.everyday-actions.read-write-study.see-hear",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**nähdä** — to see. **kuulla** — to hear. “These are recognition words here. Reading, writing, seeing and hearing are not the same action. You don't have to spell nähdä or kuulla from memory.”"
+            }
+          ],
+          "linked": [
+            "vocab.nahda",
+            "vocab.kuulla"
+          ],
+          "encounters": [
+            "vocab.nahda",
+            "vocab.kuulla"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.read-write-study.recognise-senses",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.read-write-study.recognise-see-hear"
+        },
+        {
+          "id": "step.everyday-actions.read-write-study.checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Three real activities.",
+          "instruction": "Write a short reading sentence, then recall how to say you study Finnish.",
+          "children": [
+            "ex.everyday-actions.read-write-study.checkpoint-reading",
+            "ex.everyday-actions.read-write-study.checkpoint-studying"
+          ],
+          "linked": [
+            "vocab.lukea",
+            "vocab.nyt",
+            "phrase.opiskelen-suomea",
+            "vocab.opiskella",
+            "vocab.suomi"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.everyday-actions.read-write-study.recognise-lukea",
+          "kind": "multiple_choice",
+          "prompt": "What does lukea mean?",
+          "stimulus": "lukea",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.lukea"
+          ],
+          "scored": [
+            "vocab.lukea"
+          ],
+          "feedback": {
+            "correct": "Lukea means to read.",
+            "notSure": "Lukea means to read.",
+            "specific": {
+              "a": "To write is kirjoittaa, which is introduced next.",
+              "c": "To go is mennä."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "to write"
+            },
+            {
+              "id": "b",
+              "text": "to read"
+            },
+            {
+              "id": "c",
+              "text": "to go"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.everyday-actions.read-write-study",
+          "scoredForm": "lukea"
+        },
+        {
+          "id": "ex.everyday-actions.read-write-study.recognise-kirjoittaa",
+          "kind": "multiple_choice",
+          "prompt": "What does kirjoittaa mean?",
+          "stimulus": "kirjoittaa",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.kirjoittaa"
+          ],
+          "scored": [
+            "vocab.kirjoittaa"
+          ],
+          "feedback": {
+            "correct": "Kirjoittaa means to write.",
+            "notSure": "Kirjoittaa means to write.",
+            "specific": {
+              "b": "To understand is ymmärtää.",
+              "c": "To study is opiskella, coming next."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "to write"
+            },
+            {
+              "id": "b",
+              "text": "to understand"
+            },
+            {
+              "id": "c",
+              "text": "to study"
+            }
+          ],
+          "accepted": [
+            "a"
+          ],
+          "lessonId": "lesson.everyday-actions.read-write-study",
+          "scoredForm": "kirjoittaa"
+        },
+        {
+          "id": "ex.everyday-actions.read-write-study.recognise-opiskella",
+          "kind": "multiple_choice",
+          "prompt": "What does opiskella mean?",
+          "stimulus": "opiskella",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.opiskella"
+          ],
+          "scored": [
+            "vocab.opiskella"
+          ],
+          "feedback": {
+            "correct": "Opiskella means to study.",
+            "notSure": "Opiskella means to study.",
+            "specific": {
+              "a": "To need is tarvita.",
+              "b": "To read is lukea; studying is broader than reading."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "to need"
+            },
+            {
+              "id": "b",
+              "text": "to read"
+            },
+            {
+              "id": "c",
+              "text": "to study"
+            }
+          ],
+          "accepted": [
+            "c"
+          ],
+          "lessonId": "lesson.everyday-actions.read-write-study",
+          "scoredForm": "opiskella"
+        },
+        {
+          "id": "ex.everyday-actions.read-write-study.matching-learning-actions",
+          "kind": "matching",
+          "prompt": "Match the three I-forms to the activities.",
+          "stimulus": "Three different actions.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.lukea",
+            "vocab.kirjoittaa",
+            "vocab.opiskella"
+          ],
+          "scored": [
+            "vocab.lukea",
+            "vocab.kirjoittaa",
+            "vocab.opiskella"
+          ],
+          "feedback": {
+            "correct": "Luen, kirjoitan and opiskelen refer to reading, writing and studying.",
+            "notSure": "Luen = I read; kirjoitan = I write; opiskelen = I study.",
+            "specific": {
+              "luen": "Luen is I read.",
+              "kirjoitan": "Kirjoitan is I write.",
+              "opiskelen": "Opiskelen is I study."
+            }
+          },
+          "reviewCandidate": false,
+          "pairs": [
+            {
+              "id": "lukea",
+              "left": "left-lukea",
+              "right": "right-lukea",
+              "leftText": "luen",
+              "rightText": "I read",
+              "target": "vocab.lukea",
+              "sense": "I read",
+              "feedback": "Luen is I read.",
+              "confirmation": "luen — I read",
+              "form": "luen"
+            },
+            {
+              "id": "kirjoittaa",
+              "left": "left-kirjoittaa",
+              "right": "right-kirjoittaa",
+              "leftText": "kirjoitan",
+              "rightText": "I write",
+              "target": "vocab.kirjoittaa",
+              "sense": "I write",
+              "feedback": "Kirjoitan is I write.",
+              "confirmation": "kirjoitan — I write",
+              "form": "kirjoitan"
+            },
+            {
+              "id": "opiskella",
+              "left": "left-opiskella",
+              "right": "right-opiskella",
+              "leftText": "opiskelen",
+              "rightText": "I study",
+              "target": "vocab.opiskella",
+              "sense": "I study",
+              "feedback": "Opiskelen is I study.",
+              "confirmation": "opiskelen — I study",
+              "form": "opiskelen"
+            }
+          ],
+          "capacity": 3,
+          "accepted": [
+            "lukea",
+            "kirjoittaa",
+            "opiskella"
+          ],
+          "feedbackSide": "left",
+          "lessonId": "lesson.everyday-actions.read-write-study"
+        },
+        {
+          "id": "ex.everyday-actions.read-write-study.type-luen",
+          "kind": "text_input",
+          "prompt": "Type the taught Finnish I-form for ‘I read’.",
+          "stimulus": "I read / I am reading",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.lukea"
+          ],
+          "scored": [
+            "vocab.lukea"
+          ],
+          "feedback": {
+            "correct": "Luen is the I-form of lukea.",
+            "notSure": "Write luen.",
+            "specific": {},
+            "other": "Write luen. It is not *luken*.",
+            "near": {
+              "luken": "The taught I-form is luen, not luken."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "luen"
+          ],
+          "scoredForm": "luen",
+          "lessonId": "lesson.everyday-actions.read-write-study"
+        },
+        {
+          "id": "ex.everyday-actions.read-write-study.type-kirjoitan",
+          "kind": "text_input",
+          "prompt": "Type the taught Finnish I-form for ‘I write’.",
+          "stimulus": "I write / I am writing",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.kirjoittaa"
+          ],
+          "scored": [
+            "vocab.kirjoittaa"
+          ],
+          "feedback": {
+            "correct": "Kirjoitan is the I-form of kirjoittaa.",
+            "notSure": "Write kirjoitan.",
+            "specific": {},
+            "other": "Write kirjoitan; do not leave the long -ttaa ending unchanged.",
+            "near": {
+              "kirjoittan": "The standard form is kirjoitan, with only one t in the stem here."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "kirjoitan"
+          ],
+          "scoredForm": "kirjoitan",
+          "lessonId": "lesson.everyday-actions.read-write-study"
+        },
+        {
+          "id": "ex.everyday-actions.read-write-study.type-opiskelen",
+          "kind": "text_input",
+          "prompt": "Type the taught Finnish I-form for ‘I study’.",
+          "stimulus": "I study (one word)",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.opiskella"
+          ],
+          "scored": [
+            "vocab.opiskella"
+          ],
+          "feedback": {
+            "correct": "Opiskelen means I study.",
+            "notSure": "Write opiskelen.",
+            "specific": {},
+            "other": "Write opiskelen; the word has the stem opiskele-.",
+            "near": {
+              "opiskellan": "The correct form is opiskelen."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "opiskelen"
+          ],
+          "scoredForm": "opiskelen",
+          "lessonId": "lesson.everyday-actions.read-write-study"
+        },
+        {
+          "id": "ex.everyday-actions.read-write-study.build-opiskelen-suomea",
+          "kind": "token_build",
+          "prompt": "Arrange the supplied words to say ‘I study Finnish’.",
+          "stimulus": "I study Finnish. Use both tiles.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled construction",
+          "linked": [
+            "phrase.opiskelen-suomea",
+            "vocab.opiskella",
+            "vocab.suomi"
+          ],
+          "scored": [
+            "phrase.opiskelen-suomea"
+          ],
+          "feedback": {
+            "correct": "Opiskelen suomea. uses a familiar language form.",
+            "notSure": "Opiskelen → suomea.",
+            "specific": {},
+            "other": "Use Opiskelen first, then suomea."
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "suomea"
+            },
+            {
+              "id": "tile-2",
+              "text": "Opiskelen"
+            }
+          ],
+          "accepted": [
+            "Opiskelen suomea."
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-1"
+            ]
+          ],
+          "lessonId": "lesson.everyday-actions.read-write-study"
+        },
+        {
+          "id": "ex.everyday-actions.read-write-study.recall-opiskelen-suomea",
+          "kind": "text_input",
+          "prompt": "Without tiles, type ‘I study Finnish’ in Finnish.",
+          "stimulus": "I study Finnish.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "phrase recall",
+          "linked": [
+            "phrase.opiskelen-suomea",
+            "vocab.opiskella",
+            "vocab.suomi"
+          ],
+          "scored": [
+            "phrase.opiskelen-suomea"
+          ],
+          "feedback": {
+            "correct": "Opiskelen suomea. tells someone what you are studying.",
+            "notSure": "Write Opiskelen suomea.",
+            "specific": {},
+            "other": "Write Opiskelen suomea, keeping the taught language form.",
+            "near": {
+              "opiskelen suomi": "After opiskelen, use the taught form suomea."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Opiskelen suomea.",
+            "Minä opiskelen suomea."
+          ],
+          "lessonId": "lesson.everyday-actions.read-write-study"
+        },
+        {
+          "id": "ex.everyday-actions.read-write-study.read-or-write-now",
+          "kind": "multiple_choice",
+          "prompt": "You are writing a message, not reading it. Which taught sentence says ‘I am writing now’?",
+          "stimulus": "The speaker is writing now.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "contextual recognition",
+          "linked": [
+            "vocab.kirjoittaa",
+            "vocab.lukea",
+            "vocab.nyt"
+          ],
+          "scored": [
+            "vocab.kirjoittaa"
+          ],
+          "feedback": {
+            "correct": "Kirjoitan nyt. means I am writing now.",
+            "notSure": "Use Kirjoitan nyt.",
+            "specific": {
+              "a": "Luen nyt. means I am reading now.",
+              "c": "Menen nyt. is about going now, not writing."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "Luen nyt."
+            },
+            {
+              "id": "b",
+              "text": "Kirjoitan nyt."
+            },
+            {
+              "id": "c",
+              "text": "Menen nyt."
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.everyday-actions.read-write-study",
+          "scoredForm": "kirjoitan"
+        },
+        {
+          "id": "ex.everyday-actions.read-write-study.recognise-see-hear",
+          "kind": "matching",
+          "prompt": "Match these two recognition verbs to their meanings.",
+          "stimulus": "No Finnish typing is required.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "recognition only",
+          "linked": [
+            "vocab.nahda",
+            "vocab.kuulla"
+          ],
+          "scored": [
+            "vocab.nahda",
+            "vocab.kuulla"
+          ],
+          "feedback": {
+            "correct": "Nähdä means to see; kuulla means to hear.",
+            "notSure": "Nähdä = see; kuulla = hear.",
+            "specific": {
+              "nähdä": "Nähdä means to see.",
+              "kuulla": "Kuulla means to hear."
+            }
+          },
+          "reviewCandidate": false,
+          "pairs": [
+            {
+              "id": "nahda",
+              "left": "left-nahda",
+              "right": "right-nahda",
+              "leftText": "nähdä",
+              "rightText": "to see",
+              "target": "vocab.nahda",
+              "sense": "to see",
+              "feedback": "Nähdä means to see.",
+              "confirmation": "nähdä — to see",
+              "form": "nähdä"
+            },
+            {
+              "id": "kuulla",
+              "left": "left-kuulla",
+              "right": "right-kuulla",
+              "leftText": "kuulla",
+              "rightText": "to hear",
+              "target": "vocab.kuulla",
+              "sense": "to hear",
+              "feedback": "Kuulla means to hear.",
+              "confirmation": "kuulla — to hear",
+              "form": "kuulla"
+            }
+          ],
+          "capacity": 2,
+          "accepted": [
+            "nahda",
+            "kuulla"
+          ],
+          "feedbackSide": "left",
+          "lessonId": "lesson.everyday-actions.read-write-study"
+        },
+        {
+          "id": "ex.everyday-actions.read-write-study.checkpoint-reading",
+          "kind": "text_input",
+          "prompt": "You're reading at the moment. Type ‘I'm reading now’ in Finnish.",
+          "stimulus": "I am reading now.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "contextual application",
+          "linked": [
+            "vocab.lukea",
+            "vocab.nyt"
+          ],
+          "scored": [
+            "vocab.lukea"
+          ],
+          "feedback": {
+            "correct": "Luen nyt. is a complete statement about reading now.",
+            "notSure": "Write Luen nyt.",
+            "specific": {},
+            "other": "Write Luen nyt. Use the taught luen form and nyt."
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Luen nyt.",
+            "Minä luen nyt."
+          ],
+          "lessonId": "lesson.everyday-actions.read-write-study",
+          "scoredForm": "luen"
+        },
+        {
+          "id": "ex.everyday-actions.read-write-study.checkpoint-studying",
+          "kind": "text_input",
+          "prompt": "Tell someone in Finnish ‘I study Finnish’.",
+          "stimulus": "I study Finnish.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "contextual application",
+          "linked": [
+            "phrase.opiskelen-suomea",
+            "vocab.opiskella",
+            "vocab.suomi"
+          ],
+          "scored": [
+            "phrase.opiskelen-suomea"
+          ],
+          "feedback": {
+            "correct": "Opiskelen suomea. is a useful fact to add to an introduction.",
+            "notSure": "Write Opiskelen suomea.",
+            "specific": {},
+            "other": "Write Opiskelen suomea. The form is opiskelen, not opiskellan."
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Opiskelen suomea.",
+            "Minä opiskelen suomea."
+          ],
+          "lessonId": "lesson.everyday-actions.read-write-study"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "heading": "Three everyday activities.",
+        "body": "You practised saying **Luen nyt**, **Kirjoitan nyt** and **Opiskelen suomea**, and practised recognising the words for seeing and hearing."
+      }
+    },
+    {
+      "id": "lesson.everyday-actions.ask-answer-say",
+      "title": "Ask, answer, say",
+      "revision": 1,
+      "minutes": [
+        15,
+        21
+      ],
+      "objective": "Ask, answer, say, link two ideas with *mutta* and demonstrate Unit 3's practical skills.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.everyday-actions.read-write-study"
+      ],
+      "steps": [
+        {
+          "id": "step.everyday-actions.ask-answer-say.intro",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Ask, answer, and say.** “Add three communication actions and one word that connects contrasting ideas. This final lesson also lets you use what you have learned across all three units.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.everyday-actions.ask-answer-say.ask",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**kysyä** — to ask. **kysyn** — I ask. “You can say **Kysyn nyt.** — ‘I'm asking now.’”"
+            }
+          ],
+          "linked": [
+            "vocab.kysya"
+          ],
+          "encounters": [
+            "vocab.kysya"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.ask-answer-say.a1",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.ask-answer-say.recognise-kysya"
+        },
+        {
+          "id": "step.everyday-actions.ask-answer-say.answer",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**vastata** — to answer or reply. **vastaan** — I answer. “Someone asks a question; you reply. **Vastaan nyt.** — ‘I'm answering now.’”"
+            }
+          ],
+          "linked": [
+            "vocab.vastata"
+          ],
+          "encounters": [
+            "vocab.vastata"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.ask-answer-say.a2",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.ask-answer-say.recognise-vastata"
+        },
+        {
+          "id": "step.everyday-actions.ask-answer-say.say",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**sanoa** — to say. **sanon** — I say. “For example, **Sanon: ‘Kiitos.’** — ‘I say: Thank you.’ You are not being asked to learn object cases.”"
+            }
+          ],
+          "linked": [
+            "vocab.sanoa"
+          ],
+          "encounters": [
+            "vocab.sanoa"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.ask-answer-say.a3",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.ask-answer-say.recognise-sanoa"
+        },
+        {
+          "id": "step.everyday-actions.ask-answer-say.communication",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Asking:** Kysyn nyt. **Replying:** Vastaan nyt. **Speaking words:** Sanon: “Kiitos.” “The three verbs refer to different jobs in a conversation.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.everyday-actions.ask-answer-say.match",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.ask-answer-say.match-communication"
+        },
+        {
+          "id": "step.everyday-actions.ask-answer-say.f5",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.ask-answer-say.recall-kysyn"
+        },
+        {
+          "id": "step.everyday-actions.ask-answer-say.f6",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.ask-answer-say.recall-vastaan"
+        },
+        {
+          "id": "step.everyday-actions.ask-answer-say.f7",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.ask-answer-say.recall-sanon"
+        },
+        {
+          "id": "step.everyday-actions.ask-answer-say.but",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**mutta** — but. “It connects two ideas that contrast: **Puhun englantia, mutta opiskelen suomea.** — ‘I speak English, but I study Finnish.’ Both language forms were introduced in earlier lessons.”"
+            }
+          ],
+          "linked": [
+            "vocab.mutta"
+          ],
+          "encounters": [
+            "vocab.mutta"
+          ]
+        },
+        {
+          "id": "step.everyday-actions.ask-answer-say.f8",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.ask-answer-say.recognise-mutta"
+        },
+        {
+          "id": "step.everyday-actions.ask-answer-say.spoken-mutta",
+          "kind": "spoken_note",
+          "required": false,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "In casual speech, **mutta** is often shortened to **mut**. You only need to recognise it; write mutta in standard Finnish."
+            }
+          ],
+          "linked": [
+            "spoken.mutta-mut"
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.everyday-actions.ask-answer-say.f9",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.ask-answer-say.build-contrast"
+        },
+        {
+          "id": "step.everyday-actions.ask-answer-say.f10",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.everyday-actions.ask-answer-say.recall-mutta"
+        },
+        {
+          "id": "step.everyday-actions.ask-answer-say.context",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Meeting someone:** “Hei! Olen Aino. Opiskelen suomea.” — “Hello! I'm Aino. I study Finnish.” **When someone asks something you cannot answer:** “En tiedä, mutta voin kysyä.” — “I don't know, but I can ask.” “These reuse earlier greetings, introductions and language expressions without new grammar.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.everyday-actions.ask-answer-say.checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Everyday actions — your turn.",
+          "instruction": "You will use what you know about intentions, understanding, permission, direction, study and negation. A perfect score is not required.",
+          "children": [
+            "ex.everyday-actions.ask-answer-say.check-dont-know",
+            "ex.everyday-actions.ask-answer-say.check-want-go",
+            "ex.everyday-actions.ask-answer-say.check-permission",
+            "ex.everyday-actions.ask-answer-say.check-need-help",
+            "ex.everyday-actions.ask-answer-say.check-coming",
+            "ex.everyday-actions.ask-answer-say.check-negative",
+            "ex.everyday-actions.ask-answer-say.check-study",
+            "ex.everyday-actions.ask-answer-say.check-can-ask",
+            "ex.everyday-actions.ask-answer-say.check-full-reply"
+          ],
+          "linked": [
+            "phrase.en-tieda",
+            "vocab.tietaa",
+            "phrase.haluan-slot",
+            "vocab.menna",
+            "grammar.verb-plus-infinitive",
+            "phrase.voinko-slot",
+            "grammar.yes-no-ko-ko",
+            "phrase.tarvitsen-slot",
+            "vocab.tulla",
+            "vocab.nyt",
+            "grammar.negative-en",
+            "vocab.puhua",
+            "vocab.englanti",
+            "phrase.opiskelen-suomea",
+            "vocab.opiskella",
+            "vocab.kysya",
+            "vocab.voida",
+            "vocab.mutta"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.everyday-actions.ask-answer-say.recognise-kysya",
+          "kind": "multiple_choice",
+          "prompt": "What does kysyä mean?",
+          "stimulus": "kysyä",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.kysya"
+          ],
+          "scored": [
+            "vocab.kysya"
+          ],
+          "feedback": {
+            "correct": "Kysyä means to ask.",
+            "notSure": "Kysyä means to ask.",
+            "specific": {
+              "a": "To answer is vastata.",
+              "c": "To say is sanoa."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "to answer"
+            },
+            {
+              "id": "b",
+              "text": "to ask"
+            },
+            {
+              "id": "c",
+              "text": "to say"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.everyday-actions.ask-answer-say",
+          "scoredForm": "kysyä"
+        },
+        {
+          "id": "ex.everyday-actions.ask-answer-say.recognise-vastata",
+          "kind": "multiple_choice",
+          "prompt": "What does vastata mean?",
+          "stimulus": "vastata",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.vastata"
+          ],
+          "scored": [
+            "vocab.vastata"
+          ],
+          "feedback": {
+            "correct": "Vastata means to answer or reply.",
+            "notSure": "Vastata means to answer.",
+            "specific": {
+              "b": "To come is tulla.",
+              "c": "To write is kirjoittaa."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "to answer / reply"
+            },
+            {
+              "id": "b",
+              "text": "to come"
+            },
+            {
+              "id": "c",
+              "text": "to write"
+            }
+          ],
+          "accepted": [
+            "a"
+          ],
+          "lessonId": "lesson.everyday-actions.ask-answer-say",
+          "scoredForm": "vastata"
+        },
+        {
+          "id": "ex.everyday-actions.ask-answer-say.recognise-sanoa",
+          "kind": "multiple_choice",
+          "prompt": "What does sanoa mean?",
+          "stimulus": "sanoa",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.sanoa"
+          ],
+          "scored": [
+            "vocab.sanoa"
+          ],
+          "feedback": {
+            "correct": "Sanoa means to say.",
+            "notSure": "Sanoa means to say.",
+            "specific": {
+              "a": "To know is tietää.",
+              "b": "To ask is kysyä."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "to know"
+            },
+            {
+              "id": "b",
+              "text": "to ask"
+            },
+            {
+              "id": "c",
+              "text": "to say"
+            }
+          ],
+          "accepted": [
+            "c"
+          ],
+          "lessonId": "lesson.everyday-actions.ask-answer-say",
+          "scoredForm": "sanoa"
+        },
+        {
+          "id": "ex.everyday-actions.ask-answer-say.match-communication",
+          "kind": "matching",
+          "prompt": "Match each first-person form to its communication action.",
+          "stimulus": "Ask / answer / say.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.kysya",
+            "vocab.vastata",
+            "vocab.sanoa"
+          ],
+          "scored": [
+            "vocab.kysya",
+            "vocab.vastata",
+            "vocab.sanoa"
+          ],
+          "feedback": {
+            "correct": "Kysyn asks, vastaan answers, sanon says something.",
+            "notSure": "Kysyn = I ask; vastaan = I answer; sanon = I say.",
+            "specific": {
+              "kysyn": "Kysyn is I ask.",
+              "vastaan": "Vastaan is I answer.",
+              "sanon": "Sanon is I say."
+            }
+          },
+          "reviewCandidate": false,
+          "pairs": [
+            {
+              "id": "kysya",
+              "left": "left-kysya",
+              "right": "right-kysya",
+              "leftText": "kysyn",
+              "rightText": "I ask",
+              "target": "vocab.kysya",
+              "sense": "I ask",
+              "feedback": "Kysyn is I ask.",
+              "confirmation": "kysyn — I ask",
+              "form": "kysyn"
+            },
+            {
+              "id": "vastata",
+              "left": "left-vastata",
+              "right": "right-vastata",
+              "leftText": "vastaan",
+              "rightText": "I answer",
+              "target": "vocab.vastata",
+              "sense": "I answer",
+              "feedback": "Vastaan is I answer.",
+              "confirmation": "vastaan — I answer",
+              "form": "vastaan"
+            },
+            {
+              "id": "sanoa",
+              "left": "left-sanoa",
+              "right": "right-sanoa",
+              "leftText": "sanon",
+              "rightText": "I say",
+              "target": "vocab.sanoa",
+              "sense": "I say",
+              "feedback": "Sanon is I say.",
+              "confirmation": "sanon — I say",
+              "form": "sanon"
+            }
+          ],
+          "capacity": 3,
+          "accepted": [
+            "kysya",
+            "vastata",
+            "sanoa"
+          ],
+          "feedbackSide": "left",
+          "lessonId": "lesson.everyday-actions.ask-answer-say"
+        },
+        {
+          "id": "ex.everyday-actions.ask-answer-say.recall-kysyn",
+          "kind": "text_input",
+          "prompt": "Type the taught one-word Finnish form for ‘I ask’.",
+          "stimulus": "I ask",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.kysya"
+          ],
+          "scored": [
+            "vocab.kysya"
+          ],
+          "feedback": {
+            "correct": "Kysyn is the I-form of kysyä.",
+            "notSure": "Write kysyn.",
+            "specific": {},
+            "other": "Write kysyn, not the dictionary form kysyä.",
+            "near": {
+              "kysyä": "Kysyä is the dictionary form; the I-form is kysyn."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "kysyn"
+          ],
+          "scoredForm": "kysyn",
+          "lessonId": "lesson.everyday-actions.ask-answer-say"
+        },
+        {
+          "id": "ex.everyday-actions.ask-answer-say.recall-vastaan",
+          "kind": "text_input",
+          "prompt": "Type the taught one-word Finnish form for ‘I answer’.",
+          "stimulus": "I answer",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.vastata"
+          ],
+          "scored": [
+            "vocab.vastata"
+          ],
+          "feedback": {
+            "correct": "Vastaan means I answer.",
+            "notSure": "Write vastaan.",
+            "specific": {},
+            "other": "Write vastaan with aa near the end.",
+            "near": {
+              "vastan": "The I-form is vastaan, with aa."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "vastaan"
+          ],
+          "scoredForm": "vastaan",
+          "lessonId": "lesson.everyday-actions.ask-answer-say"
+        },
+        {
+          "id": "ex.everyday-actions.ask-answer-say.recall-sanon",
+          "kind": "text_input",
+          "prompt": "Type the taught one-word Finnish form for ‘I say’.",
+          "stimulus": "I say",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.sanoa"
+          ],
+          "scored": [
+            "vocab.sanoa"
+          ],
+          "feedback": {
+            "correct": "Sanon means I say.",
+            "notSure": "Write sanon.",
+            "specific": {},
+            "other": "Write sanon; sanoa is the dictionary form.",
+            "near": {
+              "sano": "The I-form is sanon."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "sanon"
+          ],
+          "scoredForm": "sanon",
+          "lessonId": "lesson.everyday-actions.ask-answer-say"
+        },
+        {
+          "id": "ex.everyday-actions.ask-answer-say.recognise-mutta",
+          "kind": "multiple_choice",
+          "prompt": "In this sentence, what does mutta mean?",
+          "stimulus": "Puhun englantia, mutta opiskelen suomea.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "recognition",
+          "linked": [
+            "vocab.mutta",
+            "vocab.ja",
+            "vocab.ehka"
+          ],
+          "scored": [
+            "vocab.mutta"
+          ],
+          "feedback": {
+            "correct": "Mutta means but and connects contrasting ideas.",
+            "notSure": "Mutta means but.",
+            "specific": {
+              "a": "And is ja; here the speaker uses mutta for contrast.",
+              "c": "Maybe is ehkä, not mutta."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "and"
+            },
+            {
+              "id": "b",
+              "text": "but"
+            },
+            {
+              "id": "c",
+              "text": "maybe"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.everyday-actions.ask-answer-say",
+          "scoredForm": "mutta"
+        },
+        {
+          "id": "ex.everyday-actions.ask-answer-say.build-contrast",
+          "kind": "token_build",
+          "prompt": "Arrange the chunks to say ‘I speak English, but I study Finnish’.",
+          "stimulus": "Use the three supplied sentence chunks.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled construction",
+          "linked": [
+            "vocab.mutta",
+            "phrase.puhun-language",
+            "phrase.opiskelen-suomea"
+          ],
+          "scored": [
+            "vocab.mutta"
+          ],
+          "feedback": {
+            "correct": "The sentence connects two facts with mutta.",
+            "notSure": "Puhun englantia, → mutta → opiskelen suomea.",
+            "specific": {},
+            "other": "Order: Puhun englantia, → mutta → opiskelen suomea."
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "opiskelen suomea."
+            },
+            {
+              "id": "tile-2",
+              "text": "mutta"
+            },
+            {
+              "id": "tile-3",
+              "text": "Puhun englantia,"
+            }
+          ],
+          "accepted": [
+            "Puhun englantia, mutta opiskelen suomea."
+          ],
+          "sequences": [
+            [
+              "tile-3",
+              "tile-2",
+              "tile-1"
+            ]
+          ],
+          "lessonId": "lesson.everyday-actions.ask-answer-say",
+          "scoredForm": "mutta"
+        },
+        {
+          "id": "ex.everyday-actions.ask-answer-say.recall-mutta",
+          "kind": "text_input",
+          "prompt": "Type the Finnish word for but.",
+          "stimulus": "but",
+          "hint": null,
+          "intent": "recall",
+          "demand": "independent recall",
+          "linked": [
+            "vocab.mutta"
+          ],
+          "scored": [
+            "vocab.mutta"
+          ],
+          "feedback": {
+            "correct": "Mutta means but.",
+            "notSure": "Write mutta.",
+            "specific": {},
+            "other": "Write mutta with two t letters.",
+            "near": {
+              "muta": "Mutta has two t letters."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "mutta"
+          ],
+          "scoredForm": "mutta",
+          "lessonId": "lesson.everyday-actions.ask-answer-say"
+        },
+        {
+          "id": "ex.everyday-actions.ask-answer-say.check-dont-know",
+          "kind": "text_input",
+          "prompt": "You don't know an answer. Type the full Finnish sentence ‘I don't know’.",
+          "stimulus": "I don't know.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "cumulative recall",
+          "linked": [
+            "phrase.en-tieda",
+            "vocab.tietaa"
+          ],
+          "scored": [
+            "phrase.en-tieda"
+          ],
+          "feedback": {
+            "correct": "En tiedä. is a useful everyday reply.",
+            "notSure": "Write En tiedä.",
+            "specific": {},
+            "other": "Use En tiedä, not En tiedän.",
+            "near": {
+              "en tiedän": "After en, use tiedä, not tiedän."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "En tiedä.",
+            "Minä en tiedä."
+          ],
+          "capability": "check-dont-know",
+          "lessonId": "lesson.everyday-actions.ask-answer-say"
+        },
+        {
+          "id": "ex.everyday-actions.ask-answer-say.check-want-go",
+          "kind": "text_input",
+          "prompt": "Type the Finnish sentence ‘I want to go’.",
+          "stimulus": "I want to go.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "cumulative application",
+          "linked": [
+            "phrase.haluan-slot",
+            "vocab.menna",
+            "grammar.verb-plus-infinitive"
+          ],
+          "scored": [
+            "phrase.haluan-slot"
+          ],
+          "feedback": {
+            "correct": "Haluan mennä. uses the dictionary form mennä after haluan.",
+            "notSure": "Write Haluan mennä.",
+            "specific": {},
+            "other": "Write Haluan mennä; don't write Haluan menen.",
+            "near": {
+              "haluan menen": "After haluan, use mennä, not menen."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Haluan mennä.",
+            "Minä haluan mennä."
+          ],
+          "capability": "check-want-go",
+          "lessonId": "lesson.everyday-actions.ask-answer-say"
+        },
+        {
+          "id": "ex.everyday-actions.ask-answer-say.check-permission",
+          "kind": "text_input",
+          "prompt": "At a meeting, ask permission to speak in Finnish.",
+          "stimulus": "Can I speak?",
+          "hint": null,
+          "intent": "recall",
+          "demand": "cumulative application",
+          "linked": [
+            "phrase.voinko-slot",
+            "grammar.yes-no-ko-ko"
+          ],
+          "scored": [
+            "phrase.voinko-slot"
+          ],
+          "feedback": {
+            "correct": "Voinko puhua? can be used to ask permission.",
+            "notSure": "Write Voinko puhua?",
+            "specific": {},
+            "other": "Add -ko to voin: Voinko puhua?",
+            "near": {
+              "voin puhua": "The question is Voinko puhua, not the statement Voin puhua."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Voinko puhua?"
+          ],
+          "capability": "check-permission",
+          "lessonId": "lesson.everyday-actions.ask-answer-say"
+        },
+        {
+          "id": "ex.everyday-actions.ask-answer-say.check-need-help",
+          "kind": "multiple_choice",
+          "prompt": "You need assistance. Which taught sentence means ‘I need help’?",
+          "stimulus": "I need help.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "contextual recognition",
+          "linked": [
+            "phrase.tarvitsen-slot",
+            "phrase.haluan-slot"
+          ],
+          "scored": [
+            "phrase.tarvitsen-slot"
+          ],
+          "feedback": {
+            "correct": "Tarvitsen apua. means I need help.",
+            "notSure": "Use Tarvitsen apua.",
+            "specific": {
+              "a": "Haluan puhua. means I want to speak.",
+              "c": "Voin puhua. means I can speak."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "Haluan puhua."
+            },
+            {
+              "id": "b",
+              "text": "Tarvitsen apua."
+            },
+            {
+              "id": "c",
+              "text": "Voin puhua."
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "capability": "check-need-help",
+          "lessonId": "lesson.everyday-actions.ask-answer-say"
+        },
+        {
+          "id": "ex.everyday-actions.ask-answer-say.check-coming",
+          "kind": "multiple_choice",
+          "prompt": "A friend is waiting at their house. You are on your way towards them now. Which response means ‘I'm coming now’?",
+          "stimulus": "Your friend is waiting for you.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "contextual recognition",
+          "linked": [
+            "vocab.tulla",
+            "vocab.menna",
+            "vocab.nyt"
+          ],
+          "scored": [
+            "vocab.tulla"
+          ],
+          "feedback": {
+            "correct": "Tulen nyt. fits moving towards the waiting friend.",
+            "notSure": "Use Tulen nyt.",
+            "specific": {
+              "a": "Menen nyt. describes going, without the stated coming-to-friend viewpoint.",
+              "b": "Ehkä tulen. says maybe I'll come, so it's uncertain."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "Menen nyt."
+            },
+            {
+              "id": "b",
+              "text": "Ehkä tulen."
+            },
+            {
+              "id": "c",
+              "text": "Tulen nyt."
+            }
+          ],
+          "accepted": [
+            "c"
+          ],
+          "capability": "check-coming",
+          "lessonId": "lesson.everyday-actions.ask-answer-say",
+          "scoredForm": "tulen"
+        },
+        {
+          "id": "ex.everyday-actions.ask-answer-say.check-negative",
+          "kind": "transform",
+          "prompt": "Make the sentence negative without changing the language.",
+          "stimulus": "Puhun englantia. → I don't speak English.",
+          "hint": null,
+          "intent": "grammar",
+          "demand": "cumulative construction",
+          "linked": [
+            "grammar.negative-en",
+            "vocab.puhua",
+            "vocab.englanti"
+          ],
+          "scored": [
+            "grammar.negative-en"
+          ],
+          "feedback": {
+            "correct": "En puhu englantia. uses en + puhu.",
+            "notSure": "Write En puhu englantia.",
+            "specific": {},
+            "other": "After en, write puhu, not puhun. Keep englantia.",
+            "near": {
+              "en puhun englantia": "After en, use puhu, not puhun."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "En puhu englantia.",
+            "Minä en puhu englantia."
+          ],
+          "preserve": "Keep the speaker and language.",
+          "dimensions": [
+            "first-person negative"
+          ],
+          "capability": "check-negative",
+          "lessonId": "lesson.everyday-actions.ask-answer-say"
+        },
+        {
+          "id": "ex.everyday-actions.ask-answer-say.check-study",
+          "kind": "text_input",
+          "prompt": "Type the Finnish sentence ‘I study Finnish’.",
+          "stimulus": "I study Finnish.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "cumulative application",
+          "linked": [
+            "phrase.opiskelen-suomea",
+            "vocab.opiskella"
+          ],
+          "scored": [
+            "phrase.opiskelen-suomea"
+          ],
+          "feedback": {
+            "correct": "Opiskelen suomea. says what you're studying.",
+            "notSure": "Write Opiskelen suomea.",
+            "specific": {},
+            "other": "The I-form is opiskelen; use suomea after it.",
+            "near": {
+              "opiskellan suomea": "Use the taught form opiskelen."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Opiskelen suomea.",
+            "Minä opiskelen suomea."
+          ],
+          "capability": "check-study",
+          "lessonId": "lesson.everyday-actions.ask-answer-say"
+        },
+        {
+          "id": "ex.everyday-actions.ask-answer-say.check-can-ask",
+          "kind": "multiple_choice",
+          "prompt": "Which Finnish sentence means ‘I can ask’?",
+          "stimulus": "I can ask.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "cumulative recognition",
+          "linked": [
+            "vocab.kysya",
+            "vocab.voida",
+            "grammar.verb-plus-infinitive"
+          ],
+          "scored": [
+            "grammar.verb-plus-infinitive"
+          ],
+          "feedback": {
+            "correct": "Voin kysyä. means I can ask.",
+            "notSure": "Use Voin kysyä.",
+            "specific": {
+              "a": "Voin vastata. means I can answer.",
+              "c": "Voin tulla. means I can come."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "Voin vastata."
+            },
+            {
+              "id": "b",
+              "text": "Voin kysyä."
+            },
+            {
+              "id": "c",
+              "text": "Voin tulla."
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "capability": "check-can-ask",
+          "lessonId": "lesson.everyday-actions.ask-answer-say"
+        },
+        {
+          "id": "ex.everyday-actions.ask-answer-say.check-full-reply",
+          "kind": "token_build",
+          "prompt": "Arrange the supplied chunks to say ‘I don't know, but I can ask’.",
+          "stimulus": "Use every complete chunk once.",
+          "hint": null,
+          "intent": "cumulative",
+          "demand": "cumulative capability",
+          "linked": [
+            "phrase.en-tieda",
+            "vocab.mutta",
+            "vocab.voida",
+            "vocab.kysya"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "You have linked an honest answer to a useful next action.",
+            "notSure": "En tiedä, → mutta → voin kysyä.",
+            "specific": {},
+            "other": "Arrange En tiedä, → mutta → voin kysyä."
+          },
+          "reviewCandidate": false,
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "voin kysyä."
+            },
+            {
+              "id": "tile-2",
+              "text": "En tiedä,"
+            },
+            {
+              "id": "tile-3",
+              "text": "mutta"
+            }
+          ],
+          "accepted": [
+            "En tiedä, mutta voin kysyä."
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-3",
+              "tile-1"
+            ]
+          ],
+          "capability": "check-full-reply",
+          "lessonId": "lesson.everyday-actions.ask-answer-say"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "heading": "More of what you mean.",
+        "body": "You practised expressing wants and needs, saying when you don’t know, asking permission, describing actions and connecting two ideas. You can revisit the forms in the Library."
+      }
+    }
+  ],
+  "reviewBank": [
+    {
+      "id": "ex.everyday-actions.review.saada-get",
+      "kind": "multiple_choice",
+      "prompt": "What does **saada** mean in the taught context?",
+      "stimulus": "`saada` and contextual clarification in the accepted meaning.",
+      "hint": null,
+      "intent": "recognition",
+      "demand": "recognition / independent comprehension",
+      "linked": [
+        "vocab.saada"
+      ],
+      "scored": [
+        "vocab.saada"
+      ],
+      "feedback": {
+        "correct": "Saada means to get or receive in this taught context.",
+        "notSure": "Saada is get/receive in the example.",
+        "specific": {
+          "a": "Needing is tarvita. Saada here describes receiving.",
+          "c": "Wanting is haluta. Saada here describes receiving."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "to need"
+        },
+        {
+          "id": "b",
+          "text": "to get or receive (in Saan apua.)"
+        },
+        {
+          "id": "c",
+          "text": "to want"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.everyday-actions.can-do"
+    },
+    {
+      "id": "ex.everyday-actions.review.auttaa-help",
+      "kind": "multiple_choice",
+      "prompt": "What does **auttaa** mean in the taught context?",
+      "stimulus": "`auttaa` and contextual clarification in the accepted meaning.",
+      "hint": null,
+      "intent": "recognition",
+      "demand": "recognition / independent comprehension",
+      "linked": [
+        "vocab.auttaa"
+      ],
+      "scored": [
+        "vocab.auttaa"
+      ],
+      "feedback": {
+        "correct": "Auttaa means to help.",
+        "notSure": "Auttaa means help.",
+        "specific": {
+          "a": "Answering is vastata; auttaa means help.",
+          "c": "Hearing is kuulla; auttaa means help."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "to answer"
+        },
+        {
+          "id": "b",
+          "text": "to help"
+        },
+        {
+          "id": "c",
+          "text": "to hear"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.everyday-actions.can-do"
+    },
+    {
+      "id": "ex.everyday-actions.review.pitaa-must",
+      "kind": "multiple_choice",
+      "prompt": "What does **pitää** mean in the taught context?",
+      "stimulus": "`pitää` and contextual clarification in the accepted meaning.",
+      "hint": null,
+      "intent": "recognition",
+      "demand": "recognition / independent comprehension",
+      "linked": [
+        "vocab.pitaa"
+      ],
+      "scored": [
+        "vocab.pitaa"
+      ],
+      "feedback": {
+        "correct": "Pitää expresses necessity in the taught phrase.",
+        "notSure": "Minun pitää mennä nyt. means I have to go now.",
+        "specific": {
+          "a": "Wanting to go uses haluan. This phrase means must go.",
+          "c": "Ability to go uses voin. The taught pitää phrase means have to."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "want to go"
+        },
+        {
+          "id": "b",
+          "text": "have to / must (in Minun pitää mennä nyt.)"
+        },
+        {
+          "id": "c",
+          "text": "can go"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.everyday-actions.going-coming"
+    },
+    {
+      "id": "ex.everyday-actions.review.nahda-see",
+      "kind": "multiple_choice",
+      "prompt": "What does **nähdä** mean in the taught context?",
+      "stimulus": "`nähdä` and contextual clarification in the accepted meaning.",
+      "hint": null,
+      "intent": "recognition",
+      "demand": "recognition / independent comprehension",
+      "linked": [
+        "vocab.nahda"
+      ],
+      "scored": [
+        "vocab.nahda"
+      ],
+      "feedback": {
+        "correct": "Nähdä means to see.",
+        "notSure": "Nähdä means see.",
+        "specific": {
+          "a": "Reading is lukea; nähdä is see.",
+          "c": "Hearing is kuulla; nähdä is see."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "to read"
+        },
+        {
+          "id": "b",
+          "text": "to see"
+        },
+        {
+          "id": "c",
+          "text": "to hear"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.everyday-actions.read-write-study"
+    },
+    {
+      "id": "ex.everyday-actions.review.kuulla-hear",
+      "kind": "multiple_choice",
+      "prompt": "What does **kuulla** mean in the taught context?",
+      "stimulus": "`kuulla` and contextual clarification in the accepted meaning.",
+      "hint": null,
+      "intent": "recognition",
+      "demand": "recognition / independent comprehension",
+      "linked": [
+        "vocab.kuulla"
+      ],
+      "scored": [
+        "vocab.kuulla"
+      ],
+      "feedback": {
+        "correct": "Kuulla means to hear.",
+        "notSure": "Kuulla means hear.",
+        "specific": {
+          "a": "Knowing is tietää; kuulla is hearing.",
+          "c": "Writing is kirjoittaa; kuulla is hearing."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "to know"
+        },
+        {
+          "id": "b",
+          "text": "to hear"
+        },
+        {
+          "id": "c",
+          "text": "to write"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.everyday-actions.read-write-study"
+    }
+  ],
+  "participation": {},
+  "completion": {
+    "heading": "More of what you mean.",
+    "body": "You practised expressing wants and needs, saying when you don’t know, asking permission, describing actions and connecting two ideas. You can revisit the forms in the Library."
+  },
+  "reuseVocabulary": [
+    "vocab.englanti",
+    "vocab.ja",
+    "vocab.puhua",
+    "vocab.suomi",
+    "vocab.nyt",
+    "vocab.ehka"
+  ],
+  "reusePhrases": [
+    "phrase.puhun-language"
+  ],
+  "reuseConcepts": [
+    "grammar.negative-en",
+    "grammar.yes-no-ko-ko"
+  ]
+}

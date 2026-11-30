@@ -236,7 +236,7 @@ Every listed step is required; ID prefix `step.everyday-actions.want-and-need.` 
 
 ### Completion
 
-**Headline:** “Two useful intentions.” **Supporting copy:** “You can now say **Haluan puhua** and **Tarvitsen apua**. Next, learn to say what you know and understand.” **Completion:** required teaching steps and A01–A11 attempted or explicitly Not sure, no perfect score. **Review:** the two formally introduced lemmas and two phrases become eligible only when editorially approved and due. No support word is scored as new.
+**Headline:** “Two useful intentions.” **Supporting copy:** “You practised saying **Haluan puhua** and **Tarvitsen apua**. Next, learn to say what you know and understand.” **Completion:** required teaching steps and A01–A11 attempted or explicitly Not sure, no perfect score. **Review:** the two formally introduced lemmas and two phrases become eligible only when editorially approved and due. No support word is scored as new.
 
 
 ## Lesson 3.2 — I know / I don’t know
@@ -393,7 +393,7 @@ Every step is required, prefix `step.everyday-actions.know-understand.` + suffix
 
 ### Completion
 
-**Headline:** “Two answers you can use.” **Copy:** “You can now say **En tiedä** when you don't know and **En ymmärrä** when something isn't clear. Next you'll learn to say what you can do.” **Completion:** all required steps and B01–B12 attempted or Not sure; no perfection threshold. **Review:** phrase and lexical records can enter the existing due scheduler when approved. Optional practice is separate.
+**Headline:** “Two answers you can use.” **Copy:** “You practised saying **En tiedä** when you don't know and **En ymmärrä** when something isn't clear. Next you'll learn to say what you can do.” **Completion:** all required steps and B01–B12 attempted or Not sure; no perfection threshold. **Review:** phrase and lexical records can enter the existing due scheduler when approved. Optional practice is separate.
 
 
 ## Lesson 3.3 — What you can do
@@ -550,7 +550,7 @@ All listed steps are required with IDs `step.everyday-actions.can-do.` + suffix.
 
 ### Completion
 
-**Headline:** “A little more possible.” **Copy:** “You can say **Voin puhua** and ask **Voinko puhua?**. You also met two useful helping/receiving words to recognise.” **Completion:** all steps and C01–C12 attempted or Not sure, no perfect-score barrier. **Review:** `vocab.voida`, `vocab.tehda` and the two phrases after formal encounters; recognition-only `saada/auttaa` may receive due comprehension checks, never mandatory Finnish production. **Next:** moving away and coming towards someone.
+**Headline:** “A little more possible.” **Copy:** “You practised saying **Voin puhua** and asking **Voinko puhua?**. You also met two useful helping/receiving words to recognise.” **Completion:** all steps and C01–C12 attempted or Not sure, no perfect-score barrier. **Review:** `vocab.voida`, `vocab.tehda` and the two phrases after formal encounters; recognition-only `saada/auttaa` may receive due comprehension checks, never mandatory Finnish production. **Next:** moving away and coming towards someone.
 
 
 ## Lesson 3.4 — Going and coming
@@ -730,7 +730,7 @@ All listed steps required and identified by `step.everyday-actions.going-coming.
 
 ### Completion
 
-**Headline:** “Two directions, more possibilities.” **Copy:** “You can say **Menen nyt**, **Tulen nyt**, **Ehkä tulen**, **Haluan mennä** and **Voin tulla** in the taught situations. Next, read, write and study.” **Completion:** required steps and D01–D14 attempted or Not sure; no forced perfection. **Review:** the four new production items, plus the recognition-only `pitää` meaning of necessity, enter the existing due queue only after formal encounter/approval. Support-role history is retained for nyt/ehkä.
+**Headline:** “Two directions, more possibilities.” **Copy:** “You practised saying **Menen nyt**, **Tulen nyt**, **Ehkä tulen**, **Haluan mennä** and **Voin tulla** in the taught situations. Next, read, write and study.” **Completion:** required steps and D01–D14 attempted or Not sure; no forced perfection. **Review:** the four new production items, plus the recognition-only `pitää` meaning of necessity, enter the existing due queue only after formal encounter/approval. Support-role history is retained for nyt/ehkä.
 
 
 ## Lesson 3.5 — Read, write, study
@@ -898,7 +898,7 @@ All listed steps are required. Full IDs use `step.everyday-actions.read-write-st
 
 ### Completion
 
-**Headline:** “Three everyday activities.” **Copy:** “You can say **Luen nyt**, **Kirjoitan nyt** and **Opiskelen suomea**, and you can recognise the words for seeing and hearing.” **Completion:** all required steps and E01–E13 attempted or Not sure. **Review:** the three new lemmas and the study phrase can enter Review after exposure and approval. The two recognition-only verbs may be reviewed only in comprehension direction. **Next:** asking, answering and connecting two thoughts.
+**Headline:** “Three everyday activities.” **Copy:** “You practised saying **Luen nyt**, **Kirjoitan nyt** and **Opiskelen suomea**, and practised recognising the words for seeing and hearing.” **Completion:** all required steps and E01–E13 attempted or Not sure. **Review:** the three new lemmas and the study phrase can enter Review after exposure and approval. The two recognition-only verbs may be reviewed only in comprehension direction. **Next:** asking, answering and connecting two thoughts.
 
 
 ## Lesson 3.6 — Ask, answer, say
@@ -1128,7 +1128,7 @@ All rows are required. Full step ID prefix `step.everyday-actions.ask-answer-say
 
 **The nine final checkpoint exercises F11–F19** sample: saying “I don't know”; wanting to go; asking permission; needing help; coming toward someone; negating a language statement; studying Finnish; recognising “I can ask”; and combining uncertainty with a useful next step. Earlier F05–F07 provide specific retrieval for *kysyn, vastaan, sanon* without crowding the final checkpoint with near-identical drills.
 
-**Headline:** “More of what you mean.” **Copy:** “You can now talk about what you want or need, say when you don't know, ask permission, describe useful actions, and connect two ideas. The forms will return in Review — you don't need to remember every one perfectly today.” **Completion:** all required steps and F01–F19 attempted or explicitly Not sure; no perfection barrier. **Capability-only:** F19 does not inflate every linked lexical target. **Scheduled Review:** the existing due engine, after encounters and project approval; optional Flashcards/Word Match remain separate. **Next:** Unit 4 begins place and location patterns, not pre-taught here.
+**Headline:** “More of what you mean.” **Copy:** “You practised expressing wants and needs, saying when you don’t know, asking permission, describing actions and connecting two ideas. You can revisit the forms in the Library.” **Completion:** all required steps and F01–F19 attempted or explicitly Not sure; no perfection barrier. **Capability-only:** F19 does not inflate every linked lexical target. **Scheduled Review:** the existing due engine, after encounters and project approval; optional Flashcards/Word Match remain separate. **Next:** Unit 4 begins place and location patterns, not pre-taught here.
 
 
 ## Part III — Independent scheduled-Review variants

@@ -27,7 +27,7 @@ it('unlocks 2.1, promotes the existing name heading, and keeps read-ahead and sc
   expect(refs().find((r) => r.id === 'phrase.give-an-occupation')?.blocks[0].text).toContain(
     'job itself',
   );
-  expect(refs().filter((r) => r.category === 'grammar')).toHaveLength(2);
+  expect(refs().filter((r) => r.category === 'grammar')).toHaveLength(5);
   expect(refs().some((r) => r.id.endsWith('stress-the-missing-detail'))).toBe(true);
   expect(course.encounters('sv')).toHaveLength(0);
   for (const u of unitLessons('sv')) walkLesson(course, course.begin('sv', u.lesson.id));
@@ -71,7 +71,7 @@ it.each([false, true])(
   (reveals) => {
     const { db, course } = setup();
     const before = inventory(db, cardsTables);
-    for (const u of courseLessons('sv').slice(0, -1))
+    for (const u of courseLessons('sv').slice(0, 9))
       walkLesson(course, course.begin('sv', u.lesson.id));
     const final = units[4].lesson,
       get = () => course.current('sv', final.id)!;

@@ -8,6 +8,8 @@ export const checkpointVariant = z.enum([
   'library',
   'ceramics-studio',
   'library-volunteers',
+  'concert-hall',
+  'swimming-pool',
 ]);
 const namedRoute = z.object({ id: checkpointVariant, label: text });
 const block = z.object({
@@ -56,8 +58,10 @@ const exercise = z.object({
   lessonId: text,
   intent: z.enum(['recognition', 'recall', 'grammar', 'phrase', 'cumulative']),
   capability: text.optional(),
+  nounSupportFrom: text.optional(),
   awareness: z.boolean().optional(),
   scoredForm: text.optional(),
+  scoredDimension: text.optional(),
   dimensionsByAnswer: z
     .record(text, z.record(text, z.enum(['demonstrated', 'difficulty', 'unverified'])))
     .optional(),
@@ -101,7 +105,13 @@ const concept = z.object({
 });
 export const exerciseSchema = z.discriminatedUnion('kind', [
   exercise.extend({ kind: z.literal('multiple_choice'), choices: z.array(tile).min(2) }),
-  exercise.extend({ kind: z.literal('text_input') }),
+  exercise.extend({
+    kind: z.literal('text_input'),
+    labelSlots: z
+      .array(z.object({ target: text, form: text }))
+      .length(2)
+      .optional(),
+  }),
   exercise.extend({ kind: z.literal('transform'), preserve: text, dimensions: ids.min(1) }),
   exercise.extend({
     kind: z.literal('token_build'),
@@ -123,6 +133,7 @@ export const exerciseSchema = z.discriminatedUnion('kind', [
           rightText: text,
           target: text.nullable(),
           sense: text,
+          form: text.optional(),
           feedback: text,
           confirmation: text.optional(),
           reveal: text.optional(),
@@ -268,7 +279,12 @@ export function validateUnit(unit: CourseUnit) {
       throw new Error('Unexpected optional step ' + s.id);
     if ('linked' in s && s.linked.some((id) => !targets.has(id)))
       throw new Error('Unknown teaching target ' + s.id);
-    if ('encounters' in s && s.encounters.some((id) => !s.linked.includes(id) || support.has(id)))
+    if (
+      'encounters' in s &&
+      s.encounters.some(
+        (id) => !s.linked.includes(id) || (support.has(id) && !s.promotions?.includes(id)),
+      )
+    )
       throw new Error('Invalid encounter ' + s.id);
 
     if (
@@ -277,7 +293,7 @@ export function validateUnit(unit: CourseUnit) {
         (id) =>
           !s.encounters.includes(id) ||
           !(
-            unit.vocabulary.some((w) => w.wordId === id && w.role === 'recognition') ||
+            unit.vocabulary.some((w) => w.wordId === id && w.role !== 'production') ||
             unit.phrases.some((p) => p.id === id && p.role === 'recognition')
           ),
       )
@@ -311,17 +327,50 @@ export function validateUnit(unit: CourseUnit) {
       throw new Error('Invalid exercise ownership ' + e.id);
     if (
       e.linked.some((id) => !targets.has(id)) ||
-      e.scored.some((id) => !e.linked.includes(id) || support.has(id))
+      e.scored.some(
+        (id) =>
+          !e.linked.includes(id) ||
+          (support.has(id) &&
+            !lesson.steps.some((s) => 'promotions' in s && s.promotions?.includes(id))),
+      )
     )
       throw new Error('Invalid exercise target ' + e.id);
     if (
       e.scoredForm &&
       (e.scored.length !== 1 ||
-        !unit.vocabulary
+        (!unit.vocabulary
           .find((w) => w.wordId === e.scored[0])
-          ?.teachingForms?.some((f) => f.form === e.scoredForm))
+          ?.teachingForms?.some((f) => f.form === e.scoredForm) &&
+          !unit.vocabulary.some((w) => w.wordId === e.scored[0] && w.form === e.scoredForm)))
     )
       throw Error('Invalid scored form ' + e.id);
+    if (e.kind === 'text_input' && e.labelSlots) {
+      unique(
+        e.labelSlots.map((slot) => slot.target),
+        'form slot',
+      );
+      for (const slot of e.labelSlots)
+        if (
+          !e.scored.includes(slot.target) ||
+          !unit.vocabulary.some(
+            (w) => w.wordId === slot.target && w.teachingForms?.some((f) => f.form === slot.form),
+          )
+        )
+          throw Error('Invalid taught label in ' + e.id);
+    }
+    if (
+      e.nounSupportFrom &&
+      !lesson.steps.some(
+        (step) =>
+          step.kind === 'checkpoint' &&
+          [step.children, step.parallel ?? []].some(
+            (route) =>
+              route.includes(e.nounSupportFrom!) &&
+              route.indexOf(e.id) > route.indexOf(e.nounSupportFrom!),
+          ),
+      )
+    )
+      throw Error('Invalid noun support source ' + e.id);
     if (e.awareness && e.scored.length) throw Error('Awareness cannot award knowledge evidence');
     if (e.kind === 'token_build') {
       const bank = unique(

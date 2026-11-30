@@ -626,7 +626,7 @@ it.each([false, true])(
     expect(output.header).toMatchObject({
       version: 3,
       databaseVersion: 6,
-      courseRevisions: { fi: 4, sv: 4 },
+      courseRevisions: { fi: 5, sv: 5 },
     });
     const current = (await pick(output.file.uri))!;
     // Opening-only V03 snapshots carry a revision-2 envelope and original v1 cursors.
@@ -1079,7 +1079,7 @@ it.each([
     expect(output.header).toMatchObject({
       version: 3,
       databaseVersion: 6,
-      courseRevisions: { sv: 4, fi: 4 },
+      courseRevisions: { sv: 5, fi: 5 },
     });
     let candidate = (await pick(output.file.uri))!;
     if (output.header.version !== 3) throw Error('Expected current envelope');
@@ -1113,5 +1113,114 @@ it.each([
     expect(inventory(restored.db, tables)).toEqual(expected);
     expect(restored.store.course.current('sv')).toEqual(previous);
     if (scenario === 'V06A.1') expect(restored.store.course.recommended('sv')).toBe(units[0]);
+  },
+);
+
+it.each([
+  ['fi', 0, 'partial tokens'],
+  ['fi', 0, 'partial board'],
+  ['fi', 1, 'negative'],
+  ['fi', 5, 'final chunks'],
+  ['sv', 2, 'two labels'],
+  ['sv', 4, 'before disclosure'],
+  ['sv', 4, 'after disclosure'],
+  ['sv', 4, 'pool'],
+  ['fi', 5, 'complete'],
+  ['sv', 4, 'complete'],
+] as const)(
+  'restores the %s Unit 3 lesson %i %s snapshot with all learner tables',
+  async (language, index, scenario) => {
+    const { db, store } = await learningConnection(),
+      course = store.course;
+    bilingualInventory(store);
+    const older = unitLessons(language).concat(
+      unitLessons(
+        language,
+        language === 'fi' ? 'unit.people-and-things' : 'unit.personal-profiles',
+      ),
+    );
+    for (const u of older) walkLesson(course, course.begin(language, u.lesson.id));
+    const units = unitLessons(
+      language,
+      language === 'fi' ? 'unit.everyday-actions' : 'unit.belongings',
+    );
+    expect(course.recommended(language).lesson.id).toBe(units[0].lesson.id);
+    for (const u of units.slice(0, index)) walkLesson(course, course.begin(language, u.lesson.id));
+    const { lesson } = units[index];
+    let a = course.begin(language, lesson.id);
+    if (scenario === 'pool') {
+      walkLesson(course, a);
+      a = course.begin(language, lesson.id, { practice: true });
+      expect(a.checkpoint.variant).toBe('swimming-pool');
+      course.act(a, { type: 'submit', raw: null });
+      a = course.current(language)!;
+      course.act(a, { type: 'continue' });
+      a = course.current(language)!;
+      course.act(a, { type: 'submit', raw: 'Kortet ligger där' });
+      const outcome = course.responses(language)[0].outcome;
+      expect(outcome.dimensions).toEqual({
+        'Known noun form': 'demonstrated',
+        Location: 'demonstrated',
+      });
+      expect(outcome.assistedDimensions).toEqual(['Known noun form']);
+      expect(outcome.assisted).toBe(false);
+    } else {
+      a = walkLesson(course, a, ({ checkpoint: cp }) => {
+        const ex = exerciseAt(lesson, cp.stepId, cp.child, cp.variant);
+        switch (scenario) {
+          case 'partial tokens':
+            return ex?.kind === 'token_build' && !cp.pending;
+          case 'partial board':
+            return !!cp.board?.resolved.length && !cp.pending;
+          case 'negative':
+            return ex?.kind === 'transform' && !cp.pending;
+          case 'final chunks':
+            return cp.stepId.endsWith('.checkpoint') && cp.child === 8;
+          case 'two labels':
+            return !!ex?.id.endsWith('label-two-known-entries');
+          case 'before disclosure':
+            return cp.variant === 'concert-hall' && cp.child === 1 && cp.pending;
+          case 'after disclosure':
+            return cp.variant === 'concert-hall' && cp.child === 2 && !cp.pending;
+          case 'complete':
+            return false;
+        }
+      });
+      const cp = a.checkpoint,
+        ex = exerciseAt(lesson, cp.stepId, cp.child, cp.variant);
+      if (scenario === 'partial tokens' && ex?.kind === 'token_build')
+        course.act(a, { type: 'tokens', tokens: [ex.sequences[0][0]] });
+      if (scenario === 'negative') course.act(a, { type: 'submit', raw: 'en tiedän' });
+      if (scenario === 'two labels') course.act(a, { type: 'submit', raw: 'Kortet. Rumet' });
+      if (scenario === 'complete') {
+        expect(a.status).toBe('completed');
+        if (language === 'sv') expect(course.freshCheckpoint(a)).toBe(true);
+        else {
+          const samples = course
+            .responses('fi')
+            .filter((r) => r.lessonId === lesson.id && r.exerciseId.includes('.check-'));
+          expect(samples).toHaveLength(9);
+          expect(
+            samples.find((r) => r.exerciseId.endsWith('check-full-reply'))?.outcome,
+          ).toMatchObject({ modality: 'guided_construction', observations: [] });
+        }
+      }
+    }
+    const tables = [
+      ...cardsTables,
+      ...courseTables,
+      'study_time',
+      'study_clock',
+      'study_goal_history',
+    ];
+    const before = inventory(db, tables),
+      prior = course.current(language);
+    const backup = await createBackup(prefs());
+    const candidate = (await pick(backup.file.uri))!;
+    await freshTarget(null);
+    await restoreBackup(candidate, prefs());
+    const restored = await learningConnection();
+    expect(restored.store.course.current(language)).toEqual(prior);
+    expect(inventory(restored.db, tables)).toEqual(before);
   },
 );

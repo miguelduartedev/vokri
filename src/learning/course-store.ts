@@ -107,7 +107,11 @@ export class CourseStore {
         const row = rows.find((r) => r.exerciseId === id);
         if (!row) return false;
         const result = outcomeSchema.parse(JSON.parse(row.outcome));
-        return result.capability?.result === 'demonstrated' && !result.assisted;
+        return (
+          result.capability?.result === 'demonstrated' &&
+          !result.assisted &&
+          !result.assistedDimensions?.length
+        );
       });
   }
   encounters(language: LearningLanguage) {
@@ -418,7 +422,13 @@ export class CourseStore {
               ex.capability ?? null,
               model,
             ).length > 0;
-          result = evaluate(lesson, ex, a.revision, ex.id, raw, seen);
+          const nounSupported =
+            !!ex.nounSupportFrom &&
+            this.db.getAllSync(
+              "SELECT 1 FROM course_submissions WHERE exerciseId=? AND json_extract(outcome,'$.classification') != 'accepted' LIMIT 1",
+              ex.nounSupportFrom,
+            ).length > 0;
+          result = evaluate(lesson, ex, a.revision, ex.id, raw, seen, nounSupported);
         }
         this.db.runSync(
           'INSERT INTO course_submissions VALUES(?,?,?,?,?,?,?,?,?,?)',

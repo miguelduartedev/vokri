@@ -113,6 +113,7 @@ export const outcomeSchema = z.strictObject({
     })
     .optional(),
   awareness: z.boolean().optional(),
+  assistedDimensions: shortIds.optional(),
   dimensions: z.record(id, z.enum(['demonstrated', 'difficulty', 'unverified'])).optional(),
   pair: z.strictObject({ id, sense: id, forced: z.boolean() }).optional(),
   observations: z
@@ -138,6 +139,7 @@ export function evaluate(
   expectedId: string,
   raw: string | null,
   previousFeedback: boolean,
+  nounSupported = false,
 ): Outcome {
   if (expectedId !== exercise.id || exercise.lessonId !== lesson.id)
     throw new Error('This exercise has changed.');
@@ -174,6 +176,27 @@ export function evaluate(
   const model = choice
     ? exercise.choices.find((c) => c.id === exercise.accepted[0])!.text
     : exercise.accepted[0];
+  const slots = exercise.kind === 'text_input' ? exercise.labelSlots : undefined;
+  const labels =
+    slots && raw !== null
+      ? raw
+          .trim()
+          .replace(/\.$/u, '')
+          .split(/\s*\.\s*|\s*\n\s*/u)
+          .map(normalize)
+      : [];
+  const slotEvidence = new Map(
+    slots?.map((slot, i) => [
+      slot.target,
+      {
+        form: slot.form,
+        evidence:
+          labels.length <= slots.length && labels[i] === normalize(slot.form)
+            ? ('demonstrated' as const)
+            : ('unverified' as const),
+      },
+    ]),
+  );
   let kind: Outcome['classification'], feedback: string;
   if (raw === null) {
     kind = 'not_sure';
@@ -181,10 +204,15 @@ export function evaluate(
   } else if (
     exercise.kind === 'token_build'
       ? exercise.sequences.some((seq) => JSON.stringify(seq) === JSON.stringify(tokens))
-      : exercise.accepted.some((a) => normalize(a) === answer)
+      : slots
+        ? [...slotEvidence.values()].every((slot) => slot.evidence === 'demonstrated')
+        : exercise.accepted.some((a) => normalize(a) === answer)
   ) {
     kind = 'accepted';
     feedback = fb.correct;
+  } else if (slots) {
+    kind = 'conflict';
+    feedback = fb.other ?? model;
   } else if (keyed(fb.near)) {
     kind = 'near';
     feedback = keyed(fb.near)!;
@@ -218,6 +246,7 @@ export function evaluate(
       : kind === 'near' || kind === 'conflict'
         ? 'difficulty'
         : 'unverified';
+  const dimensions = raw === null ? undefined : exercise.dimensionsByAnswer?.[answer];
   return {
     classification: kind,
     feedback,
@@ -230,13 +259,23 @@ export function evaluate(
       ? { capability: { turn: exercise.capability, result: evidence, assisted } }
       : {}),
     ...(exercise.awareness ? { awareness: true } : {}),
-    ...(raw !== null && exercise.dimensionsByAnswer?.[answer]
-      ? { dimensions: exercise.dimensionsByAnswer[answer] }
+    ...(slots
+      ? {
+          dimensions: Object.fromEntries(
+            [...slotEvidence.values()].map((slot) => [slot.form, slot.evidence]),
+          ),
+        }
+      : dimensions
+        ? { dimensions }
+        : {}),
+    ...(nounSupported && dimensions?.['Known noun form'] === 'demonstrated'
+      ? { assistedDimensions: ['Known noun form'] }
       : {}),
     observations: exercise.scored.map((target) => ({
       target,
+      evidence: (exercise.scoredDimension && dimensions?.[exercise.scoredDimension]) || evidence,
       ...(exercise.scoredForm ? { form: exercise.scoredForm } : {}),
-      evidence,
+      ...slotEvidence.get(target),
       modality: mode,
       assisted,
     })),
@@ -370,6 +409,7 @@ export function evaluatePair(
       ? [
           {
             target: pair.target,
+            ...(pair.form ? { form: pair.form } : {}),
             assisted,
             modality: mode,
             evidence:

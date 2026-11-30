@@ -25,7 +25,7 @@ it.each(['fi', 'sv'] as const)(
     expect(fresh.every((r) => !r.met && r.category !== 'vocabulary')).toBe(true);
     expect(
       ['grammar', 'expressions', 'spoken'].map((c) => fresh.filter((r) => r.category === c).length),
-    ).toEqual(language === 'fi' ? [10, 9, 3] : [2, 11, 5]);
+    ).toEqual(language === 'fi' ? [13, 16, 7] : [5, 14, 6]);
     for (const unit of units)
       walkLesson(store.course, store.course.begin(language, unit.lesson.id));
     const encounters = store.course.encounters(language),
