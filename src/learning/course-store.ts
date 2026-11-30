@@ -1,5 +1,5 @@
 import type { Encounter } from '../domain/course/references';
-import { openingUnit, resolveLesson, unitLessons, introductionForms } from '../domain/course';
+import { openingUnit, resolveLesson, courseLessons, introductionForms } from '../domain/course';
 import {
   checkpointSchema,
   evaluatePair,
@@ -76,7 +76,7 @@ export class CourseStore {
   recommended(language: LearningLanguage) {
     const active = this.current(language);
     if (active?.status === 'active') return resolveLesson(language, active.lessonId);
-    const units = unitLessons(language),
+    const units = courseLessons(language),
       done = this.completed(language);
     return (
       units.find(
@@ -157,7 +157,7 @@ export class CourseStore {
       attempt.courseId,
       attempt.lessonId,
     );
-    return { count, forms: forms.map((row) => row.form) };
+    return { count, forms: [...new Set(forms.map((row) => row.form))] };
   }
   lastCardsInteraction(id: string) {
     return this.db

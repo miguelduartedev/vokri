@@ -21,7 +21,13 @@ import type { Attempt, CourseAction } from '../learning/course-store';
 import { Button, Control, Icon, Surface, Type } from '../ui/primitives';
 import { useTheme } from '../ui/theme';
 import { Construction, MatchBoard, emphasis } from './CourseManipulatives';
-import { introductionForms, unitLessons, unitCompletionCopy } from '../domain/course';
+import {
+  introductionForms,
+  courseLessons,
+  lessonNumber,
+  unitLessons,
+  unitCompletionCopy,
+} from '../domain/course';
 import { useLesson } from './use-lesson';
 
 type Caller = 'home' | 'course';
@@ -177,21 +183,23 @@ function Interaction({
     setPause(false);
     returnToCaller();
   }
-  const units = unitLessons(unit.language);
+  const units = unitLessons(unit.language, unit.unitId);
+  const position = lessonNumber(unit);
   const lessonIndex = units.findIndex((u) => u.lesson.id === lesson.id);
+  const completed = complete && course.completed(unit.language);
   const unitDone =
-    complete &&
-    lessonIndex === units.length - 1 &&
-    course.completed(unit.language).size === units.length;
-  const copy = unitCompletionCopy(unit.language);
+    completed && lessonIndex === units.length - 1 && units.every((u) => completed.has(u.lesson.id));
+  const copy = unitCompletionCopy(unit.language, unit.unitId);
 
-  const next = units[lessonIndex + 1];
+  const all = courseLessons(unit.language);
+  const next = all[all.indexOf(unit) + 1];
+  const following = next && lessonNumber(next);
   const typed = ex?.kind === 'text_input' || ex?.kind === 'transform';
   const controls = complete ? (
     <View style={{ gap: 6 }}>
       {next && (
         <Button
-          label={'Continue to Lesson 1.' + (lessonIndex + 2)}
+          label={'Continue to Lesson ' + following.unit + '.' + following.lesson}
           onPress={() => save(() => open(caller, next.lesson.id, true))}
         />
       )}
@@ -324,11 +332,15 @@ function Interaction({
         >
           {complete ? (
             <>
-              <Type variant="eyebrow">{unitDone ? 'UNIT 1 COMPLETE' : 'LESSON COMPLETE'}</Type>
+              <Type variant="eyebrow">
+                {unitDone ? 'UNIT ' + position.unit + ' COMPLETE' : 'LESSON COMPLETE'}
+              </Type>
               <Type variant="display" accessibilityRole="header">
                 {unitDone ? copy.heading : (lesson.completion.heading ?? lesson.title)}
               </Type>
-              <Type>{lesson.completion.body}</Type>
+              {(!unitDone || copy.body !== lesson.completion.body) && (
+                <Type>{emphasis(lesson.completion.body)}</Type>
+              )}
               {unitDone && <Type>{copy.body}</Type>}
               {unitDone && copy.fresh && (
                 <Type>{course.freshCheckpoint(a) ? copy.fresh : copy.practice}</Type>
@@ -340,7 +352,7 @@ function Interaction({
                 </Surface>
               )}
               <Type color={colors.secondary}>
-                Lesson 1.{lessonIndex + 1} · {summary?.count} exercises practised
+                Lesson {position.unit}.{position.lesson} · {summary?.count} exercises practised
               </Type>
             </>
           ) : (
@@ -372,7 +384,7 @@ function Interaction({
                 step.blocks.every((block) => block.kind === 'text') &&
                 introductionForms(unit, step).map(({ target, form, sense }) => {
                   return (
-                    <View key={target + form} style={{ gap: 4 }}>
+                    <View key={JSON.stringify([target, form, sense])} style={{ gap: 4 }}>
                       <Type variant="page">{form}</Type>
                       <Type color={colors.secondary}>{sense}</Type>
                     </View>
@@ -460,6 +472,17 @@ function Interaction({
                       {feedbackTitle(outcome.classification, lesson.participation)}
                     </Type>
                     <Type>{emphasis(outcome.feedback)}</Type>
+                    {ex?.kind === 'matching' &&
+                      ex.showBoardSummary &&
+                      cp.board?.resolved.length === ex.pairs.length && (
+                        <Type>
+                          {emphasis(
+                            outcome.classification === 'not_sure'
+                              ? ex.feedback.notSure
+                              : ex.feedback.correct,
+                          )}
+                        </Type>
+                      )}
                     {outcome.classification !== 'accepted' &&
                       outcome.feedback !== outcome.model && (
                         <Type variant="section">{emphasis(outcome.model)}</Type>

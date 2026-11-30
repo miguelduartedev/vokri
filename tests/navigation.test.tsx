@@ -1,5 +1,6 @@
+import { walkLesson } from './course-fixture';
 import { bilingualInventory } from './backup-inventory';
-import { openingUnit } from '@/domain/course';
+import { openingUnit, unitLessons } from '@/domain/course';
 import { testDatabase } from './learning-db';
 import path from 'node:path';
 import { AppState } from 'react-native';
@@ -1252,7 +1253,7 @@ it('returns from a reached word to the same Discover query and explicitly adds i
   const store = await openLearningStore();
   store.course.act(store.course.start('fi'), { type: 'continue' });
   await renderRouter(routes, { initialUrl: '/course' });
-  await fireEvent.press(await screen.findByText('Course vocabulary'));
+  await fireEvent.press(await screen.findByLabelText('Course vocabulary, Hello'));
   await screen.findByText('2 words introduced in Hello.');
   await fireEvent.changeText(screen.getByLabelText('Search course words'), 'hei');
   await fireEvent.press(await screen.findByText('hei'));
@@ -1282,4 +1283,38 @@ it('returns directly opened category, Progress and history pages to their labell
   await waitFor(() => expect(screen).toHavePathname('/progress'));
   await fireEvent.press(screen.getByLabelText('Back to Course'));
   await waitFor(() => expect(screen).toHavePathname('/course'));
+});
+it('guards a direct People & Things route before Hello completion', async () => {
+  await AsyncStorage.setItem(
+    preferencesKey,
+    JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'light' }),
+  );
+  const first = unitLessons('fi', 'unit.people-and-things')[0];
+  await renderRouter(routes, { initialUrl: '/learn/fi/' + first.lesson.id });
+  await screen.findByText('PEOPLE & THINGS · 0 OF 5 LESSONS COMPLETE');
+  expect(screen).toHavePathname('/course');
+  expect((await openLearningStore()).course.current('fi')).toBeUndefined();
+});
+
+it('opens People & Things from the completed Hello summary and returns to its own reached words', async () => {
+  await AsyncStorage.setItem(
+    preferencesKey,
+    JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'light' }),
+  );
+  const { course } = await openLearningStore();
+  const hello = unitLessons('fi');
+  for (const u of hello) walkLesson(course, course.begin('fi', u.lesson.id));
+  const last = hello.at(-1)!;
+  await renderRouter(routes, { initialUrl: '/learn/fi/' + last.lesson.id });
+  await screen.findByText('UNIT 1 COMPLETE');
+  await fireEvent.press(screen.getByText('Continue to Lesson 2.1'));
+  await screen.findByText('Here, there, and already known.');
+  await fireEvent.press(screen.getByText('Continue'));
+  await fireEvent.press(screen.getByLabelText('Close lesson'));
+  await fireEvent.press(await screen.findByText('Save and leave'));
+  await fireEvent.press(await screen.findByLabelText('Course vocabulary, People & Things'));
+  await screen.findByText('3 words introduced in People & Things.');
+  expect(screen.queryByLabelText('Add kieli to Cards')).toBeNull();
+  await fireEvent.press(screen.getByLabelText('Add tämä to Cards'));
+  expect((await openLearningStore()).inventory('fi').enrolled.has('vocab.tama')).toBe(true);
 });

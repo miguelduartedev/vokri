@@ -1,4 +1,4 @@
-import { introductionForms, unitLessons } from '@/domain/course';
+import { introductionForms, courseLessons, unitLessons } from '@/domain/course';
 import { referenceIndex, reachedWords, searchReferences } from '@/domain/course/references';
 import { practicalProgress } from '@/domain/course/progress';
 import { evaluate } from '@/domain/course/interaction';
@@ -25,7 +25,7 @@ it.each(['fi', 'sv'] as const)(
     expect(fresh.every((r) => !r.met && r.category !== 'vocabulary')).toBe(true);
     expect(
       ['grammar', 'expressions', 'spoken'].map((c) => fresh.filter((r) => r.category === c).length),
-    ).toEqual(language === 'fi' ? [5, 3, 1] : [0, 6, 4]);
+    ).toEqual(language === 'fi' ? [10, 9, 3] : [0, 6, 4]);
     for (const unit of units)
       walkLesson(store.course, store.course.begin(language, unit.lesson.id));
     const encounters = store.course.encounters(language),
@@ -41,7 +41,7 @@ it.each(['fi', 'sv'] as const)(
     );
     expect(reached).toHaveLength(language === 'fi' ? 24 : 17);
     expect(new Set(refs.flatMap((r) => r.sources.map((s) => s.lessonId)))).toEqual(
-      new Set(units.map((u) => u.lesson.id)),
+      new Set(courseLessons(language).map((u) => u.lesson.id)),
     );
     expect(new Set(refs.map((r) => r.id)).size).toBe(refs.length);
     const subset = refs.filter((r) => r.category === 'vocabulary');

@@ -194,7 +194,7 @@ it.each(['fi', 'sv'] as const)(
   (language) => {
     const units = unitLessons(language),
       ids = new Set<string>(),
-      bank = reviewBank(language);
+      bank = reviewBank(language, units[0].unitId);
     const counts =
       language === 'fi'
         ? [

@@ -192,6 +192,7 @@ function ScopedDetail({
           {ref.title}
         </Type>
         {!!ref.meaning && <Type color={colors.secondary}>{ref.meaning}</Type>}
+        {ref.role === 'recognition' && <Type variant="caption">Introduced for recognition</Type>}
       </View>
       {ref.blocks.map((b, i) => (
         <View
@@ -208,8 +209,13 @@ function ScopedDetail({
         </View>
       ))}
       <Type variant="caption" color={colors.secondary}>
-        {ref.met ? 'Met in your course' : 'Later in your course'} · {ref.sources[0].unit} ·{' '}
-        {ref.sources.map((s) => s.title).join(' / ')}
+        {ref.met ? 'Met in your course' : 'Later in your course'} ·{' '}
+        {ref.sources
+          .map(
+            (s, i) =>
+              (i === 0 || s.unit !== ref.sources[i - 1].unit ? s.unit + ' · ' : '') + s.title,
+          )
+          .join(' / ')}
       </Type>
       {item && (
         <ActionRow

@@ -1,6 +1,6 @@
 import type { LearningLanguage } from '../languages';
 import { getVocabularyItem } from '../vocabulary/registry';
-import { introductionForms, unitLessons } from './index';
+import { introductionForms, courseLessons, unitLessons } from './index';
 import type { CourseUnit } from './schema';
 
 export const categories = {
@@ -30,10 +30,18 @@ export type Reference = {
   meaning: string;
   met: boolean;
   wordId?: string;
+  role?: 'recognition' | 'production';
   blocks: ReadingStep['blocks'];
   sources: Source[];
 };
 const titles: Record<string, string> = {
+  'grammar.demonstratives-tama-tuo-se': 'Pointing and referring back',
+  'grammar.kuka-mika-distinction': 'Asking who or what',
+  'grammar.han-person-reference': 'Referring to a person with hän',
+  'grammar.yes-no-ko-ko': 'Three yes/no question forms',
+  'grammar.negative-en': 'Saying what you do not do',
+  'step.people-and-things.this-that-it.spoken-tama-tuo': 'Everyday tää and toi',
+  'step.people-and-things.who-is-that.spoken-han-se': 'Se in casual conversation',
   'grammar.personal-pronouns-mina-sina': 'Personal pronouns',
   'grammar.olla-present-1sg-2sg': 'The present forms of olla',
   'grammar.subject-omission-awareness': 'When the pronoun can be left out',
@@ -53,6 +61,10 @@ function grammarBlocks(unit: CourseUnit, step: ReadingStep, target: string) {
       s.id === 'step.hello.i-am-you-are.' + suffix && 'blocks' in s ? s.blocks : [],
     );
   switch (target) {
+    case 'grammar.han-person-reference':
+      return unit.lesson.steps.flatMap((s) =>
+        s.id.endsWith('.who-and-one-person') && 'blocks' in s ? s.blocks : [],
+      );
     case 'grammar.personal-pronouns-mina-sina':
       return prior('people-words');
     case 'grammar.olla-present-1sg-2sg':
@@ -71,6 +83,7 @@ export function referenceIndex(
   language: LearningLanguage,
   encounters: Encounter[],
   readSteps: Set<string>,
+  lessons = courseLessons(language),
 ) {
   const refs = new Map<string, Reference>();
   const seen = new Set(
@@ -78,7 +91,7 @@ export function referenceIndex(
       JSON.stringify([e.lessonId, e.stepId, occurrence(e.target, e.form, e.sense)]),
     ),
   );
-  for (const unit of unitLessons(language)) {
+  for (const unit of lessons) {
     const { lesson } = unit;
     function add(
       id: string,
@@ -88,6 +101,7 @@ export function referenceIndex(
       met: boolean,
       blocks: ReadingStep['blocks'],
       wordId?: string,
+      role?: Reference['role'],
     ) {
       const ref =
         refs.get(id) ??
@@ -101,7 +115,9 @@ export function referenceIndex(
           blocks: [],
           sources: [],
           wordId,
+          role,
         } as Reference);
+      if (met && role) ref.role = role;
       ref.met ||= met;
       if (!ref.sources.some((s) => s.lessonId === lesson.id))
         ref.sources.push({ lessonId: lesson.id, title: lesson.title, unit: unit.unitTitle });
@@ -121,12 +137,21 @@ export function referenceIndex(
           readSteps.has(step.id),
           step.blocks,
         );
-      for (const { target, form, sense } of introductionForms(unit, step)) {
+      for (const { target, form, sense, role } of introductionForms(unit, step)) {
         const key = occurrence(target, form, sense);
         const met = seen.has(JSON.stringify([lesson.id, step.id, key]));
         const word = unit.vocabulary.find((w) => w.wordId === target);
         if (word && met && word.role !== 'support' && getVocabularyItem(word))
-          add(key, 'vocabulary', form, sense, true, step.blocks, target);
+          add(
+            key,
+            'vocabulary',
+            form,
+            sense,
+            true,
+            step.blocks,
+            target,
+            role === 'support' ? undefined : role,
+          );
         if (target.startsWith('grammar.'))
           add(
             target,
@@ -136,7 +161,17 @@ export function referenceIndex(
             met,
             grammarBlocks(unit, step, target),
           );
-        if (target.startsWith('phrase.')) add(target, 'expressions', form, sense, met, step.blocks);
+        if (target.startsWith('phrase.'))
+          add(
+            target,
+            'expressions',
+            form,
+            sense,
+            met,
+            step.blocks,
+            undefined,
+            role === 'support' ? undefined : role,
+          );
       }
     }
     // Reuse is part of the source trail even when an exercise introduces no new reference.
@@ -166,7 +201,7 @@ export function searchReferences(refs: Reference[], query: string, category?: Ca
   );
 }
 export function reachedWords(language: LearningLanguage, unitId: string, encounters: Encounter[]) {
-  const units = unitLessons(language).filter((u) => u.unitId === unitId);
+  const units = unitLessons(language, unitId);
   const ids = new Set(units.map((u) => u.lesson.id));
   const words = new Map<
     string,
@@ -176,6 +211,7 @@ export function reachedWords(language: LearningLanguage, unitId: string, encount
     language,
     encounters.filter((e) => ids.has(e.lessonId)),
     new Set(),
+    units,
   )) {
     if (!ref.wordId) continue;
     const item = getVocabularyItem({ languageId: language, wordId: ref.wordId });

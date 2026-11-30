@@ -187,7 +187,7 @@ export function evaluate(
         ? 'guided_construction'
         : exercise.kind === 'transform'
           ? 'transformation'
-          : exercise.demand === 'cued recall'
+          : exercise.suppliedCue || exercise.demand === 'cued recall'
             ? 'cued_retrieval'
             : 'independent_retrieval';
   const evidence =
@@ -316,7 +316,12 @@ export function evaluatePair(
   return {
     classification: kind,
     model: pair.leftText + ' — ' + pair.rightText,
-    feedback: kind === 'accepted' ? (pair.confirmation ?? ex.feedback.correct) : pair.feedback,
+    feedback:
+      kind === 'accepted'
+        ? (pair.confirmation ?? ex.feedback.correct)
+        : kind === 'not_sure'
+          ? (pair.reveal ?? pair.feedback)
+          : pair.feedback,
     modality: mode,
     assisted,
     revision,

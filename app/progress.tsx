@@ -54,8 +54,8 @@ function EvidenceSection({
 function Progress({ language }: { language: LearningLanguage }) {
   const store = useLearning();
   useSyncExternalStore(store.subscribe, store.getRevision);
-  const units = unitLessons(language),
-    unit = store.course.recommended(language),
+  const unit = store.course.recommended(language),
+    units = unitLessons(language, unit.unitId),
     done = store.course.completed(language),
     met = store.course.encounters(language),
     { recent, revisit } = practicalProgress(language, store.course.responses(language));

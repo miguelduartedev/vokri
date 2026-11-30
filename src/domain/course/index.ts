@@ -2,68 +2,146 @@ import finnish from '../../content/course/fi-hello.json';
 import swedish from '../../content/course/sv-hello.json';
 import fiHello from '../../content/course/fi-hello-unit.json';
 import svHello from '../../content/course/sv-hello-unit.json';
+import fiPeople from '../../content/course/fi-people-and-things.json';
 import type { LearningLanguage } from '../languages';
 import { unitSchema, exerciseSchema, type CourseUnit } from './schema';
 
 const openings = { fi: finnish, sv: swedish };
-const additions = { fi: fiHello, sv: svHello };
-const cache = new Map<LearningLanguage, CourseUnit[]>();
-export function unitLessons(language: LearningLanguage): CourseUnit[] {
-  const prior = cache.get(language);
-  if (prior) return prior;
-  const first = unitSchema.parse(openings[language]),
-    more = additions[language];
-  const lessons = [
-    first,
-    ...more.lessons.map((lesson) =>
+const hello = { fi: fiHello, sv: svHello };
+const manifests = {
+  fi: { revision: 4, following: [fiPeople] },
+  sv: { revision: 3, following: [] },
+};
+type Completion = { heading: string; body: string; fresh?: string; practice?: string };
+type UnitPackage = {
+  unitId: string;
+  unitTitle: string;
+  lessons: CourseUnit[];
+  completion: Completion;
+  reviewBank: ReturnType<typeof exerciseSchema.parse>[];
+};
+const cache = new Map<LearningLanguage, UnitPackage[]>();
+
+function lookup<T>(registry: Map<string, T>, id: string) {
+  const target = registry.get(id);
+  if (!target) throw Error('Unknown reused course target ' + id);
+  return target;
+}
+
+export function courseUnits(language: LearningLanguage): UnitPackage[] {
+  const cached = cache.get(language);
+  if (cached) return cached;
+  const first = unitSchema.parse(openings[language]);
+  const initial = {
+    ...hello[language],
+    unitId: first.unitId,
+    unitTitle: first.unitTitle,
+    language,
+    stageId: first.stageId,
+    courseId: first.courseId,
+    source: first.source,
+    reuseVocabulary: [] as string[],
+    reusePhrases: [] as string[],
+    participation: {},
+  };
+  const built: UnitPackage[] = [];
+  const vocabulary = new Map(first.vocabulary.map((w) => [w.wordId, w]));
+  const phrases = new Map(first.phrases.map((p) => [p.id, p]));
+
+  // The original opening lessons retain their own recovery contract. Later packages
+  // reference previously defined targets by ID and contribute their own new definitions.
+  for (const pkg of [initial, ...manifests[language].following]) {
+    const words = [...pkg.vocabulary, ...pkg.reuseVocabulary.map((id) => lookup(vocabulary, id))];
+    const expressions = [...pkg.phrases, ...pkg.reusePhrases.map((id) => lookup(phrases, id))];
+    const lessons = pkg.lessons.map((lesson) =>
       unitSchema.parse({
-        ...first,
-        vocabulary: more.vocabulary,
-        phrases: more.phrases,
-        concepts: more.concepts,
-        source: { ...first.source, contentRevision: lesson.revision },
+        language: pkg.language,
+        courseId: pkg.courseId,
+        stageId: pkg.stageId,
+        stageTitle: first.stageTitle,
+        foundationsUnits: first.foundationsUnits,
+        unitId: pkg.unitId,
+        unitTitle: pkg.unitTitle,
+        laterLessonTitles: pkg === initial ? first.laterLessonTitles : [],
+        vocabulary: words,
+        phrases: expressions,
+        concepts: pkg.concepts,
+        source: { ...pkg.source, contentRevision: lesson.revision },
         lesson: {
           ...lesson,
           normalization: first.lesson.normalization,
-          participation: first.lesson.participation,
+          participation: { ...first.lesson.participation, ...pkg.participation },
         },
       }),
-    ),
-  ];
-  cache.set(language, lessons);
-  return lessons;
+    );
+    for (const w of lessons[0].vocabulary) vocabulary.set(w.wordId, w);
+    for (const p of lessons[0].phrases) phrases.set(p.id, p);
+    if (pkg === initial) lessons.unshift(first);
+    built.push({
+      unitId: pkg.unitId,
+      unitTitle: pkg.unitTitle,
+      lessons,
+      completion: pkg.completion,
+      reviewBank: pkg.reviewBank.map((e) => exerciseSchema.parse(e)),
+    });
+  }
+  cache.set(language, built);
+  return built;
 }
+
+export const unitLessons = (language: LearningLanguage, id = openings[language].unitId) =>
+  courseUnits(language).find((u) => u.unitId === id)?.lessons ?? [];
+export const courseLessons = (language: LearningLanguage) =>
+  courseUnits(language).flatMap((u) => u.lessons);
 export const openingUnit = (language: LearningLanguage) => unitLessons(language)[0];
 export function resolveLesson(language: LearningLanguage, id: string) {
-  const unit = unitLessons(language).find((u) => u.lesson.id === id);
+  const unit = courseLessons(language).find((u) => u.lesson.id === id);
   if (!unit) throw Error('Unknown lesson for this language.');
   return unit;
 }
-export const packageRevision = (language: LearningLanguage) => additions[language].packageRevision;
-export function unitCompletionCopy(language: LearningLanguage): {
-  heading: string;
-  body: string;
-  fresh?: string;
-  practice?: string;
-} {
-  return additions[language].completion;
+export function lessonNumber(unit: CourseUnit) {
+  const units = courseUnits(unit.language);
+  const i = units.findIndex((u) => u.unitId === unit.unitId);
+  return {
+    unit: i + 1,
+    lesson: units[i].lessons.findIndex((u) => u.lesson.id === unit.lesson.id) + 1,
+  };
 }
-export const reviewBank = (language: LearningLanguage) =>
-  additions[language].reviewBank.map((record) => exerciseSchema.parse(record));
+export const packageRevision = (language: LearningLanguage) => manifests[language].revision;
+export const unitCompletionCopy = (
+  language: LearningLanguage,
+  unitId = openings[language].unitId,
+) => courseUnits(language).find((u) => u.unitId === unitId)!.completion;
+export const reviewBank = (language: LearningLanguage, unitId?: string) =>
+  courseUnits(language)
+    .filter((u) => !unitId || u.unitId === unitId)
+    .flatMap((u) => u.reviewBank);
+
 export function introductionForms(unit: CourseUnit, step: CourseUnit['lesson']['steps'][number]) {
   if (!('encounters' in step)) return [];
   return step.encounters.flatMap((target) => {
+    const promoted = step.promotions?.includes(target);
     const word = unit.vocabulary.find((w) => w.wordId === target);
     if (word) {
-      const role = step.promotions?.includes(target) ? 'production' : word.role;
-      return (word.teachingForms ?? [{ form: word.form, sense: word.sense }]).map((f) => ({
-        ...f,
-        target,
-        role,
-      }));
+      const forms = word.teachingForms ?? [{ form: word.form, sense: word.sense }];
+      return forms
+        .filter((f) => !f.stepId || f.stepId === step.id)
+        .map((f) => ({
+          form: f.form,
+          sense: f.sense,
+          target,
+          role: f.role ?? (promoted ? 'production' : word.role),
+        }));
     }
     const ref = [...unit.phrases, ...(unit.concepts ?? [])].find((p) => p.id === target);
     if (!ref || ref.role === 'support') throw Error('Unknown course introduction.');
-    return [{ target, form: ref.expression, sense: ref.english, role: ref.role }];
+    return [
+      {
+        target,
+        form: ref.expression,
+        sense: ref.english,
+        role: promoted ? ('production' as const) : ref.role,
+      },
+    ];
   });
 }
