@@ -12,6 +12,8 @@ export const checkpointVariant = z.enum([
   'swimming-pool',
   'pottery-studio',
   'evening-rehearsal',
+  'community-cafe',
+  'farm-stand',
 ]);
 const namedRoute = z.object({ id: checkpointVariant, label: text });
 const block = z.object({
@@ -53,6 +55,9 @@ const step = z.discriminatedUnion('kind', [
       .optional(),
     freshTurns: ids.min(1).optional(),
     facts: z.record(text, text).optional(),
+    purchaseBaskets: z
+      .record(text, z.object({ orderExerciseId: text, basket: text, correction: text }))
+      .optional(),
   }),
 ]);
 const exercise = z.object({
@@ -60,6 +65,8 @@ const exercise = z.object({
   lessonId: text,
   intent: z.enum(['recognition', 'recall', 'grammar', 'phrase', 'cumulative']),
   capability: text.optional(),
+  capabilityDimension: text.optional(),
+  purchaseOrder: z.literal(true).optional(),
   nounSupportFrom: text.optional(),
   supportFrom: z.object({ exerciseId: text, dimension: text }).optional(),
   awareness: z.boolean().optional(),
@@ -147,6 +154,7 @@ export const exerciseSchema = z.discriminatedUnion('kind', [
           leftText: text,
           rightText: text,
           target: text.nullable(),
+          additionalTargets: ids.optional(),
           sense: text,
           form: text.optional(),
           feedback: text,
@@ -330,6 +338,15 @@ export function validateUnit(unit: CourseUnit) {
       const routeIds = [...s.children, ...(s.parallel ?? [])];
       if (Object.keys(s.facts ?? {}).some((id) => !routeIds.includes(id)))
         throw Error('Unknown disclosure turn');
+      for (const [price, basket] of Object.entries(s.purchaseBaskets ?? {})) {
+        const route = [s.children, s.parallel ?? []].find((ids) => ids.includes(price));
+        if (
+          !route ||
+          route[route.indexOf(price) - 1] !== basket.orderExerciseId ||
+          !lesson.exercises.some((e) => e.id === basket.orderExerciseId && e.purchaseOrder)
+        )
+          throw Error('Invalid checkout order before quote');
+      }
     }
     if (s.kind === 'exercise') used.push(s.exerciseId);
     if (s.kind === 'checkpoint') used.push(...s.children, ...(s.parallel ?? []));
@@ -402,6 +419,12 @@ export function validateUnit(unit: CourseUnit) {
       )
         throw Error('Invalid target dimension ' + e.id);
     }
+    if (
+      e.capabilityDimension &&
+      (!e.capability ||
+        !Object.values(e.dimensionsByAnswer ?? {}).some((d) => e.capabilityDimension! in d))
+    )
+      throw Error('Invalid capability dimension ' + e.id);
     if (e.awareness && e.scored.length) throw Error('Awareness cannot award knowledge evidence');
     if (e.kind === 'token_build') {
       const bank = unique(
@@ -421,7 +444,13 @@ export function validateUnit(unit: CourseUnit) {
           e.pairs.map((p) => p[key]),
           'matching endpoint',
         );
-      if (e.pairs.some((p) => p.target && !e.scored.includes(p.target)))
+      if (
+        e.pairs.some((p) =>
+          [p.target, ...(p.additionalTargets ?? [])].some(
+            (target) => target && !e.scored.includes(target),
+          ),
+        )
+      )
         throw Error('Invalid pair target');
     }
     if (e.kind === 'multiple_choice') {

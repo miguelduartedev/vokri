@@ -274,7 +274,7 @@ Full step IDs use prefix `step.food-and-quantities.coffee-tea-water.` and suffix
 
 ### Lesson completion
 
-**Headline:** “Your first drink request.” **Copy:** “You can name coffee, tea, water and milk, and say **Haluan kahvia**. Next you'll learn a few everyday foods.” **What was practised:** dictionary drink meanings, recognition of four taught partitive forms and independent coffee-request recall. **Review:** after formal encounter/approval, the four canonical lemmas, partitive grammar and `phrase.haluan-kahvia` may enter due Review via independently suitable tasks. No separate vocabulary entries for `vettä`, `teetä`, `maitoa` or `kahvia`.
+**Headline:** “Your first drink request.” **Copy:** “You practised naming coffee, tea, water and milk, and asking for coffee with **Haluan kahvia**. Next you’ll meet a few everyday foods.” **What was practised:** dictionary drink meanings, recognition of four taught partitive forms and independent coffee-request recall. **Review:** after formal encounter/approval, the four canonical lemmas, partitive grammar and `phrase.haluan-kahvia` may enter due Review via independently suitable tasks. No separate vocabulary entries for `vettä`, `teetä`, `maitoa` or `kahvia`.
 
 
 ## Lesson 5.2 — Food you actually use
@@ -450,7 +450,7 @@ Step IDs use `step.food-and-quantities.food-you-use.` + suffix. Every table row 
 
 ### Completion
 
-**Headline:** “Food you recognise.” **Copy:** “You can name food, bread, lunch and an apple. You've also met the words for chicken, fish, potato, banana, hunger and thirst — recognition is enough for those for now.” **Review:** four production lexemes via independent dictionary-form recall; six recognition words via self-contained later matching/Review, no Finnish typing requirement. **Next:** ask for food or drinks more politely.
+**Headline:** “Everyday foods.” **Copy:** “You practised naming food, bread, lunch and an apple. You also met the words for chicken, fish, potato, banana, hunger and thirst.” **Review:** four production lexemes via independent dictionary-form recall; six recognition words via self-contained later matching/Review, no Finnish typing requirement. **Next:** ask for food or drinks more politely.
 
 
 ## Lesson 5.3 — Asking for something
@@ -595,7 +595,7 @@ All rows required. Step IDs use prefix `step.food-and-quantities.ask-for-somethi
 
 ### Completion
 
-**Headline:** “A little more polite.” **Copy:** “You can now order coffee or tea with **Haluaisin …** and ask **Voinko saada vettä?**. Next, learn to ask for a little or a lot.” **Review:** the two self-contained phrase targets become Review-eligible after encounter and approval. No independent conjugation skill is inferred from producing `haluaisin` or `saada` in these memorised phrases.
+**Headline:** “A little more polite.” **Copy:** “You practised ordering coffee or tea with **Haluaisin …** and asking **Voinko saada vettä?**. Next you’ll work with amounts.” **Review:** the two self-contained phrase targets become Review-eligible after encounter and approval. No independent conjugation skill is inferred from producing `haluaisin` or `saada` in these memorised phrases.
 
 
 ## Lesson 5.4 — A little, a lot, two
@@ -752,7 +752,7 @@ Step IDs use `step.food-and-quantities.a-little-a-lot-two.` plus suffix. All lis
 
 ### Completion
 
-**Headline:** “Just the amount you mean.” **Copy:** “You can ask for **Vähän maitoa, kiitos**, describe a lot of coffee, and recognise **kaksi omenaa**. Next comes prices and payment.” **Review:** the two new lemmas, quantity/number grammar and the milk phrase after formal introduction and project approval. No duplicate new lexical record is created for omenaa, maitoa or earlier numbers.
+**Headline:** “Just the amount you mean.” **Copy:** “You practised asking for **Vähän maitoa, kiitos**, describing a lot of coffee and recognising **kaksi omenaa**. Next come prices and payment.” **Review:** the two new lemmas, quantity/number grammar and the milk phrase after formal introduction and project approval. No duplicate new lexical record is created for omenaa, maitoa or earlier numbers.
 
 
 ## Lesson 5.5 — How much is it?
@@ -1008,7 +1008,7 @@ Step ID prefix `step.food-and-quantities.how-much.` + suffix; all listed require
 
 ### Completion
 
-**Headline:** “You can ask and pay.” **Copy:** “You can ask **Paljonko tämä maksaa?**, understand **kaksi euroa**, and ask **Voinko maksaa kortilla?**. Next you'll put these pieces into one café interaction.” **Review:** all six production lemmas and two phrase patterns, plus the recognition-only checkout words in comprehension, only after encounter and editorial approval. **No new vocabulary identity is created for euroa or kortilla.**
+**Headline:** “Prices and payment.” **Copy:** “You practised asking **Paljonko tämä maksaa?**, recognising **kaksi euroa** and asking **Voinko maksaa kortilla?**. Next you’ll put these together at a café.” **Review:** all six production lemmas and two phrase patterns, plus the recognition-only checkout words in comprehension, only after encounter and editorial approval. **No new vocabulary identity is created for euroa or kortilla.**
 
 
 ## Lesson 5.6 — Café and shop review
@@ -1176,7 +1176,7 @@ Full step IDs: `step.food-and-quantities.cafe-shop-review.` + suffix. All listed
 
 F05–F14 explicitly test all five blueprint capabilities: requesting water (F05), saying you want coffee (F06), understanding quantity (F07/F08), asking a price (F09), and paying by card (F11). They also sample a €2 price (F10), buying versus paying (F12), recognition of a receipt (F13) and a complete guided mini-dialogue (F14). The F14 tiles are supplied, so it earns **capability evidence**, not independent lexical success for every visible word.
 
-**Headline:** “Your first café conversation.” **Copy:** “You can now request a drink, ask about a price, recognise basic amounts, and ask to pay by card. Your words will return in Review as they become due.” **Completion:** all six lessons attempted under existing policy, not perfect recall. **Next:** Unit 6 — Daily Life. **Review:** due scheduler only, independently eligible targets, never auto-complete optional practice.
+**Headline:** “Food & Quantities” **Copy:** “You practised requesting a drink, asking about a price, recognising basic amounts and asking to pay by card. You can revisit the taught forms in the Library.” **Completion:** all six lessons attempted under existing policy, not perfect recall. **Next:** Unit 6 — Daily Life. **Review:** due scheduler only, independently eligible targets, never auto-complete optional practice.
 
 
 ## Part III — Independent scheduled-Review variants

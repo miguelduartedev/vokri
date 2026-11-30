@@ -1,0 +1,3965 @@
+{
+  "language": "sv",
+  "courseId": "course.sv",
+  "stageId": "stage.a1-foundations",
+  "unitId": "unit.cafe-and-market",
+  "unitTitle": "Shopping and fika",
+  "source": {
+    "manuscript": "docs/curriculum/swedish/authoring/unit-05-shopping-and-fika-complete-specification.md",
+    "manuscriptRevision": "1.1",
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri Shopping and fika manuscript and curated Swedish vocabulary registry."
+  },
+  "vocabulary": [
+    {
+      "languageId": "sv",
+      "wordId": "sv-kaffe-adca303a",
+      "form": "kaffe",
+      "sense": "coffee, including a single serving at a counter",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "kaffe",
+          "sense": "coffee, including a single serving at a counter",
+          "role": "production",
+          "stepId": "step.cafe-and-market.three-drinks"
+        },
+        {
+          "form": "en kaffe",
+          "sense": "coffee, including a single serving at a counter",
+          "role": "production",
+          "stepId": "step.cafe-and-market.order-one-serving"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-vatten-e20cc41e",
+      "form": "vatten",
+      "sense": "water to drink",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "vatten",
+          "sense": "water to drink",
+          "role": "production",
+          "stepId": "step.cafe-and-market.three-drinks"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-mjolk-74103454",
+      "form": "mjölk",
+      "sense": "milk in a drink",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "mjölk",
+          "sense": "milk in a drink",
+          "role": "production",
+          "stepId": "step.cafe-and-market.three-drinks"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-med-7689c5c8",
+      "form": "med",
+      "sense": "with an ingredient",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "med",
+          "sense": "with an ingredient",
+          "role": "production",
+          "stepId": "step.cafe-and-market.three-drinks"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-kopa-1e76ea9c",
+      "form": "köpa",
+      "sense": "to buy an item",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "köpa",
+          "sense": "to buy an item",
+          "role": "recognition",
+          "stepId": "step.cafe-and-market.read-the-next-order"
+        },
+        {
+          "form": "köpa",
+          "sense": "to buy an item",
+          "role": "production",
+          "stepId": "step.cafe-and-market.name-the-base-actions"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-fika-717476fe",
+      "form": "en fika",
+      "sense": "a coffee break with something to eat or drink",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en fika",
+          "sense": "a coffee break with something to eat or drink",
+          "role": "recognition",
+          "stepId": "step.cafe-and-market.coffee-break-at-the-centre"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-meny-2dacd91e",
+      "form": "en meny",
+      "sense": "menu",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en meny",
+          "sense": "menu",
+          "role": "recognition",
+          "stepId": "step.cafe-and-market.coffee-break-at-the-centre"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-bulle-fd6e4ab4",
+      "form": "en bulle",
+      "sense": "bun, an individual bakery item",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en bulle",
+          "sense": "bun, an individual bakery item",
+          "role": "production",
+          "stepId": "step.cafe-and-market.bread-and-a-bun"
+        },
+        {
+          "form": "bullen",
+          "sense": "bun, an individual bakery item",
+          "role": "production",
+          "stepId": "step.cafe-and-market.establish-the-two-known-forms"
+        },
+        {
+          "form": "bullar",
+          "sense": "bun, an individual bakery item",
+          "role": "production",
+          "stepId": "step.cafe-and-market.count-two-kinds-of-food"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-brod-44cfa9a7",
+      "form": "bröd",
+      "sense": "bread as food or a particular loaf at the counter",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "bröd",
+          "sense": "bread as food or a particular loaf at the counter",
+          "role": "production",
+          "stepId": "step.cafe-and-market.bread-and-a-bun"
+        },
+        {
+          "form": "brödet",
+          "sense": "bread as food or a particular loaf at the counter",
+          "role": "production",
+          "stepId": "step.cafe-and-market.establish-the-two-known-forms"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-den-7168bc1f",
+      "form": "den",
+      "sense": "this/that, pointing to a common-gender item in den här",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "den",
+          "sense": "this/that, pointing to a common-gender item in den här",
+          "role": "production",
+          "stepId": "step.cafe-and-market.point-from-the-counter"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-ost-36008fc9",
+      "form": "ost",
+      "sense": "cheese as food",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "ost",
+          "sense": "cheese as food",
+          "role": "recognition",
+          "stepId": "step.cafe-and-market.bread-and-a-bun"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-smor-115c9707",
+      "form": "smör",
+      "sense": "butter as food",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "smör",
+          "sense": "butter as food",
+          "role": "recognition",
+          "stepId": "step.cafe-and-market.bread-and-a-bun"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-vilja-67efb6ef",
+      "form": "vill",
+      "sense": "to want an item or to buy it",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "vill",
+          "sense": "to want an item or to buy it",
+          "role": "production",
+          "stepId": "step.cafe-and-market.name-the-base-actions"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-agg-d54d87de",
+      "form": "ett ägg",
+      "sense": "egg as a countable item",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "ett ägg",
+          "sense": "egg as a countable item",
+          "role": "production",
+          "stepId": "step.cafe-and-market.count-two-kinds-of-food"
+        },
+        {
+          "form": "ägg",
+          "sense": "egg as a countable item",
+          "role": "production",
+          "stepId": "step.cafe-and-market.count-two-kinds-of-food"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-dricka-b1ae2c47",
+      "form": "dricka",
+      "sense": "to drink",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "dricka",
+          "sense": "to drink",
+          "role": "recognition",
+          "stepId": "step.cafe-and-market.read-the-offer"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-mer-1e2b3023",
+      "form": "mer",
+      "sense": "more of an item",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "mer",
+          "sense": "more of an item",
+          "role": "recognition",
+          "stepId": "step.cafe-and-market.read-the-offer"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-betala-85856eb2",
+      "form": "betala",
+      "sense": "to pay for a purchase",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "betala",
+          "sense": "to pay for a purchase",
+          "role": "production",
+          "stepId": "step.cafe-and-market.ask-to-pay-by-card"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-kunna-0b8ce1d6",
+      "form": "kan",
+      "sense": "can, asking whether an action is possible",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "kan",
+          "sense": "can, asking whether an action is possible",
+          "role": "production",
+          "stepId": "step.cafe-and-market.ask-to-pay-by-card"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-kosta-86931a2e",
+      "form": "kostar",
+      "sense": "to cost an amount",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "kostar",
+          "sense": "to cost an amount",
+          "role": "production",
+          "stepId": "step.cafe-and-market.ask-what-it-costs"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-krona-5f2a199c",
+      "form": "kronor",
+      "sense": "krona, a unit of Swedish money",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "kronor",
+          "sense": "krona, a unit of Swedish money",
+          "role": "production",
+          "stepId": "step.cafe-and-market.read-the-price-label"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-pengar-c901392d",
+      "form": "pengar",
+      "sense": "money",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "pengar",
+          "sense": "money",
+          "role": "recognition",
+          "stepId": "step.cafe-and-market.read-the-price-label"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-pris-9a03b9bb",
+      "form": "ett pris",
+      "sense": "price of an item",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "ett pris",
+          "sense": "price of an item",
+          "role": "recognition",
+          "stepId": "step.cafe-and-market.read-the-price-label"
+        }
+      ]
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase.place-a-counter-order",
+      "expression": "En kaffe, tack.",
+      "english": "A coffee, please.",
+      "role": "production"
+    },
+    {
+      "id": "phrase.say-what-you-want",
+      "expression": "Jag vill ha …",
+      "english": "I want …",
+      "role": "production"
+    },
+    {
+      "id": "phrase.make-a-polite-wish",
+      "expression": "Jag skulle vilja ha …",
+      "english": "I would like …",
+      "role": "recognition"
+    },
+    {
+      "id": "phrase.ask-the-price",
+      "expression": "Vad kostar det?",
+      "english": "How much does it cost?",
+      "role": "production"
+    },
+    {
+      "id": "phrase.ask-to-pay-by-card",
+      "expression": "Kan jag betala med kort?",
+      "english": "Can I pay by card?",
+      "role": "production"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "grammar.point-with-a-known-noun",
+      "expression": "Den här bullen · Det här brödet",
+      "english": "Pointing to a known item",
+      "role": "production"
+    },
+    {
+      "id": "grammar.count-buns-and-eggs",
+      "expression": "en bulle → bullar · ett ägg → ägg",
+      "english": "Counting buns and eggs",
+      "role": "production"
+    },
+    {
+      "id": "grammar.vill-plus-infinitive",
+      "expression": "Jag vill ha … · Jag vill köpa …",
+      "english": "Using a base verb after vill",
+      "role": "production"
+    },
+    {
+      "id": "grammar.kan-plus-infinitive",
+      "expression": "Kan jag betala …?",
+      "english": "Using a base verb after kan",
+      "role": "production"
+    },
+    {
+      "id": "capability.buy-a-quantity-and-read-the-price",
+      "expression": "Complete a written purchase",
+      "english": "Order a quantity and understand the quoted price.",
+      "role": "support"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson.cafe-and-market.read-a-menu",
+      "title": "Find a suitable item on a menu",
+      "revision": 1,
+      "minutes": [
+        7,
+        11
+      ],
+      "objective": "Read a short café menu and order the drink you want.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.daily-timetable.confirm-an-arrival"
+      ],
+      "steps": [
+        {
+          "id": "step.cafe-and-market.coffee-break-at-the-centre",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-fika-717476fe",
+            "sv-meny-2dacd91e"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "A colleague suggests **ta en fika**, “take a coffee break together”. **En fika** names the break. It might be coffee and something to eat. At the counter you pick up **en meny**, a menu."
+            }
+          ],
+          "encounters": [
+            "sv-fika-717476fe",
+            "sv-meny-2dacd91e"
+          ]
+        },
+        {
+          "id": "step.cafe-and-market.read-the-invitation",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.read-the-invitation"
+        },
+        {
+          "id": "step.cafe-and-market.find-the-menu",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.find-the-menu"
+        },
+        {
+          "id": "step.cafe-and-market.three-drinks",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-kaffe-adca303a",
+            "sv-vatten-e20cc41e",
+            "sv-mjolk-74103454",
+            "sv-med-7689c5c8"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Kaffe** is coffee, **vatten** is water and **mjölk** is milk. **Kaffe med mjölk** is coffee *with* milk. Here the drink names say what is being served."
+            }
+          ],
+          "encounters": [
+            "sv-kaffe-adca303a",
+            "sv-vatten-e20cc41e",
+            "sv-mjolk-74103454",
+            "sv-med-7689c5c8"
+          ]
+        },
+        {
+          "id": "step.cafe-and-market.read-drink-lines",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.read-drink-lines"
+        },
+        {
+          "id": "step.cafe-and-market.order-one-serving",
+          "required": true,
+          "kind": "phrase_intro",
+          "linked": [
+            "phrase.place-a-counter-order",
+            "sv-kaffe-adca303a",
+            "sv-tack-31604781"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "At the counter **En kaffe, tack** means “One coffee, please”. Here you are asking for one serving. **Kaffe, tack** also works. For water or milk you can simply say **Vatten, tack** or **Mjölk, tack**."
+            }
+          ],
+          "encounters": [
+            "phrase.place-a-counter-order",
+            "sv-kaffe-adca303a"
+          ]
+        },
+        {
+          "id": "step.cafe-and-market.read-the-next-order",
+          "required": true,
+          "kind": "phrase_intro",
+          "linked": [
+            "sv-kopa-1e76ea9c",
+            "sv-bulle-fd6e4ab4",
+            "sv-vilja-67efb6ef"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "The customer before you writes **Jag vill köpa en bulle**, “I want to buy a bun”. **Köpa** means “buy”. The bun and the whole sentence are here to help you read this customer’s intention."
+            }
+          ],
+          "encounters": [
+            "sv-kopa-1e76ea9c"
+          ]
+        },
+        {
+          "id": "step.cafe-and-market.find-the-intended-action",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.find-the-intended-action"
+        },
+        {
+          "id": "step.cafe-and-market.guide-the-milk-order",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.guide-the-milk-order"
+        },
+        {
+          "id": "step.cafe-and-market.order-plain-water",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.order-plain-water"
+        },
+        {
+          "id": "step.cafe-and-market.order-milk-alone",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.order-milk-alone"
+        },
+        {
+          "id": "step.cafe-and-market.order-at-a-second-counter",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.order-at-a-second-counter"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.cafe-and-market.read-the-invitation",
+          "lessonId": "lesson.cafe-and-market.read-a-menu",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "The message **Ska vi ta en fika?** is supplied as a whole invitation. What is your colleague suggesting?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-fika-717476fe"
+          ],
+          "scored": [
+            "sv-fika-717476fe"
+          ],
+          "feedback": {
+            "correct": "En fika names the break you can share.",
+            "notSure": "Take a break together over a drink",
+            "specific": {
+              "a": "You may see a menu there, but en fika is the break itself.",
+              "c": "You may see a menu there, but en fika is the break itself."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Look for a receipt"
+            },
+            {
+              "id": "b",
+              "text": "Take a break together over a drink"
+            },
+            {
+              "id": "c",
+              "text": "Ask for the menu"
+            }
+          ]
+        },
+        {
+          "id": "ex.cafe-and-market.find-the-menu",
+          "lessonId": "lesson.cafe-and-market.read-a-menu",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "You want to see what you can order. Which thing should you ask to see?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-meny-2dacd91e"
+          ],
+          "scored": [
+            "sv-meny-2dacd91e"
+          ],
+          "feedback": {
+            "correct": "En meny lists what the café serves.",
+            "notSure": "en meny",
+            "specific": {
+              "b": "That is a card.",
+              "c": "A receipt records a purchase already made."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "en meny"
+            },
+            {
+              "id": "b",
+              "text": "ett kort"
+            },
+            {
+              "id": "c",
+              "text": "ett kvitto"
+            }
+          ]
+        },
+        {
+          "id": "ex.cafe-and-market.read-drink-lines",
+          "lessonId": "lesson.cafe-and-market.read-a-menu",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "pair recognition",
+          "prompt": "Three customers leave notes. Match each note to the drink requested.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a",
+            "b",
+            "c"
+          ],
+          "linked": [
+            "sv-kaffe-adca303a",
+            "sv-vatten-e20cc41e",
+            "sv-med-7689c5c8",
+            "sv-mjolk-74103454"
+          ],
+          "scored": [
+            "sv-kaffe-adca303a",
+            "sv-vatten-e20cc41e",
+            "sv-med-7689c5c8",
+            "sv-mjolk-74103454"
+          ],
+          "feedback": {
+            "correct": "Med adds milk to coffee. Milk can also be the drink on its own.",
+            "notSure": "a–y, b–z, c–x",
+            "specific": {}
+          },
+          "reviewCandidate": false,
+          "capacity": 3,
+          "feedbackSide": "left",
+          "showBoardSummary": true,
+          "pairs": [
+            {
+              "id": "a",
+              "left": "a",
+              "right": "y",
+              "leftText": "kaffe med mjölk",
+              "rightText": "coffee with milk",
+              "target": "sv-kaffe-adca303a",
+              "sense": "coffee with milk",
+              "feedback": "coffee with milk.",
+              "reveal": "kaffe med mjölk — coffee with milk",
+              "additionalTargets": [
+                "sv-med-7689c5c8",
+                "sv-mjolk-74103454"
+              ]
+            },
+            {
+              "id": "b",
+              "left": "b",
+              "right": "z",
+              "leftText": "vatten",
+              "rightText": "water",
+              "target": "sv-vatten-e20cc41e",
+              "sense": "water",
+              "feedback": "water.",
+              "reveal": "vatten — water"
+            },
+            {
+              "id": "c",
+              "left": "c",
+              "right": "x",
+              "leftText": "mjölk",
+              "rightText": "milk on its own",
+              "target": "sv-mjolk-74103454",
+              "sense": "milk on its own",
+              "feedback": "milk on its own.",
+              "reveal": "mjölk — milk on its own"
+            }
+          ]
+        },
+        {
+          "id": "ex.cafe-and-market.find-the-intended-action",
+          "lessonId": "lesson.cafe-and-market.read-a-menu",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "A colleague points to coffee and writes **Jag vill köpa kaffe**. What do they want to do?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-kopa-1e76ea9c"
+          ],
+          "scored": [
+            "sv-kopa-1e76ea9c"
+          ],
+          "feedback": {
+            "correct": "Köpa tells you the purchase is still intended.",
+            "notSure": "Buy coffee here",
+            "specific": {
+              "b": "Har would report what someone has.",
+              "c": "The message states an intention."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Buy coffee here"
+            },
+            {
+              "id": "b",
+              "text": "Say they already have coffee"
+            },
+            {
+              "id": "c",
+              "text": "Ask who has the coffee"
+            }
+          ]
+        },
+        {
+          "id": "ex.cafe-and-market.guide-the-milk-order",
+          "lessonId": "lesson.cafe-and-market.read-a-menu",
+          "kind": "token_build",
+          "intent": "recall",
+          "demand": "guided construction",
+          "prompt": "Build a polite order for a serving of coffee with milk.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "En kaffe med mjölk, tack"
+          ],
+          "linked": [
+            "phrase.place-a-counter-order",
+            "sv-kaffe-adca303a",
+            "sv-med-7689c5c8",
+            "sv-mjolk-74103454"
+          ],
+          "scored": [
+            "phrase.place-a-counter-order"
+          ],
+          "feedback": {
+            "correct": "You named the serving and what goes in it.",
+            "notSure": "En kaffe med mjölk, tack",
+            "specific": {},
+            "other": "Keep med mjölk after the coffee it describes. Finish with tack."
+          },
+          "reviewCandidate": false,
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "med mjölk"
+            },
+            {
+              "id": "tile-2",
+              "text": "tack"
+            },
+            {
+              "id": "tile-3",
+              "text": "En kaffe"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-3",
+              "tile-1",
+              "tile-2"
+            ]
+          ]
+        },
+        {
+          "id": "ex.cafe-and-market.order-plain-water",
+          "lessonId": "lesson.cafe-and-market.read-a-menu",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "It’s your turn. Ask for water as a short counter order.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vatten, tack",
+            "Vatten",
+            "Ett glas vatten, tack",
+            "Kan jag få vatten"
+          ],
+          "linked": [
+            "sv-vatten-e20cc41e",
+            "phrase.place-a-counter-order"
+          ],
+          "scored": [
+            "sv-vatten-e20cc41e"
+          ],
+          "feedback": {
+            "correct": "The person at the counter knows which drink you want.",
+            "notSure": "Vatten, tack",
+            "specific": {
+              "Mjölk": "That orders milk."
+            },
+            "near": {
+              "Vaten": "Check the double t in vatten."
+            }
+          },
+          "reviewCandidate": false
+        },
+        {
+          "id": "ex.cafe-and-market.order-milk-alone",
+          "lessonId": "lesson.cafe-and-market.read-a-menu",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "Your friend wants milk to drink on its own. Give the order to the cashier.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Mjölk, tack",
+            "Mjölk",
+            "Ett glas mjölk, tack"
+          ],
+          "linked": [
+            "sv-mjolk-74103454",
+            "phrase.place-a-counter-order"
+          ],
+          "scored": [
+            "sv-mjolk-74103454"
+          ],
+          "feedback": {
+            "correct": "The cashier can serve milk on its own.",
+            "notSure": "Mjölk, tack",
+            "specific": {
+              "Kaffe med mjölk": "That would add coffee."
+            },
+            "near": {
+              "Mjolk": "Keep ö in mjölk."
+            }
+          },
+          "reviewCandidate": false
+        },
+        {
+          "id": "ex.cafe-and-market.order-at-a-second-counter",
+          "lessonId": "lesson.cafe-and-market.read-a-menu",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "At a station café you want one coffee with milk. Order it in Swedish. The menu is put away.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "En kaffe med mjölk, tack",
+            "Kaffe med mjölk, tack",
+            "En kaffe med mjölk",
+            "Kaffe med mjölk",
+            "En kopp kaffe med mjölk, tack",
+            "En kopp kaffe med mjölk",
+            "Jag vill ha kaffe med mjölk",
+            "Jag vill ha en kaffe med mjölk"
+          ],
+          "linked": [
+            "phrase.place-a-counter-order",
+            "sv-kaffe-adca303a",
+            "sv-med-7689c5c8",
+            "sv-mjolk-74103454"
+          ],
+          "scored": [
+            "phrase.place-a-counter-order",
+            "sv-kaffe-adca303a",
+            "sv-med-7689c5c8"
+          ],
+          "feedback": {
+            "correct": "The cashier knows the drink and the addition.",
+            "notSure": "En kaffe med mjölk, tack",
+            "specific": {
+              "En kaffe": "Coffee is clear. Add med mjölk for this order.",
+              "Mjölk": "That is just the addition."
+            }
+          },
+          "reviewCandidate": false
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised reading a menu and ordering a drink.",
+        "nextRetrieval": "Read a new tray label in 5.2. Köpa returns for independent ordering in 5.3."
+      }
+    },
+    {
+      "id": "lesson.cafe-and-market.point-to-an-item",
+      "title": "Choose this item at the counter",
+      "revision": 1,
+      "minutes": [
+        8,
+        12
+      ],
+      "objective": "Point out a particular bun or loaf so the seller can pick the right one.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.cafe-and-market.read-a-menu"
+      ],
+      "steps": [
+        {
+          "id": "step.cafe-and-market.bread-and-a-bun",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-bulle-fd6e4ab4",
+            "sv-brod-44cfa9a7",
+            "sv-ost-36008fc9",
+            "sv-smor-115c9707"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "You already have **kaffe med mjölk** and **vatten**. Now there is a choice of food. **En bulle** is a bun. **Bröd** means bread as food. On this counter a single whole loaf can also be labelled **ett bröd**. Two small dishes are **ost** (cheese) and **smör** (butter). Their labels are here to read."
+            }
+          ],
+          "encounters": [
+            "sv-bulle-fd6e4ab4",
+            "sv-brod-44cfa9a7",
+            "sv-ost-36008fc9",
+            "sv-smor-115c9707"
+          ]
+        },
+        {
+          "id": "step.cafe-and-market.read-the-side-dishes",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.read-the-side-dishes"
+        },
+        {
+          "id": "step.cafe-and-market.find-the-butter",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.find-the-butter"
+        },
+        {
+          "id": "step.cafe-and-market.establish-the-two-known-forms",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "grammar.known-singular-reference",
+            "sv-bulle-fd6e4ab4",
+            "sv-brod-44cfa9a7"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**En bulle → bullen** is “a bun → the bun”. **Ett bröd → brödet** is “a loaf → the loaf” here. The first time you name bread as food, **bröd** on its own is enough. When you pick out this particular loaf, use **brödet**."
+            }
+          ],
+          "encounters": [
+            "sv-bulle-fd6e4ab4",
+            "sv-brod-44cfa9a7"
+          ]
+        },
+        {
+          "id": "step.cafe-and-market.make-the-bun-known",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.make-the-bun-known"
+        },
+        {
+          "id": "step.cafe-and-market.make-the-loaf-known",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.make-the-loaf-known"
+        },
+        {
+          "id": "step.cafe-and-market.point-from-the-counter",
+          "required": true,
+          "kind": "phrase_intro",
+          "linked": [
+            "grammar.point-with-a-known-noun",
+            "sv-den-7168bc1f",
+            "sv-har-29eb189e"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Two trays are in reach. Your finger is beside one bun: **Den här bullen, tack.** “This bun, please.” Beside one loaf: **Det här brödet, tack.** “This loaf, please.” With the en-word use **den här**. With the ett-word use **det här**. Keep the known noun ending."
+            }
+          ],
+          "encounters": [
+            "grammar.point-with-a-known-noun",
+            "sv-den-7168bc1f"
+          ]
+        },
+        {
+          "id": "step.cafe-and-market.follow-or-point",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "grammar.follow-object-reference",
+            "grammar.point-with-a-known-noun",
+            "sv-det-7265d18b"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Bullen? Den är här.** “The bun? It’s here.” **Den** alone refers back. **Den här bullen** names the specific bun you are indicating. And **Det här brödet** points to a loaf. Identify the job the words are doing in this exchange."
+            }
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.cafe-and-market.identify-the-pointed-loaf",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.identify-the-pointed-loaf"
+        },
+        {
+          "id": "step.cafe-and-market.build-the-near-bun-order",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.build-the-near-bun-order"
+        },
+        {
+          "id": "step.cafe-and-market.listen-to-the-counter-words",
+          "required": false,
+          "kind": "spoken_note",
+          "linked": [
+            "sv-ost-36008fc9"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "For later listening, compare **ost** (cheese), **på** (on) and **mat** (food). Notice the vowel you actually hear in each word. **Kaffekopp** means “coffee cup”. Listen to it as one compound. You can continue by reading the counter labels."
+            }
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.cafe-and-market.select-bread-as-food",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.select-bread-as-food"
+        },
+        {
+          "id": "step.cafe-and-market.name-a-single-bun",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.name-a-single-bun"
+        },
+        {
+          "id": "step.cafe-and-market.point-to-the-other-bun",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.point-to-the-other-bun"
+        },
+        {
+          "id": "step.cafe-and-market.choose-the-loaf-to-wrap",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.choose-the-loaf-to-wrap"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.cafe-and-market.read-the-side-dishes",
+          "lessonId": "lesson.cafe-and-market.point-to-an-item",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "A customer wants cheese to go with bread. Which labelled dish do you pass?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-ost-36008fc9",
+            "sv-smor-115c9707"
+          ],
+          "scored": [
+            "sv-ost-36008fc9"
+          ],
+          "feedback": {
+            "correct": "Ost labels the cheese.",
+            "notSure": "ost",
+            "specific": {
+              "a": "Smör labels the butter."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "smör"
+            },
+            {
+              "id": "b",
+              "text": "ost"
+            }
+          ]
+        },
+        {
+          "id": "ex.cafe-and-market.find-the-butter",
+          "lessonId": "lesson.cafe-and-market.point-to-an-item",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "Another customer wants butter only. Their note says **smör**. What should the seller pass?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "c"
+          ],
+          "linked": [
+            "sv-smor-115c9707"
+          ],
+          "scored": [
+            "sv-smor-115c9707"
+          ],
+          "feedback": {
+            "correct": "Smör identifies the butter.",
+            "notSure": "A dish of butter",
+            "specific": {
+              "a": "Cheese is ost.",
+              "b": "Bread is bröd."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "A dish of cheese"
+            },
+            {
+              "id": "b",
+              "text": "A piece of bread"
+            },
+            {
+              "id": "c",
+              "text": "A dish of butter"
+            }
+          ]
+        },
+        {
+          "id": "ex.cafe-and-market.make-the-bun-known",
+          "lessonId": "lesson.cafe-and-market.point-to-an-item",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "constrained transformation",
+          "prompt": "The seller has picked up a bun. Change its label to “the bun”.",
+          "stimulus": "en bulle",
+          "hint": null,
+          "accepted": [
+            "bullen"
+          ],
+          "linked": [
+            "grammar.known-singular-reference",
+            "sv-bulle-fd6e4ab4"
+          ],
+          "scored": [
+            "grammar.known-singular-reference",
+            "sv-bulle-fd6e4ab4"
+          ],
+          "feedback": {
+            "correct": "Bullen names the bun you both know.",
+            "notSure": "bullen",
+            "specific": {
+              "Bullar": "That is more than one.",
+              "Bulle": "Keep the final n for this known bun."
+            }
+          },
+          "reviewCandidate": false,
+          "preserve": "Keep the same bun.",
+          "dimensions": [
+            "known singular"
+          ],
+          "targetForms": {
+            "sv-bulle-fd6e4ab4": "bullen"
+          }
+        },
+        {
+          "id": "ex.cafe-and-market.make-the-loaf-known",
+          "lessonId": "lesson.cafe-and-market.point-to-an-item",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "constrained transformation",
+          "prompt": "You both see one whole loaf. Change this individual loaf label to “the loaf”.",
+          "stimulus": "ett bröd",
+          "hint": null,
+          "accepted": [
+            "brödet"
+          ],
+          "linked": [
+            "grammar.known-singular-reference",
+            "sv-brod-44cfa9a7"
+          ],
+          "scored": [
+            "grammar.known-singular-reference",
+            "sv-brod-44cfa9a7"
+          ],
+          "feedback": {
+            "correct": "Brödet names the particular loaf.",
+            "notSure": "brödet",
+            "specific": {
+              "Bröd": "That can name bread as food. Add the taught ending for the known loaf."
+            }
+          },
+          "reviewCandidate": false,
+          "preserve": "Keep the same loaf.",
+          "dimensions": [
+            "known singular"
+          ],
+          "targetForms": {
+            "sv-brod-44cfa9a7": "brödet"
+          }
+        },
+        {
+          "id": "ex.cafe-and-market.identify-the-pointed-loaf",
+          "lessonId": "lesson.cafe-and-market.point-to-an-item",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "At the front of the counter there is a loaf and a bun. There is another loaf at the back. Read **Det här brödet, tack**. Which item are you asking the seller to wrap?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "c"
+          ],
+          "linked": [
+            "grammar.point-with-a-known-noun",
+            "sv-brod-44cfa9a7"
+          ],
+          "scored": [
+            "grammar.point-with-a-known-noun"
+          ],
+          "feedback": {
+            "correct": "Brödet gives the item. Det här selects the one close to the speaker.",
+            "notSure": "The loaf at the front",
+            "specific": {
+              "a": "Det här points to the loaf here at the front.",
+              "b": "The bun would be bullen."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "The back loaf"
+            },
+            {
+              "id": "b",
+              "text": "The bun"
+            },
+            {
+              "id": "c",
+              "text": "The loaf at the front"
+            }
+          ]
+        },
+        {
+          "id": "ex.cafe-and-market.build-the-near-bun-order",
+          "lessonId": "lesson.cafe-and-market.point-to-an-item",
+          "kind": "token_build",
+          "intent": "recall",
+          "demand": "guided construction",
+          "prompt": "The seller reaches for the far bun. Point to the one by your hand and build “This bun, please”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Den här bullen, tack"
+          ],
+          "linked": [
+            "grammar.point-with-a-known-noun",
+            "sv-den-7168bc1f",
+            "sv-bulle-fd6e4ab4"
+          ],
+          "scored": [
+            "grammar.point-with-a-known-noun"
+          ],
+          "feedback": {
+            "correct": "Den här goes with the known en-word bullen.",
+            "notSure": "Den här bullen, tack",
+            "specific": {},
+            "other": "Lead with the pointing group, then name the specific bun."
+          },
+          "reviewCandidate": false,
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "tack"
+            },
+            {
+              "id": "tile-2",
+              "text": "bullen"
+            },
+            {
+              "id": "tile-3",
+              "text": "Den här"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-3",
+              "tile-2",
+              "tile-1"
+            ]
+          ]
+        },
+        {
+          "id": "ex.cafe-and-market.select-bread-as-food",
+          "lessonId": "lesson.cafe-and-market.point-to-an-item",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "A menu editor asks for the Swedish ingredient label “bread”, without specifying one particular loaf. Write the label.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "bröd"
+          ],
+          "linked": [
+            "sv-brod-44cfa9a7"
+          ],
+          "scored": [
+            "sv-brod-44cfa9a7"
+          ],
+          "feedback": {
+            "correct": "Bröd works as an ingredient label.",
+            "notSure": "bröd",
+            "specific": {
+              "Brödet": "That identifies particular bread. Keep bröd for this label."
+            }
+          },
+          "reviewCandidate": false
+        },
+        {
+          "id": "ex.cafe-and-market.name-a-single-bun",
+          "lessonId": "lesson.cafe-and-market.point-to-an-item",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "A new tray needs a label for one bun. Give the noun and its word for “a”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "en bulle"
+          ],
+          "linked": [
+            "sv-bulle-fd6e4ab4"
+          ],
+          "scored": [
+            "sv-bulle-fd6e4ab4"
+          ],
+          "feedback": {
+            "correct": "The label names a single countable item.",
+            "notSure": "en bulle",
+            "specific": {
+              "Bullen": "That would already identify which bun."
+            }
+          },
+          "reviewCandidate": false
+        },
+        {
+          "id": "ex.cafe-and-market.point-to-the-other-bun",
+          "lessonId": "lesson.cafe-and-market.point-to-an-item",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "On another tray two buns look alike. Your finger is now beside the one you want. Tell the seller “this bun”, naming the item.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Den här bullen, tack",
+            "Den här bullen"
+          ],
+          "linked": [
+            "grammar.point-with-a-known-noun",
+            "sv-den-7168bc1f",
+            "sv-bulle-fd6e4ab4"
+          ],
+          "scored": [
+            "grammar.point-with-a-known-noun",
+            "sv-den-7168bc1f",
+            "sv-bulle-fd6e4ab4"
+          ],
+          "feedback": {
+            "correct": "The seller has both the pointer and the particular bun.",
+            "notSure": "Den här bullen, tack",
+            "specific": {
+              "Den här bulle": "Den här is right. Use bullen for the known bun.",
+              "Det här bullen": "Keep bullen and use den här."
+            }
+          },
+          "reviewCandidate": false,
+          "targetForms": {
+            "sv-den-7168bc1f": "den",
+            "sv-bulle-fd6e4ab4": "bullen"
+          },
+          "dimensionsByAnswer": {
+            "den här bullen tack": {
+              "Pointing group": "demonstrated",
+              "Noun form": "demonstrated"
+            },
+            "den här bullen": {
+              "Pointing group": "demonstrated",
+              "Noun form": "demonstrated"
+            },
+            "den här bulle": {
+              "Pointing group": "demonstrated",
+              "Noun form": "unverified"
+            },
+            "det här bullen": {
+              "Pointing group": "difficulty",
+              "Noun form": "demonstrated"
+            },
+            "den här bulle tack": {
+              "Pointing group": "demonstrated",
+              "Noun form": "unverified"
+            },
+            "det här bullen tack": {
+              "Pointing group": "difficulty",
+              "Noun form": "demonstrated"
+            }
+          },
+          "targetDimensions": {
+            "sv-bulle-fd6e4ab4": "Noun form",
+            "sv-den-7168bc1f": "Pointing group"
+          }
+        },
+        {
+          "id": "ex.cafe-and-market.choose-the-loaf-to-wrap",
+          "lessonId": "lesson.cafe-and-market.point-to-an-item",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "At a bakery there are two loaves. You touch the label next to your chosen loaf. Ask for “this loaf” by name so the baker wraps it.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Det här brödet, tack",
+            "Det här brödet"
+          ],
+          "linked": [
+            "grammar.point-with-a-known-noun",
+            "sv-brod-44cfa9a7"
+          ],
+          "scored": [
+            "grammar.point-with-a-known-noun",
+            "sv-brod-44cfa9a7"
+          ],
+          "feedback": {
+            "correct": "The baker can wrap the loaf you indicated.",
+            "notSure": "Det här brödet, tack",
+            "specific": {
+              "Den här brödet": "Brödet needs det här.",
+              "Det här bröd": "Keep det här and use brödet.",
+              "Den här": "A gesture may work, but the requested loaf name is missing."
+            }
+          },
+          "reviewCandidate": false,
+          "targetForms": {
+            "sv-brod-44cfa9a7": "brödet"
+          },
+          "dimensionsByAnswer": {
+            "det här brödet tack": {
+              "Pointing group": "demonstrated",
+              "Noun form": "demonstrated"
+            },
+            "det här brödet": {
+              "Pointing group": "demonstrated",
+              "Noun form": "demonstrated"
+            },
+            "det här bröd": {
+              "Pointing group": "demonstrated",
+              "Noun form": "unverified"
+            },
+            "den här brödet": {
+              "Pointing group": "difficulty",
+              "Noun form": "demonstrated"
+            },
+            "det här bröd tack": {
+              "Pointing group": "demonstrated",
+              "Noun form": "unverified"
+            },
+            "den här brödet tack": {
+              "Pointing group": "difficulty",
+              "Noun form": "demonstrated"
+            }
+          },
+          "targetDimensions": {
+            "sv-brod-44cfa9a7": "Noun form"
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised asking for a specific bun or loaf.",
+        "nextRetrieval": "Distinguish one known bun from several buns in 5.3. Reuse pointing for a new counter in 5.5."
+      }
+    },
+    {
+      "id": "lesson.cafe-and-market.order-a-quantity",
+      "title": "Say how many you want",
+      "revision": 1,
+      "minutes": [
+        9,
+        14
+      ],
+      "objective": "Give the seller the item and quantity, then specify what you want to buy.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.cafe-and-market.point-to-an-item"
+      ],
+      "steps": [
+        {
+          "id": "step.cafe-and-market.count-two-kinds-of-food",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "grammar.count-buns-and-eggs",
+            "sv-bulle-fd6e4ab4",
+            "sv-agg-d54d87de"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "You pick up **en meny**. The table has already ordered **kaffe med mjölk** and **bröd med ost** (“bread with cheese”). The seller needs a count for the next items. **En bulle → två bullar**. One bun becomes two buns. **Ett ägg → två ägg**. One egg becomes two eggs. With *ägg*, the number tells you how many. Use these two pairs when ordering."
+            }
+          ],
+          "encounters": [
+            "grammar.count-buns-and-eggs",
+            "sv-agg-d54d87de",
+            "sv-bulle-fd6e4ab4"
+          ]
+        },
+        {
+          "id": "step.cafe-and-market.pack-the-right-bag",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.pack-the-right-bag"
+        },
+        {
+          "id": "step.cafe-and-market.scale-the-bun-order",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.scale-the-bun-order"
+        },
+        {
+          "id": "step.cafe-and-market.scale-the-egg-order",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.scale-the-egg-order"
+        },
+        {
+          "id": "step.cafe-and-market.pack-one-egg",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.pack-one-egg"
+        },
+        {
+          "id": "step.cafe-and-market.name-the-base-actions",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "sv-ha-bc2d586d",
+            "sv-kopa-1e76ea9c",
+            "sv-vilja-67efb6ef",
+            "grammar.vill-plus-infinitive",
+            "phrase.say-what-you-want"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Ha** means “have”. **Köpa** means “buy”. You have used **har** to say what you already have. To say what you *want*, use **vill** followed by the base action: **Jag vill ha två bullar. Jag vill köpa två ägg.** The base form, also called the infinitive, stays **ha** or **köpa** directly after **vill**."
+            }
+          ],
+          "encounters": [
+            "phrase.say-what-you-want",
+            "grammar.vill-plus-infinitive",
+            "sv-vilja-67efb6ef",
+            "sv-kopa-1e76ea9c",
+            "sv-ha-bc2d586d"
+          ],
+          "promotions": [
+            "sv-kopa-1e76ea9c"
+          ]
+        },
+        {
+          "id": "step.cafe-and-market.build-a-wish",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.build-a-wish"
+        },
+        {
+          "id": "step.cafe-and-market.change-the-base-action",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.change-the-base-action"
+        },
+        {
+          "id": "step.cafe-and-market.read-the-offer",
+          "required": true,
+          "kind": "phrase_intro",
+          "linked": [
+            "sv-mer-1e2b3023",
+            "sv-dricka-b1ae2c47",
+            "phrase.make-a-polite-wish"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "At the drinks counter **mer vatten** means “more water”. **Vill du dricka mer vatten?** asks “Do you want to drink more water?” Read **dricka** as “drink”. You may also see **Jag skulle vilja ha …**, “I would like …”. You can use the shorter orders you know."
+            }
+          ],
+          "encounters": [
+            "phrase.make-a-polite-wish",
+            "sv-dricka-b1ae2c47",
+            "sv-mer-1e2b3023"
+          ]
+        },
+        {
+          "id": "step.cafe-and-market.respond-to-the-offer",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.respond-to-the-offer"
+        },
+        {
+          "id": "step.cafe-and-market.order-for-two-at-the-counter",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.order-for-two-at-the-counter"
+        },
+        {
+          "id": "step.cafe-and-market.state-what-you-want-to-have",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.state-what-you-want-to-have"
+        },
+        {
+          "id": "step.cafe-and-market.buy-for-a-different-table",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.buy-for-a-different-table"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.cafe-and-market.pack-the-right-bag",
+          "lessonId": "lesson.cafe-and-market.order-a-quantity",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "The customer writes **tre bullar**. What should go in the bag?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "c"
+          ],
+          "linked": [
+            "grammar.count-buns-and-eggs",
+            "sv-tre-fdab875f",
+            "sv-bulle-fd6e4ab4"
+          ],
+          "scored": [
+            "grammar.count-buns-and-eggs"
+          ],
+          "feedback": {
+            "correct": "Tre gives three and bullar names buns.",
+            "notSure": "Three buns",
+            "specific": {
+              "a": "Eggs would be ägg.",
+              "b": "En bulle is one bun."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Three eggs"
+            },
+            {
+              "id": "b",
+              "text": "One bun"
+            },
+            {
+              "id": "c",
+              "text": "Three buns"
+            }
+          ]
+        },
+        {
+          "id": "ex.cafe-and-market.scale-the-bun-order",
+          "lessonId": "lesson.cafe-and-market.order-a-quantity",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "constrained transformation",
+          "prompt": "The order is now for three buns. Change the whole short order. Write the number in words.",
+          "stimulus": "En bulle, tack.",
+          "hint": null,
+          "accepted": [
+            "Tre bullar, tack",
+            "Tre bullar"
+          ],
+          "linked": [
+            "grammar.count-buns-and-eggs",
+            "sv-bulle-fd6e4ab4",
+            "sv-tre-fdab875f"
+          ],
+          "scored": [
+            "grammar.count-buns-and-eggs",
+            "sv-bulle-fd6e4ab4"
+          ],
+          "feedback": {
+            "correct": "The new count and bullar agree.",
+            "notSure": "Tre bullar, tack",
+            "specific": {
+              "Tre bulle": "The count is clear. Use en bulle → tre bullar.",
+              "Två bullar": "The form fits, but the slip asks for three."
+            }
+          },
+          "reviewCandidate": false,
+          "preserve": "Keep the item and the courtesy.",
+          "dimensions": [
+            "requested quantity",
+            "taught plural"
+          ],
+          "targetForms": {
+            "sv-bulle-fd6e4ab4": "bullar"
+          },
+          "dimensionsByAnswer": {
+            "tre bullar tack": {
+              "Quantity": "demonstrated",
+              "Noun form": "demonstrated"
+            },
+            "tre bullar": {
+              "Quantity": "demonstrated",
+              "Noun form": "demonstrated"
+            },
+            "tre bulle": {
+              "Quantity": "demonstrated",
+              "Noun form": "difficulty"
+            },
+            "två bullar": {
+              "Quantity": "difficulty",
+              "Noun form": "demonstrated"
+            },
+            "tre bulle tack": {
+              "Quantity": "demonstrated",
+              "Noun form": "difficulty"
+            },
+            "två bullar tack": {
+              "Quantity": "difficulty",
+              "Noun form": "demonstrated"
+            }
+          },
+          "targetDimensions": {
+            "sv-bulle-fd6e4ab4": "Noun form",
+            "grammar.count-buns-and-eggs": "Noun form"
+          }
+        },
+        {
+          "id": "ex.cafe-and-market.scale-the-egg-order",
+          "lessonId": "lesson.cafe-and-market.order-a-quantity",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "constrained transformation",
+          "prompt": "Change the order to two eggs. Write the number in words.",
+          "stimulus": "Ett ägg, tack.",
+          "hint": null,
+          "accepted": [
+            "Två ägg, tack",
+            "Två ägg"
+          ],
+          "linked": [
+            "grammar.count-buns-and-eggs",
+            "sv-agg-d54d87de",
+            "sv-tva-e5d30d9a"
+          ],
+          "scored": [
+            "grammar.count-buns-and-eggs",
+            "sv-agg-d54d87de"
+          ],
+          "feedback": {
+            "correct": "The number changes. Ägg keeps its shape.",
+            "notSure": "Två ägg, tack",
+            "specific": {
+              "Två äggar": "Keep ägg, as in ett ägg → två ägg.",
+              "Ett ägg": "That is still one."
+            }
+          },
+          "reviewCandidate": false,
+          "preserve": "Keep the item and the courtesy.",
+          "dimensions": [
+            "requested quantity",
+            "unchanged plural"
+          ],
+          "targetForms": {
+            "sv-agg-d54d87de": "ägg"
+          },
+          "dimensionsByAnswer": {
+            "två ägg tack": {
+              "Quantity": "demonstrated",
+              "Noun form": "demonstrated"
+            },
+            "två ägg": {
+              "Quantity": "demonstrated",
+              "Noun form": "demonstrated"
+            },
+            "två äggar": {
+              "Quantity": "demonstrated",
+              "Noun form": "difficulty"
+            },
+            "ett ägg": {
+              "Quantity": "difficulty",
+              "Noun form": "unverified"
+            },
+            "två äggar tack": {
+              "Quantity": "demonstrated",
+              "Noun form": "difficulty"
+            },
+            "ett ägg tack": {
+              "Quantity": "difficulty",
+              "Noun form": "unverified"
+            }
+          },
+          "targetDimensions": {
+            "sv-agg-d54d87de": "Noun form",
+            "grammar.count-buns-and-eggs": "Noun form"
+          }
+        },
+        {
+          "id": "ex.cafe-and-market.pack-one-egg",
+          "lessonId": "lesson.cafe-and-market.order-a-quantity",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "Before closing the carton, the seller asks what to set aside for you. Ask for one egg, including the Swedish word for “one”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Ett ägg",
+            "Ett ägg, tack"
+          ],
+          "linked": [
+            "sv-agg-d54d87de"
+          ],
+          "scored": [
+            "sv-agg-d54d87de"
+          ],
+          "feedback": {
+            "correct": "Ett ägg singles out one egg.",
+            "notSure": "Ett ägg",
+            "specific": {
+              "En ägg": "Learn the pair ett ägg.",
+              "Ägg": "Add ett for the requested single item."
+            }
+          },
+          "reviewCandidate": false
+        },
+        {
+          "id": "ex.cafe-and-market.build-a-wish",
+          "lessonId": "lesson.cafe-and-market.order-a-quantity",
+          "kind": "token_build",
+          "intent": "recall",
+          "demand": "guided construction",
+          "prompt": "Build the customer’s sentence saying they want two buns.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag vill ha två bullar"
+          ],
+          "linked": [
+            "phrase.say-what-you-want",
+            "grammar.vill-plus-infinitive",
+            "sv-ha-bc2d586d",
+            "sv-vilja-67efb6ef"
+          ],
+          "scored": [
+            "grammar.vill-plus-infinitive"
+          ],
+          "feedback": {
+            "correct": "Vill carries the wanting. Ha gives the action that follows.",
+            "notSure": "Jag vill ha två bullar",
+            "specific": {},
+            "other": "Put vill first and keep ha in its base form."
+          },
+          "reviewCandidate": false,
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "två bullar"
+            },
+            {
+              "id": "tile-2",
+              "text": "vill"
+            },
+            {
+              "id": "tile-3",
+              "text": "Jag"
+            },
+            {
+              "id": "tile-4",
+              "text": "ha"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-3",
+              "tile-2",
+              "tile-4",
+              "tile-1"
+            ]
+          ]
+        },
+        {
+          "id": "ex.cafe-and-market.change-the-base-action",
+          "lessonId": "lesson.cafe-and-market.order-a-quantity",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "constrained transformation",
+          "prompt": "You want to say explicitly that you want to buy the buns. Exchange the base action in the model for köpa (“buy”). Keep the count.",
+          "stimulus": "Jag vill ha två bullar.",
+          "hint": null,
+          "accepted": [
+            "Jag vill köpa två bullar"
+          ],
+          "linked": [
+            "grammar.vill-plus-infinitive",
+            "sv-kopa-1e76ea9c"
+          ],
+          "scored": [
+            "grammar.vill-plus-infinitive"
+          ],
+          "feedback": {
+            "correct": "Vill stays in place and köpa names the intended action.",
+            "notSure": "Jag vill köpa två bullar",
+            "specific": {
+              "Jag vill köper": "After vill use the base form köpa.",
+              "Jag köper": "That reports a purchase and drops the wish."
+            }
+          },
+          "reviewCandidate": false,
+          "preserve": "Keep the wish, amount and item.",
+          "dimensions": [
+            "vill followed by köpa"
+          ]
+        },
+        {
+          "id": "ex.cafe-and-market.respond-to-the-offer",
+          "lessonId": "lesson.cafe-and-market.order-a-quantity",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "The seller asks **Vill du dricka mer vatten?** What is on offer?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-mer-1e2b3023",
+            "sv-dricka-b1ae2c47"
+          ],
+          "scored": [
+            "sv-mer-1e2b3023",
+            "sv-dricka-b1ae2c47"
+          ],
+          "feedback": {
+            "correct": "Dricka gives the action. Mer adds to what you already had.",
+            "notSure": "More water to drink",
+            "specific": {
+              "b": "Köpa would mean buy.",
+              "c": "There is no question about paying here."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "More water to drink"
+            },
+            {
+              "id": "b",
+              "text": "More buns to buy"
+            },
+            {
+              "id": "c",
+              "text": "Payment for the water"
+            }
+          ]
+        },
+        {
+          "id": "ex.cafe-and-market.order-for-two-at-the-counter",
+          "lessonId": "lesson.cafe-and-market.order-a-quantity",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "You need two buns for a break. Place the order as you would at the counter.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Två bullar, tack",
+            "Två bullar",
+            "Jag vill ha två bullar",
+            "Jag vill köpa två bullar",
+            "Jag skulle vilja ha två bullar"
+          ],
+          "linked": [
+            "grammar.count-buns-and-eggs",
+            "phrase.place-a-counter-order",
+            "sv-bulle-fd6e4ab4"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "The seller can set aside two buns.",
+            "notSure": "Två bullar, tack",
+            "specific": {
+              "Tre bullar": "That is one bun too many."
+            },
+            "otherValidForm": {
+              "Två bulle": "Two buns are understood. Use bullar for the taught plural."
+            }
+          },
+          "reviewCandidate": false
+        },
+        {
+          "id": "ex.cafe-and-market.state-what-you-want-to-have",
+          "lessonId": "lesson.cafe-and-market.order-a-quantity",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "Your partner asks what you want. Make a complete “I want to have …” sentence for three eggs. Write the number in words.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag vill ha tre ägg"
+          ],
+          "linked": [
+            "phrase.say-what-you-want",
+            "grammar.vill-plus-infinitive",
+            "sv-ha-bc2d586d",
+            "sv-vilja-67efb6ef",
+            "sv-agg-d54d87de"
+          ],
+          "scored": [
+            "grammar.vill-plus-infinitive",
+            "sv-ha-bc2d586d",
+            "sv-vilja-67efb6ef"
+          ],
+          "feedback": {
+            "correct": "Vill is followed by ha, then the requested quantity.",
+            "notSure": "Jag vill ha tre ägg",
+            "specific": {
+              "Jag vill har": "Use the base form ha after vill."
+            },
+            "otherValidForm": {
+              "Tre ägg": "That works as an order. Add Jag vill ha for this sentence."
+            }
+          },
+          "reviewCandidate": false,
+          "targetForms": {
+            "sv-ha-bc2d586d": "ha",
+            "sv-vilja-67efb6ef": "vill"
+          }
+        },
+        {
+          "id": "ex.cafe-and-market.buy-for-a-different-table",
+          "lessonId": "lesson.cafe-and-market.order-a-quantity",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "A new table needs two eggs. Tell a colleague “I want to buy …” in a full Swedish sentence. Write the number in words.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag vill köpa två ägg"
+          ],
+          "linked": [
+            "grammar.vill-plus-infinitive",
+            "sv-vilja-67efb6ef",
+            "sv-kopa-1e76ea9c",
+            "sv-agg-d54d87de"
+          ],
+          "scored": [
+            "grammar.vill-plus-infinitive",
+            "sv-kopa-1e76ea9c"
+          ],
+          "feedback": {
+            "correct": "You supplied köpa after vill and ordered two eggs.",
+            "notSure": "Jag vill köpa två ägg",
+            "specific": {
+              "Jag vill köper": "Use vill directly with köpa.",
+              "Jag vill att köpa": "Use vill directly with köpa."
+            },
+            "otherValidForm": {
+              "Två ägg": "The order works. This time say you want to buy.",
+              "Jag vill ha två ägg": "The order works. This time say you want to buy."
+            }
+          },
+          "reviewCandidate": false
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised ordering a quantity and saying what you want to buy.",
+        "nextRetrieval": "Ask about paying in 5.4. Order a different quantity without seeing the seller’s reply in 5.5."
+      }
+    },
+    {
+      "id": "lesson.cafe-and-market.check-price-and-pay",
+      "title": "Check the price and pay",
+      "revision": 1,
+      "minutes": [
+        10,
+        15
+      ],
+      "objective": "Understand the quoted total and ask to pay or take a receipt.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.cafe-and-market.order-a-quantity"
+      ],
+      "steps": [
+        {
+          "id": "step.cafe-and-market.read-the-price-label",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-pris-9a03b9bb",
+            "sv-pengar-c901392d",
+            "sv-krona-5f2a199c"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Ett pris** is a price. **Pengar** means money. **En krona** is one Swedish krona. In **fem kronor** (5 kr), the word used after the number is **kronor**. Use **kr** when writing an amount in figures."
+            }
+          ],
+          "encounters": [
+            "sv-krona-5f2a199c",
+            "sv-pengar-c901392d",
+            "sv-pris-9a03b9bb"
+          ]
+        },
+        {
+          "id": "step.cafe-and-market.ask-what-it-costs",
+          "required": true,
+          "kind": "phrase_intro",
+          "linked": [
+            "phrase.ask-the-price",
+            "sv-kosta-86931a2e",
+            "sv-vad-4fb92cc5"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Vad kostar det?** “How much does it cost?” At the counter you can point to one item or indicate the whole order. The seller’s answer **Tjugo kronor** means 20 kr. You can read *tjugo* without having to spell it from memory."
+            }
+          ],
+          "encounters": [
+            "phrase.ask-the-price",
+            "sv-kosta-86931a2e"
+          ]
+        },
+        {
+          "id": "step.cafe-and-market.read-what-the-till-shows",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.read-what-the-till-shows"
+        },
+        {
+          "id": "step.cafe-and-market.read-a-quoted-total",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.read-a-quoted-total"
+        },
+        {
+          "id": "step.cafe-and-market.ask-before-you-buy",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.ask-before-you-buy"
+        },
+        {
+          "id": "step.cafe-and-market.write-the-currency",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.write-the-currency"
+        },
+        {
+          "id": "step.cafe-and-market.look-up-a-larger-quote",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.look-up-a-larger-quote"
+        },
+        {
+          "id": "step.cafe-and-market.ask-to-pay-by-card",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "phrase.ask-to-pay-by-card",
+            "grammar.kan-plus-infinitive",
+            "sv-betala-85856eb2",
+            "sv-kunna-0b8ce1d6",
+            "sv-kort-e5983aeb"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Betala** means “pay”. **Med kort** means “by card”. You know **ett kort** as an object. Here, use bare **kort** for the method. **Jag vill betala med kort** gives your preference. **Jag kan betala med kort** means “I can pay by card”. To ask, lead with **kan**: **Kan jag betala med kort?** The action stays **betala**."
+            }
+          ],
+          "encounters": [
+            "phrase.ask-to-pay-by-card",
+            "grammar.kan-plus-infinitive",
+            "sv-betala-85856eb2",
+            "sv-kunna-0b8ce1d6",
+            "sv-kort-e5983aeb"
+          ]
+        },
+        {
+          "id": "step.cafe-and-market.turn-payment-into-a-question",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.turn-payment-into-a-question"
+        },
+        {
+          "id": "step.cafe-and-market.take-the-receipt",
+          "required": true,
+          "kind": "phrase_intro",
+          "linked": [
+            "sv-kvitto-701ed8f2",
+            "phrase.place-a-counter-order"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "At the lost-property desk you saw **ett kvitto**, a receipt. At the till, ask **Ett kvitto, tack**. That gets you a record of the purchase."
+            }
+          ],
+          "encounters": [
+            "sv-kvitto-701ed8f2"
+          ],
+          "promotions": [
+            "sv-kvitto-701ed8f2"
+          ]
+        },
+        {
+          "id": "step.cafe-and-market.recognise-the-receipt-again",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.recognise-the-receipt-again"
+        },
+        {
+          "id": "step.cafe-and-market.rehearse-a-receipt-request",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.rehearse-a-receipt-request"
+        },
+        {
+          "id": "step.cafe-and-market.settle-a-new-sale",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.settle-a-new-sale"
+        },
+        {
+          "id": "step.cafe-and-market.take-a-receipt-after-paying",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.take-a-receipt-after-paying"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.cafe-and-market.read-what-the-till-shows",
+          "lessonId": "lesson.cafe-and-market.check-price-and-pay",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "pair recognition",
+          "prompt": "Match each till label or written amount to its meaning.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a",
+            "b",
+            "c"
+          ],
+          "linked": [
+            "sv-pengar-c901392d",
+            "sv-pris-9a03b9bb",
+            "sv-krona-5f2a199c"
+          ],
+          "scored": [
+            "sv-pengar-c901392d",
+            "sv-pris-9a03b9bb",
+            "sv-krona-5f2a199c"
+          ],
+          "feedback": {
+            "correct": "The amount names seven kronor. The other labels identify money and a price.",
+            "notSure": "a–y, b–z, c–x",
+            "specific": {}
+          },
+          "reviewCandidate": false,
+          "capacity": 3,
+          "feedbackSide": "left",
+          "showBoardSummary": true,
+          "pairs": [
+            {
+              "id": "a",
+              "left": "a",
+              "right": "y",
+              "leftText": "pengar",
+              "rightText": "money",
+              "target": "sv-pengar-c901392d",
+              "sense": "money",
+              "feedback": "money.",
+              "reveal": "pengar — money"
+            },
+            {
+              "id": "b",
+              "left": "b",
+              "right": "z",
+              "leftText": "ett pris",
+              "rightText": "a price",
+              "target": "sv-pris-9a03b9bb",
+              "sense": "a price",
+              "feedback": "a price.",
+              "reveal": "ett pris — a price"
+            },
+            {
+              "id": "c",
+              "left": "c",
+              "right": "x",
+              "leftText": "sju kronor",
+              "rightText": "7 kr",
+              "target": "sv-krona-5f2a199c",
+              "sense": "7 kr",
+              "feedback": "7 kr.",
+              "reveal": "sju kronor — 7 kr"
+            }
+          ]
+        },
+        {
+          "id": "ex.cafe-and-market.read-a-quoted-total",
+          "lessonId": "lesson.cafe-and-market.check-price-and-pay",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "An egg label says **5 kr/st** (per egg). Your basket also contains bread. A slip says **2 st** (two eggs). The seller writes the total for everything: **Tjugo kronor**. Which amount did the seller quote?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "c"
+          ],
+          "linked": [
+            "sv-tjugo-96134bc0",
+            "sv-krona-5f2a199c"
+          ],
+          "scored": [
+            "sv-tjugo-96134bc0"
+          ],
+          "feedback": {
+            "correct": "Tjugo kronor is the stated total.",
+            "notSure": "20 kr",
+            "specific": {
+              "a": "Two is the number of eggs.",
+              "b": "Five is the price of one egg. Read the seller’s words for the whole basket."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "2 kr"
+            },
+            {
+              "id": "b",
+              "text": "5 kr"
+            },
+            {
+              "id": "c",
+              "text": "20 kr"
+            }
+          ]
+        },
+        {
+          "id": "ex.cafe-and-market.ask-before-you-buy",
+          "lessonId": "lesson.cafe-and-market.check-price-and-pay",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "A loaf has no price label. Point to it and ask in Swedish what it costs.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vad kostar det",
+            "Hur mycket kostar det",
+            "Vad kostar brödet",
+            "Hur mycket kostar brödet"
+          ],
+          "linked": [
+            "phrase.ask-the-price",
+            "sv-kosta-86931a2e"
+          ],
+          "scored": [
+            "phrase.ask-the-price",
+            "sv-kosta-86931a2e"
+          ],
+          "feedback": {
+            "correct": "The seller can quote a price.",
+            "notSure": "Vad kostar det",
+            "specific": {
+              "När börjar du": "That asks when someone starts.",
+              "Vad kosta det": "Use kostar for the question."
+            }
+          },
+          "reviewCandidate": false
+        },
+        {
+          "id": "ex.cafe-and-market.write-the-currency",
+          "lessonId": "lesson.cafe-and-market.check-price-and-pay",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "At the till you write out a small charge of **5 kr**. The number is already written as **fem**. Add the Swedish currency word for this amount.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "kronor"
+          ],
+          "linked": [
+            "sv-krona-5f2a199c"
+          ],
+          "scored": [
+            "sv-krona-5f2a199c"
+          ],
+          "feedback": {
+            "correct": "Fem kronor gives the amount in words.",
+            "notSure": "kronor",
+            "specific": {
+              "Krona": "Use kronor after fem."
+            },
+            "otherValidForm": {
+              "Kr": "That abbreviation is fine on a price tag. Here the number is written out."
+            }
+          },
+          "reviewCandidate": false
+        },
+        {
+          "id": "ex.cafe-and-market.look-up-a-larger-quote",
+          "lessonId": "lesson.cafe-and-market.check-price-and-pay",
+          "kind": "multiple_choice",
+          "intent": "cumulative",
+          "demand": "written recognition",
+          "prompt": "At a bakery the quoted total is **trettiofem kronor**. The till display is turned away. Use the small price key to choose the amount to approve.",
+          "stimulus": "Price key: trettio = 30 · trettiofem = 35 · fyrtio = 40 · femtio = 50.",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-krona-5f2a199c"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "The full word trettiofem gives 35 kr.",
+            "notSure": "35 kr",
+            "specific": {
+              "a": "Trettio gives only thirty.",
+              "c": "Femtio is fifty. Read the whole quoted word."
+            }
+          },
+          "reviewCandidate": false,
+          "suppliedCue": true,
+          "choices": [
+            {
+              "id": "a",
+              "text": "30 kr"
+            },
+            {
+              "id": "b",
+              "text": "35 kr"
+            },
+            {
+              "id": "c",
+              "text": "50 kr"
+            }
+          ]
+        },
+        {
+          "id": "ex.cafe-and-market.turn-payment-into-a-question",
+          "lessonId": "lesson.cafe-and-market.check-price-and-pay",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "constrained transformation",
+          "prompt": "You need to check that your card is accepted. Change the statement into a question to the cashier.",
+          "stimulus": "Jag kan betala med kort.",
+          "hint": null,
+          "accepted": [
+            "Kan jag betala med kort"
+          ],
+          "linked": [
+            "phrase.ask-to-pay-by-card",
+            "grammar.kan-plus-infinitive",
+            "grammar.direct-yes-no-question",
+            "sv-betala-85856eb2",
+            "sv-kunna-0b8ce1d6",
+            "sv-kort-e5983aeb"
+          ],
+          "scored": [
+            "grammar.kan-plus-infinitive"
+          ],
+          "feedback": {
+            "correct": "The cashier can answer yes or no.",
+            "notSure": "Kan jag betala med kort",
+            "specific": {
+              "Kan betalar jag": "Start Kan jag and keep betala in its base form.",
+              "Jag kan betala med kort": "That states your ability."
+            }
+          },
+          "reviewCandidate": false,
+          "preserve": "Keep the speaker and payment method.",
+          "dimensions": [
+            "question order",
+            "infinitive after kan"
+          ]
+        },
+        {
+          "id": "ex.cafe-and-market.recognise-the-receipt-again",
+          "lessonId": "lesson.cafe-and-market.check-price-and-pay",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "Which item would document what you have paid?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-kvitto-701ed8f2"
+          ],
+          "scored": [
+            "sv-kvitto-701ed8f2"
+          ],
+          "feedback": {
+            "correct": "Ett kvitto records the purchase.",
+            "notSure": "ett kvitto",
+            "specific": {
+              "a": "The card is a way to pay.",
+              "c": "A menu shows what is available."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "ett kort"
+            },
+            {
+              "id": "b",
+              "text": "ett kvitto"
+            },
+            {
+              "id": "c",
+              "text": "en meny"
+            }
+          ]
+        },
+        {
+          "id": "ex.cafe-and-market.rehearse-a-receipt-request",
+          "lessonId": "lesson.cafe-and-market.check-price-and-pay",
+          "kind": "token_build",
+          "intent": "recall",
+          "demand": "guided construction",
+          "prompt": "Put together the short request for a receipt.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Ett kvitto, tack"
+          ],
+          "linked": [
+            "sv-kvitto-701ed8f2",
+            "phrase.place-a-counter-order"
+          ],
+          "scored": [
+            "sv-kvitto-701ed8f2"
+          ],
+          "feedback": {
+            "correct": "Ett kvitto names the document.",
+            "notSure": "Ett kvitto, tack",
+            "specific": {},
+            "other": "Keep ett with kvitto and finish the request with tack."
+          },
+          "reviewCandidate": false,
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "tack"
+            },
+            {
+              "id": "tile-2",
+              "text": "kvitto"
+            },
+            {
+              "id": "tile-3",
+              "text": "Ett"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-3",
+              "tile-2",
+              "tile-1"
+            ]
+          ]
+        },
+        {
+          "id": "ex.cafe-and-market.settle-a-new-sale",
+          "lessonId": "lesson.cafe-and-market.check-price-and-pay",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "At a different counter you have a bank card. Ask a full question about paying by card. You can use the question pattern you learnt here.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Kan jag betala med kort",
+            "Går det att betala med kort",
+            "Kan man betala med kort",
+            "Får jag betala med kort",
+            "Tar ni kort",
+            "Går det bra med kort",
+            "Kan jag betala med ett kort"
+          ],
+          "linked": [
+            "phrase.ask-to-pay-by-card",
+            "grammar.kan-plus-infinitive",
+            "sv-kunna-0b8ce1d6",
+            "sv-betala-85856eb2",
+            "sv-kort-e5983aeb"
+          ],
+          "scored": [
+            "phrase.ask-to-pay-by-card",
+            "grammar.kan-plus-infinitive",
+            "sv-kunna-0b8ce1d6",
+            "sv-betala-85856eb2",
+            "sv-kort-e5983aeb"
+          ],
+          "feedback": {
+            "correct": "The seller knows which payment method you need.",
+            "notSure": "Kan jag betala med kort",
+            "specific": {
+              "Kan jag betalar": "Keep betala after kan. Med kort on its own gives the method. Ask the seller a question to check it."
+            }
+          },
+          "reviewCandidate": false,
+          "targetForms": {
+            "sv-kort-e5983aeb": "kort",
+            "sv-kunna-0b8ce1d6": "kan",
+            "sv-betala-85856eb2": "betala"
+          },
+          "dimensionsByAnswer": {
+            "kan jag betala med kort": {
+              "Modal construction": "demonstrated",
+              "Kan": "demonstrated",
+              "Betala": "demonstrated",
+              "Payment form": "demonstrated"
+            },
+            "går det att betala med kort": {
+              "Modal construction": "unverified",
+              "Kan": "unverified",
+              "Betala": "demonstrated",
+              "Payment form": "demonstrated"
+            },
+            "kan man betala med kort": {
+              "Modal construction": "demonstrated",
+              "Kan": "demonstrated",
+              "Betala": "demonstrated",
+              "Payment form": "demonstrated"
+            },
+            "får jag betala med kort": {
+              "Modal construction": "unverified",
+              "Kan": "unverified",
+              "Betala": "demonstrated",
+              "Payment form": "demonstrated"
+            },
+            "tar ni kort": {
+              "Modal construction": "unverified",
+              "Kan": "unverified",
+              "Betala": "unverified",
+              "Payment form": "unverified"
+            },
+            "går det bra med kort": {
+              "Modal construction": "unverified",
+              "Kan": "unverified",
+              "Betala": "unverified",
+              "Payment form": "demonstrated"
+            },
+            "kan jag betala med ett kort": {
+              "Modal construction": "demonstrated",
+              "Kan": "demonstrated",
+              "Betala": "demonstrated",
+              "Payment form": "unverified"
+            }
+          },
+          "targetDimensions": {
+            "grammar.kan-plus-infinitive": "Modal construction",
+            "sv-kunna-0b8ce1d6": "Kan",
+            "sv-betala-85856eb2": "Betala",
+            "sv-kort-e5983aeb": "Payment form"
+          }
+        },
+        {
+          "id": "ex.cafe-and-market.take-a-receipt-after-paying",
+          "lessonId": "lesson.cafe-and-market.check-price-and-pay",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "The café has charged your card and is about to close the sale. Ask for a receipt in Swedish.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Ett kvitto, tack",
+            "Kvitto, tack",
+            "Kan jag få ett kvitto",
+            "Jag vill ha ett kvitto",
+            "Ett kvitto"
+          ],
+          "linked": [
+            "sv-kvitto-701ed8f2",
+            "phrase.place-a-counter-order"
+          ],
+          "scored": [
+            "sv-kvitto-701ed8f2"
+          ],
+          "feedback": {
+            "correct": "The cashier knows which document to give you.",
+            "notSure": "Ett kvitto, tack",
+            "specific": {
+              "Ett kort": "That asks for a card."
+            },
+            "otherValidForm": {
+              "En kvitto": "The receipt is clear. Its pair is ett kvitto."
+            }
+          },
+          "reviewCandidate": false,
+          "dimensionsByAnswer": {
+            "ett kvitto tack": {
+              "Receipt noun form": "demonstrated"
+            },
+            "kvitto tack": {
+              "Receipt noun form": "unverified"
+            },
+            "kan jag få ett kvitto": {
+              "Receipt noun form": "demonstrated"
+            },
+            "jag vill ha ett kvitto": {
+              "Receipt noun form": "demonstrated"
+            },
+            "ett kvitto": {
+              "Receipt noun form": "demonstrated"
+            }
+          },
+          "targetDimensions": {
+            "sv-kvitto-701ed8f2": "Receipt noun form"
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised reading a quoted total and asking about payment or a receipt.",
+        "nextRetrieval": "Separate the number bought from the total due on the new purchase in 5.5."
+      }
+    },
+    {
+      "id": "lesson.cafe-and-market.make-a-purchase",
+      "title": "Complete a second purchase",
+      "revision": 1,
+      "minutes": [
+        8,
+        12
+      ],
+      "objective": "Complete a purchase by choosing the item, placing the order and responding to the written total.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.cafe-and-market.check-price-and-pay"
+      ],
+      "steps": [
+        {
+          "id": "step.cafe-and-market.read-a-fika-board",
+          "required": true,
+          "kind": "example_set",
+          "linked": [
+            "sv-fika-717476fe",
+            "sv-meny-2dacd91e",
+            "sv-kaffe-adca303a",
+            "sv-med-7689c5c8",
+            "sv-mjolk-74103454",
+            "sv-brod-44cfa9a7",
+            "sv-smor-115c9707",
+            "sv-pris-9a03b9bb",
+            "sv-pengar-c901392d"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "A colleague suggests **ta en fika**. You pick up **en meny**. On the board: **Kaffe med mjölk · Bröd med smör**. Your colleague orders **En kaffe, tack** and points at the loaf: **Det här brödet, tack**. On your Swedish shopping list **ett pris** is a price and **pengar** is money for the purchase."
+            }
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.cafe-and-market.choose-the-near-bun-again",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.choose-the-near-bun-again"
+        },
+        {
+          "id": "step.cafe-and-market.help-at-the-drinks-table",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.help-at-the-drinks-table"
+        },
+        {
+          "id": "step.cafe-and-market.recover-a-price",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.cafe-and-market.recover-a-price"
+        },
+        {
+          "id": "step.cafe-and-market.buy-at-a-new-stall",
+          "required": true,
+          "kind": "checkpoint",
+          "linked": [
+            "capability.buy-a-quantity-and-read-the-price"
+          ],
+          "heading": "Complete a purchase",
+          "instruction": "Read what is available and place the order. If the product or count is wrong or unresolved, show the model and offer a retry or continuation with the corrected order. The next quote is for that corrected order. A learner who ordered with support can still read the quote independently.",
+          "children": [
+            "ex.cafe-and-market.community-select-a-tray",
+            "ex.cafe-and-market.community-order-before-the-quote",
+            "ex.cafe-and-market.community-read-the-total",
+            "ex.cafe-and-market.community-ask-about-the-card",
+            "ex.cafe-and-market.community-respond-to-the-seller"
+          ],
+          "parallel": [
+            "ex.cafe-and-market.farm-select-the-product",
+            "ex.cafe-and-market.farm-order-before-the-quote",
+            "ex.cafe-and-market.farm-read-the-total",
+            "ex.cafe-and-market.farm-request-your-copy",
+            "ex.cafe-and-market.farm-decline-a-second-drink"
+          ],
+          "routes": {
+            "primary": {
+              "id": "community-cafe",
+              "label": "Community café"
+            },
+            "parallel": {
+              "id": "farm-stand",
+              "label": "Farm stand"
+            },
+            "alternateInPractice": true
+          },
+          "purchaseBaskets": {
+            "ex.cafe-and-market.community-read-the-total": {
+              "orderExerciseId": "ex.cafe-and-market.community-order-before-the-quote",
+              "basket": "två bullar",
+              "correction": "The seller sets aside two buns for the intended order. The quote is for these two buns."
+            },
+            "ex.cafe-and-market.farm-read-the-total": {
+              "orderExerciseId": "ex.cafe-and-market.farm-order-before-the-quote",
+              "basket": "tre ägg",
+              "correction": "The seller sets aside three eggs for the intended order. The quote is for these three eggs."
+            }
+          }
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.cafe-and-market.choose-the-near-bun-again",
+          "lessonId": "lesson.cafe-and-market.make-a-purchase",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "At the first counter the assistant holds the wrong bun. Your hand points to another bun. Ask for “this bun” by name.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Den här bullen",
+            "Den här bullen, tack"
+          ],
+          "linked": [
+            "grammar.point-with-a-known-noun",
+            "sv-den-7168bc1f",
+            "sv-bulle-fd6e4ab4"
+          ],
+          "scored": [
+            "grammar.point-with-a-known-noun"
+          ],
+          "feedback": {
+            "correct": "The assistant can change to the bun you indicate.",
+            "notSure": "Den här bullen",
+            "specific": {
+              "Det här bullen": "With bullen, use den här.",
+              "Den här bulle": "Keep the known form bullen."
+            }
+          },
+          "reviewCandidate": false
+        },
+        {
+          "id": "ex.cafe-and-market.help-at-the-drinks-table",
+          "lessonId": "lesson.cafe-and-market.make-a-purchase",
+          "kind": "multiple_choice",
+          "intent": "cumulative",
+          "demand": "written recognition",
+          "prompt": "A helper shows **Vill du dricka mer vatten?** Which reply declines more water politely?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-dricka-b1ae2c47",
+            "sv-mer-1e2b3023",
+            "sv-tack-31604781"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "Nej, tack declines the offer.",
+            "notSure": "Nej, tack",
+            "specific": {
+              "a": "That accepts the offer.",
+              "c": "That asks for a receipt."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ja, tack"
+            },
+            {
+              "id": "b",
+              "text": "Nej, tack"
+            },
+            {
+              "id": "c",
+              "text": "Ett kvitto, tack"
+            }
+          ]
+        },
+        {
+          "id": "ex.cafe-and-market.recover-a-price",
+          "lessonId": "lesson.cafe-and-market.make-a-purchase",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "A line with a price is missing from a message. Ask the seller to give it again with a familiar Swedish repair request.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "En gång till, tack",
+            "Kan du säga det igen",
+            "En gång till",
+            "Ursäkta, en gång till",
+            "Igen, tack"
+          ],
+          "linked": [
+            "phrase.request-a-repeat"
+          ],
+          "scored": [
+            "phrase.request-a-repeat"
+          ],
+          "feedback": {
+            "correct": "You can ask for the missing part before you pay.",
+            "notSure": "En gång till, tack",
+            "specific": {
+              "Ett kvitto, tack": "That asks for a record after a purchase."
+            }
+          },
+          "reviewCandidate": false
+        },
+        {
+          "id": "ex.cafe-and-market.community-select-a-tray",
+          "lessonId": "lesson.cafe-and-market.make-a-purchase",
+          "kind": "multiple_choice",
+          "intent": "cumulative",
+          "demand": "written recognition",
+          "prompt": "Your colleague wants buns. Which tray should you visit?",
+          "stimulus": "At the community café. **A · Bröd / B · Bulle / C · Ägg**",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "capability.buy-a-quantity-and-read-the-price",
+            "sv-bulle-fd6e4ab4"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "Bulle identifies tray B.",
+            "notSure": "Tray B",
+            "specific": {
+              "a": "Bröd is bread.",
+              "c": "Ägg means egg."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tray A"
+            },
+            {
+              "id": "b",
+              "text": "Tray B"
+            },
+            {
+              "id": "c",
+              "text": "Tray C"
+            }
+          ],
+          "capability": "purchase-selection",
+          "dimensionsByAnswer": {
+            "b": {
+              "Selected product": "demonstrated"
+            },
+            "a": {
+              "Selected product": "difficulty"
+            },
+            "c": {
+              "Selected product": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.cafe-and-market.community-order-before-the-quote",
+          "lessonId": "lesson.cafe-and-market.make-a-purchase",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "The café has the buns you need. Order two of them by name in Swedish.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Två bullar, tack",
+            "Två bullar",
+            "Jag vill ha två bullar",
+            "Jag vill köpa två bullar",
+            "Jag skulle vilja ha två bullar"
+          ],
+          "linked": [
+            "capability.buy-a-quantity-and-read-the-price",
+            "grammar.count-buns-and-eggs"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "The seller can wrap two buns.",
+            "notSure": "Två bullar, tack",
+            "specific": {
+              "En bulle": "That would buy one.",
+              "en bulle": "That would buy one.",
+              "jag vill ha en bulle": "That would buy one.",
+              "jag vill köpa en bulle": "That would buy one.",
+              "jag skulle vilja ha en bulle": "That would buy one.",
+              "tre bullar": "Tre would order three buns. Ask for two.",
+              "jag vill ha tre bullar": "Tre would order three buns. Ask for two.",
+              "jag vill köpa tre bullar": "Tre would order three buns. Ask for two.",
+              "jag skulle vilja ha tre bullar": "Tre would order three buns. Ask for two.",
+              "två ägg": "Right count, different product.",
+              "jag vill ha två ägg": "Right count, different product.",
+              "jag vill köpa två ägg": "Right count, different product.",
+              "jag skulle vilja ha två ägg": "Right count, different product."
+            },
+            "otherValidForm": {
+              "Två bulle": "Product and quantity are clear. Use bullar for more than one.",
+              "Två ägg": "Right count, different product.",
+              "två bulle": "Product and quantity are clear. Use bullar for more than one.",
+              "jag vill ha två bulle": "Product and quantity are clear. Use bullar for more than one.",
+              "jag vill köpa två bulle": "Product and quantity are clear. Use bullar for more than one.",
+              "jag skulle vilja ha två bulle": "Product and quantity are clear. Use bullar for more than one."
+            }
+          },
+          "reviewCandidate": false,
+          "capability": "purchase-order",
+          "capabilityDimension": "Usable order",
+          "dimensionsByAnswer": {
+            "två bullar": {
+              "Product": "demonstrated",
+              "Quantity": "demonstrated",
+              "Noun form": "demonstrated",
+              "Usable order": "demonstrated"
+            },
+            "jag vill ha två bullar": {
+              "Product": "demonstrated",
+              "Quantity": "demonstrated",
+              "Noun form": "demonstrated",
+              "Usable order": "demonstrated",
+              "Full request": "demonstrated"
+            },
+            "jag vill köpa två bullar": {
+              "Product": "demonstrated",
+              "Quantity": "demonstrated",
+              "Noun form": "demonstrated",
+              "Usable order": "demonstrated",
+              "Full request": "demonstrated"
+            },
+            "jag skulle vilja ha två bullar": {
+              "Product": "demonstrated",
+              "Quantity": "demonstrated",
+              "Noun form": "demonstrated",
+              "Usable order": "demonstrated",
+              "Full request": "demonstrated"
+            },
+            "två bulle": {
+              "Product": "demonstrated",
+              "Quantity": "demonstrated",
+              "Noun form": "unverified",
+              "Usable order": "demonstrated"
+            },
+            "jag vill ha två bulle": {
+              "Product": "demonstrated",
+              "Quantity": "demonstrated",
+              "Noun form": "unverified",
+              "Usable order": "demonstrated",
+              "Full request": "demonstrated"
+            },
+            "jag vill köpa två bulle": {
+              "Product": "demonstrated",
+              "Quantity": "demonstrated",
+              "Noun form": "unverified",
+              "Usable order": "demonstrated",
+              "Full request": "demonstrated"
+            },
+            "jag skulle vilja ha två bulle": {
+              "Product": "demonstrated",
+              "Quantity": "demonstrated",
+              "Noun form": "unverified",
+              "Usable order": "demonstrated",
+              "Full request": "demonstrated"
+            },
+            "en bulle": {
+              "Product": "demonstrated",
+              "Quantity": "difficulty",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty"
+            },
+            "jag vill ha en bulle": {
+              "Product": "demonstrated",
+              "Quantity": "difficulty",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty",
+              "Full request": "demonstrated"
+            },
+            "jag vill köpa en bulle": {
+              "Product": "demonstrated",
+              "Quantity": "difficulty",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty",
+              "Full request": "demonstrated"
+            },
+            "jag skulle vilja ha en bulle": {
+              "Product": "demonstrated",
+              "Quantity": "difficulty",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty",
+              "Full request": "demonstrated"
+            },
+            "tre bullar": {
+              "Product": "demonstrated",
+              "Quantity": "difficulty",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty"
+            },
+            "jag vill ha tre bullar": {
+              "Product": "demonstrated",
+              "Quantity": "difficulty",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty",
+              "Full request": "demonstrated"
+            },
+            "jag vill köpa tre bullar": {
+              "Product": "demonstrated",
+              "Quantity": "difficulty",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty",
+              "Full request": "demonstrated"
+            },
+            "jag skulle vilja ha tre bullar": {
+              "Product": "demonstrated",
+              "Quantity": "difficulty",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty",
+              "Full request": "demonstrated"
+            },
+            "två ägg": {
+              "Product": "difficulty",
+              "Quantity": "demonstrated",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty"
+            },
+            "jag vill ha två ägg": {
+              "Product": "difficulty",
+              "Quantity": "demonstrated",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty",
+              "Full request": "demonstrated"
+            },
+            "jag vill köpa två ägg": {
+              "Product": "difficulty",
+              "Quantity": "demonstrated",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty",
+              "Full request": "demonstrated"
+            },
+            "jag skulle vilja ha två ägg": {
+              "Product": "difficulty",
+              "Quantity": "demonstrated",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty",
+              "Full request": "demonstrated"
+            }
+          },
+          "purchaseOrder": true
+        },
+        {
+          "id": "ex.cafe-and-market.community-read-the-total",
+          "lessonId": "lesson.cafe-and-market.make-a-purchase",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "Once the two-bun order is settled, the seller writes **Tjugo kronor** for the whole bag. What amount is due? Enter the amount in figures or Swedish words.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "20 kr",
+            "20",
+            "Tjugo kronor",
+            "Tjugo",
+            "20 kronor",
+            "Tjugo kr"
+          ],
+          "linked": [
+            "capability.buy-a-quantity-and-read-the-price",
+            "sv-tjugo-96134bc0",
+            "sv-krona-5f2a199c"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "The full bag costs 20 kr.",
+            "notSure": "20 kr",
+            "specific": {
+              "2": "That is the quantity ordered.",
+              "10": "That is not the quoted total."
+            },
+            "otherValidForm": {
+              "Tjugo krona": "The amount is clear. After the number, use kronor.",
+              "20 krona": "The amount is clear. After the number, use kronor."
+            }
+          },
+          "reviewCandidate": false,
+          "capability": "purchase-price",
+          "capabilityDimension": "Quoted amount",
+          "dimensionsByAnswer": {
+            "20 kr": {
+              "Quoted amount": "demonstrated"
+            },
+            "20": {
+              "Quoted amount": "demonstrated"
+            },
+            "tjugo kronor": {
+              "Quoted amount": "demonstrated"
+            },
+            "tjugo": {
+              "Quoted amount": "demonstrated"
+            },
+            "20 kronor": {
+              "Quoted amount": "demonstrated"
+            },
+            "tjugo kr": {
+              "Quoted amount": "demonstrated"
+            },
+            "2": {
+              "Quoted amount": "difficulty"
+            },
+            "10": {
+              "Quoted amount": "difficulty"
+            },
+            "tjugo krona": {
+              "Quoted amount": "demonstrated",
+              "Currency form": "difficulty"
+            },
+            "20 krona": {
+              "Quoted amount": "demonstrated",
+              "Currency form": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.cafe-and-market.community-ask-about-the-card",
+          "lessonId": "lesson.cafe-and-market.make-a-purchase",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "You have only your bank card. Ask the seller whether you can pay with it.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Kan jag betala med kort",
+            "Tar ni kort",
+            "Går det bra med kort",
+            "Går det att betala med kort",
+            "Kan man betala med kort",
+            "Kort, går det bra"
+          ],
+          "linked": [
+            "capability.buy-a-quantity-and-read-the-price",
+            "phrase.ask-to-pay-by-card"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "The seller can answer about card payment.",
+            "notSure": "Kan jag betala med kort",
+            "specific": {
+              "Ett kvitto, tack": "That asks for a receipt.",
+              "Med kort": "That names the method. Asking makes the uncertainty clear."
+            }
+          },
+          "reviewCandidate": false,
+          "capability": "purchase-service",
+          "dimensionsByAnswer": {
+            "kan jag betala med kort": {
+              "Service request": "demonstrated"
+            },
+            "tar ni kort": {
+              "Service request": "demonstrated"
+            },
+            "går det bra med kort": {
+              "Service request": "demonstrated"
+            },
+            "går det att betala med kort": {
+              "Service request": "demonstrated"
+            },
+            "kan man betala med kort": {
+              "Service request": "demonstrated"
+            },
+            "kort går det bra": {
+              "Service request": "demonstrated"
+            },
+            "ett kvitto tack": {
+              "Service request": "difficulty"
+            },
+            "med kort": {
+              "Service request": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.cafe-and-market.community-respond-to-the-seller",
+          "lessonId": "lesson.cafe-and-market.make-a-purchase",
+          "kind": "multiple_choice",
+          "intent": "cumulative",
+          "demand": "written recognition",
+          "prompt": "After payment the seller asks **Kvitto?** You want one. Choose the reply that accepts it.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "c"
+          ],
+          "linked": [
+            "capability.buy-a-quantity-and-read-the-price",
+            "sv-kvitto-701ed8f2"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "Ja, tack accepts the receipt.",
+            "notSure": "Ja, tack",
+            "specific": {
+              "a": "That declines.",
+              "b": "You already know the amount."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Nej, tack"
+            },
+            {
+              "id": "b",
+              "text": "Vad kostar det?"
+            },
+            {
+              "id": "c",
+              "text": "Ja, tack"
+            }
+          ],
+          "capability": "purchase-closing",
+          "dimensionsByAnswer": {
+            "c": {
+              "Seller’s offer": "demonstrated"
+            },
+            "a": {
+              "Seller’s offer": "difficulty"
+            },
+            "b": {
+              "Seller’s offer": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.cafe-and-market.farm-select-the-product",
+          "lessonId": "lesson.cafe-and-market.make-a-purchase",
+          "kind": "multiple_choice",
+          "intent": "cumulative",
+          "demand": "written recognition",
+          "prompt": "Which section of the stand carries what your neighbour wants?",
+          "stimulus": "At the farm stand. **A · Ägg / B · Bröd / C · Bulle**",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "capability.buy-a-quantity-and-read-the-price",
+            "sv-agg-d54d87de"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "Ägg is the egg section.",
+            "notSure": "Section A",
+            "specific": {
+              "b": "Bröd is bread.",
+              "c": "Bulle is a bun."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Section A"
+            },
+            {
+              "id": "b",
+              "text": "Section B"
+            },
+            {
+              "id": "c",
+              "text": "Section C"
+            }
+          ],
+          "capability": "purchase-selection",
+          "dimensionsByAnswer": {
+            "a": {
+              "Selected product": "demonstrated"
+            },
+            "b": {
+              "Selected product": "difficulty"
+            },
+            "c": {
+              "Selected product": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.cafe-and-market.farm-order-before-the-quote",
+          "lessonId": "lesson.cafe-and-market.make-a-purchase",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "The seller has loose eggs. Ask for three eggs by name in Swedish.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Tre ägg, tack",
+            "Tre ägg",
+            "Jag vill ha tre ägg",
+            "Jag vill köpa tre ägg",
+            "Jag skulle vilja ha tre ägg"
+          ],
+          "linked": [
+            "capability.buy-a-quantity-and-read-the-price",
+            "grammar.count-buns-and-eggs"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "The seller can pack the right number of eggs.",
+            "notSure": "Tre ägg, tack",
+            "specific": {
+              "Ett ägg": "That is only one.",
+              "Tre bullar": "A different product.",
+              "ett ägg": "That is only one.",
+              "jag vill ha ett ägg": "That is only one.",
+              "jag vill köpa ett ägg": "That is only one.",
+              "jag skulle vilja ha ett ägg": "That is only one.",
+              "två ägg": "Två would order two eggs. Ask for three.",
+              "jag vill ha två ägg": "Två would order two eggs. Ask for three.",
+              "jag vill köpa två ägg": "Två would order two eggs. Ask for three.",
+              "jag skulle vilja ha två ägg": "Två would order two eggs. Ask for three.",
+              "tre bullar": "A different product.",
+              "jag vill ha tre bullar": "A different product.",
+              "jag vill köpa tre bullar": "A different product.",
+              "jag skulle vilja ha tre bullar": "A different product."
+            },
+            "otherValidForm": {
+              "Tre äggar": "The count and item are clear. Keep ägg for the plural.",
+              "tre äggar": "The count and item are clear. Keep ägg for the plural.",
+              "jag vill ha tre äggar": "The count and item are clear. Keep ägg for the plural.",
+              "jag vill köpa tre äggar": "The count and item are clear. Keep ägg for the plural.",
+              "jag skulle vilja ha tre äggar": "The count and item are clear. Keep ägg for the plural."
+            }
+          },
+          "reviewCandidate": false,
+          "capability": "purchase-order",
+          "capabilityDimension": "Usable order",
+          "dimensionsByAnswer": {
+            "tre ägg": {
+              "Product": "demonstrated",
+              "Quantity": "demonstrated",
+              "Noun form": "demonstrated",
+              "Usable order": "demonstrated"
+            },
+            "jag vill ha tre ägg": {
+              "Product": "demonstrated",
+              "Quantity": "demonstrated",
+              "Noun form": "demonstrated",
+              "Usable order": "demonstrated",
+              "Full request": "demonstrated"
+            },
+            "jag vill köpa tre ägg": {
+              "Product": "demonstrated",
+              "Quantity": "demonstrated",
+              "Noun form": "demonstrated",
+              "Usable order": "demonstrated",
+              "Full request": "demonstrated"
+            },
+            "jag skulle vilja ha tre ägg": {
+              "Product": "demonstrated",
+              "Quantity": "demonstrated",
+              "Noun form": "demonstrated",
+              "Usable order": "demonstrated",
+              "Full request": "demonstrated"
+            },
+            "tre äggar": {
+              "Product": "demonstrated",
+              "Quantity": "demonstrated",
+              "Noun form": "difficulty",
+              "Usable order": "demonstrated"
+            },
+            "jag vill ha tre äggar": {
+              "Product": "demonstrated",
+              "Quantity": "demonstrated",
+              "Noun form": "difficulty",
+              "Usable order": "demonstrated",
+              "Full request": "demonstrated"
+            },
+            "jag vill köpa tre äggar": {
+              "Product": "demonstrated",
+              "Quantity": "demonstrated",
+              "Noun form": "difficulty",
+              "Usable order": "demonstrated",
+              "Full request": "demonstrated"
+            },
+            "jag skulle vilja ha tre äggar": {
+              "Product": "demonstrated",
+              "Quantity": "demonstrated",
+              "Noun form": "difficulty",
+              "Usable order": "demonstrated",
+              "Full request": "demonstrated"
+            },
+            "ett ägg": {
+              "Product": "demonstrated",
+              "Quantity": "difficulty",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty"
+            },
+            "jag vill ha ett ägg": {
+              "Product": "demonstrated",
+              "Quantity": "difficulty",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty",
+              "Full request": "demonstrated"
+            },
+            "jag vill köpa ett ägg": {
+              "Product": "demonstrated",
+              "Quantity": "difficulty",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty",
+              "Full request": "demonstrated"
+            },
+            "jag skulle vilja ha ett ägg": {
+              "Product": "demonstrated",
+              "Quantity": "difficulty",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty",
+              "Full request": "demonstrated"
+            },
+            "två ägg": {
+              "Product": "demonstrated",
+              "Quantity": "difficulty",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty"
+            },
+            "jag vill ha två ägg": {
+              "Product": "demonstrated",
+              "Quantity": "difficulty",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty",
+              "Full request": "demonstrated"
+            },
+            "jag vill köpa två ägg": {
+              "Product": "demonstrated",
+              "Quantity": "difficulty",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty",
+              "Full request": "demonstrated"
+            },
+            "jag skulle vilja ha två ägg": {
+              "Product": "demonstrated",
+              "Quantity": "difficulty",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty",
+              "Full request": "demonstrated"
+            },
+            "tre bullar": {
+              "Product": "difficulty",
+              "Quantity": "demonstrated",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty"
+            },
+            "jag vill ha tre bullar": {
+              "Product": "difficulty",
+              "Quantity": "demonstrated",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty",
+              "Full request": "demonstrated"
+            },
+            "jag vill köpa tre bullar": {
+              "Product": "difficulty",
+              "Quantity": "demonstrated",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty",
+              "Full request": "demonstrated"
+            },
+            "jag skulle vilja ha tre bullar": {
+              "Product": "difficulty",
+              "Quantity": "demonstrated",
+              "Noun form": "demonstrated",
+              "Usable order": "difficulty",
+              "Full request": "demonstrated"
+            }
+          },
+          "purchaseOrder": true
+        },
+        {
+          "id": "ex.cafe-and-market.farm-read-the-total",
+          "lessonId": "lesson.cafe-and-market.make-a-purchase",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "Once the three-egg order is settled, the seller writes **Nio kronor** for the whole carton. Enter the total in figures or Swedish words.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "9 kr",
+            "9",
+            "Nio kronor",
+            "Nio",
+            "9 kronor",
+            "Nio kr"
+          ],
+          "linked": [
+            "capability.buy-a-quantity-and-read-the-price",
+            "sv-nio-cd279aa2",
+            "sv-krona-5f2a199c"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "Nine kronor is the amount for the whole order.",
+            "notSure": "9 kr",
+            "specific": {
+              "3": "Three is the number of eggs.",
+              "20": "That was a different sale."
+            },
+            "otherValidForm": {
+              "Nio krona": "The amount is clear. After the number, use kronor.",
+              "9 krona": "The amount is clear. After the number, use kronor."
+            }
+          },
+          "reviewCandidate": false,
+          "capability": "purchase-price",
+          "capabilityDimension": "Quoted amount",
+          "dimensionsByAnswer": {
+            "9 kr": {
+              "Quoted amount": "demonstrated"
+            },
+            "9": {
+              "Quoted amount": "demonstrated"
+            },
+            "nio kronor": {
+              "Quoted amount": "demonstrated"
+            },
+            "nio": {
+              "Quoted amount": "demonstrated"
+            },
+            "9 kronor": {
+              "Quoted amount": "demonstrated"
+            },
+            "nio kr": {
+              "Quoted amount": "demonstrated"
+            },
+            "3": {
+              "Quoted amount": "difficulty"
+            },
+            "20": {
+              "Quoted amount": "difficulty"
+            },
+            "nio krona": {
+              "Quoted amount": "demonstrated",
+              "Currency form": "difficulty"
+            },
+            "9 krona": {
+              "Quoted amount": "demonstrated",
+              "Currency form": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.cafe-and-market.farm-request-your-copy",
+          "lessonId": "lesson.cafe-and-market.make-a-purchase",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "Payment is complete. Your neighbour needs a receipt. Ask the seller for one in Swedish.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Ett kvitto, tack",
+            "Kvitto, tack",
+            "Ett kvitto",
+            "Kan jag få ett kvitto",
+            "Jag vill ha ett kvitto"
+          ],
+          "linked": [
+            "capability.buy-a-quantity-and-read-the-price",
+            "sv-kvitto-701ed8f2"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "The neighbour will have a record of the sale.",
+            "notSure": "Ett kvitto, tack",
+            "specific": {
+              "Ett kort": "That is a card."
+            },
+            "otherValidForm": {
+              "En kvitto": "The request is clear. The noun pair is ett kvitto."
+            }
+          },
+          "reviewCandidate": false,
+          "capability": "purchase-service",
+          "dimensionsByAnswer": {
+            "ett kvitto tack": {
+              "Service request": "demonstrated"
+            },
+            "kvitto tack": {
+              "Service request": "demonstrated"
+            },
+            "ett kvitto": {
+              "Service request": "demonstrated"
+            },
+            "kan jag få ett kvitto": {
+              "Service request": "demonstrated"
+            },
+            "jag vill ha ett kvitto": {
+              "Service request": "demonstrated"
+            },
+            "ett kort": {
+              "Service request": "difficulty"
+            },
+            "en kvitto": {
+              "Service request": "demonstrated",
+              "Receipt noun form": "difficulty"
+            }
+          },
+          "capabilityDimension": "Service request"
+        },
+        {
+          "id": "ex.cafe-and-market.farm-decline-a-second-drink",
+          "lessonId": "lesson.cafe-and-market.make-a-purchase",
+          "kind": "multiple_choice",
+          "intent": "cumulative",
+          "demand": "written recognition",
+          "prompt": "The seller has already poured you some water and offers **Mer vatten?** You have enough. Choose a suitable reply.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "capability.buy-a-quantity-and-read-the-price",
+            "sv-mer-1e2b3023"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "Nej, tack lets the seller know you have enough.",
+            "notSure": "Nej, tack",
+            "specific": {
+              "a": "That accepts more.",
+              "c": "That asks about a price."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ja, tack"
+            },
+            {
+              "id": "b",
+              "text": "Nej, tack"
+            },
+            {
+              "id": "c",
+              "text": "Vad kostar det?"
+            }
+          ],
+          "capability": "purchase-closing",
+          "dimensionsByAnswer": {
+            "b": {
+              "Seller’s offer": "demonstrated"
+            },
+            "a": {
+              "Seller’s offer": "difficulty"
+            },
+            "c": {
+              "Seller’s offer": "difficulty"
+            }
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised ordering an item in a stated quantity, reading its price and finishing the purchase.",
+        "nextRetrieval": "Return to the café when making an activity plan in Unit 6 and at the stage checkpoint in Unit 9."
+      }
+    }
+  ],
+  "reviewBank": [],
+  "participation": {},
+  "teachingFormExtensions": {
+    "sv-ha-bc2d586d": [
+      {
+        "form": "ha",
+        "sense": "to have an item",
+        "role": "production",
+        "stepId": "step.cafe-and-market.name-the-base-actions"
+      }
+    ],
+    "sv-kort-e5983aeb": [
+      {
+        "form": "kort",
+        "sense": "card, specifically a payment card",
+        "role": "production",
+        "stepId": "step.cafe-and-market.ask-to-pay-by-card"
+      }
+    ]
+  },
+  "reuseVocabulary": [
+    "sv-det-7265d18b",
+    "sv-en-13c1d083",
+    "sv-ett-23241a27",
+    "sv-ha-bc2d586d",
+    "sv-har-29eb189e",
+    "sv-kort-e5983aeb",
+    "sv-kvitto-701ed8f2",
+    "sv-nio-cd279aa2",
+    "sv-tack-31604781",
+    "sv-tjugo-96134bc0",
+    "sv-tre-fdab875f",
+    "sv-tva-e5d30d9a",
+    "sv-vad-4fb92cc5"
+  ],
+  "reusePhrases": [
+    "phrase.request-a-repeat"
+  ],
+  "reuseConcepts": [
+    "grammar.direct-yes-no-question",
+    "grammar.follow-object-reference",
+    "grammar.known-singular-reference"
+  ],
+  "completion": {
+    "heading": "Shopping and fika",
+    "body": "You practised ordering a quantity, checking the total and finishing a purchase.",
+    "fresh": "You placed a written order and understood the price the seller quoted in writing.",
+    "practice": "Try a different counter."
+  }
+}

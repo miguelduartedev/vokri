@@ -626,7 +626,7 @@ it.each([false, true])(
     expect(output.header).toMatchObject({
       version: 3,
       databaseVersion: 6,
-      courseRevisions: { fi: 6, sv: 6 },
+      courseRevisions: { fi: 7, sv: 7 },
     });
     const current = (await pick(output.file.uri))!;
     // Opening-only V03 snapshots carry a revision-2 envelope and original v1 cursors.
@@ -1079,7 +1079,7 @@ it.each([
     expect(output.header).toMatchObject({
       version: 3,
       databaseVersion: 6,
-      courseRevisions: { sv: 6, fi: 6 },
+      courseRevisions: { sv: 7, fi: 7 },
     });
     let candidate = (await pick(output.file.uri))!;
     if (output.header.version !== 3) throw Error('Expected current envelope');
@@ -1320,3 +1320,59 @@ it('restores the Finnish Common places group boundary without changing earlier l
   expect(restored.store.course.current('fi', lesson.id)).toEqual(boundary);
   expect(inventory(restored.db, tables)).toEqual(before);
 }, 15_000);
+
+it.each(['community-cafe', 'farm-stand'] as const)(
+  'restores the %s checkout before price disclosure and keeps practical and form evidence distinct',
+  async (variant) => {
+    const { db, store } = await learningConnection();
+    const course = store.course;
+    bilingualInventory(store);
+    for (const id of ['unit.first-meetings', 'unit.personal-profiles', 'unit.belongings', 'unit.daily-timetable'])
+      for (const u of unitLessons('sv', id)) walkLesson(course, course.begin('sv', u.lesson.id));
+    const units = unitLessons('sv', 'unit.cafe-and-market');
+    expect(course.recommended('sv').lesson.id).toBe(units[0].lesson.id);
+    for (const u of units.slice(0, -1)) walkLesson(course, course.begin('sv', u.lesson.id));
+    const { lesson } = units.at(-1)!;
+    let attempt = course.begin('sv', lesson.id);
+    const farm = variant === 'farm-stand';
+    if (farm) {
+      walkLesson(course, attempt);
+      attempt = course.begin('sv', lesson.id, { practice: true });
+    }
+    attempt = walkLesson(course, attempt, (a) => a.checkpoint.variant === variant &&
+      a.checkpoint.child === 1 && !a.checkpoint.pending);
+    const order = exerciseAt(lesson, attempt.checkpoint.stepId, 1, variant)!;
+    course.act(attempt, { type: 'submit', raw: farm ? 'Hej, 3 äggar, tack' : 'Tre bullar' });
+    attempt = course.current('sv', lesson.id)!;
+    expect(attempt.checkpoint.disclosed).toHaveLength(1);
+    expect(course.latest(attempt, order.id)?.outcome.capability?.result)
+      .toBe(farm ? 'demonstrated' : 'difficulty');
+    const tables = [...cardsTables, ...courseTables, 'study_time', 'study_clock', 'study_goal_history'];
+    const before = inventory(db, tables);
+    const output = await createBackup(prefs());
+    const candidate = (await pick(output.file.uri))!;
+    await freshTarget(null);
+    await restoreBackup(candidate, prefs());
+    const restored = await learningConnection();
+    const resumed = restored.store.course;
+    const again = () => resumed.current('sv', lesson.id)!;
+    expect(again()).toEqual(attempt);
+    expect(inventory(restored.db, tables)).toEqual(before);
+    resumed.act(again(), { type: 'continue' });
+    expect(again().checkpoint.disclosed).toEqual(expect.arrayContaining([order.id]));
+    const price = exerciseAt(lesson, again().checkpoint.stepId, 2, variant)!;
+    expect(price.prompt).toContain(farm ? 'Nio kronor' : 'Tjugo kronor');
+    resumed.act(again(), { type: 'submit', raw: farm ? '9' : 'Tjugo krona' });
+    expect(resumed.latest(again(), price.id)?.outcome).toMatchObject({
+      assisted: false, dimensions: { 'Quoted amount': 'demonstrated' },
+    });
+    const done = walkLesson(resumed, again());
+    expect(done.status).toBe('completed');
+    expect(resumed.freshCheckpoint(done)).toBe(farm);
+    const revealed = walkLesson(resumed, resumed.begin('sv', lesson.id, { practice: true }), () => false, true);
+    expect(revealed.status).toBe('completed');
+    expect(resumed.freshCheckpoint(revealed)).toBe(false);
+    expect((await pick((await createBackup(prefs())).file.uri))!.header.version).toBe(3);
+  },
+  45_000,
+);

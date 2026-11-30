@@ -228,7 +228,7 @@ it.each(sv.map((u, i) => [i + 1, u] as const))(
 
 it('reconciles the Swedish Unit 4 ledger, exact introductions and both promotions', () => {
   const ledger = csv('vocabulary_occurrences').filter((r) => r.unitId === 'unit.daily-timetable');
-  const forms = courseLessons('sv').flatMap((u) =>
+  const forms = courseLessons('sv').filter((u) => u.unitId !== 'unit.cafe-and-market').flatMap((u) =>
     u.lesson.steps.flatMap((s) =>
       introductionForms(u, s).map((f) => ({
         ...f,

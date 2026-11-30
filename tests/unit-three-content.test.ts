@@ -208,7 +208,7 @@ it('joins every allocated Swedish occurrence and tracks formal teaching under on
       (k) => ledger.filter((r) => r.event === k).length,
     ),
   ).toEqual([19, 2, 39, 1]);
-  const forms = courseLessons('sv').filter((u) => u.unitId !== 'unit.daily-timetable').flatMap((u) =>
+  const forms = courseLessons('sv').filter((u) => !['unit.daily-timetable', 'unit.cafe-and-market'].includes(u.unitId)).flatMap((u) =>
     u.lesson.steps.flatMap((s) =>
       introductionForms(u, s).map((f) => ({ ...f, lesson: u.lesson.id })),
     ),

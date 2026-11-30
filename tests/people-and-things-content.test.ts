@@ -29,13 +29,13 @@ function field(record: string, name: string) {
 it('keeps both Hello packages intact and orders stages, units, lessons and recovery revisions', () => {
   const fi = courseLessons('fi'),
     sv = courseLessons('sv');
-  expect(courseUnits('fi').map((u) => u.unitId)).toEqual(['unit.hello', content.unitId, 'unit.everyday-actions', 'unit.where-are-you']);
+  expect(courseUnits('fi').map((u) => u.unitId)).toEqual(['unit.hello', content.unitId, 'unit.everyday-actions', 'unit.where-are-you', 'unit.food-and-quantities']);
   expect(courseUnits('sv').map((u) => u.unitId)).toEqual([
     'unit.first-meetings',
-    'unit.personal-profiles', 'unit.belongings', 'unit.daily-timetable',
+    'unit.personal-profiles', 'unit.belongings', 'unit.daily-timetable', 'unit.cafe-and-market',
   ]);
   expect([fi.length, sv.length, packageRevision('fi'), packageRevision('sv')]).toEqual([
-    22, 21, 6, 6,
+    28, 26, 7, 7,
   ]);
   for (const lessons of [fi, sv]) {
     lessons.forEach((u, i) => {
@@ -58,12 +58,12 @@ it('keeps both Hello packages intact and orders stages, units, lessons and recov
     [13, 13, 9],
     [16, 16, 16],
   ]);
-  expect([fi, sv].flat().flatMap((u) => u.lesson.steps)).toHaveLength(602);
-  expect([fi, sv].flat().flatMap((u) => u.lesson.exercises)).toHaveLength(470);
+  expect([fi, sv].flat().flatMap((u) => u.lesson.steps)).toHaveLength(766);
+  expect([fi, sv].flat().flatMap((u) => u.lesson.exercises)).toHaveLength(606);
   expect(
     units.reduce(([a, b], u) => [a + u.lesson.minutes[0], b + u.lesson.minutes[1]], [0, 0]),
   ).toEqual([41, 61]);
-  expect(reviewBank('fi')).toHaveLength(26);
+  expect(reviewBank('fi')).toHaveLength(34);
   expect(all.map((e) => e.id)).toEqual(records.map((m) => m[2]));
   const route = units.flatMap((u) => u.lesson.exercises);
   expect(
