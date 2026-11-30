@@ -8,14 +8,16 @@ import fiActions from '../../content/course/fi-everyday-actions.json';
 import svBelongings from '../../content/course/sv-people-and-things.json';
 import fiLocations from '../../content/course/fi-where-are-you.json';
 import svTimetable from '../../content/course/sv-your-everyday-life.json';
+import fiFood from '../../content/course/fi-food-and-quantities.json';
+import svShopping from '../../content/course/sv-shopping-and-fika.json';
 import type { LearningLanguage } from '../languages';
 import { unitSchema, exerciseSchema, type CourseUnit } from './schema';
 
 const openings = { fi: finnish, sv: swedish };
 const hello = { fi: fiHello, sv: svHello };
 const manifests = {
-  fi: { revision: 6, following: [fiPeople, fiActions, fiLocations] },
-  sv: { revision: 6, following: [svProfiles, svBelongings, svTimetable] },
+  fi: { revision: 7, following: [fiPeople, fiActions, fiLocations, fiFood] },
+  sv: { revision: 7, following: [svProfiles, svBelongings, svTimetable, svShopping] },
 };
 type Completion = {
   heading: string;
@@ -64,7 +66,17 @@ export function courseUnits(language: LearningLanguage): UnitPackage[] {
   // The original opening lessons retain their own recovery contract. Later packages
   // reference previously defined targets by ID and contribute their own new definitions.
   for (const pkg of [initial, ...manifests[language].following]) {
-    const words = [...pkg.vocabulary, ...pkg.reuseVocabulary.map((id) => lookup(vocabulary, id))];
+    const extensions = ('teachingFormExtensions' in pkg ? pkg.teachingFormExtensions : {}) as Record<
+      string,
+      CourseUnit['vocabulary'][number]['teachingForms']
+    >;
+    const reusedWords = pkg.reuseVocabulary.map((id) => {
+      const word = lookup(vocabulary, id);
+      return extensions[id]
+        ? { ...word, teachingForms: [...(word.teachingForms ?? []), ...extensions[id]] }
+        : word;
+    });
+    const words = [...pkg.vocabulary, ...reusedWords];
     const expressions = [...pkg.phrases, ...pkg.reusePhrases.map((id) => lookup(phrases, id))];
     const lessons = pkg.lessons.map((lesson) =>
       unitSchema.parse({
@@ -141,8 +153,8 @@ export function introductionForms(unit: CourseUnit, step: CourseUnit['lesson']['
     const word = unit.vocabulary.find((w) => w.wordId === target);
     if (word) {
       const forms = word.teachingForms ?? [{ form: word.form, sense: word.sense }];
-      return forms
-        .filter((f) => !f.stepId || f.stepId === step.id)
+      const bound = forms.filter((f) => f.stepId === step.id);
+      return (bound.length ? bound : forms.filter((f) => !f.stepId))
         .map((f) => ({
           form: f.form,
           sense: f.sense,

@@ -156,6 +156,14 @@ function Interaction({
   const ex = exerciseAt(lesson, cp.stepId, cp.child, cp.variant);
   const response = ex && cp.pending ? course.latest(a, ex.id) : undefined;
   const outcome = response?.outcome;
+  const purchaseBaskets = step.kind === 'checkpoint' ? step.purchaseBaskets : undefined;
+  const nextBasket = Object.values(purchaseBaskets ?? {}).find((b) => b.orderExerciseId === ex?.id);
+  const currentBasket = ex && purchaseBaskets?.[ex.id];
+  const correctedBasket =
+    currentBasket &&
+    course.latest(a, currentBasket.orderExerciseId)?.outcome.capability?.result !== 'demonstrated'
+      ? currentBasket.correction
+      : undefined;
   const returnToCaller = () => router.dismissTo(caller === 'home' ? '/home' : '/course');
   const requestClose = useCallback(() => {
     if (complete) router.dismissTo('/course');
@@ -269,7 +277,9 @@ function Interaction({
               (ex?.kind !== 'matching' || cp.board?.resolved.length === ex.pairs.length) &&
               (step.kind !== 'checkpoint' || cp.child === step.children.length - 1)
                 ? 'Finish lesson'
-                : 'Continue'
+                : nextBasket && outcome?.capability?.result !== 'demonstrated'
+                  ? 'Continue with ' + nextBasket.basket
+                  : 'Continue'
             }
             onPress={() => act({ type: 'continue' })}
           />
@@ -439,6 +449,7 @@ function Interaction({
                 ))}
               {ex && (
                 <>
+                  {correctedBasket && <Type>{correctedBasket}</Type>}
                   <Type variant="title" accessibilityRole="header">
                     {emphasis(ex.prompt)}
                   </Type>

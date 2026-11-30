@@ -209,7 +209,15 @@ export function evaluate(
   )
     throw Error('Finish the construction.');
 
-  const normalize = (v: string) => (choice ? v : normalizeResponse(v, lesson.normalization));
+  const normalize = (v: string) => {
+    if (choice) return v;
+    const answer = normalizeResponse(v, lesson.normalization);
+    if (!exercise.purchaseOrder) return answer;
+    return answer
+      .replace(/^hej /, '')
+      .replace(/ tack$/, '')
+      .replace(/\b[23]\b/g, (digit) => (digit === '2' ? 'två' : 'tre'));
+  };
   if (
     raw !== null &&
     (raw.length > 2000 ||
@@ -293,7 +301,7 @@ export function evaluate(
     kind = 'unresolved';
     feedback = fb.other ?? model;
   }
-  const assisted = raw === null || previousFeedback;
+  const assisted = raw === null || previousFeedback || (choice && !!exercise.suppliedCue);
   const mode = choice
     ? assisted
       ? 'supported_recognition'
@@ -325,7 +333,13 @@ export function evaluate(
     revision,
     scorer: 1,
     ...(exercise.capability
-      ? { capability: { turn: exercise.capability, result: evidence, assisted } }
+      ? {
+          capability: {
+            turn: exercise.capability,
+            result: dimensions?.[exercise.capabilityDimension ?? ''] ?? evidence,
+            assisted,
+          },
+        }
       : {}),
     ...(exercise.awareness ? { awareness: true } : {}),
     ...(slots
@@ -478,22 +492,20 @@ export function evaluatePair(
     revision,
     scorer: 1,
     pair: { id: pair.id, sense: pair.sense, forced },
-    observations: pair.target
-      ? [
-          {
-            target: pair.target,
-            ...(pair.form ? { form: pair.form } : {}),
-            assisted,
-            modality: mode,
-            evidence:
-              kind === 'accepted'
-                ? 'demonstrated'
-                : kind === 'not_sure'
-                  ? 'unverified'
-                  : 'difficulty',
-          },
-        ]
-      : [],
+    observations: (pair.target ? [pair.target, ...(pair.additionalTargets ?? [])] : []).map(
+      (target) => ({
+        target,
+        ...(pair.form && target === pair.target ? { form: pair.form } : {}),
+        assisted,
+        modality: mode,
+        evidence:
+          kind === 'accepted'
+            ? 'demonstrated'
+            : kind === 'not_sure' || target !== pair.target
+              ? 'unverified'
+              : 'difficulty',
+      }),
+    ),
     canRetry: kind === 'conflict',
     canContinue: true,
   };
