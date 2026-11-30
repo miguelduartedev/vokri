@@ -42,7 +42,7 @@ import {
 } from '@/backup/native';
 import { maxBackupBytes, signature } from '@/backup/format';
 import { decodeVocabulary } from '@/cards/portability-files';
-import {unitLessons} from '@/domain/course';
+import {courseLessons,unitLessons} from '@/domain/course';
 import {exerciseAt, boardPage} from '@/domain/course/interaction';
 import { bilingualInventory } from './backup-inventory';
 import { inspectDatabase, schemaObjects } from '@/backup/validation';
@@ -626,7 +626,7 @@ it.each([false, true])(
     expect(output.header).toMatchObject({
       version: 3,
       databaseVersion: 6,
-      courseRevisions: { fi: 7, sv: 7 },
+      courseRevisions: { fi: 8, sv: 8 },
     });
     const current = (await pick(output.file.uri))!;
     // Opening-only V03 snapshots carry a revision-2 envelope and original v1 cursors.
@@ -1079,7 +1079,7 @@ it.each([
     expect(output.header).toMatchObject({
       version: 3,
       databaseVersion: 6,
-      courseRevisions: { sv: 7, fi: 7 },
+      courseRevisions: { sv: 8, fi: 8 },
     });
     let candidate = (await pick(output.file.uri))!;
     if (output.header.version !== 3) throw Error('Expected current envelope');
@@ -1372,6 +1372,95 @@ it.each(['community-cafe', 'farm-stand'] as const)(
     const revealed = walkLesson(resumed, resumed.begin('sv', lesson.id, { practice: true }), () => false, true);
     expect(revealed.status).toBe('completed');
     expect(resumed.freshCheckpoint(revealed)).toBe(false);
+    expect((await pick((await createBackup(prefs())).file.uri))!.header.version).toBe(3);
+  },
+  45_000,
+);
+
+
+it('restores Finnish multiline drafts and continues into the existing friend promotion', async () => {
+  const { db, store } = await learningConnection();
+  const course = store.course;
+  bilingualInventory(store);
+  const lessons = courseLessons('fi');
+  const daily = unitLessons('fi', 'unit.daily-life');
+  const prior = lessons.slice(0, lessons.indexOf(daily[0]));
+  for (const { lesson } of [...prior, ...daily.slice(0, -1)]) {
+    expect(course.recommended('fi').lesson.id).toBe(lesson.id);
+    walkLesson(course, course.begin('fi', lesson.id));
+  }
+  const { lesson } = daily.at(-1)!;
+  const routine = lesson.exercises.find((e) => e.id.endsWith('final-three-sentence-routine'))!;
+  const attempt = walkLesson(course, course.begin('fi', lesson.id), (a) =>
+    exerciseAt(lesson, a.checkpoint.stepId, a.checkpoint.child)?.id === routine.id,
+  );
+  course.draft(attempt, routine.accepted[0]);
+  const current = course.current('fi', lesson.id)!;
+  expect(current.checkpoint.draft.split('\n')).toHaveLength(3);
+  const tables = [...cardsTables, ...courseTables, 'study_time', 'study_clock', 'study_goal_history'];
+  const before = inventory(db, tables);
+  const candidate = (await pick((await createBackup(prefs())).file.uri))!;
+  await freshTarget(null);
+  await restoreBackup(candidate, prefs());
+  const restored = await learningConnection();
+  const resumed = restored.store.course;
+  expect(resumed.current('fi', lesson.id)).toEqual(current);
+  expect(inventory(restored.db, tables)).toEqual(before);
+  const complete = walkLesson(resumed, current);
+  expect(resumed.latest(complete, routine.id)?.outcome).toMatchObject({
+    classification: 'accepted', modality: 'guided_construction', observations: [],
+  });
+  for (const { lesson } of unitLessons('fi', 'unit.people-and-descriptions')) {
+    expect(resumed.recommended('fi').lesson.id).toBe(lesson.id);
+    walkLesson(resumed, resumed.begin('fi', lesson.id));
+  }
+  expect(resumed.encounters('fi').filter((row) => row.target === 'vocab.ystava').map((row) => row.lessonId))
+    .toEqual(expect.arrayContaining(['lesson.people-and-descriptions.people-close-to-you']));
+});
+
+it.each(['unit.leisure-plans', 'unit.finished-events'] as const)(
+  'restores the %s parallel checkpoint and preserves its independent criteria',
+  async (unitId) => {
+    const { db, store } = await learningConnection();
+    const course = store.course;
+    bilingualInventory(store);
+    const units = unitLessons('sv', unitId);
+    const { lesson } = units.at(-1)!;
+    for (const u of courseLessons('sv').slice(0, courseLessons('sv').indexOf(units.at(-1)!))) {
+      expect(course.recommended('sv').lesson.id).toBe(u.lesson.id);
+      walkLesson(course, course.begin('sv', u.lesson.id));
+    }
+    const primary = walkLesson(course, course.begin('sv', lesson.id));
+    expect(course.freshCheckpoint(primary)).toBe(true);
+    const freeTime = unitId === 'unit.leisure-plans';
+    const scenario = freeTime ? 'games-cafe' : 'free-evening';
+    const stage = walkLesson(course, course.begin('sv', lesson.id, { practice: true }), (a) =>
+      a.checkpoint.variant === scenario && a.checkpoint.child === (freeTime ? 1 : 0),
+    );
+    course.act(stage, { type: 'submit', raw: null });
+    const exercise = exerciseAt(lesson, stage.checkpoint.stepId, stage.checkpoint.child, scenario)!;
+    const reveal = course.current('sv', lesson.id)!;
+    expect(course.latest(reveal, exercise.id)?.outcome.classification).toBe('not_sure');
+    const before = inventory(db, [...cardsTables, ...courseTables]);
+    const candidate = (await pick((await createBackup(prefs())).file.uri))!;
+    await freshTarget(null);
+    await restoreBackup(candidate, prefs());
+    const restored = await learningConnection();
+    const resumed = restored.store.course;
+    expect(resumed.current('sv', lesson.id)).toEqual(reveal);
+    expect(inventory(restored.db, [...cardsTables, ...courseTables])).toEqual(before);
+    const done = walkLesson(resumed, reveal);
+    const suggestion = lesson.exercises.find((e) =>
+      e.id.endsWith(freeTime ? 'games-suggest-an-evening' : 'free-evening-answer-the-friend'),
+    )!;
+    expect(resumed.latest(done, suggestion.id)?.outcome).toMatchObject({
+      assisted: false,
+      assistedDimensions: [freeTime ? 'Hour' : 'Time'],
+      capability: { result: 'demonstrated' },
+    });
+    expect(resumed.freshCheckpoint(done)).toBe(false);
+    expect(resumed.freshCheckpoint(done, freeTime ? 'own-plan-statement' : 'past-denial')).toBe(true);
+    if (!freeTime) expect(resumed.freshCheckpoint(done, 'date-first-recap', 'Date-first order')).toBe(true);
     expect((await pick((await createBackup(prefs())).file.uri))!.header.version).toBe(3);
   },
   45_000,

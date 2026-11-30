@@ -90,7 +90,7 @@ These are **explicitly authored teaching forms**, not the output of a general mo
 | `grammar.daily-life.frequency-placement` | `aina`, `usein`, `joskus` used naturally with known first-person verbs | Score only when target actually retrieved |
 | `phrase.daily-life.kello-on-hour` | `Kello on {hour}.` reusable production pattern | Can score phrase once for a focused clock utterance |
 | `phrase.daily-life.mita-kello-on` | `Mitä kello on?` fixed **recognition** chunk, without teaching `mitä` case | Recognition-only |
-| `phrase.daily-life.naehdaan-huomenna` | `Nähdään huomenna!` entirely **new recognition chunk**, not REVIEW: absent from approved Unit 1–5 source specs | No required production / no separate grammar paradigms |
+| `phrase.daily-life.nahdaan-huomenna` | `Nähdään huomenna!` entirely **new recognition chunk**, not REVIEW: absent from approved Unit 1–5 source specs | No required production / no separate grammar paradigms |
 | `Herään …`, `Nukun …`, `Maanantaina …`, `Lähden …` | Examples/forms of existing lemmas plus temporal expressions, **not duplicate independent familiarity records** | Score correct lemma/form or explicit grammar as appropriate |
 | `Teen tämän usein.` | Fixed illustrative sentence with previously encountered `tehdä/tämä`; `tämän` not independently productive | **Recognition/example only**, no independent phrase knowledge |
 
@@ -313,7 +313,7 @@ Every exercise below has `sourceType: original`, `editorialStatus: needs_review`
 
 ### Lesson completion
 
-**Ready to continue:** “You can recognise morning and evening and say when you wake or sleep.” 19 required LessonSteps; 14 required exercise records; one two-pair matching board produces an additional matching decision. Not sure is a valid attempt; no perfect score or permanent mastery claim. **Next:** Lesson 6.2 — Eat, drink, today, tomorrow. Any incorrect target enters the *existing* scheduled Review rules, not a second practice engine.
+**Ready to continue:** “You practised recognising morning and evening and saying when you wake or sleep.” 19 required LessonSteps; 14 required exercise records; one two-pair matching board produces an additional matching decision. Not sure is a valid attempt; no perfect score or permanent mastery claim. **Next:** Lesson 6.2 — Eat, drink, today, tomorrow.
 
 ## Lesson 6.2 — Eat, drink, today, tomorrow
 
@@ -505,7 +505,7 @@ All records: `sourceType: original`, `editorialStatus: needs_review`, `reviewedB
 
 ### Lesson completion
 
-**Headline:** “Food, drink, today and tomorrow.” **Copy:** “You can use the taught forms syön and juon with familiar foods and say whether something happens today or tomorrow.” 21 required steps, 14 required exercise records, 2 matching decisions. Completing the lesson doesn't imply mastery of all food and time expressions. **Next:** Lesson 6.3 — What time is it? **Resume:** after B05 if needed.
+**Headline:** “Food, drink, today and tomorrow.” **Copy:** “You practised using syön and juon with familiar foods and saying whether something happens today or tomorrow.” 21 required steps, 14 required exercise records, 2 matching decisions. Completing the lesson doesn't imply mastery of all food and time expressions. **Next:** Lesson 6.3 — What time is it? **Resume:** after B05 if needed.
 
 ## Lesson 6.3 — What time is it?
 
@@ -712,7 +712,7 @@ All: `sourceType: original`, `editorialStatus: needs_review`, `learningLanguage:
 
 ### Lesson completion
 
-**Headline:** “The clock makes sense.” **Copy:** “You can tell whole-hour times and use a simple kello expression to say when you wake up.” 20 required steps, 15 required exercise records, 3 matching decisions. Only 1–5 require unrestricted typed number production; 6–10 stay recognition. **Next:** Lesson 6.4 — Monday to Thursday.
+**Headline:** “Whole-hour times.” **Copy:** “You practised telling whole-hour times and using kello to say when you wake up.” 20 required steps, 15 required exercise records, 3 matching decisions. Only 1–5 require unrestricted typed number production; 6–10 stay recognition. **Next:** Lesson 6.4 — Monday to Thursday.
 
 ## Lesson 6.4 — Monday to Thursday
 
@@ -928,7 +928,7 @@ Each exercise carries `editorialStatus: needs_review` and `sourceType: original`
 
 ### Lesson completion
 
-**Headline:** “Four days, two ways to say them.” **Copy:** “You can name Monday to Thursday and understand how Finnish expresses something happening on one of those days.” 19 required steps, 16 exercises, 4 matching decisions. **Next:** Lesson 6.5 — Friday to Sunday. No perfect-score gate and no false recurring-every-week grammar claim.
+**Headline:** “Four days, two ways to say them.” **Copy:** “You practised naming Monday to Thursday and saying when something happens on one of those days.” 19 required steps, 16 exercises, 4 matching decisions. **Next:** Lesson 6.5 — Friday to Sunday. No perfect-score gate and no false recurring-every-week grammar claim.
 
 ## Lesson 6.5 — Friday to Sunday
 
@@ -1140,7 +1140,7 @@ All are `fi`/`sourceType: original`/`editorialStatus: needs_review`; determinist
 
 ### Lesson completion
 
-**Headline:** “A whole week, a simple plan.” **Copy:** “You now know all seven weekdays and can use lähden to describe setting off.” **Required steps:** 19; **optional spoken note:** 1; **required exercises:** 16; **matching pair decisions:** 7. Completion is not permanent mastery. **Next:** Lesson 6.6 — How often?
+**Headline:** “A whole week, a simple plan.” **Copy:** “You practised naming all seven weekdays and using lähden to describe setting off.” **Required steps:** 19; **optional spoken note:** 1; **required exercises:** 16; **matching pair decisions:** 7. Completion is not permanent mastery. **Next:** Lesson 6.6 — How often?
 
 ## Lesson 6.6 — How often?
 
@@ -1365,7 +1365,7 @@ Lähden perjantaina.`. This multiline task is capability evidence only: `scoredT
 
 **G11–G17 assessment traces:** G11 wake-up time; G12 morning activity; G13 on-Wednesday comprehension; G14 sometimes-frequency sentence; G15 restricted three-line mini-routine; G16 integrates an authored weekday/time/frequency sentence with supplied tiles; G17 independent “often” retrieval. This directly evidences all five required blueprint abilities while distinguishing independent production from guided construction. G15 tests integrated capability only; do not emit seven simultaneous vocabulary-knowledge successes because familiar phrases appear together.
 
-**Completion headline:** “A small part of your day, in Finnish.” **Copy:** “You can now tell a whole-hour time, say what you do in the morning, recognise weekdays and describe how often familiar activities happen. These skills will become stronger as your vocabulary returns in Review.” **No permanent-mastery claim.** Unit 6 contains 21 new production lemmas and seven recognition-only items; its six lessons can finish after attempted checkpoints, even with incorrect or Not sure answers. **Next:** Unit 7 — People & descriptions. **Optional Flashcards/Word Match:** still separate from the scheduled-review queue.
+**Completion headline:** “A small part of your day, in Finnish.” **Copy:** “You practised whole-hour times, morning routines, weekdays and saying how often familiar activities happen. You can revisit taught words and phrases in the Library.” **No permanent-mastery claim.** Unit 6 contains 21 new production lemmas and seven recognition-only items; its six lessons can finish after attempted checkpoints, even with incorrect or Not sure answers. **Next:** Unit 7 — People & descriptions. **Optional Flashcards/Word Match:** still separate from the scheduled-review queue.
 
 ## Part III — Standalone scheduled-Review variants
 

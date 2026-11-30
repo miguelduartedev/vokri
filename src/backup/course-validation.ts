@@ -518,6 +518,9 @@ function inspectInteraction(
             raw,
             earlier,
             !!supportSource && exposed.has(a.courseId + '/' + supportSource),
+            ex.dimensionSupport?.flatMap(({ exerciseId, dimensions }) =>
+              exposed.has(a.courseId + '/' + exerciseId) ? dimensions : [],
+            ),
           );
         }
         check(equal(outcomeSchema.parse(JSON.parse(row.outcome)), outcomeSchema.parse(last)));

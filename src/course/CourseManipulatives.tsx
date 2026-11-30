@@ -58,7 +58,9 @@ export function Construction({
               onPress={() => act({ type: 'tokens', tokens: selected.filter((t) => t !== id) })}
               style={{ flexGrow: 1, maxWidth: '100%' }}
             >
-              <Type variant="section">{label(id)}</Type>
+              <Type variant="section">
+                {ex.capitalizeFirst && i === 0 ? label(id).replace(/^./u, (first) => first.toUpperCase()) : label(id)}
+              </Type>
             </Control>
             {!cp.pending && selected.length > 1 && (
               <>

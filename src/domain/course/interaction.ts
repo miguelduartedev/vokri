@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { assessPlan } from './plan-answer';
 import { checkpointVariant, type CourseUnit } from './schema';
 
 export type Lesson = CourseUnit['lesson'];
@@ -191,6 +192,7 @@ export function evaluate(
   raw: string | null,
   previousFeedback: boolean,
   priorSupport = false,
+  suppliedDimensions: readonly string[] = [],
 ): Outcome {
   if (expectedId !== exercise.id || exercise.lessonId !== lesson.id)
     throw new Error('This exercise has changed.');
@@ -211,6 +213,13 @@ export function evaluate(
 
   const normalize = (v: string) => {
     if (choice) return v;
+    if (exercise.kind === 'text_input' && exercise.lineCount) {
+      return v
+        .trim()
+        .split(/\r\n|[\r\n]/u)
+        .map((line) => normalizeResponse(line, lesson.normalization))
+        .join('\n');
+    }
     const answer = normalizeResponse(v, lesson.normalization);
     if (!exercise.purchaseOrder) return answer;
     return answer
@@ -229,6 +238,10 @@ export function evaluate(
   const meeting =
     raw !== null && exercise.kind === 'text_input' && exercise.meetingReply
       ? meetingReply(raw, exercise.meetingReply)
+      : undefined;
+  const plan =
+    raw !== null && exercise.kind === 'text_input' && exercise.planSuggestion
+      ? assessPlan(answer, exercise.planSuggestion)
       : undefined;
   const keyed = (map?: Record<string, string>, value = answer) =>
     Object.entries(map ?? {}).find(([k]) => normalize(k) === value)?.[1];
@@ -264,6 +277,11 @@ export function evaluate(
       },
     ]),
   );
+  const matchesKey =
+    (exercise.kind !== 'text_input' ||
+      !exercise.lineCount ||
+      answer.split('\n').length === exercise.lineCount) &&
+    exercise.accepted.some((key) => normalize(key) === answer);
   let kind: Outcome['classification'], feedback: string;
   if (raw === null) {
     kind = 'not_sure';
@@ -275,7 +293,7 @@ export function evaluate(
         ? [...slotEvidence.values()].every((slot) => slot.evidence === 'demonstrated')
         : meeting
           ? meeting.dimensions.Place === 'demonstrated' && meeting.dimensions.Hour === 'demonstrated'
-          : exercise.accepted.some((a) => normalize(a) === answer)
+          : plan?.accepted || matchesKey
   ) {
     kind = 'accepted';
     feedback = fb.correct;
@@ -293,10 +311,17 @@ export function evaluate(
     component ||
     choice ||
     meeting ||
+    plan ||
     exercise.kind === 'token_build'
   ) {
     kind = 'conflict';
-    feedback = keyed(fb.specific) ?? meetingCorrection ?? component ?? fb.other ?? model;
+    feedback =
+      keyed(fb.specific) ??
+      (plan?.feedbackKey ? keyed(fb.specific, normalize(plan.feedbackKey)) : undefined) ??
+      meetingCorrection ??
+      component ??
+      fb.other ??
+      model;
   } else {
     kind = 'unresolved';
     feedback = fb.other ?? model;
@@ -308,11 +333,11 @@ export function evaluate(
       : 'written_recognition'
     : assisted
       ? 'supported_production'
-      : exercise.kind === 'token_build'
+      : exercise.kind === 'token_build' || (exercise.kind === 'text_input' && exercise.guidedInput)
         ? 'guided_construction'
         : exercise.kind === 'transform'
           ? 'transformation'
-          : exercise.suppliedCue || exercise.demand === 'cued recall'
+          : exercise.suppliedCue || ['cued recall', 'cued_recall'].includes(exercise.demand)
             ? 'cued_retrieval'
             : 'independent_retrieval';
   const evidence =
@@ -322,8 +347,15 @@ export function evaluate(
         ? 'difficulty'
         : 'unverified';
   const dimensions: Outcome['dimensions'] =
-    raw === null ? undefined : (meeting?.dimensions ?? exercise.dimensionsByAnswer?.[answer]);
-  const supportedDimension = exercise.supportFrom?.dimension ?? 'Known noun form';
+    raw === null
+      ? undefined
+      : (meeting?.dimensions ?? exercise.dimensionsByAnswer?.[answer] ?? plan?.dimensions);
+  const supportedDimensions = [
+    ...new Set([
+      ...suppliedDimensions,
+      ...(priorSupport ? [exercise.supportFrom?.dimension ?? 'Known noun form'] : []),
+    ]),
+  ].filter((dimension) => dimensions?.[dimension] === 'demonstrated');
   return {
     classification: kind,
     feedback,
@@ -351,9 +383,7 @@ export function evaluate(
       : dimensions
         ? { dimensions }
         : {}),
-    ...(priorSupport && dimensions?.[supportedDimension] === 'demonstrated'
-      ? { assistedDimensions: [supportedDimension] }
-      : {}),
+    ...(supportedDimensions.length ? { assistedDimensions: supportedDimensions } : {}),
     observations: exercise.scored.map((target) => ({
       target,
       evidence:
@@ -364,7 +394,7 @@ export function evaluate(
         : {}),
       ...slotEvidence.get(target),
       modality: mode,
-      assisted,
+      assisted: assisted || suppliedDimensions.includes(exercise.targetDimensions?.[target] ?? ''),
     })),
     canRetry: kind !== 'accepted',
     canContinue: true,

@@ -208,7 +208,8 @@ function Interaction({
   const copy = unitCompletionCopy(unit.language, unit.unitId);
 
   const fresh = unitDone && copy.fresh && course.freshCheckpoint(a);
-  const separateTurn = copy.independentTurn;
+  const separateTurns: NonNullable<typeof copy.independentTurns> =
+    copy.independentTurns ?? (copy.independentTurn ? [copy.independentTurn] : []);
   const practiceAction =
     step.kind === 'checkpoint' && step.routes?.alternateInPractice && !fresh
       ? copy.practice
@@ -373,8 +374,10 @@ function Interaction({
               {unitDone && copy.fresh && !practiceAction && (
                 <Type>{fresh ? copy.fresh : copy.practice}</Type>
               )}
-              {unitDone && separateTurn && course.freshCheckpoint(a, separateTurn.turn) && (
-                <Type>{separateTurn.copy}</Type>
+              {unitDone && separateTurns.map(({ turn, copy, dimension }) =>
+                course.freshCheckpoint(a, turn, dimension) && (
+                  <Type key={turn}>{copy}</Type>
+                ),
               )}
               {!!summary?.forms.length && (
                 <Surface>
@@ -385,8 +388,7 @@ function Interaction({
               <Type color={colors.secondary}>
                 Lesson {position.unit}.{position.lesson} · {summary?.count} exercises practised
               </Type>
-              {unitDone &&
-                copy.references?.map(({ title, lines }) => (
+              {(unitDone ? copy.references : lesson.completion.references)?.map(({ title, lines }) => (
                   <View key={title} style={{ gap: 6 }}>
                     <Button
                       variant="secondary"
@@ -484,7 +486,7 @@ function Interaction({
                         placeholderTextColor={colors.secondary}
                         editable={!cp.pending}
                         value={draft}
-                        multiline={ex.kind === 'text_input' && !!ex.labelSlots}
+                        multiline={ex.kind === 'text_input' && !!(ex.labelSlots || ex.lineCount)}
                         autoCapitalize="none"
                         autoCorrect={false}
                         spellCheck={false}
@@ -502,7 +504,8 @@ function Interaction({
                           borderWidth: 1,
                           borderRadius: 10,
                           padding: 14,
-                          minHeight: 52,
+                          minHeight: ex.kind === 'text_input' && ex.lineCount ? 26 * ex.lineCount + 28 : 52,
+                          textAlignVertical: ex.kind === 'text_input' && (ex.labelSlots || ex.lineCount) ? 'top' : undefined,
                           fontSize: 18,
                           fontFamily: fonts ? 'Inter' : undefined,
                         }}
