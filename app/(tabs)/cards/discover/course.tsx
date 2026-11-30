@@ -20,7 +20,7 @@ export default function CourseWords() {
     !active ||
     language !== active ||
     typeof unit !== 'string' ||
-    !unitLessons(active).some((u) => u.unitId === unit)
+    !unitLessons(active, unit).length
   )
     return <Redirect href={cardsRoutes.discover} />;
   return (
@@ -43,7 +43,7 @@ function Words({
   const { colors } = useTheme(),
     [query, change] = useState('');
   const rows = reachedWords(language, unitId, store.course.encounters(language)),
-    unit = unitLessons(language).find((u) => u.unitId === unitId)!;
+    unit = unitLessons(language, unitId)[0];
   const filtered = rows.filter(({ item, forms }) =>
     [item.displayForm, item.english, ...forms.flatMap((r) => [r.title, r.meaning])].some((t) =>
       normalizeSearch(t).includes(normalizeSearch(query)),
@@ -77,10 +77,15 @@ function Words({
         <SearchField query={query} change={change} label="Search course words" />
         {filtered.map(({ item, forms }) => (
           <View key={item.wordId} style={{ gap: 8, paddingBottom: 12 }}>
-            <ActionRow title={item.displayForm} detail={item.english} onPress={() => open(item)} />
+            <ActionRow
+              title={item.displayForm}
+              detail={'Cards · ' + item.english}
+              onPress={() => open(item)}
+            />
             {forms.map((ref) => (
               <Type key={ref.id} color={colors.secondary}>
                 {ref.title} · {ref.meaning}
+                {ref.role === 'recognition' ? ' · recognition' : ''}
               </Type>
             ))}
             {enrolled.has(item.wordId) ? (

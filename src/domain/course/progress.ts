@@ -1,6 +1,6 @@
 import type { LearningLanguage } from '../languages';
 import type { Outcome, Exercise } from './interaction';
-import { unitLessons } from './index';
+import { courseLessons } from './index';
 
 export interface EvidenceRow {
   lessonId: string;
@@ -10,6 +10,15 @@ export interface EvidenceRow {
   createdAt: number;
 }
 const capabilityNames: Record<string, string> = {
+  'two-fact-introduction': 'Write a language and location introduction',
+  'checkpoint-refer-back': 'Refer back to a known item',
+  'checkpoint-who': 'Build a person question',
+  'checkpoint-woman': 'Recall a word for a person',
+  'checkpoint-speak': 'Write a taught language expression',
+  'checkpoint-live': 'Write a taught location expression',
+  'checkpoint-ask-language': 'Ask whether someone speaks Finnish',
+  'checkpoint-negative': 'Make a familiar statement negative',
+  'checkpoint-integrated-intro': 'Arrange a four-sentence introduction',
   'greet-and-introduce': 'Greet and introduce yourself',
   'polite-thanks': 'Thank someone',
   'person-distinction': 'Distinguish the speaker and listener',
@@ -67,7 +76,13 @@ function describe(row: EvidenceRow, ex: Exercise) {
     case 'independent_retrieval':
       return 'You wrote ' + written + ' without a hint.';
     case 'guided_construction':
-      return 'You constructed ' + model + ' using supplied words.';
+      return (
+        'You constructed ' +
+        model +
+        (ex.capability === 'checkpoint-integrated-intro'
+          ? ' using four supplied sentences.'
+          : ' using supplied words.')
+      );
     case 'transformation':
       return 'You adapted the supplied sentence and wrote ' + written + '.';
     case 'supported_recognition':
@@ -84,7 +99,7 @@ export function practicalProgress(language: LearningLanguage, rows: EvidenceRow[
     revisit = [];
   const used = new Set<string>(),
     settled = new Set<string>();
-  const lessons = unitLessons(language);
+  const lessons = courseLessons(language);
   for (const row of rows) {
     const unit = lessons.find((u) => u.lesson.id === row.lessonId),
       ex = unit?.lesson.exercises.find((e) => e.id === row.exerciseId);

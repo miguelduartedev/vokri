@@ -47,6 +47,8 @@ const exercise = z.object({
     .record(text, z.record(text, z.enum(['demonstrated', 'difficulty', 'unverified'])))
     .optional(),
   demand: text,
+  difficulty: text.optional(),
+  suppliedCue: z.literal(true).optional(),
   prompt: text,
   stimulus: text.nullable(),
   hint: text.nullable(),
@@ -93,6 +95,7 @@ export const exerciseSchema = z.discriminatedUnion('kind', [
   }),
   exercise.extend({
     kind: z.literal('matching'),
+    showBoardSummary: z.boolean().optional(),
     capacity: z.int().min(1).max(12),
     pairs: z
       .array(
@@ -106,6 +109,7 @@ export const exerciseSchema = z.discriminatedUnion('kind', [
           sense: text,
           feedback: text,
           confirmation: text.optional(),
+          reveal: text.optional(),
         }),
       )
       .min(2)
@@ -134,7 +138,16 @@ export const unitSchema = z.object({
     z.object({
       languageId: z.enum(['fi', 'sv']),
       wordId: text,
-      teachingForms: z.array(z.object({ form: text, sense: text })).optional(),
+      teachingForms: z
+        .array(
+          z.object({
+            form: text,
+            sense: text,
+            stepId: text.optional(),
+            role: z.enum(['recognition', 'production']).optional(),
+          }),
+        )
+        .optional(),
       sense: text,
       form: text,
       role: z.enum(['recognition', 'production', 'support']),
@@ -247,7 +260,10 @@ export function validateUnit(unit: CourseUnit) {
       s.promotions?.some(
         (id) =>
           !s.encounters.includes(id) ||
-          !unit.vocabulary.some((w) => w.wordId === id && w.role === 'recognition'),
+          !(
+            unit.vocabulary.some((w) => w.wordId === id && w.role === 'recognition') ||
+            unit.phrases.some((p) => p.id === id && p.role === 'recognition')
+          ),
       )
     )
       throw Error('Invalid encounter promotion ' + s.id);

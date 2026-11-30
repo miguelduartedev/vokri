@@ -1,7 +1,7 @@
 import { Redirect, useLocalSearchParams } from 'expo-router';
 import { useLanguage } from '@/cards/discover-controls';
 import { LessonRunner } from '@/course/LessonRunner';
-import { unitLessons } from '@/domain/course';
+import { courseLessons } from '@/domain/course';
 
 export default function LearnRoute() {
   const language = useLanguage();
@@ -9,7 +9,7 @@ export default function LearnRoute() {
   if (
     !language ||
     p.language !== language ||
-    !unitLessons(language).some(
+    !courseLessons(language).some(
       (u) => u.lesson.id === p.lessonId && u.lesson.availability === 'playable',
     )
   )

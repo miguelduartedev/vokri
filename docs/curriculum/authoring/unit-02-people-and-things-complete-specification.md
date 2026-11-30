@@ -245,7 +245,8 @@ All steps required except the optional spoken note, with ID prefix `step.people-
 ### Lesson completion
 
 **Headline:** “A few ways to point.”  
-**Supporting copy:** “You can now refer to something nearby, point something out farther away, and ask **Mikä tämä on?**. You'll use those words with people next.”  
+**Supporting copy:** “You've practised referring to something nearby, pointing something out farther away, and asking **Mikä tämä on?** You'll use those words with people next.”
+
 **What counts:** all required instructional steps visited and A01–A11 (including A10/A11 in the checkpoint) attempted or explicitly marked Not sure. No perfect-score barrier. **Review:** `vocab.tama`, `vocab.tuo`, `vocab.se`, `vocab.mika` and `phrase.mika-tama-on` become eligible as encountered, but only after editorial approval and the existing scheduler’s due logic. No awareness-only note is scored. **Next:** learn to ask **who** someone is.
 
 
@@ -415,7 +416,7 @@ All steps are required; the spoken note following the table is optional and reco
 
 ### Lesson completion and handoff
 
-**Headline:** “You can ask about someone.” **Copy:** “You can ask **Kuka hän on?** and recognise basic words for people. Some group pronouns are here for recognition; you don't need to write them yet.” **Completion:** all required steps visited; B01–B13, including B12–B13 checkpoint, attempted or answered Not sure; no perfection gate. **Review:** the six production targets and fixed question chunk become eligible from their formal encounters (subject to existing scheduled Review/editorial gating). Recognition-only `me, te, he, ystävä` are comprehension-only. **Next:** name languages and say which one you speak.
+**Headline:** “Asking about someone.” **Copy:** “You've practised asking **Kuka hän on?** and recognising basic words for people. Some group pronouns are here for recognition; you don't need to write them yet.” **Completion:** all required steps visited; B01–B13, including B12–B13 checkpoint, attempted or answered Not sure; no perfection gate. **Review:** the six production targets and fixed question chunk become eligible from their formal encounters (subject to existing scheduled Review/editorial gating). Recognition-only `me, te, he, ystävä` are comprehension-only. **Next:** name languages and say which one you speak.
 
 
 ## Lesson 2.3 — Finnish and English
@@ -583,7 +584,7 @@ Every step required. The step ID prefix is `step.people-and-things.finnish-and-e
 
 ### Lesson completion and review handoff
 
-**Headline:** “A little more about you.” **Copy:** “You can now say **Puhun suomea** and **Puhun englantia**, and tell the difference between a language and a person. Next you'll add where you live.” **Completion:** all required steps and C01–C13, including C12/C13 checkpoint, attempted or answered Not sure; no perfect score. **New Review-eligible targets:** the five production lemmas (after introduction) and the encountered phrase targets, with their own review-eligible exercise records. Recognition `vocab.hyvin` and `vocab.maa` receive comprehension-only outcomes. `Puhutko suomea?` is a fixed recognition item at this stage, not a production test of `-ko/-kö`.
+**Headline:** “A little more about you.” **Copy:** “You've practised **Puhun suomea** and **Puhun englantia** and explored the difference between a language and a person. Next you'll add where you live.” **Completion:** all required steps and C01–C13, including C12/C13 checkpoint, attempted or answered Not sure; no perfect score. **New Review-eligible targets:** the five production lemmas (after introduction) and the encountered phrase targets, with their own review-eligible exercise records. Recognition `vocab.hyvin` and `vocab.maa` receive comprehension-only outcomes. `Puhutko suomea?` is a fixed recognition item at this stage, not a production test of `-ko/-kö`.
 
 
 ## Lesson 2.4 — Where you live
@@ -704,7 +705,7 @@ All IDs use prefix `step.people-and-things.where-you-live.`. Required exercise o
 
 ### Lesson completion
 
-**Headline:** “One more detail about you.” **Copy:** “You can now say **Asun Suomessa** and combine it with **Puhun suomea**. In the next lesson, you'll ask yes/no questions and make a simple negative statement.” **Completion:** all required steps and D01–D09, including D08/D09 checkpoint, attempted or explicitly Not sure. No perfect-score threshold. **Review:** `vocab.asua` and `phrase.asun-suomessa` become Review-eligible after formal encounter; D07 is capability-only and does not silently score both phrases. `Suomessa` is an authored phrase form rather than a newly invented vocabulary lemma. **Next:** questions and no.
+**Headline:** “One more detail about you.” **Copy:** “You've practised **Asun Suomessa** alongside **Puhun suomea**. In the next lesson, you'll ask yes/no questions and make a simple negative statement.” **Completion:** all required steps and D01–D09, including D08/D09 checkpoint, attempted or explicitly Not sure. No perfect-score threshold. **Review:** `vocab.asua` and `phrase.asun-suomessa` become Review-eligible after formal encounter; D07 is capability-only and does not silently score both phrases. `Suomessa` is an authored phrase form rather than a newly invented vocabulary lemma. **Next:** questions and no.
 
 
 ## Lesson 2.5 — Questions and no
@@ -902,7 +903,7 @@ Step IDs use prefix `step.people-and-things.questions-and-no.` followed by suffi
 
 **End-of-unit checkpoint:** E09–E16 is the complete eight-part capability assessment inside Lesson 2.5, rather than a sixth lesson. It samples a demonstrative, a person question, a people word, a language expression, a living-location expression, a yes/no question, a negative statement and an integrated introduction reusing Unit 1. Recognition-only items receive their own exercises and review candidates without mandatory productive writing.
 
-**Completion headline:** “You can say a little more.” **Supporting learner copy:** “You have practised talking about people and things, asking simple questions, and telling someone which language you speak and where you live. Some words and patterns will come back in Review.” **Completion rule:** every required teaching step visited, exercises E01–E16 attempted or explicitly marked Not sure, checkpoint attempted; no perfect-score requirement. A unit may be completed before its capability state becomes comfortable. **Review:** encountered and editorially approved scored targets only, using the existing scheduler. Optional Flashcards/Word Match do not clear due items or award course completion. **Next:** Unit 3 expands everyday actions.
+**Completion headline:** “People & Things complete.” **Supporting learner copy:** “You have practised talking about people and things, asking simple questions, and telling someone which language you speak and where you live. You can revisit these words and expressions in the Library.” **Completion rule:** every required teaching step visited, exercises E01–E16 attempted or explicitly marked Not sure, checkpoint attempted; no perfect-score requirement. A unit may be completed before its capability state becomes comfortable. **Review:** encountered and editorially approved scored targets only, using the existing scheduler. Optional Flashcards/Word Match do not clear due items or award course completion. **Next:** Unit 3 expands everyday actions.
 
 
 ## Part III — Independent scheduled-Review variants

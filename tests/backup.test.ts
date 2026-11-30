@@ -626,7 +626,7 @@ it.each([false, true])(
     expect(output.header).toMatchObject({
       version: 3,
       databaseVersion: 6,
-      courseRevisions: { fi: 3, sv: 3 },
+      courseRevisions: { fi: 4, sv: 3 },
     });
     const current = (await pick(output.file.uri))!;
     // Opening-only V03 snapshots carry a revision-2 envelope and original v1 cursors.
@@ -811,7 +811,9 @@ it.each([
     await restoreBackup(original, prefs());
     const restored = await learningConnection();
     expect(inventory(restored.db, allTables)).toEqual(expected);
-    expect(restored.store.course.recommended(language).lesson.id).toBe(lesson.id);
+    expect(restored.store.course.recommended(language).lesson.id).toBe(
+      language === 'fi' && scenario === 'complete' ? unitLessons('fi', 'unit.people-and-things')[0].lesson.id : lesson.id,
+    );
   },
 );
 it('restores all sixteen tables and the open day target, with no write from a retired study owner', async () => {
@@ -914,3 +916,88 @@ it.each([
   expect(db.getAllSync('SELECT ms FROM study_time')).toEqual([{ ms: 1234 }]);
   expect(await AsyncStorage.getItem(journal)).toBeNull();
 });
+it.each([
+  'V05 complete Hello',
+  'draft',
+  'tokens',
+  'matching',
+  'transform feedback',
+  'final checkpoint',
+])(
+  'restores %s under the original lesson revision and preserves every learner table',
+  async (scenario) => {
+    const { store, db } = await learningConnection();
+    const { course } = store;
+    bilingualInventory(store);
+    const day = store.time.state().openDay;
+    store.time.setGoal('2020-01-10', 25);
+    store.time.credit(
+      1,
+      [{ day: '2020-01-10', language: 'sv', activity: 'review', ms: 9000 }],
+      '2020-01-10',
+    );
+    store.time.setGoal(day, 15);
+    for (const u of unitLessons('fi')) walkLesson(course, course.begin('fi', u.lesson.id));
+    participate(course, 'sv', (a) => a.checkpoint.pending);
+    const next = unitLessons('fi', 'unit.people-and-things');
+    const last = ['transform feedback', 'final checkpoint'].includes(scenario) ? 4 : 0;
+    if (scenario !== 'V05 complete Hello') {
+      for (const u of next.slice(0, last)) walkLesson(course, course.begin('fi', u.lesson.id));
+      const lesson = next[last].lesson;
+      const a = walkLesson(course, course.begin('fi', lesson.id), (a) => {
+        const cp = a.checkpoint,
+          ex = exerciseAt(lesson, cp.stepId, cp.child);
+        switch (scenario) {
+          case 'draft':
+            return ex?.kind === 'text_input' && !cp.pending;
+          case 'tokens':
+            return ex?.kind === 'token_build' && !cp.pending;
+          case 'matching':
+            return !!cp.board?.resolved.length && !cp.pending;
+          case 'transform feedback':
+            return ex?.kind === 'transform' && cp.pending;
+          default:
+            return cp.stepId.endsWith('.checkpoint') && cp.child === 3 && cp.pending;
+        }
+      });
+      const ex = exerciseAt(lesson, a.checkpoint.stepId, a.checkpoint.child)!;
+      if (scenario === 'draft') course.draft(a, 'täm');
+      if (scenario === 'tokens' && ex.kind === 'token_build')
+        course.act(a, { type: 'tokens', tokens: [ex.sequences[0][0]] });
+    }
+    const tables = [
+      ...cardsTables,
+      ...courseTables,
+      'study_clock',
+      'study_goal_history',
+      'study_time',
+    ];
+    const expected = inventory(db, tables);
+    const expectedAttempt = course.current('fi');
+    const output = await createBackup(prefs());
+    if (output.header.version !== 3) throw Error('Expected current envelope');
+    let candidate = (await pick(output.file.uri))!;
+    if (scenario === 'V05 complete Hello') {
+      const old = await packageSnapshot(candidate.db, {
+        ...output.header,
+        courseRevisions: { fi: 3, sv: 3 },
+      });
+      candidate = (await pick(old.file.uri))!;
+      expect(candidate.courseRevisionChanged).toBe(true);
+    }
+    if (scenario === 'draft') {
+      const staged = testDatabase(fileURLToPath(candidate.db.uri));
+      staged.runSync("UPDATE course_encounters SET role='recognition' WHERE target='vocab.tama'");
+      staged.closeSync();
+      const changed = await packageSnapshot(candidate.db, output.header);
+      await expect(pick(changed.file.uri)).rejects.toThrow();
+      candidate = (await pick(output.file.uri))!;
+    }
+    await freshTarget(null);
+    await restoreBackup(candidate, prefs());
+    const restored = await learningConnection();
+    expect(inventory(restored.db, tables)).toEqual(expected);
+    expect(restored.store.course.current('fi')).toEqual(expectedAttempt);
+    expect(restored.store.course.recommended('fi').lesson.id).toBe(next[last].lesson.id);
+  },
+);

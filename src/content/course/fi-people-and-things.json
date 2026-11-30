@@ -1,0 +1,4816 @@
+{
+  "language": "fi",
+  "courseId": "course.fi",
+  "stageId": "stage.a1-foundations",
+  "unitId": "unit.people-and-things",
+  "unitTitle": "People & Things",
+  "source": {
+    "manuscript": "docs/curriculum/authoring/unit-02-people-and-things-complete-specification.md",
+    "manuscriptRevision": "1.0-authoring",
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri People & Things manuscript and curated Finnish vocabulary registry."
+  },
+  "vocabulary": [
+    {
+      "languageId": "fi",
+      "wordId": "vocab.ei",
+      "form": "ei",
+      "sense": "no (short reply)",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "ei",
+          "sense": "no (short reply)",
+          "stepId": "step.people-and-things.questions-and-no.ei-introduction"
+        },
+        {
+          "form": "en",
+          "sense": "I do not",
+          "role": "production",
+          "stepId": "step.people-and-things.questions-and-no.ei-introduction"
+        },
+        {
+          "form": "et",
+          "sense": "you do not",
+          "role": "recognition",
+          "stepId": "step.people-and-things.questions-and-no.ei-introduction"
+        },
+        {
+          "form": "ei",
+          "sense": "he/she/it does not",
+          "role": "recognition",
+          "stepId": "step.people-and-things.questions-and-no.ei-introduction"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.se",
+      "form": "se",
+      "sense": "it or that, already mentioned",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.han",
+      "form": "hän",
+      "sense": "one person, regardless of gender",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.tama",
+      "form": "tämä",
+      "sense": "this, in immediate focus",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.tuo",
+      "form": "tuo",
+      "sense": "that, pointed out",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.mika",
+      "form": "mikä",
+      "sense": "what or which",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kuka",
+      "form": "kuka",
+      "sense": "who",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.puhua",
+      "form": "puhua",
+      "sense": "to speak",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "puhua",
+          "sense": "to speak",
+          "stepId": "step.people-and-things.finnish-and-english.speak-verb"
+        },
+        {
+          "form": "puhun",
+          "sense": "I speak",
+          "role": "production",
+          "stepId": "step.people-and-things.finnish-and-english.speak-verb"
+        },
+        {
+          "form": "puhutko",
+          "sense": "do you speak?",
+          "role": "recognition",
+          "stepId": "step.people-and-things.finnish-and-english.hear-the-question"
+        },
+        {
+          "form": "puhut",
+          "sense": "you speak, in the question model",
+          "role": "recognition",
+          "stepId": "step.people-and-things.questions-and-no.question-patterns"
+        },
+        {
+          "form": "puhutko",
+          "sense": "do you speak?",
+          "role": "production",
+          "stepId": "step.people-and-things.questions-and-no.question-patterns"
+        },
+        {
+          "form": "puhu",
+          "sense": "speak, after en",
+          "role": "production",
+          "stepId": "step.people-and-things.questions-and-no.negative-forms"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.asua",
+      "form": "asua",
+      "sense": "to live or reside",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "asua",
+          "sense": "to live or reside",
+          "stepId": "step.people-and-things.where-you-live.asua"
+        },
+        {
+          "form": "asun",
+          "sense": "I live",
+          "role": "production",
+          "stepId": "step.people-and-things.where-you-live.asua"
+        },
+        {
+          "form": "asu",
+          "sense": "live, after en",
+          "role": "production",
+          "stepId": "step.people-and-things.questions-and-no.negative-forms"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.ihminen",
+      "form": "ihminen",
+      "sense": "a person or human",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.mies",
+      "form": "mies",
+      "sense": "a man",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.nainen",
+      "form": "nainen",
+      "sense": "a woman",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.lapsi",
+      "form": "lapsi",
+      "sense": "a child",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.suomalainen",
+      "form": "suomalainen",
+      "sense": "a Finnish person; Finnish",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kieli",
+      "form": "kieli",
+      "sense": "a language",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.suomi",
+      "form": "suomi",
+      "sense": "Finnish (the language)",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "suomi",
+          "sense": "Finnish (the language)",
+          "stepId": "step.people-and-things.finnish-and-english.language-names"
+        },
+        {
+          "form": "Suomi",
+          "sense": "Finland (country name)",
+          "role": "recognition",
+          "stepId": "step.people-and-things.finnish-and-english.language-names"
+        },
+        {
+          "form": "suomea",
+          "sense": "Finnish, in a speaking expression",
+          "role": "production",
+          "stepId": "step.people-and-things.finnish-and-english.puhun-language"
+        },
+        {
+          "form": "Suomessa",
+          "sense": "in Finland, in a location expression",
+          "role": "production",
+          "stepId": "step.people-and-things.where-you-live.living-chunk"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.englanti",
+      "form": "englanti",
+      "sense": "English (the language)",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "englanti",
+          "sense": "English (the language)",
+          "stepId": "step.people-and-things.finnish-and-english.language-names"
+        },
+        {
+          "form": "englantia",
+          "sense": "English, in a speaking expression",
+          "role": "production",
+          "stepId": "step.people-and-things.finnish-and-english.puhun-language"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.me",
+      "form": "me",
+      "sense": "we",
+      "role": "recognition"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.te",
+      "form": "te",
+      "sense": "you (a group or polite singular)",
+      "role": "recognition"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.he",
+      "form": "he",
+      "sense": "they (people)",
+      "role": "recognition"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.ystava",
+      "form": "ystävä",
+      "sense": "a friend",
+      "role": "recognition"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.miten",
+      "form": "miten",
+      "sense": "how",
+      "role": "recognition"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.hyvin",
+      "form": "hyvin",
+      "sense": "well (how well)",
+      "role": "recognition"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.maa",
+      "form": "maa",
+      "sense": "a country or land",
+      "role": "recognition"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase.mika-tama-on",
+      "expression": "Mikä tämä on?",
+      "english": "What is this?",
+      "role": "production"
+    },
+    {
+      "id": "phrase.kuka-han-on",
+      "expression": "Kuka hän on?",
+      "english": "Who is that person?",
+      "role": "production"
+    },
+    {
+      "id": "phrase.puhun-language",
+      "expression": "Puhun suomea. / Puhun englantia.",
+      "english": "I speak Finnish. / I speak English.",
+      "role": "production"
+    },
+    {
+      "id": "phrase.puhutko-suomea",
+      "expression": "Puhutko suomea?",
+      "english": "Do you speak Finnish?",
+      "role": "recognition"
+    },
+    {
+      "id": "phrase.asun-suomessa",
+      "expression": "Asun Suomessa.",
+      "english": "I live in Finland.",
+      "role": "production"
+    },
+    {
+      "id": "phrase.en-puhu-language",
+      "expression": "En puhu suomea. / En puhu englantia.",
+      "english": "I don’t speak Finnish. / I don’t speak English.",
+      "role": "production"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "grammar.demonstratives-tama-tuo-se",
+      "expression": "tämä · tuo · se",
+      "english": "Pointing to something or referring back to it",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.kuka-mika-distinction",
+      "expression": "kuka / mikä",
+      "english": "Asking who a person is or what a thing is",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.han-person-reference",
+      "expression": "hän",
+      "english": "Referring to one person",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.yes-no-ko-ko",
+      "expression": "onko · oletko · puhutko",
+      "english": "Three familiar yes/no questions",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.negative-en",
+      "expression": "en puhu / en asu",
+      "english": "Making a first-person statement negative",
+      "role": "recognition"
+    },
+    {
+      "id": "spoken.tama-taa",
+      "expression": "tää",
+      "english": "Everyday spoken tämä",
+      "role": "recognition"
+    },
+    {
+      "id": "spoken.tuo-toi",
+      "expression": "toi",
+      "english": "Everyday spoken tuo",
+      "role": "recognition"
+    },
+    {
+      "id": "spoken.han-se-colloquial",
+      "expression": "se",
+      "english": "Referring to a person in casual conversation",
+      "role": "recognition"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson.people-and-things.this-that-it",
+      "title": "This, that, it",
+      "objective": "Refer to an object near you, point to something farther away, refer back to something already mentioned, and recognise a basic what-question.",
+      "minutes": [
+        6,
+        9
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.hello.first-review"
+      ],
+      "steps": [
+        {
+          "id": "step.people-and-things.this-that-it.welcome",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "heading",
+              "text": "Here, there, and already known."
+            },
+            {
+              "kind": "text",
+              "text": "You can already introduce yourself. Now you can point to something, refer back to it, and ask what it is."
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.people-and-things.this-that-it.pointing",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "tämä",
+              "translation": "this (something in the speaker’s immediate focus)."
+            },
+            {
+              "kind": "example",
+              "text": "tuo",
+              "translation": "that (often when indicating something farther from the speaker)."
+            },
+            {
+              "kind": "example",
+              "text": "se",
+              "translation": "it/that (often something already known or mentioned)."
+            },
+            {
+              "kind": "text",
+              "text": "These are useful starting patterns, not strict one-word translations. Context matters."
+            }
+          ],
+          "linked": [
+            "vocab.tama",
+            "vocab.tuo",
+            "vocab.se"
+          ],
+          "encounters": [
+            "vocab.tama",
+            "vocab.tuo",
+            "vocab.se"
+          ]
+        },
+        {
+          "id": "step.people-and-things.this-that-it.reference-contrast",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "heading",
+              "text": "A small reference pattern."
+            },
+            {
+              "kind": "text",
+              "text": "Tämä, tuo and se often point differently, but none is a universal translation of English ‘that’. Choose from what the speaker and listener know or are pointing toward; do not treat the words as rigid distance rules."
+            }
+          ],
+          "linked": [
+            "grammar.demonstratives-tama-tuo-se"
+          ],
+          "encounters": [
+            "grammar.demonstratives-tama-tuo-se"
+          ]
+        },
+        {
+          "id": "step.people-and-things.this-that-it.near",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.this-that-it.pointing-near"
+        },
+        {
+          "id": "step.people-and-things.this-that-it.far",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.this-that-it.pointing-across-room"
+        },
+        {
+          "id": "step.people-and-things.this-that-it.already-mentioned",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.this-that-it.already-discussed"
+        },
+        {
+          "id": "step.people-and-things.this-that-it.compare-contexts",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "heading",
+              "text": "In your hand:"
+            },
+            {
+              "kind": "text",
+              "text": "tämä. **Across the room:** tuo. **Already mentioned in conversation:** se."
+            },
+            {
+              "kind": "text",
+              "text": "The situation makes the reference clear; do not decide by the English word ‘that’ alone."
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.people-and-things.this-that-it.spoken-tama-tuo",
+          "kind": "spoken_note",
+          "required": false,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "In everyday speech you may hear **tää** for **tämä** and **toi** for **tuo**. For now, notice these forms. Write the standard forms in your own answers."
+            }
+          ],
+          "linked": [
+            "spoken.tama-taa",
+            "spoken.tuo-toi"
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.people-and-things.this-that-it.match-demonstratives",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.this-that-it.match-references"
+        },
+        {
+          "id": "step.people-and-things.this-that-it.what-word",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "mikä",
+              "translation": "what/which."
+            },
+            {
+              "kind": "text",
+              "text": "Ask about something you do not know. In this unit you will use it in a short, complete question."
+            }
+          ],
+          "linked": [
+            "vocab.mika"
+          ],
+          "encounters": [
+            "vocab.mika"
+          ]
+        },
+        {
+          "id": "step.people-and-things.this-that-it.meaning-mika",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.this-that-it.mika-meaning"
+        },
+        {
+          "id": "step.people-and-things.this-that-it.what-is-this",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "Mikä tämä on?",
+              "translation": "What is this?"
+            },
+            {
+              "kind": "text",
+              "text": "Learn this useful question as a whole. The word **on** belongs to the question here; you do not need the full third-person verb table yet."
+            }
+          ],
+          "linked": [
+            "phrase.mika-tama-on"
+          ],
+          "encounters": [
+            "phrase.mika-tama-on"
+          ]
+        },
+        {
+          "id": "step.people-and-things.this-that-it.retrieve-this",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.this-that-it.write-tama"
+        },
+        {
+          "id": "step.people-and-things.this-that-it.retrieve-that",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.this-that-it.write-tuo"
+        },
+        {
+          "id": "step.people-and-things.this-that-it.retrieve-it",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.this-that-it.write-se"
+        },
+        {
+          "id": "step.people-and-things.this-that-it.extend-question",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "Mikä tuo on?",
+              "translation": "What is that?"
+            },
+            {
+              "kind": "text",
+              "text": "When you point to an object across the room, tuo can replace tämä. This is a small variation on the question you have just met."
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.people-and-things.this-that-it.build-question",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.this-that-it.assemble-mika-tama-on"
+        },
+        {
+          "id": "step.people-and-things.this-that-it.checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "One last look.",
+          "instruction": "Choose the right reference, then recall the question word.",
+          "children": [
+            "ex.people-and-things.this-that-it.checkpoint-distant",
+            "ex.people-and-things.this-that-it.checkpoint-what"
+          ],
+          "linked": [
+            "vocab.mika",
+            "vocab.tama",
+            "vocab.tuo",
+            "vocab.se",
+            "phrase.mika-tama-on"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.people-and-things.this-that-it.pointing-near",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "prompt": "You are holding a card. Which Finnish word points to something in your hand?",
+          "stimulus": "The card is in your hand.",
+          "hint": null,
+          "linked": [
+            "vocab.tama",
+            "vocab.tuo",
+            "vocab.se"
+          ],
+          "scored": [
+            "vocab.tama"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Tämä is a natural choice for something in your immediate focus.",
+            "notSure": "Use tämä for the card in your hand.",
+            "specific": {
+              "b": "Tuo commonly points to something farther away; the card is in your hand.",
+              "c": "Se often refers to something already identified or mentioned. Here you are pointing to the card in your hand."
+            }
+          },
+          "difficulty": "intro",
+          "choices": [
+            {
+              "id": "a",
+              "text": "tämä"
+            },
+            {
+              "id": "b",
+              "text": "tuo"
+            },
+            {
+              "id": "c",
+              "text": "se"
+            }
+          ],
+          "accepted": [
+            "a"
+          ],
+          "lessonId": "lesson.people-and-things.this-that-it"
+        },
+        {
+          "id": "ex.people-and-things.this-that-it.pointing-across-room",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "contextual recognition",
+          "prompt": "You point to a bag across the room. Which word best fits the pointing situation?",
+          "stimulus": "An object across the room, clearly indicated.",
+          "hint": null,
+          "linked": [
+            "vocab.tama",
+            "vocab.tuo",
+            "vocab.se"
+          ],
+          "scored": [
+            "vocab.tuo"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Tuo commonly draws attention to something farther away.",
+            "notSure": "Tuo is a useful choice when pointing across the room.",
+            "specific": {
+              "a": "Se could refer back to a known bag, but this task is about pointing one out across the room.",
+              "c": "Tämä is more typical for something in the speaker’s immediate focus; the bag is farther away."
+            }
+          },
+          "difficulty": "intro",
+          "choices": [
+            {
+              "id": "a",
+              "text": "se"
+            },
+            {
+              "id": "b",
+              "text": "tuo"
+            },
+            {
+              "id": "c",
+              "text": "tämä"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.people-and-things.this-that-it"
+        },
+        {
+          "id": "ex.people-and-things.this-that-it.already-discussed",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "contextual recognition",
+          "prompt": "You and a friend are already talking about a particular item. Which Finnish word often refers back to it?",
+          "stimulus": "An item both speakers have already mentioned.",
+          "hint": null,
+          "linked": [
+            "vocab.tama",
+            "vocab.tuo",
+            "vocab.se"
+          ],
+          "scored": [
+            "vocab.se"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Se often refers to something already known in the conversation.",
+            "notSure": "Se is often ‘it’ or ‘that’ when the thing is already known.",
+            "specific": {
+              "a": "Tämä can point to a current focus, but se is the straightforward reference-back word taught here.",
+              "b": "Tuo can point out something, especially away from the speaker; this is a reference back to an established item."
+            }
+          },
+          "difficulty": "intro",
+          "choices": [
+            {
+              "id": "a",
+              "text": "tämä"
+            },
+            {
+              "id": "b",
+              "text": "tuo"
+            },
+            {
+              "id": "c",
+              "text": "se"
+            }
+          ],
+          "accepted": [
+            "c"
+          ],
+          "lessonId": "lesson.people-and-things.this-that-it"
+        },
+        {
+          "id": "ex.people-and-things.this-that-it.match-references",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "prompt": "Match each short Finnish reference to the situation it is being used for.",
+          "stimulus": "Three independent contexts; all refer to an object, not a person.",
+          "hint": null,
+          "linked": [
+            "vocab.tama",
+            "vocab.tuo",
+            "vocab.se"
+          ],
+          "scored": [
+            "vocab.tama",
+            "vocab.tuo",
+            "vocab.se"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Those three contexts explain why speakers choose different pointing words.",
+            "notSure": "In your hand: tämä. Across the room: tuo. Already mentioned: se.",
+            "specific": {},
+            "other": "Check the situation: near the speaker, farther away, or already mentioned."
+          },
+          "difficulty": "guided",
+          "pairs": [
+            {
+              "id": "tama",
+              "left": "left-tama",
+              "right": "right-tama",
+              "leftText": "tämä",
+              "rightText": "this — in my hand",
+              "target": "vocab.tama",
+              "sense": "this — in my hand",
+              "feedback": "Check the situation: near the speaker, farther away, or already mentioned. tämä — this — in my hand.",
+              "confirmation": "Those three contexts explain why speakers choose different pointing words. tämä — this — in my hand.",
+              "reveal": "In your hand: tämä."
+            },
+            {
+              "id": "tuo",
+              "left": "left-tuo",
+              "right": "right-tuo",
+              "leftText": "tuo",
+              "rightText": "that — pointed out across the room",
+              "target": "vocab.tuo",
+              "sense": "that — pointed out across the room",
+              "feedback": "Check the situation: near the speaker, farther away, or already mentioned. tuo — that — pointed out across the room.",
+              "confirmation": "Those three contexts explain why speakers choose different pointing words. tuo — that — pointed out across the room.",
+              "reveal": "Across the room: tuo."
+            },
+            {
+              "id": "se",
+              "left": "left-se",
+              "right": "right-se",
+              "leftText": "se",
+              "rightText": "it — already mentioned",
+              "target": "vocab.se",
+              "sense": "it — already mentioned",
+              "feedback": "Check the situation: near the speaker, farther away, or already mentioned. se — it — already mentioned.",
+              "confirmation": "Those three contexts explain why speakers choose different pointing words. se — it — already mentioned.",
+              "reveal": "Already mentioned: se."
+            }
+          ],
+          "capacity": 3,
+          "accepted": [
+            "tama",
+            "tuo",
+            "se"
+          ],
+          "lessonId": "lesson.people-and-things.this-that-it",
+          "showBoardSummary": true
+        },
+        {
+          "id": "ex.people-and-things.this-that-it.mika-meaning",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "prompt": "In a question about an unfamiliar object, what does mikä ask?",
+          "stimulus": "mikä?",
+          "hint": null,
+          "linked": [
+            "vocab.mika"
+          ],
+          "scored": [
+            "vocab.mika"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Mikä can ask what something is, or which one is meant.",
+            "notSure": "Mikä asks ‘what?’ or ‘which?’ in the taught object question.",
+            "specific": {
+              "a": "Who? is commonly kuka; that comes in the next lesson.",
+              "c": "This unit uses mikä to ask what something is, not where it is."
+            }
+          },
+          "difficulty": "intro",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Who?"
+            },
+            {
+              "id": "b",
+              "text": "What? / Which?"
+            },
+            {
+              "id": "c",
+              "text": "Where?"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.people-and-things.this-that-it"
+        },
+        {
+          "id": "ex.people-and-things.this-that-it.write-tama",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "controlled production",
+          "prompt": "Type the Finnish word for this, referring to the object in your hand.",
+          "stimulus": "this • object close to the speaker",
+          "hint": null,
+          "linked": [
+            "vocab.tama"
+          ],
+          "scored": [
+            "vocab.tama"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Tämä refers to the object you are holding.",
+            "notSure": "Write tämä. The dots above ä are part of the word.",
+            "specific": {},
+            "other": "The word for ‘this’ in this situation is tämä.",
+            "near": {
+              "tama": "The vowel matters: write tämä with ä."
+            }
+          },
+          "difficulty": "recall",
+          "accepted": [
+            "tämä"
+          ],
+          "lessonId": "lesson.people-and-things.this-that-it"
+        },
+        {
+          "id": "ex.people-and-things.this-that-it.write-tuo",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "controlled production",
+          "prompt": "Type the Finnish pointing word for that object across the room.",
+          "stimulus": "that • pointed out farther away",
+          "hint": null,
+          "linked": [
+            "vocab.tuo"
+          ],
+          "scored": [
+            "vocab.tuo"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Tuo fits the object you are pointing out across the room.",
+            "notSure": "The word is tuo.",
+            "specific": {},
+            "other": "The taught pointing word for this farther-away object is tuo."
+          },
+          "difficulty": "recall",
+          "accepted": [
+            "tuo"
+          ],
+          "lessonId": "lesson.people-and-things.this-that-it"
+        },
+        {
+          "id": "ex.people-and-things.this-that-it.write-se",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "controlled production",
+          "prompt": "Type the Finnish word often used for it when the thing has already been mentioned.",
+          "stimulus": "it • already mentioned",
+          "hint": null,
+          "linked": [
+            "vocab.se"
+          ],
+          "scored": [
+            "vocab.se"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Se often refers back to something you both know about.",
+            "notSure": "Write se.",
+            "specific": {},
+            "other": "The taught reference-back word is se."
+          },
+          "difficulty": "recall",
+          "accepted": [
+            "se"
+          ],
+          "lessonId": "lesson.people-and-things.this-that-it"
+        },
+        {
+          "id": "ex.people-and-things.this-that-it.assemble-mika-tama-on",
+          "kind": "token_build",
+          "intent": "phrase",
+          "demand": "controlled construction",
+          "prompt": "Put the tiles in order to ask: What is this?",
+          "stimulus": "Use all three provided tiles.",
+          "hint": null,
+          "linked": [
+            "vocab.mika",
+            "vocab.tama",
+            "phrase.mika-tama-on"
+          ],
+          "scored": [
+            "phrase.mika-tama-on"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Mikä tämä on? is a complete question you can use immediately.",
+            "notSure": "Build: Mikä → tämä → on?",
+            "specific": {},
+            "other": "Start with mikä, then tämä, then on: Mikä tämä on?"
+          },
+          "difficulty": "construction",
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "on"
+            },
+            {
+              "id": "tile-2",
+              "text": "tämä"
+            },
+            {
+              "id": "tile-3",
+              "text": "Mikä"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-3",
+              "tile-2",
+              "tile-1"
+            ]
+          ],
+          "accepted": [
+            "Mikä tämä on?"
+          ],
+          "lessonId": "lesson.people-and-things.this-that-it"
+        },
+        {
+          "id": "ex.people-and-things.this-that-it.checkpoint-distant",
+          "kind": "multiple_choice",
+          "intent": "cumulative",
+          "demand": "contextual application",
+          "prompt": "You're pointing out an object on the other side of the room. Which question best fits?",
+          "stimulus": "The object is clearly visible but farther away.",
+          "hint": null,
+          "linked": [
+            "vocab.mika",
+            "vocab.tama",
+            "vocab.tuo",
+            "vocab.se",
+            "phrase.mika-tama-on"
+          ],
+          "scored": [
+            "vocab.tuo"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Mikä tuo on? asks about the object you are pointing out farther away.",
+            "notSure": "Use Mikä tuo on? in this particular pointing situation.",
+            "specific": {
+              "a": "Mikä tämä on? is more natural when it is in the speaker’s immediate focus.",
+              "c": "Mikä se on? can refer to a known thing, but this scenario explicitly describes pointing out something farther away."
+            }
+          },
+          "difficulty": "application",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Mikä tämä on?"
+            },
+            {
+              "id": "b",
+              "text": "Mikä tuo on?"
+            },
+            {
+              "id": "c",
+              "text": "Mikä se on?"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.people-and-things.this-that-it"
+        },
+        {
+          "id": "ex.people-and-things.this-that-it.checkpoint-what",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "recall",
+          "prompt": "Recall the Finnish question word meaning what (or which). Type it.",
+          "stimulus": "what? / which?",
+          "hint": null,
+          "linked": [
+            "vocab.mika",
+            "phrase.mika-tama-on"
+          ],
+          "scored": [
+            "vocab.mika"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Mikä is the word used in Mikä tämä on?",
+            "notSure": "Write mikä.",
+            "specific": {},
+            "other": "The question word is mikä.",
+            "near": {
+              "mika": "Keep the final ä: mikä."
+            }
+          },
+          "difficulty": "recall",
+          "accepted": [
+            "mikä"
+          ],
+          "lessonId": "lesson.people-and-things.this-that-it"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "heading": "A few ways to point.",
+        "body": "You've practised referring to something nearby, pointing something out farther away, and asking **Mikä tämä on?** You'll use those words with people next."
+      }
+    },
+    {
+      "id": "lesson.people-and-things.who-is-that",
+      "title": "Who is that?",
+      "objective": "Ask who a person is, understand hän in standard Finnish, and identify a few basic people words.",
+      "minutes": [
+        9,
+        13
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.people-and-things.this-that-it"
+      ],
+      "steps": [
+        {
+          "id": "step.people-and-things.who-is-that.purpose",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "heading",
+              "text": "People, not just things."
+            },
+            {
+              "kind": "text",
+              "text": "You can ask what something is. Now learn to ask about a person and use a small set of useful people words."
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.people-and-things.who-is-that.who-and-one-person",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "kuka",
+              "translation": "who?"
+            },
+            {
+              "kind": "example",
+              "text": "hän",
+              "translation": "he/she, one person."
+            },
+            {
+              "kind": "text",
+              "text": "Hän does not mark gender. In standard Finnish writing, use hän when referring to a particular person."
+            }
+          ],
+          "linked": [
+            "vocab.kuka",
+            "vocab.han"
+          ],
+          "encounters": [
+            "vocab.kuka",
+            "vocab.han"
+          ]
+        },
+        {
+          "id": "step.people-and-things.who-is-that.who-versus-what",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "heading",
+              "text": "Kuka? = who?"
+            },
+            {
+              "kind": "text",
+              "text": "about a person’s identity. **Mikä? = what?** when asking what a thing is."
+            },
+            {
+              "kind": "text",
+              "text": "Context matters in Finnish too: demonstratives can also point to people. This small distinction helps you choose a question here."
+            }
+          ],
+          "linked": [
+            "grammar.kuka-mika-distinction",
+            "grammar.han-person-reference",
+            "vocab.kuka",
+            "vocab.han",
+            "vocab.mika"
+          ],
+          "encounters": [
+            "grammar.kuka-mika-distinction",
+            "grammar.han-person-reference"
+          ]
+        },
+        {
+          "id": "step.people-and-things.who-is-that.identify-who",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.who-is-that.kuka-person"
+        },
+        {
+          "id": "step.people-and-things.who-is-that.recognise-han",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.who-is-that.han-person"
+        },
+        {
+          "id": "step.people-and-things.who-is-that.spoken-han-se",
+          "kind": "spoken_note",
+          "required": false,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "You may hear **se** instead of **hän** when people refer to someone in casual conversation. In standard written Finnish, learn **hän** for a particular person. Here, simply recognise that both occur; no extra conjugation task."
+            }
+          ],
+          "linked": [
+            "spoken.han-se-colloquial"
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.people-and-things.who-is-that.people-words",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "ihminen",
+              "translation": "person, human."
+            },
+            {
+              "kind": "example",
+              "text": "mies",
+              "translation": "man."
+            },
+            {
+              "kind": "example",
+              "text": "nainen",
+              "translation": "woman."
+            },
+            {
+              "kind": "example",
+              "text": "lapsi",
+              "translation": "child."
+            },
+            {
+              "kind": "text",
+              "text": "These name different types of people; you need not know how to inflect them yet."
+            }
+          ],
+          "linked": [
+            "vocab.ihminen",
+            "vocab.mies",
+            "vocab.nainen",
+            "vocab.lapsi"
+          ],
+          "encounters": [
+            "vocab.ihminen",
+            "vocab.mies",
+            "vocab.nainen",
+            "vocab.lapsi"
+          ]
+        },
+        {
+          "id": "step.people-and-things.who-is-that.people-match",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.who-is-that.people-match"
+        },
+        {
+          "id": "step.people-and-things.who-is-that.person-in-context",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "Kuka hän on?",
+              "translation": "Who is he/she?"
+            },
+            {
+              "kind": "example",
+              "text": "Hän on Aino.",
+              "translation": "She is Aino."
+            },
+            {
+              "kind": "example",
+              "text": "yksi lapsi",
+              "translation": "one child."
+            },
+            {
+              "kind": "example",
+              "text": "mies ja nainen",
+              "translation": "a man and a woman."
+            },
+            {
+              "kind": "text",
+              "text": "These short noun phrases reuse Unit 1’s yksi and ja without introducing new grammar. Notice the word **on** (‘is’) inside these useful expressions. Learn the expressions as whole examples for now; no third-person conjugation table is required."
+            }
+          ],
+          "linked": [
+            "vocab.yksi",
+            "vocab.ja",
+            "vocab.olla",
+            "phrase.olen-slot"
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.people-and-things.who-is-that.question-chunk",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "Kuka hän on?",
+              "translation": "Who is that person?"
+            },
+            {
+              "kind": "text",
+              "text": "You can ask who someone is even before learning all the ways Finnish verbs change."
+            }
+          ],
+          "linked": [
+            "phrase.kuka-han-on"
+          ],
+          "encounters": [
+            "phrase.kuka-han-on"
+          ]
+        },
+        {
+          "id": "step.people-and-things.who-is-that.recall-ihminen",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.who-is-that.write-ihminen"
+        },
+        {
+          "id": "step.people-and-things.who-is-that.recall-mies",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.who-is-that.write-mies"
+        },
+        {
+          "id": "step.people-and-things.who-is-that.recall-nainen",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.who-is-that.write-nainen"
+        },
+        {
+          "id": "step.people-and-things.who-is-that.recall-lapsi",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.who-is-that.write-lapsi"
+        },
+        {
+          "id": "step.people-and-things.who-is-that.recall-han",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.who-is-that.write-han"
+        },
+        {
+          "id": "step.people-and-things.who-is-that.recall-kuka",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.who-is-that.write-kuka"
+        },
+        {
+          "id": "step.people-and-things.who-is-that.build-who-question",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.who-is-that.build-who-question"
+        },
+        {
+          "id": "step.people-and-things.who-is-that.recognition-people",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "me",
+              "translation": "we."
+            },
+            {
+              "kind": "example",
+              "text": "te",
+              "translation": "you (more than one person, or polite singular)."
+            },
+            {
+              "kind": "example",
+              "text": "he",
+              "translation": "they, referring to people in standard Finnish."
+            },
+            {
+              "kind": "example",
+              "text": "ystävä",
+              "translation": "friend."
+            },
+            {
+              "kind": "text",
+              "text": "Recognise these now; you are not expected to type them in Finnish yet."
+            }
+          ],
+          "linked": [
+            "vocab.me",
+            "vocab.te",
+            "vocab.he",
+            "vocab.ystava"
+          ],
+          "encounters": [
+            "vocab.me",
+            "vocab.te",
+            "vocab.he",
+            "vocab.ystava"
+          ]
+        },
+        {
+          "id": "step.people-and-things.who-is-that.recognise-groups",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.who-is-that.recognise-pronoun-group"
+        },
+        {
+          "id": "step.people-and-things.who-is-that.checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Someone new.",
+          "instruction": "Choose the correct question word, then recall one people word.",
+          "children": [
+            "ex.people-and-things.who-is-that.checkpoint-who-not-what",
+            "ex.people-and-things.who-is-that.checkpoint-child"
+          ],
+          "linked": [
+            "phrase.kuka-han-on",
+            "phrase.mika-tama-on",
+            "phrase.enta-sina",
+            "vocab.lapsi"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.people-and-things.who-is-that.kuka-person",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "prompt": "You want to ask who an unknown person is. Which word starts that kind of question?",
+          "stimulus": "A new person joins your conversation.",
+          "hint": null,
+          "linked": [
+            "vocab.kuka",
+            "vocab.mika",
+            "vocab.sina"
+          ],
+          "scored": [
+            "vocab.kuka"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Kuka asks who a person is.",
+            "notSure": "Use kuka for ‘who?’",
+            "specific": {
+              "a": "Mikä is the taught ‘what/which’ word; here you are asking about a person’s identity.",
+              "c": "Sinä means ‘you’, not the question ‘who?’."
+            }
+          },
+          "difficulty": "intro",
+          "choices": [
+            {
+              "id": "a",
+              "text": "mikä"
+            },
+            {
+              "id": "b",
+              "text": "kuka"
+            },
+            {
+              "id": "c",
+              "text": "sinä"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.people-and-things.who-is-that"
+        },
+        {
+          "id": "ex.people-and-things.who-is-that.han-person",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "prompt": "In standard Finnish, who might hän refer to?",
+          "stimulus": "Someone is talking about one person.",
+          "hint": null,
+          "linked": [
+            "vocab.han",
+            "grammar.han-person-reference"
+          ],
+          "scored": [
+            "vocab.han"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Hän refers to one person without marking their gender.",
+            "notSure": "Hän can mean ‘he’ or ‘she’, depending on context.",
+            "specific": {
+              "a": "Hän is not limited to men; Finnish does not distinguish he and she in this pronoun.",
+              "b": "Hän is not limited to women; it can refer to any one person."
+            }
+          },
+          "difficulty": "intro",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Only a man"
+            },
+            {
+              "id": "b",
+              "text": "Only a woman"
+            },
+            {
+              "id": "c",
+              "text": "A man or a woman"
+            }
+          ],
+          "accepted": [
+            "c"
+          ],
+          "lessonId": "lesson.people-and-things.who-is-that"
+        },
+        {
+          "id": "ex.people-and-things.who-is-that.people-match",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "prompt": "Match the people words to their meanings.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [
+            "vocab.ihminen",
+            "vocab.mies",
+            "vocab.nainen",
+            "vocab.lapsi"
+          ],
+          "scored": [
+            "vocab.ihminen",
+            "vocab.mies",
+            "vocab.nainen",
+            "vocab.lapsi"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Each word names a different kind of person.",
+            "notSure": "Person = ihminen; man = mies; woman = nainen; child = lapsi.",
+            "specific": {},
+            "other": "Use the specific meaning: person, man, woman or child."
+          },
+          "difficulty": "guided",
+          "pairs": [
+            {
+              "id": "ihminen",
+              "left": "left-ihminen",
+              "right": "right-ihminen",
+              "leftText": "ihminen",
+              "rightText": "a person",
+              "target": "vocab.ihminen",
+              "sense": "a person",
+              "feedback": "Use the specific meaning: person, man, woman or child. ihminen — a person.",
+              "confirmation": "Each word names a different kind of person. ihminen — a person.",
+              "reveal": "Person = ihminen."
+            },
+            {
+              "id": "mies",
+              "left": "left-mies",
+              "right": "right-mies",
+              "leftText": "mies",
+              "rightText": "a man",
+              "target": "vocab.mies",
+              "sense": "a man",
+              "feedback": "Use the specific meaning: person, man, woman or child. mies — a man.",
+              "confirmation": "Each word names a different kind of person. mies — a man.",
+              "reveal": "man = mies."
+            },
+            {
+              "id": "nainen",
+              "left": "left-nainen",
+              "right": "right-nainen",
+              "leftText": "nainen",
+              "rightText": "a woman",
+              "target": "vocab.nainen",
+              "sense": "a woman",
+              "feedback": "Use the specific meaning: person, man, woman or child. nainen — a woman.",
+              "confirmation": "Each word names a different kind of person. nainen — a woman.",
+              "reveal": "woman = nainen."
+            },
+            {
+              "id": "lapsi",
+              "left": "left-lapsi",
+              "right": "right-lapsi",
+              "leftText": "lapsi",
+              "rightText": "a child",
+              "target": "vocab.lapsi",
+              "sense": "a child",
+              "feedback": "Use the specific meaning: person, man, woman or child. lapsi — a child.",
+              "confirmation": "Each word names a different kind of person. lapsi — a child.",
+              "reveal": "child = lapsi."
+            }
+          ],
+          "capacity": 4,
+          "accepted": [
+            "ihminen",
+            "mies",
+            "nainen",
+            "lapsi"
+          ],
+          "lessonId": "lesson.people-and-things.who-is-that",
+          "showBoardSummary": true
+        },
+        {
+          "id": "ex.people-and-things.who-is-that.write-ihminen",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "cued recall",
+          "prompt": "Recall the general Finnish word for a person. It begins with i.",
+          "stimulus": "a person / human",
+          "hint": null,
+          "linked": [
+            "vocab.ihminen"
+          ],
+          "scored": [
+            "vocab.ihminen"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Ihminen means a person or human being.",
+            "notSure": "The word is ihminen.",
+            "specific": {},
+            "other": "The general word is ihminen."
+          },
+          "difficulty": "recall",
+          "accepted": [
+            "ihminen"
+          ],
+          "lessonId": "lesson.people-and-things.who-is-that"
+        },
+        {
+          "id": "ex.people-and-things.who-is-that.write-mies",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "controlled production",
+          "prompt": "Type the Finnish word for man.",
+          "stimulus": "man",
+          "hint": null,
+          "linked": [
+            "vocab.mies"
+          ],
+          "scored": [
+            "vocab.mies"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Mies means a man.",
+            "notSure": "Write mies.",
+            "specific": {},
+            "other": "The word for man is mies."
+          },
+          "difficulty": "recall",
+          "accepted": [
+            "mies"
+          ],
+          "lessonId": "lesson.people-and-things.who-is-that"
+        },
+        {
+          "id": "ex.people-and-things.who-is-that.write-nainen",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "controlled production",
+          "prompt": "Type the Finnish word for woman.",
+          "stimulus": "woman",
+          "hint": null,
+          "linked": [
+            "vocab.nainen"
+          ],
+          "scored": [
+            "vocab.nainen"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Nainen means a woman.",
+            "notSure": "Write nainen.",
+            "specific": {},
+            "other": "The word for woman is nainen."
+          },
+          "difficulty": "recall",
+          "accepted": [
+            "nainen"
+          ],
+          "lessonId": "lesson.people-and-things.who-is-that"
+        },
+        {
+          "id": "ex.people-and-things.who-is-that.write-lapsi",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "controlled production",
+          "prompt": "Type the Finnish word for child.",
+          "stimulus": "child",
+          "hint": null,
+          "linked": [
+            "vocab.lapsi"
+          ],
+          "scored": [
+            "vocab.lapsi"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Lapsi means a child.",
+            "notSure": "Write lapsi.",
+            "specific": {},
+            "other": "The word for child is lapsi."
+          },
+          "difficulty": "recall",
+          "accepted": [
+            "lapsi"
+          ],
+          "lessonId": "lesson.people-and-things.who-is-that"
+        },
+        {
+          "id": "ex.people-and-things.who-is-that.write-han",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "controlled production",
+          "prompt": "Type the standard Finnish pronoun for he or she.",
+          "stimulus": "one person — he/she",
+          "hint": null,
+          "linked": [
+            "vocab.han",
+            "grammar.han-person-reference"
+          ],
+          "scored": [
+            "vocab.han"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Hän is the standard form and it does not mark gender.",
+            "notSure": "Write hän, with ä.",
+            "specific": {},
+            "other": "The standard pronoun is hän.",
+            "near": {
+              "han": "Finnish writes hän with ä; han is not the same form."
+            }
+          },
+          "difficulty": "recall",
+          "accepted": [
+            "hän"
+          ],
+          "lessonId": "lesson.people-and-things.who-is-that"
+        },
+        {
+          "id": "ex.people-and-things.who-is-that.write-kuka",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "controlled production",
+          "prompt": "Type the Finnish question word for who.",
+          "stimulus": "who?",
+          "hint": null,
+          "linked": [
+            "vocab.kuka",
+            "vocab.mika"
+          ],
+          "scored": [
+            "vocab.kuka"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Kuka asks who someone is.",
+            "notSure": "Write kuka.",
+            "specific": {
+              "mikä": "Mikä asks ‘what/which’ here. Use kuka for a person’s identity."
+            },
+            "other": "The question word is kuka. Mikä asks what/which."
+          },
+          "difficulty": "recall",
+          "accepted": [
+            "kuka"
+          ],
+          "lessonId": "lesson.people-and-things.who-is-that"
+        },
+        {
+          "id": "ex.people-and-things.who-is-that.build-who-question",
+          "kind": "token_build",
+          "intent": "phrase",
+          "demand": "controlled construction",
+          "prompt": "Build the fixed question: Who is that person? Use all three tiles.",
+          "stimulus": "Who is he/she? (The words are provided; you are not being tested on forming on.)",
+          "hint": null,
+          "linked": [
+            "vocab.kuka",
+            "vocab.han",
+            "phrase.kuka-han-on"
+          ],
+          "scored": [
+            "phrase.kuka-han-on"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Kuka hän on? asks who the person is.",
+            "notSure": "Place Kuka first: Kuka hän on?",
+            "specific": {},
+            "other": "The taught word order is Kuka → hän → on?"
+          },
+          "difficulty": "construction",
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "hän"
+            },
+            {
+              "id": "tile-2",
+              "text": "on"
+            },
+            {
+              "id": "tile-3",
+              "text": "Kuka"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-3",
+              "tile-1",
+              "tile-2"
+            ]
+          ],
+          "accepted": [
+            "Kuka hän on?"
+          ],
+          "lessonId": "lesson.people-and-things.who-is-that"
+        },
+        {
+          "id": "ex.people-and-things.who-is-that.recognise-pronoun-group",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "prompt": "Match these recognition-only words to their meanings.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [
+            "vocab.me",
+            "vocab.te",
+            "vocab.he",
+            "vocab.ystava"
+          ],
+          "scored": [
+            "vocab.me",
+            "vocab.te",
+            "vocab.he",
+            "vocab.ystava"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "These forms refer to groups or a friend. You only need to recognise them for now.",
+            "notSure": "Me = we; te = plural/polite you; he = they; ystävä = friend.",
+            "specific": {},
+            "other": "Use the meaning and number of people: we, you, they, or friend."
+          },
+          "difficulty": "recognition-only",
+          "pairs": [
+            {
+              "id": "me",
+              "left": "left-me",
+              "right": "right-me",
+              "leftText": "me",
+              "rightText": "we",
+              "target": "vocab.me",
+              "sense": "we",
+              "feedback": "Use the meaning and number of people: we, you, they, or friend. me — we.",
+              "confirmation": "These forms refer to groups or a friend. You only need to recognise them for now. me — we.",
+              "reveal": "Me = we."
+            },
+            {
+              "id": "te",
+              "left": "left-te",
+              "right": "right-te",
+              "leftText": "te",
+              "rightText": "you — a group or polite form",
+              "target": "vocab.te",
+              "sense": "you — a group or polite form",
+              "feedback": "Use the meaning and number of people: we, you, they, or friend. te — you — a group or polite form.",
+              "confirmation": "These forms refer to groups or a friend. You only need to recognise them for now. te — you — a group or polite form.",
+              "reveal": "te = plural/polite you."
+            },
+            {
+              "id": "he",
+              "left": "left-he",
+              "right": "right-he",
+              "leftText": "he",
+              "rightText": "they — people",
+              "target": "vocab.he",
+              "sense": "they — people",
+              "feedback": "Use the meaning and number of people: we, you, they, or friend. he — they — people.",
+              "confirmation": "These forms refer to groups or a friend. You only need to recognise them for now. he — they — people.",
+              "reveal": "he = they."
+            },
+            {
+              "id": "ystava",
+              "left": "left-ystava",
+              "right": "right-ystava",
+              "leftText": "ystävä",
+              "rightText": "a friend",
+              "target": "vocab.ystava",
+              "sense": "a friend",
+              "feedback": "Use the meaning and number of people: we, you, they, or friend. ystävä — a friend.",
+              "confirmation": "These forms refer to groups or a friend. You only need to recognise them for now. ystävä — a friend.",
+              "reveal": "ystävä = friend."
+            }
+          ],
+          "capacity": 4,
+          "accepted": [
+            "me",
+            "te",
+            "he",
+            "ystava"
+          ],
+          "lessonId": "lesson.people-and-things.who-is-that",
+          "showBoardSummary": true
+        },
+        {
+          "id": "ex.people-and-things.who-is-that.checkpoint-who-not-what",
+          "kind": "multiple_choice",
+          "intent": "cumulative",
+          "demand": "contextual application",
+          "prompt": "A friend introduces someone you have not met. Which Finnish question is about the person's identity?",
+          "stimulus": "You want to know who this person is.",
+          "hint": null,
+          "linked": [
+            "phrase.kuka-han-on",
+            "phrase.mika-tama-on",
+            "phrase.enta-sina"
+          ],
+          "scored": [
+            "phrase.kuka-han-on"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Kuka hän on? is a question about who the person is.",
+            "notSure": "Use Kuka hän on? for an unknown person.",
+            "specific": {
+              "a": "Mikä tämä on? asks what something is in the taught object context.",
+              "c": "Entä sinä? means ‘And you?’; it does not ask who someone is."
+            }
+          },
+          "difficulty": "application",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Mikä tämä on?"
+            },
+            {
+              "id": "b",
+              "text": "Kuka hän on?"
+            },
+            {
+              "id": "c",
+              "text": "Entä sinä?"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.people-and-things.who-is-that"
+        },
+        {
+          "id": "ex.people-and-things.who-is-that.checkpoint-child",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "recall",
+          "prompt": "Recall the Finnish word for child.",
+          "stimulus": "child",
+          "hint": null,
+          "linked": [
+            "vocab.lapsi"
+          ],
+          "scored": [
+            "vocab.lapsi"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Lapsi is the word for child.",
+            "notSure": "Write lapsi.",
+            "specific": {},
+            "other": "The word is lapsi."
+          },
+          "difficulty": "recall",
+          "accepted": [
+            "lapsi"
+          ],
+          "lessonId": "lesson.people-and-things.who-is-that"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "heading": "Asking about someone.",
+        "body": "You've practised asking **Kuka hän on?** and recognising basic words for people. Some group pronouns are here for recognition; you don't need to write them yet."
+      }
+    },
+    {
+      "id": "lesson.people-and-things.finnish-and-english",
+      "title": "Finnish and English",
+      "objective": "Distinguish languages from nationalities and say which language you speak.",
+      "minutes": [
+        9,
+        13
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.people-and-things.who-is-that"
+      ],
+      "steps": [
+        {
+          "id": "step.people-and-things.finnish-and-english.new-conversation",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "heading",
+              "text": "Which language do you speak?"
+            },
+            {
+              "kind": "text",
+              "text": "You can already say who you are. Add one useful sentence about language; you do not need to learn Finnish noun cases first."
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.people-and-things.finnish-and-english.language-names",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "kieli",
+              "translation": "language."
+            },
+            {
+              "kind": "example",
+              "text": "suomi",
+              "translation": "Finnish (the language)."
+            },
+            {
+              "kind": "example",
+              "text": "englanti",
+              "translation": "English (the language)."
+            },
+            {
+              "kind": "text",
+              "text": "The country name **Suomi** is written with a capital S; the language **suomi** normally has a lowercase s."
+            }
+          ],
+          "linked": [
+            "vocab.kieli",
+            "vocab.suomi",
+            "vocab.englanti"
+          ],
+          "encounters": [
+            "vocab.kieli",
+            "vocab.suomi",
+            "vocab.englanti"
+          ]
+        },
+        {
+          "id": "step.people-and-things.finnish-and-english.recognise-kieli",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.finnish-and-english.recognise-kieli"
+        },
+        {
+          "id": "step.people-and-things.finnish-and-english.match-language-words",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.finnish-and-english.match-language-dictionary-forms"
+        },
+        {
+          "id": "step.people-and-things.finnish-and-english.recall-kieli",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.finnish-and-english.retrieve-kieli"
+        },
+        {
+          "id": "step.people-and-things.finnish-and-english.recall-suomi",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.finnish-and-english.retrieve-suomi"
+        },
+        {
+          "id": "step.people-and-things.finnish-and-english.recall-englanti",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.finnish-and-english.retrieve-englanti"
+        },
+        {
+          "id": "step.people-and-things.finnish-and-english.finnish-person",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "suomalainen",
+              "translation": "a Finnish person; also an adjective meaning Finnish."
+            },
+            {
+              "kind": "text",
+              "text": "It is not the name of the Finnish language. A person can be **suomalainen**; the language is **suomi**."
+            }
+          ],
+          "linked": [
+            "vocab.suomalainen"
+          ],
+          "encounters": [
+            "vocab.suomalainen"
+          ]
+        },
+        {
+          "id": "step.people-and-things.finnish-and-english.recall-suomalainen",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.finnish-and-english.retrieve-suomalainen"
+        },
+        {
+          "id": "step.people-and-things.finnish-and-english.speak-verb",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "puhua",
+              "translation": "to speak."
+            },
+            {
+              "kind": "text",
+              "text": "With **I**, learn the useful form **puhun** (‘I speak’). Both belong to the same verb. We are not learning its entire conjugation table yet."
+            }
+          ],
+          "linked": [
+            "vocab.puhua"
+          ],
+          "encounters": [
+            "vocab.puhua"
+          ]
+        },
+        {
+          "id": "step.people-and-things.finnish-and-english.recall-puhua",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.finnish-and-english.retrieve-puhua"
+        },
+        {
+          "id": "step.people-and-things.finnish-and-english.puhun-language",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "Puhun suomea.",
+              "translation": "I speak Finnish."
+            },
+            {
+              "kind": "example",
+              "text": "Puhun englantia.",
+              "translation": "I speak English."
+            },
+            {
+              "kind": "text",
+              "text": "These are practical sentences to learn together. The endings on the language words belong to these expressions; do not swap **suomi** for **suomea** in this sentence."
+            }
+          ],
+          "linked": [
+            "phrase.puhun-language",
+            "vocab.suomi",
+            "vocab.englanti"
+          ],
+          "encounters": [
+            "phrase.puhun-language",
+            "vocab.suomi",
+            "vocab.englanti"
+          ]
+        },
+        {
+          "id": "step.people-and-things.finnish-and-english.build-speaking",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.finnish-and-english.build-puhun-suomea"
+        },
+        {
+          "id": "step.people-and-things.finnish-and-english.recall-speaking",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.finnish-and-english.recall-puhun-englantia"
+        },
+        {
+          "id": "step.people-and-things.finnish-and-english.introduced-yourself",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Hei! Olen Aino. Puhun suomea.**” — “Hello! I'm Aino. I speak Finnish."
+            },
+            {
+              "kind": "text",
+              "text": "The introduction grows from something you already know, rather than starting from scratch."
+            }
+          ],
+          "linked": [
+            "vocab.hei",
+            "phrase.olen-slot",
+            "phrase.puhun-language"
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.people-and-things.finnish-and-english.two-recognition-words",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "hyvin",
+              "translation": "well."
+            },
+            {
+              "kind": "example",
+              "text": "maa",
+              "translation": "country, land."
+            },
+            {
+              "kind": "text",
+              "text": "You can recognise **Puhun suomea hyvin.** (‘I speak Finnish well.’). Here **hyvin** tells you how well. **Maa** means a country or land; you will not have to spell these from memory yet."
+            }
+          ],
+          "linked": [
+            "vocab.hyvin",
+            "vocab.maa"
+          ],
+          "encounters": [
+            "vocab.hyvin",
+            "vocab.maa"
+          ]
+        },
+        {
+          "id": "step.people-and-things.finnish-and-english.recognise-hyvin-maa",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.finnish-and-english.recognise-maa-hyvin"
+        },
+        {
+          "id": "step.people-and-things.finnish-and-english.hear-the-question",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "Puhutko suomea?",
+              "translation": "Do you speak Finnish?"
+            },
+            {
+              "kind": "text",
+              "text": "For now, recognise the whole question. In Lesson 2.5 you'll learn how its question ending works."
+            }
+          ],
+          "linked": [
+            "phrase.puhutko-suomea",
+            "vocab.puhua"
+          ],
+          "encounters": [
+            "phrase.puhutko-suomea",
+            "vocab.puhua"
+          ]
+        },
+        {
+          "id": "step.people-and-things.finnish-and-english.recognise-question",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.finnish-and-english.recognise-puhutko"
+        },
+        {
+          "id": "step.people-and-things.finnish-and-english.checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Say a little more.",
+          "instruction": "Retrieve your own language sentence, then distinguish a person from a language.",
+          "children": [
+            "ex.people-and-things.finnish-and-english.checkpoint-puhun-suomea",
+            "ex.people-and-things.finnish-and-english.checkpoint-finnish-person"
+          ],
+          "linked": [
+            "vocab.puhua",
+            "vocab.suomi",
+            "phrase.puhun-language",
+            "phrase.olen-slot",
+            "vocab.suomalainen"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.people-and-things.finnish-and-english.recognise-kieli",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "prompt": "What does kieli mean in this lesson?",
+          "stimulus": "kieli",
+          "hint": null,
+          "linked": [
+            "vocab.kieli",
+            "vocab.ihminen",
+            "vocab.nimi"
+          ],
+          "scored": [
+            "vocab.kieli"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Kieli means a language.",
+            "notSure": "Kieli means language.",
+            "specific": {
+              "a": "Person is ihminen. Kieli means language.",
+              "c": "Name is nimi, from Unit 1. Kieli means language."
+            }
+          },
+          "difficulty": "intro",
+          "choices": [
+            {
+              "id": "a",
+              "text": "person"
+            },
+            {
+              "id": "b",
+              "text": "language"
+            },
+            {
+              "id": "c",
+              "text": "name"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.people-and-things.finnish-and-english"
+        },
+        {
+          "id": "ex.people-and-things.finnish-and-english.match-language-dictionary-forms",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "prompt": "Match the Finnish dictionary words with their meanings.",
+          "stimulus": "Language names, not inflected forms used after puhun.",
+          "hint": null,
+          "linked": [
+            "vocab.suomi",
+            "vocab.englanti",
+            "vocab.kieli"
+          ],
+          "scored": [
+            "vocab.suomi",
+            "vocab.englanti",
+            "vocab.kieli"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Suomi and englanti are language names. Kieli means language.",
+            "notSure": "suomi = Finnish; englanti = English; kieli = language.",
+            "specific": {},
+            "other": "Match the dictionary forms: suomi is Finnish, englanti is English, kieli is language."
+          },
+          "difficulty": "guided",
+          "pairs": [
+            {
+              "id": "suomi",
+              "left": "left-suomi",
+              "right": "right-suomi",
+              "leftText": "suomi",
+              "rightText": "the Finnish language",
+              "target": "vocab.suomi",
+              "sense": "the Finnish language",
+              "feedback": "Match the dictionary forms: suomi is Finnish.",
+              "confirmation": "suomi — the Finnish language.",
+              "reveal": "suomi = Finnish."
+            },
+            {
+              "id": "englanti",
+              "left": "left-englanti",
+              "right": "right-englanti",
+              "leftText": "englanti",
+              "rightText": "the English language",
+              "target": "vocab.englanti",
+              "sense": "the English language",
+              "feedback": "Match the dictionary forms: englanti is English.",
+              "confirmation": "englanti — the English language.",
+              "reveal": "englanti = English."
+            },
+            {
+              "id": "kieli",
+              "left": "left-kieli",
+              "right": "right-kieli",
+              "leftText": "kieli",
+              "rightText": "a language",
+              "target": "vocab.kieli",
+              "sense": "a language",
+              "feedback": "Match the dictionary forms: kieli is language.",
+              "confirmation": "kieli — a language.",
+              "reveal": "kieli = language."
+            }
+          ],
+          "capacity": 3,
+          "accepted": [
+            "suomi",
+            "englanti",
+            "kieli"
+          ],
+          "lessonId": "lesson.people-and-things.finnish-and-english",
+          "showBoardSummary": true
+        },
+        {
+          "id": "ex.people-and-things.finnish-and-english.retrieve-kieli",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "controlled production",
+          "prompt": "Type the Finnish word for language.",
+          "stimulus": "language",
+          "hint": null,
+          "linked": [
+            "vocab.kieli"
+          ],
+          "scored": [
+            "vocab.kieli"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Kieli is a language.",
+            "notSure": "Write kieli.",
+            "specific": {},
+            "other": "The word is kieli."
+          },
+          "difficulty": "recall",
+          "accepted": [
+            "kieli"
+          ],
+          "lessonId": "lesson.people-and-things.finnish-and-english"
+        },
+        {
+          "id": "ex.people-and-things.finnish-and-english.retrieve-suomi",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "controlled production",
+          "prompt": "Type the Finnish dictionary form for the Finnish language, not the form after puhun.",
+          "stimulus": "Finnish — language name, dictionary form",
+          "hint": null,
+          "linked": [
+            "vocab.suomi"
+          ],
+          "scored": [
+            "vocab.suomi"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Suomi is the language's dictionary name; after puhun, the phrase uses suomea.",
+            "notSure": "Write suomi.",
+            "specific": {},
+            "other": "The dictionary form is suomi. Puhun suomea uses a different form."
+          },
+          "difficulty": "recall",
+          "accepted": [
+            "suomi"
+          ],
+          "scoredForm": "suomi",
+          "lessonId": "lesson.people-and-things.finnish-and-english"
+        },
+        {
+          "id": "ex.people-and-things.finnish-and-english.retrieve-englanti",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "controlled production",
+          "prompt": "Type the Finnish dictionary form for the English language.",
+          "stimulus": "English — language name, dictionary form",
+          "hint": null,
+          "linked": [
+            "vocab.englanti"
+          ],
+          "scored": [
+            "vocab.englanti"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Englanti is the dictionary form. You'll later use englantia after puhun.",
+            "notSure": "Write englanti.",
+            "specific": {},
+            "other": "The language name is englanti."
+          },
+          "difficulty": "recall",
+          "accepted": [
+            "englanti"
+          ],
+          "scoredForm": "englanti",
+          "lessonId": "lesson.people-and-things.finnish-and-english"
+        },
+        {
+          "id": "ex.people-and-things.finnish-and-english.retrieve-suomalainen",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "controlled production",
+          "prompt": "Type the Finnish word for a Finnish person (a Finn).",
+          "stimulus": "Finnish person — not language name",
+          "hint": null,
+          "linked": [
+            "vocab.suomalainen",
+            "vocab.suomi"
+          ],
+          "scored": [
+            "vocab.suomalainen"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Suomalainen can mean a Finn or serve as the adjective Finnish.",
+            "notSure": "Write suomalainen.",
+            "specific": {},
+            "other": "A Finnish person is suomalainen. The language is suomi."
+          },
+          "difficulty": "recall",
+          "accepted": [
+            "suomalainen"
+          ],
+          "lessonId": "lesson.people-and-things.finnish-and-english"
+        },
+        {
+          "id": "ex.people-and-things.finnish-and-english.retrieve-puhua",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "controlled production",
+          "prompt": "Type the Finnish dictionary verb meaning to speak.",
+          "stimulus": "to speak — basic dictionary form",
+          "hint": null,
+          "linked": [
+            "vocab.puhua"
+          ],
+          "scored": [
+            "vocab.puhua"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Puhua means to speak. Puhun means I speak.",
+            "notSure": "Write puhua.",
+            "specific": {},
+            "other": "The dictionary form is puhua. Puhun is the taught I-form."
+          },
+          "difficulty": "recall",
+          "accepted": [
+            "puhua"
+          ],
+          "scoredForm": "puhua",
+          "lessonId": "lesson.people-and-things.finnish-and-english"
+        },
+        {
+          "id": "ex.people-and-things.finnish-and-english.build-puhun-suomea",
+          "kind": "token_build",
+          "intent": "phrase",
+          "demand": "controlled construction",
+          "prompt": "Build the sentence I speak Finnish. Use both tiles.",
+          "stimulus": "I speak Finnish.",
+          "hint": null,
+          "linked": [
+            "vocab.puhua",
+            "vocab.suomi",
+            "phrase.puhun-language"
+          ],
+          "scored": [
+            "phrase.puhun-language"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Puhun suomea. is the phrase for I speak Finnish.",
+            "notSure": "Arrange Puhun → suomea.",
+            "specific": {},
+            "other": "Use Puhun first, then suomea; the full phrase is Puhun suomea."
+          },
+          "difficulty": "construction",
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "suomea"
+            },
+            {
+              "id": "tile-2",
+              "text": "Puhun"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-1"
+            ]
+          ],
+          "accepted": [
+            "Puhun suomea."
+          ],
+          "lessonId": "lesson.people-and-things.finnish-and-english"
+        },
+        {
+          "id": "ex.people-and-things.finnish-and-english.recall-puhun-englantia",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "controlled production",
+          "prompt": "Type the taught sentence: I speak English.",
+          "stimulus": "I speak English. (Use the language form that follows puhun.)",
+          "hint": null,
+          "linked": [
+            "vocab.puhua",
+            "vocab.englanti",
+            "phrase.puhun-language",
+            "vocab.mina"
+          ],
+          "scored": [
+            "phrase.puhun-language"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Puhun englantia. uses the correct language form after puhun.",
+            "notSure": "Write Puhun englantia.",
+            "specific": {},
+            "other": "Use Puhun englantia. The dictionary form englanti becomes englantia in this expression.",
+            "near": {
+              "puhun englanti": "The phrase needs englantia after puhun, not the dictionary form englanti."
+            }
+          },
+          "difficulty": "recall",
+          "accepted": [
+            "Puhun englantia.",
+            "Minä puhun englantia."
+          ],
+          "lessonId": "lesson.people-and-things.finnish-and-english",
+          "suppliedCue": true
+        },
+        {
+          "id": "ex.people-and-things.finnish-and-english.recognise-maa-hyvin",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "prompt": "Match the two recognition words to their meanings.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [
+            "vocab.hyvin",
+            "vocab.maa"
+          ],
+          "scored": [
+            "vocab.hyvin",
+            "vocab.maa"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Hyvin tells how well; maa names a country or land.",
+            "notSure": "hyvin = well; maa = country or land.",
+            "specific": {},
+            "other": "Hyvin describes manner; maa is a place/land concept."
+          },
+          "difficulty": "recognition only",
+          "pairs": [
+            {
+              "id": "hyvin",
+              "left": "left-hyvin",
+              "right": "right-hyvin",
+              "leftText": "hyvin",
+              "rightText": "well (how well)",
+              "target": "vocab.hyvin",
+              "sense": "well (how well)",
+              "feedback": "Hyvin describes manner.",
+              "confirmation": "hyvin — well (how well).",
+              "reveal": "hyvin = well."
+            },
+            {
+              "id": "maa",
+              "left": "left-maa",
+              "right": "right-maa",
+              "leftText": "maa",
+              "rightText": "country or land",
+              "target": "vocab.maa",
+              "sense": "country or land",
+              "feedback": "Maa is a place/land concept.",
+              "confirmation": "maa — country or land.",
+              "reveal": "maa = country or land."
+            }
+          ],
+          "capacity": 2,
+          "accepted": [
+            "hyvin",
+            "maa"
+          ],
+          "lessonId": "lesson.people-and-things.finnish-and-english",
+          "showBoardSummary": true
+        },
+        {
+          "id": "ex.people-and-things.finnish-and-english.recognise-puhutko",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "prompt": "Someone asks Puhutko suomea? What are they asking?",
+          "stimulus": "Puhutko suomea?",
+          "hint": null,
+          "linked": [
+            "phrase.puhutko-suomea",
+            "phrase.puhun-language"
+          ],
+          "scored": [
+            "phrase.puhutko-suomea"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Puhutko suomea? asks whether you speak Finnish.",
+            "notSure": "It means ‘Do you speak Finnish?’ The question ending comes later.",
+            "specific": {
+              "b": "The statement ‘I speak Finnish’ is Puhun suomea. This is a question addressed to you.",
+              "c": "A living-location statement uses asua; this question is about speaking a language."
+            }
+          },
+          "difficulty": "recognition only",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Do you speak Finnish?"
+            },
+            {
+              "id": "b",
+              "text": "I speak Finnish."
+            },
+            {
+              "id": "c",
+              "text": "I live in Finland."
+            }
+          ],
+          "accepted": [
+            "a"
+          ],
+          "lessonId": "lesson.people-and-things.finnish-and-english"
+        },
+        {
+          "id": "ex.people-and-things.finnish-and-english.checkpoint-puhun-suomea",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "contextual application",
+          "prompt": "You're introducing yourself. Type the Finnish sentence: I speak Finnish.",
+          "stimulus": "I speak Finnish. (A separate sentence after Olen Aino.)",
+          "hint": null,
+          "linked": [
+            "vocab.puhua",
+            "vocab.suomi",
+            "phrase.puhun-language",
+            "phrase.olen-slot"
+          ],
+          "scored": [
+            "phrase.puhun-language"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Puhun suomea. adds a useful fact to your introduction.",
+            "notSure": "Write Puhun suomea.",
+            "specific": {},
+            "other": "Use Puhun suomea. The language word changes to suomea after puhun.",
+            "near": {
+              "puhun suomi": "Use suomea, not suomi, after puhun."
+            }
+          },
+          "difficulty": "application",
+          "accepted": [
+            "Puhun suomea.",
+            "Minä puhun suomea."
+          ],
+          "lessonId": "lesson.people-and-things.finnish-and-english"
+        },
+        {
+          "id": "ex.people-and-things.finnish-and-english.checkpoint-finnish-person",
+          "kind": "multiple_choice",
+          "intent": "cumulative",
+          "demand": "contextual recognition",
+          "prompt": "You are describing a person as Finnish. Which word is about the person rather than the language?",
+          "stimulus": "A Finnish person",
+          "hint": null,
+          "linked": [
+            "vocab.suomi",
+            "vocab.suomalainen",
+            "phrase.puhun-language"
+          ],
+          "scored": [
+            "vocab.suomalainen"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Suomalainen can describe a Finnish person; suomi names the language.",
+            "notSure": "Use suomalainen for a Finnish person.",
+            "specific": {
+              "a": "Suomi is the language name (or the country name with capital letter), not the word for a Finnish person.",
+              "c": "Suomea is a form used in phrases like Puhun suomea. It is not the person descriptor."
+            }
+          },
+          "difficulty": "application",
+          "choices": [
+            {
+              "id": "a",
+              "text": "suomi"
+            },
+            {
+              "id": "b",
+              "text": "suomalainen"
+            },
+            {
+              "id": "c",
+              "text": "suomea"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.people-and-things.finnish-and-english"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "heading": "A little more about you.",
+        "body": "You've practised **Puhun suomea** and **Puhun englantia** and explored the difference between a language and a person. Next you'll add where you live."
+      }
+    },
+    {
+      "id": "lesson.people-and-things.where-you-live",
+      "title": "Where you live",
+      "objective": "Use asun to say where you live and combine it with a language statement.",
+      "minutes": [
+        5,
+        8
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.people-and-things.finnish-and-english"
+      ],
+      "steps": [
+        {
+          "id": "step.people-and-things.where-you-live.next-detail",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "heading",
+              "text": "Where you live."
+            },
+            {
+              "kind": "text",
+              "text": "You can introduce yourself and say what language you speak. Add one more useful fact: where you live."
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.people-and-things.where-you-live.asua",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "asua",
+              "translation": "to live, to reside."
+            },
+            {
+              "kind": "example",
+              "text": "asun",
+              "translation": "I live."
+            },
+            {
+              "kind": "text",
+              "text": "The second word is the form you need when talking about yourself. It belongs to asua; do not memorise a full verb chart yet."
+            }
+          ],
+          "linked": [
+            "vocab.asua"
+          ],
+          "encounters": [
+            "vocab.asua"
+          ]
+        },
+        {
+          "id": "step.people-and-things.where-you-live.recognise-asua",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.where-you-live.recognise-asua"
+        },
+        {
+          "id": "step.people-and-things.where-you-live.recall-asua",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.where-you-live.recall-asua"
+        },
+        {
+          "id": "step.people-and-things.where-you-live.compare-speaking-living",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "Puhun suomea.",
+              "translation": "I speak Finnish."
+            },
+            {
+              "kind": "example",
+              "text": "Asun Suomessa.",
+              "translation": "I live in Finland."
+            },
+            {
+              "kind": "text",
+              "text": "The first says what language you speak; the second says where you live. Notice that **suomea** and **Suomessa** have different forms and meanings. The patterns, not the case rules, are what you need now."
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.people-and-things.where-you-live.living-chunk",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "Asun Suomessa.",
+              "translation": "I live in Finland."
+            },
+            {
+              "kind": "text",
+              "text": "Learn it as a useful complete phrase. You can also say **Minä asun Suomessa.** The word **Suomessa** belongs to this location phrase; we will explain broader place endings later."
+            }
+          ],
+          "linked": [
+            "phrase.asun-suomessa",
+            "vocab.suomi"
+          ],
+          "encounters": [
+            "phrase.asun-suomessa",
+            "vocab.suomi"
+          ]
+        },
+        {
+          "id": "step.people-and-things.where-you-live.recognise-asun",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.where-you-live.asun-versus-puhun"
+        },
+        {
+          "id": "step.people-and-things.where-you-live.build-living",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.where-you-live.build-asun-suomessa"
+        },
+        {
+          "id": "step.people-and-things.where-you-live.recall-living",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.where-you-live.recall-living"
+        },
+        {
+          "id": "step.people-and-things.where-you-live.model-introduction",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "Hei! Olen Leo. Puhun englantia. Asun Suomessa.",
+              "translation": "Hi! I'm Leo. I speak English. I live in Finland."
+            },
+            {
+              "kind": "text",
+              "text": "These short sentences are enough for a basic personal introduction; there is no need to use a new question form yet."
+            }
+          ],
+          "linked": [
+            "vocab.hei",
+            "phrase.olen-slot",
+            "phrase.asun-suomessa",
+            "phrase.puhun-language"
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.people-and-things.where-you-live.choose-situation",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.where-you-live.choose-location-sentence"
+        },
+        {
+          "id": "step.people-and-things.where-you-live.build-two-facts",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.where-you-live.two-fact-introduction"
+        },
+        {
+          "id": "step.people-and-things.where-you-live.checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "One sentence from memory.",
+          "instruction": "Say where you live, then identify which sentence is about language.",
+          "children": [
+            "ex.people-and-things.where-you-live.checkpoint-location",
+            "ex.people-and-things.where-you-live.checkpoint-language-v-location"
+          ],
+          "linked": [
+            "vocab.asua",
+            "vocab.suomi",
+            "phrase.asun-suomessa",
+            "vocab.mina",
+            "phrase.puhun-language",
+            "phrase.olen-slot"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.people-and-things.where-you-live.recognise-asua",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "prompt": "What does the dictionary verb asua mean?",
+          "stimulus": "asua",
+          "hint": null,
+          "linked": [
+            "vocab.asua",
+            "vocab.puhua",
+            "vocab.olla"
+          ],
+          "scored": [
+            "vocab.asua"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Asua means to live or reside.",
+            "notSure": "Asua = to live.",
+            "specific": {
+              "a": "Olla means to be. Asua means to live.",
+              "b": "Puhua means to speak; asua means to live."
+            }
+          },
+          "difficulty": "intro",
+          "choices": [
+            {
+              "id": "a",
+              "text": "to be"
+            },
+            {
+              "id": "b",
+              "text": "to speak"
+            },
+            {
+              "id": "c",
+              "text": "to live"
+            }
+          ],
+          "accepted": [
+            "c"
+          ],
+          "lessonId": "lesson.people-and-things.where-you-live"
+        },
+        {
+          "id": "ex.people-and-things.where-you-live.recall-asua",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "controlled production",
+          "prompt": "Type the Finnish dictionary verb for to live.",
+          "stimulus": "to live / reside",
+          "hint": null,
+          "linked": [
+            "vocab.asua"
+          ],
+          "scored": [
+            "vocab.asua"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Asua is the dictionary form; asun is the I-form.",
+            "notSure": "Write asua.",
+            "specific": {},
+            "other": "The basic form is asua."
+          },
+          "difficulty": "recall",
+          "accepted": [
+            "asua"
+          ],
+          "scoredForm": "asua",
+          "lessonId": "lesson.people-and-things.where-you-live"
+        },
+        {
+          "id": "ex.people-and-things.where-you-live.asun-versus-puhun",
+          "kind": "multiple_choice",
+          "intent": "grammar",
+          "demand": "guided recognition",
+          "prompt": "Which Finnish form says I live?",
+          "stimulus": "I live",
+          "hint": null,
+          "linked": [
+            "vocab.asua",
+            "vocab.puhua",
+            "vocab.olla"
+          ],
+          "scored": [
+            "vocab.asua"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Asun means ‘I live’. Puhun means ‘I speak’.",
+            "notSure": "Use asun for ‘I live’.",
+            "specific": {
+              "b": "Puhun means I speak. Asun is the I-form for live.",
+              "c": "Olen means I am. Asun means I live."
+            }
+          },
+          "difficulty": "intro",
+          "choices": [
+            {
+              "id": "a",
+              "text": "asun"
+            },
+            {
+              "id": "b",
+              "text": "puhun"
+            },
+            {
+              "id": "c",
+              "text": "olen"
+            }
+          ],
+          "accepted": [
+            "a"
+          ],
+          "scoredForm": "asun",
+          "lessonId": "lesson.people-and-things.where-you-live"
+        },
+        {
+          "id": "ex.people-and-things.where-you-live.build-asun-suomessa",
+          "kind": "token_build",
+          "intent": "phrase",
+          "demand": "controlled construction",
+          "prompt": "Arrange the tiles to say I live in Finland.",
+          "stimulus": "I live in Finland.",
+          "hint": null,
+          "linked": [
+            "vocab.asua",
+            "vocab.suomi",
+            "phrase.asun-suomessa"
+          ],
+          "scored": [
+            "phrase.asun-suomessa"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Asun Suomessa. is the complete location sentence.",
+            "notSure": "Asun → Suomessa.",
+            "specific": {},
+            "other": "Put Asun first, then Suomessa: Asun Suomessa."
+          },
+          "difficulty": "construction",
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "Suomessa"
+            },
+            {
+              "id": "tile-2",
+              "text": "Asun"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-1"
+            ]
+          ],
+          "accepted": [
+            "Asun Suomessa."
+          ],
+          "lessonId": "lesson.people-and-things.where-you-live"
+        },
+        {
+          "id": "ex.people-and-things.where-you-live.recall-living",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "controlled production",
+          "prompt": "Type the Finnish sentence: I live in Finland.",
+          "stimulus": "I live in Finland.",
+          "hint": null,
+          "linked": [
+            "vocab.asua",
+            "vocab.suomi",
+            "phrase.asun-suomessa",
+            "vocab.mina"
+          ],
+          "scored": [
+            "phrase.asun-suomessa"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Asun Suomessa. says where you live.",
+            "notSure": "Write Asun Suomessa.",
+            "specific": {},
+            "other": "Use Asun Suomessa. The country form is Suomessa in this sentence.",
+            "near": {
+              "asun suomea": "Suomea is used after puhun for the Finnish language. For living in Finland, write Suomessa."
+            }
+          },
+          "difficulty": "recall",
+          "accepted": [
+            "Asun Suomessa.",
+            "Minä asun Suomessa."
+          ],
+          "lessonId": "lesson.people-and-things.where-you-live"
+        },
+        {
+          "id": "ex.people-and-things.where-you-live.choose-location-sentence",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "contextual recognition",
+          "prompt": "A new colleague asks in English where you live. Which Finnish sentence answers that question?",
+          "stimulus": "Where do you live?",
+          "hint": null,
+          "linked": [
+            "phrase.asun-suomessa",
+            "phrase.puhun-language",
+            "phrase.olen-slot"
+          ],
+          "scored": [
+            "phrase.asun-suomessa"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Asun Suomessa. answers where you live.",
+            "notSure": "Answer with Asun Suomessa.",
+            "specific": {
+              "a": "Olen Leo. gives your name, not where you live.",
+              "c": "Puhun suomea. says which language you speak, not where you live."
+            }
+          },
+          "difficulty": "application",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Olen Leo."
+            },
+            {
+              "id": "b",
+              "text": "Asun Suomessa."
+            },
+            {
+              "id": "c",
+              "text": "Puhun suomea."
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.people-and-things.where-you-live"
+        },
+        {
+          "id": "ex.people-and-things.where-you-live.two-fact-introduction",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "contextual application",
+          "prompt": "Introduce two facts in this order: I speak Finnish. I live in Finland. Type the two taught Finnish sentences.",
+          "stimulus": "1. I speak Finnish. 2. I live in Finland. Do not include a name or greeting.",
+          "hint": null,
+          "linked": [
+            "vocab.puhua",
+            "vocab.asua",
+            "vocab.suomi",
+            "phrase.puhun-language",
+            "phrase.asun-suomessa"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You combined two useful facts into one small introduction.",
+            "notSure": "The two sentences are Puhun suomea. Asun Suomessa.",
+            "specific": {},
+            "other": "Keep the order: Puhun suomea. Asun Suomessa. Check the different language and location forms.",
+            "near": {
+              "puhun suomessa asun suomea": "The forms are reversed. Speak a language: suomea. Live in Finland: Suomessa."
+            }
+          },
+          "difficulty": "capability application",
+          "accepted": [
+            "Puhun suomea. Asun Suomessa.",
+            "Minä puhun suomea. Asun Suomessa.",
+            "Puhun suomea. Minä asun Suomessa.",
+            "Minä puhun suomea. Minä asun Suomessa."
+          ],
+          "capability": "two-fact-introduction",
+          "lessonId": "lesson.people-and-things.where-you-live"
+        },
+        {
+          "id": "ex.people-and-things.where-you-live.checkpoint-location",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "recall",
+          "prompt": "Without tiles, type a Finnish sentence saying that you live in Finland.",
+          "stimulus": "I live in Finland.",
+          "hint": null,
+          "linked": [
+            "vocab.asua",
+            "vocab.suomi",
+            "phrase.asun-suomessa",
+            "vocab.mina"
+          ],
+          "scored": [
+            "phrase.asun-suomessa"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Asun Suomessa. is a complete statement about where you live.",
+            "notSure": "Write Asun Suomessa.",
+            "specific": {},
+            "other": "Remember Asun for I live, and Suomessa for in Finland."
+          },
+          "difficulty": "recall",
+          "accepted": [
+            "Asun Suomessa.",
+            "Minä asun Suomessa."
+          ],
+          "lessonId": "lesson.people-and-things.where-you-live"
+        },
+        {
+          "id": "ex.people-and-things.where-you-live.checkpoint-language-v-location",
+          "kind": "multiple_choice",
+          "intent": "cumulative",
+          "demand": "contextual recognition",
+          "prompt": "Which sentence is specifically about speaking a language, rather than living somewhere?",
+          "stimulus": "Choose the language statement.",
+          "hint": null,
+          "linked": [
+            "phrase.puhun-language",
+            "phrase.asun-suomessa",
+            "phrase.olen-slot"
+          ],
+          "scored": [
+            "phrase.puhun-language"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Puhun englantia. is about speaking English.",
+            "notSure": "The language statement is Puhun englantia.",
+            "specific": {
+              "a": "Asun Suomessa. is about where someone lives.",
+              "b": "Olen Leo. tells someone's name."
+            }
+          },
+          "difficulty": "application",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Asun Suomessa."
+            },
+            {
+              "id": "b",
+              "text": "Olen Leo."
+            },
+            {
+              "id": "c",
+              "text": "Puhun englantia."
+            }
+          ],
+          "accepted": [
+            "c"
+          ],
+          "lessonId": "lesson.people-and-things.where-you-live"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "heading": "One more detail about you.",
+        "body": "You've practised **Asun Suomessa** alongside **Puhun suomea**. In the next lesson, you'll ask yes/no questions and make a simple negative statement."
+      }
+    },
+    {
+      "id": "lesson.people-and-things.questions-and-no",
+      "title": "Questions and no",
+      "objective": "Recognise and form simple yes/no questions and a few first-person negatives.",
+      "minutes": [
+        12,
+        18
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.people-and-things.where-you-live"
+      ],
+      "steps": [
+        {
+          "id": "step.people-and-things.questions-and-no.opening",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "heading",
+              "text": "A question and a simple no."
+            },
+            {
+              "kind": "text",
+              "text": "You can say who you are, which language you speak, and where you live. Now you can ask whether something is true — and say when it is not."
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.people-and-things.questions-and-no.question-patterns",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "heading",
+              "text": "Questions with -ko/-kö."
+            },
+            {
+              "kind": "text",
+              "text": "For the three forms in this lesson: on → onko (is it?), olet → oletko (are you?), puhut → puhutko (do you speak?). This suffix attaches to the verb and its question form comes first. Learn these examples: **Onko hän suomalainen?** (Is he/she Finnish?), **Oletko suomalainen?** (Are you Finnish?), **Puhutko suomea?** (Do you speak Finnish?). **Kyllä. / Joo.** = “Yes”, two positive answers learned in Unit 1. Puhut is the you-form used here; you do not need its full conjugation table."
+            }
+          ],
+          "linked": [
+            "grammar.yes-no-ko-ko",
+            "vocab.puhua",
+            "phrase.puhutko-suomea",
+            "vocab.kylla",
+            "vocab.joo",
+            "vocab.olla"
+          ],
+          "encounters": [
+            "grammar.yes-no-ko-ko",
+            "vocab.puhua",
+            "phrase.puhutko-suomea"
+          ],
+          "promotions": [
+            "phrase.puhutko-suomea"
+          ]
+        },
+        {
+          "id": "step.people-and-things.questions-and-no.question-choice",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.questions-and-no.recognise-yes-no"
+        },
+        {
+          "id": "step.people-and-things.questions-and-no.question-form",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.questions-and-no.oletko-form"
+        },
+        {
+          "id": "step.people-and-things.questions-and-no.question-recall",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.questions-and-no.puhutko-suomea"
+        },
+        {
+          "id": "step.people-and-things.questions-and-no.negative-forms",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "heading",
+              "text": "A simple negative."
+            },
+            {
+              "kind": "text",
+              "text": "Finnish has a negative verb: en (I don't), et (you don't), ei (he/she/it doesn't, also ‘no’ as a short answer). We will produce **en** with two verbs: **Puhun suomea → En puhu suomea.** **Asun Suomessa → En asu Suomessa.** After en, use puhu or asu here — not puhun or asun. The full negative paradigm can wait."
+            }
+          ],
+          "linked": [
+            "grammar.negative-en",
+            "vocab.puhua",
+            "vocab.asua"
+          ],
+          "encounters": [
+            "grammar.negative-en",
+            "vocab.puhua",
+            "vocab.asua"
+          ]
+        },
+        {
+          "id": "step.people-and-things.questions-and-no.ei-introduction",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "ei",
+              "translation": "no/not, the dictionary form of the negative verb."
+            },
+            {
+              "kind": "text",
+              "text": "**Ei.** can be a one-word reply meaning “No.” For “I don't speak,” use **En puhu**; ei and en are not interchangeable within the same sentence."
+            }
+          ],
+          "linked": [
+            "vocab.ei"
+          ],
+          "encounters": [
+            "vocab.ei"
+          ]
+        },
+        {
+          "id": "step.people-and-things.questions-and-no.negative-phrase",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "En puhu …",
+              "translation": "I don't speak …"
+            },
+            {
+              "kind": "example",
+              "text": "En puhu suomea.",
+              "translation": "I don't speak Finnish."
+            },
+            {
+              "kind": "example",
+              "text": "En puhu englantia.",
+              "translation": "I don't speak English."
+            },
+            {
+              "kind": "text",
+              "text": "Learn this short negative phrase with an unchanged language word; en goes before puhu."
+            }
+          ],
+          "linked": [
+            "phrase.en-puhu-language"
+          ],
+          "encounters": [
+            "phrase.en-puhu-language"
+          ]
+        },
+        {
+          "id": "step.people-and-things.questions-and-no.negative-recognition",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.questions-and-no.negative-recognition"
+        },
+        {
+          "id": "step.people-and-things.questions-and-no.negative-speaking",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.questions-and-no.make-speaking-negative"
+        },
+        {
+          "id": "step.people-and-things.questions-and-no.negative-living",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.questions-and-no.make-living-negative"
+        },
+        {
+          "id": "step.people-and-things.questions-and-no.recall-ei",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.questions-and-no.say-ei"
+        },
+        {
+          "id": "step.people-and-things.questions-and-no.how-question",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "example",
+              "text": "miten",
+              "translation": "how."
+            },
+            {
+              "kind": "text",
+              "text": "**Miten menee?** means “How's it going?” in everyday greetings. Recognise the full phrase for now; you are not expected to produce or analyse menee."
+            }
+          ],
+          "linked": [
+            "vocab.miten"
+          ],
+          "encounters": [
+            "vocab.miten"
+          ]
+        },
+        {
+          "id": "step.people-and-things.questions-and-no.recognise-miten",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.people-and-things.questions-and-no.recognise-miten"
+        },
+        {
+          "id": "step.people-and-things.questions-and-no.full-example",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "heading",
+              "text": "Aino:"
+            },
+            {
+              "kind": "text",
+              "text": "Hei! Olen Aino. Asun Suomessa. Puhun englantia. **Leo:** Puhutko suomea? **Aino:** Ei, en puhu suomea. **Leo:** Kiitos! The conversation uses your existing words to communicate something real."
+            }
+          ],
+          "linked": [
+            "vocab.hei",
+            "vocab.kiitos",
+            "phrase.olen-slot",
+            "phrase.puhutko-suomea",
+            "phrase.en-puhu-language"
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.people-and-things.questions-and-no.checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "What can you say now?",
+          "instruction": "These eight questions cover the whole unit and a little from Unit 1. Attempt them; a perfect score is not required.",
+          "children": [
+            "ex.people-and-things.questions-and-no.checkpoint-refer-back",
+            "ex.people-and-things.questions-and-no.checkpoint-who",
+            "ex.people-and-things.questions-and-no.checkpoint-woman",
+            "ex.people-and-things.questions-and-no.checkpoint-speak",
+            "ex.people-and-things.questions-and-no.checkpoint-live",
+            "ex.people-and-things.questions-and-no.checkpoint-ask-language",
+            "ex.people-and-things.questions-and-no.checkpoint-negative",
+            "ex.people-and-things.questions-and-no.checkpoint-integrated-intro"
+          ],
+          "linked": [
+            "vocab.se",
+            "vocab.tuo",
+            "vocab.tama",
+            "vocab.kuka",
+            "vocab.han",
+            "phrase.kuka-han-on",
+            "vocab.nainen",
+            "vocab.puhua",
+            "vocab.suomi",
+            "phrase.puhun-language",
+            "vocab.asua",
+            "phrase.asun-suomessa",
+            "phrase.puhutko-suomea",
+            "grammar.yes-no-ko-ko",
+            "grammar.negative-en",
+            "vocab.englanti",
+            "phrase.en-puhu-language",
+            "vocab.hei",
+            "phrase.olen-slot"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.people-and-things.questions-and-no.recognise-yes-no",
+          "kind": "multiple_choice",
+          "intent": "grammar",
+          "demand": "recognition",
+          "prompt": "Which sentence asks someone whether they speak Finnish?",
+          "stimulus": "Question addressed to another person",
+          "hint": null,
+          "linked": [
+            "grammar.yes-no-ko-ko",
+            "phrase.puhutko-suomea",
+            "phrase.puhun-language"
+          ],
+          "scored": [
+            "grammar.yes-no-ko-ko"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Puhutko suomea? is the yes/no question with -ko.",
+            "notSure": "The question is Puhutko suomea?",
+            "specific": {
+              "a": "Puhun suomea. is a statement meaning I speak Finnish.",
+              "c": "Asun Suomessa. tells where the speaker lives."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Puhun suomea."
+            },
+            {
+              "id": "b",
+              "text": "Puhutko suomea?"
+            },
+            {
+              "id": "c",
+              "text": "Asun Suomessa."
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.people-and-things.questions-and-no"
+        },
+        {
+          "id": "ex.people-and-things.questions-and-no.oletko-form",
+          "kind": "text_input",
+          "intent": "grammar",
+          "demand": "controlled production",
+          "prompt": "Turn the taught form olet into its yes/no question form. Type one word.",
+          "stimulus": "olet → ? (Are you…?)",
+          "hint": null,
+          "linked": [
+            "grammar.yes-no-ko-ko",
+            "vocab.olla"
+          ],
+          "scored": [
+            "grammar.yes-no-ko-ko"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Oletko is the question form of olet.",
+            "notSure": "Write oletko.",
+            "specific": {},
+            "other": "Add -ko to olet: oletko.",
+            "near": {
+              "olet": "Olet is a statement form; add -ko.",
+              "oletkö": "With olet the suffix is -ko: oletko."
+            }
+          },
+          "accepted": [
+            "oletko"
+          ],
+          "lessonId": "lesson.people-and-things.questions-and-no",
+          "suppliedCue": true
+        },
+        {
+          "id": "ex.people-and-things.questions-and-no.puhutko-suomea",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "controlled production",
+          "prompt": "Type: Do you speak Finnish? Use the taught word puhutko.",
+          "stimulus": "Do you speak Finnish?",
+          "hint": null,
+          "linked": [
+            "phrase.puhutko-suomea",
+            "grammar.yes-no-ko-ko",
+            "vocab.puhua",
+            "vocab.suomi"
+          ],
+          "scored": [
+            "phrase.puhutko-suomea"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Puhutko suomea? asks whether the other person speaks Finnish.",
+            "notSure": "Write Puhutko suomea?",
+            "specific": {},
+            "other": "Use Puhutko suomea? The question ending stays attached to puhut.",
+            "near": {
+              "puhunko suomea": "Puhunko would ask whether I speak Finnish. You need puhutko."
+            }
+          },
+          "accepted": [
+            "Puhutko suomea?"
+          ],
+          "lessonId": "lesson.people-and-things.questions-and-no",
+          "suppliedCue": true
+        },
+        {
+          "id": "ex.people-and-things.questions-and-no.negative-recognition",
+          "kind": "multiple_choice",
+          "intent": "grammar",
+          "demand": "recognition",
+          "prompt": "Which sentence means I don't speak Finnish?",
+          "stimulus": "I do not speak Finnish.",
+          "hint": null,
+          "linked": [
+            "grammar.negative-en",
+            "vocab.puhua",
+            "phrase.en-puhu-language"
+          ],
+          "scored": [
+            "grammar.negative-en"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "En puhu suomea. uses en and the form puhu.",
+            "notSure": "The negative is En puhu suomea.",
+            "specific": {
+              "a": "After en use puhu, not puhun.",
+              "c": "Puhun suomea. is affirmative; it does not say no."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "En puhun suomea."
+            },
+            {
+              "id": "b",
+              "text": "En puhu suomea."
+            },
+            {
+              "id": "c",
+              "text": "Puhun suomea."
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.people-and-things.questions-and-no"
+        },
+        {
+          "id": "ex.people-and-things.questions-and-no.make-speaking-negative",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "controlled construction",
+          "prompt": "Make this sentence negative. Keep the language the same.",
+          "stimulus": "Puhun suomea. → I do not speak Finnish.",
+          "hint": null,
+          "linked": [
+            "grammar.negative-en",
+            "vocab.puhua",
+            "phrase.en-puhu-language",
+            "phrase.puhun-language"
+          ],
+          "scored": [
+            "grammar.negative-en"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "En puhu suomea. uses en + puhu.",
+            "notSure": "Write En puhu suomea.",
+            "specific": {},
+            "other": "Change Puhun to En puhu. Do not write en puhun.",
+            "near": {
+              "en puhun suomea": "After en, the correct form is puhu, without -n."
+            }
+          },
+          "accepted": [
+            "En puhu suomea.",
+            "Minä en puhu suomea."
+          ],
+          "preserve": "Keep the language unchanged.",
+          "dimensions": [
+            "first-person negative",
+            "language"
+          ],
+          "lessonId": "lesson.people-and-things.questions-and-no",
+          "dimensionsByAnswer": {
+            "en puhu suomea": {
+              "first-person negative": "demonstrated",
+              "language": "demonstrated"
+            },
+            "minä en puhu suomea": {
+              "first-person negative": "demonstrated",
+              "language": "demonstrated"
+            },
+            "en puhun suomea": {
+              "first-person negative": "difficulty",
+              "language": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.people-and-things.questions-and-no.make-living-negative",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "controlled construction",
+          "prompt": "Make the sentence negative. Keep the location unchanged.",
+          "stimulus": "Asun Suomessa. → I do not live in Finland.",
+          "hint": null,
+          "linked": [
+            "grammar.negative-en",
+            "vocab.asua",
+            "phrase.asun-suomessa"
+          ],
+          "scored": [
+            "grammar.negative-en"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "En asu Suomessa. is the correct negative statement.",
+            "notSure": "Write En asu Suomessa.",
+            "specific": {},
+            "other": "Use En asu Suomessa. After en, write asu, not asun.",
+            "near": {
+              "en asun suomessa": "Use asu without -n after en."
+            }
+          },
+          "accepted": [
+            "En asu Suomessa.",
+            "Minä en asu Suomessa."
+          ],
+          "preserve": "Keep the location unchanged.",
+          "dimensions": [
+            "first-person negative",
+            "location"
+          ],
+          "lessonId": "lesson.people-and-things.questions-and-no",
+          "dimensionsByAnswer": {
+            "en asu suomessa": {
+              "first-person negative": "demonstrated",
+              "location": "demonstrated"
+            },
+            "minä en asu suomessa": {
+              "first-person negative": "demonstrated",
+              "location": "demonstrated"
+            },
+            "en asun suomessa": {
+              "first-person negative": "difficulty",
+              "location": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.people-and-things.questions-and-no.say-ei",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "controlled production",
+          "prompt": "Type the Finnish one-word answer for no.",
+          "stimulus": "No. (A short reply — not ‘I don't’.)",
+          "hint": null,
+          "linked": [
+            "vocab.ei",
+            "grammar.negative-en"
+          ],
+          "scored": [
+            "vocab.ei"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Ei is a one-word negative answer. En is used for I don't.",
+            "notSure": "Write ei.",
+            "specific": {},
+            "other": "The short answer is ei. En is for the first-person negative construction.",
+            "near": {
+              "en": "En means I don't in the forms taught here. The short answer requested is ei."
+            }
+          },
+          "accepted": [
+            "ei"
+          ],
+          "scoredForm": "ei",
+          "lessonId": "lesson.people-and-things.questions-and-no"
+        },
+        {
+          "id": "ex.people-and-things.questions-and-no.recognise-miten",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "prompt": "What does Miten menee? mean as a greeting question?",
+          "stimulus": "Miten menee?",
+          "hint": null,
+          "linked": [
+            "vocab.miten",
+            "phrase.kuka-han-on",
+            "phrase.puhutko-suomea"
+          ],
+          "scored": [
+            "vocab.miten"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Miten asks how. Miten menee? means How's it going?",
+            "notSure": "Miten menee? means How's it going?",
+            "specific": {
+              "b": "Who is that? is Kuka hän on?",
+              "c": "Do you speak Finnish? is Puhutko suomea?"
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "How's it going?"
+            },
+            {
+              "id": "b",
+              "text": "Who is that?"
+            },
+            {
+              "id": "c",
+              "text": "Do you speak Finnish?"
+            }
+          ],
+          "accepted": [
+            "a"
+          ],
+          "lessonId": "lesson.people-and-things.questions-and-no"
+        },
+        {
+          "id": "ex.people-and-things.questions-and-no.checkpoint-refer-back",
+          "kind": "multiple_choice",
+          "intent": "cumulative",
+          "demand": "contextual recognition",
+          "prompt": "The speakers already know which item they are discussing. Which word often refers back to it?",
+          "stimulus": "it — already mentioned",
+          "hint": null,
+          "linked": [
+            "vocab.se",
+            "vocab.tuo",
+            "vocab.tama"
+          ],
+          "scored": [
+            "vocab.se"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Se often refers back to an item already mentioned.",
+            "notSure": "Use se for this context.",
+            "specific": {
+              "a": "Tuo tends to point something out; here the item is already established.",
+              "c": "Tämä may indicate the current focus; se is the reference-back word taught here."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "tuo"
+            },
+            {
+              "id": "b",
+              "text": "se"
+            },
+            {
+              "id": "c",
+              "text": "tämä"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "capability": "checkpoint-refer-back",
+          "lessonId": "lesson.people-and-things.questions-and-no"
+        },
+        {
+          "id": "ex.people-and-things.questions-and-no.checkpoint-who",
+          "kind": "token_build",
+          "intent": "cumulative",
+          "demand": "controlled construction",
+          "prompt": "Build the taught question: Who is he/she? Use all tiles.",
+          "stimulus": "Who is he/she?",
+          "hint": null,
+          "linked": [
+            "vocab.kuka",
+            "vocab.han",
+            "phrase.kuka-han-on"
+          ],
+          "scored": [
+            "phrase.kuka-han-on"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Kuka hän on? asks about this person's identity.",
+            "notSure": "Build Kuka hän on?",
+            "specific": {},
+            "other": "Put the tiles in this order: Kuka → hän → on."
+          },
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "on"
+            },
+            {
+              "id": "tile-2",
+              "text": "Kuka"
+            },
+            {
+              "id": "tile-3",
+              "text": "hän"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-3",
+              "tile-1"
+            ]
+          ],
+          "accepted": [
+            "Kuka hän on?"
+          ],
+          "capability": "checkpoint-who",
+          "lessonId": "lesson.people-and-things.questions-and-no"
+        },
+        {
+          "id": "ex.people-and-things.questions-and-no.checkpoint-woman",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "recall",
+          "prompt": "Recall the Finnish word for woman.",
+          "stimulus": "woman",
+          "hint": null,
+          "linked": [
+            "vocab.nainen"
+          ],
+          "scored": [
+            "vocab.nainen"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Nainen means woman.",
+            "notSure": "Write nainen.",
+            "specific": {},
+            "other": "The word is nainen."
+          },
+          "accepted": [
+            "nainen"
+          ],
+          "capability": "checkpoint-woman",
+          "lessonId": "lesson.people-and-things.questions-and-no"
+        },
+        {
+          "id": "ex.people-and-things.questions-and-no.checkpoint-speak",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "practical application",
+          "prompt": "Introduce yourself by saying I speak Finnish. Type the sentence.",
+          "stimulus": "I speak Finnish.",
+          "hint": null,
+          "linked": [
+            "vocab.puhua",
+            "vocab.suomi",
+            "phrase.puhun-language"
+          ],
+          "scored": [
+            "phrase.puhun-language"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Puhun suomea. adds useful information to an introduction.",
+            "notSure": "Write Puhun suomea.",
+            "specific": {},
+            "other": "Use Puhun suomea; the language form after puhun is suomea.",
+            "near": {
+              "puhun suomi": "After puhun use suomea, not the dictionary form suomi."
+            }
+          },
+          "accepted": [
+            "Puhun suomea.",
+            "Minä puhun suomea."
+          ],
+          "capability": "checkpoint-speak",
+          "lessonId": "lesson.people-and-things.questions-and-no"
+        },
+        {
+          "id": "ex.people-and-things.questions-and-no.checkpoint-live",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "practical application",
+          "prompt": "Say in Finnish that you live in Finland.",
+          "stimulus": "I live in Finland.",
+          "hint": null,
+          "linked": [
+            "vocab.asua",
+            "vocab.suomi",
+            "phrase.asun-suomessa"
+          ],
+          "scored": [
+            "phrase.asun-suomessa"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Asun Suomessa. tells where you live.",
+            "notSure": "Write Asun Suomessa.",
+            "specific": {},
+            "other": "Write Asun Suomessa. This location phrase uses Suomessa.",
+            "near": {
+              "asun suomea": "Use Suomessa for in Finland, not suomea."
+            }
+          },
+          "accepted": [
+            "Asun Suomessa.",
+            "Minä asun Suomessa."
+          ],
+          "capability": "checkpoint-live",
+          "lessonId": "lesson.people-and-things.questions-and-no"
+        },
+        {
+          "id": "ex.people-and-things.questions-and-no.checkpoint-ask-language",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "controlled production",
+          "prompt": "Ask the other person in Finnish: Do you speak Finnish?",
+          "stimulus": "Do you speak Finnish?",
+          "hint": null,
+          "linked": [
+            "phrase.puhutko-suomea",
+            "grammar.yes-no-ko-ko"
+          ],
+          "scored": [
+            "grammar.yes-no-ko-ko"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "Puhutko suomea? uses the taught yes/no question pattern.",
+            "notSure": "Write Puhutko suomea?",
+            "specific": {},
+            "other": "Use Puhutko suomea? — don't change the person to I.",
+            "near": {
+              "puhunko suomea": "Puhunko is a different person; use puhutko for you."
+            }
+          },
+          "accepted": [
+            "Puhutko suomea?"
+          ],
+          "capability": "checkpoint-ask-language",
+          "lessonId": "lesson.people-and-things.questions-and-no"
+        },
+        {
+          "id": "ex.people-and-things.questions-and-no.checkpoint-negative",
+          "kind": "transform",
+          "intent": "cumulative",
+          "demand": "contextual application",
+          "prompt": "Change this statement to I do not speak English.",
+          "stimulus": "Puhun englantia. → I do not speak English.",
+          "hint": null,
+          "linked": [
+            "grammar.negative-en",
+            "vocab.puhua",
+            "vocab.englanti",
+            "phrase.en-puhu-language"
+          ],
+          "scored": [
+            "grammar.negative-en"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "En puhu englantia. has the correct negative form.",
+            "notSure": "Write En puhu englantia.",
+            "specific": {},
+            "other": "Change Puhun to En puhu. Keep englantia.",
+            "near": {
+              "en puhun englantia": "After en, use puhu, not puhun."
+            }
+          },
+          "accepted": [
+            "En puhu englantia.",
+            "Minä en puhu englantia."
+          ],
+          "preserve": "Keep the language unchanged.",
+          "dimensions": [
+            "first-person negative",
+            "language"
+          ],
+          "capability": "checkpoint-negative",
+          "lessonId": "lesson.people-and-things.questions-and-no",
+          "dimensionsByAnswer": {
+            "en puhu englantia": {
+              "first-person negative": "demonstrated",
+              "language": "demonstrated"
+            },
+            "minä en puhu englantia": {
+              "first-person negative": "demonstrated",
+              "language": "demonstrated"
+            },
+            "en puhun englantia": {
+              "first-person negative": "difficulty",
+              "language": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.people-and-things.questions-and-no.checkpoint-integrated-intro",
+          "kind": "token_build",
+          "intent": "cumulative",
+          "demand": "contextual application",
+          "prompt": "Build a four-sentence introduction: greeting, name (Aino), speaking Finnish, living in Finland. Use each tile once, in that order.",
+          "stimulus": "Four complete sentence tiles",
+          "hint": null,
+          "linked": [
+            "vocab.hei",
+            "phrase.olen-slot",
+            "phrase.puhun-language",
+            "phrase.asun-suomessa"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You linked Unit 1 greetings and names with the new information from Unit 2.",
+            "notSure": "Start with Hei!, then Olen Aino., Puhun suomea., Asun Suomessa.",
+            "specific": {},
+            "other": "Use Hei! → Olen Aino. → Puhun suomea. → Asun Suomessa."
+          },
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "Puhun suomea."
+            },
+            {
+              "id": "tile-2",
+              "text": "Hei!"
+            },
+            {
+              "id": "tile-3",
+              "text": "Asun Suomessa."
+            },
+            {
+              "id": "tile-4",
+              "text": "Olen Aino."
+            }
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-4",
+              "tile-1",
+              "tile-3"
+            ]
+          ],
+          "accepted": [
+            "Hei! Olen Aino. Puhun suomea. Asun Suomessa."
+          ],
+          "capability": "checkpoint-integrated-intro",
+          "lessonId": "lesson.people-and-things.questions-and-no"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "heading": "People & Things complete.",
+        "body": "You have practised talking about people and things, asking simple questions, and telling someone which language you speak and where you live. You can revisit these words and expressions in the Library."
+      }
+    }
+  ],
+  "reviewBank": [
+    {
+      "id": "ex.people-and-things.review.me-we",
+      "kind": "multiple_choice",
+      "intent": "recognition",
+      "demand": "independent comprehension",
+      "prompt": "What does **me** mean in the context learned?",
+      "stimulus": "me",
+      "hint": null,
+      "linked": [
+        "vocab.me"
+      ],
+      "scored": [
+        "vocab.me"
+      ],
+      "reviewCandidate": true,
+      "feedback": {
+        "correct": "Me means we.",
+        "notSure": "Me means we.",
+        "specific": {
+          "a": "They is he; me means we.",
+          "c": "Group/polite you is te, not me."
+        }
+      },
+      "difficulty": "foundation",
+      "choices": [
+        {
+          "id": "a",
+          "text": "they"
+        },
+        {
+          "id": "b",
+          "text": "we"
+        },
+        {
+          "id": "c",
+          "text": "you — group or polite"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.people-and-things.who-is-that",
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ]
+    },
+    {
+      "id": "ex.people-and-things.review.te-you",
+      "kind": "multiple_choice",
+      "intent": "recognition",
+      "demand": "independent comprehension",
+      "prompt": "What does **te** mean in the context learned?",
+      "stimulus": "te",
+      "hint": null,
+      "linked": [
+        "vocab.te"
+      ],
+      "scored": [
+        "vocab.te"
+      ],
+      "reviewCandidate": true,
+      "feedback": {
+        "correct": "Te addresses more than one person or is a polite you.",
+        "notSure": "Te is plural or polite you.",
+        "specific": {
+          "a": "We is me; te addresses you.",
+          "c": "They is he, not te."
+        }
+      },
+      "difficulty": "foundation",
+      "choices": [
+        {
+          "id": "a",
+          "text": "we"
+        },
+        {
+          "id": "b",
+          "text": "you — group or polite"
+        },
+        {
+          "id": "c",
+          "text": "they"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.people-and-things.who-is-that",
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ]
+    },
+    {
+      "id": "ex.people-and-things.review.he-they",
+      "kind": "multiple_choice",
+      "intent": "recognition",
+      "demand": "independent comprehension",
+      "prompt": "What does **he** mean in the context learned?",
+      "stimulus": "he",
+      "hint": null,
+      "linked": [
+        "vocab.he"
+      ],
+      "scored": [
+        "vocab.he"
+      ],
+      "reviewCandidate": true,
+      "feedback": {
+        "correct": "He means they in standard Finnish.",
+        "notSure": "He means they.",
+        "specific": {
+          "a": "One person is hän; he is a group.",
+          "c": "We is me; he means they."
+        }
+      },
+      "difficulty": "foundation",
+      "choices": [
+        {
+          "id": "a",
+          "text": "he/she, one person"
+        },
+        {
+          "id": "b",
+          "text": "they — people"
+        },
+        {
+          "id": "c",
+          "text": "we"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.people-and-things.who-is-that",
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ]
+    },
+    {
+      "id": "ex.people-and-things.review.ystava-friend",
+      "kind": "multiple_choice",
+      "intent": "recognition",
+      "demand": "independent comprehension",
+      "prompt": "What does **ystävä** mean in the context learned?",
+      "stimulus": "ystävä",
+      "hint": null,
+      "linked": [
+        "vocab.ystava"
+      ],
+      "scored": [
+        "vocab.ystava"
+      ],
+      "reviewCandidate": true,
+      "feedback": {
+        "correct": "Ystävä means friend.",
+        "notSure": "Ystävä means friend.",
+        "specific": {
+          "a": "Child is lapsi; ystävä means friend.",
+          "c": "Man is mies; ystävä means friend."
+        }
+      },
+      "difficulty": "foundation",
+      "choices": [
+        {
+          "id": "a",
+          "text": "child"
+        },
+        {
+          "id": "b",
+          "text": "friend"
+        },
+        {
+          "id": "c",
+          "text": "man"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.people-and-things.who-is-that",
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ]
+    },
+    {
+      "id": "ex.people-and-things.review.hyvin-well",
+      "kind": "multiple_choice",
+      "intent": "recognition",
+      "demand": "independent comprehension",
+      "prompt": "What does **hyvin** mean in the context learned?",
+      "stimulus": "hyvin",
+      "hint": null,
+      "linked": [
+        "vocab.hyvin"
+      ],
+      "scored": [
+        "vocab.hyvin"
+      ],
+      "reviewCandidate": true,
+      "feedback": {
+        "correct": "Hyvin tells how well.",
+        "notSure": "Hyvin means well.",
+        "specific": {
+          "a": "Now is nyt; hyvin means well.",
+          "c": "Maybe is ehkä; hyvin means well."
+        }
+      },
+      "difficulty": "foundation",
+      "choices": [
+        {
+          "id": "a",
+          "text": "now"
+        },
+        {
+          "id": "b",
+          "text": "well (how well)"
+        },
+        {
+          "id": "c",
+          "text": "maybe"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.people-and-things.finnish-and-english",
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ]
+    },
+    {
+      "id": "ex.people-and-things.review.maa-country",
+      "kind": "multiple_choice",
+      "intent": "recognition",
+      "demand": "independent comprehension",
+      "prompt": "What does **maa** mean in the context learned?",
+      "stimulus": "maa",
+      "hint": null,
+      "linked": [
+        "vocab.maa"
+      ],
+      "scored": [
+        "vocab.maa"
+      ],
+      "reviewCandidate": true,
+      "feedback": {
+        "correct": "Maa means country or land.",
+        "notSure": "Maa means country or land.",
+        "specific": {
+          "a": "Language is kieli; maa is a country/land.",
+          "c": "Name is nimi; maa is country/land."
+        }
+      },
+      "difficulty": "foundation",
+      "choices": [
+        {
+          "id": "a",
+          "text": "language"
+        },
+        {
+          "id": "b",
+          "text": "country / land"
+        },
+        {
+          "id": "c",
+          "text": "name"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.people-and-things.finnish-and-english",
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ]
+    },
+    {
+      "id": "ex.people-and-things.review.miten-how",
+      "kind": "multiple_choice",
+      "intent": "recognition",
+      "demand": "independent comprehension",
+      "prompt": "What does **miten** mean in the context learned?",
+      "stimulus": "miten",
+      "hint": null,
+      "linked": [
+        "vocab.miten"
+      ],
+      "scored": [
+        "vocab.miten"
+      ],
+      "reviewCandidate": true,
+      "feedback": {
+        "correct": "Miten asks how, as in Miten menee?",
+        "notSure": "Miten means how.",
+        "specific": {
+          "a": "Who is kuka; miten means how.",
+          "c": "What/which is mikä; miten means how."
+        }
+      },
+      "difficulty": "foundation",
+      "choices": [
+        {
+          "id": "a",
+          "text": "who"
+        },
+        {
+          "id": "b",
+          "text": "how"
+        },
+        {
+          "id": "c",
+          "text": "what/which"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.people-and-things.questions-and-no",
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ]
+    },
+    {
+      "id": "ex.people-and-things.review.ihminen-person",
+      "kind": "multiple_choice",
+      "intent": "recognition",
+      "demand": "independent comprehension",
+      "prompt": "What does **ihminen** mean in the context learned?",
+      "stimulus": "ihminen",
+      "hint": null,
+      "linked": [
+        "vocab.ihminen"
+      ],
+      "scored": [
+        "vocab.ihminen"
+      ],
+      "reviewCandidate": true,
+      "feedback": {
+        "correct": "Ihminen is the general word for person.",
+        "notSure": "Ihminen means person.",
+        "specific": {
+          "a": "Woman is nainen; ihminen is a general person.",
+          "c": "Child is lapsi; ihminen is a general person."
+        }
+      },
+      "difficulty": "foundation",
+      "choices": [
+        {
+          "id": "a",
+          "text": "woman, specifically"
+        },
+        {
+          "id": "b",
+          "text": "person / human"
+        },
+        {
+          "id": "c",
+          "text": "child, specifically"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.people-and-things.who-is-that",
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ]
+    },
+    {
+      "id": "ex.people-and-things.review.en-puhu-meaning",
+      "kind": "multiple_choice",
+      "intent": "phrase",
+      "demand": "independent comprehension",
+      "prompt": "What does **En puhu suomea.** mean?",
+      "stimulus": "En puhu suomea.",
+      "hint": null,
+      "linked": [
+        "phrase.en-puhu-language",
+        "grammar.negative-en",
+        "vocab.puhua"
+      ],
+      "scored": [
+        "phrase.en-puhu-language"
+      ],
+      "reviewCandidate": true,
+      "feedback": {
+        "correct": "En puhu suomea. means I do not speak Finnish.",
+        "notSure": "It means I don't speak Finnish.",
+        "specific": {
+          "a": "Puhun suomea. is affirmative; en changes it to a negative.",
+          "c": "En asu Suomessa. means I do not live in Finland."
+        }
+      },
+      "difficulty": "foundation",
+      "choices": [
+        {
+          "id": "a",
+          "text": "I speak Finnish."
+        },
+        {
+          "id": "b",
+          "text": "I don't speak Finnish."
+        },
+        {
+          "id": "c",
+          "text": "I don't live in Finland"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.people-and-things.questions-and-no",
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ]
+    }
+  ],
+  "completion": {
+    "heading": "People & Things complete.",
+    "body": "You have practised talking about people and things, asking simple questions, and telling someone which language you speak and where you live. You can revisit these words and expressions in the Library."
+  },
+  "reuseVocabulary": [
+    "vocab.hei",
+    "vocab.hyva",
+    "vocab.ja",
+    "vocab.joo",
+    "vocab.kiitos",
+    "vocab.kylla",
+    "vocab.mina",
+    "vocab.nimi",
+    "vocab.olla",
+    "vocab.sina",
+    "vocab.yksi"
+  ],
+  "reusePhrases": [
+    "phrase.olen-slot",
+    "phrase.enta-sina"
+  ],
+  "participation": {
+    "nearHeading": "Check the form"
+  }
+}

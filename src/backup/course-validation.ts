@@ -284,6 +284,7 @@ export function inspectCourse(db: Reader) {
     'SELECT e.*,a.checkpoint FROM course_encounters e JOIN lesson_attempts a ON a.id=e.attemptId',
   )) {
     const unit = resolveLesson(e.languageId, e.lessonId);
+    check(e.stepId.startsWith('step.' + unit.unitId.slice(5) + '.'));
     if (e.revision !== unit.source.contentRevision) continue;
     const index = unit.lesson.steps.findIndex((s) => s.id === e.stepId);
     const step = unit.lesson.steps[index];
