@@ -1,3 +1,4 @@
+import { StudyClockRuntime } from '@/learning/time/runtime';
 import { RecoveryBoundary } from '@/backup/boundary';
 import { LearningProvider } from '@/learning/provider';
 import AsyncStorage from '@react-native-async-storage/async-storage';
@@ -63,6 +64,7 @@ function Navigation({ fontsReady }: { fontsReady: boolean }) {
           <Stack.Screen name="lesson/[language]/[lessonId]" />
           <Stack.Screen name="learn/[language]/[lessonId]" options={{ gestureEnabled:false }} />
           <Stack.Screen name="settings" />
+          <Stack.Screen name="daily-goal" />
           <Stack.Screen name="backup" />
           <Stack.Screen name="portability/import" />
           <Stack.Screen name="portability/export" />
@@ -102,6 +104,7 @@ function Startup() {
       fonts={loaded && !fallback}
     >
       <LearningProvider>
+        <StudyClockRuntime />
         <Navigation fontsReady={loaded || !!error || fallback} />
       </LearningProvider>
     </ThemeProvider>

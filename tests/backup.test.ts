@@ -280,7 +280,9 @@ it('rejects interchange, oversize, tampering, truncation, trailing data and inco
     bytes.subarray(0, -5),
     altered,
     Buffer.concat([bytes, Buffer.from('extra')]),
-    reframe({ ...header, version: 3 }),
+    reframe({ ...header, version: 4 }),
+    reframe({ ...header, version: 2 }),
+    reframe({ ...header, databaseVersion: 5 }),
     reframe({ ...header, databaseVersion: 4 }),
     reframe({ ...header, preferences: { ...header.preferences, appearance: 'invalid' } }),
   ]) {
@@ -532,7 +534,7 @@ it.each([false, true])(
     expect(inventory(db, [...cardsTables, ...courseTables])).toEqual(live);
     const next = (await pick(original.file.uri))!;
     const staged = testDatabase(fileURLToPath(next.db.uri));
-    expect(staged.getAllSync('PRAGMA user_version')).toEqual([{ user_version: 5 }]);
+    expect(staged.getAllSync('PRAGMA user_version')).toEqual([{ user_version: 6 }]);
     expect(inventory(staged, cardsTables)).toEqual(original.expected);
     expect(Object.values(inventory(staged, courseTables)).every((r) => !r.length)).toBe(true);
     staged.closeSync();
@@ -546,7 +548,7 @@ it.each([false, true])(
     expect(readFileSync(fileURLToPath(original.file.uri))).toEqual(immutable);
   },
 );
-it('keeps the live installation unchanged when private v4-to-v5 migration fails', async () => {
+it('keeps the live installation unchanged when private v4-to-v6 migration fails', async () => {
   const old = await legacyPackage(false);
   const live = await learningConnection();
   live.store.course.start('sv');
@@ -597,7 +599,7 @@ it.each(['prepared', 'committed', 'rolledBack'])(
     expect(await AsyncStorage.getItem(preferencesKey)).toBe(storedDefault);
     const normal = await learningConnection();
     expect(inventory(normal.db, cardsTables)).toEqual(expected);
-    expect(normal.db.getAllSync('PRAGMA user_version')).toEqual([{ user_version: 5 }]);
+    expect(normal.db.getAllSync('PRAGMA user_version')).toEqual([{ user_version: 6 }]);
     expect(await AsyncStorage.getItem(journal)).toBeNull();
   },
 );
@@ -622,15 +624,26 @@ it.each([false, true])(
     const expected = inventory(db, [...cardsTables, ...courseTables]);
     const output = await createBackup(prefs());
     expect(output.header).toMatchObject({
-      version: 2,
-      databaseVersion: 5,
+      version: 3,
+      databaseVersion: 6,
       courseRevisions: { fi: 3, sv: 3 },
     });
     const current = (await pick(output.file.uri))!;
     // Opening-only V03 snapshots carry a revision-2 envelope and original v1 cursors.
-    if (output.header.version !== 2) throw Error('Expected v2 snapshot');
-    const v03 = await packageSnapshot(current.db, { ...output.header, courseRevisions: { fi: 2, sv: 2 } });
-    const candidate = (await pick(v03.file.uri))!;
+    if (output.header.version !== 3) throw Error('Expected v3 snapshot');
+    const legacy = testDatabase(fileURLToPath(current.db.uri));
+    legacy.execSync(
+      'DROP TABLE study_time; DROP TABLE study_goal_history; DROP TABLE study_clock; PRAGMA user_version=5',
+    );
+    legacy.closeSync();
+    const revision = done ? 3 : 2;
+    const legacyBackup = await packageSnapshot(current.db, {
+      ...output.header,
+      version: 2,
+      databaseVersion: 5,
+      courseRevisions: { fi: revision, sv: revision },
+    });
+    const candidate = (await pick(legacyBackup.file.uri))!;
     expect(candidate.summary.languages.find((l) => l.language === 'sv')).toBeDefined();
     await freshTarget(null);
     await restoreBackup(candidate, prefs());
@@ -691,7 +704,7 @@ it('keeps normal startup gated until a finalized v4 journal can be cleared', asy
   db.closeSync();
   expect(await recoverStartup(true)).toBe('committed');
   expect((await learningConnection()).db.getAllSync('PRAGMA user_version')).toEqual([
-    { user_version: 5 },
+    { user_version: 6 },
   ]);
 });
 
@@ -801,3 +814,103 @@ it.each([
     expect(restored.store.course.recommended(language).lesson.id).toBe(lesson.id);
   },
 );
+it('restores all sixteen tables and the open day target, with no write from a retired study owner', async () => {
+  const { store, db } = await learningConnection();
+  bilingualInventory(store);
+  participate(store.course, 'fi');
+  const day = store.time.state().openDay;
+  const prev = new Date(day + 'T12:00:00Z');
+  prev.setUTCDate(prev.getUTCDate() - 1);
+  const earlier = prev.toISOString().slice(0, 10);
+  store.time.setGoal(earlier, 15);
+  store.time.credit(1, [{ day: earlier, language: 'fi', activity: 'course', ms: 905123 }], earlier);
+  store.time.setGoal(day, null);
+  const owner = Symbol('old session');
+  store.tracker.setForeground(true);
+  store.tracker.enter({ owner, language: 'sv', activity: 'review' });
+  const output = await createBackup(prefs());
+  expect(output.header).toMatchObject({ version: 3, databaseVersion: 6, preferenceVersion: 1 });
+  const tables = [
+    ...cardsTables,
+    ...courseTables,
+    'study_clock',
+    'study_goal_history',
+    'study_time',
+  ];
+  const before = inventory(db, tables);
+  store.tracker.interact(owner);
+  store.tracker.heartbeat();
+  expect(inventory(db, tables)).toEqual(before);
+  store.time.setGoal(day, 60);
+  const first = (await pick(output.file.uri))!;
+  discardCandidate(first);
+  expect(store.time.state().target).toBe(60);
+  await restoreBackup((await pick(output.file.uri))!, prefs());
+  store.tracker.enter({ owner, language: 'fi', activity: 'cards' });
+  store.tracker.heartbeat();
+  const restored = await learningConnection();
+  expect(inventory(restored.db, tables)).toEqual(before);
+  expect(restored.store.time.history('day', earlier, day).days[0]).toMatchObject({
+    target: 15,
+    ms: { fi: 905123 },
+  });
+  expect(restored.store.time.state().target).toBeNull();
+});
+it.each(['prepared', 'committed', 'rolledBack'])(
+  'recovers a v2 %s journal against v5 before v6 initialization',
+  async (phase) => {
+    const folder = join(Paths.document, 'vokri-restore-recovery');
+    mkdirSync(folder, { recursive: true });
+    const previous = join(folder, 'previous.db'),
+      live = join(dir, learnerDatabaseName);
+    for (const path of [previous, live]) {
+      const fixture = testDatabase(path);
+      migrateLearning(fixture, 5);
+      const store = new LearningStore(fixture, () => true);
+      bilingualInventory(store);
+      participate(store.course, path === live ? 'sv' : 'fi');
+      fixture.closeSync();
+    }
+    await AsyncStorage.setItem(
+      journal,
+      JSON.stringify({
+        version: 2,
+        phase,
+        previousDigest: createHash('sha256').update(readFileSync(previous)).digest('hex'),
+        previousPreferences: storedDefault,
+      }),
+    );
+    expect(await recoverStartup()).toBe(phase === 'prepared' ? 'rolledBack' : phase);
+    const raw = testDatabase(live);
+    expect(raw.getAllSync('PRAGMA user_version')).toEqual([{ user_version: 5 }]);
+    const tables = inventory(raw, [...cardsTables, ...courseTables]);
+    raw.closeSync();
+    const hydrated = await learningConnection();
+    expect(inventory(hydrated.db, [...cardsTables, ...courseTables])).toEqual(tables);
+    expect(hydrated.store.time.state()).toMatchObject({ target: null, receipt: 0 });
+    expect(hydrated.db.getAllSync('SELECT * FROM study_time')).toEqual([]);
+  },
+);
+it.each([
+  "UPDATE study_clock SET coverageStart='2026-02-30'",
+  'DELETE FROM study_clock',
+  'UPDATE study_clock SET receipt=0',
+  "UPDATE study_time SET day='2000-01-01'",
+  "INSERT INTO study_goal_history VALUES('2000-04-01','9999-01-01',15)",
+  "UPDATE study_clock SET coverageStart='2000-01-01'",
+  'UPDATE study_time SET ms=1.5',
+  'PRAGMA ignore_check_constraints=ON; UPDATE study_clock SET target=181',
+])('rejects a malformed v6 time record during private staging: %s', async (corrupt) => {
+  const { db, store } = await learningConnection(),
+    day = store.time.state().openDay;
+  store.time.credit(1, [{ day, language: 'fi', activity: 'course', ms: 1234 }], day);
+  const output = await createBackup(prefs()),
+    stage = (await pick(output.file.uri))!;
+  const fixture = testDatabase(fileURLToPath(stage.db.uri));
+  fixture.execSync(corrupt);
+  fixture.closeSync();
+  const broken = await packageSnapshot(stage.db, output.header);
+  await expect(pick(broken.file.uri)).rejects.toThrow();
+  expect(db.getAllSync('SELECT ms FROM study_time')).toEqual([{ ms: 1234 }]);
+  expect(await AsyncStorage.getItem(journal)).toBeNull();
+});

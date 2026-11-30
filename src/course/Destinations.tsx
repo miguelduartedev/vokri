@@ -1,3 +1,4 @@
+import { TodaysLearning } from '../learning/time/Today';
 import { router, useNavigation } from 'expo-router';
 import { useState, useSyncExternalStore } from 'react';
 import { View } from 'react-native';
@@ -153,6 +154,7 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
           onPress={preferCards || preferDue ? openSession : openLesson}
         />
       </Surface>
+      <TodaysLearning />
       <View>
         {preferLesson && session && (
           <ActionRow title={sessionLabel} detail={name + ' flashcards'} onPress={openSession} />

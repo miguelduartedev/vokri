@@ -57,8 +57,8 @@ function openFile(file: File, create = false) {
     file.uri.slice(0, file.uri.lastIndexOf('/')),
   );
 }
-const trusted = new Map<4 | 5, ReturnType<typeof schemaObjects>>();
-async function reference(version: 4 | 5) {
+const trusted = new Map<4 | 5 | 6, ReturnType<typeof schemaObjects>>();
+async function reference(version: 4 | 5 | 6) {
   if (!trusted.has(version))
     trusted.set(
       version,
@@ -69,11 +69,16 @@ async function reference(version: 4 | 5) {
     );
   return trusted.get(version)!;
 }
-async function inspect(db: SQLiteDatabase, version: 4 | 5 = 5) {
+async function inspect(db: SQLiteDatabase, version: 4 | 5 | 6 = 6) {
   return inspectDatabase(db, await reference(version), version);
 }
-const inspectFile = (file: File, version: 4 | 5) =>
-  using(openFile(file), (db) => inspect(db, version));
+const inspectFile = (file: File, version: 4 | 5 | 6) =>
+  using(openFile(file), async (db) => {
+    const summary = await inspect(db, version);
+    if (version === 6 && !db.getFirstSync('SELECT 1 FROM study_clock'))
+      throw new BackupError('The backup is missing its tracking coverage.');
+    return summary;
+  });
 function dbSize(db: SQLiteDatabase) {
   return db.getFirstSync<{ size: number }>(
     'SELECT page_count * page_size size FROM pragma_page_count,pragma_page_size',
@@ -84,7 +89,7 @@ function dbSize(db: SQLiteDatabase) {
 async function copyDatabase(
   sourceDatabase: SQLiteDatabase,
   destDatabase: SQLiteDatabase,
-  version: 4 | 5 = 5,
+  version: 4 | 5 | 6 = 6,
 ) {
   destDatabase.execSync('PRAGMA synchronous=FULL');
   await backupDatabaseAsync({ sourceDatabase, destDatabase });
@@ -95,7 +100,7 @@ async function copyDatabase(
 async function compareRows(
   sourceDatabase: SQLiteDatabase,
   destDatabase: SQLiteDatabase,
-  version: 4 | 5,
+  version: 4 | 5 | 6,
 ) {
   const objects = await reference(version);
   const mainFile = (db: SQLiteDatabase) =>
@@ -123,7 +128,7 @@ async function checkDigest(file: File, digest: string) {
   if (!file.exists || (await file.digest('SHA-256')) !== digest)
     throw new BackupError('The staged database checksum does not match.');
 }
-async function install(file: File, digest: string, version: 4 | 5 = 5) {
+async function install(file: File, digest: string, version: 4 | 5 | 6 = 6) {
   await checkDigest(file, digest);
   await using(openFile(file), async (sourceDatabase) => {
     await inspect(sourceDatabase, version);
@@ -206,9 +211,9 @@ export async function createBackup(prefs: PreferenceStore) {
       }
       const result = await packageSnapshot(file, {
         format: 'vokri-cards-backup',
-        version: 2,
+        version: 3,
         createdAt,
-        databaseVersion: 5,
+        databaseVersion: 6,
         courseRevisions: {
           fi: packageRevision('fi'),
           sv: packageRevision('sv'),
@@ -237,41 +242,48 @@ export async function chooseBackup() {
       const version = backup.header.databaseVersion;
       let file = backup.db;
       let summary = await inspectFile(file, version);
-      if (version === 4) {
+      if (version !== 6) {
         requireSpace(Paths.availableDiskSpace, file.size * 2 + 1024 * 1024);
         const migrated = new File(dir, 'migrated.db');
         await using(openFile(file), async (source) => {
           await using(openFile(migrated, true), async (dest) => {
-            await copyDatabase(source, dest, 4);
+            await copyDatabase(source, dest, version);
             dest.execSync('PRAGMA query_only=OFF');
             migrateLearning(dest);
-            summary = await inspect(dest, 5);
-            await compareRows(source, dest, 4);
+            summary = await inspect(dest, 6);
+            await compareRows(source, dest, version);
             for (const table of [
-              'course_progress',
-              'lesson_attempts',
-              'course_submissions',
-              'course_encounters',
-              'course_completions',
+              'study_time',
+              'study_clock',
+              'study_goal_history',
+              ...(version === 4
+                ? [
+                    'course_progress',
+                    'lesson_attempts',
+                    'course_submissions',
+                    'course_encounters',
+                    'course_completions',
+                  ]
+                : []),
             ])
               if (dest.getFirstSync('SELECT 1 FROM ' + table + ' LIMIT 1'))
-                throw new BackupError('Legacy migration produced unexpected course data.');
+                throw new BackupError('Legacy migration produced unexpected learner data.');
           });
         });
         file = migrated;
       }
       const stagedDigest =
-        version === 4 ? await file.digest('SHA-256') : backup.header.databaseSha256;
+        version !== 6 ? await file.digest('SHA-256') : backup.header.databaseSha256;
       return {
         ...backup,
         db: file,
         stagedDigest,
         summary,
         courseRevisionChanged:
-          backup.header.version === 2 &&
+          backup.header.version !== 1 &&
           (['fi', 'sv'] as const).some(
             (language) =>
-              backup.header.version === 2 &&
+              backup.header.version !== 1 &&
               backup.header.courseRevisions[language] !== packageRevision(language),
           ),
         catalogueChanged:

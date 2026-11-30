@@ -1,3 +1,5 @@
+import { StudyTracker, sampleClock } from './time/tracker';
+import { StudyTimeStore } from './time/store';
 import { CourseStore } from './course-store';
 import {
   exportSnapshot,
@@ -54,8 +56,16 @@ export class LearningStore {
     private curatedAvailable: (language: LearningLanguage, id: string) => boolean,
     readonly now: () => number = () => Date.now(),
   ) {
+    this.time = new StudyTimeStore(db, (operation) => this.commit(operation));
+    this.tracker = new StudyTracker(
+      sampleClock,
+      () => this.time.state().receipt,
+      (id, parts, day) => this.time.credit(id, parts, day),
+    );
     this.course = new CourseStore(db, (operation) => this.commit(operation), now);
   }
+  readonly time: StudyTimeStore;
+  readonly tracker: StudyTracker;
   readonly course: CourseStore;
   private listeners = new Set<() => void>();
   private revision = 0;
@@ -68,9 +78,11 @@ export class LearningStore {
   };
   private suspended = false;
   suspendWrites() {
+    this.tracker.suspend();
     this.suspended = true;
     return () => {
       this.suspended = false;
+      this.tracker.resume();
     };
   }
   private commit<T>(operation: () => T) {
