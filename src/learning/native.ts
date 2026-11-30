@@ -1,5 +1,6 @@
 import { openDatabaseAsync } from 'expo-sqlite';
 import { getVocabularyItem } from '../domain/vocabulary/registry';
+import { localDay } from './time/calendar';
 import { migrateLearning } from './database';
 import { LearningStore } from './store';
 
@@ -8,13 +9,12 @@ async function openConnection() {
   const db = await openDatabaseAsync(learnerDatabaseName);
   try {
     migrateLearning(db);
-    return {
+    const store = new LearningStore(
       db,
-      store: new LearningStore(
-        db,
-        (languageId, wordId) => !!getVocabularyItem({ languageId, wordId }),
-      ),
-    };
+      (languageId, wordId) => !!getVocabularyItem({ languageId, wordId }),
+    );
+    store.time.observe(localDay(new Date(store.now())));
+    return { db, store };
   } catch (error) {
     db.closeSync();
     throw error;

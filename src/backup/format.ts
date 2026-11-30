@@ -32,14 +32,16 @@ const legacyHeader = z.strictObject({
   databaseBytes: z.number().int().positive().max(maxBackupBytes),
   databaseSha256: hash,
 });
+const courseHeader = legacyHeader.extend({
+  version: z.literal(2),
+  databaseVersion: z.literal(5),
+  preferences: strictPreferences.nullable(),
+  courseRevisions: z.strictObject({ fi: z.int().positive(), sv: z.int().positive() }),
+});
 export const headerSchema = z.discriminatedUnion('version', [
   legacyHeader,
-  legacyHeader.extend({
-    version: z.literal(2),
-    databaseVersion: z.literal(5),
-    preferences: strictPreferences.nullable(),
-    courseRevisions: z.strictObject({ fi: z.int().positive(), sv: z.int().positive() }),
-  }),
+  courseHeader,
+  courseHeader.extend({ version: z.literal(3), databaseVersion: z.literal(6) }),
 ]);
 export type BackupHeader = z.infer<typeof headerSchema>;
 export class BackupError extends Error {}

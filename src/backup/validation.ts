@@ -1,3 +1,4 @@
+import { inspectTime } from './time-validation';
 import { inspectCourse } from './course-validation';
 import type { LearningDatabase } from '../learning/database';
 import { BackupError } from './format';
@@ -18,7 +19,7 @@ export function schemaObjects(db: LearningDatabase) {
 export function inspectDatabase(
   db: InspectionDatabase,
   expected: ReturnType<typeof schemaObjects>,
-  versionExpected: 4 | 5 = 5,
+  versionExpected: 4 | 5 | 6 = 6,
 ) {
   db.execSync('PRAGMA trusted_schema=OFF; PRAGMA query_only=ON; PRAGMA cell_size_check=ON');
   const version = db.getAllSync<{ user_version: number }>('PRAGMA user_version')[0]?.user_version;
@@ -119,7 +120,8 @@ export function inspectDatabase(
       throw new BackupError('A vocabulary reference has the wrong language or identity.');
     missing++;
   }
-  if (version === 5) inspectCourse(db);
+  if (version >= 5) inspectCourse(db);
+  if (version === 6) inspectTime(reject);
   const languages = languageIds.map((language) => {
     const count = (table: string, extra = '') =>
       db.getAllSync<{ n: number }>(
@@ -135,8 +137,8 @@ export function inspectDatabase(
       ratings: count('learning_evidence_v3'),
       schedules: count('review_state'),
       open: count('sessions', 'AND closedAt IS NULL'),
-      activeLessons: version === 5 ? count('lesson_attempts', "AND status='active'") : 0,
-      completedLessons: version === 5 ? count('course_completions') : 0,
+      activeLessons: version >= 5 ? count('lesson_attempts', "AND status='active'") : 0,
+      completedLessons: version >= 5 ? count('course_completions') : 0,
     };
   });
   return { languages, missing };

@@ -1,3 +1,4 @@
+import { useStudyActivity } from '../learning/time/runtime';
 import { Redirect, router, useFocusEffect } from 'expo-router';
 import { useCallback, useRef, useState } from 'react';
 import {
@@ -134,6 +135,7 @@ function Interaction({
     { lesson } = unit;
   const [draft, setDraft] = useState(cp.draft);
   const complete = a.status === 'completed';
+  const interact = useStudyActivity(a.languageId, !complete && !pause ? 'course' : undefined, a.id);
   const summary = complete ? course.completionDetails(a) : undefined;
   const index = lesson.steps.findIndex((s) => s.id === cp.stepId),
     step = lesson.steps[index];
@@ -166,6 +168,7 @@ function Interaction({
     }
   }
   function act(action: CourseAction) {
+    interact();
     Keyboard.dismiss();
     save(() => course.act(a, action));
   }
@@ -315,6 +318,7 @@ function Interaction({
         )}
         <ScrollView
           ref={scroller}
+          onScrollBeginDrag={interact}
           keyboardShouldPersistTaps="handled"
           contentContainerStyle={{ padding: 24, gap: 18, flexGrow: 1 }}
         >
@@ -426,6 +430,7 @@ function Interaction({
                         autoComplete="off"
                         maxLength={2000}
                         onChangeText={(value) => {
+                          interact();
                           setDraft(value);
                           save(() => course.draft(a, value));
                         }}

@@ -1,3 +1,4 @@
+import { useStudyActivity } from '../learning/time/runtime';
 import { cardsRoutes, callerRoutes, type StudyCaller } from '../navigation/destinations';
 import { useHapticFeedback } from '@/feedback/haptics';
 import { useStudyFeedback } from '@/feedback/study-feedback';
@@ -105,6 +106,12 @@ export function Study({
       },
     };
 
+  const studying = view === 'study' && !!card && !!item && !presentError;
+  const interact = useStudyActivity(
+    session?.languageId ?? language,
+    studying ? (review ? 'review' : 'cards') : undefined,
+    session?.id,
+  );
   const sessionId = session?.id;
   const pass = card?.pass;
   const position = card?.position;
@@ -398,6 +405,7 @@ export function Study({
         : 'ANOTHER LOOK';
     progress = (index + (card.rating ? 1 : 0)) / total;
     const reveal = () => run(() => {
+      interact();
       if (store.reveal(language, session.id, card)) feedback('reveal');
     });
     const originTitle =
@@ -456,12 +464,14 @@ export function Study({
     );
     actions = card.rating ? (
       <Button haptic="action" label="Next card" onPress={() => run(() => {
+          interact();
           if (store.next(language, session.id, card)) feedback('complete');
           else tap();
         })} />
     ) : card.revealedAt ? (
       <RatingActions
         onRate={(rating) => run(() => {
+          interact();
           if (store.rate(language, session.id, card, rating)) feedback(rating);
         })}
       />
@@ -491,7 +501,7 @@ export function Study({
         )}
       </View>
       <ScrollView
-        ref={scroll}
+        ref={scroll} onScrollBeginDrag={interact}
         contentContainerStyle={{
           flexGrow: 1,
           paddingHorizontal: 24,

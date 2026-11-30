@@ -1017,3 +1017,88 @@ it.each([
     expect(mockDatabase.getAllSync('SELECT * FROM lesson_attempts')).toEqual([]);
   },
 );
+it('edits one daily goal from Home and Settings, keeps invalid text local and retries a failed save', async () => {
+  await AsyncStorage.setItem(
+    preferencesKey,
+    JSON.stringify({ schemaVersion: 1, appearance: 'light', activeLearningLanguage: 'sv' }),
+  );
+  await renderRouter(routes, { initialUrl: '/home' });
+  const store = await openLearningStore();
+  await fireEvent.press(await screen.findByText('Set goal'));
+  await fireEvent.press(await screen.findByText('Cancel'));
+  expect(await screen.findByText('Set goal')).toBeOnTheScreen();
+  await fireEvent.press(screen.getByText('Set goal'));
+  await fireEvent.press(await screen.findByLabelText('Custom duration'));
+  const input = await screen.findByLabelText('Minutes per language');
+  await fireEvent.changeText(input, '181');
+  await fireEvent.press(screen.getByText('Use duration'));
+  expect(await screen.findByText('Enter a whole number from 1 to 180.')).toBeOnTheScreen();
+  await fireEvent.changeText(input, '25');
+  await fireEvent.press(screen.getByText('Use duration'));
+  const failing = jest.spyOn(store.time, 'setGoal').mockImplementationOnce(() => {
+    throw Error('full');
+  });
+  await fireEvent.press(await screen.findByText('Save goal'));
+  await screen.findByText(/could not be saved/);
+  expect(store.time.state().target).toBeNull();
+  await fireEvent.press(screen.getByText('Save goal'));
+  expect(await screen.findByText('Edit goal')).toBeOnTheScreen();
+  failing.mockRestore();
+  await fireEvent.press(screen.getByLabelText('Settings'));
+  await fireEvent.press(await screen.findByLabelText('Daily learning goal, 25 min'));
+  await fireEvent.press(await screen.findByLabelText('45 minutes'));
+  await fireEvent.press(screen.getByLabelText('Cancel'));
+  expect(screen).toHavePathname('/settings');
+  await fireEvent.press(await screen.findByLabelText('Daily learning goal, 25 min'));
+  await fireEvent.press(await screen.findByText('Turn off daily goal'));
+  expect(screen).toHavePathname('/settings');
+  await screen.findByLabelText('Daily learning goal, Off');
+});
+it('instruments real session modes from Cards and Review and excludes the picker, leave prompt and recap', async () => {
+  await AsyncStorage.setItem(
+    preferencesKey,
+    JSON.stringify({ schemaVersion: 1, appearance: 'light', activeLearningLanguage: 'sv' }),
+  );
+  const store = await openLearningStore();
+  const enter = jest.spyOn(store.tracker, 'enter'),
+    leave = jest.spyOn(store.tracker, 'leave');
+  try {
+    await renderRouter(routes, { initialUrl: '/cards/discover/word/sv-bok-9992bfa7?language=sv' });
+    await fireEvent.press(await screen.findByText('Add to study'));
+    await fireEvent.press(await screen.findByText('Learn New'));
+    expect(enter).not.toHaveBeenCalled();
+    await fireEvent.press(await screen.findByText('Start session'));
+    await screen.findByText('Show answer');
+    const focus = enter.mock.calls.at(-1)![0];
+    expect(focus).toMatchObject({ activity: 'cards', language: 'sv' });
+    await waitFor(() => expect(screen.getByRole('button', { name: 'Show answer' })).toBeEnabled());
+    await fireEvent.press(screen.getByRole('button', { name: 'Show answer' }));
+    await fireEvent.press(await screen.findByText('Knew It'));
+    await fireEvent.press(await screen.findByText('Next card'));
+    await screen.findByText('New words studied · 1');
+    expect(leave).toHaveBeenCalledWith(focus.owner);
+    await fireEvent.press(screen.getByText('Back to Today'));
+    mockDatabase.execSync("UPDATE review_state SET dueAt=0 WHERE languageId='sv'");
+    await fireEvent.press(await screen.findByLabelText('Review'));
+    await fireEvent.press(await screen.findByText('Start review'));
+    await screen.findByText('Show answer');
+    expect(enter.mock.calls.at(-1)![0]).toMatchObject({ activity: 'review', language: 'sv' });
+    const review = enter.mock.calls.at(-1)![0];
+    await fireEvent.press(screen.getByLabelText('Close flashcards'));
+    await screen.findByText('Leave session');
+    expect(leave).toHaveBeenCalledWith(review.owner);
+    for (const tab of ['Home', 'Cards']) {
+      await fireEvent.press(await screen.findByText('Leave session'));
+      await fireEvent.press(await screen.findByLabelText(tab));
+      if (tab === 'Cards') await fireEvent.press(await screen.findByLabelText('Today'));
+      await fireEvent.press(await screen.findByText('Resume session'));
+      await fireEvent.press(await screen.findByText('Resume flashcards'));
+      await screen.findByText('Show answer');
+      expect(enter.mock.calls.at(-1)![0]).toMatchObject({ activity: 'review', language: 'sv' });
+      await fireEvent.press(screen.getByLabelText('Close flashcards'));
+    }
+  } finally {
+    enter.mockRestore();
+    leave.mockRestore();
+  }
+});

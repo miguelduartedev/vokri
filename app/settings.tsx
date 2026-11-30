@@ -1,3 +1,4 @@
+import { useDailyGoal } from '@/learning/time/Today';
 import { ReminderSettings } from '@/reminders/settings';
 import { useHapticFeedback } from '@/feedback/haptics';
 import { layout } from '@/ui/layout';
@@ -30,6 +31,7 @@ const labels: Record<AppearancePreference, string> = {
   dark: 'Dark',
 };
 export default function Settings() {
+  const goal = useDailyGoal();
   const { state, store } = usePreferences();
   const { colors } = useTheme();
   const languageSheet = useSheetTrigger();
@@ -93,6 +95,17 @@ export default function Settings() {
             detail="Follow your phone or choose a theme."
             value={labels[appearance]}
             onPress={appearanceSheet.show}
+          />
+        </View>
+        <View style={{ marginTop: 24 }}>
+          <Type variant="eyebrow" accessibilityRole="header" color={colors.secondary}>
+            LEARNING GOALS
+          </Type>
+          <SettingRow
+            title="Daily learning goal"
+            detail="Per language"
+            value={goal ? goal + ' min' : 'Off'}
+            onPress={() => router.push('/daily-goal')}
           />
         </View>
         <View style={{ marginTop: 24 }}>
