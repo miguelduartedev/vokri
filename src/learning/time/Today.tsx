@@ -1,11 +1,11 @@
 import { router } from 'expo-router';
 import { useSyncExternalStore } from 'react';
 import { View, useWindowDimensions } from 'react-native';
-import { languages, languageIds } from '../../domain/languages';
+import { languages, languageIds, type LearningLanguage } from '../../domain/languages';
 import { Control, Type } from '../../ui/primitives';
 import { useTheme } from '../../ui/theme';
 import { useLearning } from '../provider';
-import { elapsedLabel, goalProgress, localDay } from './calendar';
+import { elapsedLabel, goalProgress, localDay, spokenDuration } from './calendar';
 
 export function useDailyGoal() {
   const store = useLearning();
@@ -15,9 +15,6 @@ export function useDailyGoal() {
 export function TodaysLearning() {
   const store = useLearning(),
     target = useDailyGoal();
-  const { colors, dark } = useTheme();
-  const { width, fontScale } = useWindowDimensions();
-  const stack = width / fontScale <= 360;
   const day = localDay(new Date(store.now()));
   const totals = store.time.dailyTotals(day);
   return (
@@ -38,7 +35,25 @@ export function TodaysLearning() {
           <Type variant="label">{target ? 'Edit goal' : 'Set goal'}</Type>
         </Control>
       </View>
-      {languageIds.map((id) => {
+      <DailyRows totals={totals} target={target} />
+    </View>
+  );
+}
+export function DailyRows({
+  totals,
+  target,
+  ids = languageIds,
+}: {
+  totals: Record<LearningLanguage, number>;
+  target: number | null;
+  ids?: readonly LearningLanguage[];
+}) {
+  const { colors, dark } = useTheme();
+  const { width, fontScale } = useWindowDimensions();
+  const stack = width / fontScale <= 360;
+  return (
+    <View style={{ gap: 12 }}>
+      {ids.map((id) => {
         const ms = totals[id],
           name = languages[id].name;
         const elapsed = elapsedLabel(ms);
@@ -47,10 +62,7 @@ export function TodaysLearning() {
         const amount = target
           ? (ms < 3600000 ? elapsed.replace(' min', '') : elapsed) + ' / ' + target + ' min'
           : elapsed;
-        const spoken = elapsed
-          .replace('<1 min', 'less than one minute')
-          .replace(/(\d+) min/g, (_, n) => n + (n === '1' ? ' minute' : ' minutes'))
-          .replace(/(\d+) h/g, (_, n) => n + (n === '1' ? ' hour' : ' hours'));
+        const spoken = spokenDuration(ms);
         const numerator =
           ms === 0 || (ms >= 60000 && ms < 3600000) ? String(Math.floor(ms / 60000)) : spoken;
         const label =

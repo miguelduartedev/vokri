@@ -1,4 +1,4 @@
-import type { PropsWithChildren } from 'react';
+import type { PropsWithChildren, ReactNode } from 'react';
 import { ScrollView, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import type { LearningLanguage } from '../domain/languages';
@@ -9,17 +9,17 @@ import { useTheme } from './theme';
 export function ShellPage({
   language,
   children,
-}: PropsWithChildren<{ language: LearningLanguage }>) {
+  header,
+}: PropsWithChildren<{ language: LearningLanguage; header?: ReactNode }>) {
   const { colors } = useTheme();
   return (
     <SafeAreaView
       edges={['top', 'left', 'right']}
       style={{ flex: 1, backgroundColor: colors.background }}
     >
-      <View style={{ paddingHorizontal: 24 }}>
-        <Masthead language={language} />
-      </View>
+      <View style={{ paddingHorizontal: 24 }}>{header ?? <Masthead language={language} />}</View>
       <ScrollView
+        keyboardShouldPersistTaps="handled"
         contentContainerStyle={{
           paddingHorizontal: 24,
           paddingTop: 20,

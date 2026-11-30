@@ -497,6 +497,14 @@ export class LearningStore {
       replaceId,
     );
   }
+  continueReview(language: LearningLanguage, completedId: string) {
+    this.createSession(
+      language,
+      { mode: 'review_due', origin: { kind: 'today' }, choice: 'mixed' },
+      undefined,
+      completedId,
+    );
+  }
   private createSession(
     language: LearningLanguage,
     request: {
@@ -506,16 +514,22 @@ export class LearningStore {
       context?: readonly string[];
     },
     replaceId?: string,
+    completedId?: string,
   ) {
     const { mode, origin, choice, context } = request;
     this.commit(() => {
       if (origin.kind === 'collection' && !this.collection(language, origin.id)) return;
       const prior = this.current(language);
-      if (prior && prior.id !== replaceId) return;
+      if (
+        completedId &&
+        (prior?.id !== completedId || prior.phase !== 'completed' || prior.mode !== 'review_due')
+      )
+        return;
+      if (prior && prior.id !== replaceId && prior.id !== completedId) return;
       if (replaceId && (!prior || prior.phase === 'completed')) return;
       const timestamp = this.now();
       const now = new Date(timestamp).toISOString();
-      if (prior)
+      if (prior && !completedId)
         this.db.runSync(
           "UPDATE sessions SET phase='abandoned',endedAt=?,closedAt=? WHERE id=?",
           now,
@@ -539,6 +553,8 @@ export class LearningStore {
         }));
       }
       if (!cards.length) return;
+      if (completedId)
+        this.db.runSync('UPDATE sessions SET closedAt=? WHERE id=?', now, completedId);
       const [{ id }] = this.db.getAllSync<{ id: string }>(
         'SELECT lower(hex(randomblob(16))) AS id',
       );

@@ -1,0 +1,139 @@
+import type { LearningLanguage } from '../languages';
+import type { Outcome, Exercise } from './interaction';
+import { unitLessons } from './index';
+
+export interface EvidenceRow {
+  lessonId: string;
+  exerciseId: string;
+  raw: string | null;
+  outcome: Outcome;
+  createdAt: number;
+}
+const capabilityNames: Record<string, string> = {
+  'greet-and-introduce': 'Greet and introduce yourself',
+  'polite-thanks': 'Thank someone',
+  'person-distinction': 'Distinguish the speaker and listener',
+  'number-in-context': 'Use a number in context',
+  'understand-name-question': 'Recognise a name question',
+  'polite-interruption': 'Interrupt politely',
+  'affirmative-response': 'Give an affirmative reply',
+  welcome: 'Welcome a visitor',
+  'your-badge': 'Give your name',
+  'ask-the-visitor': 'Ask a visitor’s name',
+  'read-the-reply': 'Read a reply',
+  'recover-the-detail': 'Ask for a missing detail',
+  'identify-the-person': 'Identify the visitor',
+  'leave-the-table': 'Say goodbye',
+};
+function describe(row: EvidenceRow, ex: Exercise) {
+  const o = row.outcome,
+    model = '“' + o.model + '”',
+    written = '“' + row.raw + '”';
+  if (o.classification === 'not_sure') return 'You revealed the example ' + model + '.';
+  if (o.classification === 'alternative')
+    return 'You wrote ' + written + '. ' + o.feedback.replace(/\*\*/g, '');
+  if (o.classification === 'unresolved')
+    return (
+      'Your response ' + written + ' was unverified for this task. The example was ' + model + '.'
+    );
+  if (o.classification !== 'accepted') {
+    const choice =
+      ex.kind === 'multiple_choice' ? ex.choices.find((c) => c.id === row.raw)?.text : undefined;
+    const answer = choice ?? (ex.kind === 'text_input' || ex.kind === 'transform' ? row.raw : null);
+    const context = answer
+      ? 'You answered “' + answer + '”. '
+      : o.pair
+        ? 'This pair needed another look. '
+        : '';
+    return context + o.feedback.replace(/\*\*/g, '');
+  }
+  if (o.awareness)
+    return 'You noticed a pattern in a written example' + (o.assisted ? ' with support.' : '.');
+  if (o.pair?.forced) return 'You completed the last available pair, ' + model + '.';
+  if (o.capability?.turn === 'your-badge' && ex.kind === 'text_input')
+    return (
+      'You used the name supplied on your badge and wrote ' +
+      written +
+      (o.assisted ? ' after feedback.' : '.')
+    );
+  const selected =
+    ex.kind === 'multiple_choice' ? ex.choices.find((c) => c.id === row.raw)?.text : undefined;
+  const identified = selected ? '“' + selected.replace(/\*\*/g, '') + '”' : model;
+  switch (o.modality) {
+    case 'written_recognition':
+      return 'You identified ' + identified + ' in a written exercise.';
+    case 'cued_retrieval':
+      return 'You wrote ' + written + ' with a cue.';
+    case 'independent_retrieval':
+      return 'You wrote ' + written + ' without a hint.';
+    case 'guided_construction':
+      return 'You constructed ' + model + ' using supplied words.';
+    case 'transformation':
+      return 'You adapted the supplied sentence and wrote ' + written + '.';
+    case 'supported_recognition':
+      return 'You identified ' + identified + ' with support.';
+    case 'supported_production':
+      return ex.kind === 'token_build'
+        ? 'You rebuilt ' + model + ' with support.'
+        : 'You completed the response ' + written + ' after feedback.';
+  }
+}
+export function practicalProgress(language: LearningLanguage, rows: EvidenceRow[]) {
+  // CourseStore supplies newest receipt first, breaking timestamp ties by insertion order.
+  const recent = [],
+    revisit = [];
+  const used = new Set<string>(),
+    settled = new Set<string>();
+  const lessons = unitLessons(language);
+  for (const row of rows) {
+    const unit = lessons.find((u) => u.lesson.id === row.lessonId),
+      ex = unit?.lesson.exercises.find((e) => e.id === row.exerciseId);
+    if (!unit || !ex) continue;
+    const o = row.outcome,
+      turn = o.capability?.turn,
+      obs = o.observations,
+      target = obs
+        .map(
+          (t) =>
+            t.form ??
+            unit.vocabulary.find((w) => w.wordId === t.target)?.form ??
+            [...unit.phrases, ...(unit.concepts ?? [])].find((p) => p.id === t.target)?.expression,
+        )
+        .filter(Boolean)
+        .join(' · ');
+    const title =
+      (turn && capabilityNames[turn]) ||
+      o.pair?.sense ||
+      target ||
+      (o.awareness ? 'Notice a written pattern' : unit.lesson.title);
+    const strand = [ex.id, o.pair?.id ?? ''].join('/'),
+      key = JSON.stringify([
+        strand,
+        o.classification,
+        o.modality,
+        o.assisted,
+        o.pair?.forced,
+        o.dimensions,
+      ]);
+    if (used.has(key)) continue;
+    used.add(key);
+    const item = {
+      key,
+      title,
+      description: describe(row, ex),
+      source: unit.lesson.title,
+      prompt: ex.prompt.replace(/\*\*/g, ''),
+      dimensions: Object.entries(o.dimensions ?? {}).map(([part, result]) => part + ' · ' + result),
+      form: obs
+        .map((t) => t.form)
+        .filter(Boolean)
+        .join(' · '),
+    };
+    recent.push(item);
+    if (!settled.has(strand)) {
+      settled.add(strand);
+      if (o.classification !== 'accepted' || o.assisted) revisit.push(item);
+    }
+  }
+  return { recent, revisit };
+}

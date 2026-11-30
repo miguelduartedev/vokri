@@ -1,0 +1,188 @@
+import type { LearningLanguage } from '../languages';
+import { getVocabularyItem } from '../vocabulary/registry';
+import { introductionForms, unitLessons } from './index';
+import type { CourseUnit } from './schema';
+
+export const categories = {
+  grammar: 'Grammar',
+  vocabulary: 'Vocabulary',
+  expressions: 'Useful expressions',
+  spoken: 'Spoken-language notes',
+} as const;
+export type Category = keyof typeof categories;
+export function isCategory(value: unknown): value is Category {
+  return typeof value === 'string' && Object.hasOwn(categories, value);
+}
+export type Encounter = {
+  lessonId: string;
+  stepId: string;
+  target: string;
+  form: string;
+  sense: string;
+};
+type ReadingStep = Extract<CourseUnit['lesson']['steps'][number], { blocks: unknown }>;
+type Source = { lessonId: string; title: string; unit: string };
+export type Reference = {
+  language: LearningLanguage;
+  id: string;
+  category: Category;
+  title: string;
+  meaning: string;
+  met: boolean;
+  wordId?: string;
+  blocks: ReadingStep['blocks'];
+  sources: Source[];
+};
+const titles: Record<string, string> = {
+  'grammar.personal-pronouns-mina-sina': 'Personal pronouns',
+  'grammar.olla-present-1sg-2sg': 'The present forms of olla',
+  'grammar.subject-omission-awareness': 'When the pronoun can be left out',
+  'grammar.vowel-length-awareness': 'Written vowel length',
+  'grammar.vowel-harmony-awareness': 'A first look at vowel harmony',
+  'step.hello.i-am-you-are.spoken-recognition': 'Everyday spoken forms',
+  'step.first-meetings.notice-length': 'Sound length in tack',
+  'step.first-meetings.stress-in-heter': 'Stress in heter',
+  'step.first-meetings.two-question-melodies': 'Two friendly questions',
+  'step.first-meetings.letters-on-a-badge': 'Letters on a name badge',
+};
+// Several concepts share one teaching step. Select the relevant authored paragraphs
+// and their preceding examples so each reference answers a distinct question.
+function grammarBlocks(unit: CourseUnit, step: ReadingStep, target: string) {
+  const prior = (suffix: string) =>
+    unit.lesson.steps.flatMap((s) =>
+      s.id === 'step.hello.i-am-you-are.' + suffix && 'blocks' in s ? s.blocks : [],
+    );
+  switch (target) {
+    case 'grammar.personal-pronouns-mina-sina':
+      return prior('people-words');
+    case 'grammar.olla-present-1sg-2sg':
+      return [...prior('meet-olla'), ...step.blocks.slice(0, 2)];
+    case 'grammar.subject-omission-awareness':
+      return step.blocks.slice(2);
+    default:
+      return step.blocks;
+  }
+}
+function occurrence(target: string, form: string, sense: string) {
+  return JSON.stringify([target, form, sense]);
+}
+
+export function referenceIndex(
+  language: LearningLanguage,
+  encounters: Encounter[],
+  readSteps: Set<string>,
+) {
+  const refs = new Map<string, Reference>();
+  const seen = new Set(
+    encounters.map((e) =>
+      JSON.stringify([e.lessonId, e.stepId, occurrence(e.target, e.form, e.sense)]),
+    ),
+  );
+  for (const unit of unitLessons(language)) {
+    const { lesson } = unit;
+    function add(
+      id: string,
+      category: Category,
+      title: string,
+      meaning: string,
+      met: boolean,
+      blocks: ReadingStep['blocks'],
+      wordId?: string,
+    ) {
+      const ref =
+        refs.get(id) ??
+        ({
+          id,
+          language,
+          category,
+          title,
+          meaning,
+          met,
+          blocks: [],
+          sources: [],
+          wordId,
+        } as Reference);
+      ref.met ||= met;
+      if (!ref.sources.some((s) => s.lessonId === lesson.id))
+        ref.sources.push({ lessonId: lesson.id, title: lesson.title, unit: unit.unitTitle });
+      for (const block of blocks)
+        if (!ref.blocks.some((b) => b.text === block.text && b.translation === block.translation))
+          ref.blocks.push(block);
+      refs.set(id, ref);
+    }
+    for (const step of lesson.steps) {
+      if (!('blocks' in step)) continue;
+      if (step.kind === 'spoken_note')
+        add(
+          step.id,
+          'spoken',
+          titles[step.id] ?? lesson.title,
+          '',
+          readSteps.has(step.id),
+          step.blocks,
+        );
+      for (const { target, form, sense } of introductionForms(unit, step)) {
+        const key = occurrence(target, form, sense);
+        const met = seen.has(JSON.stringify([lesson.id, step.id, key]));
+        const word = unit.vocabulary.find((w) => w.wordId === target);
+        if (word && met && word.role !== 'support' && getVocabularyItem(word))
+          add(key, 'vocabulary', form, sense, true, step.blocks, target);
+        if (target.startsWith('grammar.'))
+          add(
+            target,
+            'grammar',
+            titles[target] ?? form,
+            form + ' · ' + sense,
+            met,
+            grammarBlocks(unit, step, target),
+          );
+        if (target.startsWith('phrase.')) add(target, 'expressions', form, sense, met, step.blocks);
+      }
+    }
+    // Reuse is part of the source trail even when an exercise introduces no new reference.
+    const linked = new Set(
+      lesson.exercises
+        .flatMap((e) => e.linked)
+        .concat(lesson.steps.flatMap((s) => ('linked' in s ? s.linked : []))),
+    );
+    for (const ref of refs.values())
+      if (!ref.wordId && linked.has(ref.id) && !ref.sources.some((s) => s.lessonId === lesson.id))
+        ref.sources.push({ lessonId: lesson.id, title: lesson.title, unit: unit.unitTitle });
+  }
+  return [...refs.values()].sort((a, b) => Number(b.met) - Number(a.met));
+}
+export const normalizeSearch = (value: string) =>
+  value.replace(/\*\*/g, '').normalize('NFC').trim().toLowerCase();
+export function searchReferences(refs: Reference[], query: string, category?: Category) {
+  const needle = normalizeSearch(query);
+  return refs.filter(
+    (r) =>
+      (!category || r.category === category) &&
+      [
+        r.title,
+        r.meaning,
+        ...r.blocks.flatMap((b) => [b.text, b.translation ?? '', b.context ?? '']),
+      ].some((t) => normalizeSearch(t).includes(needle)),
+  );
+}
+export function reachedWords(language: LearningLanguage, unitId: string, encounters: Encounter[]) {
+  const units = unitLessons(language).filter((u) => u.unitId === unitId);
+  const ids = new Set(units.map((u) => u.lesson.id));
+  const words = new Map<
+    string,
+    { item: NonNullable<ReturnType<typeof getVocabularyItem>>; forms: Reference[] }
+  >();
+  for (const ref of referenceIndex(
+    language,
+    encounters.filter((e) => ids.has(e.lessonId)),
+    new Set(),
+  )) {
+    if (!ref.wordId) continue;
+    const item = getVocabularyItem({ languageId: language, wordId: ref.wordId });
+    if (!item) continue;
+    const row = words.get(item.wordId) ?? { item, forms: [] };
+    row.forms.push(ref);
+    words.set(item.wordId, row);
+  }
+  return [...words.values()];
+}

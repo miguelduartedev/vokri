@@ -1,14 +1,15 @@
+import { reviewBatchSize } from '../domain/learning/review';
 import { TodaysLearning } from '../learning/time/Today';
 import { router, useNavigation } from 'expo-router';
-import { useState, useSyncExternalStore } from 'react';
+import { useState } from 'react';
 import { View } from 'react-native';
 import { useLanguage } from '../cards/discover-controls';
 import { useDailyLearning, localDueTime } from '../cards/use-daily-learning';
 import { openStudy, useLearningAction } from '../cards/study-controls';
-import { openingUnit, unitLessons } from '../domain/course';
+import { unitLessons } from '../domain/course';
 import { languages, type LearningLanguage } from '../domain/languages';
 import { useLearning } from '../learning/provider';
-import { lessonPreview } from '../navigation/destinations';
+import { courseWordsRoute, lessonPreview } from '../navigation/destinations';
 import { ActionRow, ShellPage } from '../ui/CoursePage';
 import { Button, Surface, Type } from '../ui/primitives';
 import { useTheme } from '../ui/theme';
@@ -24,7 +25,7 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
   const navigation = useNavigation<{ navigate(name: 'cards'): void }>();
   const store = useLearning();
   const { run, error } = useLearningAction();
-  const { session, enrolled, introduced, dueWords, nextDueAt } = useDailyLearning(language);
+  const { session, enrolled, introduced, due, dueWords, nextDueAt } = useDailyLearning(language);
   const { unit, attempt, label: lessonLabel, open } = useLesson(language);
   const { lesson } = unit;
   const done = store.course.completed(language);
@@ -46,8 +47,11 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
   const reviewLabel = 'Review ' + words(dueWords);
   const { name } = languages[language];
   const scope = (area + '   /   ' + name).toUpperCase();
+  const [details, setDetails] = useState(false);
   const empty = !dueWords && !session;
-  if (area === 'review')
+  if (area === 'review') {
+    const batch = session ? store.cards(session.id).filter((c) => !c.skipped) : [];
+    const mode = session?.mode === 'learn_new' ? 'Learn New' : 'Review';
     return (
       <ShellPage language={language}>
         <View style={{ gap: 6 }}>
@@ -72,29 +76,63 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
             <Button label="Open Cards" onPress={openCards} />
           </View>
         ) : (
-          <Surface>
-            <Type variant="eyebrow">{session ? 'YOUR CARDS SESSION' : 'DUE NOW'}</Type>
-            <Type variant="display">
-              {session
-                ? session.phase === 'completed'
-                  ? 'Session summary.'
-                  : 'Session in progress.'
-                : words(dueWords)}
+          <Surface style={{ backgroundColor: colors.action, gap: 14 }}>
+            <Type variant="eyebrow" color={colors.onAction}>
+              DUE NOW
             </Type>
-            <Type>
+            <Type variant="display" color={colors.onAction}>
+              {words(dueWords)}
+            </Type>
+            <Type color={colors.onAction}>
               {session
-                ? session.phase === 'completed'
-                  ? 'Your session summary is ready.'
-                  : 'Your current Cards session is ready to resume.'
+                ? mode +
+                  (session.phase === 'completed'
+                    ? ' · Your session summary is ready.'
+                    : ' · Your session is in progress.')
                 : name + ' vocabulary ready to revisit.'}
             </Type>
-            <Button label={session ? sessionLabel : 'Start review'} onPress={openSession} />
+            <Button
+              variant="secondary"
+              label={session ? sessionLabel : 'Start review'}
+              onPress={openSession}
+            />
           </Surface>
+        )}
+        {!empty && (
+          <View>
+            <ActionRow
+              title="Session details"
+              expanded={details}
+              onPress={() => setDetails(!details)}
+            />
+            {details && (
+              <View style={{ paddingVertical: 12, gap: 8 }}>
+                <Type>
+                  {due.length} directional {due.length === 1 ? 'card' : 'cards'} due across{' '}
+                  {words(dueWords)}.
+                </Type>
+                {session ? (
+                  <Type>
+                    {mode} batch · {batch.filter((c) => c.pass === 'first' && c.rating).length} of{' '}
+                    {batch.filter((c) => c.pass === 'first').length} first-pass cards rated.{' '}
+                    {batch.filter((c) => c.pass === 'revisit' && c.rating).length} optional revisits
+                    rated.
+                  </Type>
+                ) : (
+                  <Type>
+                    Each card asks in one direction. Your next batch contains up to{' '}
+                    {reviewBatchSize} cards.
+                  </Type>
+                )}
+              </View>
+            )}
+          </View>
         )}
         {!empty && <ActionRow title="Vocabulary in Cards" onPress={openCards} />}
         {!!error && <Type accessibilityRole="alert">{error}</Type>}
       </ShellPage>
     );
+  }
   const activeLesson = attempt?.status === 'active';
   const preferLesson =
     activeLesson &&
@@ -262,85 +300,19 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
           );
         })}
       </View>
+      <View>
+        <ActionRow
+          title="Course vocabulary"
+          detail={unit.unitTitle}
+          onPress={() => router.push(courseWordsRoute(language, unit.unitId, 'course'))}
+        />
+        <ActionRow
+          title="Your progress"
+          detail="Practical learning and study time"
+          onPress={() => router.push('/progress')}
+        />
+      </View>
       {!!error && <Type accessibilityRole="alert">{error}</Type>}
     </ShellPage>
   );
-}
-
-const categories = [
-  'Grammar',
-  'Vocabulary',
-  'Useful expressions',
-  'Spoken-language notes',
-] as const;
-function References({ language }: { language: LearningLanguage }) {
-  const [open, setOpen] = useState<string>();
-  const store = useLearning();
-  useSyncExternalStore(store.subscribe, store.getRevision);
-  const encountered = store.course.encountered(language);
-  const { colors } = useTheme();
-  const unit = openingUnit(language);
-  return (
-    <ShellPage language={language}>
-      <View style={{ gap: 6 }}>
-        <Type variant="eyebrow" color={colors.secondary}>
-          {'LIBRARY   /   ' + languages[language].name.toUpperCase()}
-        </Type>
-        <Type variant="display" accessibilityRole="header">
-          Library.
-        </Type>
-      </View>
-      <Type color={colors.secondary}>
-        Reference from {unit.lesson.title}, your opening {languages[language].name} lesson.
-      </Type>
-      <View>
-        {categories.map((category) => {
-          const entries =
-            category === 'Vocabulary'
-              ? unit.vocabulary
-                  .filter((w) => w.role !== 'support')
-                  .map((w) => [w.form, w.sense, w.wordId])
-              : category === 'Useful expressions'
-                ? unit.phrases.map((p) => [p.expression, p.english, p.id])
-                : category === 'Spoken-language notes'
-                  ? unit.lesson.steps.flatMap((s) =>
-                      s.kind === 'spoken_note' ? s.blocks.map((b) => [b.text]) : [],
-                    )
-                  : [];
-          return (
-            <View key={category}>
-              <ActionRow
-                title={category}
-                expanded={open === category}
-                onPress={() => setOpen(open === category ? undefined : category)}
-              />
-              {open === category && (
-                <View style={{ paddingVertical: 16, gap: 14 }}>
-                  {entries.length ? (
-                    entries.map(([first, second, target]) => (
-                      <View key={first}>
-                        <Type variant={second ? 'section' : 'body'}>{first}</Type>
-                        {second && <Type color={colors.secondary}>{second}</Type>}
-                        {target && encountered.has(target) && (
-                          <Type variant="caption">Met in your lesson</Type>
-                        )}
-                      </View>
-                    ))
-                  ) : (
-                    <Type color={colors.secondary}>
-                      This lesson has no separate {category.toLowerCase()} entries.
-                    </Type>
-                  )}
-                </View>
-              )}
-            </View>
-          );
-        })}
-      </View>
-    </ShellPage>
-  );
-}
-export function Library() {
-  const language = useLanguage();
-  return language && <References key={language} language={language} />;
 }

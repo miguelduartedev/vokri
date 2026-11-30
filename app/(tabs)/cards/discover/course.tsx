@@ -1,0 +1,113 @@
+import { Redirect, router, useLocalSearchParams } from 'expo-router';
+import { useState } from 'react';
+import { ScrollView, View } from 'react-native';
+import { DiscoverPage, useLanguage, useOpenWord } from '@/cards/discover-controls';
+import { useLearningAction } from '@/cards/study-controls';
+import { SearchField } from '@/ui/SearchField';
+import { unitLessons } from '@/domain/course';
+import { reachedWords, normalizeSearch } from '@/domain/course/references';
+import type { LearningLanguage } from '@/domain/languages';
+import { useLearning, useInventory } from '@/learning/provider';
+import { cardsRoutes } from '@/navigation/destinations';
+import { ActionRow } from '@/ui/CoursePage';
+import { Button, Control, Type } from '@/ui/primitives';
+import { useTheme } from '@/ui/theme';
+
+export default function CourseWords() {
+  const active = useLanguage(),
+    { language, unit, from } = useLocalSearchParams();
+  if (
+    !active ||
+    language !== active ||
+    typeof unit !== 'string' ||
+    !unitLessons(active).some((u) => u.unitId === unit)
+  )
+    return <Redirect href={cardsRoutes.discover} />;
+  return (
+    <Words key={active + unit} language={active} unitId={unit} fromCourse={from === 'course'} />
+  );
+}
+function Words({
+  language,
+  unitId,
+  fromCourse,
+}: {
+  language: LearningLanguage;
+  unitId: string;
+  fromCourse: boolean;
+}) {
+  const store = useLearning(),
+    { enrolled } = useInventory(language),
+    { run, error } = useLearningAction(),
+    open = useOpenWord();
+  const { colors } = useTheme(),
+    [query, change] = useState('');
+  const rows = reachedWords(language, unitId, store.course.encounters(language)),
+    unit = unitLessons(language).find((u) => u.unitId === unitId)!;
+  const filtered = rows.filter(({ item, forms }) =>
+    [item.displayForm, item.english, ...forms.flatMap((r) => [r.title, r.meaning])].some((t) =>
+      normalizeSearch(t).includes(normalizeSearch(query)),
+    ),
+  );
+  return (
+    <DiscoverPage>
+      <ScrollView
+        keyboardShouldPersistTaps="handled"
+        contentContainerStyle={{ padding: 24, gap: 16 }}
+      >
+        <Control
+          style={{ alignSelf: 'flex-start' }}
+          onPress={() =>
+            fromCourse
+              ? router.navigate('/course')
+              : router.canGoBack()
+                ? router.back()
+                : router.replace(cardsRoutes.discover)
+          }
+        >
+          <Type variant="label">{fromCourse ? 'Back to Course' : 'Back to Discover'}</Type>
+        </Control>
+        <Type variant="eyebrow">COURSE VOCABULARY · {unit.unitTitle.toUpperCase()}</Type>
+        <Type variant="page" accessibilityRole="header">
+          Words from your course.
+        </Type>
+        <Type>
+          {rows.length} {rows.length === 1 ? 'word' : 'words'} introduced in {unit.unitTitle}.
+        </Type>
+        <SearchField query={query} change={change} label="Search course words" />
+        {filtered.map(({ item, forms }) => (
+          <View key={item.wordId} style={{ gap: 8, paddingBottom: 12 }}>
+            <ActionRow title={item.displayForm} detail={item.english} onPress={() => open(item)} />
+            {forms.map((ref) => (
+              <Type key={ref.id} color={colors.secondary}>
+                {ref.title} · {ref.meaning}
+              </Type>
+            ))}
+            {enrolled.has(item.wordId) ? (
+              <Type variant="label">In your study words</Type>
+            ) : (
+              <Button
+                variant="secondary"
+                label="Add to Cards"
+                accessibilityLabel={'Add ' + item.displayForm + ' to Cards'}
+                onPress={() =>
+                  run(() => {
+                    store.enrol(language, [item.wordId]);
+                  })
+                }
+              />
+            )}
+          </View>
+        ))}
+        {!filtered.length && (
+          <Type>
+            {rows.length
+              ? 'No matching course words.'
+              : 'Words will appear here after a lesson introduces them.'}
+          </Type>
+        )}
+        {!!error && <Type accessibilityRole="alert">{error}</Type>}
+      </ScrollView>
+    </DiscoverPage>
+  );
+}

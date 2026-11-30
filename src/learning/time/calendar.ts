@@ -54,3 +54,10 @@ export function goalProgress(ms: number, minutes: number) {
     remaining: Math.max(0, Math.ceil((target - ms) / 60000)),
   };
 }
+
+export function spokenDuration(ms: number) {
+  return elapsedLabel(ms)
+    .replace('<1 min', 'less than one minute')
+    .replace(/(\d+) min\b/g, (_, n) => n + (n === '1' ? ' minute' : ' minutes'))
+    .replace(/(\d+) h\b/g, (_, n) => n + (n === '1' ? ' hour' : ' hours'));
+}

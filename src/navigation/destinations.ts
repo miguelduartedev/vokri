@@ -1,3 +1,4 @@
+import type { Category } from '../domain/course/references';
 import type { LearningLanguage } from '../domain/languages';
 
 export const cardsRoutes = {
@@ -22,4 +23,31 @@ export function lessonPreview(
     pathname: '/lesson/[language]/[lessonId]',
     params: { language, lessonId, caller },
   } as const;
+}
+export function courseWordsRoute(
+  language: LearningLanguage,
+  unit: string,
+  from: 'course' | 'discover',
+) {
+  return { pathname: '/cards/discover/course', params: { language, unit, from } } as const;
+}
+export function categoryRoute(language: LearningLanguage, category: Category) {
+  return { pathname: '/library/category', params: { language, category } } as const;
+}
+export function referenceRoute(
+  language: LearningLanguage,
+  category: Category,
+  id: string,
+  from: 'category' | 'search' = 'category',
+) {
+  return { pathname: '/reference', params: { language, category, id, from } } as const;
+}
+export type HistoryScope = LearningLanguage | 'both';
+export function historyDetailRoute(
+  scope: HistoryScope,
+  start: string,
+  end: string,
+  level: 'day' | 'days' | 'months' | 'weeks',
+) {
+  return { pathname: '/learning-time-detail', params: { scope, start, end, level } } as const;
 }
