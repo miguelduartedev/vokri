@@ -626,7 +626,7 @@ it.each([false, true])(
     expect(output.header).toMatchObject({
       version: 3,
       databaseVersion: 6,
-      courseRevisions: { fi: 5, sv: 5 },
+      courseRevisions: { fi: 6, sv: 6 },
     });
     const current = (await pick(output.file.uri))!;
     // Opening-only V03 snapshots carry a revision-2 envelope and original v1 cursors.
@@ -1079,7 +1079,7 @@ it.each([
     expect(output.header).toMatchObject({
       version: 3,
       databaseVersion: 6,
-      courseRevisions: { sv: 5, fi: 5 },
+      courseRevisions: { sv: 6, fi: 6 },
     });
     let candidate = (await pick(output.file.uri))!;
     if (output.header.version !== 3) throw Error('Expected current envelope');
@@ -1224,3 +1224,99 @@ it.each([
     expect(inventory(restored.db, tables)).toEqual(before);
   },
 );
+
+it.each(['pottery-studio', 'evening-rehearsal'] as const)(
+  'restores the %s question boundary and preserves separate Unit 4 completion evidence',
+  async (variant) => {
+    const { db, store } = await learningConnection();
+    const course = store.course;
+    bilingualInventory(store);
+    const units = unitLessons('sv', 'unit.daily-timetable');
+    for (const id of ['unit.first-meetings', 'unit.personal-profiles', 'unit.belongings'])
+      for (const u of unitLessons('sv', id)) walkLesson(course, course.begin('sv', u.lesson.id));
+    expect(course.recommended('sv').lesson.id).toBe(units[0].lesson.id);
+    for (const u of units.slice(0, -1)) walkLesson(course, course.begin('sv', u.lesson.id));
+    const { lesson } = units.at(-1)!;
+    let a = course.begin('sv', lesson.id);
+    if (variant === 'evening-rehearsal') {
+      walkLesson(course, a);
+      a = course.begin('sv', lesson.id, { practice: true });
+    }
+    const current = () => course.current('sv', lesson.id)!;
+    a = walkLesson(course, a, ({ checkpoint }) =>
+      checkpoint.variant === variant && checkpoint.child === 2 && !checkpoint.pending,
+    );
+    const step = lesson.steps.at(-1)!;
+    expect(step.kind).toBe('checkpoint');
+    expect(a.checkpoint.disclosed).toHaveLength(2);
+    course.act(a, { type: 'submit', raw: variant === 'pottery-studio' ? 'Vilken tid börjar du' : null });
+    a = current();
+    expect(a.checkpoint.pending).toBe(true);
+    expect(a.checkpoint.disclosed).toHaveLength(2);
+    const tables = [...cardsTables, ...courseTables, 'study_time', 'study_clock', 'study_goal_history'];
+    const before = inventory(db, tables);
+    const output = await createBackup(prefs());
+    const candidate = (await pick(output.file.uri))!;
+    await freshTarget(null);
+    await restoreBackup(candidate, prefs());
+    const restored = await learningConnection();
+    const resumed = restored.store.course;
+    const again = () => resumed.current('sv', lesson.id)!;
+    expect(again()).toEqual(a);
+    expect(inventory(restored.db, tables)).toEqual(before);
+    resumed.act(again(), { type: 'continue' });
+    expect(again().checkpoint.disclosed).toHaveLength(3);
+    resumed.act(again(), {
+      type: 'submit',
+      raw: variant === 'pottery-studio' ? '08:00 Bergsgatan fyra' : 'Lindgatan 3, 07.00',
+    });
+    const result = resumed.responses('sv')[0].outcome;
+    expect(result.dimensions).toMatchObject({
+      Place: 'demonstrated',
+      Hour: variant === 'pottery-studio' ? 'demonstrated' : 'difficulty',
+    });
+    resumed.act(again(), { type: 'continue' });
+    if (variant === 'pottery-studio')
+      resumed.act(again(), { type: 'submit', raw: 'Jag slutar klockan nio' });
+    const complete = walkLesson(resumed, again());
+    expect(complete.status).toBe('completed');
+    expect(resumed.freshCheckpoint(complete)).toBe(variant === 'pottery-studio');
+    expect(resumed.freshCheckpoint(complete, 'arrival-rota')).toBe(variant === 'evening-rehearsal');
+    const final = await createBackup(prefs());
+    expect((await pick(final.file.uri))!.header.version).toBe(3);
+    const revealed = walkLesson(
+      resumed,
+      resumed.begin('sv', lesson.id, { practice: true }),
+      () => false,
+      true,
+    );
+    expect(revealed.status).toBe('completed');
+    expect(resumed.freshCheckpoint(revealed)).toBe(false);
+    expect(resumed.freshCheckpoint(revealed, 'arrival-rota')).toBe(false);
+  },
+  15_000,
+);
+
+it('restores the Finnish Common places group boundary without changing earlier learner history', async () => {
+  const { db, store } = await learningConnection();
+  const course = store.course;
+  bilingualInventory(store);
+  const units = unitLessons('fi', 'unit.where-are-you');
+  for (const id of ['unit.hello', 'unit.people-and-things', 'unit.everyday-actions'])
+    for (const u of unitLessons('fi', id)) walkLesson(course, course.begin('fi', u.lesson.id));
+  expect(course.recommended('fi').lesson.id).toBe(units[0].lesson.id);
+  for (const u of units.slice(0, 2)) walkLesson(course, course.begin('fi', u.lesson.id));
+  const { lesson } = units[2];
+  const boundary = walkLesson(course, course.begin('fi', lesson.id),
+    (a) => a.checkpoint.stepId.endsWith('.shops'));
+  expect(boundary.checkpoint.acknowledged.at(-1)).toMatch(/retrieve-tyo$/);
+  const tables = [...cardsTables, ...courseTables, 'study_time', 'study_clock', 'study_goal_history'];
+  const before = inventory(db, tables);
+  const output = await createBackup(prefs());
+  const candidate = (await pick(output.file.uri))!;
+  await freshTarget(null);
+  await restoreBackup(candidate, prefs());
+  const restored = await learningConnection();
+  expect(restored.store.course.current('fi', lesson.id)).toEqual(boundary);
+  expect(inventory(restored.db, tables)).toEqual(before);
+}, 15_000);

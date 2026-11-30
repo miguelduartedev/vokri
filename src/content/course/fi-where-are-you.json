@@ -1,0 +1,5516 @@
+{
+  "language": "fi",
+  "courseId": "course.fi",
+  "stageId": "stage.a1-foundations",
+  "unitId": "unit.where-are-you",
+  "unitTitle": "Where Are You?",
+  "source": {
+    "manuscript": "docs/curriculum/authoring/unit-04-where-are-you-complete-specification.md",
+    "manuscriptRevision": "1.0-authoring",
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri Where Are You? manuscript and curated Finnish vocabulary registry."
+  },
+  "vocabulary": [
+    {
+      "languageId": "fi",
+      "wordId": "vocab.koti",
+      "form": "koti",
+      "sense": "home",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "koti",
+          "sense": "home",
+          "stepId": "step.where-are-you.going-to.koti"
+        },
+        {
+          "form": "kotiin",
+          "sense": "going home",
+          "stepId": "step.where-are-you.going-to.koti"
+        },
+        {
+          "form": "kotona",
+          "sense": "at home",
+          "stepId": "step.where-are-you.location-phrases.home-contrast"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.talo",
+      "form": "talo",
+      "sense": "house or building",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "talo",
+          "sense": "house or building",
+          "stepId": "step.where-are-you.saying-in.talo"
+        },
+        {
+          "form": "talossa",
+          "sense": "in the house",
+          "stepId": "step.where-are-you.saying-in.talo"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.asunto",
+      "form": "asunto",
+      "sense": "apartment or dwelling",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "asunto",
+          "sense": "apartment or dwelling",
+          "stepId": "step.where-are-you.common-places.homes"
+        },
+        {
+          "form": "asunnossa",
+          "sense": "in the apartment",
+          "stepId": "step.where-are-you.common-places.location-forms"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.huone",
+      "form": "huone",
+      "sense": "room",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "huone",
+          "sense": "room",
+          "stepId": "step.where-are-you.saying-in.huone"
+        },
+        {
+          "form": "huoneessa",
+          "sense": "in the room",
+          "stepId": "step.where-are-you.saying-in.huone"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.vessa",
+      "form": "vessa",
+      "sense": "toilet or restroom",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.paikka",
+      "form": "paikka",
+      "sense": "place or spot",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.tyo",
+      "form": "työ",
+      "sense": "work or job",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.koulu",
+      "form": "koulu",
+      "sense": "school",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "koulu",
+          "sense": "school",
+          "stepId": "step.where-are-you.common-places.school-work"
+        },
+        {
+          "form": "koulussa",
+          "sense": "at school",
+          "stepId": "step.where-are-you.common-places.school-work"
+        },
+        {
+          "form": "kouluun",
+          "sense": "to school",
+          "stepId": "step.where-are-you.going-to.other-destinations"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kauppa",
+      "form": "kauppa",
+      "sense": "shop or store",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "kauppa",
+          "sense": "shop or store",
+          "stepId": "step.where-are-you.common-places.shops"
+        },
+        {
+          "form": "kaupassa",
+          "sense": "in the shop",
+          "stepId": "step.where-are-you.common-places.location-forms"
+        },
+        {
+          "form": "kauppaan",
+          "sense": "to the shop",
+          "stepId": "step.where-are-you.going-to.other-destinations"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.ravintola",
+      "form": "ravintola",
+      "sense": "restaurant",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kahvila",
+      "form": "kahvila",
+      "sense": "café",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "kahvila",
+          "sense": "café",
+          "stepId": "step.where-are-you.common-places.shops"
+        },
+        {
+          "form": "kahvilassa",
+          "sense": "in the café",
+          "stepId": "step.where-are-you.common-places.location-forms"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.lahella",
+      "form": "lähellä",
+      "sense": "nearby",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.taalla",
+      "form": "täällä",
+      "sense": "here",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.siella",
+      "form": "siellä",
+      "sense": "there",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.missa",
+      "form": "missä",
+      "sense": "where (location)",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.minne",
+      "form": "minne",
+      "sense": "where to (destination)",
+      "role": "production"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.poyta",
+      "form": "pöytä",
+      "sense": "table",
+      "role": "recognition"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.tuoli",
+      "form": "tuoli",
+      "sense": "chair",
+      "role": "recognition"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.ovi",
+      "form": "ovi",
+      "sense": "door",
+      "role": "recognition"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.tyopaikka",
+      "form": "työpaikka",
+      "sense": "workplace",
+      "role": "recognition"
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.ruokakauppa",
+      "form": "ruokakauppa",
+      "sense": "grocery shop",
+      "role": "recognition"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase.missa-se-on",
+      "expression": "Missä se on?",
+      "english": "Where is it?",
+      "role": "production"
+    },
+    {
+      "id": "phrase.olen-taalla",
+      "expression": "Olen täällä.",
+      "english": "I’m here.",
+      "role": "production"
+    },
+    {
+      "id": "phrase.se-on-siella",
+      "expression": "Se on siellä.",
+      "english": "It is there.",
+      "role": "production"
+    },
+    {
+      "id": "phrase.olen-talossa",
+      "expression": "Olen talossa.",
+      "english": "I’m in the house.",
+      "role": "production"
+    },
+    {
+      "id": "phrase.missa-vessa-on",
+      "expression": "Missä vessa on?",
+      "english": "Where is the toilet?",
+      "role": "production"
+    },
+    {
+      "id": "phrase.minne-menet",
+      "expression": "Minne menet?",
+      "english": "Where are you going?",
+      "role": "production"
+    },
+    {
+      "id": "phrase.menen-kotiin",
+      "expression": "Menen kotiin.",
+      "english": "I’m going home.",
+      "role": "production"
+    },
+    {
+      "id": "phrase.menen-taught-destination",
+      "expression": "Menen kauppaan. / Menen kouluun.",
+      "english": "I’m going to the shop or to school.",
+      "role": "production"
+    },
+    {
+      "id": "phrase.olen-kotona",
+      "expression": "Olen kotona.",
+      "english": "I’m at home.",
+      "role": "production"
+    },
+    {
+      "id": "phrase.kauppa-on-lahella",
+      "expression": "Kauppa on lähellä.",
+      "english": "The shop is nearby.",
+      "role": "production"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "grammar.inessive-ssa-ssa",
+      "expression": "talo → talossa",
+      "english": "Expressing “in” with a taught noun form",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.vowel-harmony-location",
+      "expression": "talossa · kylässä",
+      "english": "Noticing the two vowel-harmony endings",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.location-vs-destination",
+      "expression": "Missä olet? · Minne menet?",
+      "english": "Asking about location and destination",
+      "role": "recognition"
+    },
+    {
+      "id": "spoken.taalla-taal",
+      "expression": "täällä → tääl",
+      "english": "Recognise the everyday spoken form.",
+      "role": "recognition"
+    },
+    {
+      "id": "spoken.siella-siel",
+      "expression": "siellä → siel",
+      "english": "Recognise the everyday spoken form.",
+      "role": "recognition"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson.where-are-you.ask-where",
+      "title": "Asking where something is",
+      "revision": 1,
+      "minutes": [
+        6,
+        9
+      ],
+      "objective": "Ask where something is, distinguish here and there, and reply with simple familiar verb forms.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.everyday-actions.ask-answer-say"
+      ],
+      "steps": [
+        {
+          "id": "step.where-are-you.ask-where.opening",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**A small question that helps.** “You already know how to ask about people and things. Now ask where something is, and say whether it is here or there.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.where-are-you.ask-where.where",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**missä** — where? Use it for location, not where someone is heading. “You may have seen **Asun Suomessa**. That tells where you live; the question word for being somewhere is missä.”"
+            }
+          ],
+          "linked": [
+            "vocab.missa"
+          ],
+          "encounters": [
+            "vocab.missa"
+          ]
+        },
+        {
+          "id": "step.where-are-you.ask-where.recognise-missa",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.ask-where.recognise-missa"
+        },
+        {
+          "id": "step.where-are-you.ask-where.here-there",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**täällä** — here, near the speaker's location. **siellä** — there, away from the speaker's location or at an established place. “The speaker's position and the conversation matter, not just an English translation.”"
+            }
+          ],
+          "linked": [
+            "vocab.taalla",
+            "vocab.siella"
+          ],
+          "encounters": [
+            "vocab.taalla",
+            "vocab.siella"
+          ]
+        },
+        {
+          "id": "step.where-are-you.ask-where.choose-here",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.ask-where.select-taalla"
+        },
+        {
+          "id": "step.where-are-you.ask-where.choose-there",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.ask-where.select-siella"
+        },
+        {
+          "id": "step.where-are-you.ask-where.where-question",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Missä se on?** — “Where is it?” “The word **se** was introduced in Unit 2. **on** is the familiar ‘is’ form. The whole question is useful when looking for an item.”"
+            }
+          ],
+          "linked": [
+            "phrase.missa-se-on"
+          ],
+          "encounters": [
+            "phrase.missa-se-on"
+          ]
+        },
+        {
+          "id": "step.where-are-you.ask-where.location-replies",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Olen täällä.** — “I'm here.” **Se on siellä.** — “It is there.” “These are short complete answers. You already know olen/on; the new part is saying where.”"
+            }
+          ],
+          "linked": [
+            "phrase.olen-taalla",
+            "phrase.se-on-siella"
+          ],
+          "encounters": [
+            "phrase.olen-taalla",
+            "phrase.se-on-siella"
+          ]
+        },
+        {
+          "id": "step.where-are-you.ask-where.model",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Looking for a previously mentioned bag:** “Missä se on?” **Person nearby:** “Se on täällä.” **Pointing to a bag in another room:** “Se on siellä.” “Use the context; no hidden picture is needed.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.where-are-you.ask-where.recognise-question",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.ask-where.question-meaning"
+        },
+        {
+          "id": "step.where-are-you.ask-where.recognise-replies",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.ask-where.replies-match"
+        },
+        {
+          "id": "step.where-are-you.ask-where.spoken-here-there",
+          "kind": "spoken_note",
+          "required": false,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "In casual Finnish you may see or hear **tääl** for standard **täällä**, and **siel** for standard **siellä**. Recognise these shorter variants, but write the standard forms in your own answers."
+            }
+          ],
+          "linked": [
+            "spoken.taalla-taal",
+            "spoken.siella-siel"
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.where-are-you.ask-where.retrieve-missa",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.ask-where.write-missa"
+        },
+        {
+          "id": "step.where-are-you.ask-where.retrieve-taalla",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.ask-where.write-taalla"
+        },
+        {
+          "id": "step.where-are-you.ask-where.retrieve-siella",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.ask-where.write-siella"
+        },
+        {
+          "id": "step.where-are-you.ask-where.build-question",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.ask-where.build-missa-se-on"
+        },
+        {
+          "id": "step.where-are-you.ask-where.checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Find it.",
+          "instruction": "Choose a clear location reply, then say you're here without tiles.",
+          "children": [
+            "ex.where-are-you.ask-where.checkpoint-location",
+            "ex.where-are-you.ask-where.checkpoint-im-here"
+          ],
+          "linked": [
+            "phrase.se-on-siella",
+            "phrase.olen-taalla",
+            "vocab.taalla",
+            "vocab.olla"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.where-are-you.ask-where.recognise-missa",
+          "kind": "multiple_choice",
+          "prompt": "Someone is looking for an object. What does missä ask?",
+          "stimulus": "missä?",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "recognition",
+          "linked": [
+            "vocab.missa"
+          ],
+          "scored": [
+            "vocab.missa"
+          ],
+          "feedback": {
+            "correct": "Missä asks about location.",
+            "notSure": "Missä means where, asking about location.",
+            "specific": {
+              "a": "Who? is kuka, a different question.",
+              "c": "Where to? is minne, introduced later. Missä asks where something is."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "who?"
+            },
+            {
+              "id": "b",
+              "text": "where is it?"
+            },
+            {
+              "id": "c",
+              "text": "where to?"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.ask-where"
+        },
+        {
+          "id": "ex.where-are-you.ask-where.select-taalla",
+          "kind": "multiple_choice",
+          "prompt": "You are standing in the same room as the speaker. Which word says ‘here’ from your position?",
+          "stimulus": "You are here in the same room.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "contextual recognition",
+          "linked": [
+            "vocab.taalla",
+            "vocab.siella",
+            "vocab.nyt"
+          ],
+          "scored": [
+            "vocab.taalla"
+          ],
+          "feedback": {
+            "correct": "Täällä refers to here, where you are.",
+            "notSure": "Use täällä for here.",
+            "specific": {
+              "a": "Siellä refers to there, away from the speaker or at another place.",
+              "b": "Nyt means now, not here."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "siellä"
+            },
+            {
+              "id": "b",
+              "text": "nyt"
+            },
+            {
+              "id": "c",
+              "text": "täällä"
+            }
+          ],
+          "accepted": [
+            "c"
+          ],
+          "lessonId": "lesson.where-are-you.ask-where"
+        },
+        {
+          "id": "ex.where-are-you.ask-where.select-siella",
+          "kind": "multiple_choice",
+          "prompt": "You are talking about an item in a different room. Which word says ‘there’?",
+          "stimulus": "An item is in another room, not where you are.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "contextual recognition",
+          "linked": [
+            "vocab.taalla",
+            "vocab.siella",
+            "vocab.missa"
+          ],
+          "scored": [
+            "vocab.siella"
+          ],
+          "feedback": {
+            "correct": "Siellä means there in that other place.",
+            "notSure": "Use siellä for there.",
+            "specific": {
+              "b": "Täällä is here at the speaker's location.",
+              "c": "Missä asks where something is; it is not an answer meaning there."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "siellä"
+            },
+            {
+              "id": "b",
+              "text": "täällä"
+            },
+            {
+              "id": "c",
+              "text": "missä"
+            }
+          ],
+          "accepted": [
+            "a"
+          ],
+          "lessonId": "lesson.where-are-you.ask-where"
+        },
+        {
+          "id": "ex.where-are-you.ask-where.question-meaning",
+          "kind": "multiple_choice",
+          "prompt": "What does Missä se on? mean?",
+          "stimulus": "Missä se on?",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "phrase recognition",
+          "linked": [
+            "phrase.missa-se-on",
+            "vocab.missa",
+            "vocab.se"
+          ],
+          "scored": [
+            "phrase.missa-se-on"
+          ],
+          "feedback": {
+            "correct": "Missä se on? asks where it is.",
+            "notSure": "It means Where is it?",
+            "specific": {
+              "a": "What is it? is Mikä se on? in the taught distinction.",
+              "c": "Who is it? uses kuka, not missä."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "What is it?"
+            },
+            {
+              "id": "b",
+              "text": "Where is it?"
+            },
+            {
+              "id": "c",
+              "text": "Who is it?"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.ask-where"
+        },
+        {
+          "id": "ex.where-are-you.ask-where.replies-match",
+          "kind": "matching",
+          "prompt": "Match each short location reply to its meaning.",
+          "stimulus": "Here and there from the speaker's viewpoint.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "phrase.olen-taalla",
+            "phrase.se-on-siella"
+          ],
+          "scored": [
+            "phrase.olen-taalla",
+            "phrase.se-on-siella"
+          ],
+          "feedback": {
+            "correct": "Olen täällä. says I'm here; Se on siellä. says it is there.",
+            "notSure": "Olen täällä. = I'm here; Se on siellä. = It is there.",
+            "specific": {
+              "a": "Olen täällä. means I am here.",
+              "b": "Se on siellä. means it is there."
+            }
+          },
+          "reviewCandidate": false,
+          "pairs": [
+            {
+              "id": "olen-taalla",
+              "left": "left-olen-taalla",
+              "right": "right-olen-taalla",
+              "leftText": "Olen täällä.",
+              "rightText": "I'm here",
+              "target": "phrase.olen-taalla",
+              "sense": "I'm here",
+              "feedback": "Olen täällä. means I am here.",
+              "confirmation": "Olen täällä. — I'm here"
+            },
+            {
+              "id": "se-on-siella",
+              "left": "left-se-on-siella",
+              "right": "right-se-on-siella",
+              "leftText": "Se on siellä.",
+              "rightText": "It is there",
+              "target": "phrase.se-on-siella",
+              "sense": "It is there",
+              "feedback": "Se on siellä. means it is there.",
+              "confirmation": "Se on siellä. — It is there"
+            }
+          ],
+          "capacity": 2,
+          "accepted": [
+            "olen-taalla",
+            "se-on-siella"
+          ],
+          "feedbackSide": "left",
+          "lessonId": "lesson.where-are-you.ask-where"
+        },
+        {
+          "id": "ex.where-are-you.ask-where.write-missa",
+          "kind": "text_input",
+          "prompt": "Type the Finnish location question word meaning where.",
+          "stimulus": "where? (location)",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.missa"
+          ],
+          "scored": [
+            "vocab.missa"
+          ],
+          "feedback": {
+            "correct": "Missä asks where something is.",
+            "notSure": "Write missä.",
+            "specific": {},
+            "other": "Write missä, including ä.",
+            "near": {
+              "missa": "Write missä with ä, not missa."
+            },
+            "contains": {}
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "missä"
+          ],
+          "scoredForm": "missä",
+          "lessonId": "lesson.where-are-you.ask-where"
+        },
+        {
+          "id": "ex.where-are-you.ask-where.write-taalla",
+          "kind": "text_input",
+          "prompt": "Type the Finnish word for here, at the speaker's location.",
+          "stimulus": "here",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.taalla"
+          ],
+          "scored": [
+            "vocab.taalla"
+          ],
+          "feedback": {
+            "correct": "Täällä means here.",
+            "notSure": "Write täällä.",
+            "specific": {},
+            "other": "The form is täällä, with two ä vowels before ll.",
+            "near": {
+              "taalla": "The word is täällä, with ä and a long vowel.",
+              "tälä": "Write täällä, with two ä vowels and ll."
+            },
+            "contains": {}
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "täällä"
+          ],
+          "scoredForm": "täällä",
+          "lessonId": "lesson.where-are-you.ask-where"
+        },
+        {
+          "id": "ex.where-are-you.ask-where.write-siella",
+          "kind": "text_input",
+          "prompt": "Type the Finnish word for there, at another place.",
+          "stimulus": "there",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.siella"
+          ],
+          "scored": [
+            "vocab.siella"
+          ],
+          "feedback": {
+            "correct": "Siellä means there.",
+            "notSure": "Write siellä.",
+            "specific": {},
+            "other": "Write siellä: ie and a final ä.",
+            "near": {
+              "siella": "Write siellä with ä."
+            },
+            "contains": {}
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "siellä"
+          ],
+          "scoredForm": "siellä",
+          "lessonId": "lesson.where-are-you.ask-where"
+        },
+        {
+          "id": "ex.where-are-you.ask-where.build-missa-se-on",
+          "kind": "token_build",
+          "prompt": "Put the supplied words in order to ask ‘Where is it?’",
+          "stimulus": "Use each token once.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled construction",
+          "linked": [
+            "phrase.missa-se-on",
+            "vocab.missa",
+            "vocab.se"
+          ],
+          "scored": [
+            "phrase.missa-se-on"
+          ],
+          "feedback": {
+            "correct": "Missä se on? is the complete question.",
+            "notSure": "Missä → se → on?",
+            "specific": {},
+            "other": "Start with Missä and place se before on."
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "on"
+            },
+            {
+              "id": "tile-2",
+              "text": "Missä"
+            },
+            {
+              "id": "tile-3",
+              "text": "se"
+            }
+          ],
+          "accepted": [
+            "Missä se on?"
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-3",
+              "tile-1"
+            ]
+          ],
+          "lessonId": "lesson.where-are-you.ask-where"
+        },
+        {
+          "id": "ex.where-are-you.ask-where.checkpoint-location",
+          "kind": "multiple_choice",
+          "prompt": "You're in one room and someone asks where the already-mentioned item is. It is in another room. Choose a suitable reply.",
+          "stimulus": "The item is not here; it is in another room.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "contextual application",
+          "linked": [
+            "phrase.se-on-siella",
+            "phrase.olen-taalla"
+          ],
+          "scored": [
+            "phrase.se-on-siella"
+          ],
+          "feedback": {
+            "correct": "Se on siellä. says the item is there.",
+            "notSure": "Use Se on siellä.",
+            "specific": {
+              "a": "Se on täällä. would put the item here at the speaker's location.",
+              "c": "Olen täällä. says where you are, not where the item is."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "Se on täällä."
+            },
+            {
+              "id": "b",
+              "text": "Se on siellä."
+            },
+            {
+              "id": "c",
+              "text": "Olen täällä."
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.ask-where"
+        },
+        {
+          "id": "ex.where-are-you.ask-where.checkpoint-im-here",
+          "kind": "text_input",
+          "prompt": "Reply to someone looking for you: ‘I'm here.’ Type the complete Finnish sentence.",
+          "stimulus": "I'm here.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "cumulative recall",
+          "linked": [
+            "phrase.olen-taalla",
+            "vocab.taalla",
+            "vocab.olla"
+          ],
+          "scored": [
+            "phrase.olen-taalla"
+          ],
+          "feedback": {
+            "correct": "Olen täällä. tells the person where you are.",
+            "notSure": "Write Olen täällä.",
+            "specific": {},
+            "other": "Write Olen täällä. The location word is täällä.",
+            "contains": {}
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Olen täällä.",
+            "Minä olen täällä."
+          ],
+          "lessonId": "lesson.where-are-you.ask-where"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "heading": "Asking where.",
+        "body": "You practised asking **Missä se on?**, saying **Olen täällä**, and talking about something **siellä**. Next you’ll see how Finnish can say ‘in’ with a word ending."
+      }
+    },
+    {
+      "id": "lesson.where-are-you.saying-in",
+      "title": "Saying “in”",
+      "revision": 1,
+      "minutes": [
+        7,
+        10
+      ],
+      "objective": "Recognise/produce a few taught inessive forms, without general case generation.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.where-are-you.ask-where"
+      ],
+      "steps": [
+        {
+          "id": "step.where-are-you.saying-in.opening",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Sometimes ‘in’ is at the end.** “English often uses the separate word ‘in’. Finnish can put this meaning into a noun ending. Start with just a few real words — not a full case table.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.where-are-you.saying-in.talo",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**talo** — house/building. **talossa** — in the house. “In this example, talo + ssa → talossa. The ending is called the *inessive*: it answers a ‘where?’ question.”"
+            }
+          ],
+          "linked": [
+            "vocab.talo"
+          ],
+          "encounters": [
+            "vocab.talo"
+          ]
+        },
+        {
+          "id": "step.where-are-you.saying-in.recognise-talo",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.saying-in.house-dictionary"
+        },
+        {
+          "id": "step.where-are-you.saying-in.inessive",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**A useful inessive ending: -ssa / -ssä.** “For our simple example **talo → talossa**, the noun stem stays familiar. Other nouns may change their stem: do not assume every Finnish noun is just dictionary form + ssa.”"
+            }
+          ],
+          "linked": [
+            "grammar.inessive-ssa-ssa"
+          ],
+          "encounters": [
+            "grammar.inessive-ssa-ssa"
+          ]
+        },
+        {
+          "id": "step.where-are-you.saying-in.recognise-talossa",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.saying-in.talossa-meaning"
+        },
+        {
+          "id": "step.where-are-you.saying-in.front-vowels",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Why two endings?** “Finnish has vowel harmony. In these examples, **talo → talossa** uses **-ssa**, while the *supplied, unscored* word **kylä** (‘village’) becomes **kylässä** (‘in the village’) with **-ssä**. You only need to notice the difference; you do not need to inflect kylä independently.”"
+            }
+          ],
+          "linked": [
+            "grammar.vowel-harmony-location"
+          ],
+          "encounters": [
+            "grammar.vowel-harmony-location"
+          ]
+        },
+        {
+          "id": "step.where-are-you.saying-in.suffix-choice",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.saying-in.vowel-harmony-recognition"
+        },
+        {
+          "id": "step.where-are-you.saying-in.huone",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**huone** — room. **huoneessa** — in the room. “Here the case form has **huonee-** before **-ssa**: huonee + ssa → huoneessa. Learn the whole form first. We are not teaching every stem rule now.”"
+            }
+          ],
+          "linked": [
+            "vocab.huone"
+          ],
+          "encounters": [
+            "vocab.huone"
+          ]
+        },
+        {
+          "id": "step.where-are-you.saying-in.recognise-huone",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.saying-in.recognise-room"
+        },
+        {
+          "id": "step.where-are-you.saying-in.compare-locations",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Olen talossa.** — “I am in the house.” **Olen huoneessa.** — “I am in the room.” “Both say where you are. The final noun forms are different, and both are correct.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.where-are-you.saying-in.place-phrase",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Olen talossa.** — “I'm in the house.” “This combines your familiar **olen** with a location word. Learn the complete sentence and reuse the pattern with other *taught* locations later.”"
+            }
+          ],
+          "linked": [
+            "phrase.olen-talossa"
+          ],
+          "encounters": [
+            "phrase.olen-talossa"
+          ]
+        },
+        {
+          "id": "step.where-are-you.saying-in.match-forms",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.saying-in.match-location-forms"
+        },
+        {
+          "id": "step.where-are-you.saying-in.type-talo",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.saying-in.recall-talo"
+        },
+        {
+          "id": "step.where-are-you.saying-in.type-huone",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.saying-in.recall-huone"
+        },
+        {
+          "id": "step.where-are-you.saying-in.choose-room-form",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.saying-in.choose-huoneessa"
+        },
+        {
+          "id": "step.where-are-you.saying-in.build-house",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.saying-in.build-olen-talossa"
+        },
+        {
+          "id": "step.where-are-you.saying-in.recognise-pattern",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.saying-in.recognise-inessive-suffix"
+        },
+        {
+          "id": "step.where-are-you.saying-in.checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "One word, one place.",
+          "instruction": "Say you're in the house without tiles, then identify the room form.",
+          "children": [
+            "ex.where-are-you.saying-in.checkpoint-in-house",
+            "ex.where-are-you.saying-in.checkpoint-room-form"
+          ],
+          "linked": [
+            "phrase.olen-talossa",
+            "vocab.talo",
+            "vocab.huone",
+            "grammar.inessive-ssa-ssa"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.where-are-you.saying-in.house-dictionary",
+          "kind": "multiple_choice",
+          "prompt": "Which Finnish word names a house or building?",
+          "stimulus": "house",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.talo"
+          ],
+          "scored": [
+            "vocab.talo"
+          ],
+          "feedback": {
+            "correct": "Talo means a house or building.",
+            "notSure": "Talo means house/building.",
+            "specific": {
+              "a": "Koti means home, which is not always the same as a house.",
+              "c": "Huone means room, introduced later."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "koti"
+            },
+            {
+              "id": "b",
+              "text": "talo"
+            },
+            {
+              "id": "c",
+              "text": "huone"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.saying-in",
+          "scoredForm": "talo"
+        },
+        {
+          "id": "ex.where-are-you.saying-in.talossa-meaning",
+          "kind": "multiple_choice",
+          "prompt": "What does talossa mean?",
+          "stimulus": "talossa",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.talo",
+            "grammar.inessive-ssa-ssa"
+          ],
+          "scored": [
+            "grammar.inessive-ssa-ssa"
+          ],
+          "feedback": {
+            "correct": "Talossa is a taught location form: in the house.",
+            "notSure": "Talossa means in the house.",
+            "specific": {
+              "b": "Talossa tells where, not a destination toward the house.",
+              "c": "The dictionary form is talo. Talossa has the location ending."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "in the house"
+            },
+            {
+              "id": "b",
+              "text": "to the house"
+            },
+            {
+              "id": "c",
+              "text": "the house (dictionary form)"
+            }
+          ],
+          "accepted": [
+            "a"
+          ],
+          "lessonId": "lesson.where-are-you.saying-in"
+        },
+        {
+          "id": "ex.where-are-you.saying-in.vowel-harmony-recognition",
+          "kind": "multiple_choice",
+          "prompt": "Which shown word uses the front-vowel inessive ending -ssä?",
+          "stimulus": "Two supplied examples: talossa / kylässä. Kylä means village and is not new production vocabulary.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "grammar recognition",
+          "linked": [
+            "grammar.vowel-harmony-location",
+            "grammar.inessive-ssa-ssa"
+          ],
+          "scored": [
+            "grammar.vowel-harmony-location"
+          ],
+          "feedback": {
+            "correct": "Kylässä ends in -ssä. Talossa ends in -ssa.",
+            "notSure": "The front-vowel example is kylässä.",
+            "specific": {
+              "a": "Talossa has the back-vowel ending -ssa.",
+              "c": "Talo is the dictionary form without the inessive ending."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "talossa"
+            },
+            {
+              "id": "b",
+              "text": "kylässä"
+            },
+            {
+              "id": "c",
+              "text": "talo"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.saying-in"
+        },
+        {
+          "id": "ex.where-are-you.saying-in.recognise-room",
+          "kind": "multiple_choice",
+          "prompt": "Which Finnish dictionary word means room?",
+          "stimulus": "room",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.huone"
+          ],
+          "scored": [
+            "vocab.huone"
+          ],
+          "feedback": {
+            "correct": "Huone means room.",
+            "notSure": "Huone is room.",
+            "specific": {
+              "b": "Talo is house, not a room.",
+              "c": "Koti is home, not specifically a room."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "huone"
+            },
+            {
+              "id": "b",
+              "text": "talo"
+            },
+            {
+              "id": "c",
+              "text": "koti"
+            }
+          ],
+          "accepted": [
+            "a"
+          ],
+          "lessonId": "lesson.where-are-you.saying-in"
+        },
+        {
+          "id": "ex.where-are-you.saying-in.match-location-forms",
+          "kind": "matching",
+          "prompt": "Match the two taught location forms to their complete meanings.",
+          "stimulus": "Each pair asks where someone is.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.talo",
+            "vocab.huone",
+            "grammar.inessive-ssa-ssa"
+          ],
+          "scored": [
+            "vocab.talo",
+            "vocab.huone"
+          ],
+          "feedback": {
+            "correct": "Talossa means in a house; huoneessa means in a room.",
+            "notSure": "talossa = in the house; huoneessa = in the room.",
+            "specific": {
+              "talossa": "Talossa = in the house.",
+              "huoneessa": "Huoneessa = in the room."
+            }
+          },
+          "reviewCandidate": false,
+          "pairs": [
+            {
+              "id": "talo",
+              "left": "left-talo",
+              "right": "right-talo",
+              "leftText": "talossa",
+              "rightText": "in the house",
+              "target": "vocab.talo",
+              "sense": "in the house",
+              "feedback": "Talossa = in the house.",
+              "confirmation": "talossa — in the house",
+              "form": "talossa"
+            },
+            {
+              "id": "huone",
+              "left": "left-huone",
+              "right": "right-huone",
+              "leftText": "huoneessa",
+              "rightText": "in the room",
+              "target": "vocab.huone",
+              "sense": "in the room",
+              "feedback": "Huoneessa = in the room.",
+              "confirmation": "huoneessa — in the room",
+              "form": "huoneessa"
+            }
+          ],
+          "capacity": 2,
+          "accepted": [
+            "talo",
+            "huone"
+          ],
+          "feedbackSide": "left",
+          "lessonId": "lesson.where-are-you.saying-in"
+        },
+        {
+          "id": "ex.where-are-you.saying-in.recall-talo",
+          "kind": "text_input",
+          "prompt": "Type the Finnish dictionary word for house.",
+          "stimulus": "house (dictionary form)",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.talo"
+          ],
+          "scored": [
+            "vocab.talo"
+          ],
+          "feedback": {
+            "correct": "Talo means house.",
+            "notSure": "Write talo.",
+            "specific": {},
+            "other": "Write talo; talossa is the ‘in the house’ form.",
+            "near": {
+              "talossa": "Talossa is ‘in the house’; the requested dictionary form is talo."
+            },
+            "contains": {}
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "talo"
+          ],
+          "scoredForm": "talo",
+          "lessonId": "lesson.where-are-you.saying-in"
+        },
+        {
+          "id": "ex.where-are-you.saying-in.recall-huone",
+          "kind": "text_input",
+          "prompt": "Type the Finnish dictionary word for room.",
+          "stimulus": "room (dictionary form)",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.huone"
+          ],
+          "scored": [
+            "vocab.huone"
+          ],
+          "feedback": {
+            "correct": "Huone means room.",
+            "notSure": "Write huone.",
+            "specific": {},
+            "other": "Write huone; huoneessa is the location form.",
+            "near": {
+              "huoneessa": "Huoneessa is the location form; the requested dictionary word is huone."
+            },
+            "contains": {}
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "huone"
+          ],
+          "scoredForm": "huone",
+          "lessonId": "lesson.where-are-you.saying-in"
+        },
+        {
+          "id": "ex.where-are-you.saying-in.choose-huoneessa",
+          "kind": "multiple_choice",
+          "prompt": "Which is the correct taught Finnish form meaning ‘in the room’?",
+          "stimulus": "huone → ?",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "form recognition",
+          "linked": [
+            "vocab.huone",
+            "grammar.inessive-ssa-ssa"
+          ],
+          "scored": [
+            "grammar.inessive-ssa-ssa"
+          ],
+          "feedback": {
+            "correct": "Huoneessa uses the taught huonee- stem plus -ssa.",
+            "notSure": "Use huoneessa.",
+            "specific": {
+              "a": "The case form has a longer stem: huoneessa, not huonessa.",
+              "c": "This word's taught form is huoneessa, with -ssa."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "huonessa"
+            },
+            {
+              "id": "b",
+              "text": "huoneessa"
+            },
+            {
+              "id": "c",
+              "text": "huoneissä"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.saying-in"
+        },
+        {
+          "id": "ex.where-are-you.saying-in.build-olen-talossa",
+          "kind": "token_build",
+          "prompt": "Arrange the supplied words to say ‘I am in the house’.",
+          "stimulus": "I am in the house.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled construction",
+          "linked": [
+            "phrase.olen-talossa",
+            "vocab.olla",
+            "vocab.talo"
+          ],
+          "scored": [
+            "phrase.olen-talossa"
+          ],
+          "feedback": {
+            "correct": "Olen talossa. uses a location form after olen.",
+            "notSure": "Olen → talossa.",
+            "specific": {},
+            "other": "Place Olen first, then talossa."
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "talossa"
+            },
+            {
+              "id": "tile-2",
+              "text": "Olen"
+            }
+          ],
+          "accepted": [
+            "Olen talossa."
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-1"
+            ]
+          ],
+          "lessonId": "lesson.where-are-you.saying-in"
+        },
+        {
+          "id": "ex.where-are-you.saying-in.recognise-inessive-suffix",
+          "kind": "multiple_choice",
+          "prompt": "In the taught form talossa, which part conveys ‘in’?",
+          "stimulus": "talo + ssa → talossa",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "grammar recognition",
+          "linked": [
+            "grammar.inessive-ssa-ssa",
+            "vocab.talo"
+          ],
+          "scored": [
+            "grammar.inessive-ssa-ssa"
+          ],
+          "feedback": {
+            "correct": "Here -ssa marks the location ‘in’.",
+            "notSure": "The ending -ssa marks this inessive location.",
+            "specific": {
+              "b": "Talo alone means house. The ending adds location.",
+              "c": "The letter t is part of the noun, not the location ending."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "the ending -ssa"
+            },
+            {
+              "id": "b",
+              "text": "the whole word talo without ending"
+            },
+            {
+              "id": "c",
+              "text": "the first letter t"
+            }
+          ],
+          "accepted": [
+            "a"
+          ],
+          "lessonId": "lesson.where-are-you.saying-in"
+        },
+        {
+          "id": "ex.where-are-you.saying-in.checkpoint-in-house",
+          "kind": "text_input",
+          "prompt": "Without tiles, type ‘I'm in the house’ in Finnish.",
+          "stimulus": "I am in the house.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "contextual application",
+          "linked": [
+            "phrase.olen-talossa",
+            "vocab.talo"
+          ],
+          "scored": [
+            "phrase.olen-talossa"
+          ],
+          "feedback": {
+            "correct": "Olen talossa. says where you are.",
+            "notSure": "Write Olen talossa.",
+            "specific": {},
+            "other": "Use Olen talossa, not Olen talo.",
+            "near": {
+              "olen talo": "To say in the house, use talossa, not talo."
+            },
+            "contains": {
+              "talo": "Use Olen talossa, not Olen talo."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Olen talossa.",
+            "Minä olen talossa."
+          ],
+          "lessonId": "lesson.where-are-you.saying-in"
+        },
+        {
+          "id": "ex.where-are-you.saying-in.checkpoint-room-form",
+          "kind": "multiple_choice",
+          "prompt": "What does huoneessa mean?",
+          "stimulus": "huoneessa",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "cumulative recognition",
+          "linked": [
+            "vocab.huone",
+            "grammar.inessive-ssa-ssa"
+          ],
+          "scored": [
+            "vocab.huone"
+          ],
+          "feedback": {
+            "correct": "Huoneessa means in the room.",
+            "notSure": "It means in the room.",
+            "specific": {
+              "a": "The form huoneessa answers where, not where to.",
+              "c": "Huone is room; huoneessa adds a location ending."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "to the room"
+            },
+            {
+              "id": "b",
+              "text": "in the room"
+            },
+            {
+              "id": "c",
+              "text": "a room (dictionary form)"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.saying-in",
+          "scoredForm": "huoneessa"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "heading": "A place inside a word.",
+        "body": "You practised **Olen talossa**, recognising **huoneessa** in context, and working with **-ssa** and **-ssä**. Next you’ll meet more everyday places."
+      }
+    },
+    {
+      "id": "lesson.where-are-you.common-places",
+      "title": "Common places",
+      "revision": 1,
+      "minutes": [
+        12,
+        18
+      ],
+      "objective": "Name eight common places and recognise a few real location forms and furniture/workplace words.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.where-are-you.saying-in"
+      ],
+      "steps": [
+        {
+          "id": "step.where-are-you.common-places.opening",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Places you might actually look for.** “You'll meet eight useful words today. They're grouped into smaller sets, so you can stop and come back. The goal is to recognise places and name them, not to guess every case ending.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.where-are-you.common-places.homes",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**asunto** — apartment or dwelling. **paikka** — place/spot. “An apartment is one kind of place. You already know *talo* (house) and *huone* (room); keep these meanings distinct.”"
+            }
+          ],
+          "linked": [
+            "vocab.asunto",
+            "vocab.paikka"
+          ],
+          "encounters": [
+            "vocab.asunto",
+            "vocab.paikka"
+          ]
+        },
+        {
+          "id": "step.where-are-you.common-places.match-homes",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.common-places.match-home-place"
+        },
+        {
+          "id": "step.where-are-you.common-places.retrieve-asunto",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.common-places.write-asunto"
+        },
+        {
+          "id": "step.where-are-you.common-places.retrieve-paikka",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.common-places.write-paikka"
+        },
+        {
+          "id": "step.where-are-you.common-places.school-work",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**koulu** — school. **työ** — work/job. “These are not interchangeable. **Olen koulussa.** means ‘I'm at school / in school.’ **Olen työssä.** is possible but doesn't always correspond to everyday ‘I'm at work’; the common fixed phrase is **Olen töissä.** Learn that separately later if you need it.”"
+            }
+          ],
+          "linked": [
+            "vocab.koulu",
+            "vocab.tyo"
+          ],
+          "encounters": [
+            "vocab.koulu",
+            "vocab.tyo"
+          ]
+        },
+        {
+          "id": "step.where-are-you.common-places.school-meaning",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.common-places.recognise-koulu"
+        },
+        {
+          "id": "step.where-are-you.common-places.work-meaning",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.common-places.recognise-tyo"
+        },
+        {
+          "id": "step.where-are-you.common-places.retrieve-koulu",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.common-places.write-koulu"
+        },
+        {
+          "id": "step.where-are-you.common-places.retrieve-tyo",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.common-places.write-tyo"
+        },
+        {
+          "id": "step.where-are-you.common-places.shops",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**kauppa** — shop/store. **kahvila** — café. **ravintola** — restaurant. “A store is a shop; a café is for coffee and similar refreshments; a restaurant is primarily for meals. These are practical categories, not rigid definitions.”"
+            }
+          ],
+          "linked": [
+            "vocab.kauppa",
+            "vocab.kahvila",
+            "vocab.ravintola"
+          ],
+          "encounters": [
+            "vocab.kauppa",
+            "vocab.kahvila",
+            "vocab.ravintola"
+          ]
+        },
+        {
+          "id": "step.where-are-you.common-places.choose-shop",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.common-places.recognise-kauppa"
+        },
+        {
+          "id": "step.where-are-you.common-places.places-match",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.common-places.match-everyday-places"
+        },
+        {
+          "id": "step.where-are-you.common-places.retrieve-kauppa",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.common-places.write-kauppa"
+        },
+        {
+          "id": "step.where-are-you.common-places.retrieve-kahvila",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.common-places.write-kahvila"
+        },
+        {
+          "id": "step.where-are-you.common-places.retrieve-ravintola",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.common-places.write-ravintola"
+        },
+        {
+          "id": "step.where-are-you.common-places.everyday-facility",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**vessa** — toilet/restroom, common informal everyday word. “You can ask **Missä vessa on?** — ‘Where is the toilet?’ The word is natural in ordinary conversation; it is less formal than some alternatives.”"
+            }
+          ],
+          "linked": [
+            "vocab.vessa"
+          ],
+          "encounters": [
+            "vocab.vessa"
+          ]
+        },
+        {
+          "id": "step.where-are-you.common-places.recognise-toilet",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.common-places.recognise-vessa"
+        },
+        {
+          "id": "step.where-are-you.common-places.type-vessa",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.common-places.write-vessa"
+        },
+        {
+          "id": "step.where-are-you.common-places.toilet-question",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Missä vessa on?** — “Where is the toilet?” “Use this whole question when asking for the toilet. It combines missä with a place you now know.”"
+            }
+          ],
+          "linked": [
+            "phrase.missa-vessa-on"
+          ],
+          "encounters": [
+            "phrase.missa-vessa-on"
+          ]
+        },
+        {
+          "id": "step.where-are-you.common-places.build-toilet-question",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.common-places.build-toilet-question"
+        },
+        {
+          "id": "step.where-are-you.common-places.location-forms",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Olen kaupassa.** — “I'm in the shop.” **Olen asunnossa.** — “I'm in the apartment.” **Olen kahvilassa.** — “I'm in the café.” “Notice: kauppa becomes kaupassa, asunto becomes asunnossa. The stem can change. Learn these complete forms instead of guessing arbitrary endings.”"
+            }
+          ],
+          "linked": [
+            "vocab.asunto",
+            "vocab.kauppa",
+            "vocab.kahvila"
+          ],
+          "encounters": [
+            "vocab.asunto",
+            "vocab.kauppa",
+            "vocab.kahvila"
+          ]
+        },
+        {
+          "id": "step.where-are-you.common-places.locative-choice",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.common-places.recognise-kaupassa"
+        },
+        {
+          "id": "step.where-are-you.common-places.recognition-items",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**pöytä** — table. **tuoli** — chair. **ovi** — door. **työpaikka** — workplace. **ruokakauppa** — grocery shop. “Recognise these, but you don't need to spell them in Finnish yet.”"
+            }
+          ],
+          "linked": [
+            "vocab.poyta",
+            "vocab.tuoli",
+            "vocab.ovi",
+            "vocab.tyopaikka",
+            "vocab.ruokakauppa"
+          ],
+          "encounters": [
+            "vocab.poyta",
+            "vocab.tuoli",
+            "vocab.ovi",
+            "vocab.tyopaikka",
+            "vocab.ruokakauppa"
+          ]
+        },
+        {
+          "id": "step.where-are-you.common-places.recognition-board",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.common-places.recognition-five"
+        },
+        {
+          "id": "step.where-are-you.common-places.checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Useful places.",
+          "instruction": "Recall one everyday place, then choose the appropriate location form.",
+          "children": [
+            "ex.where-are-you.common-places.checkpoint-restroom",
+            "ex.where-are-you.common-places.checkpoint-in-apartment"
+          ],
+          "linked": [
+            "vocab.vessa",
+            "vocab.asunto",
+            "grammar.inessive-ssa-ssa"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.where-are-you.common-places.match-home-place",
+          "kind": "matching",
+          "prompt": "Match the two nouns with their meanings.",
+          "stimulus": "Apartment and general place.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.asunto",
+            "vocab.paikka"
+          ],
+          "scored": [
+            "vocab.asunto",
+            "vocab.paikka"
+          ],
+          "feedback": {
+            "correct": "Asunto is an apartment/dwelling; paikka means place/spot.",
+            "notSure": "Asunto = apartment; paikka = place.",
+            "specific": {
+              "asunto": "Asunto is apartment/dwelling.",
+              "paikka": "Paikka means place."
+            }
+          },
+          "reviewCandidate": false,
+          "pairs": [
+            {
+              "id": "asunto",
+              "left": "left-asunto",
+              "right": "right-asunto",
+              "leftText": "asunto",
+              "rightText": "apartment / dwelling",
+              "target": "vocab.asunto",
+              "sense": "apartment / dwelling",
+              "feedback": "Asunto is apartment/dwelling.",
+              "confirmation": "asunto — apartment / dwelling",
+              "form": "asunto"
+            },
+            {
+              "id": "paikka",
+              "left": "left-paikka",
+              "right": "right-paikka",
+              "leftText": "paikka",
+              "rightText": "place / spot",
+              "target": "vocab.paikka",
+              "sense": "place / spot",
+              "feedback": "Paikka means place.",
+              "confirmation": "paikka — place / spot",
+              "form": "paikka"
+            }
+          ],
+          "capacity": 2,
+          "accepted": [
+            "asunto",
+            "paikka"
+          ],
+          "feedbackSide": "left",
+          "lessonId": "lesson.where-are-you.common-places"
+        },
+        {
+          "id": "ex.where-are-you.common-places.write-asunto",
+          "kind": "text_input",
+          "prompt": "Type the Finnish dictionary word for apartment/dwelling.",
+          "stimulus": "apartment / dwelling",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.asunto"
+          ],
+          "scored": [
+            "vocab.asunto"
+          ],
+          "feedback": {
+            "correct": "Asunto means an apartment or dwelling.",
+            "notSure": "Write asunto.",
+            "specific": {},
+            "other": "Write asunto; asunnossa is a location form.",
+            "near": {
+              "asunnossa": "Asunnossa is a location form. The dictionary word is asunto."
+            },
+            "contains": {}
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "asunto"
+          ],
+          "scoredForm": "asunto",
+          "lessonId": "lesson.where-are-you.common-places"
+        },
+        {
+          "id": "ex.where-are-you.common-places.write-paikka",
+          "kind": "text_input",
+          "prompt": "Type the Finnish word for place or spot.",
+          "stimulus": "place / spot",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.paikka"
+          ],
+          "scored": [
+            "vocab.paikka"
+          ],
+          "feedback": {
+            "correct": "Paikka means place or spot.",
+            "notSure": "Write paikka.",
+            "specific": {},
+            "other": "Write paikka, with double k.",
+            "near": {
+              "paika": "Paikka has double k."
+            },
+            "contains": {}
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "paikka"
+          ],
+          "scoredForm": "paikka",
+          "lessonId": "lesson.where-are-you.common-places"
+        },
+        {
+          "id": "ex.where-are-you.common-places.recognise-koulu",
+          "kind": "multiple_choice",
+          "prompt": "What does koulu mean?",
+          "stimulus": "koulu",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.koulu"
+          ],
+          "scored": [
+            "vocab.koulu"
+          ],
+          "feedback": {
+            "correct": "Koulu means school.",
+            "notSure": "Koulu is school.",
+            "specific": {
+              "a": "Work is työ.",
+              "c": "Shop is kauppa."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "work"
+            },
+            {
+              "id": "b",
+              "text": "school"
+            },
+            {
+              "id": "c",
+              "text": "shop"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.common-places"
+        },
+        {
+          "id": "ex.where-are-you.common-places.recognise-tyo",
+          "kind": "multiple_choice",
+          "prompt": "What does työ mean?",
+          "stimulus": "työ",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.tyo"
+          ],
+          "scored": [
+            "vocab.tyo"
+          ],
+          "feedback": {
+            "correct": "Työ means work or job.",
+            "notSure": "Työ means work/job.",
+            "specific": {
+              "a": "Koulu means school.",
+              "c": "Home is koti, introduced later."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "school"
+            },
+            {
+              "id": "b",
+              "text": "work / job"
+            },
+            {
+              "id": "c",
+              "text": "home"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.common-places"
+        },
+        {
+          "id": "ex.where-are-you.common-places.write-koulu",
+          "kind": "text_input",
+          "prompt": "Type the Finnish dictionary word for school.",
+          "stimulus": "school",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.koulu"
+          ],
+          "scored": [
+            "vocab.koulu"
+          ],
+          "feedback": {
+            "correct": "Koulu means school.",
+            "notSure": "Write koulu.",
+            "specific": {},
+            "other": "Write koulu.",
+            "contains": {}
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "koulu"
+          ],
+          "scoredForm": "koulu",
+          "lessonId": "lesson.where-are-you.common-places"
+        },
+        {
+          "id": "ex.where-are-you.common-places.write-tyo",
+          "kind": "text_input",
+          "prompt": "Type the Finnish dictionary word for work or job.",
+          "stimulus": "work / job",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.tyo"
+          ],
+          "scored": [
+            "vocab.tyo"
+          ],
+          "feedback": {
+            "correct": "Työ means work/job.",
+            "notSure": "Write työ.",
+            "specific": {},
+            "other": "Write työ, including ö.",
+            "near": {
+              "tyo": "Write työ with ö."
+            },
+            "contains": {}
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "työ"
+          ],
+          "scoredForm": "työ",
+          "lessonId": "lesson.where-are-you.common-places"
+        },
+        {
+          "id": "ex.where-are-you.common-places.recognise-kauppa",
+          "kind": "multiple_choice",
+          "prompt": "You want to buy everyday items. Which Finnish noun names a shop/store?",
+          "stimulus": "A shop/store.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.kauppa",
+            "vocab.kahvila",
+            "vocab.ravintola"
+          ],
+          "scored": [
+            "vocab.kauppa"
+          ],
+          "feedback": {
+            "correct": "Kauppa means a shop/store.",
+            "notSure": "The word is kauppa.",
+            "specific": {
+              "b": "Kahvila is a café.",
+              "c": "Ravintola is a restaurant."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "kauppa"
+            },
+            {
+              "id": "b",
+              "text": "kahvila"
+            },
+            {
+              "id": "c",
+              "text": "ravintola"
+            }
+          ],
+          "accepted": [
+            "a"
+          ],
+          "lessonId": "lesson.where-are-you.common-places"
+        },
+        {
+          "id": "ex.where-are-you.common-places.match-everyday-places",
+          "kind": "matching",
+          "prompt": "Match the three kinds of place to their meanings.",
+          "stimulus": "Three independent categories.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.kauppa",
+            "vocab.kahvila",
+            "vocab.ravintola"
+          ],
+          "scored": [
+            "vocab.kauppa",
+            "vocab.kahvila",
+            "vocab.ravintola"
+          ],
+          "feedback": {
+            "correct": "Kauppa is a shop, kahvila a café, ravintola a restaurant.",
+            "notSure": "Kauppa = shop; kahvila = café; ravintola = restaurant.",
+            "specific": {
+              "kauppa": "Kauppa is shop.",
+              "kahvila": "Kahvila is café.",
+              "ravintola": "Ravintola is restaurant."
+            }
+          },
+          "reviewCandidate": false,
+          "pairs": [
+            {
+              "id": "kauppa",
+              "left": "left-kauppa",
+              "right": "right-kauppa",
+              "leftText": "kauppa",
+              "rightText": "shop / store",
+              "target": "vocab.kauppa",
+              "sense": "shop / store",
+              "feedback": "Kauppa is shop.",
+              "confirmation": "kauppa — shop / store",
+              "form": "kauppa"
+            },
+            {
+              "id": "kahvila",
+              "left": "left-kahvila",
+              "right": "right-kahvila",
+              "leftText": "kahvila",
+              "rightText": "café",
+              "target": "vocab.kahvila",
+              "sense": "café",
+              "feedback": "Kahvila is café.",
+              "confirmation": "kahvila — café",
+              "form": "kahvila"
+            },
+            {
+              "id": "ravintola",
+              "left": "left-ravintola",
+              "right": "right-ravintola",
+              "leftText": "ravintola",
+              "rightText": "restaurant",
+              "target": "vocab.ravintola",
+              "sense": "restaurant",
+              "feedback": "Ravintola is restaurant.",
+              "confirmation": "ravintola — restaurant",
+              "form": "ravintola"
+            }
+          ],
+          "capacity": 3,
+          "accepted": [
+            "kauppa",
+            "kahvila",
+            "ravintola"
+          ],
+          "feedbackSide": "left",
+          "lessonId": "lesson.where-are-you.common-places"
+        },
+        {
+          "id": "ex.where-are-you.common-places.write-kauppa",
+          "kind": "text_input",
+          "prompt": "Type the Finnish dictionary word for a shop/store.",
+          "stimulus": "shop",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.kauppa"
+          ],
+          "scored": [
+            "vocab.kauppa"
+          ],
+          "feedback": {
+            "correct": "Kauppa means shop/store.",
+            "notSure": "Write kauppa.",
+            "specific": {},
+            "other": "Write kauppa, with pp.",
+            "near": {
+              "kaupa": "Write kauppa, with pp."
+            },
+            "contains": {}
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "kauppa"
+          ],
+          "scoredForm": "kauppa",
+          "lessonId": "lesson.where-are-you.common-places"
+        },
+        {
+          "id": "ex.where-are-you.common-places.write-kahvila",
+          "kind": "text_input",
+          "prompt": "Type the Finnish word for café.",
+          "stimulus": "café",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.kahvila"
+          ],
+          "scored": [
+            "vocab.kahvila"
+          ],
+          "feedback": {
+            "correct": "Kahvila means café.",
+            "notSure": "Write kahvila.",
+            "specific": {},
+            "other": "Write kahvila.",
+            "contains": {}
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "kahvila"
+          ],
+          "scoredForm": "kahvila",
+          "lessonId": "lesson.where-are-you.common-places"
+        },
+        {
+          "id": "ex.where-are-you.common-places.write-ravintola",
+          "kind": "text_input",
+          "prompt": "Type the Finnish word for restaurant.",
+          "stimulus": "restaurant",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.ravintola"
+          ],
+          "scored": [
+            "vocab.ravintola"
+          ],
+          "feedback": {
+            "correct": "Ravintola means restaurant.",
+            "notSure": "Write ravintola.",
+            "specific": {},
+            "other": "Write ravintola.",
+            "contains": {}
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "ravintola"
+          ],
+          "scoredForm": "ravintola",
+          "lessonId": "lesson.where-are-you.common-places"
+        },
+        {
+          "id": "ex.where-are-you.common-places.recognise-vessa",
+          "kind": "multiple_choice",
+          "prompt": "What does vessa mean in everyday Finnish?",
+          "stimulus": "vessa",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.vessa"
+          ],
+          "scored": [
+            "vocab.vessa"
+          ],
+          "feedback": {
+            "correct": "Vessa means a toilet/restroom in everyday speech.",
+            "notSure": "Vessa means toilet/restroom.",
+            "specific": {
+              "b": "A classroom is a different place; vessa means toilet.",
+              "c": "An apartment is asunto."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "toilet / restroom"
+            },
+            {
+              "id": "b",
+              "text": "classroom"
+            },
+            {
+              "id": "c",
+              "text": "apartment"
+            }
+          ],
+          "accepted": [
+            "a"
+          ],
+          "lessonId": "lesson.where-are-you.common-places"
+        },
+        {
+          "id": "ex.where-are-you.common-places.write-vessa",
+          "kind": "text_input",
+          "prompt": "Type the everyday Finnish word for toilet/restroom.",
+          "stimulus": "toilet/restroom",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.vessa"
+          ],
+          "scored": [
+            "vocab.vessa"
+          ],
+          "feedback": {
+            "correct": "Vessa is an everyday Finnish word for toilet.",
+            "notSure": "Write vessa.",
+            "specific": {},
+            "other": "Write vessa, with ss.",
+            "near": {
+              "vesa": "Write vessa with ss."
+            },
+            "contains": {}
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "vessa"
+          ],
+          "scoredForm": "vessa",
+          "lessonId": "lesson.where-are-you.common-places"
+        },
+        {
+          "id": "ex.where-are-you.common-places.build-toilet-question",
+          "kind": "token_build",
+          "prompt": "Arrange the tiles to ask ‘Where is the toilet?’",
+          "stimulus": "Use all three supplied words.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled construction",
+          "linked": [
+            "phrase.missa-vessa-on",
+            "vocab.missa",
+            "vocab.vessa"
+          ],
+          "scored": [
+            "phrase.missa-vessa-on"
+          ],
+          "feedback": {
+            "correct": "Missä vessa on? is a natural everyday location question.",
+            "notSure": "Missä → vessa → on?",
+            "specific": {},
+            "other": "Start with Missä, then vessa, then on."
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "on"
+            },
+            {
+              "id": "tile-2",
+              "text": "vessa"
+            },
+            {
+              "id": "tile-3",
+              "text": "Missä"
+            }
+          ],
+          "accepted": [
+            "Missä vessa on?"
+          ],
+          "sequences": [
+            [
+              "tile-3",
+              "tile-2",
+              "tile-1"
+            ]
+          ],
+          "lessonId": "lesson.where-are-you.common-places"
+        },
+        {
+          "id": "ex.where-are-you.common-places.recognise-kaupassa",
+          "kind": "multiple_choice",
+          "prompt": "Which is the correct taught Finnish word form meaning ‘in the shop’?",
+          "stimulus": "kauppa → ?",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "form recognition",
+          "linked": [
+            "vocab.kauppa",
+            "grammar.inessive-ssa-ssa"
+          ],
+          "scored": [
+            "grammar.inessive-ssa-ssa"
+          ],
+          "feedback": {
+            "correct": "Kaupassa means in the shop; the stem changes from kauppa.",
+            "notSure": "Use kaupassa.",
+            "specific": {
+              "a": "The correct stem gives kaupassa, not kauppassa.",
+              "c": "Kauppa is the dictionary form, not the ‘in the shop’ form."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "kauppassa"
+            },
+            {
+              "id": "b",
+              "text": "kaupassa"
+            },
+            {
+              "id": "c",
+              "text": "kauppa"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.common-places"
+        },
+        {
+          "id": "ex.where-are-you.common-places.recognition-five",
+          "kind": "matching",
+          "prompt": "Match the five recognition-only words with their meanings.",
+          "stimulus": "Five pairs, presented in manageable scrollable batches, with no Finnish typing.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "recognition-only practice",
+          "linked": [
+            "vocab.poyta",
+            "vocab.tuoli",
+            "vocab.ovi",
+            "vocab.tyopaikka",
+            "vocab.ruokakauppa"
+          ],
+          "scored": [
+            "vocab.poyta",
+            "vocab.tuoli",
+            "vocab.ovi",
+            "vocab.tyopaikka",
+            "vocab.ruokakauppa"
+          ],
+          "feedback": {
+            "correct": "These words name a table, chair, door, workplace and grocery shop.",
+            "notSure": "pöytä = table; tuoli = chair; ovi = door; työpaikka = workplace; ruokakauppa = grocery shop.",
+            "specific": {
+              "pöytä": "Pöytä means table.",
+              "tuoli": "Tuoli means chair.",
+              "ovi": "Ovi means door.",
+              "työpaikka": "Työpaikka is a workplace.",
+              "ruokakauppa": "Ruokakauppa is a grocery shop."
+            }
+          },
+          "reviewCandidate": false,
+          "pairs": [
+            {
+              "id": "poyta",
+              "left": "left-poyta",
+              "right": "right-poyta",
+              "leftText": "pöytä",
+              "rightText": "table",
+              "target": "vocab.poyta",
+              "sense": "table",
+              "feedback": "Pöytä means table.",
+              "confirmation": "pöytä — table",
+              "form": "pöytä"
+            },
+            {
+              "id": "tuoli",
+              "left": "left-tuoli",
+              "right": "right-tuoli",
+              "leftText": "tuoli",
+              "rightText": "chair",
+              "target": "vocab.tuoli",
+              "sense": "chair",
+              "feedback": "Tuoli means chair.",
+              "confirmation": "tuoli — chair",
+              "form": "tuoli"
+            },
+            {
+              "id": "ovi",
+              "left": "left-ovi",
+              "right": "right-ovi",
+              "leftText": "ovi",
+              "rightText": "door",
+              "target": "vocab.ovi",
+              "sense": "door",
+              "feedback": "Ovi means door.",
+              "confirmation": "ovi — door",
+              "form": "ovi"
+            },
+            {
+              "id": "tyopaikka",
+              "left": "left-tyopaikka",
+              "right": "right-tyopaikka",
+              "leftText": "työpaikka",
+              "rightText": "workplace",
+              "target": "vocab.tyopaikka",
+              "sense": "workplace",
+              "feedback": "Työpaikka is a workplace.",
+              "confirmation": "työpaikka — workplace",
+              "form": "työpaikka"
+            },
+            {
+              "id": "ruokakauppa",
+              "left": "left-ruokakauppa",
+              "right": "right-ruokakauppa",
+              "leftText": "ruokakauppa",
+              "rightText": "grocery shop",
+              "target": "vocab.ruokakauppa",
+              "sense": "grocery shop",
+              "feedback": "Ruokakauppa is a grocery shop.",
+              "confirmation": "ruokakauppa — grocery shop",
+              "form": "ruokakauppa"
+            }
+          ],
+          "capacity": 5,
+          "accepted": [
+            "poyta",
+            "tuoli",
+            "ovi",
+            "tyopaikka",
+            "ruokakauppa"
+          ],
+          "feedbackSide": "left",
+          "lessonId": "lesson.where-are-you.common-places"
+        },
+        {
+          "id": "ex.where-are-you.common-places.checkpoint-restroom",
+          "kind": "text_input",
+          "prompt": "Type the everyday Finnish word for toilet/restroom.",
+          "stimulus": "toilet / restroom",
+          "hint": null,
+          "intent": "recall",
+          "demand": "independent recall",
+          "linked": [
+            "vocab.vessa"
+          ],
+          "scored": [
+            "vocab.vessa"
+          ],
+          "feedback": {
+            "correct": "Vessa means toilet/restroom.",
+            "notSure": "Write vessa.",
+            "specific": {},
+            "other": "Write vessa, with ss.",
+            "near": {
+              "vesa": "Write vessa with ss."
+            },
+            "contains": {}
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "vessa"
+          ],
+          "scoredForm": "vessa",
+          "lessonId": "lesson.where-are-you.common-places"
+        },
+        {
+          "id": "ex.where-are-you.common-places.checkpoint-in-apartment",
+          "kind": "multiple_choice",
+          "prompt": "Which taught Finnish sentence means ‘I'm in the apartment’?",
+          "stimulus": "apartment = asunto",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "cumulative form recognition",
+          "linked": [
+            "vocab.asunto",
+            "grammar.inessive-ssa-ssa"
+          ],
+          "scored": [
+            "grammar.inessive-ssa-ssa"
+          ],
+          "feedback": {
+            "correct": "Olen asunnossa. is correct: asunto changes to asunno- in this form.",
+            "notSure": "Use Olen asunnossa.",
+            "specific": {
+              "a": "The form is asunnossa, not asuntossa.",
+              "c": "Asunto alone is the dictionary noun, not ‘in the apartment’."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "Olen asuntossa."
+            },
+            {
+              "id": "b",
+              "text": "Olen asunnossa."
+            },
+            {
+              "id": "c",
+              "text": "Olen asunto."
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.common-places"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "heading": "Everyday places.",
+        "body": "You practised naming everyday places, asking **Missä vessa on?**, and recognising location forms such as **kaupassa** and **asunnossa**."
+      }
+    },
+    {
+      "id": "lesson.where-are-you.going-to",
+      "title": "Saying where you're going",
+      "revision": 1,
+      "minutes": [
+        8,
+        11
+      ],
+      "objective": "Ask about destination and name three common destinations.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.where-are-you.common-places"
+      ],
+      "steps": [
+        {
+          "id": "step.where-are-you.going-to.opening",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**A place or a destination?** “You can ask where something is. Now ask where someone is going and name a few destinations. The form used for going somewhere may be different from the form for being there.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.where-are-you.going-to.minne",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**minne** — where to? / where, asking about a destination. “Compare **Missä olet?** (‘Where are you?’) with **Minne menet?** (‘Where are you going?’). The first asks about location; the second about movement.”"
+            }
+          ],
+          "linked": [
+            "vocab.minne"
+          ],
+          "encounters": [
+            "vocab.minne"
+          ]
+        },
+        {
+          "id": "step.where-are-you.going-to.question-chunk",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Minne menet?** — “Where are you going?” “You know mennä → menen (‘I go’). **Menet** is the taught ‘you go’ form in this question. You only need this question, not a six-person verb table.”"
+            }
+          ],
+          "linked": [
+            "phrase.minne-menet"
+          ],
+          "encounters": [
+            "phrase.minne-menet"
+          ]
+        },
+        {
+          "id": "step.where-are-you.going-to.location-versus-destination",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Location or direction?** “Use **missä** to ask where someone or something is; use **minne** when movement toward a destination is the point. **Missä olet?** — ‘Where are you?’ **Minne menet?** — ‘Where are you going?’ There is no rule that every English ‘where’ becomes missä.”"
+            }
+          ],
+          "linked": [
+            "grammar.location-vs-destination"
+          ],
+          "encounters": [
+            "grammar.location-vs-destination"
+          ]
+        },
+        {
+          "id": "step.where-are-you.going-to.recognise-minne",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.going-to.minne-meaning"
+        },
+        {
+          "id": "step.where-are-you.going-to.distinguish-questions",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.going-to.choose-location-question"
+        },
+        {
+          "id": "step.where-are-you.going-to.koti",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**koti** — home. “The dictionary form is koti. For the destination home in the taught sentence, use **kotiin**.”"
+            }
+          ],
+          "linked": [
+            "vocab.koti"
+          ],
+          "encounters": [
+            "vocab.koti"
+          ]
+        },
+        {
+          "id": "step.where-are-you.going-to.recognise-home",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.going-to.recognise-koti"
+        },
+        {
+          "id": "step.where-are-you.going-to.home-destination",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Menen kotiin.** — “I'm going home.” “Kotiin tells the destination. Do not use **koti** alone after menen in this taught sentence.”"
+            }
+          ],
+          "linked": [
+            "phrase.menen-kotiin"
+          ],
+          "encounters": [
+            "phrase.menen-kotiin"
+          ]
+        },
+        {
+          "id": "step.where-are-you.going-to.recognise-kotiin",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.going-to.meaning-kotiin"
+        },
+        {
+          "id": "step.where-are-you.going-to.other-destinations",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Menen kauppaan.** — “I'm going to the shop.” **Menen kouluun.** — “I'm going to school.” **Menen kotiin.** — “I'm going home.” “These are three separately taught destination forms. Do not try to infer one universal ending for every noun.”"
+            }
+          ],
+          "linked": [
+            "vocab.koulu",
+            "vocab.kauppa"
+          ],
+          "encounters": [
+            "vocab.koulu",
+            "vocab.kauppa"
+          ]
+        },
+        {
+          "id": "step.where-are-you.going-to.destination-phrase",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Menen kauppaan. / Menen kouluun.** “These are complete useful expressions. The forms **kauppaan** and **kouluun** are fixed destinations here; the general illative system comes later.”"
+            }
+          ],
+          "linked": [
+            "phrase.menen-taught-destination"
+          ],
+          "encounters": [
+            "phrase.menen-taught-destination"
+          ]
+        },
+        {
+          "id": "step.where-are-you.going-to.match-destinations",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.going-to.match-destinations"
+        },
+        {
+          "id": "step.where-are-you.going-to.recall-minne",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.going-to.write-minne"
+        },
+        {
+          "id": "step.where-are-you.going-to.recall-koti",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.going-to.write-koti"
+        },
+        {
+          "id": "step.where-are-you.going-to.build-home",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.going-to.build-home"
+        },
+        {
+          "id": "step.where-are-you.going-to.choose-destination-form",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.going-to.choose-kauppaan"
+        },
+        {
+          "id": "step.where-are-you.going-to.recognise-school",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.going-to.recognise-kouluun"
+        },
+        {
+          "id": "step.where-are-you.going-to.checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Where to?",
+          "instruction": "Ask where someone is going, then say you're heading home.",
+          "children": [
+            "ex.where-are-you.going-to.checkpoint-question",
+            "ex.where-are-you.going-to.checkpoint-going-home"
+          ],
+          "linked": [
+            "phrase.minne-menet",
+            "vocab.minne",
+            "vocab.menna",
+            "phrase.menen-kotiin",
+            "vocab.koti"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.where-are-you.going-to.minne-meaning",
+          "kind": "multiple_choice",
+          "prompt": "What does minne ask in this lesson?",
+          "stimulus": "minne?",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "recognition",
+          "linked": [
+            "vocab.minne",
+            "vocab.missa"
+          ],
+          "scored": [
+            "vocab.minne"
+          ],
+          "feedback": {
+            "correct": "Minne asks about destination or direction.",
+            "notSure": "Minne asks where to / where someone is going.",
+            "specific": {
+              "a": "Where something is uses missä.",
+              "c": "What something is uses mikä."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "where something is"
+            },
+            {
+              "id": "b",
+              "text": "where someone is going"
+            },
+            {
+              "id": "c",
+              "text": "what something is"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.going-to"
+        },
+        {
+          "id": "ex.where-are-you.going-to.choose-location-question",
+          "kind": "multiple_choice",
+          "prompt": "You want to know where a person is now, not where they are headed. Which taught question fits?",
+          "stimulus": "Current location",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "contextual recognition",
+          "linked": [
+            "vocab.missa",
+            "vocab.minne",
+            "phrase.minne-menet"
+          ],
+          "scored": [
+            "vocab.missa"
+          ],
+          "feedback": {
+            "correct": "Missä olet? asks where you are.",
+            "notSure": "Use Missä olet? for current location.",
+            "specific": {
+              "a": "Minne menet? asks where you are going.",
+              "c": "Mikä tämä on? asks what this is."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "Minne menet?"
+            },
+            {
+              "id": "b",
+              "text": "Missä olet?"
+            },
+            {
+              "id": "c",
+              "text": "Mikä tämä on?"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.going-to"
+        },
+        {
+          "id": "ex.where-are-you.going-to.recognise-koti",
+          "kind": "multiple_choice",
+          "prompt": "What does koti mean?",
+          "stimulus": "koti",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "recognition",
+          "linked": [
+            "vocab.koti",
+            "vocab.talo",
+            "vocab.huone"
+          ],
+          "scored": [
+            "vocab.koti"
+          ],
+          "feedback": {
+            "correct": "Koti means home, not necessarily a particular building.",
+            "notSure": "Koti means home.",
+            "specific": {
+              "b": "Talo means house/building.",
+              "c": "Huone means room."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "home"
+            },
+            {
+              "id": "b",
+              "text": "house/building"
+            },
+            {
+              "id": "c",
+              "text": "room"
+            }
+          ],
+          "accepted": [
+            "a"
+          ],
+          "lessonId": "lesson.where-are-you.going-to"
+        },
+        {
+          "id": "ex.where-are-you.going-to.meaning-kotiin",
+          "kind": "multiple_choice",
+          "prompt": "What does the sentence Menen kotiin. mean?",
+          "stimulus": "Menen kotiin.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "form recognition",
+          "linked": [
+            "phrase.menen-kotiin",
+            "vocab.menna",
+            "vocab.koti"
+          ],
+          "scored": [
+            "phrase.menen-kotiin"
+          ],
+          "feedback": {
+            "correct": "Menen kotiin. means I'm going home.",
+            "notSure": "Menen kotiin means I'm going home.",
+            "specific": {
+              "a": "Being at school is a location statement; Menen kotiin. is about travelling home.",
+              "c": "Olen talossa. says I'm in the house; this is movement toward home."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "I'm at school."
+            },
+            {
+              "id": "b",
+              "text": "I'm going home."
+            },
+            {
+              "id": "c",
+              "text": "I'm in the house."
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.going-to"
+        },
+        {
+          "id": "ex.where-are-you.going-to.match-destinations",
+          "kind": "matching",
+          "prompt": "Match the three complete destination forms to their places.",
+          "stimulus": "All three are movement-to forms, not stationary location forms.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.koti",
+            "vocab.kauppa",
+            "vocab.koulu",
+            "phrase.menen-taught-destination"
+          ],
+          "scored": [
+            "vocab.koti",
+            "vocab.kauppa",
+            "vocab.koulu"
+          ],
+          "feedback": {
+            "correct": "Kotiin = homeward; kauppaan = to the shop; kouluun = to school.",
+            "notSure": "kotiin = homeward; kauppaan = to a shop; kouluun = to school.",
+            "specific": {
+              "kotiin": "Kotiin means to home/going home.",
+              "kauppaan": "Kauppaan means to the shop.",
+              "kouluun": "Kouluun means to school."
+            }
+          },
+          "reviewCandidate": false,
+          "pairs": [
+            {
+              "id": "koti",
+              "left": "left-koti",
+              "right": "right-koti",
+              "leftText": "kotiin",
+              "rightText": "toward home / going home",
+              "target": "vocab.koti",
+              "sense": "toward home / going home",
+              "feedback": "Kotiin means to home/going home.",
+              "confirmation": "kotiin — toward home / going home",
+              "form": "kotiin"
+            },
+            {
+              "id": "kauppa",
+              "left": "left-kauppa",
+              "right": "right-kauppa",
+              "leftText": "kauppaan",
+              "rightText": "to the shop",
+              "target": "vocab.kauppa",
+              "sense": "to the shop",
+              "feedback": "Kauppaan means to the shop.",
+              "confirmation": "kauppaan — to the shop",
+              "form": "kauppaan"
+            },
+            {
+              "id": "koulu",
+              "left": "left-koulu",
+              "right": "right-koulu",
+              "leftText": "kouluun",
+              "rightText": "to school",
+              "target": "vocab.koulu",
+              "sense": "to school",
+              "feedback": "Kouluun means to school.",
+              "confirmation": "kouluun — to school",
+              "form": "kouluun"
+            }
+          ],
+          "capacity": 3,
+          "accepted": [
+            "koti",
+            "kauppa",
+            "koulu"
+          ],
+          "feedbackSide": "left",
+          "lessonId": "lesson.where-are-you.going-to"
+        },
+        {
+          "id": "ex.where-are-you.going-to.write-minne",
+          "kind": "text_input",
+          "prompt": "Type the Finnish question word meaning ‘where to?’",
+          "stimulus": "where to / destination",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.minne"
+          ],
+          "scored": [
+            "vocab.minne"
+          ],
+          "feedback": {
+            "correct": "Minne asks for a destination.",
+            "notSure": "Write minne.",
+            "specific": {},
+            "other": "Write minne, not missä.",
+            "near": {
+              "missä": "Missä asks where someone is, not where they're going."
+            },
+            "contains": {}
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "minne"
+          ],
+          "scoredForm": "minne",
+          "lessonId": "lesson.where-are-you.going-to"
+        },
+        {
+          "id": "ex.where-are-you.going-to.write-koti",
+          "kind": "text_input",
+          "prompt": "Type the Finnish dictionary noun for home, not its destination form.",
+          "stimulus": "home — dictionary form",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.koti"
+          ],
+          "scored": [
+            "vocab.koti"
+          ],
+          "feedback": {
+            "correct": "Koti means home.",
+            "notSure": "Write koti.",
+            "specific": {},
+            "other": "Write koti. Kotiin is a destination form.",
+            "near": {
+              "kotiin": "Kotiin is the going-home form; the dictionary word is koti."
+            },
+            "contains": {}
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "koti"
+          ],
+          "scoredForm": "koti",
+          "lessonId": "lesson.where-are-you.going-to"
+        },
+        {
+          "id": "ex.where-are-you.going-to.build-home",
+          "kind": "token_build",
+          "prompt": "Build the taught sentence ‘I'm going home’.",
+          "stimulus": "I am going home.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled construction",
+          "linked": [
+            "phrase.menen-kotiin",
+            "vocab.koti",
+            "vocab.menna"
+          ],
+          "scored": [
+            "phrase.menen-kotiin"
+          ],
+          "feedback": {
+            "correct": "Menen kotiin. gives the destination home.",
+            "notSure": "Menen → kotiin.",
+            "specific": {},
+            "other": "Use Menen then kotiin."
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "kotiin"
+            },
+            {
+              "id": "tile-2",
+              "text": "Menen"
+            }
+          ],
+          "accepted": [
+            "Menen kotiin."
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-1"
+            ]
+          ],
+          "lessonId": "lesson.where-are-you.going-to"
+        },
+        {
+          "id": "ex.where-are-you.going-to.choose-kauppaan",
+          "kind": "multiple_choice",
+          "prompt": "Which complete taught sentence means ‘I'm going to the shop’?",
+          "stimulus": "You are heading toward the shop.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "form recognition",
+          "linked": [
+            "phrase.menen-taught-destination",
+            "vocab.kauppa",
+            "grammar.inessive-ssa-ssa"
+          ],
+          "scored": [
+            "phrase.menen-taught-destination"
+          ],
+          "feedback": {
+            "correct": "Menen kauppaan. gives the destination.",
+            "notSure": "Use Menen kauppaan.",
+            "specific": {
+              "a": "Kaupassa means in the shop, not a destination after menen.",
+              "c": "Olen kaupassa. says where you are, not where you're going."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "Menen kaupassa."
+            },
+            {
+              "id": "b",
+              "text": "Menen kauppaan."
+            },
+            {
+              "id": "c",
+              "text": "Olen kaupassa."
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.going-to"
+        },
+        {
+          "id": "ex.where-are-you.going-to.recognise-kouluun",
+          "kind": "multiple_choice",
+          "prompt": "What does kouluun mean in Menen kouluun?",
+          "stimulus": "Menen kouluun.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "form recognition",
+          "linked": [
+            "vocab.koulu",
+            "phrase.menen-taught-destination"
+          ],
+          "scored": [
+            "phrase.menen-taught-destination"
+          ],
+          "feedback": {
+            "correct": "Kouluun identifies going to school.",
+            "notSure": "Kouluun = to school.",
+            "specific": {
+              "b": "Koulussa means at/in school. Kouluun is a destination.",
+              "c": "From school uses a different form that isn't taught yet."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "to school"
+            },
+            {
+              "id": "b",
+              "text": "at school"
+            },
+            {
+              "id": "c",
+              "text": "from school"
+            }
+          ],
+          "accepted": [
+            "a"
+          ],
+          "lessonId": "lesson.where-are-you.going-to"
+        },
+        {
+          "id": "ex.where-are-you.going-to.checkpoint-question",
+          "kind": "text_input",
+          "prompt": "Type the complete Finnish question ‘Where are you going?’",
+          "stimulus": "Where are you going? (address one person)",
+          "hint": null,
+          "intent": "recall",
+          "demand": "phrase recall",
+          "linked": [
+            "phrase.minne-menet",
+            "vocab.minne",
+            "vocab.menna"
+          ],
+          "scored": [
+            "phrase.minne-menet"
+          ],
+          "feedback": {
+            "correct": "Minne menet? asks someone's destination.",
+            "notSure": "Write Minne menet?",
+            "specific": {},
+            "other": "Write Minne menet? The form is menet for ‘you go’.",
+            "near": {
+              "minne menen": "Menen means I go; the question to you uses menet."
+            },
+            "contains": {
+              "menen": "Write Minne menet? The form is menet for ‘you go’."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Minne menet?"
+          ],
+          "lessonId": "lesson.where-are-you.going-to"
+        },
+        {
+          "id": "ex.where-are-you.going-to.checkpoint-going-home",
+          "kind": "text_input",
+          "prompt": "Without tiles, type the Finnish sentence ‘I'm going home’.",
+          "stimulus": "I am going home.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "phrase recall",
+          "linked": [
+            "phrase.menen-kotiin",
+            "vocab.koti",
+            "vocab.menna"
+          ],
+          "scored": [
+            "phrase.menen-kotiin"
+          ],
+          "feedback": {
+            "correct": "Menen kotiin. names home as the destination.",
+            "notSure": "Write Menen kotiin.",
+            "specific": {},
+            "other": "Write Menen kotiin; do not use the dictionary form koti here.",
+            "near": {
+              "menen koti": "The destination form is kotiin, not the dictionary form koti."
+            },
+            "contains": {
+              "koti": "Write Menen kotiin; do not use the dictionary form koti here."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Menen kotiin.",
+            "Minä menen kotiin."
+          ],
+          "lessonId": "lesson.where-are-you.going-to"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "heading": "Asking where to.",
+        "body": "You practised asking **Minne menet?**, saying **Menen kotiin**, and recognising **kauppaan** and **kouluun** as destinations. Next you’ll practise saying you’re already at home."
+      }
+    },
+    {
+      "id": "lesson.where-are-you.location-phrases",
+      "title": "Useful location phrases",
+      "revision": 1,
+      "minutes": [
+        5,
+        8
+      ],
+      "objective": "Say you're at home, distinguish destination from location, and tell someone a place is nearby.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.where-are-you.going-to"
+      ],
+      "steps": [
+        {
+          "id": "step.where-are-you.location-phrases.intro",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**At home, or heading home?** “A small difference changes the direction of a sentence. You'll also learn how to say a place is nearby.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.where-are-you.location-phrases.home-contrast",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Olen kotona.** — “I'm at home.” **Menen kotiin.** — “I'm going home.” “Kotona is a special everyday form for being at home. It is **not** an example of simply adding -ssa/-ssä to koti. Kotiin names a destination; the forms are not interchangeable.”"
+            }
+          ],
+          "linked": [
+            "phrase.olen-kotona",
+            "vocab.koti"
+          ],
+          "encounters": [
+            "phrase.olen-kotona",
+            "vocab.koti"
+          ]
+        },
+        {
+          "id": "step.where-are-you.location-phrases.recognise-home",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.location-phrases.recognise-kotona"
+        },
+        {
+          "id": "step.where-are-you.location-phrases.contrast-location-destination",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.location-phrases.location-vs-destination"
+        },
+        {
+          "id": "step.where-are-you.location-phrases.nearby",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**lähellä** — near, nearby. “**Kauppa on lähellä.** — ‘The shop is nearby.’ This is one useful adverbial expression. You don't need the full -lla/-llä case system to use it.”"
+            }
+          ],
+          "linked": [
+            "vocab.lahella"
+          ],
+          "encounters": [
+            "vocab.lahella"
+          ]
+        },
+        {
+          "id": "step.where-are-you.location-phrases.recognise-near",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.location-phrases.recognise-lahella"
+        },
+        {
+          "id": "step.where-are-you.location-phrases.nearby-phrase",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Kauppa on lähellä.** — “The shop is nearby.” “A familiar noun plus on and lähellä gives useful information without naming an exact address.”"
+            }
+          ],
+          "linked": [
+            "phrase.kauppa-on-lahella"
+          ],
+          "encounters": [
+            "phrase.kauppa-on-lahella"
+          ]
+        },
+        {
+          "id": "step.where-are-you.location-phrases.examples",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**On the phone from home:** “Olen kotona.” **Leaving for home:** “Menen kotiin.” **Talking about the shop a short distance away:** “Kauppa on lähellä.” “Check whether the speaker is describing a location or an action toward a destination.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.where-are-you.location-phrases.retrieve-lahella",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.location-phrases.write-lahella"
+        },
+        {
+          "id": "step.where-are-you.location-phrases.build-home",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.location-phrases.build-olen-kotona"
+        },
+        {
+          "id": "step.where-are-you.location-phrases.write-nearby",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.location-phrases.write-nearby-shop"
+        },
+        {
+          "id": "step.where-are-you.location-phrases.location-word",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.location-phrases.location-vs-moving"
+        },
+        {
+          "id": "step.where-are-you.location-phrases.checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Home and nearby.",
+          "instruction": "Respond about home, then choose the sentence about a nearby shop.",
+          "children": [
+            "ex.where-are-you.location-phrases.checkpoint-home",
+            "ex.where-are-you.location-phrases.checkpoint-nearby"
+          ],
+          "linked": [
+            "phrase.olen-kotona",
+            "vocab.koti",
+            "phrase.kauppa-on-lahella",
+            "phrase.menen-taught-destination",
+            "vocab.kauppa"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.where-are-you.location-phrases.recognise-kotona",
+          "kind": "multiple_choice",
+          "prompt": "What does Olen kotona. mean?",
+          "stimulus": "Olen kotona.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "phrase.olen-kotona",
+            "phrase.menen-kotiin",
+            "vocab.koti"
+          ],
+          "scored": [
+            "phrase.olen-kotona"
+          ],
+          "feedback": {
+            "correct": "Olen kotona. tells someone you are at home.",
+            "notSure": "Olen kotona means I'm at home.",
+            "specific": {
+              "a": "Menen kotiin. means I'm going home.",
+              "c": "Olen talossa. means I'm in the house. Kotona specifically refers to being at home."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "I'm going home."
+            },
+            {
+              "id": "b",
+              "text": "I'm at home."
+            },
+            {
+              "id": "c",
+              "text": "I'm in a house, but not necessarily at home."
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.location-phrases"
+        },
+        {
+          "id": "ex.where-are-you.location-phrases.location-vs-destination",
+          "kind": "multiple_choice",
+          "prompt": "You are already home, not travelling. Which sentence tells the truth?",
+          "stimulus": "You are in your home right now.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "contextual recognition",
+          "linked": [
+            "phrase.olen-kotona",
+            "phrase.menen-kotiin",
+            "phrase.menen-taught-destination"
+          ],
+          "scored": [
+            "phrase.olen-kotona"
+          ],
+          "feedback": {
+            "correct": "Olen kotona. is a location statement.",
+            "notSure": "Use Olen kotona.",
+            "specific": {
+              "a": "Menen kotiin. would mean going home, not already there.",
+              "c": "Menen kouluun. is going to school, a different destination."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "Menen kotiin."
+            },
+            {
+              "id": "b",
+              "text": "Olen kotona."
+            },
+            {
+              "id": "c",
+              "text": "Menen kouluun."
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.location-phrases"
+        },
+        {
+          "id": "ex.where-are-you.location-phrases.recognise-lahella",
+          "kind": "multiple_choice",
+          "prompt": "What does lähellä mean in Kauppa on lähellä.?",
+          "stimulus": "Kauppa on lähellä.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "guided recognition",
+          "linked": [
+            "vocab.lahella",
+            "vocab.kauppa"
+          ],
+          "scored": [
+            "vocab.lahella"
+          ],
+          "feedback": {
+            "correct": "Lähellä says the shop is nearby.",
+            "notSure": "Lähellä means near/nearby.",
+            "specific": {
+              "a": "Lähellä does not mean far away.",
+              "c": "Inside the shop would require a different phrase, such as kaupassa."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "far away"
+            },
+            {
+              "id": "b",
+              "text": "near / nearby"
+            },
+            {
+              "id": "c",
+              "text": "inside the shop"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.location-phrases"
+        },
+        {
+          "id": "ex.where-are-you.location-phrases.write-lahella",
+          "kind": "text_input",
+          "prompt": "Type the Finnish word for nearby / near.",
+          "stimulus": "nearby",
+          "hint": null,
+          "intent": "recall",
+          "demand": "controlled recall",
+          "linked": [
+            "vocab.lahella"
+          ],
+          "scored": [
+            "vocab.lahella"
+          ],
+          "feedback": {
+            "correct": "Lähellä means near or nearby.",
+            "notSure": "Write lähellä.",
+            "specific": {},
+            "other": "Write lähellä, with ä and double l.",
+            "near": {
+              "lahella": "Lähellä uses ä; do not strip the dots."
+            },
+            "contains": {}
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "lähellä"
+          ],
+          "scoredForm": "lähellä",
+          "lessonId": "lesson.where-are-you.location-phrases"
+        },
+        {
+          "id": "ex.where-are-you.location-phrases.build-olen-kotona",
+          "kind": "token_build",
+          "prompt": "Arrange the two tiles to say ‘I'm at home’.",
+          "stimulus": "I'm at home.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "guided construction",
+          "linked": [
+            "phrase.olen-kotona",
+            "vocab.koti",
+            "vocab.olla"
+          ],
+          "scored": [
+            "phrase.olen-kotona"
+          ],
+          "feedback": {
+            "correct": "Olen kotona. is the taught home-location expression.",
+            "notSure": "Olen → kotona.",
+            "specific": {},
+            "other": "Use Olen first, then kotona."
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "kotona"
+            },
+            {
+              "id": "tile-2",
+              "text": "Olen"
+            }
+          ],
+          "accepted": [
+            "Olen kotona."
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-1"
+            ]
+          ],
+          "lessonId": "lesson.where-are-you.location-phrases"
+        },
+        {
+          "id": "ex.where-are-you.location-phrases.write-nearby-shop",
+          "kind": "text_input",
+          "prompt": "Type the taught Finnish sentence ‘The shop is nearby’.",
+          "stimulus": "The shop is nearby.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "phrase recall",
+          "linked": [
+            "phrase.kauppa-on-lahella",
+            "vocab.lahella",
+            "vocab.kauppa"
+          ],
+          "scored": [
+            "phrase.kauppa-on-lahella"
+          ],
+          "feedback": {
+            "correct": "Kauppa on lähellä. uses familiar kauppa and on with lähellä.",
+            "notSure": "Write Kauppa on lähellä.",
+            "specific": {},
+            "other": "Write Kauppa on lähellä. The final word means nearby.",
+            "near": {
+              "kauppa on lahella": "Lähellä has ä; use standard Finnish spelling."
+            },
+            "contains": {}
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Kauppa on lähellä."
+          ],
+          "lessonId": "lesson.where-are-you.location-phrases"
+        },
+        {
+          "id": "ex.where-are-you.location-phrases.location-vs-moving",
+          "kind": "multiple_choice",
+          "prompt": "Someone asks where you are now. You're at home. Which answer is appropriate?",
+          "stimulus": "Where are you now?",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "contextual recognition",
+          "linked": [
+            "phrase.olen-kotona",
+            "phrase.minne-menet"
+          ],
+          "scored": [
+            "phrase.olen-kotona"
+          ],
+          "feedback": {
+            "correct": "Olen kotona. answers where you are.",
+            "notSure": "Say Olen kotona.",
+            "specific": {
+              "a": "Menen kotiin. gives a destination while moving, not your current location.",
+              "c": "Minne menet? is itself a question about someone's destination."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "Menen kotiin."
+            },
+            {
+              "id": "b",
+              "text": "Olen kotona."
+            },
+            {
+              "id": "c",
+              "text": "Minne menet?"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.location-phrases"
+        },
+        {
+          "id": "ex.where-are-you.location-phrases.checkpoint-home",
+          "kind": "text_input",
+          "prompt": "You are home. Type ‘I'm at home’ in Finnish.",
+          "stimulus": "I am at home.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "independent phrase recall",
+          "linked": [
+            "phrase.olen-kotona",
+            "vocab.koti"
+          ],
+          "scored": [
+            "phrase.olen-kotona"
+          ],
+          "feedback": {
+            "correct": "Olen kotona. is the correct everyday expression.",
+            "notSure": "Write Olen kotona.",
+            "specific": {},
+            "other": "Write Olen kotona; do not write Olen kotiin.",
+            "near": {
+              "olen kotiin": "Kotiin means going home; at home is kotona."
+            },
+            "contains": {
+              "kotiin": "Write Olen kotona; do not write Olen kotiin."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Olen kotona.",
+            "Minä olen kotona."
+          ],
+          "lessonId": "lesson.where-are-you.location-phrases"
+        },
+        {
+          "id": "ex.where-are-you.location-phrases.checkpoint-nearby",
+          "kind": "multiple_choice",
+          "prompt": "Which sentence specifically tells someone that the shop is nearby?",
+          "stimulus": "The shop is not necessarily where you are.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "cumulative contextual recognition",
+          "linked": [
+            "phrase.kauppa-on-lahella",
+            "phrase.menen-taught-destination",
+            "vocab.kauppa"
+          ],
+          "scored": [
+            "phrase.kauppa-on-lahella"
+          ],
+          "feedback": {
+            "correct": "Kauppa on lähellä. describes proximity.",
+            "notSure": "Use Kauppa on lähellä.",
+            "specific": {
+              "a": "Olen kaupassa. says I'm in the shop.",
+              "c": "Menen kauppaan. says I'm going to the shop."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "Olen kaupassa."
+            },
+            {
+              "id": "b",
+              "text": "Kauppa on lähellä."
+            },
+            {
+              "id": "c",
+              "text": "Menen kauppaan."
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.location-phrases"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "heading": "At home or on your way?",
+        "body": "You practised **Olen kotona**, **Menen kotiin**, and **Kauppa on lähellä**. Next you’ll put location and destination language together."
+      }
+    },
+    {
+      "id": "lesson.where-are-you.location-review",
+      "title": "Location review",
+      "revision": 1,
+      "minutes": [
+        9,
+        13
+      ],
+      "objective": "Ask where something is, identify common places, express an inessive location, and distinguish being somewhere from moving toward a destination.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.where-are-you.location-phrases"
+      ],
+      "steps": [
+        {
+          "id": "step.where-are-you.location-review.opening",
+          "kind": "explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Where you are, and where you're going.** “Use the words from this unit in a few practical situations. Some questions ask for a location; others ask where someone is headed.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.where-are-you.location-review.quick-recap",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Location:** Missä se on? — “Where is it?” **Destination:** Minne menet? — “Where are you going?” **At home:** Olen kotona. **Going home:** Menen kotiin. “Listen to the question's purpose, then choose a matching form.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.where-are-you.location-review.review-identify",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.location-review.choose-question-for-place"
+        },
+        {
+          "id": "step.where-are-you.location-review.review-forms",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.location-review.recognise-in-form"
+        },
+        {
+          "id": "step.where-are-you.location-review.review-people",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.location-review.place-category"
+        },
+        {
+          "id": "step.where-are-you.location-review.review-here-there",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.where-are-you.location-review.where-is-it"
+        },
+        {
+          "id": "step.where-are-you.location-review.grammar-recap",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**What you've learned — and what can wait.** “-ssa/-ssä can express ‘in’: talossa, huoneessa. Other nouns may change stems, such as kaupassa and asunnossa. Kotiin, kauppaan and kouluun are learned destinations. Kotona means at home, and is not an ordinary -ssa/-ssä form.”"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.where-are-you.location-review.full-check",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Unit 4 capability check.",
+          "instruction": "Ask where the toilet is, tell someone you're in a shop, recognise the house form, say you're here, and distinguish location from destination. Each question stands on its own. A perfect score isn't required.",
+          "children": [
+            "ex.where-are-you.location-review.final-toilet-question",
+            "ex.where-are-you.location-review.final-in-shop",
+            "ex.where-are-you.location-review.final-talossa",
+            "ex.where-are-you.location-review.final-im-here",
+            "ex.where-are-you.location-review.final-missa-minne",
+            "ex.where-are-you.location-review.final-home-contrast",
+            "ex.where-are-you.location-review.final-destination",
+            "ex.where-are-you.location-review.final-vowel-harmony",
+            "ex.where-are-you.location-review.final-nearby",
+            "ex.where-are-you.location-review.final-integrated"
+          ],
+          "linked": [
+            "phrase.missa-vessa-on",
+            "vocab.missa",
+            "vocab.vessa",
+            "vocab.kauppa",
+            "grammar.inessive-ssa-ssa",
+            "vocab.olla",
+            "vocab.talo",
+            "phrase.olen-taalla",
+            "vocab.taalla",
+            "phrase.minne-menet",
+            "vocab.minne",
+            "phrase.olen-kotona",
+            "phrase.menen-kotiin",
+            "phrase.menen-taught-destination",
+            "vocab.koulu",
+            "vocab.menna",
+            "grammar.vowel-harmony-location",
+            "phrase.kauppa-on-lahella",
+            "vocab.lahella"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.where-are-you.location-review.choose-question-for-place",
+          "kind": "multiple_choice",
+          "prompt": "You want to know where someone is standing right now. Which word starts the location question?",
+          "stimulus": "Current location, not destination.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "cumulative recognition",
+          "linked": [
+            "vocab.missa",
+            "vocab.minne",
+            "vocab.mika"
+          ],
+          "scored": [
+            "vocab.missa"
+          ],
+          "feedback": {
+            "correct": "Missä asks where somebody or something is.",
+            "notSure": "Use missä.",
+            "specific": {
+              "b": "Minne asks about a destination or movement direction.",
+              "c": "Mikä asks what/which, not where."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "missä"
+            },
+            {
+              "id": "b",
+              "text": "minne"
+            },
+            {
+              "id": "c",
+              "text": "mikä"
+            }
+          ],
+          "accepted": [
+            "a"
+          ],
+          "lessonId": "lesson.where-are-you.location-review"
+        },
+        {
+          "id": "ex.where-are-you.location-review.recognise-in-form",
+          "kind": "multiple_choice",
+          "prompt": "Which Finnish form is the correct taught expression for ‘in the apartment’?",
+          "stimulus": "asunto → ?",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "cumulative form recognition",
+          "linked": [
+            "vocab.asunto",
+            "grammar.inessive-ssa-ssa"
+          ],
+          "scored": [
+            "grammar.inessive-ssa-ssa"
+          ],
+          "feedback": {
+            "correct": "Asunnossa is the taught inessive form of asunto.",
+            "notSure": "Use asunnossa.",
+            "specific": {
+              "a": "The stem changes: asunnossa, not asuntossa.",
+              "c": "This is a different form and is not the taught ‘in the apartment’ response."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "asuntossa"
+            },
+            {
+              "id": "b",
+              "text": "asunnossa"
+            },
+            {
+              "id": "c",
+              "text": "asuntoon"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.location-review"
+        },
+        {
+          "id": "ex.where-are-you.location-review.place-category",
+          "kind": "multiple_choice",
+          "prompt": "Which Finnish word names a café, rather than a restaurant or a shop?",
+          "stimulus": "café",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "cumulative vocabulary recognition",
+          "linked": [
+            "vocab.kahvila",
+            "vocab.ravintola",
+            "vocab.kauppa"
+          ],
+          "scored": [
+            "vocab.kahvila"
+          ],
+          "feedback": {
+            "correct": "Kahvila means café.",
+            "notSure": "Use kahvila.",
+            "specific": {
+              "a": "Ravintola means restaurant.",
+              "b": "Kauppa means shop."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "ravintola"
+            },
+            {
+              "id": "b",
+              "text": "kauppa"
+            },
+            {
+              "id": "c",
+              "text": "kahvila"
+            }
+          ],
+          "accepted": [
+            "c"
+          ],
+          "lessonId": "lesson.where-are-you.location-review"
+        },
+        {
+          "id": "ex.where-are-you.location-review.where-is-it",
+          "kind": "multiple_choice",
+          "prompt": "You and a friend have already mentioned an item that is in another room. Which answer says ‘It's there’?",
+          "stimulus": "It is in a different room.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "cumulative situational recognition",
+          "linked": [
+            "phrase.se-on-siella",
+            "phrase.olen-taalla"
+          ],
+          "scored": [
+            "phrase.se-on-siella"
+          ],
+          "feedback": {
+            "correct": "Se on siellä. says the item is there.",
+            "notSure": "Use Se on siellä.",
+            "specific": {
+              "a": "Se on täällä. says it is here with the speaker.",
+              "c": "Olen täällä. means I'm here, not that the item is there."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "Se on täällä."
+            },
+            {
+              "id": "b",
+              "text": "Se on siellä."
+            },
+            {
+              "id": "c",
+              "text": "Olen täällä."
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "lessonId": "lesson.where-are-you.location-review"
+        },
+        {
+          "id": "ex.where-are-you.location-review.final-toilet-question",
+          "kind": "text_input",
+          "prompt": "At a café, ask in everyday Finnish ‘Where is the toilet?’",
+          "stimulus": "Where is the toilet?",
+          "hint": null,
+          "intent": "recall",
+          "demand": "capability application",
+          "linked": [
+            "phrase.missa-vessa-on",
+            "vocab.missa",
+            "vocab.vessa"
+          ],
+          "scored": [
+            "phrase.missa-vessa-on"
+          ],
+          "feedback": {
+            "correct": "Missä vessa on? is a natural everyday question.",
+            "notSure": "Write Missä vessa on?",
+            "specific": {},
+            "other": "Use Missä vessa on? The word missä asks for location.",
+            "near": {
+              "missä vesa on": "Write vessa with ss."
+            },
+            "contains": {}
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Missä vessa on?"
+          ],
+          "capability": "final-toilet-question",
+          "lessonId": "lesson.where-are-you.location-review"
+        },
+        {
+          "id": "ex.where-are-you.location-review.final-in-shop",
+          "kind": "text_input",
+          "prompt": "Someone asks where you are. Say ‘I'm in the shop’ in Finnish.",
+          "stimulus": "I am in the shop.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "capability application",
+          "linked": [
+            "vocab.kauppa",
+            "grammar.inessive-ssa-ssa",
+            "vocab.olla"
+          ],
+          "scored": [
+            "grammar.inessive-ssa-ssa"
+          ],
+          "feedback": {
+            "correct": "Olen kaupassa. uses the taught correct shop location form.",
+            "notSure": "Write Olen kaupassa.",
+            "specific": {},
+            "other": "Use kaupassa, not kauppa or kauppassa.",
+            "near": {
+              "olen kauppassa": "The taught shop form is kaupassa, with one p in the location stem.",
+              "olen kauppa": "Use kaupassa for in the shop."
+            },
+            "contains": {
+              "kauppa": "Use kaupassa, not kauppa or kauppassa.",
+              "kauppassa": "Use kaupassa, not kauppa or kauppassa."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Olen kaupassa.",
+            "Minä olen kaupassa."
+          ],
+          "capability": "final-in-shop",
+          "lessonId": "lesson.where-are-you.location-review"
+        },
+        {
+          "id": "ex.where-are-you.location-review.final-talossa",
+          "kind": "multiple_choice",
+          "prompt": "What does talossa mean?",
+          "stimulus": "talossa",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "cumulative form recognition",
+          "linked": [
+            "vocab.talo",
+            "grammar.inessive-ssa-ssa"
+          ],
+          "scored": [
+            "vocab.talo"
+          ],
+          "feedback": {
+            "correct": "Talossa means in the house.",
+            "notSure": "Talossa = in the house.",
+            "specific": {
+              "a": "Talossa is a stationary inessive form here, not a destination.",
+              "c": "Home is koti; talossa refers to being in a house."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "to the house"
+            },
+            {
+              "id": "b",
+              "text": "in the house"
+            },
+            {
+              "id": "c",
+              "text": "home"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "capability": "final-talossa",
+          "lessonId": "lesson.where-are-you.location-review",
+          "scoredForm": "talossa"
+        },
+        {
+          "id": "ex.where-are-you.location-review.final-im-here",
+          "kind": "text_input",
+          "prompt": "Reply to someone looking for you: ‘I'm here’.",
+          "stimulus": "I'm here.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "capability recall",
+          "linked": [
+            "phrase.olen-taalla",
+            "vocab.taalla"
+          ],
+          "scored": [
+            "phrase.olen-taalla"
+          ],
+          "feedback": {
+            "correct": "Olen täällä. tells someone your location.",
+            "notSure": "Write Olen täällä.",
+            "specific": {},
+            "other": "Use Olen täällä, not siellä if you're indicating your own location here.",
+            "near": {
+              "olen taalla": "Write täällä with ä."
+            },
+            "contains": {
+              "siellä": "Use Olen täällä, not siellä if you're indicating your own location here."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Olen täällä.",
+            "Minä olen täällä."
+          ],
+          "capability": "final-im-here",
+          "lessonId": "lesson.where-are-you.location-review"
+        },
+        {
+          "id": "ex.where-are-you.location-review.final-missa-minne",
+          "kind": "multiple_choice",
+          "prompt": "A friend is leaving and you want to ask their destination. Which Finnish question is appropriate?",
+          "stimulus": "Where are you going?",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "contextual grammar",
+          "linked": [
+            "phrase.minne-menet",
+            "vocab.minne",
+            "vocab.missa"
+          ],
+          "scored": [
+            "phrase.minne-menet"
+          ],
+          "feedback": {
+            "correct": "Minne menet? asks where the friend is going.",
+            "notSure": "Use Minne menet?",
+            "specific": {
+              "a": "Missä se on? asks where something is, not where someone is headed.",
+              "c": "Mikä tämä on? asks what this is."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "Missä se on?"
+            },
+            {
+              "id": "b",
+              "text": "Minne menet?"
+            },
+            {
+              "id": "c",
+              "text": "Mikä tämä on?"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "capability": "final-missa-minne",
+          "lessonId": "lesson.where-are-you.location-review"
+        },
+        {
+          "id": "ex.where-are-you.location-review.final-home-contrast",
+          "kind": "multiple_choice",
+          "prompt": "You are already at home. Which sentence says that, rather than that you're going home?",
+          "stimulus": "You are at home, not on your way.",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "contextual grammar",
+          "linked": [
+            "phrase.olen-kotona",
+            "phrase.menen-kotiin"
+          ],
+          "scored": [
+            "phrase.olen-kotona"
+          ],
+          "feedback": {
+            "correct": "Olen kotona. means you are at home.",
+            "notSure": "Use Olen kotona.",
+            "specific": {
+              "a": "Menen kotiin. says you're going home.",
+              "c": "Menen kauppaan. says you're going to the shop."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "Menen kotiin."
+            },
+            {
+              "id": "b",
+              "text": "Olen kotona."
+            },
+            {
+              "id": "c",
+              "text": "Menen kauppaan."
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "capability": "final-home-contrast",
+          "lessonId": "lesson.where-are-you.location-review"
+        },
+        {
+          "id": "ex.where-are-you.location-review.final-destination",
+          "kind": "text_input",
+          "prompt": "Type the Finnish sentence ‘I'm going to school’.",
+          "stimulus": "I am going to school.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "cumulative phrase recall",
+          "linked": [
+            "phrase.menen-taught-destination",
+            "vocab.koulu",
+            "vocab.menna"
+          ],
+          "scored": [
+            "phrase.menen-taught-destination"
+          ],
+          "feedback": {
+            "correct": "Menen kouluun. gives school as the destination.",
+            "notSure": "Write Menen kouluun.",
+            "specific": {},
+            "other": "Use the taught destination form kouluun, not koulussa.",
+            "near": {
+              "menen koulussa": "Koulussa is a location form. A destination uses kouluun."
+            },
+            "contains": {
+              "koulussa": "Use the taught destination form kouluun, not koulussa."
+            }
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Menen kouluun.",
+            "Minä menen kouluun."
+          ],
+          "capability": "final-destination",
+          "lessonId": "lesson.where-are-you.location-review"
+        },
+        {
+          "id": "ex.where-are-you.location-review.final-vowel-harmony",
+          "kind": "multiple_choice",
+          "prompt": "Which of the supplied examples uses the front-vowel inessive ending -ssä?",
+          "stimulus": "talo → talossa; kylä → kylässä (kylä is an unscored example).",
+          "hint": null,
+          "intent": "recognition",
+          "demand": "written awareness",
+          "linked": [
+            "grammar.vowel-harmony-location"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "Kylässä has the ending -ssä; talossa has -ssa.",
+            "notSure": "The form is kylässä.",
+            "specific": {
+              "a": "Talossa uses -ssa, the back-vowel ending.",
+              "c": "Talo is a dictionary form without the inessive ending."
+            }
+          },
+          "reviewCandidate": false,
+          "choices": [
+            {
+              "id": "a",
+              "text": "talossa"
+            },
+            {
+              "id": "b",
+              "text": "kylässä"
+            },
+            {
+              "id": "c",
+              "text": "talo"
+            }
+          ],
+          "accepted": [
+            "b"
+          ],
+          "capability": "final-vowel-harmony",
+          "awareness": true,
+          "lessonId": "lesson.where-are-you.location-review"
+        },
+        {
+          "id": "ex.where-are-you.location-review.final-nearby",
+          "kind": "text_input",
+          "prompt": "Type the taught sentence ‘The shop is nearby’.",
+          "stimulus": "The shop is nearby.",
+          "hint": null,
+          "intent": "recall",
+          "demand": "phrase recall",
+          "linked": [
+            "phrase.kauppa-on-lahella",
+            "vocab.lahella",
+            "vocab.kauppa"
+          ],
+          "scored": [
+            "phrase.kauppa-on-lahella"
+          ],
+          "feedback": {
+            "correct": "Kauppa on lähellä. says the shop is near.",
+            "notSure": "Write Kauppa on lähellä.",
+            "specific": {},
+            "other": "Use Kauppa on lähellä; lähellä is the nearby word.",
+            "near": {
+              "kauppa on lahella": "The word lähellä has ä."
+            },
+            "contains": {}
+          },
+          "reviewCandidate": true,
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "accepted": [
+            "Kauppa on lähellä."
+          ],
+          "capability": "final-nearby",
+          "lessonId": "lesson.where-are-you.location-review"
+        },
+        {
+          "id": "ex.where-are-you.location-review.final-integrated",
+          "kind": "token_build",
+          "prompt": "Build two sentences in the given order: ‘I'm at home. I'm going to the shop.’ Use both complete tiles.",
+          "stimulus": "Two clauses about current position and next destination.",
+          "hint": null,
+          "intent": "cumulative",
+          "demand": "capability integration",
+          "linked": [
+            "phrase.olen-kotona",
+            "phrase.menen-taught-destination",
+            "vocab.kauppa"
+          ],
+          "scored": [],
+          "feedback": {
+            "correct": "The first sentence states location; the second states a destination.",
+            "notSure": "Olen kotona. → Menen kauppaan.",
+            "specific": {},
+            "other": "Put Olen kotona. before Menen kauppaan."
+          },
+          "reviewCandidate": false,
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "Menen kauppaan."
+            },
+            {
+              "id": "tile-2",
+              "text": "Olen kotona."
+            }
+          ],
+          "accepted": [
+            "Olen kotona. Menen kauppaan."
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-1"
+            ]
+          ],
+          "capability": "final-integrated",
+          "lessonId": "lesson.where-are-you.location-review"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "heading": "Where Are You?",
+        "body": "You practised asking where something is, naming places, saying where you are, and talking about where you’re going. You can revisit the taught forms in the Library."
+      }
+    }
+  ],
+  "reviewBank": [
+    {
+      "id": "ex.where-are-you.review.table",
+      "kind": "multiple_choice",
+      "prompt": "What does **pöytä** mean in the taught context?",
+      "stimulus": "`pöytä` (dictionary-form spelling; no picture required).",
+      "hint": null,
+      "intent": "recognition",
+      "demand": "independent recognition",
+      "linked": [
+        "vocab.poyta"
+      ],
+      "scored": [
+        "vocab.poyta"
+      ],
+      "feedback": {
+        "correct": "Pöytä means table.",
+        "notSure": "Pöytä is table.",
+        "specific": {
+          "a": "Chair is tuoli.",
+          "c": "Door is ovi."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "chair"
+        },
+        {
+          "id": "b",
+          "text": "table"
+        },
+        {
+          "id": "c",
+          "text": "door"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.where-are-you.common-places"
+    },
+    {
+      "id": "ex.where-are-you.review.chair",
+      "kind": "multiple_choice",
+      "prompt": "What does **tuoli** mean in the taught context?",
+      "stimulus": "`tuoli` (dictionary-form spelling; no picture required).",
+      "hint": null,
+      "intent": "recognition",
+      "demand": "independent recognition",
+      "linked": [
+        "vocab.tuoli"
+      ],
+      "scored": [
+        "vocab.tuoli"
+      ],
+      "feedback": {
+        "correct": "Tuoli means chair.",
+        "notSure": "Tuoli is chair.",
+        "specific": {
+          "a": "Table is pöytä.",
+          "c": "Room is huone."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "table"
+        },
+        {
+          "id": "b",
+          "text": "chair"
+        },
+        {
+          "id": "c",
+          "text": "room"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.where-are-you.common-places"
+    },
+    {
+      "id": "ex.where-are-you.review.door",
+      "kind": "multiple_choice",
+      "prompt": "What does **ovi** mean in the taught context?",
+      "stimulus": "`ovi` (dictionary-form spelling; no picture required).",
+      "hint": null,
+      "intent": "recognition",
+      "demand": "independent recognition",
+      "linked": [
+        "vocab.ovi"
+      ],
+      "scored": [
+        "vocab.ovi"
+      ],
+      "feedback": {
+        "correct": "Ovi means door.",
+        "notSure": "Ovi is door.",
+        "specific": {
+          "a": "Room is huone.",
+          "c": "Shop is kauppa."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "room"
+        },
+        {
+          "id": "b",
+          "text": "door"
+        },
+        {
+          "id": "c",
+          "text": "shop"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.where-are-you.common-places"
+    },
+    {
+      "id": "ex.where-are-you.review.workplace",
+      "kind": "multiple_choice",
+      "prompt": "What does **työpaikka** mean in the taught context?",
+      "stimulus": "`työpaikka` (dictionary-form spelling; no picture required).",
+      "hint": null,
+      "intent": "recognition",
+      "demand": "independent recognition",
+      "linked": [
+        "vocab.tyopaikka"
+      ],
+      "scored": [
+        "vocab.tyopaikka"
+      ],
+      "feedback": {
+        "correct": "Työpaikka means workplace.",
+        "notSure": "Työpaikka means workplace.",
+        "specific": {
+          "a": "Grocery shop is ruokakauppa.",
+          "c": "Home is koti."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "grocery shop"
+        },
+        {
+          "id": "b",
+          "text": "workplace"
+        },
+        {
+          "id": "c",
+          "text": "home"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.where-are-you.common-places"
+    },
+    {
+      "id": "ex.where-are-you.review.grocery-shop",
+      "kind": "multiple_choice",
+      "prompt": "What does **ruokakauppa** mean in the taught context?",
+      "stimulus": "`ruokakauppa` (dictionary-form spelling; no picture required).",
+      "hint": null,
+      "intent": "recognition",
+      "demand": "independent recognition",
+      "linked": [
+        "vocab.ruokakauppa"
+      ],
+      "scored": [
+        "vocab.ruokakauppa"
+      ],
+      "feedback": {
+        "correct": "Ruokakauppa means grocery shop.",
+        "notSure": "Ruokakauppa means grocery shop.",
+        "specific": {
+          "a": "Café is kahvila.",
+          "c": "Restaurant is ravintola."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "café"
+        },
+        {
+          "id": "b",
+          "text": "grocery shop"
+        },
+        {
+          "id": "c",
+          "text": "restaurant"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.where-are-you.common-places"
+    },
+    {
+      "id": "ex.where-are-you.review.huone-room",
+      "kind": "multiple_choice",
+      "prompt": "What does **huone** mean in the taught context?",
+      "stimulus": "`huone` (dictionary-form spelling; no picture required).",
+      "hint": null,
+      "intent": "recognition",
+      "demand": "independent recognition",
+      "linked": [
+        "vocab.huone"
+      ],
+      "scored": [
+        "vocab.huone"
+      ],
+      "feedback": {
+        "correct": "Huone means room.",
+        "notSure": "Huone means room.",
+        "specific": {
+          "a": "House is talo.",
+          "c": "Home is koti."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "house (dictionary form)"
+        },
+        {
+          "id": "b",
+          "text": "room (dictionary form)"
+        },
+        {
+          "id": "c",
+          "text": "home (dictionary form)"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.where-are-you.saying-in"
+    }
+  ],
+  "participation": {},
+  "completion": {
+    "heading": "Where Are You?",
+    "body": "You practised asking where something is, naming places, saying where you are, and talking about where you’re going. You can revisit the taught forms in the Library."
+  },
+  "reuseVocabulary": [
+    "vocab.menna",
+    "vocab.mika",
+    "vocab.nyt",
+    "vocab.olla",
+    "vocab.se"
+  ],
+  "reusePhrases": [],
+  "reuseConcepts": []
+}

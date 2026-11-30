@@ -509,6 +509,7 @@ function inspectInteraction(
               : ex.accepted[0];
           const earlier =
             seen.has(key) || exposed.has(JSON.stringify([a.courseId, ex.capability, model]));
+          const supportSource = ex.supportFrom?.exerciseId ?? ex.nounSupportFrom;
           last = evaluate(
             lesson,
             ex,
@@ -516,7 +517,7 @@ function inspectInteraction(
             ex.id,
             raw,
             earlier,
-            !!ex.nounSupportFrom && exposed.has(a.courseId + '/' + ex.nounSupportFrom),
+            !!supportSource && exposed.has(a.courseId + '/' + supportSource),
           );
         }
         check(equal(outcomeSchema.parse(JSON.parse(row.outcome)), outcomeSchema.parse(last)));

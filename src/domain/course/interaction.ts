@@ -132,6 +132,57 @@ export const outcomeSchema = z.strictObject({
 });
 export type Outcome = z.infer<typeof outcomeSchema>;
 
+function meetingReply(
+  raw: string,
+  facts: NonNullable<Extract<Exercise, { kind: 'text_input' }>['meetingReply']>,
+) {
+  const input = raw
+    .normalize('NFC')
+    .toLowerCase()
+    .replace(/\b(\d{1,2})[.:](\d{2})\b/g, '$1∶$2')
+    .replace(/[.,!?;:]/g, ' ')
+    .replace(/∶/g, ':')
+    .trim()
+    .replace(/\s+/g, ' ');
+  const hours = [...facts.hour, ...facts.otherHour].flatMap((hour) =>
+    ['', 'kl ', 'klockan '].map((prefix) => [prefix + hour, facts.hour.includes(hour)] as const),
+  );
+  const places = [facts.street, facts.otherStreet].flatMap((street) =>
+    [...facts.number, ...facts.otherNumber].map((number) => ({
+      label: street.toLowerCase() + ' ' + number,
+      street: street === facts.street,
+      number: facts.number.includes(number),
+    })),
+  );
+  const place = places.find(
+    ({ label }) => input === label || input.startsWith(label + ' ') || input.endsWith(' ' + label),
+  );
+  const timeText = !place
+    ? input
+    : input.startsWith(place.label)
+      ? input.slice(place.label.length).trim()
+      : input.slice(0, -place.label.length).trim();
+  const hour = hours.find(([label]) => label === timeText)?.[1];
+  if (!place && hour === undefined) return undefined;
+  const correctPlace = place && place.street && place.number;
+  const evidence = (correct?: boolean) =>
+    correct === undefined
+      ? ('unverified' as const)
+      : correct
+        ? ('demonstrated' as const)
+        : ('difficulty' as const);
+  return {
+    dimensions: {
+      Street: evidence(place?.street),
+      'Building number': evidence(place?.number),
+      Place: evidence(correctPlace),
+      Hour: evidence(hour),
+    },
+    wrongPlace: correctPlace === false ? place?.label : undefined,
+    wrongHour: hour === false ? timeText.replace(/^(?:klockan|kl) /, '').replace(':', '.') : undefined,
+  };
+}
+
 export function evaluate(
   lesson: Lesson,
   exercise: Exercise,
@@ -139,7 +190,7 @@ export function evaluate(
   expectedId: string,
   raw: string | null,
   previousFeedback: boolean,
-  nounSupported = false,
+  priorSupport = false,
 ): Outcome {
   if (expectedId !== exercise.id || exercise.lessonId !== lesson.id)
     throw new Error('This exercise has changed.');
@@ -167,9 +218,17 @@ export function evaluate(
   )
     throw new Error('Enter or choose an answer.');
   const answer = raw === null ? '' : normalize(raw);
-  const keyed = (map?: Record<string, string>) =>
-    Object.entries(map ?? {}).find(([k]) => normalize(k) === answer)?.[1];
+  const meeting =
+    raw !== null && exercise.kind === 'text_input' && exercise.meetingReply
+      ? meetingReply(raw, exercise.meetingReply)
+      : undefined;
+  const keyed = (map?: Record<string, string>, value = answer) =>
+    Object.entries(map ?? {}).find(([k]) => normalize(k) === value)?.[1];
   const fb = exercise.feedback;
+  const meetingCorrection = [meeting?.wrongPlace, meeting?.wrongHour]
+    .filter((part): part is string => !!part)
+    .map((part) => keyed(fb.specific, normalize(part)))
+    .find(Boolean);
   const component = Object.entries(fb.contains ?? {}).find(([key]) =>
     tokens ? tokens.includes(key) : answer.split(' ').includes(key),
   )?.[1];
@@ -206,7 +265,9 @@ export function evaluate(
       ? exercise.sequences.some((seq) => JSON.stringify(seq) === JSON.stringify(tokens))
       : slots
         ? [...slotEvidence.values()].every((slot) => slot.evidence === 'demonstrated')
-        : exercise.accepted.some((a) => normalize(a) === answer)
+        : meeting
+          ? meeting.dimensions.Place === 'demonstrated' && meeting.dimensions.Hour === 'demonstrated'
+          : exercise.accepted.some((a) => normalize(a) === answer)
   ) {
     kind = 'accepted';
     feedback = fb.correct;
@@ -219,9 +280,15 @@ export function evaluate(
   } else if (keyed(fb.otherValidForm)) {
     kind = 'alternative';
     feedback = keyed(fb.otherValidForm)!;
-  } else if (keyed(fb.specific) || component || choice || exercise.kind === 'token_build') {
+  } else if (
+    keyed(fb.specific) ||
+    component ||
+    choice ||
+    meeting ||
+    exercise.kind === 'token_build'
+  ) {
     kind = 'conflict';
-    feedback = keyed(fb.specific) ?? component ?? fb.other ?? model;
+    feedback = keyed(fb.specific) ?? meetingCorrection ?? component ?? fb.other ?? model;
   } else {
     kind = 'unresolved';
     feedback = fb.other ?? model;
@@ -246,7 +313,9 @@ export function evaluate(
       : kind === 'near' || kind === 'conflict'
         ? 'difficulty'
         : 'unverified';
-  const dimensions = raw === null ? undefined : exercise.dimensionsByAnswer?.[answer];
+  const dimensions: Outcome['dimensions'] =
+    raw === null ? undefined : (meeting?.dimensions ?? exercise.dimensionsByAnswer?.[answer]);
+  const supportedDimension = exercise.supportFrom?.dimension ?? 'Known noun form';
   return {
     classification: kind,
     feedback,
@@ -268,13 +337,17 @@ export function evaluate(
       : dimensions
         ? { dimensions }
         : {}),
-    ...(nounSupported && dimensions?.['Known noun form'] === 'demonstrated'
-      ? { assistedDimensions: ['Known noun form'] }
+    ...(priorSupport && dimensions?.[supportedDimension] === 'demonstrated'
+      ? { assistedDimensions: [supportedDimension] }
       : {}),
     observations: exercise.scored.map((target) => ({
       target,
-      evidence: (exercise.scoredDimension && dimensions?.[exercise.scoredDimension]) || evidence,
-      ...(exercise.scoredForm ? { form: exercise.scoredForm } : {}),
+      evidence:
+        dimensions?.[exercise.targetDimensions?.[target] ?? exercise.scoredDimension ?? ''] ??
+        evidence,
+      ...(exercise.targetForms?.[target] || exercise.scoredForm
+        ? { form: exercise.targetForms?.[target] ?? exercise.scoredForm }
+        : {}),
       ...slotEvidence.get(target),
       modality: mode,
       assisted,

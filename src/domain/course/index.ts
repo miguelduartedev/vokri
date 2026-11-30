@@ -6,16 +6,25 @@ import fiPeople from '../../content/course/fi-people-and-things.json';
 import svProfiles from '../../content/course/sv-who-are-you.json';
 import fiActions from '../../content/course/fi-everyday-actions.json';
 import svBelongings from '../../content/course/sv-people-and-things.json';
+import fiLocations from '../../content/course/fi-where-are-you.json';
+import svTimetable from '../../content/course/sv-your-everyday-life.json';
 import type { LearningLanguage } from '../languages';
 import { unitSchema, exerciseSchema, type CourseUnit } from './schema';
 
 const openings = { fi: finnish, sv: swedish };
 const hello = { fi: fiHello, sv: svHello };
 const manifests = {
-  fi: { revision: 5, following: [fiPeople, fiActions] },
-  sv: { revision: 5, following: [svProfiles, svBelongings] },
+  fi: { revision: 6, following: [fiPeople, fiActions, fiLocations] },
+  sv: { revision: 6, following: [svProfiles, svBelongings, svTimetable] },
 };
-type Completion = { heading: string; body: string; fresh?: string; practice?: string };
+type Completion = {
+  heading: string;
+  body: string;
+  fresh?: string;
+  practice?: string;
+  independentTurn?: { turn: string; copy: string };
+  references?: { title: string; lines: string[] }[];
+};
 type UnitPackage = {
   unitId: string;
   unitTitle: string;

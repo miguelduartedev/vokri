@@ -236,7 +236,7 @@ Full ID is `step.where-are-you.ask-where.` plus row suffix. All listed steps req
 
 ### Completion
 
-**Headline:** “You can ask where.” **Copy:** “You can ask **Missä se on?**, say **Olen täällä**, and talk about something **siellä**. Next you'll see how Finnish can say ‘in’ with a word ending.” **Review:** the three lexical items and three introduced phrases, only when encountered, editorially approved, and due under the existing scheduler. Do not score the entire sentence as independently recalled vocabulary.
+**Headline:** “Asking where.” **Copy:** “You practised asking **Missä se on?**, saying **Olen täällä**, and talking about something **siellä**. Next you’ll see how Finnish can say ‘in’ with a word ending.” **Review:** the three lexical items and three introduced phrases, only when encountered, editorially approved, and due under the existing scheduler. Do not score the entire sentence as independently recalled vocabulary.
 
 
 ## Lesson 4.2 — Saying “in”
@@ -392,7 +392,7 @@ Required steps use ID `step.where-are-you.saying-in.` plus suffix. Formal encoun
 
 ### Completion
 
-**Headline:** “A place inside a word.” **Copy:** “You can now recognise and say **Olen talossa**, understand **huoneessa**, and notice the difference between **-ssa** and **-ssä**. Next you'll learn more everyday places.” **Review:** the two lexemes and `phrase.olen-talossa` after encounter; grammar `grammar.inessive-ssa-ssa` after assessment. Vowel harmony is a written awareness concept only and does not claim pronunciation proficiency. **No independent new vocabulary is created for supplied kylä.**
+**Headline:** “A place inside a word.” **Copy:** “You practised **Olen talossa**, recognising **huoneessa** in context, and working with **-ssa** and **-ssä**. Next you’ll meet more everyday places.” **Review:** the two lexemes and `phrase.olen-talossa` after encounter; grammar `grammar.inessive-ssa-ssa` after assessment. Vowel harmony is a written awareness concept only and does not claim pronunciation proficiency. **No independent new vocabulary is created for supplied kylä.**
 
 
 ## Lesson 4.3 — Common places
@@ -626,7 +626,7 @@ Stable ID prefix `step.where-are-you.common-places.` + suffix. Required rows are
 
 ### Completion
 
-**Headline:** “Places you can name.” **Copy:** “You can name a shop, café, restaurant, school and other useful places. You also know how to ask **Missä vessa on?** and recognise taught forms such as **kaupassa** and **asunnossa**.” **Review:** the eight new production lemmas and five recognition-only words, plus the toilet-location question after formal encounters and appropriate assessment. **No compulsory productive inflection of recognition-only furniture/workplace words.**
+**Headline:** “Everyday places.” **Copy:** “You practised naming everyday places, asking **Missä vessa on?**, and recognising location forms such as **kaupassa** and **asunnossa**.” **Review:** the eight new production lemmas and five recognition-only words, plus the toilet-location question after formal encounters and appropriate assessment. **No compulsory productive inflection of recognition-only furniture/workplace words.**
 
 
 ## Lesson 4.4 — Saying where you're going
@@ -783,7 +783,7 @@ Full ID prefix is `step.where-are-you.going-to.` + suffix. All rows required and
 
 ### Completion
 
-**Headline:** “Now you know where to.” **Copy:** “You can ask **Minne menet?**, say **Menen kotiin**, and recognise **kauppaan** and **kouluun** as destinations. Next, you'll learn how to say you're already at home.” **Review:** the two production lemmas and fixed destination/question phrases, after true encounter and project approval. **No new noun identities** for kotiin, kauppaan or kouluun. **No productive general illative rule.**
+**Headline:** “Asking where to.” **Copy:** “You practised asking **Minne menet?**, saying **Menen kotiin**, and recognising **kauppaan** and **kouluun** as destinations. Next you’ll practise saying you’re already at home.” **Review:** the two production lemmas and fixed destination/question phrases, after true encounter and project approval. **No new noun identities** for kotiin, kauppaan or kouluun. **No productive general illative rule.**
 
 
 ## Lesson 4.5 — Useful location phrases
@@ -904,7 +904,7 @@ Step ID prefix `step.where-are-you.location-phrases.` plus suffix; all rows requ
 
 ### Completion
 
-**Headline:** “At home or on your way?” **Copy:** “You can say **Olen kotona**, **Menen kotiin**, and **Kauppa on lähellä**. Next you'll put the location and destination language together.” **Review:** the new lemma and phrases after formal encounter and project approval; the earlier kotiin destination phrase is reinforced without duplicate new vocabulary.
+**Headline:** “At home or on your way?” **Copy:** “You practised **Olen kotona**, **Menen kotiin**, and **Kauppa on lähellä**. Next you’ll put location and destination language together.” **Review:** the new lemma and phrases after formal encounter and project approval; the earlier kotiin destination phrase is reinforced without duplicate new vocabulary.
 
 
 ## Lesson 4.6 — Location review
@@ -1072,7 +1072,7 @@ Full step ID is `step.where-are-you.location-review.` plus suffix. No new vocabu
 
 The ten-item checkpoint F05–F14 fully authors the five curriculum-required capabilities: **Missä vessa on?**, **Olen kaupassa**, recognising **talossa**, producing **Olen täällä**, and distinguishing **missä/minne**. It also tests home versus destination, school destination, optional written vowel awareness, nearby shop and a short integrated location→movement sequence. F12/F14 have no lexical scoring, to avoid treating copied patterns as independent mastery.
 
-**Headline:** “You've found your way.” **Copy:** “You can ask where something is, name places around you, say where you are, and talk about where you're going. Some words and patterns will come back in Review.” **Completion:** all six lessons visited and their required work attempted, not a perfect percentage. **Up next:** Unit 5 — Food & Quantities. **Review:** the same due scheduler; no optional Flashcards/Word Match condition.
+**Headline:** “Where Are You?” **Copy:** “You practised asking where something is, naming places, saying where you are, and talking about where you’re going. You can revisit the taught forms in the Library.” **Completion:** all six lessons visited and their required work attempted, not a perfect percentage. **Up next:** Unit 5 — Food & Quantities. **Review:** the same due scheduler; no optional Flashcards/Word Match condition.
 
 
 ## Part III — Independent scheduled-Review variants

@@ -10,6 +10,8 @@ export const checkpointVariant = z.enum([
   'library-volunteers',
   'concert-hall',
   'swimming-pool',
+  'pottery-studio',
+  'evening-rehearsal',
 ]);
 const namedRoute = z.object({ id: checkpointVariant, label: text });
 const block = z.object({
@@ -59,9 +61,12 @@ const exercise = z.object({
   intent: z.enum(['recognition', 'recall', 'grammar', 'phrase', 'cumulative']),
   capability: text.optional(),
   nounSupportFrom: text.optional(),
+  supportFrom: z.object({ exerciseId: text, dimension: text }).optional(),
   awareness: z.boolean().optional(),
   scoredForm: text.optional(),
   scoredDimension: text.optional(),
+  targetForms: z.record(text, text).optional(),
+  targetDimensions: z.record(text, text).optional(),
   dimensionsByAnswer: z
     .record(text, z.record(text, z.enum(['demonstrated', 'difficulty', 'unverified'])))
     .optional(),
@@ -107,6 +112,16 @@ export const exerciseSchema = z.discriminatedUnion('kind', [
   exercise.extend({ kind: z.literal('multiple_choice'), choices: z.array(tile).min(2) }),
   exercise.extend({
     kind: z.literal('text_input'),
+    meetingReply: z
+      .object({
+        street: text,
+        number: ids.min(1),
+        hour: ids.min(1),
+        otherStreet: text,
+        otherNumber: ids.min(1),
+        otherHour: ids.min(1),
+      })
+      .optional(),
     labelSlots: z
       .array(z.object({ target: text, form: text }))
       .length(2)
@@ -358,19 +373,35 @@ export function validateUnit(unit: CourseUnit) {
         )
           throw Error('Invalid taught label in ' + e.id);
     }
+    const supportSource = e.supportFrom?.exerciseId ?? e.nounSupportFrom;
     if (
-      e.nounSupportFrom &&
+      supportSource &&
       !lesson.steps.some(
         (step) =>
           step.kind === 'checkpoint' &&
           [step.children, step.parallel ?? []].some(
             (route) =>
-              route.includes(e.nounSupportFrom!) &&
-              route.indexOf(e.id) > route.indexOf(e.nounSupportFrom!),
+              route.includes(supportSource) && route.indexOf(e.id) > route.indexOf(supportSource),
           ),
       )
     )
-      throw Error('Invalid noun support source ' + e.id);
+      throw Error('Invalid support source ' + e.id);
+    for (const [target, form] of Object.entries(e.targetForms ?? {})) {
+      const word = unit.vocabulary.find((w) => w.wordId === target);
+      if (
+        !e.scored.includes(target) ||
+        !word ||
+        !(word.form === form || word.teachingForms?.some((f) => f.form === form))
+      )
+        throw Error('Invalid target form ' + e.id);
+    }
+    for (const [target, dimension] of Object.entries(e.targetDimensions ?? {})) {
+      if (
+        !e.scored.includes(target) ||
+        !Object.values(e.dimensionsByAnswer ?? {}).some((d) => dimension in d)
+      )
+        throw Error('Invalid target dimension ' + e.id);
+    }
     if (e.awareness && e.scored.length) throw Error('Awareness cannot award knowledge evidence');
     if (e.kind === 'token_build') {
       const bank = unique(
