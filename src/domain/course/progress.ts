@@ -10,6 +10,20 @@ export interface EvidenceRow {
   createdAt: number;
 }
 const capabilityNames: Record<string, string> = {
+  'belonging-log': 'Introduce a found object',
+  'belonging-locate': 'Locate the known item',
+  'belonging-read': 'Read an availability message',
+  'belonging-owner': 'Identify the claimant',
+  'belonging-availability': 'Report available and missing items',
+  'check-dont-know': 'Say you do not know',
+  'check-want-go': 'Say you want to go',
+  'check-permission': 'Ask for permission',
+  'check-need-help': 'Recognise a request for help',
+  'check-coming': 'Interpret movement towards a friend',
+  'check-negative': 'Make a negative language statement',
+  'check-study': 'Write what you study',
+  'check-can-ask': 'Recognise an ability expression',
+  'check-full-reply': 'Connect two statements with mutta',
   'profile-ask': 'Ask for a missing personal detail',
   'profile-read': 'Read a volunteer’s reply',
   'profile-introduce': 'Introduce a volunteer to a colleague',
@@ -138,6 +152,7 @@ export function practicalProgress(language: LearningLanguage, rows: EvidenceRow[
         o.assisted,
         o.pair?.forced,
         o.dimensions,
+        o.assistedDimensions,
       ]);
     if (used.has(key)) continue;
     used.add(key);
@@ -147,7 +162,10 @@ export function practicalProgress(language: LearningLanguage, rows: EvidenceRow[
       description: describe(row, ex),
       source: unit.lesson.title,
       prompt: ex.prompt.replace(/\*\*/g, ''),
-      dimensions: Object.entries(o.dimensions ?? {}).map(([part, result]) => part + ' · ' + result),
+      dimensions: Object.entries(o.dimensions ?? {}).map(
+        ([part, result]) =>
+          part + ' · ' + result + (o.assistedDimensions?.includes(part) ? ' with support' : ''),
+      ),
       form: obs
         .map((t) => t.form)
         .filter(Boolean)

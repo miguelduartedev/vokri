@@ -27,7 +27,7 @@ it.each([false, true])(
     expect(reached()).toEqual([]);
     expect(refs().find((r) => r.id === 'grammar.negative-en')).toMatchObject({
       met: false,
-      sources: [expect.objectContaining({ title: 'Questions and no' })],
+      sources: ['Questions and no', 'I know / I don’t know', 'Ask, answer, say'].map((title) => expect.objectContaining({ title })),
     });
     for (const [i, u] of units.entries()) {
       expect(course.recommended('fi')).toBe(u);

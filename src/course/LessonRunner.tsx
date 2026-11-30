@@ -451,6 +451,7 @@ function Interaction({
                         placeholderTextColor={colors.secondary}
                         editable={!cp.pending}
                         value={draft}
+                        multiline={ex.kind === 'text_input' && !!ex.labelSlots}
                         autoCapitalize="none"
                         autoCorrect={false}
                         spellCheck={false}

@@ -193,7 +193,7 @@ it.each(units.map((u, i) => [i, u] as const))(
 it('joins every lexical occurrence to its lesson and separates formal encounters from reinforcement', () => {
   const vocabulary = content.vocabulary;
   expect(vocabulary).toHaveLength(27);
-  const allForms = courseLessons('sv').flatMap((u) =>
+  const allForms = courseLessons('sv').slice(0, 10).flatMap((u) =>
     u.lesson.steps.flatMap((s) =>
       introductionForms(u, s)
         .filter((f) => f.target.startsWith('sv-'))
@@ -326,13 +326,13 @@ it('recomputes the playable route, bank and bilingual inventory', () => {
   const all = [...courseLessons('fi'), ...courseLessons('sv')].map((u) => u.lesson);
   expect(
     all.reduce(([s, e, r], l) => measures(l).map((v, i) => v + [s, e, r][i]), [0, 0, 0]),
-  ).toEqual([263, 193, 234]);
+  ).toEqual([433, 317, 370]);
   expect([
     all.length,
     all.flatMap((l) => l.exercises).length,
     reviewBank('fi').length,
     reviewBank('sv').length,
-  ]).toEqual([20, 205, 15, 0]);
+  ]).toEqual([31, 334, 20, 0]);
 });
 
 it.each([

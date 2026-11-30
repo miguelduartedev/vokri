@@ -1,0 +1,3219 @@
+{
+  "language": "sv",
+  "courseId": "course.sv",
+  "stageId": "stage.a1-foundations",
+  "unitId": "unit.belongings",
+  "unitTitle": "People and things",
+  "source": {
+    "manuscript": "docs/curriculum/swedish/authoring/unit-03-people-and-things-complete-specification.md",
+    "manuscriptRevision": "1.1",
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri Swedish belongings manuscript and curated Swedish vocabulary registry."
+  },
+  "vocabulary": [
+    {
+      "languageId": "sv",
+      "wordId": "sv-en-13c1d083",
+      "form": "en",
+      "sense": "a, with a common-gender count noun",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en",
+          "sense": "a, with a common-gender count noun"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-ett-23241a27",
+      "form": "ett",
+      "sense": "a, with a neuter count noun",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "ett",
+          "sense": "a, with a neuter count noun"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-ha-bc2d586d",
+      "form": "har",
+      "sense": "to have an item",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "har",
+          "sense": "to have an item"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-kort-e5983aeb",
+      "form": "ett kort",
+      "sense": "card, specifically a payment card",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "ett kort",
+          "sense": "card, specifically a payment card",
+          "stepId": "step.belongings.two-found-items"
+        },
+        {
+          "form": "kortet",
+          "sense": "card, specifically a payment card",
+          "stepId": "step.belongings.key-and-card-again"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-penna-7ab83aed",
+      "form": "en penna",
+      "sense": "writing pen",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en penna",
+          "sense": "writing pen"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-nyckel-028224fb",
+      "form": "en nyckel",
+      "sense": "key for a lock",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en nyckel",
+          "sense": "key for a lock",
+          "stepId": "step.belongings.two-found-items"
+        },
+        {
+          "form": "nyckeln",
+          "sense": "key for a lock",
+          "stepId": "step.belongings.key-and-card-again"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-bok-9992bfa7",
+      "form": "en bok",
+      "sense": "book",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en bok",
+          "sense": "book",
+          "stepId": "step.belongings.desk-and-room"
+        },
+        {
+          "form": "boken",
+          "sense": "book",
+          "stepId": "step.belongings.book-and-room-again"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-rum-2d8d4976",
+      "form": "ett rum",
+      "sense": "room",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "ett rum",
+          "sense": "room",
+          "stepId": "step.belongings.desk-and-room"
+        },
+        {
+          "form": "rummet",
+          "sense": "room",
+          "stepId": "step.belongings.book-and-room-again"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-kvitto-701ed8f2",
+      "form": "ett kvitto",
+      "sense": "receipt for a purchase",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "ett kvitto",
+          "sense": "receipt for a purchase"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-mobiltelefon-194fa773",
+      "form": "en mobiltelefon",
+      "sense": "mobile phone",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en mobiltelefon",
+          "sense": "mobile phone"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-det-7265d18b",
+      "form": "det",
+      "sense": "it, referring back to a neuter thing",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "det",
+          "sense": "it, referring back to a neuter thing"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-dar-3ed1da43",
+      "form": "där",
+      "sense": "there, at that place",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "där",
+          "sense": "there, at that place"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-ligga-b5eedd0f",
+      "form": "ligger",
+      "sense": "to lie or be located somewhere, of an object",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "ligger",
+          "sense": "to lie or be located somewhere, of an object"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-bord-139bb07e",
+      "form": "ett bord",
+      "sense": "table where something was left",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "ett bord",
+          "sense": "table where something was left"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-och-3c8810db",
+      "form": "och",
+      "sense": "and, adding a detail",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "och",
+          "sense": "and, adding a detail"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-men-154f6e0c",
+      "form": "men",
+      "sense": "but, contrasting two facts",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "men",
+          "sense": "but, contrasting two facts"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-sakna-a01009bb",
+      "form": "saknar",
+      "sense": "to be missing an item one needs",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "saknar",
+          "sense": "to be missing an item one needs"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-borta-0274f1b8",
+      "form": "borta",
+      "sense": "missing, of a lost object",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "borta",
+          "sense": "missing, of a lost object"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-vaska-2d8807de",
+      "form": "en väska",
+      "sense": "bag",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en väska",
+          "sense": "bag"
+        }
+      ]
+    }
+  ],
+  "reuseVocabulary": [
+    "sv-du-50c060fc",
+    "sv-har-29eb189e",
+    "sv-inte-5626e0a3",
+    "sv-ja-c9c9672b",
+    "sv-jag-f0c08efd",
+    "sv-nej-0c6a1a70",
+    "sv-tack-31604781",
+    "sv-vara-a02d9458"
+  ],
+  "phrases": [
+    {
+      "id": "phrase.identify-an-item",
+      "expression": "Det är en nyckel.",
+      "english": "It’s a key.",
+      "role": "production"
+    },
+    {
+      "id": "phrase.report-possession",
+      "expression": "Jag har en bok.",
+      "english": "I have a book.",
+      "role": "production"
+    },
+    {
+      "id": "phrase.contrast-held-and-missing",
+      "expression": "Jag har kortet, men jag har inte nyckeln.",
+      "english": "I have the card but I don’t have the key.",
+      "role": "production"
+    }
+  ],
+  "reusePhrases": [
+    "phrase.ask-someones-name"
+  ],
+  "concepts": [
+    {
+      "id": "grammar.singular-article-pair",
+      "expression": "en nyckel · ett kort",
+      "english": "Introducing one object",
+      "role": "production"
+    },
+    {
+      "id": "grammar.known-singular-reference",
+      "expression": "en nyckel → nyckeln",
+      "english": "Naming the same object again",
+      "role": "production"
+    },
+    {
+      "id": "grammar.follow-object-reference",
+      "expression": "Kortet? Det ligger här.",
+      "english": "Following a reference to a known object",
+      "role": "recognition"
+    },
+    {
+      "id": "capability.introduce-and-reidentify-a-belonging",
+      "expression": "Return a belonging",
+      "english": "Identify the item for its claimant.",
+      "role": "support"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson.belongings.identify-a-found-item",
+      "title": "Identify an object on the desk",
+      "revision": 1,
+      "minutes": [
+        6,
+        9
+      ],
+      "objective": "Identify a found object for the next volunteer.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.personal-profiles.introduce-a-classmate"
+      ],
+      "steps": [
+        {
+          "id": "step.belongings.meet-at-reception",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.meet-at-reception"
+        },
+        {
+          "id": "step.belongings.two-found-items",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-en-13c1d083",
+            "sv-ett-23241a27",
+            "sv-nyckel-028224fb",
+            "sv-kort-e5983aeb"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Someone leaves **en nyckel** (“a key”) and **ett kort** (“a payment card”) at reception. Learn each small word together with the object name. The example card is blank and unnumbered."
+            }
+          ],
+          "encounters": [
+            "sv-en-13c1d083",
+            "sv-ett-23241a27",
+            "sv-nyckel-028224fb",
+            "sv-kort-e5983aeb"
+          ]
+        },
+        {
+          "id": "step.belongings.identify-before-naming",
+          "required": true,
+          "kind": "phrase_intro",
+          "linked": [
+            "phrase.identify-an-item",
+            "sv-vara-a02d9458",
+            "sv-en-13c1d083",
+            "sv-ett-23241a27"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Det är en nyckel.** “It’s a key.” **Det är ett kort.** “It’s a card.” Start with **Det är** to identify what something is. Keep those two words together for now."
+            }
+          ],
+          "encounters": [
+            "phrase.identify-an-item"
+          ]
+        },
+        {
+          "id": "step.belongings.article-and-item",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "grammar.singular-article-pair",
+            "sv-nyckel-028224fb",
+            "sv-kort-e5983aeb"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Swedish has two little words for “a” here: **en** and **ett**. Remember **en nyckel** as a pair and **ett kort** as a pair. When you meet another noun, learn its pair too. Its meaning or spelling won’t always tell you which to use."
+            }
+          ],
+          "encounters": [
+            "grammar.singular-article-pair"
+          ]
+        },
+        {
+          "id": "step.belongings.read-the-finder-note",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.read-the-finder-note"
+        },
+        {
+          "id": "step.belongings.what-the-finder-has",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-ha-bc2d586d",
+            "sv-penna-7ab83aed",
+            "sv-bok-9992bfa7"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "The tray also has **en penna**, a pen. A finder writes **Jag har en bok.** “I have a book.” **Har** tells you what the person has. The book label is supplied for this note."
+            }
+          ],
+          "encounters": [
+            "sv-ha-bc2d586d",
+            "sv-penna-7ab83aed"
+          ]
+        },
+        {
+          "id": "step.belongings.who-has-the-card",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.who-has-the-card"
+        },
+        {
+          "id": "step.belongings.pick-the-labelled-item",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.pick-the-labelled-item"
+        },
+        {
+          "id": "step.belongings.here-at-the-counter",
+          "required": true,
+          "kind": "phrase_intro",
+          "linked": [
+            "sv-har-29eb189e"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "In the walking group you read **Jag bor här**. When handing something over, **Här!** means “Here!” Try it as you pass the key. You may also hear **Här är en nyckel** (“Here’s a key”). Keep the longer turn as a supplied example."
+            }
+          ],
+          "encounters": [
+            "sv-har-29eb189e"
+          ],
+          "promotions": [
+            "sv-har-29eb189e"
+          ]
+        },
+        {
+          "id": "step.belongings.guide-the-handover",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.guide-the-handover"
+        },
+        {
+          "id": "step.belongings.identify-the-key",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.identify-the-key"
+        },
+        {
+          "id": "step.belongings.offer-at-the-door",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.offer-at-the-door"
+        },
+        {
+          "id": "step.belongings.label-the-spare",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.label-the-spare"
+        },
+        {
+          "id": "step.belongings.card-in-an-envelope",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.card-in-an-envelope"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.belongings.meet-at-reception",
+          "lessonId": "lesson.belongings.identify-a-found-item",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "written recall",
+          "prompt": "You’re on duty at a community centre. A new volunteer arrives. Ask their name with the familiar whole question.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vad heter du"
+          ],
+          "linked": [
+            "phrase.ask-someones-name"
+          ],
+          "scored": [
+            "phrase.ask-someones-name"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You can now put a name to the volunteer.",
+            "notSure": "Vad heter du",
+            "specific": {
+              "Hur mår du": "That asks how they feel."
+            },
+            "other": "**Vad heter du?**"
+          }
+        },
+        {
+          "id": "ex.belongings.read-the-finder-note",
+          "lessonId": "lesson.belongings.identify-a-found-item",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "The finder writes **Det är ett kort.** What should reception record?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "phrase.identify-an-item",
+            "sv-kort-e5983aeb",
+            "sv-nyckel-028224fb"
+          ],
+          "scored": [
+            "sv-kort-e5983aeb"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Here **kort** names a card.",
+            "notSure": "A payment card",
+            "specific": {
+              "a": "A key is **en nyckel**."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "A key"
+            },
+            {
+              "id": "b",
+              "text": "A payment card"
+            }
+          ],
+          "scoredForm": "ett kort"
+        },
+        {
+          "id": "ex.belongings.who-has-the-card",
+          "lessonId": "lesson.belongings.identify-a-found-item",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "Read Lo’s note: **Jag har ett kort.** What does Lo actually tell the desk?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-ha-bc2d586d",
+            "sv-kort-e5983aeb"
+          ],
+          "scored": [
+            "sv-ha-bc2d586d"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "**Har** tells you the card is in Lo’s possession.",
+            "notSure": "Lo has a card",
+            "specific": {
+              "b": "Lo may have found it, but the note only says who has it."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Lo has a card"
+            },
+            {
+              "id": "b",
+              "text": "Lo found a card"
+            }
+          ],
+          "scoredForm": "har"
+        },
+        {
+          "id": "ex.belongings.pick-the-labelled-item",
+          "lessonId": "lesson.belongings.identify-a-found-item",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "A finder’s slip says **en penna**. Which object goes with that slip?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-penna-7ab83aed",
+            "sv-kort-e5983aeb"
+          ],
+          "scored": [
+            "sv-penna-7ab83aed"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "**En penna** labels a pen.",
+            "notSure": "A pen",
+            "specific": {
+              "b": "A payment card would be **ett kort**."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "A pen"
+            },
+            {
+              "id": "b",
+              "text": "A payment card"
+            }
+          ],
+          "scoredForm": "en penna"
+        },
+        {
+          "id": "ex.belongings.guide-the-handover",
+          "lessonId": "lesson.belongings.identify-a-found-item",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "Your colleague reaches towards you. Which one-word turn offers the item here at your desk?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-har-29eb189e",
+            "sv-tack-31604781"
+          ],
+          "scored": [
+            "sv-har-29eb189e"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "**Här!** can accompany the handover.",
+            "notSure": "Här!",
+            "specific": {
+              "b": "**Tack** thanks someone. You’re offering the item yourself."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Här!"
+            },
+            {
+              "id": "b",
+              "text": "Tack!"
+            }
+          ],
+          "scoredForm": "här"
+        },
+        {
+          "id": "ex.belongings.identify-the-key",
+          "lessonId": "lesson.belongings.identify-a-found-item",
+          "kind": "token_build",
+          "intent": "phrase",
+          "demand": "guided construction",
+          "prompt": "Build the finder’s message “It’s a key”. Keep the object and its article together.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Det är en nyckel"
+          ],
+          "linked": [
+            "phrase.identify-an-item",
+            "grammar.singular-article-pair",
+            "sv-nyckel-028224fb"
+          ],
+          "scored": [
+            "phrase.identify-an-item"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The label introduces a key.",
+            "notSure": "Det är en nyckel",
+            "specific": {},
+            "other": "Start with **Det är**, then use the whole label **en nyckel**."
+          },
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "en nyckel"
+            },
+            {
+              "id": "tile-2",
+              "text": "Det"
+            },
+            {
+              "id": "tile-3",
+              "text": "är"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-3",
+              "tile-1"
+            ]
+          ]
+        },
+        {
+          "id": "ex.belongings.offer-at-the-door",
+          "lessonId": "lesson.belongings.identify-a-found-item",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "Someone reaches for the item in your hand. Offer it with the one Swedish word for “here”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Här"
+          ],
+          "linked": [
+            "sv-har-29eb189e"
+          ],
+          "scored": [
+            "sv-har-29eb189e"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "You’ve directed them to your hand.",
+            "notSure": "Här",
+            "specific": {
+              "Har": "**Har** means “have”. Keep **ä** for “here”."
+            },
+            "other": "**Här!**"
+          },
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "scoredForm": "här"
+        },
+        {
+          "id": "ex.belongings.label-the-spare",
+          "lessonId": "lesson.belongings.identify-a-found-item",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "written recall",
+          "prompt": "A spare key arrives without a label. Write “a key” in Swedish, including the little word for “a”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "En nyckel"
+          ],
+          "linked": [
+            "grammar.singular-article-pair",
+            "sv-nyckel-028224fb",
+            "sv-en-13c1d083"
+          ],
+          "scored": [
+            "grammar.singular-article-pair"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The complete pair is **en nyckel**.",
+            "notSure": "En nyckel",
+            "specific": {
+              "Ett nyckel": "The noun is right. Its taught partner is **en**.",
+              "Nyckel": "Add the article."
+            },
+            "other": "**En nyckel.**"
+          },
+          "dimensionsByAnswer": {
+            "en nyckel": {
+              "Object": "demonstrated",
+              "Indefinite article": "demonstrated"
+            },
+            "ett nyckel": {
+              "Object": "demonstrated",
+              "Indefinite article": "unverified"
+            },
+            "nyckel": {
+              "Object": "demonstrated",
+              "Indefinite article": "unverified"
+            }
+          }
+        },
+        {
+          "id": "ex.belongings.card-in-an-envelope",
+          "lessonId": "lesson.belongings.identify-a-found-item",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "written recall",
+          "prompt": "Inside the next envelope is a payment card. Identify it to a colleague with the whole “It’s a …” pattern.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Det är ett kort"
+          ],
+          "linked": [
+            "phrase.identify-an-item",
+            "grammar.singular-article-pair",
+            "sv-kort-e5983aeb",
+            "sv-ett-23241a27"
+          ],
+          "scored": [
+            "grammar.singular-article-pair"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You’ve introduced a different item with its article.",
+            "notSure": "Det är ett kort",
+            "specific": {
+              "Det är en kort": "For the payment card, use **ett kort**.",
+              "Ett kort": "The label is right. Practise the full identifying turn."
+            },
+            "other": "**Det är ett kort.**"
+          },
+          "dimensionsByAnswer": {
+            "det är ett kort": {
+              "Object": "demonstrated",
+              "Indefinite article": "demonstrated"
+            },
+            "det är en kort": {
+              "Object": "demonstrated",
+              "Indefinite article": "unverified"
+            },
+            "ett kort": {
+              "Object": "demonstrated",
+              "Indefinite article": "demonstrated"
+            }
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised naming a found item with its article and handing it over.",
+        "nextRetrieval": "Declare what you have in 3.2, then reidentify the same object in 3.3."
+      }
+    },
+    {
+      "id": "lesson.belongings.declare-an-item",
+      "title": "Say what you have found",
+      "revision": 1,
+      "minutes": [
+        6,
+        8
+      ],
+      "objective": "Tell reception which item you have and check what someone else has.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.belongings.identify-a-found-item"
+      ],
+      "steps": [
+        {
+          "id": "step.belongings.desk-and-room",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-bok-9992bfa7",
+            "sv-rum-2d8d4976",
+            "sv-kvitto-701ed8f2",
+            "sv-mobiltelefon-194fa773"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "The library desk labels a book **en bok** and a room **ett rum**. **Ett kvitto** is the receipt you get for a purchase. **En mobiltelefon** is a mobile phone. A room label belongs on a floor guide. The book can go in someone’s hands. Learn both pairs for use. For the receipt and phone, find the right item when you read the label."
+            }
+          ],
+          "encounters": [
+            "sv-bok-9992bfa7",
+            "sv-rum-2d8d4976",
+            "sv-kvitto-701ed8f2",
+            "sv-mobiltelefon-194fa773"
+          ]
+        },
+        {
+          "id": "step.belongings.sort-desk-labels",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.sort-desk-labels"
+        },
+        {
+          "id": "step.belongings.declare-possession",
+          "required": true,
+          "kind": "phrase_intro",
+          "linked": [
+            "phrase.report-possession",
+            "sv-ha-bc2d586d",
+            "sv-bok-9992bfa7"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "You’ve read **Jag har en bok.** Now tell the desk what’s in your hands. **Jag har ett kort. Jag har en bok.** Use **har** for “have”. This tells staff who has the item. It says nothing about how you got it."
+            }
+          ],
+          "encounters": [
+            "phrase.report-possession",
+            "sv-ha-bc2d586d"
+          ],
+          "promotions": [
+            "sv-ha-bc2d586d"
+          ]
+        },
+        {
+          "id": "step.belongings.model-a-report",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.model-a-report"
+        },
+        {
+          "id": "step.belongings.ask-the-holder",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "grammar.direct-yes-no-question",
+            "sv-ha-bc2d586d"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Du har ett kort. → Har du ett kort?** Change the statement “You have a card” into the question “Do you have a card?” **Har** comes before **du**, just as **talar** did in the language question."
+            }
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.belongings.book-in-your-hands",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.book-in-your-hands"
+        },
+        {
+          "id": "step.belongings.ask-about-the-book",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.ask-about-the-book"
+        },
+        {
+          "id": "step.belongings.label-the-room",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.label-the-room"
+        },
+        {
+          "id": "step.belongings.check-the-last-holder",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.check-the-last-holder"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.belongings.sort-desk-labels",
+          "lessonId": "lesson.belongings.declare-an-item",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "pair recognition",
+          "prompt": "Match each label to what it identifies at the library.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a",
+            "b",
+            "c"
+          ],
+          "linked": [
+            "sv-kvitto-701ed8f2",
+            "sv-mobiltelefon-194fa773",
+            "sv-rum-2d8d4976"
+          ],
+          "scored": [
+            "sv-kvitto-701ed8f2",
+            "sv-mobiltelefon-194fa773",
+            "sv-rum-2d8d4976"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "A receipt records a purchase. The phone and room have different labels.",
+            "notSure": "You can look this over and continue.",
+            "specific": {}
+          },
+          "capacity": 3,
+          "feedbackSide": "left",
+          "showBoardSummary": true,
+          "pairs": [
+            {
+              "id": "a",
+              "left": "a",
+              "right": "y",
+              "leftText": "ett kvitto",
+              "rightText": "a receipt",
+              "target": "sv-kvitto-701ed8f2",
+              "sense": "a receipt",
+              "feedback": "Choose the purchase record.",
+              "reveal": "ett kvitto — a receipt",
+              "form": "ett kvitto"
+            },
+            {
+              "id": "b",
+              "left": "b",
+              "right": "z",
+              "leftText": "en mobiltelefon",
+              "rightText": "a mobile phone",
+              "target": "sv-mobiltelefon-194fa773",
+              "sense": "a mobile phone",
+              "feedback": "Choose the device for calls.",
+              "reveal": "en mobiltelefon — a mobile phone",
+              "form": "en mobiltelefon"
+            },
+            {
+              "id": "c",
+              "left": "c",
+              "right": "x",
+              "leftText": "ett rum",
+              "rightText": "a room",
+              "target": "sv-rum-2d8d4976",
+              "sense": "a room",
+              "feedback": "Choose the room.",
+              "reveal": "ett rum — a room",
+              "form": "ett rum"
+            }
+          ]
+        },
+        {
+          "id": "ex.belongings.model-a-report",
+          "lessonId": "lesson.belongings.declare-an-item",
+          "kind": "token_build",
+          "intent": "phrase",
+          "demand": "guided construction",
+          "prompt": "You hold a key. Build “I have a key”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag har en nyckel"
+          ],
+          "linked": [
+            "phrase.report-possession",
+            "sv-ha-bc2d586d",
+            "sv-nyckel-028224fb"
+          ],
+          "scored": [
+            "phrase.report-possession"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Now reception knows who has the key.",
+            "notSure": "Jag har en nyckel",
+            "specific": {},
+            "other": "Start with **Jag har**, then name the item."
+          },
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "har"
+            },
+            {
+              "id": "tile-2",
+              "text": "en nyckel"
+            },
+            {
+              "id": "tile-3",
+              "text": "Jag"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-3",
+              "tile-1",
+              "tile-2"
+            ]
+          ]
+        },
+        {
+          "id": "ex.belongings.book-in-your-hands",
+          "lessonId": "lesson.belongings.declare-an-item",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "A runner needs to know what you have with you. You’re holding a book. Write “I have a book” in Swedish.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag har en bok"
+          ],
+          "linked": [
+            "sv-ha-bc2d586d",
+            "phrase.report-possession",
+            "sv-bok-9992bfa7"
+          ],
+          "scored": [
+            "sv-ha-bc2d586d"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "**Har** reports possession.",
+            "notSure": "Jag har en bok",
+            "specific": {
+              "Jag är en bok": "**Är** identifies something. Use **har** to say what you have.",
+              "En bok": "The label is right. Include who has it."
+            },
+            "other": "**Jag har en bok.**"
+          },
+          "scoredForm": "har"
+        },
+        {
+          "id": "ex.belongings.ask-about-the-book",
+          "lessonId": "lesson.belongings.declare-an-item",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "constrained transformation",
+          "prompt": "Change **Du har en bok.** into a yes/no question addressed to the same person. Keep the book.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Har du en bok"
+          ],
+          "linked": [
+            "grammar.direct-yes-no-question",
+            "sv-ha-bc2d586d",
+            "sv-bok-9992bfa7"
+          ],
+          "scored": [
+            "grammar.direct-yes-no-question"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You’ve asked who has the book by checking with one person.",
+            "notSure": "Har du en bok",
+            "specific": {
+              "Du har en bok": "This keeps statement order."
+            },
+            "other": "**Har du en bok?**"
+          },
+          "preserve": "Keep the same person and book.",
+          "dimensions": [
+            "question order",
+            "same object"
+          ]
+        },
+        {
+          "id": "ex.belongings.label-the-room",
+          "lessonId": "lesson.belongings.declare-an-item",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "written recall",
+          "prompt": "The floor guide needs “a room” as a Swedish label. Give the article and noun together.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Ett rum"
+          ],
+          "linked": [
+            "grammar.singular-article-pair",
+            "sv-rum-2d8d4976"
+          ],
+          "scored": [
+            "grammar.singular-article-pair"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This is the room’s dictionary pair.",
+            "notSure": "Ett rum",
+            "specific": {
+              "En rum": "Use **ett** with **rum**."
+            },
+            "other": "**Ett rum.**"
+          }
+        },
+        {
+          "id": "ex.belongings.check-the-last-holder",
+          "lessonId": "lesson.belongings.declare-an-item",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "written recall",
+          "prompt": "A card is missing from the desk. Ask one volunteer in a full yes/no question whether they have a payment card.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Har du ett kort"
+          ],
+          "linked": [
+            "sv-ha-bc2d586d",
+            "sv-kort-e5983aeb",
+            "grammar.direct-yes-no-question"
+          ],
+          "scored": [
+            "grammar.direct-yes-no-question"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The volunteer can confirm whether they have a card.",
+            "notSure": "Har du ett kort",
+            "specific": {
+              "Jag har ett kort": "That reports your own item."
+            },
+            "other": "**Har du ett kort?**"
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised telling someone what you have and asking them in return.",
+        "nextRetrieval": "Retrieve har in the packing checklist and the shopping request in 5.3."
+      }
+    },
+    {
+      "id": "lesson.belongings.refer-to-the-same-item",
+      "title": "Tell someone where the item is",
+      "revision": 1,
+      "minutes": [
+        9,
+        13
+      ],
+      "objective": "Give the location of an item someone already knows about.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.belongings.declare-an-item"
+      ],
+      "steps": [
+        {
+          "id": "step.belongings.one-item-two-mentions",
+          "required": true,
+          "kind": "example_set",
+          "linked": [
+            "grammar.known-singular-reference",
+            "sv-nyckel-028224fb"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "The finder writes **Jag har en nyckel. Nyckeln är här.** First you meet a key. The next sentence tells you where that very key is: “The key is here.” There’s only one key in this exchange."
+            }
+          ],
+          "encounters": [
+            "grammar.known-singular-reference"
+          ]
+        },
+        {
+          "id": "step.belongings.key-and-card-again",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "grammar.known-singular-reference",
+            "sv-nyckel-028224fb",
+            "sv-kort-e5983aeb"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**en nyckel → nyckeln**. **ett kort → kortet**. English puts “the” before the known object. In these Swedish pairs, the noun changes at the end. Drop **en/ett** when you use this known form on its own. Keep the two forms of each noun together."
+            }
+          ],
+          "encounters": [
+            "sv-nyckel-028224fb",
+            "sv-kort-e5983aeb"
+          ]
+        },
+        {
+          "id": "step.belongings.same-or-second",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.same-or-second"
+        },
+        {
+          "id": "step.belongings.second-mention-card",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.second-mention-card"
+        },
+        {
+          "id": "step.belongings.two-desk-locations",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-ligga-b5eedd0f",
+            "sv-dar-3ed1da43",
+            "sv-bord-139bb07e"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Two desks exchange notes. **Nyckeln ligger här.** “The key is here.” **Kortet ligger där.** “The card is over there.” **Ligger** tells where the object lies. **Ett bord** is a table. The speaker’s position decides which place counts as **här** or **där**."
+            }
+          ],
+          "encounters": [
+            "sv-ligga-b5eedd0f",
+            "sv-dar-3ed1da43",
+            "sv-bord-139bb07e"
+          ]
+        },
+        {
+          "id": "step.belongings.locate-the-furniture",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.locate-the-furniture"
+        },
+        {
+          "id": "step.belongings.direct-a-colleague",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.direct-a-colleague"
+        },
+        {
+          "id": "step.belongings.notice-a-short-vowel",
+          "required": false,
+          "kind": "spoken_note",
+          "linked": [
+            "sv-kort-e5983aeb"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "The word **tak** means “roof”. Look at **tak** and **tack** (“thanks”). Listen for the different vowel quality and length in a future recording, and for the longer following consonant in **tack**. These two words are here to notice, not to memorise a spelling rule."
+            }
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.belongings.book-and-room-again",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "grammar.known-singular-reference",
+            "sv-bok-9992bfa7",
+            "sv-rum-2d8d4976"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "At the library, **en bok → boken** (“a book → the book”) and **ett rum → rummet** (“a room → the room”). Notice the extra **m** in **rummet**. These are two more whole pairs to practise. You can pause here before using them."
+            }
+          ],
+          "encounters": [
+            "sv-bok-9992bfa7",
+            "sv-rum-2d8d4976"
+          ]
+        },
+        {
+          "id": "step.belongings.second-mention-room",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.second-mention-room"
+        },
+        {
+          "id": "step.belongings.locate-the-returned-book",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.locate-the-returned-book"
+        },
+        {
+          "id": "step.belongings.follow-the-little-word",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "grammar.follow-object-reference",
+            "sv-det-7265d18b"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Read **En nyckel och ett kort** (“a key and a card”, supplied label). **Nyckeln? Den är här. Kortet? Det är där.** The short words point back: **den** to the known key, **det** to the known card. Compare **Det är en nyckel** when identifying something for the first time. You only need to follow the reference here."
+            }
+          ],
+          "encounters": [
+            "grammar.follow-object-reference",
+            "sv-det-7265d18b"
+          ]
+        },
+        {
+          "id": "step.belongings.which-thing-is-there",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.which-thing-is-there"
+        },
+        {
+          "id": "step.belongings.follow-den",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.follow-den"
+        },
+        {
+          "id": "step.belongings.label-two-known-entries",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.label-two-known-entries"
+        },
+        {
+          "id": "step.belongings.tell-the-next-shift",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.tell-the-next-shift"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.belongings.same-or-second",
+          "lessonId": "lesson.belongings.refer-to-the-same-item",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "A note says **Jag har en nyckel. Nyckeln är här.** Does the second line locate the key already mentioned or introduce another key?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "grammar.known-singular-reference",
+            "sv-nyckel-028224fb"
+          ],
+          "scored": [
+            "grammar.known-singular-reference"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "**Nyckeln** points back to the key in the first line.",
+            "notSure": "Locate the same key",
+            "specific": {
+              "b": "Nothing in the second line introduces a second key."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Locate the same key"
+            },
+            {
+              "id": "b",
+              "text": "Introduce another key"
+            }
+          ]
+        },
+        {
+          "id": "ex.belongings.second-mention-card",
+          "lessonId": "lesson.belongings.refer-to-the-same-item",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "constrained transformation",
+          "prompt": "The log already says **ett kort**. Change just that label to “the card” for the next line.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Kortet"
+          ],
+          "linked": [
+            "grammar.known-singular-reference",
+            "sv-kort-e5983aeb"
+          ],
+          "scored": [
+            "grammar.known-singular-reference"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "**Kortet** refers to that card again.",
+            "notSure": "Kortet",
+            "specific": {
+              "Kort": "You need the known form.",
+              "Ett kort": "That is the first-mention pair."
+            },
+            "other": "**Kortet.**"
+          },
+          "preserve": "Keep the same payment card.",
+          "dimensions": [
+            "known card form"
+          ]
+        },
+        {
+          "id": "ex.belongings.locate-the-furniture",
+          "lessonId": "lesson.belongings.refer-to-the-same-item",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "The access guide marks one place **ett rum** and one object **ett bord**. Which Swedish label goes with a table?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-bord-139bb07e",
+            "sv-rum-2d8d4976"
+          ],
+          "scored": [
+            "sv-bord-139bb07e"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "**Ett bord** identifies the table.",
+            "notSure": "ett bord",
+            "specific": {
+              "a": "**Ett rum** labels a room."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "ett rum"
+            },
+            {
+              "id": "b",
+              "text": "ett bord"
+            }
+          ],
+          "scoredForm": "ett bord"
+        },
+        {
+          "id": "ex.belongings.direct-a-colleague",
+          "lessonId": "lesson.belongings.refer-to-the-same-item",
+          "kind": "token_build",
+          "intent": "cumulative",
+          "demand": "guided construction",
+          "prompt": "The key has already been logged. Point your colleague to its place over there. Build “The key lies there”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Nyckeln ligger där"
+          ],
+          "linked": [
+            "sv-ligga-b5eedd0f",
+            "sv-dar-3ed1da43",
+            "grammar.known-singular-reference",
+            "sv-nyckel-028224fb"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The message identifies the known key and directs the colleague away from this spot.",
+            "notSure": "Nyckeln ligger där",
+            "specific": {},
+            "other": "Begin with the known key, then **ligger där**."
+          },
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "där"
+            },
+            {
+              "id": "tile-2",
+              "text": "Nyckeln"
+            },
+            {
+              "id": "tile-3",
+              "text": "ligger"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-3",
+              "tile-1"
+            ]
+          ]
+        },
+        {
+          "id": "ex.belongings.second-mention-room",
+          "lessonId": "lesson.belongings.refer-to-the-same-item",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "constrained transformation",
+          "prompt": "A listing introduces **ett rum**. Its next heading needs “the room”. Type only the known form.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Rummet"
+          ],
+          "linked": [
+            "grammar.known-singular-reference",
+            "sv-rum-2d8d4976"
+          ],
+          "scored": [
+            "grammar.known-singular-reference"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The listing still concerns the same room.",
+            "notSure": "Rummet",
+            "specific": {
+              "Ett rum": "That introduces a room."
+            },
+            "other": "**Rummet.**",
+            "near": {
+              "Rumet": "In **rummet**, write two m’s."
+            }
+          },
+          "preserve": "Keep the same room.",
+          "dimensions": [
+            "known room form"
+          ]
+        },
+        {
+          "id": "ex.belongings.locate-the-returned-book",
+          "lessonId": "lesson.belongings.refer-to-the-same-item",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "written recall",
+          "prompt": "The book already in the log is at the other desk. Starting with the noun, write “The book is over there.”",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Boken ligger där",
+            "Boken är där"
+          ],
+          "linked": [
+            "grammar.known-singular-reference",
+            "sv-bok-9992bfa7",
+            "sv-ligga-b5eedd0f",
+            "sv-dar-3ed1da43"
+          ],
+          "scored": [
+            "grammar.known-singular-reference"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "**Boken** identifies the logged book again.",
+            "notSure": "Boken ligger där",
+            "specific": {
+              "En bok ligger där": "That introduces a book.",
+              "Boken ligger här": "**Här** changes the desk."
+            },
+            "other": "**Boken ligger där.**"
+          },
+          "dimensionsByAnswer": {
+            "boken ligger där": {
+              "Known noun form": "demonstrated",
+              "Location": "demonstrated"
+            },
+            "boken är där": {
+              "Known noun form": "demonstrated",
+              "Location": "demonstrated"
+            },
+            "en bok ligger där": {
+              "Known noun form": "unverified",
+              "Location": "demonstrated"
+            },
+            "boken ligger här": {
+              "Known noun form": "demonstrated",
+              "Location": "difficulty"
+            }
+          },
+          "scoredDimension": "Known noun form"
+        },
+        {
+          "id": "ex.belongings.which-thing-is-there",
+          "lessonId": "lesson.belongings.refer-to-the-same-item",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "A finder lists **en nyckel** and **ett kort**. The next message says **Det ligger där.** In this note, which of the two things lies over there?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "grammar.follow-object-reference",
+            "sv-det-7265d18b"
+          ],
+          "scored": [
+            "sv-det-7265d18b"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "**Det** refers back to **ett kort**.",
+            "notSure": "The payment card",
+            "specific": {
+              "a": "For the known key the referring word would be **den**. Here the message uses **det**."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "The key"
+            },
+            {
+              "id": "b",
+              "text": "The payment card"
+            }
+          ],
+          "scoredForm": "det"
+        },
+        {
+          "id": "ex.belongings.follow-den",
+          "lessonId": "lesson.belongings.refer-to-the-same-item",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "A second finder lists **en nyckel** and **ett kort**. The follow-up is **Den ligger här.** Which item should you collect here?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "grammar.follow-object-reference"
+          ],
+          "scored": [
+            "grammar.follow-object-reference"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "**Den** picks out the en-word, the key.",
+            "notSure": "The key",
+            "specific": {
+              "b": "The known card would take referring **det** in this exchange."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "The key"
+            },
+            {
+              "id": "b",
+              "text": "The payment card"
+            }
+          ]
+        },
+        {
+          "id": "ex.belongings.label-two-known-entries",
+          "lessonId": "lesson.belongings.refer-to-the-same-item",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "written recall",
+          "prompt": "The card and the room are already in the log. Write the Swedish labels for “the card” and “the room”, in that order. Separate them with a line break or a full stop. The previous Swedish labels are closed.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Kortet. Rummet"
+          ],
+          "linked": [
+            "grammar.known-singular-reference",
+            "sv-kort-e5983aeb",
+            "sv-rum-2d8d4976"
+          ],
+          "scored": [
+            "grammar.known-singular-reference",
+            "sv-kort-e5983aeb",
+            "sv-rum-2d8d4976"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Each entry now points to an item already on the list.",
+            "notSure": "Kortet. Rummet",
+            "specific": {},
+            "other": "Ett kort or ett rum introduces a new item. Use kortet and rummet here. Keep any correct label."
+          },
+          "labelSlots": [
+            {
+              "target": "sv-kort-e5983aeb",
+              "form": "kortet"
+            },
+            {
+              "target": "sv-rum-2d8d4976",
+              "form": "rummet"
+            }
+          ]
+        },
+        {
+          "id": "ex.belongings.tell-the-next-shift",
+          "lessonId": "lesson.belongings.refer-to-the-same-item",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "written recall",
+          "prompt": "The shift log already mentions a key. Give its location at your desk. Start with “the key” and use the word meaning “lies”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Nyckeln ligger här"
+          ],
+          "linked": [
+            "grammar.known-singular-reference",
+            "sv-nyckel-028224fb",
+            "sv-ligga-b5eedd0f",
+            "sv-har-29eb189e"
+          ],
+          "scored": [
+            "grammar.known-singular-reference"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The next volunteer can locate that same key.",
+            "notSure": "Nyckeln ligger här",
+            "specific": {
+              "Nyckel ligger här": "Use the known form **nyckeln**.",
+              "Nyckeln ligger där": "That sends them away from your desk."
+            },
+            "other": "**Nyckeln ligger här.**"
+          },
+          "dimensionsByAnswer": {
+            "nyckeln ligger här": {
+              "Known noun form": "demonstrated",
+              "Location": "demonstrated"
+            },
+            "nyckel ligger här": {
+              "Known noun form": "unverified",
+              "Location": "demonstrated"
+            },
+            "nyckeln ligger där": {
+              "Known noun form": "demonstrated",
+              "Location": "difficulty"
+            }
+          },
+          "scoredDimension": "Known noun form"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised introducing something once and referring to it again.",
+        "nextRetrieval": "Use these known nouns for the missing-item note in 3.4 and the counter in 5.2."
+      }
+    },
+    {
+      "id": "lesson.belongings.explain-what-is-missing",
+      "title": "Explain what is still missing",
+      "revision": 1,
+      "minutes": [
+        6,
+        9
+      ],
+      "objective": "Tell the next person what is present and what is missing.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.belongings.refer-to-the-same-item"
+      ],
+      "steps": [
+        {
+          "id": "step.belongings.inspect-the-kit",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-sakna-a01009bb",
+            "sv-borta-0274f1b8",
+            "sv-vaska-2d8807de",
+            "sv-penna-7ab83aed"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "At the end of an activity you check the kit. **En väska** is a bag. A checklist also shows **en penna** (“a pen”). A note says **Nyckeln är borta.** “The key is missing.” You can report **Jag saknar nyckeln.** “I’m missing the key.” Here **saknar** is about an item you need."
+            }
+          ],
+          "encounters": [
+            "sv-sakna-a01009bb",
+            "sv-borta-0274f1b8",
+            "sv-vaska-2d8807de"
+          ]
+        },
+        {
+          "id": "step.belongings.interpret-the-kit-note",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.interpret-the-kit-note"
+        },
+        {
+          "id": "step.belongings.follow-the-bag-label",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.follow-the-bag-label"
+        },
+        {
+          "id": "step.belongings.two-kinds-of-link",
+          "required": true,
+          "kind": "phrase_intro",
+          "linked": [
+            "sv-och-3c8810db",
+            "sv-men-154f6e0c",
+            "phrase.contrast-held-and-missing",
+            "sv-ha-bc2d586d"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Jag har kortet och nyckeln.** “I have the card and the key.” **Och** adds another item. **Jag har kortet, men jag har inte nyckeln.** “I have the card, but I don’t have the key.” **Men** signals the change from what’s present to what’s missing."
+            }
+          ],
+          "encounters": [
+            "sv-och-3c8810db",
+            "sv-men-154f6e0c",
+            "phrase.contrast-held-and-missing"
+          ]
+        },
+        {
+          "id": "step.belongings.read-the-contrast",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.read-the-contrast"
+        },
+        {
+          "id": "step.belongings.add-the-second-item",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.add-the-second-item"
+        },
+        {
+          "id": "step.belongings.record-two-items",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.record-two-items"
+        },
+        {
+          "id": "step.belongings.what-you-lack",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.what-you-lack"
+        },
+        {
+          "id": "step.belongings.contrast-the-checkmarks",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.contrast-the-checkmarks"
+        },
+        {
+          "id": "step.belongings.leave-a-handover",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.leave-a-handover"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.belongings.interpret-the-kit-note",
+          "lessonId": "lesson.belongings.explain-what-is-missing",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "Beside a bag labelled **en väska**, someone has written **Kortet är borta.** What does the note tell you?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-borta-0274f1b8",
+            "sv-vaska-2d8807de"
+          ],
+          "scored": [
+            "sv-borta-0274f1b8"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "**Borta** describes the card in this note.",
+            "notSure": "The card is missing",
+            "specific": {
+              "a": "The bag is labelled, but **kortet** is what the notice says is missing."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "The bag is missing"
+            },
+            {
+              "id": "b",
+              "text": "The card is missing"
+            }
+          ],
+          "scoredForm": "borta"
+        },
+        {
+          "id": "ex.belongings.follow-the-bag-label",
+          "lessonId": "lesson.belongings.explain-what-is-missing",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "A kit label reads **en väska**. Which item should carry it?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-vaska-2d8807de",
+            "sv-penna-7ab83aed"
+          ],
+          "scored": [
+            "sv-vaska-2d8807de"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The label identifies the bag.",
+            "notSure": "The bag",
+            "specific": {
+              "b": "The pen would take the label **en penna**."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "The bag"
+            },
+            {
+              "id": "b",
+              "text": "The writing pen"
+            }
+          ],
+          "scoredForm": "en väska"
+        },
+        {
+          "id": "ex.belongings.read-the-contrast",
+          "lessonId": "lesson.belongings.explain-what-is-missing",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "The packing note says **Jag har nyckeln, men jag har inte kortet.** Which item do you still need to look for?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "phrase.contrast-held-and-missing",
+            "sv-men-154f6e0c",
+            "sv-inte-5626e0a3"
+          ],
+          "scored": [
+            "phrase.contrast-held-and-missing"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "After **men**, the speaker tells you that the card is missing.",
+            "notSure": "The card",
+            "specific": {
+              "b": "The speaker already has the key."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "The card"
+            },
+            {
+              "id": "b",
+              "text": "The key"
+            }
+          ]
+        },
+        {
+          "id": "ex.belongings.add-the-second-item",
+          "lessonId": "lesson.belongings.explain-what-is-missing",
+          "kind": "token_build",
+          "intent": "recall",
+          "demand": "guided construction",
+          "prompt": "Both known items are in the kit. Build one report that adds the book after the card.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag har kortet och boken"
+          ],
+          "linked": [
+            "sv-och-3c8810db",
+            "sv-ha-bc2d586d"
+          ],
+          "scored": [
+            "sv-och-3c8810db"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "**Och** adds the book to what you have.",
+            "notSure": "Jag har kortet och boken",
+            "specific": {},
+            "other": "Report the card first as requested, then add **och boken**."
+          },
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "och"
+            },
+            {
+              "id": "tile-2",
+              "text": "boken"
+            },
+            {
+              "id": "tile-3",
+              "text": "Jag har"
+            },
+            {
+              "id": "tile-4",
+              "text": "kortet"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-3",
+              "tile-4",
+              "tile-1",
+              "tile-2"
+            ]
+          ],
+          "scoredForm": "och"
+        },
+        {
+          "id": "ex.belongings.record-two-items",
+          "lessonId": "lesson.belongings.explain-what-is-missing",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "Both expected items are here. Write “I have the key and the book” in one sentence, joining the two object names in that order.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag har nyckeln och boken"
+          ],
+          "linked": [
+            "sv-och-3c8810db",
+            "sv-ha-bc2d586d"
+          ],
+          "scored": [
+            "sv-och-3c8810db"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "One report lists both items.",
+            "notSure": "Jag har nyckeln och boken",
+            "specific": {},
+            "otherValidForm": {
+              "Jag har nyckeln. Jag har boken": "That communicates both facts. For this task join the two names with **och**."
+            },
+            "other": "**Jag har nyckeln och boken.**"
+          },
+          "scoredForm": "och"
+        },
+        {
+          "id": "ex.belongings.what-you-lack",
+          "lessonId": "lesson.belongings.explain-what-is-missing",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "The checklist already mentions a card. Write “I’m missing the card”, using the single Swedish verb for lacking it.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag saknar kortet"
+          ],
+          "linked": [
+            "sv-sakna-a01009bb",
+            "sv-kort-e5983aeb",
+            "grammar.known-singular-reference"
+          ],
+          "scored": [
+            "sv-sakna-a01009bb"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "The next person knows which item you still need.",
+            "notSure": "Jag saknar kortet",
+            "specific": {
+              "Jag saknar ett kort": "This list refers to the known card."
+            },
+            "other": "**Jag saknar kortet.**",
+            "otherValidForm": {
+              "Jag har inte kortet": "That communicates the problem. Here practise **saknar**."
+            }
+          },
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ],
+          "scoredForm": "saknar"
+        },
+        {
+          "id": "ex.belongings.contrast-the-checkmarks",
+          "lessonId": "lesson.belongings.explain-what-is-missing",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "Expected objects: key and card. Only the key is in your hand. Begin with “I have the key” and use the Swedish word for “but” to add that you don’t have the card.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag har nyckeln men jag har inte kortet",
+            "Jag har nyckeln men saknar kortet",
+            "Jag har nyckeln men jag saknar kortet"
+          ],
+          "linked": [
+            "sv-men-154f6e0c",
+            "phrase.contrast-held-and-missing",
+            "sv-inte-5626e0a3"
+          ],
+          "scored": [
+            "sv-men-154f6e0c"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "**Men** draws attention to the unexpected gap.",
+            "notSure": "Jag har nyckeln men jag har inte kortet",
+            "specific": {
+              "Jag har kortet men jag har inte nyckeln": "The key is present. The card is missing."
+            },
+            "otherValidForm": {
+              "Jag har nyckeln. Jag har inte kortet": "The information is clear. To practise this link, connect them with **men**."
+            },
+            "other": "**Jag har nyckeln, men jag har inte kortet.**"
+          },
+          "scoredForm": "men",
+          "dimensionsByAnswer": {
+            "jag har nyckeln men jag har inte kortet": {
+              "Available and missing items": "demonstrated",
+              "Used men": "demonstrated"
+            },
+            "jag har nyckeln men saknar kortet": {
+              "Available and missing items": "demonstrated",
+              "Used men": "demonstrated"
+            },
+            "jag har nyckeln men jag saknar kortet": {
+              "Available and missing items": "demonstrated",
+              "Used men": "demonstrated"
+            },
+            "jag har nyckeln jag har inte kortet": {
+              "Available and missing items": "demonstrated",
+              "Used men": "unverified"
+            }
+          }
+        },
+        {
+          "id": "ex.belongings.leave-a-handover",
+          "lessonId": "lesson.belongings.explain-what-is-missing",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "Leave a note about two known objects. You have the book and still need the key. Say both facts in one or two short statements.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag har boken. Jag saknar nyckeln",
+            "Jag har boken. Jag har inte nyckeln",
+            "Jag har boken men jag saknar nyckeln",
+            "Jag har boken men saknar nyckeln",
+            "Jag har boken men jag har inte nyckeln",
+            "Jag har boken men inte nyckeln",
+            "Jag saknar nyckeln. Jag har boken",
+            "Jag har inte nyckeln. Jag har boken"
+          ],
+          "linked": [
+            "phrase.contrast-held-and-missing",
+            "sv-ha-bc2d586d",
+            "sv-sakna-a01009bb"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Your colleague can keep the book and look for the key.",
+            "notSure": "Jag har boken. Jag saknar nyckeln",
+            "specific": {
+              "Jag har boken": "The colleague still needs to know what is missing.",
+              "Jag har nyckeln. Jag saknar boken": "Check which item is in hand."
+            },
+            "other": "One clear note is **Jag har boken. Jag saknar nyckeln.**"
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised reporting what you have and what you still need.",
+        "nextRetrieval": "Pass on a changed checklist in 3.5, then contrast a plan and an outcome in 7.4."
+      }
+    },
+    {
+      "id": "lesson.belongings.return-a-belonging",
+      "title": "Return a belonging to its owner",
+      "revision": 1,
+      "minutes": [
+        7,
+        10
+      ],
+      "objective": "Direct a known object to the right claimant.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.belongings.explain-what-is-missing"
+      ],
+      "steps": [
+        {
+          "id": "step.belongings.read-the-return-log",
+          "required": true,
+          "kind": "example_set",
+          "linked": [
+            "phrase.report-possession",
+            "grammar.known-singular-reference",
+            "grammar.follow-object-reference",
+            "sv-det-7265d18b",
+            "sv-kvitto-701ed8f2",
+            "sv-mobiltelefon-194fa773",
+            "sv-borta-0274f1b8",
+            "sv-bord-139bb07e",
+            "sv-vaska-2d8807de"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "At reception, labels identify **en väska** (a bag), **ett kvitto** (a receipt), **en mobiltelefon** (a mobile phone) and **ett bord** (a table). A note reads **Jag har ett kort. Det ligger här.** The second line locates the object from the first."
+            }
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.belongings.read-the-phone-log",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.read-the-phone-log"
+        },
+        {
+          "id": "step.belongings.check-with-the-holder",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.check-with-the-holder"
+        },
+        {
+          "id": "step.belongings.send-a-checklist",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.send-a-checklist"
+        },
+        {
+          "id": "step.belongings.locate-the-known-room",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.locate-the-known-room"
+        },
+        {
+          "id": "step.belongings.thank-the-runner",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.belongings.thank-the-runner"
+        },
+        {
+          "id": "step.belongings.return-to-the-claimant",
+          "required": true,
+          "kind": "checkpoint",
+          "linked": [
+            "capability.introduce-and-reidentify-a-belonging"
+          ],
+          "heading": "Return the item",
+          "instruction": "Two people have left messages. Log a new item, say where it is, and use their Swedish messages to decide who should receive it.",
+          "children": [
+            "ex.belongings.hall-log",
+            "ex.belongings.hall-locate",
+            "ex.belongings.hall-read",
+            "ex.belongings.hall-owner",
+            "ex.belongings.hall-availability"
+          ],
+          "parallel": [
+            "ex.belongings.pool-log",
+            "ex.belongings.pool-locate",
+            "ex.belongings.pool-read",
+            "ex.belongings.pool-owner",
+            "ex.belongings.pool-availability"
+          ],
+          "routes": {
+            "primary": {
+              "id": "concert-hall",
+              "label": "Concert hall"
+            },
+            "parallel": {
+              "id": "swimming-pool",
+              "label": "Swimming pool"
+            },
+            "alternateInPractice": true
+          },
+          "freshTurns": [
+            "belonging-log",
+            "belonging-locate",
+            "belonging-read",
+            "belonging-owner",
+            "belonging-availability"
+          ],
+          "facts": {}
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.belongings.read-the-phone-log",
+          "lessonId": "lesson.belongings.return-a-belonging",
+          "kind": "multiple_choice",
+          "intent": "cumulative",
+          "demand": "written recognition",
+          "prompt": "One line reads **En mobiltelefon: här.** Another says **Ett kvitto: borta.** Which item can its owner collect here?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-kvitto-701ed8f2",
+            "sv-mobiltelefon-194fa773",
+            "sv-borta-0274f1b8"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The phone is here. The receipt is still missing.",
+            "notSure": "A mobile phone",
+            "specific": {
+              "b": "The receipt is marked **borta**."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "A mobile phone"
+            },
+            {
+              "id": "b",
+              "text": "A receipt"
+            }
+          ]
+        },
+        {
+          "id": "ex.belongings.check-with-the-holder",
+          "lessonId": "lesson.belongings.return-a-belonging",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "constrained transformation",
+          "prompt": "Turn **Du har boken.** into a yes/no question. The book is already known to both people.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Har du boken"
+          ],
+          "linked": [
+            "grammar.direct-yes-no-question",
+            "sv-ha-bc2d586d",
+            "sv-bok-9992bfa7"
+          ],
+          "scored": [
+            "grammar.direct-yes-no-question"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You can check who has that book.",
+            "notSure": "Har du boken",
+            "specific": {
+              "Har du en bok": "That asks about a book in general."
+            },
+            "other": "**Har du boken?**"
+          },
+          "preserve": "Keep the known book.",
+          "dimensions": [
+            "question order",
+            "known book"
+          ]
+        },
+        {
+          "id": "ex.belongings.send-a-checklist",
+          "lessonId": "lesson.belongings.return-a-belonging",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "You have the known book and card. The key is missing. Give one list of the two items you have, then say what is missing in the same or a second sentence.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag har boken och kortet. Jag saknar nyckeln",
+            "Jag har kortet och boken. Jag saknar nyckeln",
+            "Jag har boken och kortet men jag saknar nyckeln",
+            "Jag har kortet och boken men jag saknar nyckeln",
+            "Jag har boken och kortet. Jag har inte nyckeln",
+            "Jag har kortet och boken. Jag har inte nyckeln"
+          ],
+          "linked": [
+            "sv-och-3c8810db",
+            "sv-men-154f6e0c",
+            "sv-sakna-a01009bb",
+            "grammar.known-singular-reference"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The next volunteer can see what to keep and what to look for.",
+            "notSure": "Jag har boken och kortet. Jag saknar nyckeln",
+            "specific": {
+              "Jag har nyckeln och kortet. Jag saknar boken": "The key is the missing item."
+            },
+            "other": "**Jag har boken och kortet. Jag saknar nyckeln.**"
+          }
+        },
+        {
+          "id": "ex.belongings.locate-the-known-room",
+          "lessonId": "lesson.belongings.return-a-belonging",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "written recall",
+          "prompt": "A claimant asks about the room you have just mentioned. Tell them “The room is over there”. Begin with the known noun.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Rummet är där",
+            "Rummet ligger där"
+          ],
+          "linked": [
+            "grammar.known-singular-reference",
+            "sv-rum-2d8d4976",
+            "sv-dar-3ed1da43"
+          ],
+          "scored": [
+            "grammar.known-singular-reference"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The claimant can find that same room.",
+            "notSure": "Rummet är där",
+            "specific": {
+              "Ett rum är där": "Make the previously mentioned room identifiable."
+            },
+            "other": "**Rummet är där.**",
+            "near": {
+              "Rumet är där": "Keep the double m in **rummet**."
+            }
+          },
+          "dimensionsByAnswer": {
+            "rummet är där": {
+              "Known noun form": "demonstrated",
+              "Location": "demonstrated"
+            },
+            "rummet ligger där": {
+              "Known noun form": "demonstrated",
+              "Location": "demonstrated"
+            },
+            "ett rum är där": {
+              "Known noun form": "unverified",
+              "Location": "demonstrated"
+            },
+            "rumet är där": {
+              "Known noun form": "unverified",
+              "Location": "demonstrated"
+            }
+          },
+          "scoredDimension": "Known noun form"
+        },
+        {
+          "id": "ex.belongings.thank-the-runner",
+          "lessonId": "lesson.belongings.return-a-belonging",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "A runner brings the missing note. Give the familiar one-word thank-you before taking the next case.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Tack"
+          ],
+          "linked": [
+            "sv-tack-31604781"
+          ],
+          "scored": [
+            "sv-tack-31604781"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You’ve acknowledged the help.",
+            "notSure": "Tack",
+            "specific": {
+              "Hej": "That opens a meeting. Thank the runner with **Tack!**"
+            },
+            "other": "**Tack!**"
+          }
+        },
+        {
+          "id": "ex.belongings.hall-log",
+          "lessonId": "lesson.belongings.return-a-belonging",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "At a concert hall, a runner gives you a key. The other desk hasn’t been told about it. Introduce it with the full “It’s a …” pattern.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Det är en nyckel"
+          ],
+          "linked": [
+            "phrase.identify-an-item",
+            "grammar.singular-article-pair",
+            "sv-nyckel-028224fb",
+            "capability.introduce-and-reidentify-a-belonging"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The other desk knows what has arrived.",
+            "notSure": "Det är en nyckel",
+            "specific": {
+              "Det är ett nyckel": "It’s a key. Its article is **en**.",
+              "Nyckeln": "That treats it as already known."
+            },
+            "other": "**Det är en nyckel.**"
+          },
+          "capability": "belonging-log",
+          "dimensionsByAnswer": {
+            "det är en nyckel": {
+              "Object": "demonstrated",
+              "Indefinite article": "demonstrated"
+            },
+            "det är ett nyckel": {
+              "Object": "demonstrated",
+              "Indefinite article": "unverified"
+            },
+            "its article is **en** nyckeln": {
+              "Object": "demonstrated",
+              "Indefinite article": "unverified"
+            },
+            "ett nyckel": {
+              "Object": "demonstrated",
+              "Indefinite article": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.belongings.hall-locate",
+          "lessonId": "lesson.belongings.return-a-belonging",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "The runner leaves that same key at your desk. Write one sentence telling a colleague “The key is here”. Start with the known noun.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Nyckeln är här",
+            "Nyckeln ligger här"
+          ],
+          "linked": [
+            "grammar.known-singular-reference",
+            "sv-nyckel-028224fb",
+            "sv-har-29eb189e",
+            "sv-ligga-b5eedd0f",
+            "capability.introduce-and-reidentify-a-belonging"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Your colleague can locate the key already logged.",
+            "notSure": "Nyckeln är här",
+            "specific": {
+              "En nyckel är här": "That introduces a key again.",
+              "Nyckel är här": "Use the known form.",
+              "Nyckeln är där": "The known form is right. The location is at your desk."
+            },
+            "other": "**Nyckeln är här.**"
+          },
+          "capability": "belonging-locate",
+          "nounSupportFrom": "ex.belongings.hall-log",
+          "dimensionsByAnswer": {
+            "nyckeln är här": {
+              "Known noun form": "demonstrated",
+              "Location": "demonstrated"
+            },
+            "nyckeln ligger här": {
+              "Known noun form": "demonstrated",
+              "Location": "demonstrated"
+            },
+            "en nyckel är här": {
+              "Known noun form": "unverified",
+              "Location": "demonstrated"
+            },
+            "nyckel är här": {
+              "Known noun form": "unverified",
+              "Location": "demonstrated"
+            },
+            "nyckeln är där": {
+              "Known noun form": "demonstrated",
+              "Location": "difficulty"
+            },
+            "the location is at your desk other": {
+              "Known noun form": "unverified",
+              "Location": "demonstrated"
+            },
+            "här": {
+              "Known noun form": "unverified",
+              "Location": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.belongings.hall-read",
+          "lessonId": "lesson.belongings.return-a-belonging",
+          "kind": "multiple_choice",
+          "intent": "cumulative",
+          "demand": "written recognition",
+          "prompt": "A second volunteer writes **Jag har kortet, men jag har inte nyckeln.** Which item can that volunteer hand over?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "grammar.known-singular-reference",
+            "sv-ha-bc2d586d",
+            "sv-inte-5626e0a3",
+            "capability.introduce-and-reidentify-a-belonging"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The other volunteer has the card.",
+            "notSure": "The payment card",
+            "specific": {
+              "a": "**Inte** rules out the key."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "The logged key"
+            },
+            {
+              "id": "b",
+              "text": "The payment card"
+            }
+          ],
+          "capability": "belonging-read",
+          "dimensionsByAnswer": {
+            "b": {
+              "Read availability": "demonstrated"
+            },
+            "a": {
+              "Read availability": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.belongings.hall-owner",
+          "lessonId": "lesson.belongings.return-a-belonging",
+          "kind": "multiple_choice",
+          "intent": "cumulative",
+          "demand": "written recognition",
+          "prompt": "Your desk must return the key. Two claim slips mention both items. **Bo:** Jag har kortet. Jag saknar nyckeln. **Liv:** Jag har nyckeln. Jag saknar kortet. Who needs your item?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-sakna-a01009bb",
+            "grammar.known-singular-reference",
+            "capability.introduce-and-reidentify-a-belonging"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Bo has the card and is missing the key.",
+            "notSure": "Bo",
+            "specific": {
+              "a": "Liv already has the key. Both messages name it. Look at what each person lacks."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Liv"
+            },
+            {
+              "id": "b",
+              "text": "Bo"
+            }
+          ],
+          "capability": "belonging-owner",
+          "dimensionsByAnswer": {
+            "b": {
+              "Selected recipient": "demonstrated"
+            },
+            "a": {
+              "Selected recipient": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.belongings.hall-availability",
+          "lessonId": "lesson.belongings.return-a-belonging",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "Tell the coordinator what **you** can hand over. Your desk has the known key and does not have the known card. Give both facts, together or separately.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag har nyckeln. Jag har inte kortet",
+            "Jag har nyckeln men jag har inte kortet",
+            "Jag har nyckeln men inte kortet",
+            "Jag har inte kortet. Jag har nyckeln",
+            "Jag har nyckeln. Jag saknar kortet",
+            "Jag har nyckeln men saknar kortet",
+            "Jag har nyckeln men jag saknar kortet"
+          ],
+          "linked": [
+            "sv-ha-bc2d586d",
+            "grammar.subject-first-negation",
+            "capability.introduce-and-reidentify-a-belonging"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Your handover message makes the available item clear.",
+            "notSure": "Jag har nyckeln. Jag har inte kortet",
+            "specific": {
+              "Jag har kortet": "That’s the other desk.",
+              "Jag har kortet. Jag saknar nyckeln": "That’s the other desk.",
+              "Jag saknar nyckeln och kortet": "You have the key."
+            },
+            "other": "**Jag har nyckeln. Jag har inte kortet.**"
+          },
+          "capability": "belonging-availability",
+          "dimensionsByAnswer": {
+            "jag har nyckeln jag har inte kortet": {
+              "Available item": "demonstrated",
+              "Missing item": "demonstrated",
+              "Used conjunction": "unverified"
+            },
+            "jag har nyckeln men jag har inte kortet": {
+              "Available item": "demonstrated",
+              "Missing item": "demonstrated",
+              "Used conjunction": "demonstrated"
+            },
+            "jag har nyckeln men inte kortet": {
+              "Available item": "demonstrated",
+              "Missing item": "demonstrated",
+              "Used conjunction": "demonstrated"
+            },
+            "jag har inte kortet jag har nyckeln": {
+              "Available item": "demonstrated",
+              "Missing item": "demonstrated",
+              "Used conjunction": "unverified"
+            },
+            "jag har nyckeln jag saknar kortet": {
+              "Available item": "demonstrated",
+              "Missing item": "demonstrated",
+              "Used conjunction": "unverified"
+            },
+            "jag har nyckeln men saknar kortet": {
+              "Available item": "demonstrated",
+              "Missing item": "demonstrated",
+              "Used conjunction": "demonstrated"
+            },
+            "jag har nyckeln men jag saknar kortet": {
+              "Available item": "demonstrated",
+              "Missing item": "demonstrated",
+              "Used conjunction": "demonstrated"
+            },
+            "jag har nyckeln": {
+              "Available item": "demonstrated",
+              "Missing item": "unverified"
+            },
+            "jag saknar kortet": {
+              "Available item": "unverified",
+              "Missing item": "demonstrated"
+            },
+            "jag har inte kortet": {
+              "Available item": "unverified",
+              "Missing item": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.belongings.pool-log",
+          "lessonId": "lesson.belongings.return-a-belonging",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "At a swimming pool, another desk has received an unnumbered payment card. Introduce this new object to a coordinator with the full “It’s a …” pattern.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Det är ett kort"
+          ],
+          "linked": [
+            "phrase.identify-an-item",
+            "grammar.singular-article-pair",
+            "sv-kort-e5983aeb",
+            "capability.introduce-and-reidentify-a-belonging"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The coordinator knows the item type.",
+            "notSure": "Det är ett kort",
+            "specific": {
+              "Det är en kort": "The card noun takes **ett**.",
+              "Kortet": "That treats it as already known."
+            },
+            "other": "**Det är ett kort.**"
+          },
+          "capability": "belonging-log",
+          "dimensionsByAnswer": {
+            "det är ett kort": {
+              "Object": "demonstrated",
+              "Indefinite article": "demonstrated"
+            },
+            "det är en kort": {
+              "Object": "demonstrated",
+              "Indefinite article": "unverified"
+            },
+            "kortet": {
+              "Object": "demonstrated",
+              "Indefinite article": "unverified"
+            },
+            "en kort": {
+              "Object": "demonstrated",
+              "Indefinite article": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.belongings.pool-locate",
+          "lessonId": "lesson.belongings.return-a-belonging",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "You are at the entrance. The logged card is over there at the other desk. Write “The card is over there”. Begin with the known noun.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Kortet är där",
+            "Kortet ligger där"
+          ],
+          "linked": [
+            "grammar.known-singular-reference",
+            "sv-kort-e5983aeb",
+            "sv-dar-3ed1da43",
+            "sv-ligga-b5eedd0f",
+            "capability.introduce-and-reidentify-a-belonging"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The message locates that particular card away from the speaker.",
+            "notSure": "Kortet är där",
+            "specific": {
+              "Ett kort är där": "That introduces a card again.",
+              "Kort är där": "Use the known form.",
+              "Kortet är här": "The known form is right. The location is the other desk."
+            },
+            "other": "**Kortet ligger där.**"
+          },
+          "capability": "belonging-locate",
+          "nounSupportFrom": "ex.belongings.pool-log",
+          "dimensionsByAnswer": {
+            "kortet är där": {
+              "Known noun form": "demonstrated",
+              "Location": "demonstrated"
+            },
+            "kortet ligger där": {
+              "Known noun form": "demonstrated",
+              "Location": "demonstrated"
+            },
+            "ett kort är där": {
+              "Known noun form": "unverified",
+              "Location": "demonstrated"
+            },
+            "kort är där": {
+              "Known noun form": "unverified",
+              "Location": "demonstrated"
+            },
+            "kortet är här": {
+              "Known noun form": "demonstrated",
+              "Location": "difficulty"
+            },
+            "the location is the other desk other": {
+              "Known noun form": "unverified",
+              "Location": "demonstrated"
+            },
+            "där": {
+              "Known noun form": "unverified",
+              "Location": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.belongings.pool-read",
+          "lessonId": "lesson.belongings.return-a-belonging",
+          "kind": "multiple_choice",
+          "intent": "cumulative",
+          "demand": "written recognition",
+          "prompt": "A volunteer writes **Jag har boken och nyckeln. Jag har inte kortet.** What pair could you collect from that volunteer?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-ha-bc2d586d",
+            "sv-och-3c8810db",
+            "grammar.known-singular-reference",
+            "capability.introduce-and-reidentify-a-belonging"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The volunteer has both the book and the key.",
+            "notSure": "The key and book",
+            "specific": {
+              "b": "The card is the item that volunteer does not have."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "The key and book"
+            },
+            {
+              "id": "b",
+              "text": "The key and card"
+            }
+          ],
+          "capability": "belonging-read",
+          "dimensionsByAnswer": {
+            "a": {
+              "Read availability": "demonstrated"
+            },
+            "b": {
+              "Read availability": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.belongings.pool-owner",
+          "lessonId": "lesson.belongings.return-a-belonging",
+          "kind": "multiple_choice",
+          "intent": "cumulative",
+          "demand": "written recognition",
+          "prompt": "Who should go to the other desk for the card? **Mira:** Jag saknar kortet. Jag har boken. **Sam:** Jag saknar boken. Jag har kortet. Both mention both objects.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-sakna-a01009bb",
+            "grammar.known-singular-reference",
+            "capability.introduce-and-reidentify-a-belonging"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Mira says the card is missing. Sam already has a card.",
+            "notSure": "Mira",
+            "specific": {
+              "b": "Sam is asking about the book. Follow **saknar** to find the requested item."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Mira"
+            },
+            {
+              "id": "b",
+              "text": "Sam"
+            }
+          ],
+          "capability": "belonging-owner",
+          "dimensionsByAnswer": {
+            "a": {
+              "Selected recipient": "demonstrated"
+            },
+            "b": {
+              "Selected recipient": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.belongings.pool-availability",
+          "lessonId": "lesson.belongings.return-a-belonging",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "You now take over at the other desk. You have the known card and do not have the known book. Send both facts in one or two statements.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag har kortet. Jag har inte boken",
+            "Jag har kortet men jag har inte boken",
+            "Jag har kortet men inte boken",
+            "Jag har inte boken. Jag har kortet",
+            "Jag har kortet. Jag saknar boken",
+            "Jag har kortet men saknar boken",
+            "Jag har kortet men jag saknar boken"
+          ],
+          "linked": [
+            "sv-ha-bc2d586d",
+            "grammar.subject-first-negation",
+            "capability.introduce-and-reidentify-a-belonging"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The written handover can direct each claimant to the correct desk.",
+            "notSure": "Jag har kortet. Jag har inte boken",
+            "specific": {
+              "Jag har boken": "You took over the desk holding the card.",
+              "Jag har boken. Jag saknar kortet": "You took over the desk holding the card.",
+              "Jag saknar kortet": "The card is available at your desk now.",
+              "Jag har inte kortet": "The card is available at your desk now."
+            },
+            "other": "**Jag har kortet. Jag har inte boken.**"
+          },
+          "capability": "belonging-availability",
+          "dimensionsByAnswer": {
+            "jag har kortet jag har inte boken": {
+              "Available item": "demonstrated",
+              "Missing item": "demonstrated",
+              "Used conjunction": "unverified"
+            },
+            "jag har kortet men jag har inte boken": {
+              "Available item": "demonstrated",
+              "Missing item": "demonstrated",
+              "Used conjunction": "demonstrated"
+            },
+            "jag har kortet men inte boken": {
+              "Available item": "demonstrated",
+              "Missing item": "demonstrated",
+              "Used conjunction": "demonstrated"
+            },
+            "jag har inte boken jag har kortet": {
+              "Available item": "demonstrated",
+              "Missing item": "demonstrated",
+              "Used conjunction": "unverified"
+            },
+            "jag har kortet jag saknar boken": {
+              "Available item": "demonstrated",
+              "Missing item": "demonstrated",
+              "Used conjunction": "unverified"
+            },
+            "jag har kortet men saknar boken": {
+              "Available item": "demonstrated",
+              "Missing item": "demonstrated",
+              "Used conjunction": "demonstrated"
+            },
+            "jag har kortet men jag saknar boken": {
+              "Available item": "demonstrated",
+              "Missing item": "demonstrated",
+              "Used conjunction": "demonstrated"
+            },
+            "jag har kortet": {
+              "Available item": "demonstrated",
+              "Missing item": "unverified"
+            },
+            "jag saknar boken": {
+              "Available item": "unverified",
+              "Missing item": "demonstrated"
+            },
+            "jag har inte boken": {
+              "Available item": "unverified",
+              "Missing item": "demonstrated"
+            }
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised returning a belonging using a written note and a claim slip.",
+        "nextRetrieval": "Use known objects for instructions in 4.5, demonstratives in 5.2 and ownership in 8.2."
+      }
+    }
+  ],
+  "reviewBank": [],
+  "participation": {},
+  "reuseConcepts": [
+    "grammar.direct-yes-no-question",
+    "grammar.subject-first-negation"
+  ],
+  "completion": {
+    "heading": "People and things",
+    "body": "You practised reporting a found object, locating it and finding the person who needs it.",
+    "fresh": "In this written handover, you introduced an object and directed the same object to its claimant.",
+    "practice": "Practise another handover with a different item."
+  }
+}

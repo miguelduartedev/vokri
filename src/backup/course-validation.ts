@@ -358,6 +358,7 @@ function remember(
   exposed: Set<string>,
 ) {
   seen.add(course + '/' + exercise + (o.pair ? '/' + o.pair.id : ''));
+  if (o.classification !== 'accepted') exposed.add(course + '/' + exercise);
   if (o.capability && o.classification !== 'accepted')
     exposed.add(JSON.stringify([course, o.capability.turn, o.model]));
 }
@@ -508,7 +509,15 @@ function inspectInteraction(
               : ex.accepted[0];
           const earlier =
             seen.has(key) || exposed.has(JSON.stringify([a.courseId, ex.capability, model]));
-          last = evaluate(lesson, ex, a.revision, ex.id, raw, earlier);
+          last = evaluate(
+            lesson,
+            ex,
+            a.revision,
+            ex.id,
+            raw,
+            earlier,
+            !!ex.nounSupportFrom && exposed.has(a.courseId + '/' + ex.nounSupportFrom),
+          );
         }
         check(equal(outcomeSchema.parse(JSON.parse(row.outcome)), outcomeSchema.parse(last)));
         remember(a.courseId, ex.id, last, seen, exposed);

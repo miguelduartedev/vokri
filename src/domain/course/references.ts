@@ -144,17 +144,8 @@ export function referenceIndex(
         const key = occurrence(target, form, sense);
         const met = seen.has(JSON.stringify([lesson.id, step.id, key]));
         const word = unit.vocabulary.find((w) => w.wordId === target);
-        if (word && met && word.role !== 'support' && getVocabularyItem(word))
-          add(
-            key,
-            'vocabulary',
-            form,
-            sense,
-            true,
-            step.blocks,
-            target,
-            role === 'support' ? undefined : role,
-          );
+        if (word && met && role !== 'support' && getVocabularyItem(word))
+          add(key, 'vocabulary', form, sense, true, step.blocks, target, role);
         if (target.startsWith('grammar.'))
           add(
             target,
