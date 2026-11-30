@@ -61,7 +61,12 @@ export class CourseStore {
       lessonId ?? null,
       lessonId ?? null,
     )[0];
-    return row && { ...row, checkpoint: checkpointSchema.parse(JSON.parse(row.checkpoint)) };
+    return (
+      row && {
+        ...row,
+        checkpoint: checkpointSchema.parse(JSON.parse(row.checkpoint)),
+      }
+    );
   }
   completed(language: LearningLanguage) {
     return new Set(
@@ -87,7 +92,7 @@ export class CourseStore {
       ) ?? units[units.length - 1]
     );
   }
-  freshCheckpoint(attempt: Attempt) {
+  freshCheckpoint(attempt: Attempt, separateTurn?: string) {
     const { lesson } = resolveLesson(attempt.languageId, attempt.lessonId);
     const step = lesson.steps.find((s) => s.id === attempt.checkpoint.stepId);
     if (attempt.status !== 'completed' || step?.kind !== 'checkpoint') return false;
@@ -97,13 +102,15 @@ export class CourseStore {
       attempt.id,
       step.id,
     );
-    return route
-      .filter(
-        (id) =>
-          !step.freshTurns ||
-          step.freshTurns.includes(lesson.exercises.find((e) => e.id === id)!.capability ?? ''),
-      )
-      .every((id) => {
+    const sampled = route.filter((id) => {
+      const turn = lesson.exercises.find((e) => e.id === id)!.capability ?? '';
+      return separateTurn
+        ? turn === separateTurn
+        : !step.freshTurns || step.freshTurns.includes(turn);
+    });
+    return (
+      sampled.length > 0 &&
+      sampled.every((id) => {
         const row = rows.find((r) => r.exerciseId === id);
         if (!row) return false;
         const result = outcomeSchema.parse(JSON.parse(row.outcome));
@@ -112,7 +119,8 @@ export class CourseStore {
           !result.assisted &&
           !result.assistedDimensions?.length
         );
-      });
+      })
+    );
   }
   encounters(language: LearningLanguage) {
     return this.db.getAllSync<Encounter>(
@@ -289,12 +297,22 @@ export class CourseStore {
     });
   }
   latest(attempt: Attempt, exerciseId: string): Submission | undefined {
-    const row = this.db.getAllSync<{ raw: string | null; outcome: string; responseNumber: number }>(
+    const row = this.db.getAllSync<{
+      raw: string | null;
+      outcome: string;
+      responseNumber: number;
+    }>(
       'SELECT raw,outcome,responseNumber FROM course_submissions WHERE attemptId=? AND exerciseId=? ORDER BY responseNumber DESC LIMIT 1',
       attempt.id,
       exerciseId,
     )[0];
-    return row && { ...row, exerciseId, outcome: outcomeSchema.parse(JSON.parse(row.outcome)) };
+    return (
+      row && {
+        ...row,
+        exerciseId,
+        outcome: outcomeSchema.parse(JSON.parse(row.outcome)),
+      }
+    );
   }
   private match(expected: Attempt) {
     const current = this.current(expected.languageId);
@@ -422,13 +440,14 @@ export class CourseStore {
               ex.capability ?? null,
               model,
             ).length > 0;
-          const nounSupported =
-            !!ex.nounSupportFrom &&
+          const supportSource = ex.supportFrom?.exerciseId ?? ex.nounSupportFrom;
+          const priorSupport =
+            !!supportSource &&
             this.db.getAllSync(
               "SELECT 1 FROM course_submissions WHERE exerciseId=? AND json_extract(outcome,'$.classification') != 'accepted' LIMIT 1",
-              ex.nounSupportFrom,
+              supportSource,
             ).length > 0;
-          result = evaluate(lesson, ex, a.revision, ex.id, raw, seen, nounSupported);
+          result = evaluate(lesson, ex, a.revision, ex.id, raw, seen, priorSupport);
         }
         this.db.runSync(
           'INSERT INTO course_submissions VALUES(?,?,?,?,?,?,?,?,?,?)',

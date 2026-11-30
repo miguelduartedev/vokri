@@ -147,6 +147,7 @@ function Interaction({
   const cp = a.checkpoint,
     { lesson } = unit;
   const [draft, setDraft] = useState(cp.draft);
+  const [reference, setReference] = useState<string>();
   const complete = a.status === 'completed';
   const interact = useStudyActivity(a.languageId, !complete && !pause ? 'course' : undefined, a.id);
   const summary = complete ? course.completionDetails(a) : undefined;
@@ -199,6 +200,7 @@ function Interaction({
   const copy = unitCompletionCopy(unit.language, unit.unitId);
 
   const fresh = unitDone && copy.fresh && course.freshCheckpoint(a);
+  const separateTurn = copy.independentTurn;
   const practiceAction =
     step.kind === 'checkpoint' && step.routes?.alternateInPractice && !fresh
       ? copy.practice
@@ -361,6 +363,9 @@ function Interaction({
               {unitDone && copy.fresh && !practiceAction && (
                 <Type>{fresh ? copy.fresh : copy.practice}</Type>
               )}
+              {unitDone && separateTurn && course.freshCheckpoint(a, separateTurn.turn) && (
+                <Type>{separateTurn.copy}</Type>
+              )}
               {!!summary?.forms.length && (
                 <Surface>
                   <Type variant="label">Words and expressions you met</Type>
@@ -370,6 +375,23 @@ function Interaction({
               <Type color={colors.secondary}>
                 Lesson {position.unit}.{position.lesson} · {summary?.count} exercises practised
               </Type>
+              {unitDone &&
+                copy.references?.map(({ title, lines }) => (
+                  <View key={title} style={{ gap: 6 }}>
+                    <Button
+                      variant="secondary"
+                      label={reference === title ? 'Close ' + title : title}
+                      onPress={() => setReference(reference === title ? undefined : title)}
+                    />
+                    {reference === title && (
+                      <Surface>
+                        {lines.map((line) => (
+                          <Type key={line}>{line}</Type>
+                        ))}
+                      </Surface>
+                    )}
+                  </View>
+                ))}
             </>
           ) : (
             <>
@@ -390,7 +412,7 @@ function Interaction({
                     ?.filter((id) => step.facts?.[id])
                     .map((id) => (
                       <Type variant="caption" key={id}>
-                        {step.facts![id]}
+                        {emphasis(step.facts![id])}
                       </Type>
                     ))}
                 </View>
