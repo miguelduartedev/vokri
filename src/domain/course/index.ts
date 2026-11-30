@@ -3,6 +3,7 @@ import swedish from '../../content/course/sv-hello.json';
 import fiHello from '../../content/course/fi-hello-unit.json';
 import svHello from '../../content/course/sv-hello-unit.json';
 import fiPeople from '../../content/course/fi-people-and-things.json';
+import svProfiles from '../../content/course/sv-who-are-you.json';
 import type { LearningLanguage } from '../languages';
 import { unitSchema, exerciseSchema, type CourseUnit } from './schema';
 
@@ -10,7 +11,7 @@ const openings = { fi: finnish, sv: swedish };
 const hello = { fi: fiHello, sv: svHello };
 const manifests = {
   fi: { revision: 4, following: [fiPeople] },
-  sv: { revision: 3, following: [] },
+  sv: { revision: 4, following: [svProfiles] },
 };
 type Completion = { heading: string; body: string; fresh?: string; practice?: string };
 type UnitPackage = {

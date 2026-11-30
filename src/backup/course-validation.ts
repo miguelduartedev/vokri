@@ -1,6 +1,9 @@
 import { z } from 'zod';
 import { introductionForms, resolveLesson } from '../domain/course';
 import {
+  assessedPair,
+  checkpointRoutes,
+  parallelRoute,
   checkpointSchema,
   evaluate,
   evaluatePair,
@@ -51,10 +54,6 @@ export function inspectCourse(db: Reader) {
       .length,
   );
   check(
-    !db.getAllSync(`SELECT 1 FROM lesson_attempts a WHERE (a.status='completed' AND COALESCE(json_extract(a.checkpoint,'$.variant'),'')!='library') != EXISTS
-    (SELECT 1 FROM course_completions c WHERE c.attemptId=a.id) LIMIT 1`).length,
-  );
-  check(
     !db.getAllSync(`SELECT 1 FROM course_completions c JOIN lesson_attempts a ON a.id=c.attemptId
     WHERE c.completedAt!=a.updatedAt LIMIT 1`).length,
   );
@@ -73,8 +72,29 @@ export function inspectCourse(db: Reader) {
     const cp = checkpointSchema.parse(JSON.parse(a.checkpoint));
     check(lesson.prerequisites.every((id) => previousCompletions.has(a.courseId + '/' + id)));
     const completionKey = a.courseId + '/' + a.lessonId;
-    if (cp.variant === 'library') check(previousCompletions.has(completionKey));
-    else {
+    const final = lesson.steps.at(-1);
+    const alternate = parallelRoute(final, cp.variant);
+    if (cp.practice)
+      check(
+        cp.version === 2 &&
+          cp.variant &&
+          final?.kind === 'checkpoint' &&
+          final.routes?.alternateInPractice &&
+          cp.stepId === final.id,
+      );
+    const practice = cp.practice || alternate;
+    const completion = db.getAllSync('SELECT 1 FROM course_completions WHERE attemptId=?', a.id);
+    check(completion.length === Number(a.status === 'completed' && !practice));
+    if (cp.variant)
+      check(
+        final?.kind === 'checkpoint' &&
+          final.parallel &&
+          (alternate || cp.variant === checkpointRoutes(final).primary.id),
+      );
+    if (practice) {
+      check(previousCompletions.has(completionKey));
+      if (final?.kind === 'checkpoint' && final.routes?.alternateInPractice) check(cp.practice);
+    } else {
       check(!previousCompletions.has(completionKey));
       if (a.status === 'completed') previousCompletions.add(completionKey);
     }
@@ -356,13 +376,21 @@ function inspectInteraction(
   check(cursor >= 0);
   const step = steps[cursor];
   const route = step.kind === 'checkpoint' && step.parallel;
-  check(route ? !!cp.variant : cp.variant === undefined);
+  check(
+    route && step.kind === 'checkpoint'
+      ? cp.variant === checkpointRoutes(step).primary.id || parallelRoute(step, cp.variant)
+      : cp.variant === undefined,
+  );
   const children =
-    step.kind === 'checkpoint' ? (cp.variant === 'library' ? step.parallel! : step.children) : [];
+    step.kind === 'checkpoint'
+      ? parallelRoute(step, cp.variant)
+        ? step.parallel!
+        : step.children
+      : [];
   check(cp.child < (children.length || 1));
   const staged = step.kind === 'checkpoint' && (route || step.facts);
   check(equal(cp.disclosed, staged ? children.slice(0, cp.child) : undefined));
-  const start = cp.variant === 'library' ? steps.length - 1 : 0;
+  const start = cp.practice || parallelRoute(step, cp.variant) ? steps.length - 1 : 0;
   check(cursor >= start);
   check(
     !done ||
@@ -417,7 +445,7 @@ function inspectInteraction(
       );
     const childIds =
       st.kind === 'checkpoint'
-        ? cp.variant === 'library'
+        ? parallelRoute(st, cp.variant)
           ? st.parallel!
           : st.children
         : st.kind === 'exercise'
@@ -468,8 +496,8 @@ function inspectInteraction(
         const key = a.courseId + '/' + ex.id;
         if (ex.kind === 'matching') {
           check(raw !== null);
-          const { first } = pairAnswer.parse(JSON.parse(raw));
-          const pair = ex.pairs.find((p) => p[first.side] === first.id);
+          const { first, second } = pairAnswer.parse(JSON.parse(raw));
+          const pair = assessedPair(ex, first, second);
           check(pair);
           last = evaluatePair(ex, replay, raw, a.revision, priorSeen.has(key + '/' + pair.id));
           replay.board = applyPair(ex, replay, last);

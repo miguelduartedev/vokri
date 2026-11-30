@@ -1,6 +1,9 @@
 import type { Encounter } from '../domain/course/references';
 import { openingUnit, resolveLesson, courseLessons, introductionForms } from '../domain/course';
 import {
+  nextPracticeRoute,
+  parallelRoute,
+  assessedPair,
   checkpointSchema,
   evaluatePair,
   applyPair,
@@ -85,18 +88,27 @@ export class CourseStore {
     );
   }
   freshCheckpoint(attempt: Attempt) {
-    const rows = this.db.getAllSync<{ outcome: string; responseNumber: number }>(
-      'SELECT outcome,responseNumber FROM course_submissions WHERE attemptId=? AND stepId=?',
+    const { lesson } = resolveLesson(attempt.languageId, attempt.lessonId);
+    const step = lesson.steps.find((s) => s.id === attempt.checkpoint.stepId);
+    if (attempt.status !== 'completed' || step?.kind !== 'checkpoint') return false;
+    const route = parallelRoute(step, attempt.checkpoint.variant) ? step.parallel! : step.children;
+    const rows = this.db.getAllSync<{ exerciseId: string; outcome: string }>(
+      'SELECT exerciseId,outcome FROM course_submissions WHERE attemptId=? AND stepId=? AND responseNumber=1',
       attempt.id,
-      attempt.checkpoint.stepId,
+      step.id,
     );
-    return (
-      rows.length === 7 &&
-      rows.every((r) => {
-        const o = outcomeSchema.parse(JSON.parse(r.outcome));
-        return r.responseNumber === 1 && o.capability?.result === 'demonstrated' && !o.assisted;
-      })
-    );
+    return route
+      .filter(
+        (id) =>
+          !step.freshTurns ||
+          step.freshTurns.includes(lesson.exercises.find((e) => e.id === id)!.capability ?? ''),
+      )
+      .every((id) => {
+        const row = rows.find((r) => r.exerciseId === id);
+        if (!row) return false;
+        const result = outcomeSchema.parse(JSON.parse(row.outcome));
+        return result.capability?.result === 'demonstrated' && !result.assisted;
+      });
   }
   encounters(language: LearningLanguage) {
     return this.db.getAllSync<Encounter>(
@@ -228,16 +240,28 @@ export class CourseStore {
           throw new Error('This lesson has changed. Restart explicitly.');
         this.db.runSync("UPDATE lesson_attempts SET status='superseded' WHERE id=?", current.id);
       }
-      const library =
-        practice || (current?.checkpoint.variant === 'library' && options.restartId === current.id);
+      // Older Hello practice cursors already identify their practice route by variant.
+      const resumePractice =
+        current &&
+        options.restartId === current.id &&
+        (current.checkpoint.practice || parallelRoute(final, current.checkpoint.variant));
+      const route =
+        final?.kind === 'checkpoint' && (practice || resumePractice)
+          ? practice
+            ? nextPracticeRoute(final, current?.checkpoint.variant).id
+            : current?.checkpoint.variant
+          : undefined;
       const now = this.now(),
         cp = enterStep(
           unit.lesson,
-          library ? final!.id : unit.lesson.steps[0].id,
+          route ? final!.id : unit.lesson.steps[0].id,
           0,
           [],
           [],
-          library ? 'library' : undefined,
+          route,
+          route && final?.kind === 'checkpoint' && final.routes?.alternateInPractice
+            ? true
+            : undefined,
         );
       const { id } = this.db.getAllSync<{ id: string }>('SELECT lower(hex(randomblob(16))) id')[0];
       this.db.runSync(
@@ -363,8 +387,8 @@ export class CourseStore {
             };
             raw = JSON.stringify({ first, second: null });
           } else if (!pairRaw) throw Error('Select a pair.');
-          const first = JSON.parse(raw).first as Endpoint;
-          const pair = ex.pairs.find((p) => p[first.side] === first.id)!;
+          const { first, second } = JSON.parse(raw);
+          const pair = assessedPair(ex, first, second)!;
           const past =
             this.db.getAllSync(
               "SELECT 1 FROM course_submissions s JOIN lesson_attempts a ON a.id=s.attemptId WHERE a.languageId=? AND a.courseId=? AND a.id!=? AND s.exerciseId=? AND json_extract(outcome,'$.pair.id')=? LIMIT 1",
@@ -424,14 +448,22 @@ export class CourseStore {
         if (ex?.kind === 'matching' && cp.board!.resolved.length < ex.pairs.length) {
           cp = { ...cp, pending: false };
         } else if (step.kind === 'checkpoint' && cp.child + 1 < step.children.length) {
-          cp = enterStep(lesson, step.id, cp.child + 1, cp.acknowledged, cp.skipped, cp.variant);
+          cp = enterStep(
+            lesson,
+            step.id,
+            cp.child + 1,
+            cp.acknowledged,
+            cp.skipped,
+            cp.variant,
+            cp.practice,
+          );
         } else {
           const acknowledged = [...cp.acknowledged, step.id];
           const skipped = action.type === 'skip' ? [...cp.skipped, step.id] : cp.skipped;
           if (index === lesson.steps.length - 1) {
             status = 'completed';
             cp = { ...cp, pending: false, acknowledged, skipped };
-            if (cp.variant !== 'library')
+            if (!cp.practice && !parallelRoute(step, cp.variant))
               this.db.runSync(
                 'INSERT INTO course_completions VALUES(?,?,?,?,?,?)',
                 a.languageId,

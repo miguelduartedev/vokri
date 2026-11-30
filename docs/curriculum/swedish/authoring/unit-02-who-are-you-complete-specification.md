@@ -1,6 +1,6 @@
 # Swedish A1 Foundations · Who are you?
 
-**Course** `course.sv` · **Stage** `stage.a1-foundations` · **Unit** `unit.personal-profiles` · **Authoring revision** 1.1 · **Editorial status** `needs_review` for every record; reviewer and approval date unassigned.
+**Course** `course.sv` · **Stage** `stage.a1-foundations` · **Unit** `unit.personal-profiles` · **Authoring revision** 1.2 · **Editorial status** `needs_review` for every record; reviewer and approval date unassigned.
 
 **I can ask a basic personal question and correct a wrong detail.**
 
@@ -259,7 +259,7 @@ Two walkers are writing one note together. Both come from Sala and now live in L
 
 **Accept** · Vi kommer från Sala<br>
 **Confirm** · The note tells the group where both walkers come from.<br>
-**Feedback** · Vi bor i Lund → That is their home. Vi kommer från Lund → Lund is their home on this card. Other → **Vi kommer från Sala.**<br>
+**Feedback** · Vi bor i Lund → That is their home. Vi kommer från Lund → Lund is their home on this card. Vi kommer fran Sala → Keep **å** in **från**. Other → **Vi kommer från Sala.**<br>
 **Linked** · vi komma från origin · **Scored** · origin
 
 **new-person-new-place** · `exercise` → `ex.personal-profiles.new-person-new-place` · `text_input`
@@ -570,7 +570,7 @@ The organiser double-checks the old home entry, Lund. Write one full sentence ex
 
 **Accept** · Liv bor inte i Lund / Hon bor inte i Lund<br>
 **Confirm** · The old home claim is explicitly denied.<br>
-**Feedback** · Hon bor i Lund → This confirms the old entry. Hon inte bor i Lund → Put **inte** after **bor** here. Hon bor i Sala → That supplies the true home. This turn asks for the negative about Lund. Other → **Liv bor inte i Lund.**<br>
+**Feedback** · Hon bor i Lund → This confirms the old entry. Hon inte bor i Lund → Put **inte** after **bor** here. Hon bor i Sala → That supplies the true home. This turn asks for the negative about Lund. Liv bor inte i Sala → The negative is in place. Deny the old home entry about Lund. Other → **Liv bor inte i Lund.**<br>
 **Linked** · negation bo inte profile-check · **Scored** · —
 
 ### Library volunteers checkpoint form
@@ -619,7 +619,7 @@ Now explicitly deny the old origin entry in a full sentence. Begin with Amir or 
 
 **Accept** · Amir kommer inte från Skara / Han kommer inte från Skara<br>
 **Confirm** · The old origin claim has been ruled out.<br>
-**Feedback** · Han bor inte i Skara → That denies his actual home. Han inte kommer från Skara → Put **inte** after **kommer**. Han kommer från Skara → The negation is missing. Other → **Han kommer inte från Skara.**<br>
+**Feedback** · Han bor inte i Skara → That denies his actual home. Han inte kommer från Skara → Put **inte** after **kommer**. Han kommer från Skara → The negation is missing. Amir kommer inte från Falun → The negative is in place. Deny the old origin entry about Skara. Other → **Han kommer inte från Skara.**<br>
 **Linked** · negation komma från inte profile-check · **Scored** · —
 
 **Lesson complete** · “You practised introducing someone and correcting the organiser’s record.”<br>

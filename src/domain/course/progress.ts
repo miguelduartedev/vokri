@@ -10,6 +10,11 @@ export interface EvidenceRow {
   createdAt: number;
 }
 const capabilityNames: Record<string, string> = {
+  'profile-ask': 'Ask for a missing personal detail',
+  'profile-read': 'Read a volunteer’s reply',
+  'profile-introduce': 'Introduce a volunteer to a colleague',
+  'profile-replace': 'Correct a profile field',
+  'profile-deny': 'Deny the old profile entry',
   'two-fact-introduction': 'Write a language and location introduction',
   'checkpoint-refer-back': 'Refer back to a known item',
   'checkpoint-who': 'Build a person question',
@@ -36,7 +41,7 @@ const capabilityNames: Record<string, string> = {
 };
 function describe(row: EvidenceRow, ex: Exercise) {
   const o = row.outcome,
-    model = '“' + o.model + '”',
+    model = '“' + o.model.replace(/\*\*/g, '') + '”',
     written = '“' + row.raw + '”';
   if (o.classification === 'not_sure') return 'You revealed the example ' + model + '.';
   if (o.classification === 'alternative')
@@ -58,6 +63,10 @@ function describe(row: EvidenceRow, ex: Exercise) {
   }
   if (o.awareness)
     return 'You noticed a pattern in a written example' + (o.assisted ? ' with support.' : '.');
+  if (o.capability?.turn === 'profile-introduce' && !o.assisted)
+    return 'You wrote ' + written + ' using the displayed profile and reply.';
+  if (o.capability?.turn === 'profile-replace' && !o.assisted)
+    return 'You supplied ' + written + ' for the incorrect field using the profile.';
   if (o.pair?.forced) return 'You completed the last available pair, ' + model + '.';
   if (o.capability?.turn === 'your-badge' && ex.kind === 'text_input')
     return (

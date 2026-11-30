@@ -72,13 +72,14 @@ function Words({
           Words from your course.
         </Type>
         <Type>
-          {rows.length} {rows.length === 1 ? 'word' : 'words'} introduced in {unit.unitTitle}.
+          {rows.length} {rows.length === 1 ? 'word' : 'words'} reached in {unit.unitTitle}
+          {/[.!?]$/.test(unit.unitTitle) ? '' : '.'}
         </Type>
         <SearchField query={query} change={change} label="Search course words" />
         {filtered.map(({ item, forms }) => (
           <View key={item.wordId} style={{ gap: 8, paddingBottom: 12 }}>
             <ActionRow
-              title={item.displayForm}
+              title={forms.length === 1 ? forms[0].title : item.displayForm}
               detail={'Cards · ' + item.english}
               onPress={() => open(item)}
             />
@@ -94,7 +95,9 @@ function Words({
               <Button
                 variant="secondary"
                 label="Add to Cards"
-                accessibilityLabel={'Add ' + item.displayForm + ' to Cards'}
+                accessibilityLabel={
+                  'Add ' + (forms.length === 1 ? forms[0].title : item.displayForm) + ' to Cards'
+                }
                 onPress={() =>
                   run(() => {
                     store.enrol(language, [item.wordId]);

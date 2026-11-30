@@ -1807,6 +1807,16 @@
             "ex.first-meetings.library-your-badge": "Your badge · Olle",
             "ex.first-meetings.library-read-the-reply": "Visitor · Nils",
             "ex.first-meetings.library-identify-the-person": "Clarified badge · Nils Lind"
+          },
+          "routes": {
+            "primary": {
+              "id": "workshop",
+              "label": "Workshop"
+            },
+            "parallel": {
+              "id": "library",
+              "label": "Library"
+            }
           }
         }
       ],

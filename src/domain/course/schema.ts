@@ -3,6 +3,13 @@ import { getVocabularyItem } from '../vocabulary/registry';
 
 const text = z.string().trim().min(1);
 const ids = z.array(text);
+export const checkpointVariant = z.enum([
+  'workshop',
+  'library',
+  'ceramics-studio',
+  'library-volunteers',
+]);
+const namedRoute = z.object({ id: checkpointVariant, label: text });
 const block = z.object({
   kind: z.enum(['heading', 'example', 'text']),
   text,
@@ -33,6 +40,14 @@ const step = z.discriminatedUnion('kind', [
     linked: ids,
     children: ids.min(1),
     parallel: ids.min(1).optional(),
+    routes: z
+      .object({
+        primary: namedRoute,
+        parallel: namedRoute,
+        alternateInPractice: z.literal(true).optional(),
+      })
+      .optional(),
+    freshTurns: ids.min(1).optional(),
     facts: z.record(text, text).optional(),
   }),
 ]);
@@ -95,6 +110,7 @@ export const exerciseSchema = z.discriminatedUnion('kind', [
   }),
   exercise.extend({
     kind: z.literal('matching'),
+    feedbackSide: z.literal('left').optional(),
     showBoardSummary: z.boolean().optional(),
     capacity: z.int().min(1).max(12),
     pairs: z
@@ -270,6 +286,16 @@ export function validateUnit(unit: CourseUnit) {
     if (s.kind === 'checkpoint') {
       if (s.parallel && s.parallel.length !== s.children.length)
         throw Error('Unequal checkpoint routes');
+      if (!!s.routes !== !!s.parallel || (s.routes && s.routes.primary.id === s.routes.parallel.id))
+        throw Error('Invalid checkpoint routes');
+      if (s.freshTurns) {
+        unique(s.freshTurns, 'completion turn');
+        for (const route of [s.children, ...(s.parallel ? [s.parallel] : [])]) {
+          const turns = route.map((id) => lesson.exercises.find((e) => e.id === id)?.capability);
+          if (!s.freshTurns.every((turn) => turns.filter((t) => t === turn).length === 1))
+            throw Error('Unresolved checkpoint completion turn');
+        }
+      }
       const routeIds = [...s.children, ...(s.parallel ?? [])];
       if (Object.keys(s.facts ?? {}).some((id) => !routeIds.includes(id)))
         throw Error('Unknown disclosure turn');

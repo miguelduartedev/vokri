@@ -1,0 +1,3098 @@
+{
+  "language": "sv",
+  "courseId": "course.sv",
+  "stageId": "stage.a1-foundations",
+  "unitId": "unit.personal-profiles",
+  "unitTitle": "Who are you?",
+  "source": {
+    "manuscript": "docs/curriculum/swedish/authoring/unit-02-who-are-you-complete-specification.md",
+    "manuscriptRevision": "1.2",
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri Swedish profile manuscript and curated Swedish vocabulary registry."
+  },
+  "vocabulary": [
+    {
+      "languageId": "sv",
+      "wordId": "sv-han-e9ef68b8",
+      "form": "han",
+      "sense": "he, the person described",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-hon-080b381c",
+      "form": "hon",
+      "sense": "she, the person described",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-de-ac9863ae",
+      "form": "de",
+      "sense": "they, the people acting",
+      "role": "recognition"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-vara-a02d9458",
+      "form": "är",
+      "sense": "to be, identifying a person or describing their state",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-van-2a3e2125",
+      "form": "en vän",
+      "sense": "friend",
+      "role": "recognition"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-larare-dfe1faf3",
+      "form": "lärare",
+      "sense": "teacher, as an occupation",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-lakare-cd591a75",
+      "form": "läkare",
+      "sense": "doctor, as an occupation",
+      "role": "recognition"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-jobba-c1819b20",
+      "form": "jobbar",
+      "sense": "to work, at one's job",
+      "role": "recognition"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-vi-37a00f07",
+      "form": "vi",
+      "sense": "we, including the speaker",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-komma-049d99ec",
+      "form": "kommer",
+      "sense": "to come from a place of origin",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-bo-fa2044ca",
+      "form": "bor",
+      "sense": "to live in a place",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-har-29eb189e",
+      "form": "här",
+      "sense": "here, at this place",
+      "role": "recognition"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-i-8cdec221",
+      "form": "i",
+      "sense": "in a town or country",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-fran-01deced6",
+      "form": "från",
+      "sense": "from a place of origin",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-stad-5bcbf886",
+      "form": "en stad",
+      "sense": "town or city",
+      "role": "recognition"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-land-a5e04983",
+      "form": "ett land",
+      "sense": "country of origin",
+      "role": "recognition"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-ni-28fcfa64",
+      "form": "ni",
+      "sense": "you, addressing several people",
+      "role": "recognition"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-var-8c299951",
+      "form": "var",
+      "sense": "where, asking for a location",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-prata-2282b2d0",
+      "form": "pratar",
+      "sense": "to speak a language",
+      "role": "recognition"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-tala-0c761132",
+      "form": "talar",
+      "sense": "to speak a language",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "talar",
+          "sense": "to speak a language"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-sprak-af822762",
+      "form": "ett språk",
+      "sense": "language",
+      "role": "recognition"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-svenska-a18e2802",
+      "form": "svenska",
+      "sense": "Swedish, the language",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-engelska-c27983e0",
+      "form": "engelska",
+      "sense": "English, the language",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-inte-5626e0a3",
+      "form": "inte",
+      "sense": "not, negating a statement",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-nej-0c6a1a70",
+      "form": "nej",
+      "sense": "no, rejecting a detail",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-ratt-9cf56b46",
+      "form": "rätt",
+      "sense": "correct, of a profile detail",
+      "role": "production"
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-fel-d468739d",
+      "form": "ett fel",
+      "sense": "a mistake in a record",
+      "role": "recognition"
+    }
+  ],
+  "reuseVocabulary": [
+    "sv-bra-99a1758c",
+    "sv-du-50c060fc",
+    "sv-efternamn-5da1abc2",
+    "sv-fornamn-556ddc1e",
+    "sv-heta-4e28a655",
+    "sv-igen-1e1a515e",
+    "sv-ja-c9c9672b",
+    "sv-jag-f0c08efd",
+    "sv-namn-3fcf931a",
+    "sv-tack-31604781"
+  ],
+  "phrases": [
+    {
+      "id": "phrase.give-an-occupation",
+      "expression": "Jag är lärare.",
+      "english": "I’m a teacher.",
+      "role": "production"
+    },
+    {
+      "id": "phrase.give-a-home-town",
+      "expression": "Jag bor i …",
+      "english": "I live in …",
+      "role": "production"
+    },
+    {
+      "id": "phrase.give-a-place-of-origin",
+      "expression": "Jag kommer från …",
+      "english": "I come from …",
+      "role": "production"
+    },
+    {
+      "id": "phrase.ask-about-a-language",
+      "expression": "Talar du svenska?",
+      "english": "Do you speak Swedish?",
+      "role": "production"
+    },
+    {
+      "id": "phrase.ask-where-someone-lives",
+      "expression": "Var bor du?",
+      "english": "Where do you live?",
+      "role": "production"
+    }
+  ],
+  "reusePhrases": [
+    "phrase.ask-how-someone-feels",
+    "phrase.ask-someones-name",
+    "phrase.give-your-name",
+    "phrase.request-a-repeat"
+  ],
+  "concepts": [
+    {
+      "id": "grammar.direct-yes-no-question",
+      "expression": "Du talar svenska. → Talar du svenska?",
+      "english": "Ask one person for confirmation.",
+      "role": "production"
+    },
+    {
+      "id": "grammar.subject-first-negation",
+      "expression": "Jag bor inte i Lund.",
+      "english": "Deny a claim in a subject-first statement with one verb.",
+      "role": "production"
+    },
+    {
+      "id": "capability.ask-and-correct-a-profile",
+      "expression": "Ask for a missing detail and correct a profile.",
+      "english": "Written profile exchange",
+      "role": "support"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson.personal-profiles.read-a-profile",
+      "title": "Identify a classmate from a profile",
+      "revision": 1,
+      "minutes": [
+        7,
+        10
+      ],
+      "objective": "Tell another volunteer who someone is and what they do.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.first-meetings.meet-a-new-partner"
+      ],
+      "steps": [
+        {
+          "id": "step.personal-profiles.open-the-workshop",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.open-the-workshop"
+        },
+        {
+          "id": "step.personal-profiles.names-and-work",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-vara-a02d9458",
+            "sv-larare-dfe1faf3",
+            "sv-hon-080b381c",
+            "sv-han-e9ef68b8",
+            "sv-lakare-cd591a75"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "At the workshop, Sam writes **Jag är lärare.** “I’m a teacher.” Sam uses **han** (“he”). You can tell a colleague **Han är lärare.** Isa uses **hon** (“she”). Her line is **Hon är läkare.** “She’s a doctor.”"
+            }
+          ],
+          "encounters": [
+            "sv-vara-a02d9458",
+            "sv-larare-dfe1faf3",
+            "sv-hon-080b381c",
+            "sv-han-e9ef68b8",
+            "sv-lakare-cd591a75"
+          ]
+        },
+        {
+          "id": "step.personal-profiles.plain-job-label",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "phrase.give-an-occupation",
+            "sv-vara-a02d9458",
+            "sv-larare-dfe1faf3"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "To give someone’s job in this pattern, use **är** followed by the job itself: **Jag är lärare. Hon är lärare.** English uses “a teacher” here. In this simple Swedish job description, say **lärare** on its own."
+            }
+          ],
+          "encounters": [
+            "phrase.give-an-occupation"
+          ]
+        },
+        {
+          "id": "step.personal-profiles.which-volunteer",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.which-volunteer"
+        },
+        {
+          "id": "step.personal-profiles.read-the-group-note",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-van-2a3e2125",
+            "sv-de-ac9863ae",
+            "sv-jobba-c1819b20"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**En vän** means “a friend”. The organiser points to two people at work: **De jobbar.** “They’re working.” **De** is the group, and **jobbar** tells you they work. A name or an occupation by itself doesn’t tell you who is someone’s friend."
+            }
+          ],
+          "encounters": [
+            "sv-van-2a3e2125",
+            "sv-de-ac9863ae",
+            "sv-jobba-c1819b20"
+          ]
+        },
+        {
+          "id": "step.personal-profiles.decode-a-note",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.decode-a-note"
+        },
+        {
+          "id": "step.personal-profiles.find-the-friend",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.find-the-friend"
+        },
+        {
+          "id": "step.personal-profiles.label-a-profile",
+          "required": true,
+          "kind": "phrase_intro",
+          "linked": [
+            "sv-namn-3fcf931a",
+            "phrase.give-your-name"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "At registration you read **Namn** (“Name”). Now you’re making a profile for someone else. Above “Eli Berg”, write the heading **Namn**. **Förnamn** asks just for the given name and **Efternamn** for the family name."
+            }
+          ],
+          "encounters": [
+            "sv-namn-3fcf931a"
+          ],
+          "promotions": [
+            "sv-namn-3fcf931a"
+          ]
+        },
+        {
+          "id": "step.personal-profiles.prepare-the-heading",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.prepare-the-heading"
+        },
+        {
+          "id": "step.personal-profiles.report-his-job",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.report-his-job"
+        },
+        {
+          "id": "step.personal-profiles.change-the-speaker",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.change-the-speaker"
+        },
+        {
+          "id": "step.personal-profiles.make-a-fresh-label",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.make-a-fresh-label"
+        },
+        {
+          "id": "step.personal-profiles.introduce-the-volunteer",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.introduce-the-volunteer"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.personal-profiles.open-the-workshop",
+          "lessonId": "lesson.personal-profiles.read-a-profile",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "written recall",
+          "prompt": "Your badge reads **Eli**. Give your own name with the full naming turn from the first meeting.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag heter Eli",
+            "Hej jag heter Eli"
+          ],
+          "linked": [
+            "phrase.give-your-name",
+            "sv-jag-f0c08efd",
+            "sv-heta-4e28a655"
+          ],
+          "scored": [
+            "phrase.give-your-name"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The other volunteers now know your name.",
+            "notSure": "Jag heter Eli",
+            "specific": {},
+            "otherValidForm": {
+              "Eli": "That identifies you. This rehearsal asks for the full name turn."
+            },
+            "other": "Put **Jag heter** before Eli."
+          }
+        },
+        {
+          "id": "ex.personal-profiles.which-volunteer",
+          "lessonId": "lesson.personal-profiles.read-a-profile",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "One introduction says **Jag är läkare** and another says **Jag är lärare**. Which introduction names a doctor?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-larare-dfe1faf3",
+            "sv-lakare-cd591a75"
+          ],
+          "scored": [
+            "sv-lakare-cd591a75"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "**Läkare** names the doctor.",
+            "notSure": "Jag är läkare",
+            "specific": {
+              "a": "**Lärare** names the teacher. Look for the k in **läkare**."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Jag är lärare"
+            },
+            {
+              "id": "b",
+              "text": "Jag är läkare"
+            }
+          ]
+        },
+        {
+          "id": "ex.personal-profiles.decode-a-note",
+          "lessonId": "lesson.personal-profiles.read-a-profile",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "pair recognition",
+          "prompt": "Match each highlighted part of the organiser’s note to its meaning.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a",
+            "b",
+            "c"
+          ],
+          "linked": [
+            "sv-van-2a3e2125",
+            "sv-de-ac9863ae",
+            "sv-jobba-c1819b20"
+          ],
+          "scored": [
+            "sv-van-2a3e2125",
+            "sv-de-ac9863ae",
+            "sv-jobba-c1819b20"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You can identify a relationship and say what a group is doing when reading the note.",
+            "notSure": "Review the meanings of the three highlighted entries.",
+            "specific": {}
+          },
+          "capacity": 3,
+          "feedbackSide": "left",
+          "showBoardSummary": true,
+          "pairs": [
+            {
+              "id": "a",
+              "left": "a",
+              "right": "y",
+              "leftText": "**en vän**",
+              "rightText": "a friend",
+              "target": "sv-van-2a3e2125",
+              "sense": "a friend",
+              "feedback": "The label identifies a friend.",
+              "reveal": "**en vän** — a friend"
+            },
+            {
+              "id": "b",
+              "left": "b",
+              "right": "z",
+              "leftText": "**De** jobbar.",
+              "rightText": "they",
+              "target": "sv-de-ac9863ae",
+              "sense": "they",
+              "feedback": "De points to the people.",
+              "reveal": "**De** jobbar. — they"
+            },
+            {
+              "id": "c",
+              "left": "c",
+              "right": "x",
+              "leftText": "De **jobbar**.",
+              "rightText": "work",
+              "target": "sv-jobba-c1819b20",
+              "sense": "work",
+              "feedback": "Jobbar tells what they do.",
+              "reveal": "De **jobbar**. — work"
+            }
+          ]
+        },
+        {
+          "id": "ex.personal-profiles.find-the-friend",
+          "lessonId": "lesson.personal-profiles.read-a-profile",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "On Tea’s guest list, Lo is labelled **en vän** and Kim is labelled **läkare**. Which person has Tea explicitly introduced as a friend?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-van-2a3e2125",
+            "sv-lakare-cd591a75",
+            "sv-jobba-c1819b20"
+          ],
+          "scored": [
+            "sv-van-2a3e2125"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Tea labels Lo **en vän**.",
+            "notSure": "Lo",
+            "specific": {
+              "a": "Kim’s label gives an occupation. It does not tell you Kim’s relationship to Tea."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Kim"
+            },
+            {
+              "id": "b",
+              "text": "Lo"
+            }
+          ]
+        },
+        {
+          "id": "ex.personal-profiles.prepare-the-heading",
+          "lessonId": "lesson.personal-profiles.read-a-profile",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "One space holds the person’s whole name. Choose the general heading.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-namn-3fcf931a",
+            "sv-fornamn-556ddc1e",
+            "sv-efternamn-5da1abc2"
+          ],
+          "scored": [
+            "sv-namn-3fcf931a"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "**Namn** can label the whole name.",
+            "notSure": "Namn",
+            "specific": {
+              "a": "This specifies the given name.",
+              "c": "This specifies the family name."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Förnamn"
+            },
+            {
+              "id": "b",
+              "text": "Namn"
+            },
+            {
+              "id": "c",
+              "text": "Efternamn"
+            }
+          ]
+        },
+        {
+          "id": "ex.personal-profiles.report-his-job",
+          "lessonId": "lesson.personal-profiles.read-a-profile",
+          "kind": "token_build",
+          "intent": "phrase",
+          "demand": "guided construction",
+          "prompt": "Sam uses he. Tell another volunteer about his occupation using the word for “he”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Han är lärare"
+          ],
+          "linked": [
+            "phrase.give-an-occupation",
+            "sv-han-e9ef68b8",
+            "sv-vara-a02d9458",
+            "sv-larare-dfe1faf3"
+          ],
+          "scored": [
+            "phrase.give-an-occupation"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The person comes first, then **är** and the job.",
+            "notSure": "Han är lärare",
+            "specific": {},
+            "other": "Use **Han är lärare** to report his occupation."
+          },
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "lärare"
+            },
+            {
+              "id": "tile-2",
+              "text": "Han"
+            },
+            {
+              "id": "tile-3",
+              "text": "är"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-3",
+              "tile-1"
+            ]
+          ]
+        },
+        {
+          "id": "ex.personal-profiles.change-the-speaker",
+          "lessonId": "lesson.personal-profiles.read-a-profile",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "written recall",
+          "prompt": "Tea uses she and teaches. Start with the Swedish word for “she” and write the simple sentence giving her job.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Hon är lärare"
+          ],
+          "linked": [
+            "sv-hon-080b381c",
+            "sv-vara-a02d9458",
+            "sv-larare-dfe1faf3",
+            "phrase.give-an-occupation"
+          ],
+          "scored": [
+            "phrase.give-an-occupation"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You described Tea using the pronoun she provided.",
+            "notSure": "Hon är lärare",
+            "specific": {
+              "Jag är lärare": "That describes you."
+            },
+            "otherValidForm": {
+              "Hon är en lärare": "That identifies a teacher. Practise the plain job label here."
+            },
+            "other": "Use **Hon är lärare**."
+          }
+        },
+        {
+          "id": "ex.personal-profiles.make-a-fresh-label",
+          "lessonId": "lesson.personal-profiles.read-a-profile",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "You are preparing a new contributor card. Above “Mio Sand”, write the general Swedish heading “Name”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Namn"
+          ],
+          "linked": [
+            "sv-namn-3fcf931a"
+          ],
+          "scored": [
+            "sv-namn-3fcf931a"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "The heading identifies the whole name field.",
+            "notSure": "Namn",
+            "specific": {
+              "Förnamn": "The field also contains a family name."
+            },
+            "other": "The general heading is **Namn**."
+          },
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ]
+        },
+        {
+          "id": "ex.personal-profiles.introduce-the-volunteer",
+          "lessonId": "lesson.personal-profiles.read-a-profile",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "written recall",
+          "prompt": "The coordinator needs the teacher. **Mio** (he) teaches. **Liv** (she) is a doctor. Tell the coordinator the teacher’s name, then his job. Begin with the Swedish word for “he”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Han heter Mio. Han är lärare",
+            "Han heter Mio. Mio är lärare",
+            "Han heter Mio och är lärare"
+          ],
+          "linked": [
+            "sv-han-e9ef68b8",
+            "sv-vara-a02d9458",
+            "sv-larare-dfe1faf3",
+            "phrase.give-your-name",
+            "phrase.give-an-occupation"
+          ],
+          "scored": [
+            "phrase.give-an-occupation"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The coordinator can identify Mio and his job.",
+            "notSure": "Han heter Mio. Han är lärare",
+            "specific": {
+              "Liv": "Liv is the doctor.",
+              "Han är lärare": "The job is right. Give his name as well."
+            },
+            "other": "**Han heter Mio. Han är lärare.**"
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised identifying a person and giving their occupation.",
+        "nextRetrieval": "Reuse the speaker change in the walking group and in the 2.5 introduction."
+      }
+    },
+    {
+      "id": "lesson.personal-profiles.place-and-origin",
+      "title": "Say where you live and where you come from",
+      "revision": 1,
+      "minutes": [
+        6,
+        9
+      ],
+      "objective": "Give the place detail another person needs.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.personal-profiles.read-a-profile"
+      ],
+      "steps": [
+        {
+          "id": "step.personal-profiles.two-place-fields",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-bo-fa2044ca",
+            "sv-i-8cdec221",
+            "sv-komma-049d99ec",
+            "sv-fran-01deced6",
+            "phrase.give-a-home-town",
+            "phrase.give-a-place-of-origin"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Ida’s introduction to the walking group has two lines. **Jag bor i Lund.** “I live in Lund.” **Jag kommer från Visby.** “I come from Visby.” A current home and a place of origin can be different. The card gives both places."
+            }
+          ],
+          "encounters": [
+            "sv-bo-fa2044ca",
+            "sv-i-8cdec221",
+            "sv-komma-049d99ec",
+            "sv-fran-01deced6",
+            "phrase.give-a-home-town",
+            "phrase.give-a-place-of-origin"
+          ]
+        },
+        {
+          "id": "step.personal-profiles.read-the-route-card",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.read-the-route-card"
+        },
+        {
+          "id": "step.personal-profiles.place-of-speaking",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-har-29eb189e",
+            "sv-land-a5e04983",
+            "sv-stad-5bcbf886"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "The map key says **en stad** (“a city”) and **ett land** (“a country”). Today the group meets in Mora. A host writes **Jag bor här.** “I live here.” **Här** points to the place where the host is speaking."
+            }
+          ],
+          "encounters": [
+            "sv-har-29eb189e",
+            "sv-land-a5e04983",
+            "sv-stad-5bcbf886"
+          ]
+        },
+        {
+          "id": "step.personal-profiles.read-the-map-key",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.read-the-map-key"
+        },
+        {
+          "id": "step.personal-profiles.new-speaker-same-verb",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "sv-vi-37a00f07",
+            "sv-bo-fa2044ca",
+            "sv-komma-049d99ec",
+            "phrase.give-a-home-town",
+            "phrase.give-a-place-of-origin"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Jag bor i Lund. Hon bor i Lund. Vi bor i Lund.** **Vi** means “we”. Switch the person and keep **bor**. The same works in **Jag kommer från Mora** and **Vi kommer från Mora**. The person word tells you who is speaking or being described."
+            }
+          ],
+          "encounters": [
+            "sv-vi-37a00f07"
+          ]
+        },
+        {
+          "id": "step.personal-profiles.build-our-home",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.build-our-home"
+        },
+        {
+          "id": "step.personal-profiles.their-home-line",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.their-home-line"
+        },
+        {
+          "id": "step.personal-profiles.where-is-here",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.where-is-here"
+        },
+        {
+          "id": "step.personal-profiles.give-our-origin",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.give-our-origin"
+        },
+        {
+          "id": "step.personal-profiles.new-person-new-place",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.new-person-new-place"
+        },
+        {
+          "id": "step.personal-profiles.tell-the-guide",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.tell-the-guide"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.personal-profiles.read-the-route-card",
+          "lessonId": "lesson.personal-profiles.place-and-origin",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "Read **Jag kommer från Lund. Jag bor i Visby.** Which town should the group use for this person’s current home?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "phrase.give-a-home-town",
+            "phrase.give-a-place-of-origin",
+            "sv-bo-fa2044ca",
+            "sv-komma-049d99ec"
+          ],
+          "scored": [
+            "phrase.give-a-home-town"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "**Bor i Visby** gives the current home.",
+            "notSure": "Visby",
+            "specific": {
+              "a": "Lund follows **kommer från**. It’s the place of origin on this card."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Lund"
+            },
+            {
+              "id": "b",
+              "text": "Visby"
+            }
+          ]
+        },
+        {
+          "id": "ex.personal-profiles.read-the-map-key",
+          "lessonId": "lesson.personal-profiles.place-and-origin",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "pair recognition",
+          "prompt": "Match the wording to the map guide. No map knowledge is needed.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a",
+            "b",
+            "c"
+          ],
+          "linked": [
+            "sv-har-29eb189e",
+            "sv-land-a5e04983",
+            "sv-stad-5bcbf886"
+          ],
+          "scored": [
+            "sv-land-a5e04983",
+            "sv-har-29eb189e",
+            "sv-stad-5bcbf886"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "A country and a city name kinds of places. **Här** points to the speaker’s place.",
+            "notSure": "Review the three places in the map key.",
+            "specific": {}
+          },
+          "capacity": 3,
+          "feedbackSide": "left",
+          "showBoardSummary": true,
+          "pairs": [
+            {
+              "id": "a",
+              "left": "a",
+              "right": "y",
+              "leftText": "ett land",
+              "rightText": "a country",
+              "target": "sv-land-a5e04983",
+              "sense": "a country",
+              "feedback": "Land names a country.",
+              "reveal": "ett land — a country"
+            },
+            {
+              "id": "b",
+              "left": "b",
+              "right": "z",
+              "leftText": "här",
+              "rightText": "here",
+              "target": "sv-har-29eb189e",
+              "sense": "here",
+              "feedback": "Här means here.",
+              "reveal": "här — here"
+            },
+            {
+              "id": "c",
+              "left": "c",
+              "right": "x",
+              "leftText": "en stad",
+              "rightText": "a city",
+              "target": "sv-stad-5bcbf886",
+              "sense": "a city",
+              "feedback": "Stad names a city.",
+              "reveal": "en stad — a city"
+            }
+          ]
+        },
+        {
+          "id": "ex.personal-profiles.build-our-home",
+          "lessonId": "lesson.personal-profiles.place-and-origin",
+          "kind": "token_build",
+          "intent": "phrase",
+          "demand": "guided construction",
+          "prompt": "You and another walker both live in Mora. Give a sentence about the two of you.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vi bor i Mora"
+          ],
+          "linked": [
+            "sv-vi-37a00f07",
+            "sv-bo-fa2044ca",
+            "sv-i-8cdec221",
+            "phrase.give-a-home-town"
+          ],
+          "scored": [
+            "phrase.give-a-home-town"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "**Vi bor** includes you both.",
+            "notSure": "Vi bor i Mora",
+            "specific": {},
+            "other": "Start with **Vi bor**, then add **i Mora**."
+          },
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "Mora"
+            },
+            {
+              "id": "tile-2",
+              "text": "bor"
+            },
+            {
+              "id": "tile-3",
+              "text": "Vi"
+            },
+            {
+              "id": "tile-4",
+              "text": "i"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-3",
+              "tile-2",
+              "tile-4",
+              "tile-1"
+            ]
+          ]
+        },
+        {
+          "id": "ex.personal-profiles.their-home-line",
+          "lessonId": "lesson.personal-profiles.place-and-origin",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "constrained transformation",
+          "prompt": "Start from **Jag bor i Ystad.** The speaker uses she. Report her home beginning with the Swedish word for “she”. Keep the town.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Hon bor i Ystad"
+          ],
+          "linked": [
+            "phrase.give-a-home-town",
+            "sv-bo-fa2044ca",
+            "sv-hon-080b381c"
+          ],
+          "scored": [
+            "phrase.give-a-home-town"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Only the person changes. The verb stays **bor**.",
+            "notSure": "Hon bor i Ystad",
+            "specific": {
+              "Jag bor i Ystad": "That is still the speaker’s own line."
+            },
+            "other": "**Hon bor i Ystad.**"
+          },
+          "preserve": "Keep bor and Ystad.",
+          "dimensions": [
+            "third-person subject",
+            "unchanged home"
+          ],
+          "dimensionsByAnswer": {
+            "hon bor i ystad": {
+              "third-person subject": "demonstrated",
+              "unchanged home": "demonstrated"
+            },
+            "jag bor i ystad": {
+              "third-person subject": "difficulty",
+              "unchanged home": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.personal-profiles.where-is-here",
+          "lessonId": "lesson.personal-profiles.place-and-origin",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "The walk starts in Sala. A host at the start writes **Jag bor här. Jag kommer från Mora.** Where does the host live?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-har-29eb189e",
+            "sv-bo-fa2044ca"
+          ],
+          "scored": [
+            "sv-har-29eb189e"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "**Här** means here, where the host is speaking: Sala.",
+            "notSure": "Sala",
+            "specific": {
+              "a": "Mora is where this person comes from."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Mora"
+            },
+            {
+              "id": "b",
+              "text": "Sala"
+            }
+          ]
+        },
+        {
+          "id": "ex.personal-profiles.give-our-origin",
+          "lessonId": "lesson.personal-profiles.place-and-origin",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "written recall",
+          "prompt": "Two walkers are writing one note together. Both come from Sala and now live in Lund. Give only their origin, starting with “we”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vi kommer från Sala"
+          ],
+          "linked": [
+            "sv-vi-37a00f07",
+            "sv-komma-049d99ec",
+            "sv-fran-01deced6",
+            "phrase.give-a-place-of-origin"
+          ],
+          "scored": [
+            "phrase.give-a-place-of-origin"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The note tells the group where both walkers come from.",
+            "notSure": "Vi kommer från Sala",
+            "specific": {
+              "Vi bor i Lund": "That is their home.",
+              "Vi kommer från Lund": "Lund is their home on this card."
+            },
+            "near": {
+              "Vi kommer fran Sala": "Keep **å** in **från**."
+            },
+            "other": "**Vi kommer från Sala.**"
+          }
+        },
+        {
+          "id": "ex.personal-profiles.new-person-new-place",
+          "lessonId": "lesson.personal-profiles.place-and-origin",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "written recall",
+          "prompt": "You’re introducing Bo (he). Origin: Visby. Current home: Malmö. Give a full sentence about where he lives. Use his name or “he”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Han bor i Malmö",
+            "Bo bor i Malmö"
+          ],
+          "linked": [
+            "sv-bo-fa2044ca",
+            "sv-i-8cdec221",
+            "sv-han-e9ef68b8",
+            "phrase.give-a-home-town"
+          ],
+          "scored": [
+            "phrase.give-a-home-town"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The group knows his current home.",
+            "notSure": "Han bor i Malmö",
+            "specific": {
+              "Han kommer från Visby": "That supplies the origin.",
+              "Han bor i Visby": "The current home is Malmö."
+            },
+            "other": "**Bo bor i Malmö.**"
+          }
+        },
+        {
+          "id": "ex.personal-profiles.tell-the-guide",
+          "lessonId": "lesson.personal-profiles.place-and-origin",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "written recall",
+          "prompt": "Uma (she) now lives in Lund and comes from Eslöv. Tell the guide Uma’s place of origin in a full sentence. Use her name or “she”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Hon kommer från Eslöv",
+            "Uma kommer från Eslöv"
+          ],
+          "linked": [
+            "phrase.give-a-place-of-origin",
+            "sv-hon-080b381c",
+            "sv-komma-049d99ec",
+            "sv-fran-01deced6"
+          ],
+          "scored": [
+            "phrase.give-a-place-of-origin"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The guide can fill the origin field separately from the home field.",
+            "notSure": "Hon kommer från Eslöv",
+            "specific": {
+              "Hon bor i Lund": "That gives her home."
+            },
+            "other": "**Uma kommer från Eslöv.**"
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised keeping a current home and a place of origin separate.",
+        "nextRetrieval": "Use the home line to ask a question in 2.3, give an address in 4.1 and compare homes in 9.2."
+      }
+    },
+    {
+      "id": "lesson.personal-profiles.ask-about-languages",
+      "title": "Find someone who speaks a shared language",
+      "revision": 1,
+      "minutes": [
+        7,
+        10
+      ],
+      "objective": "Ask a person whether you share a language.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.personal-profiles.place-and-origin"
+      ],
+      "steps": [
+        {
+          "id": "step.personal-profiles.start-with-a-statement",
+          "required": true,
+          "kind": "example_set",
+          "linked": [
+            "phrase.ask-someones-name",
+            "sv-bo-fa2044ca"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "You already ask **Vad heter du?** for a name. At a conversation table you also want to find someone who speaks a language you know. Start with a statement about that person and then ask them to confirm it."
+            }
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.personal-profiles.languages-at-the-table",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-tala-0c761132",
+            "sv-svenska-a18e2802",
+            "sv-engelska-c27983e0",
+            "sv-sprak-af822762",
+            "sv-prata-2282b2d0",
+            "sv-ni-28fcfa64"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Ett språk** is a language. **Jag talar svenska.** “I speak Swedish.” **Jag talar engelska.** “I speak English.” **Pratar** also means “speak” here. When addressing several people together, **ni** means “you”: **Ni pratar svenska.** Names alone tell you nothing about the languages a person speaks."
+            }
+          ],
+          "encounters": [
+            "sv-tala-0c761132",
+            "sv-svenska-a18e2802",
+            "sv-engelska-c27983e0",
+            "sv-sprak-af822762",
+            "sv-prata-2282b2d0",
+            "sv-ni-28fcfa64"
+          ]
+        },
+        {
+          "id": "step.personal-profiles.read-the-table-sign",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.read-the-table-sign"
+        },
+        {
+          "id": "step.personal-profiles.two-direct-questions",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "sv-tala-0c761132",
+            "sv-var-8c299951",
+            "sv-bo-fa2044ca",
+            "grammar.direct-yes-no-question",
+            "phrase.ask-where-someone-lives",
+            "phrase.ask-about-a-language"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Du talar svenska. → Talar du svenska?** To ask for yes or no, put the action word **talar** before **du**. **Du bor i Lund. → Var bor du?** When the town itself is missing, start with **var** (“where”), then **bor du**. The town becomes the answer."
+            }
+          ],
+          "encounters": [
+            "sv-var-8c299951",
+            "grammar.direct-yes-no-question",
+            "phrase.ask-where-someone-lives",
+            "phrase.ask-about-a-language"
+          ]
+        },
+        {
+          "id": "step.personal-profiles.what-answer-fits",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.what-answer-fits"
+        },
+        {
+          "id": "step.personal-profiles.turn-a-statement",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.turn-a-statement"
+        },
+        {
+          "id": "step.personal-profiles.ask-for-a-town",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.ask-for-a-town"
+        },
+        {
+          "id": "step.personal-profiles.stress-the-missing-detail",
+          "required": false,
+          "kind": "spoken_note",
+          "linked": [
+            "grammar.direct-yes-no-question",
+            "sv-engelska-c27983e0",
+            "sv-svenska-a18e2802"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "In **Talar du svenska?** the language name can stand out when that is the detail you need. The word order helps you see the question even on a silent screen."
+            }
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.personal-profiles.switch-the-language",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.switch-the-language"
+        },
+        {
+          "id": "step.personal-profiles.find-a-swedish-speaker",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.find-a-swedish-speaker"
+        },
+        {
+          "id": "step.personal-profiles.ask-the-partner-again",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.ask-the-partner-again"
+        },
+        {
+          "id": "step.personal-profiles.fill-the-town-gap",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.fill-the-town-gap"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.personal-profiles.read-the-table-sign",
+          "lessonId": "lesson.personal-profiles.ask-about-languages",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "pair recognition",
+          "prompt": "Match the highlighted wording to the meaning in this setting.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a",
+            "b",
+            "c"
+          ],
+          "linked": [
+            "sv-sprak-af822762",
+            "sv-prata-2282b2d0",
+            "sv-ni-28fcfa64"
+          ],
+          "scored": [
+            "sv-sprak-af822762",
+            "sv-prata-2282b2d0",
+            "sv-ni-28fcfa64"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The group, the action and the language label carry different information.",
+            "notSure": "Review the meanings of the three highlighted entries.",
+            "specific": {}
+          },
+          "capacity": 3,
+          "feedbackSide": "left",
+          "showBoardSummary": true,
+          "pairs": [
+            {
+              "id": "a",
+              "left": "a",
+              "right": "y",
+              "leftText": "ett **språk**",
+              "rightText": "a language",
+              "target": "sv-sprak-af822762",
+              "sense": "a language",
+              "feedback": "Språk is the language.",
+              "reveal": "ett **språk** — a language"
+            },
+            {
+              "id": "b",
+              "left": "b",
+              "right": "z",
+              "leftText": "Ni **pratar** svenska.",
+              "rightText": "speak",
+              "target": "sv-prata-2282b2d0",
+              "sense": "speak",
+              "feedback": "Pratar gives the action.",
+              "reveal": "Ni **pratar** svenska. — speak"
+            },
+            {
+              "id": "c",
+              "left": "c",
+              "right": "x",
+              "leftText": "**Ni** pratar svenska.",
+              "rightText": "you, the group being addressed",
+              "target": "sv-ni-28fcfa64",
+              "sense": "you, the group being addressed",
+              "feedback": "Ni addresses the group.",
+              "reveal": "**Ni** pratar svenska. — you, the group being addressed"
+            }
+          ]
+        },
+        {
+          "id": "ex.personal-profiles.what-answer-fits",
+          "lessonId": "lesson.personal-profiles.ask-about-languages",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "The host asks **Var bor du?** Which reply supplies the missing detail?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "phrase.ask-where-someone-lives",
+            "grammar.direct-yes-no-question",
+            "sv-var-8c299951"
+          ],
+          "scored": [
+            "phrase.ask-where-someone-lives"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Lund fills the missing place.",
+            "notSure": "Jag bor i Lund.",
+            "specific": {
+              "a": "Yes can confirm a named town. This question asks which town."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ja."
+            },
+            {
+              "id": "b",
+              "text": "Jag bor i Lund."
+            }
+          ]
+        },
+        {
+          "id": "ex.personal-profiles.turn-a-statement",
+          "lessonId": "lesson.personal-profiles.ask-about-languages",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "constrained transformation",
+          "prompt": "Turn **Du talar svenska.** into a yes/no question. Keep the same person, language and verb.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Talar du svenska"
+          ],
+          "linked": [
+            "grammar.direct-yes-no-question",
+            "sv-tala-0c761132",
+            "sv-svenska-a18e2802"
+          ],
+          "scored": [
+            "grammar.direct-yes-no-question"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The action comes before the person in this direct question.",
+            "notSure": "Talar du svenska",
+            "specific": {
+              "Du talar svenska": "That keeps the statement order."
+            },
+            "otherValidForm": {
+              "Pratar du svenska": "A useful question. For this change, keep **talar**."
+            },
+            "other": "**Talar du svenska?**"
+          },
+          "preserve": "Keep du, talar and svenska.",
+          "dimensions": [
+            "question order",
+            "same verb and language"
+          ],
+          "dimensionsByAnswer": {
+            "talar du svenska": {
+              "question order": "demonstrated",
+              "same verb and language": "demonstrated"
+            },
+            "du talar svenska": {
+              "question order": "difficulty",
+              "same verb and language": "demonstrated"
+            },
+            "pratar du svenska": {
+              "question order": "demonstrated",
+              "same verb and language": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.personal-profiles.ask-for-a-town",
+          "lessonId": "lesson.personal-profiles.ask-about-languages",
+          "kind": "token_build",
+          "intent": "phrase",
+          "demand": "guided construction",
+          "prompt": "You have a blank space for someone’s town. Build the question that will fill it.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Var bor du"
+          ],
+          "linked": [
+            "sv-var-8c299951",
+            "sv-bo-fa2044ca",
+            "phrase.ask-where-someone-lives"
+          ],
+          "scored": [
+            "phrase.ask-where-someone-lives"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The question invites a place as its answer.",
+            "notSure": "Var bor du",
+            "specific": {},
+            "other": "Put **bor** between **Var** and **du**."
+          },
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "du"
+            },
+            {
+              "id": "tile-2",
+              "text": "Var"
+            },
+            {
+              "id": "tile-3",
+              "text": "bor"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-3",
+              "tile-1"
+            ]
+          ]
+        },
+        {
+          "id": "ex.personal-profiles.switch-the-language",
+          "lessonId": "lesson.personal-profiles.ask-about-languages",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "written recall",
+          "prompt": "You speak English and want to find a partner. Ask one person if they speak English. For this turn, use the speaking verb from the model beginning with t.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Talar du engelska"
+          ],
+          "linked": [
+            "sv-tala-0c761132",
+            "sv-engelska-c27983e0",
+            "grammar.direct-yes-no-question"
+          ],
+          "scored": [
+            "grammar.direct-yes-no-question"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You’ve asked a yes/no question about English.",
+            "notSure": "Talar du engelska",
+            "specific": {
+              "Talar du svenska": "That asks about Swedish."
+            },
+            "otherValidForm": {
+              "Pratar du engelska": "That works at the table. Here practise **talar**."
+            },
+            "other": "**Talar du engelska?**"
+          },
+          "suppliedCue": true
+        },
+        {
+          "id": "ex.personal-profiles.find-a-swedish-speaker",
+          "lessonId": "lesson.personal-profiles.ask-about-languages",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "At another table you need a Swedish-speaking partner. Ask one person a full yes/no question about Swedish.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Talar du svenska",
+            "Pratar du svenska"
+          ],
+          "linked": [
+            "sv-svenska-a18e2802",
+            "sv-tala-0c761132",
+            "sv-prata-2282b2d0",
+            "grammar.direct-yes-no-question",
+            "phrase.ask-about-a-language"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Their reply can tell you whether Swedish will work.",
+            "notSure": "Talar du svenska",
+            "specific": {
+              "Talar du engelska": "That asks about English.",
+              "Var bor du": "That asks where the person lives."
+            },
+            "other": "One way is **Talar du svenska?**"
+          }
+        },
+        {
+          "id": "ex.personal-profiles.ask-the-partner-again",
+          "lessonId": "lesson.personal-profiles.ask-about-languages",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "written recall",
+          "prompt": "The reply about English disappears before you can read it. Use one of your familiar requests for a repeat.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "En gång till tack",
+            "En gång till",
+            "Igen tack",
+            "Igen"
+          ],
+          "linked": [
+            "phrase.request-a-repeat",
+            "sv-igen-1e1a515e",
+            "sv-tack-31604781"
+          ],
+          "scored": [
+            "phrase.request-a-repeat"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Your partner knows to give the reply again.",
+            "notSure": "En gång till tack",
+            "specific": {
+              "Hur stavas det": "That asks for spelling. Here you need the whole reply again."
+            },
+            "other": "**En gång till, tack.**"
+          }
+        },
+        {
+          "id": "ex.personal-profiles.fill-the-town-gap",
+          "lessonId": "lesson.personal-profiles.ask-about-languages",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "written recall",
+          "prompt": "The new partner’s home field is still blank. Without naming a town, ask where they live. Address one person.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Var bor du"
+          ],
+          "linked": [
+            "sv-var-8c299951",
+            "sv-bo-fa2044ca",
+            "phrase.ask-where-someone-lives"
+          ],
+          "scored": [
+            "phrase.ask-where-someone-lives"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "A place will answer this question.",
+            "notSure": "Var bor du",
+            "specific": {
+              "Bor du i Lund": "That could confirm one town. The field needs an open place question."
+            },
+            "other": "**Var bor du?**"
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised asking a yes/no question and asking for a place.",
+        "nextRetrieval": "Use these questions in 2.5 and reopen the yes/no pattern with possession in 3.2."
+      }
+    },
+    {
+      "id": "lesson.personal-profiles.correct-a-detail",
+      "title": "Correct a mistaken profile",
+      "revision": 1,
+      "minutes": [
+        6,
+        8
+      ],
+      "objective": "Give the organiser the correct town after a mix-up.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.personal-profiles.ask-about-languages"
+      ],
+      "steps": [
+        {
+          "id": "step.personal-profiles.check-a-fact",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "sv-nej-0c6a1a70",
+            "sv-ratt-9cf56b46",
+            "sv-fel-d468739d"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "A printed profile lists the wrong town. **Ett fel** is a mistake. **Nej** (“no”) rejects a claim. After the town is fixed you can confirm **Rätt!** (“Correct!”)."
+            }
+          ],
+          "encounters": [
+            "sv-nej-0c6a1a70",
+            "sv-ratt-9cf56b46",
+            "sv-fel-d468739d"
+          ]
+        },
+        {
+          "id": "step.personal-profiles.find-the-error",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.find-the-error"
+        },
+        {
+          "id": "step.personal-profiles.read-the-margin",
+          "required": true,
+          "kind": "example_set",
+          "linked": [
+            "sv-jobba-c1819b20",
+            "sv-larare-dfe1faf3"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "On another profile, **Lo jobbar** means “Lo works”. **Lo är lärare** gives the particular job. If only the first line is available, leave the occupation field open."
+            }
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.personal-profiles.place-inte",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "sv-inte-5626e0a3",
+            "grammar.subject-first-negation"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "**Jag bor i Lund. → Jag bor inte i Lund.** Use **inte** for “not”. In these statements, start with the person, give the verb that tells what they do or are, then add **inte**. **Hon är inte lärare.** In each example there is just one verb."
+            }
+          ],
+          "encounters": [
+            "sv-inte-5626e0a3",
+            "grammar.subject-first-negation"
+          ]
+        },
+        {
+          "id": "step.personal-profiles.give-the-replacement",
+          "required": true,
+          "kind": "example_set",
+          "linked": [
+            "sv-nej-0c6a1a70",
+            "sv-inte-5626e0a3",
+            "sv-ratt-9cf56b46",
+            "phrase.give-a-home-town"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "List: Lund. Actual home: Ystad. **Nej, jag bor inte i Lund. Jag bor i Ystad.** The first sentence rejects the mistake. The second gives the town to put on the list. When the corrected line appears, you can say **Ja, det är rätt.** (“Yes, that’s correct.”) Treat that confirmation as a whole turn."
+            }
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.personal-profiles.deny-the-old-town",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.deny-the-old-town"
+        },
+        {
+          "id": "step.personal-profiles.deny-the-job",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.deny-the-job"
+        },
+        {
+          "id": "step.personal-profiles.repair-the-list",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.repair-the-list"
+        },
+        {
+          "id": "step.personal-profiles.confirm-the-edit",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.confirm-the-edit"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.personal-profiles.find-the-error",
+          "lessonId": "lesson.personal-profiles.correct-a-detail",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "written recognition",
+          "prompt": "A note marked **ett fel** needs checking. The person writes **Jag bor i Mora. Jag kommer från Sala.** The list gives Sala as the current home. What should you change?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-fel-d468739d",
+            "sv-bo-fa2044ca",
+            "sv-komma-049d99ec"
+          ],
+          "scored": [
+            "sv-fel-d468739d"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The mistake is in the home field.",
+            "notSure": "Home to Mora",
+            "specific": {
+              "b": "Sala is already the origin. **Bor i Mora** gives the home."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Home to Mora"
+            },
+            {
+              "id": "b",
+              "text": "Origin to Mora"
+            }
+          ]
+        },
+        {
+          "id": "ex.personal-profiles.deny-the-old-town",
+          "lessonId": "lesson.personal-profiles.correct-a-detail",
+          "kind": "token_build",
+          "intent": "phrase",
+          "demand": "guided construction",
+          "prompt": "The list gives the wrong home. Put the pieces together to say you don’t live in Sala.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag bor inte i Sala"
+          ],
+          "linked": [
+            "grammar.subject-first-negation",
+            "sv-inte-5626e0a3",
+            "sv-bo-fa2044ca"
+          ],
+          "scored": [
+            "grammar.subject-first-negation"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "**Inte** follows **bor** in this statement.",
+            "notSure": "Jag bor inte i Sala",
+            "specific": {},
+            "other": "Say **Jag bor**, add **inte**, then the place."
+          },
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "i Sala"
+            },
+            {
+              "id": "tile-2",
+              "text": "inte"
+            },
+            {
+              "id": "tile-3",
+              "text": "Jag"
+            },
+            {
+              "id": "tile-4",
+              "text": "bor"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-3",
+              "tile-4",
+              "tile-2",
+              "tile-1"
+            ]
+          ]
+        },
+        {
+          "id": "ex.personal-profiles.deny-the-job",
+          "lessonId": "lesson.personal-profiles.correct-a-detail",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "constrained transformation",
+          "prompt": "The speaker says **Jag är lärare.** Change this one statement to say “I’m not a teacher”. Keep the speaker and job.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag är inte lärare"
+          ],
+          "linked": [
+            "grammar.subject-first-negation",
+            "sv-vara-a02d9458",
+            "sv-inte-5626e0a3",
+            "sv-larare-dfe1faf3"
+          ],
+          "scored": [
+            "grammar.subject-first-negation"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "**Är inte** rejects the occupation.",
+            "notSure": "Jag är inte lärare",
+            "specific": {
+              "Jag inte är lärare": "In this statement put **är** before **inte**.",
+              "Nej": "That rejects a claim but doesn’t make the requested sentence."
+            },
+            "other": "**Jag är inte lärare.**"
+          },
+          "preserve": "Keep jag, är and lärare.",
+          "dimensions": [
+            "negation placement",
+            "same speaker and job"
+          ],
+          "dimensionsByAnswer": {
+            "jag är inte lärare": {
+              "negation placement": "demonstrated",
+              "same speaker and job": "demonstrated"
+            },
+            "jag inte är lärare": {
+              "negation placement": "difficulty",
+              "same speaker and job": "demonstrated"
+            },
+            "nej": {
+              "negation placement": "difficulty",
+              "same speaker and job": "unverified"
+            }
+          }
+        },
+        {
+          "id": "ex.personal-profiles.repair-the-list",
+          "lessonId": "lesson.personal-profiles.correct-a-detail",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "written recall",
+          "prompt": "You live in Falun. The list says Umeå. Start with “No”, say in a full sentence that you do not live in Umeå, then give your actual home in another full sentence.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Nej jag bor inte i Umeå. Jag bor i Falun"
+          ],
+          "linked": [
+            "grammar.subject-first-negation",
+            "sv-nej-0c6a1a70",
+            "sv-inte-5626e0a3",
+            "sv-bo-fa2044ca",
+            "phrase.give-a-home-town"
+          ],
+          "scored": [
+            "grammar.subject-first-negation"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The clerk knows which entry to remove and what to write.",
+            "notSure": "Nej jag bor inte i Umeå. Jag bor i Falun",
+            "specific": {
+              "Nej": "You have rejected it. Give both towns in their roles.",
+              "Jag bor i Falun": "The fact is useful. Add the negative about Umeå for this task.",
+              "Jag bor i Umeå": "That confirms the mistake.",
+              "Jag inte bor i Umeå": "Put **inte** after **bor** here."
+            },
+            "other": "**Nej, jag bor inte i Umeå. Jag bor i Falun.**"
+          }
+        },
+        {
+          "id": "ex.personal-profiles.confirm-the-edit",
+          "lessonId": "lesson.personal-profiles.correct-a-detail",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "The clerk changes the home to Falun. Write the single Swedish word you learned for “correct”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Rätt"
+          ],
+          "linked": [
+            "sv-ratt-9cf56b46"
+          ],
+          "scored": [
+            "sv-ratt-9cf56b46"
+          ],
+          "reviewCandidate": true,
+          "feedback": {
+            "correct": "That confirms the amended detail.",
+            "notSure": "Rätt",
+            "specific": {},
+            "near": {
+              "Ratt": "Keep **ä** in **rätt**."
+            },
+            "otherValidForm": {
+              "Ja": "That confirms it conversationally. This label asks for “correct”."
+            },
+            "other": "**Rätt!**"
+          },
+          "eligibility": [
+            "originating_encounter",
+            "source_lesson_attempted",
+            "approved_editorial_state",
+            "selected_due_target"
+          ]
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised rejecting an incorrect detail and supplying its replacement.",
+        "nextRetrieval": "Correct another person’s card in 2.5 and distinguish missing objects in 3.4."
+      }
+    },
+    {
+      "id": "lesson.personal-profiles.introduce-a-classmate",
+      "title": "Introduce someone else",
+      "revision": 1,
+      "minutes": [
+        7,
+        10
+      ],
+      "objective": "Ask about a missing detail and introduce the person accurately.",
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.personal-profiles.correct-a-detail"
+      ],
+      "steps": [
+        {
+          "id": "step.personal-profiles.two-workshop-tables",
+          "required": true,
+          "kind": "explanation",
+          "linked": [
+            "capability.ask-and-correct-a-profile"
+          ],
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "You’re helping a new group get to know one another. A person can tell you a fact in their own words. When you pass it on, use their name or their stated pronoun. Keep their town of origin separate from where they live."
+            }
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.personal-profiles.warm-up-at-the-door",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.warm-up-at-the-door"
+        },
+        {
+          "id": "step.personal-profiles.read-a-group-profile",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.read-a-group-profile"
+        },
+        {
+          "id": "step.personal-profiles.make-the-heading",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.make-the-heading"
+        },
+        {
+          "id": "step.personal-profiles.our-shared-town",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.our-shared-town"
+        },
+        {
+          "id": "step.personal-profiles.approve-the-final-entry",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.personal-profiles.approve-the-final-entry"
+        },
+        {
+          "id": "step.personal-profiles.introductions-between-tables",
+          "required": true,
+          "kind": "checkpoint",
+          "linked": [
+            "capability.ask-and-correct-a-profile"
+          ],
+          "heading": "Introductions between tables",
+          "instruction": "First ask about a missing detail. Read the reply, introduce the person to someone new, then help fix a mistaken fact.",
+          "children": [
+            "ex.personal-profiles.studio-ask",
+            "ex.personal-profiles.studio-read",
+            "ex.personal-profiles.studio-introduce",
+            "ex.personal-profiles.studio-replace",
+            "ex.personal-profiles.studio-deny"
+          ],
+          "parallel": [
+            "ex.personal-profiles.library-ask",
+            "ex.personal-profiles.library-read",
+            "ex.personal-profiles.library-introduce",
+            "ex.personal-profiles.library-replace",
+            "ex.personal-profiles.library-deny"
+          ],
+          "routes": {
+            "primary": {
+              "id": "ceramics-studio",
+              "label": "Ceramics studio"
+            },
+            "parallel": {
+              "id": "library-volunteers",
+              "label": "Library volunteers"
+            },
+            "alternateInPractice": true
+          },
+          "freshTurns": [
+            "profile-ask",
+            "profile-read",
+            "profile-introduce",
+            "profile-replace"
+          ],
+          "facts": {
+            "ex.personal-profiles.studio-ask": "Liv (she) teaches and lives in Sala.",
+            "ex.personal-profiles.studio-read": "Liv’s reply: Ja, jag talar svenska. Jag kommer från Lund.",
+            "ex.personal-profiles.library-ask": "Amir (he) teaches and comes from Falun.",
+            "ex.personal-profiles.library-read": "Amir’s reply: Jag bor i Skara. Jag talar engelska."
+          }
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.personal-profiles.warm-up-at-the-door",
+          "lessonId": "lesson.personal-profiles.introduce-a-classmate",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "A volunteer greets you with **Hej! Hur mår du?** Give the short “fine” reply you learned, with thanks if you like.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Bra",
+            "Bra tack"
+          ],
+          "linked": [
+            "phrase.ask-how-someone-feels",
+            "sv-bra-99a1758c",
+            "sv-tack-31604781"
+          ],
+          "scored": [
+            "sv-bra-99a1758c"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You’ve responded to the welcome.",
+            "notSure": "Bra",
+            "specific": {
+              "Tack": "That gives thanks. Add how you feel."
+            },
+            "other": "**Bra, tack.**"
+          }
+        },
+        {
+          "id": "ex.personal-profiles.read-a-group-profile",
+          "lessonId": "lesson.personal-profiles.introduce-a-classmate",
+          "kind": "multiple_choice",
+          "intent": "cumulative",
+          "demand": "written recognition",
+          "prompt": "The sign says **ett språk** (“a language”). A member writes **De pratar engelska** about two friends. Who does **de** refer to?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-de-ac9863ae",
+            "sv-ni-28fcfa64",
+            "sv-van-2a3e2125",
+            "sv-jobba-c1819b20",
+            "sv-lakare-cd591a75",
+            "sv-sprak-af822762",
+            "sv-prata-2282b2d0"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The writer describes two other people.",
+            "notSure": "The two people being described",
+            "specific": {
+              "b": "**Ni** addresses several people. Here **de** refers to the people described."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "The two people being described"
+            },
+            {
+              "id": "b",
+              "text": "The group being addressed"
+            }
+          ]
+        },
+        {
+          "id": "ex.personal-profiles.make-the-heading",
+          "lessonId": "lesson.personal-profiles.introduce-a-classmate",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "Put the Swedish general heading for “name” above the next person’s whole name.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Namn"
+          ],
+          "linked": [
+            "sv-namn-3fcf931a"
+          ],
+          "scored": [
+            "sv-namn-3fcf931a"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The field can take the person’s name.",
+            "notSure": "Namn",
+            "specific": {
+              "Förnamn": "That would limit the field to a given name."
+            },
+            "other": "Use **Namn**."
+          }
+        },
+        {
+          "id": "ex.personal-profiles.our-shared-town",
+          "lessonId": "lesson.personal-profiles.introduce-a-classmate",
+          "kind": "text_input",
+          "intent": "phrase",
+          "demand": "written recall",
+          "prompt": "You and a volunteer both live in Gävle. Tell the organiser where the two of you live, starting with “we”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vi bor i Gävle"
+          ],
+          "linked": [
+            "sv-vi-37a00f07",
+            "sv-bo-fa2044ca",
+            "sv-i-8cdec221",
+            "phrase.give-a-home-town"
+          ],
+          "scored": [
+            "phrase.give-a-home-town"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The organiser can put both of you in the Gävle group.",
+            "notSure": "Vi bor i Gävle",
+            "specific": {
+              "Jag bor i Gävle": "That accounts for only one person."
+            },
+            "other": "**Vi bor i Gävle.**"
+          }
+        },
+        {
+          "id": "ex.personal-profiles.approve-the-final-entry",
+          "lessonId": "lesson.personal-profiles.introduce-a-classmate",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "written recall",
+          "prompt": "The organiser changes the entry to Gävle. Write the short Swedish confirmation meaning “correct”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Rätt",
+            "Ja rätt",
+            "Det är rätt",
+            "Ja det är rätt"
+          ],
+          "linked": [
+            "sv-ratt-9cf56b46"
+          ],
+          "scored": [
+            "sv-ratt-9cf56b46"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The group entry is now confirmed.",
+            "notSure": "Rätt",
+            "specific": {
+              "Nej": "The town is correct now."
+            },
+            "near": {
+              "Ratt": "Keep **ä** in **rätt**."
+            },
+            "other": "**Rätt!**"
+          }
+        },
+        {
+          "id": "ex.personal-profiles.studio-ask",
+          "lessonId": "lesson.personal-profiles.introduce-a-classmate",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "A ceramics studio needs a Swedish-speaking partner. **Liv** (she) teaches and lives in Sala. Her language field is blank. Ask Liv a full question to establish whether she speaks Swedish.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Talar du svenska",
+            "Pratar du svenska"
+          ],
+          "linked": [
+            "grammar.direct-yes-no-question",
+            "sv-tala-0c761132",
+            "sv-svenska-a18e2802",
+            "sv-prata-2282b2d0",
+            "capability.ask-and-correct-a-profile"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Liv can answer the question directly.",
+            "notSure": "Talar du svenska",
+            "specific": {
+              "Var bor du": "You already have her home town.",
+              "Talar du engelska": "The group needs Swedish."
+            },
+            "other": "**Talar du svenska?**"
+          },
+          "capability": "profile-ask",
+          "dimensionsByAnswer": {
+            "talar du svenska": {
+              "Requested missing field": "demonstrated",
+              "Full question": "demonstrated"
+            },
+            "pratar du svenska": {
+              "Requested missing field": "demonstrated",
+              "Full question": "demonstrated"
+            },
+            "var bor du": {
+              "Requested missing field": "difficulty",
+              "Full question": "demonstrated"
+            },
+            "talar du engelska": {
+              "Requested missing field": "difficulty",
+              "Full question": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.personal-profiles.studio-read",
+          "lessonId": "lesson.personal-profiles.introduce-a-classmate",
+          "kind": "multiple_choice",
+          "intent": "cumulative",
+          "demand": "written recognition",
+          "prompt": "Liv replies **Ja, jag talar svenska. Jag kommer från Lund.** Which two facts can you enter from that reply?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-svenska-a18e2802",
+            "phrase.give-a-home-town",
+            "phrase.give-a-place-of-origin",
+            "capability.ask-and-correct-a-profile"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The reply gives a language and a place of origin.",
+            "notSure": "Speaks Swedish, comes from Lund",
+            "specific": {
+              "b": "**Kommer från** gives origin.",
+              "c": "**Svenska** is Swedish."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Speaks Swedish, comes from Lund"
+            },
+            {
+              "id": "b",
+              "text": "Speaks Swedish, lives in Lund"
+            },
+            {
+              "id": "c",
+              "text": "Speaks English, comes from Lund"
+            }
+          ],
+          "capability": "profile-read",
+          "dimensionsByAnswer": {
+            "a": {
+              "Language in reply": "demonstrated",
+              "Origin in reply": "demonstrated"
+            },
+            "b": {
+              "Language in reply": "demonstrated",
+              "Origin in reply": "difficulty"
+            },
+            "c": {
+              "Language in reply": "difficulty",
+              "Origin in reply": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.personal-profiles.studio-introduce",
+          "lessonId": "lesson.personal-profiles.introduce-a-classmate",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "Send the other table two sentences about Liv. Give her teaching job first, then the language she confirmed. Use Liv’s name first and either her name or “she” next.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Liv är lärare. Hon talar svenska",
+            "Liv är lärare. Liv talar svenska",
+            "Liv är lärare. Hon pratar svenska",
+            "Liv är lärare. Liv pratar svenska"
+          ],
+          "linked": [
+            "phrase.give-an-occupation",
+            "sv-hon-080b381c",
+            "sv-larare-dfe1faf3",
+            "sv-tala-0c761132",
+            "capability.ask-and-correct-a-profile"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The other table can identify Liv and use Swedish with her.",
+            "notSure": "Liv är lärare. Hon talar svenska",
+            "specific": {
+              "Jag är lärare": "You’re introducing Liv.",
+              "Engelska": "Liv confirmed Swedish."
+            },
+            "other": "**Liv är lärare. Hon talar svenska.**"
+          },
+          "capability": "profile-introduce",
+          "dimensionsByAnswer": {
+            "liv är lärare hon talar svenska": {
+              "Identified person": "demonstrated",
+              "Composed job statement": "demonstrated",
+              "Reported detail from displayed reply": "demonstrated",
+              "Used stated pronoun": "demonstrated"
+            },
+            "liv är lärare liv talar svenska": {
+              "Identified person": "demonstrated",
+              "Composed job statement": "demonstrated",
+              "Reported detail from displayed reply": "demonstrated",
+              "Used stated pronoun": "unverified"
+            },
+            "liv är lärare hon pratar svenska": {
+              "Identified person": "demonstrated",
+              "Composed job statement": "demonstrated",
+              "Reported detail from displayed reply": "demonstrated",
+              "Used stated pronoun": "demonstrated"
+            },
+            "liv är lärare liv pratar svenska": {
+              "Identified person": "demonstrated",
+              "Composed job statement": "demonstrated",
+              "Reported detail from displayed reply": "demonstrated",
+              "Used stated pronoun": "unverified"
+            },
+            "liv är lärare": {
+              "Identified person": "demonstrated",
+              "Composed job statement": "demonstrated",
+              "Reported detail from displayed reply": "difficulty",
+              "Used stated pronoun": "unverified"
+            },
+            "liv är lärare hon talar engelska": {
+              "Identified person": "demonstrated",
+              "Composed job statement": "demonstrated",
+              "Reported detail from displayed reply": "difficulty",
+              "Used stated pronoun": "demonstrated"
+            },
+            "liv talar svenska": {
+              "Identified person": "demonstrated",
+              "Composed job statement": "unverified",
+              "Reported detail from displayed reply": "demonstrated",
+              "Used stated pronoun": "unverified"
+            }
+          }
+        },
+        {
+          "id": "ex.personal-profiles.studio-replace",
+          "lessonId": "lesson.personal-profiles.introduce-a-classmate",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "The organiser puts **Lund** in Liv’s home field. Her current home is **Sala**. Correct the field with the right town, on its own or in a brief reply.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Sala",
+            "I Sala",
+            "Nej Sala",
+            "Nej i Sala",
+            "Hon bor i Sala",
+            "Liv bor i Sala",
+            "Nej hon bor i Sala",
+            "Nej Liv bor i Sala"
+          ],
+          "linked": [
+            "phrase.give-a-home-town",
+            "sv-nej-0c6a1a70",
+            "capability.ask-and-correct-a-profile"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The organiser has the replacement town.",
+            "notSure": "Sala",
+            "specific": {
+              "Nej": "That rejects the entry. Give the town the organiser should write.",
+              "Lund": "That was the origin."
+            },
+            "other": "**Liv bor i Sala.**"
+          },
+          "capability": "profile-replace",
+          "dimensionsByAnswer": {
+            "sala": {
+              "Supplied replacement": "demonstrated",
+              "Explicitly rejected entry": "unverified"
+            },
+            "i sala": {
+              "Supplied replacement": "demonstrated",
+              "Explicitly rejected entry": "unverified"
+            },
+            "nej sala": {
+              "Supplied replacement": "demonstrated",
+              "Explicitly rejected entry": "demonstrated"
+            },
+            "nej i sala": {
+              "Supplied replacement": "demonstrated",
+              "Explicitly rejected entry": "demonstrated"
+            },
+            "hon bor i sala": {
+              "Supplied replacement": "demonstrated",
+              "Explicitly rejected entry": "unverified"
+            },
+            "liv bor i sala": {
+              "Supplied replacement": "demonstrated",
+              "Explicitly rejected entry": "unverified"
+            },
+            "nej hon bor i sala": {
+              "Supplied replacement": "demonstrated",
+              "Explicitly rejected entry": "demonstrated"
+            },
+            "nej liv bor i sala": {
+              "Supplied replacement": "demonstrated",
+              "Explicitly rejected entry": "demonstrated"
+            },
+            "nej": {
+              "Explicitly rejected entry": "demonstrated",
+              "Supplied replacement": "difficulty"
+            }
+          },
+          "suppliedCue": true
+        },
+        {
+          "id": "ex.personal-profiles.studio-deny",
+          "lessonId": "lesson.personal-profiles.introduce-a-classmate",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "The organiser double-checks the old home entry, Lund. Write one full sentence explicitly saying Liv does not live there. Name Lund and start with Liv or “she”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Liv bor inte i Lund",
+            "Hon bor inte i Lund"
+          ],
+          "linked": [
+            "grammar.subject-first-negation",
+            "sv-bo-fa2044ca",
+            "sv-inte-5626e0a3",
+            "capability.ask-and-correct-a-profile"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The old home claim is explicitly denied.",
+            "notSure": "Liv bor inte i Lund",
+            "specific": {
+              "Hon bor i Lund": "This confirms the old entry.",
+              "Hon inte bor i Lund": "Put **inte** after **bor** here.",
+              "Hon bor i Sala": "That supplies the true home. This turn asks for the negative about Lund.",
+              "Liv bor inte i Sala": "The negative is in place. Deny the old home entry about Lund."
+            },
+            "other": "**Liv bor inte i Lund.**"
+          },
+          "capability": "profile-deny",
+          "dimensionsByAnswer": {
+            "liv bor inte i lund": {
+              "Negation placement": "demonstrated",
+              "Denied old claim": "demonstrated",
+              "Subject and verb": "demonstrated",
+              "Named old town": "demonstrated"
+            },
+            "hon bor inte i lund": {
+              "Negation placement": "demonstrated",
+              "Denied old claim": "demonstrated",
+              "Subject and verb": "demonstrated",
+              "Named old town": "demonstrated"
+            },
+            "hon bor i lund": {
+              "Negation placement": "unverified",
+              "Denied old claim": "difficulty",
+              "Named old town": "demonstrated",
+              "Subject and verb": "demonstrated"
+            },
+            "hon inte bor i lund": {
+              "Negation placement": "difficulty",
+              "Denied old claim": "difficulty",
+              "Named old town": "demonstrated",
+              "Subject and verb": "demonstrated"
+            },
+            "hon bor i sala": {
+              "Negation placement": "unverified",
+              "Denied old claim": "difficulty",
+              "Named old town": "difficulty",
+              "Subject and verb": "demonstrated"
+            },
+            "liv bor inte i sala": {
+              "Negation placement": "demonstrated",
+              "Denied old claim": "difficulty",
+              "Named old town": "difficulty",
+              "Subject and verb": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.personal-profiles.library-ask",
+          "lessonId": "lesson.personal-profiles.introduce-a-classmate",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "You’re introducing volunteers at a library. **Amir** (he) is a teacher and comes from Falun. His current home is unknown. Ask Amir which town he lives in. Use a full question.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Var bor du",
+            "I vilken stad bor du"
+          ],
+          "linked": [
+            "phrase.ask-where-someone-lives",
+            "sv-var-8c299951",
+            "sv-bo-fa2044ca",
+            "capability.ask-and-correct-a-profile"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The answer will fill the missing home field.",
+            "notSure": "Var bor du",
+            "specific": {
+              "Var kommer du från": "You already know his origin.",
+              "Bor du i Falun": "This checks a guess. Ask for the town without naming one."
+            },
+            "other": "**Var bor du?**"
+          },
+          "capability": "profile-ask",
+          "dimensionsByAnswer": {
+            "var bor du": {
+              "Requested missing field": "demonstrated",
+              "Full question": "demonstrated"
+            },
+            "i vilken stad bor du": {
+              "Requested missing field": "demonstrated",
+              "Full question": "demonstrated"
+            },
+            "var kommer du från": {
+              "Requested missing field": "difficulty",
+              "Full question": "demonstrated"
+            },
+            "bor du i falun": {
+              "Requested missing field": "difficulty",
+              "Full question": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.personal-profiles.library-read",
+          "lessonId": "lesson.personal-profiles.introduce-a-classmate",
+          "kind": "multiple_choice",
+          "intent": "cumulative",
+          "demand": "written recognition",
+          "prompt": "Amir writes **Jag bor i Skara. Jag talar engelska.** Which note accurately records his reply?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-bo-fa2044ca",
+            "sv-engelska-c27983e0",
+            "sv-tala-0c761132",
+            "capability.ask-and-correct-a-profile"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You can introduce his home and the language he speaks.",
+            "notSure": "Lives in Skara, speaks English",
+            "specific": {
+              "a": "**Bor i** gives his home.",
+              "c": "**Engelska** means English."
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Comes from Skara, speaks English"
+            },
+            {
+              "id": "b",
+              "text": "Lives in Skara, speaks English"
+            },
+            {
+              "id": "c",
+              "text": "Lives in Skara, speaks Swedish"
+            }
+          ],
+          "capability": "profile-read",
+          "dimensionsByAnswer": {
+            "b": {
+              "Language in reply": "demonstrated",
+              "Home in reply": "demonstrated"
+            },
+            "a": {
+              "Language in reply": "demonstrated",
+              "Home in reply": "difficulty"
+            },
+            "c": {
+              "Language in reply": "difficulty",
+              "Home in reply": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.personal-profiles.library-introduce",
+          "lessonId": "lesson.personal-profiles.introduce-a-classmate",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "Introduce Amir to a colleague in two sentences. Give his job first, then the home town he just supplied. Use his name first and either his name or “he” next.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Amir är lärare. Han bor i Skara",
+            "Amir är lärare. Amir bor i Skara"
+          ],
+          "linked": [
+            "phrase.give-an-occupation",
+            "sv-han-e9ef68b8",
+            "sv-larare-dfe1faf3",
+            "sv-bo-fa2044ca",
+            "capability.ask-and-correct-a-profile"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Your colleague can identify Amir and his current home.",
+            "notSure": "Amir är lärare. Han bor i Skara",
+            "specific": {
+              "Jag bor i Skara": "That reports your own home.",
+              "Falun": "That’s his origin."
+            },
+            "other": "**Amir är lärare. Han bor i Skara.**"
+          },
+          "capability": "profile-introduce",
+          "dimensionsByAnswer": {
+            "amir är lärare han bor i skara": {
+              "Identified person": "demonstrated",
+              "Composed job statement": "demonstrated",
+              "Reported detail from displayed reply": "demonstrated",
+              "Used stated pronoun": "demonstrated"
+            },
+            "amir är lärare amir bor i skara": {
+              "Identified person": "demonstrated",
+              "Composed job statement": "demonstrated",
+              "Reported detail from displayed reply": "demonstrated",
+              "Used stated pronoun": "unverified"
+            },
+            "amir är lärare": {
+              "Identified person": "demonstrated",
+              "Composed job statement": "demonstrated",
+              "Reported detail from displayed reply": "difficulty",
+              "Used stated pronoun": "unverified"
+            },
+            "amir är lärare han bor i falun": {
+              "Identified person": "demonstrated",
+              "Composed job statement": "demonstrated",
+              "Reported detail from displayed reply": "difficulty",
+              "Used stated pronoun": "demonstrated"
+            },
+            "amir bor i skara": {
+              "Identified person": "demonstrated",
+              "Composed job statement": "unverified",
+              "Reported detail from displayed reply": "demonstrated",
+              "Used stated pronoun": "unverified"
+            }
+          }
+        },
+        {
+          "id": "ex.personal-profiles.library-replace",
+          "lessonId": "lesson.personal-profiles.introduce-a-classmate",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "The coordinator enters **Skara** as Amir’s origin. His profile gives **Falun**. Supply the correction, as a place name or a short statement.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Falun",
+            "Från Falun",
+            "Nej Falun",
+            "Nej från Falun",
+            "Han kommer från Falun",
+            "Amir kommer från Falun",
+            "Nej han kommer från Falun",
+            "Nej Amir kommer från Falun"
+          ],
+          "linked": [
+            "phrase.give-a-place-of-origin",
+            "sv-nej-0c6a1a70",
+            "capability.ask-and-correct-a-profile"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The coordinator can repair the origin field.",
+            "notSure": "Falun",
+            "specific": {
+              "Nej": "The coordinator needs the replacement.",
+              "Skara": "That is his present home."
+            },
+            "other": "**Amir kommer från Falun.**"
+          },
+          "capability": "profile-replace",
+          "dimensionsByAnswer": {
+            "falun": {
+              "Supplied replacement": "demonstrated",
+              "Explicitly rejected entry": "unverified"
+            },
+            "från falun": {
+              "Supplied replacement": "demonstrated",
+              "Explicitly rejected entry": "unverified"
+            },
+            "nej falun": {
+              "Supplied replacement": "demonstrated",
+              "Explicitly rejected entry": "demonstrated"
+            },
+            "nej från falun": {
+              "Supplied replacement": "demonstrated",
+              "Explicitly rejected entry": "demonstrated"
+            },
+            "han kommer från falun": {
+              "Supplied replacement": "demonstrated",
+              "Explicitly rejected entry": "unverified"
+            },
+            "amir kommer från falun": {
+              "Supplied replacement": "demonstrated",
+              "Explicitly rejected entry": "unverified"
+            },
+            "nej han kommer från falun": {
+              "Supplied replacement": "demonstrated",
+              "Explicitly rejected entry": "demonstrated"
+            },
+            "nej amir kommer från falun": {
+              "Supplied replacement": "demonstrated",
+              "Explicitly rejected entry": "demonstrated"
+            },
+            "nej": {
+              "Explicitly rejected entry": "demonstrated",
+              "Supplied replacement": "difficulty"
+            }
+          },
+          "suppliedCue": true
+        },
+        {
+          "id": "ex.personal-profiles.library-deny",
+          "lessonId": "lesson.personal-profiles.introduce-a-classmate",
+          "kind": "text_input",
+          "intent": "cumulative",
+          "demand": "written recall",
+          "prompt": "Now explicitly deny the old origin entry in a full sentence. Begin with Amir or “he” and name Skara.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Amir kommer inte från Skara",
+            "Han kommer inte från Skara"
+          ],
+          "linked": [
+            "grammar.subject-first-negation",
+            "sv-komma-049d99ec",
+            "sv-fran-01deced6",
+            "sv-inte-5626e0a3",
+            "capability.ask-and-correct-a-profile"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The old origin claim has been ruled out.",
+            "notSure": "Amir kommer inte från Skara",
+            "specific": {
+              "Han bor inte i Skara": "That denies his actual home.",
+              "Han inte kommer från Skara": "Put **inte** after **kommer**.",
+              "Han kommer från Skara": "The negation is missing.",
+              "Amir kommer inte från Falun": "The negative is in place. Deny the old origin entry about Skara."
+            },
+            "other": "**Han kommer inte från Skara.**"
+          },
+          "capability": "profile-deny",
+          "dimensionsByAnswer": {
+            "amir kommer inte från skara": {
+              "Negation placement": "demonstrated",
+              "Denied old claim": "demonstrated",
+              "Subject and verb": "demonstrated",
+              "Named old town": "demonstrated"
+            },
+            "han kommer inte från skara": {
+              "Negation placement": "demonstrated",
+              "Denied old claim": "demonstrated",
+              "Subject and verb": "demonstrated",
+              "Named old town": "demonstrated"
+            },
+            "han bor inte i skara": {
+              "Negation placement": "demonstrated",
+              "Denied old claim": "difficulty",
+              "Named old town": "demonstrated",
+              "Subject and verb": "difficulty"
+            },
+            "han inte kommer från skara": {
+              "Negation placement": "difficulty",
+              "Denied old claim": "difficulty",
+              "Named old town": "demonstrated",
+              "Subject and verb": "demonstrated"
+            },
+            "han kommer från skara": {
+              "Negation placement": "unverified",
+              "Denied old claim": "difficulty",
+              "Named old town": "demonstrated",
+              "Subject and verb": "demonstrated"
+            },
+            "amir kommer inte från falun": {
+              "Negation placement": "demonstrated",
+              "Denied old claim": "difficulty",
+              "Named old town": "difficulty",
+              "Subject and verb": "demonstrated"
+            }
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised introducing someone and correcting the organiser’s record.",
+        "nextRetrieval": "Reuse the name turns at reception in 3.1 and introduce someone close to you in 8.1."
+      }
+    }
+  ],
+  "reviewBank": [],
+  "participation": {},
+  "completion": {
+    "heading": "Who are you?",
+    "body": "You practised asking for a missing detail and correcting a profile.",
+    "fresh": "In this written exchange, you asked for a personal detail and corrected the organiser’s record.",
+    "practice": "Try the exchange again with a different person."
+  }
+}

@@ -1,6 +1,6 @@
 # Who are you? · Coverage and editorial QA
 
-**Swedish A1 Foundations · revision 1.1 · `needs_review`**
+**Swedish A1 Foundations · revision 1.2 · `needs_review`**
 
 The [complete specification](unit-02-who-are-you-complete-specification.md) contains the exercise bank. A learner who can ask a memorised name question now needs to obtain a new fact and pass it on accurately.
 
@@ -56,3 +56,5 @@ The two direct questions use one familiar verb. *Var* requests a place. Negation
 Teacher review should check the register of abbreviated confirmations, the clarity of the form-specific instructions and the pace of switching between home and origin. Recordings, intelligibility and novice timings remain unverified. Unit 3 can build on the verified manuscript prerequisites.
 
 **Milestone 05 review.** The fresh Mio introduction asks for the name before the occupation and accepts a natural coordinated sentence. In the studio and library files a displayed reply can support the same words in the introduction. The learner can still compose a new relationship or job fact independently. [Stage audit](foundations-editorial-and-pedagogical-audit.md)
+
+**V06A.2 encoding revision.** The answer rows now spell out the correction for *Vi kommer fran Sala* and distinguish well-placed *inte* from denying the wrong town on both checkpoint forms. The teaching sequence and accepted answers are unchanged.

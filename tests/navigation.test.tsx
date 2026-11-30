@@ -1254,7 +1254,7 @@ it('returns from a reached word to the same Discover query and explicitly adds i
   store.course.act(store.course.start('fi'), { type: 'continue' });
   await renderRouter(routes, { initialUrl: '/course' });
   await fireEvent.press(await screen.findByLabelText('Course vocabulary, Hello'));
-  await screen.findByText('2 words introduced in Hello.');
+  await screen.findByText('2 words reached in Hello.');
   await fireEvent.changeText(screen.getByLabelText('Search course words'), 'hei');
   await fireEvent.press(await screen.findByText('hei'));
   await screen.findByText('Add to study');
@@ -1313,8 +1313,45 @@ it('opens People & Things from the completed Hello summary and returns to its ow
   await fireEvent.press(screen.getByLabelText('Close lesson'));
   await fireEvent.press(await screen.findByText('Save and leave'));
   await fireEvent.press(await screen.findByLabelText('Course vocabulary, People & Things'));
-  await screen.findByText('3 words introduced in People & Things.');
+  await screen.findByText('3 words reached in People & Things.');
   expect(screen.queryByLabelText('Add kieli to Cards')).toBeNull();
   await fireEvent.press(screen.getByLabelText('Add tämä to Cards'));
   expect((await openLearningStore()).inventory('fi').enrolled.has('vocab.tama')).toBe(true);
 });
+it('opens Swedish 2.1 from its original Hello recap and keeps unreached words out of Discover', async () => {
+  await AsyncStorage.setItem(
+    preferencesKey,
+    JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'light' }),
+  );
+  const store = await openLearningStore(),
+    { course } = store;
+  const hello = unitLessons('sv'),
+    profile = unitLessons('sv', 'unit.personal-profiles')[0];
+  for (const u of hello) walkLesson(course, course.begin('sv', u.lesson.id));
+  await renderRouter(routes, { initialUrl: '/learn/sv/' + hello.at(-1)!.lesson.id });
+  await screen.findByText('UNIT 1 COMPLETE');
+  await fireEvent.press(screen.getByText('Continue to Lesson 2.1'));
+  await screen.findByText(
+    'Your badge reads Eli. Give your own name with the full naming turn from the first meeting.',
+  );
+  expect(course.current('sv')?.lessonId).toBe(profile.lesson.id);
+  await fireEvent.press(screen.getByLabelText('Close lesson'));
+  await fireEvent.press(await screen.findByText('Save and leave'));
+  await fireEvent.press(await screen.findByLabelText('Course vocabulary, Who are you?'));
+  await screen.findByText('0 words reached in Who are you?');
+  expect(screen.queryByLabelText('Add namn to Cards')).toBeNull();
+});
+
+it.each(['sv', 'fi'])(
+  'guards the Swedish profiles deep link with %s selected before its prerequisite',
+  async (language) => {
+    await AsyncStorage.setItem(
+      preferencesKey,
+      JSON.stringify({ schemaVersion: 1, activeLearningLanguage: language, appearance: 'light' }),
+    );
+    const id = unitLessons('sv', 'unit.personal-profiles')[0].lesson.id;
+    await renderRouter(routes, { initialUrl: '/learn/sv/' + id });
+    await waitFor(() => expect(screen).toHavePathname('/course'));
+    expect((await openLearningStore()).course.current('sv')).toBeUndefined();
+  },
+);

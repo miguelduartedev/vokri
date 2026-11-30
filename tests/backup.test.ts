@@ -626,7 +626,7 @@ it.each([false, true])(
     expect(output.header).toMatchObject({
       version: 3,
       databaseVersion: 6,
-      courseRevisions: { fi: 4, sv: 3 },
+      courseRevisions: { fi: 4, sv: 4 },
     });
     const current = (await pick(output.file.uri))!;
     // Opening-only V03 snapshots carry a revision-2 envelope and original v1 cursors.
@@ -999,5 +999,119 @@ it.each([
     expect(inventory(restored.db, tables)).toEqual(expected);
     expect(restored.store.course.current('fi')).toEqual(expectedAttempt);
     expect(restored.store.course.recommended('fi').lesson.id).toBe(next[last].lesson.id);
+  },
+);
+it.each([
+  'V06A.1',
+  'typed draft',
+  'partial matching',
+  'transformation feedback',
+  'question awaiting acknowledgement',
+  'reply disclosed',
+  'parallel checkpoint',
+  'completed profiles',
+])(
+  'round-trips the Swedish profile upgrade and %s snapshot with all 16 tables',
+  async (scenario) => {
+    const { db, store } = await learningConnection(),
+      { course } = store;
+    bilingualInventory(store);
+    const day = store.time.state().openDay;
+    store.time.setGoal('2020-01-10', 25);
+    store.time.credit(
+      1,
+      [{ day: '2020-01-10', language: 'sv', activity: 'library', ms: 14000 }],
+      '2020-01-10',
+    );
+    store.time.setGoal(day, 20);
+    for (const language of ['fi', 'sv'] as const)
+      for (const u of unitLessons(language))
+        walkLesson(course, course.begin(language, u.lesson.id));
+    walkLesson(
+      course,
+      course.begin('fi', unitLessons('fi', 'unit.people-and-things')[0].lesson.id),
+    );
+    const units = unitLessons('sv', 'unit.personal-profiles');
+    if (scenario !== 'V06A.1') {
+      const index =
+        scenario === 'partial matching' || scenario === 'typed draft'
+          ? 0
+          : scenario === 'transformation feedback'
+            ? 2
+            : 4;
+      for (const u of units.slice(0, index)) walkLesson(course, course.begin('sv', u.lesson.id));
+      const { lesson } = units[index];
+      let a = course.begin('sv', lesson.id);
+      if (scenario === 'parallel checkpoint') {
+        walkLesson(course, a);
+        a = course.begin('sv', lesson.id, { practice: true });
+        course.act(a, { type: 'submit', raw: null });
+        course.act(course.current('sv')!, { type: 'continue' });
+        a = course.current('sv')!;
+      } else {
+        a = walkLesson(course, a, ({ checkpoint: cp }) => {
+          if (scenario === 'typed draft')
+            return cp.stepId.endsWith('.open-the-workshop') && !cp.pending;
+          if (scenario === 'partial matching') return !!cp.board?.resolved.length && !cp.pending;
+          if (scenario === 'transformation feedback')
+            return cp.stepId.endsWith('.turn-a-statement') && cp.pending;
+          if (scenario === 'question awaiting acknowledgement')
+            return cp.variant === 'ceramics-studio' && cp.pending && cp.child === 0;
+          if (scenario === 'reply disclosed')
+            return cp.variant === 'ceramics-studio' && !cp.pending && cp.child === 1;
+          return false;
+        });
+      }
+      if (scenario === 'typed draft') course.draft(a, 'Jag heter E');
+      if (scenario === 'completed profiles') expect(a.status).toBe('completed');
+    }
+    const tables = [
+      ...cardsTables,
+      ...courseTables,
+      'study_time',
+      'study_clock',
+      'study_goal_history',
+    ];
+    expect(tables).toHaveLength(16);
+    const expected = inventory(db, tables),
+      previous = course.current('sv');
+    const output = await createBackup(prefs());
+    expect(output.header).toMatchObject({
+      version: 3,
+      databaseVersion: 6,
+      courseRevisions: { sv: 4, fi: 4 },
+    });
+    let candidate = (await pick(output.file.uri))!;
+    if (output.header.version !== 3) throw Error('Expected current envelope');
+    if (scenario === 'V06A.1') {
+      const old = await packageSnapshot(candidate.db, {
+        ...output.header,
+        courseRevisions: { fi: 4, sv: 3 },
+      });
+      candidate = (await pick(old.file.uri))!;
+      expect(candidate.courseRevisionChanged).toBe(true);
+    }
+    if (scenario === 'reply disclosed' || scenario === 'question awaiting acknowledgement') {
+      const stage = testDatabase(fileURLToPath(candidate.db.uri));
+      const altered =
+        scenario === 'reply disclosed'
+          ? { variant: 'workshop' }
+          : { disclosed: ['ex.personal-profiles.studio-ask'] };
+      stage.runSync(
+        'UPDATE lesson_attempts SET checkpoint=? WHERE id=?',
+        JSON.stringify({ ...previous!.checkpoint, ...altered }),
+        previous!.id,
+      );
+      stage.closeSync();
+      const tampered = await packageSnapshot(candidate.db, output.header);
+      await expect(pick(tampered.file.uri)).rejects.toThrow();
+      candidate = (await pick(output.file.uri))!;
+    }
+    await freshTarget(null);
+    await restoreBackup(candidate, prefs());
+    const restored = await learningConnection();
+    expect(inventory(restored.db, tables)).toEqual(expected);
+    expect(restored.store.course.current('sv')).toEqual(previous);
+    if (scenario === 'V06A.1') expect(restored.store.course.recommended('sv')).toBe(units[0]);
   },
 );
