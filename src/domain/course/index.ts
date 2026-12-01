@@ -154,14 +154,22 @@ export const reviewBank = (language: LearningLanguage, unitId?: string) =>
     .filter((u) => !unitId || u.unitId === unitId)
     .flatMap((u) => u.reviewBank);
 
-export function introductionForms(unit: CourseUnit, step: CourseUnit['lesson']['steps'][number]) {
+export function canResumeLesson(unit: CourseUnit, revision: number) {
+  return revision === unit.source.contentRevision || revision === unit.lesson.compatibleRecoveryRevision;
+}
+
+export function introductionForms(
+  unit: CourseUnit,
+  step: CourseUnit['lesson']['steps'][number],
+  revision = unit.source.contentRevision,
+) {
   if (!('encounters' in step)) return [];
   return step.encounters.flatMap((target) => {
     const promoted = step.promotions?.includes(target);
     const word = unit.vocabulary.find((w) => w.wordId === target);
     if (word) {
       const forms = word.teachingForms ?? [{ form: word.form, sense: word.sense }];
-      const bound = forms.filter((f) => f.stepId === step.id);
+      const bound = forms.filter((f) => f.stepId === step.id && (!f.fromRevision || f.fromRevision <= revision));
       return (bound.length ? bound : forms.filter((f) => !f.stepId))
         .map((f) => ({
           form: f.form,

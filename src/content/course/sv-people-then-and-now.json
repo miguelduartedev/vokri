@@ -3551,6 +3551,7 @@
           "id": "ex.then-and-now.break-read-the-bun-quote",
           "lessonId": "lesson.then-and-now.share-a-before-and-after-profile",
           "kind": "multiple_choice",
+          "priceLookup": true,
           "intent": "cumulative",
           "demand": "written recognition",
           "prompt": "After a usable order or correction, the seller replies **Det kostar tjugo kronor** for the intended purchase. Which total goes on your receipt?",
@@ -3637,6 +3638,7 @@
             "reportConstruction": true
           },
           "capability": "break-plan",
+          "providedDimensions": ["Activity"],
           "capabilityDimension": "Feasible suggestion"
         },
         {
@@ -3813,6 +3815,7 @@
           "id": "ex.then-and-now.break-read-the-egg-quote",
           "lessonId": "lesson.then-and-now.share-a-before-and-after-profile",
           "kind": "multiple_choice",
+          "priceLookup": true,
           "intent": "cumulative",
           "demand": "written recognition",
           "prompt": "After a usable order or correction, the seller writes **Det kostar nio kronor** for the intended purchase. Which total applies to all three?",

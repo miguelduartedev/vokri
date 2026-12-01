@@ -74,6 +74,32 @@ describe('Swedish People, then and now', () => {
       dimensions: { 'Completed event': 'demonstrated', 'Current routine': 'demonstrated', 'Past form': 'demonstrated', 'Present form': 'unverified' },
     });
   });
+  it('rejects conflicting time cues while keeping event, actor and verb evidence', () => {
+    for (const [suffix, answer] of [
+      ['change-send-astas-update', 'I går jobbade Asta i förrgår hemma. Nu bor hon i Falun.'],
+      ['change-send-astas-update', 'Asta jobbade i går hemma i förrgår. Hon bor i Falun.'],
+      ['change-send-veras-update', 'Då flyttade Vera i går till Mora. Nu jobbar hon hemma.'],
+    ]) {
+      expect(score(suffix, answer)).toMatchObject({
+        scorer: 2,
+        classification: 'conflict',
+        dimensions: {
+          Actor: 'demonstrated', 'Completed event': 'demonstrated', 'Past form': 'demonstrated',
+          'Event time frame': 'difficulty', 'Usable update': 'difficulty',
+        },
+      });
+    }
+    expect(score('change-send-veras-update', 'Idag jobbar hon hemma. Då flyttade Vera till Mora.').classification).toBe('accepted');
+    expect(score('change-send-veras-update', 'Då flyttade Vera till Mora. Nu jobbar Asta hemma.').classification).toBe('conflict');
+    expect(score('change-send-astas-update', 'Igår arbetade hon hemma och bor nu i Falun.').dimensions)
+      .toMatchObject({ 'Usable update': 'demonstrated', 'Named person': 'unverified', 'Past form': 'unverified' });
+  });
+  it('marks the film borrowed from the supplied message without discounting the planned day and hour', () => {
+    expect(score('break-plan-the-screening', 'Vill du se film kl. 19 på lördag?')).toMatchObject({
+      classification: 'accepted', assisted: false, assistedDimensions: ['Activity'],
+      dimensions: { Activity: 'demonstrated', Day: 'demonstrated', Hour: 'demonstrated' },
+    });
+  });
   it('separates reply support, travel details, commerce, and planning grammar', () => {
     expect(score('visitor-introduce-vera', 'Vera är min vän. Hon bor i Mora')).toMatchObject({
       assisted: false, assistedDimensions: ['Home'],

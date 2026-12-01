@@ -24,6 +24,7 @@ export const checkpointSchema = z.strictObject({
     .optional(),
   variant: checkpointVariant.optional(),
   practice: z.literal(true).optional(),
+  priceLookup: z.literal(true).optional(),
   disclosed: shortIds.optional(),
   stepId: z.string().min(1).max(200),
   child: z.int().min(0).max(100),
@@ -117,7 +118,7 @@ export const outcomeSchema = z.strictObject({
   modality,
   assisted: z.boolean(),
   revision: z.int().positive(),
-  scorer: z.literal(1),
+  scorer: z.union([z.literal(1), z.literal(2)]),
   capability: z
     .strictObject({
       turn: id,
@@ -209,10 +210,13 @@ export function evaluate(
   previousFeedback: boolean,
   priorSupport = false,
   suppliedDimensions: readonly string[] = [],
+  scorer: Outcome['scorer'] = exercise.kind === 'text_input' && (exercise.planSuggestion || exercise.profileReply) ? 2 : 1,
 ): Outcome {
   if (expectedId !== exercise.id || exercise.lessonId !== lesson.id)
     throw new Error('This exercise has changed.');
   if (exercise.kind === 'matching') throw Error('Select a pair.');
+  const boundedAnswer = exercise.kind === 'text_input' && !!(exercise.planSuggestion || exercise.profileReply);
+  if (scorer === 2 && !boundedAnswer) throw Error('Unexpected answer scorer.');
   const choice = exercise.kind === 'multiple_choice';
   const tokens =
     exercise.kind === 'token_build' && raw !== null
@@ -257,10 +261,14 @@ export function evaluate(
       : undefined;
   const plan =
     raw !== null && exercise.kind === 'text_input' && exercise.planSuggestion
-      ? assessPlan(answer, exercise.planSuggestion)
+      ? assessPlan(
+          scorer === 1 ? answer : normalize(raw.replace(/∶/gu, ' ').replace(/(\d)[.:](?=00\b)/gu, '$1∶')).replace(/∶/gu, ':'),
+          exercise.planSuggestion,
+          scorer === 1,
+        )
       : undefined;
   const profile = raw !== null && exercise.kind === 'text_input' && exercise.profileReply
-    ? assessProfile(raw, exercise.profileReply, normalize)
+    ? assessProfile(raw, exercise.profileReply, normalize, scorer === 1)
     : undefined;
   const keyed = (map?: Record<string, string>, value = answer) =>
     Object.entries(map ?? {}).find(([k]) => normalize(k) === value)?.[1];
@@ -315,7 +323,7 @@ export function evaluate(
         ? [...slotEvidence.values()].every((slot) => slot.evidence === 'demonstrated')
         : meeting
           ? meeting.dimensions.Place === 'demonstrated' && meeting.dimensions.Hour === 'demonstrated'
-          : plan?.accepted || profile?.accepted || matchesKey
+          : plan?.accepted || profile?.accepted || ((scorer === 1 || !boundedAnswer) && matchesKey)
   ) {
     kind = 'accepted';
     feedback = fb.correct;
@@ -395,7 +403,10 @@ export function evaluate(
   const supportedDimensions = [
     ...new Set([
       ...suppliedDimensions,
-      ...(exercise.providedDimensions ?? []),
+      // Earlier planning receipts predate source-word assistance.
+      ...(scorer === 1 && exercise.kind === 'text_input' && exercise.planSuggestion
+        ? []
+        : exercise.providedDimensions ?? []),
       ...(priorSupport ? [exercise.supportFrom?.dimension ?? 'Known noun form'] : []),
     ]),
   ].filter((dimension) => dimensions?.[dimension] === 'demonstrated');
@@ -406,7 +417,7 @@ export function evaluate(
     modality: mode,
     assisted,
     revision,
-    scorer: 1,
+    scorer,
     ...(exercise.capability
       ? {
           capability: {

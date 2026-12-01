@@ -1,5 +1,5 @@
 import { z } from 'zod';
-import { introductionForms, resolveLesson } from '../domain/course';
+import { canResumeLesson, introductionForms, resolveLesson } from '../domain/course';
 import {
   assessedPair,
   checkpointRoutes,
@@ -101,14 +101,14 @@ export function inspectCourse(db: Reader) {
       if (a.status === 'completed') previousCompletions.add(completionKey);
     }
     if (cp.version === 2) {
-      if (a.revision === unit.source.contentRevision) {
+      if (canResumeLesson(unit, a.revision)) {
         check(!!lesson.revision);
         inspectInteraction(db, unit, a, cp, seen, exposedModels);
       } else inspectArchivedInteraction(db, a, cp, seen, exposedModels, unit);
       continue;
     }
     check(!lesson.revision || a.revision !== unit.source.contentRevision);
-    check([cp.tokens, cp.board, cp.disclosed, cp.edits, cp.variant].every((v) => v === undefined));
+    check([cp.tokens, cp.board, cp.disclosed, cp.edits, cp.variant, cp.priceLookup].every((v) => v === undefined));
     const stepPrefix = 'step.' + unit.unitId.slice(5) + '.';
     const exPrefix = 'ex.' + unit.unitId.slice(5) + '.';
     check(
@@ -215,7 +215,7 @@ export function inspectCourse(db: Reader) {
         lastExerciseIndex = position;
         check(permutation(order, ex.kind === 'multiple_choice' ? ex.choices.map((c) => c.id) : []));
         check(ex.kind !== 'multiple_choice' || s.raw === null || order.includes(s.raw));
-        const expected = evaluate(lesson, ex, a.revision, s.exerciseId, s.raw, seen.has(key));
+        const expected = evaluate(lesson, ex, a.revision, s.exerciseId, s.raw, seen.has(key), false, [], result.scorer);
         check(
           result.classification === expected.classification &&
             result.modality === expected.modality &&
@@ -307,18 +307,28 @@ export function inspectCourse(db: Reader) {
   )) {
     const unit = resolveLesson(e.languageId, e.lessonId);
     check(e.stepId.startsWith('step.' + unit.unitId.slice(5) + '.'));
-    if (e.revision !== unit.source.contentRevision) continue;
+    if (!canResumeLesson(unit, e.revision)) continue;
     const index = unit.lesson.steps.findIndex((s) => s.id === e.stepId);
     const step = unit.lesson.steps[index];
     check(step && 'encounters' in step && step.encounters.includes(e.target));
     check(index <= unit.lesson.steps.findIndex((s) => s.id === JSON.parse(e.checkpoint).stepId));
     check(
-      introductionForms(unit, step).some(
+      introductionForms(unit, step, e.revision).some(
         (f) =>
           f.target === e.target && f.form === e.form && f.sense === e.sense && f.role === e.role,
       ),
     );
   }
+}
+
+const supportedPriceOrder = z.strictObject({ choices: orderSchema, priceLookup: z.literal(true) });
+function responsePresentation(ex: Exercise, row: Answer) {
+  const value: unknown = JSON.parse(row.presented);
+  if (ex.kind === 'multiple_choice' && ex.priceLookup && !Array.isArray(value)) {
+    const { choices } = supportedPriceOrder.parse(value);
+    return { order: choices, priceLookup: true };
+  }
+  return { order: value, priceLookup: false };
 }
 
 const boardOrder = z.strictObject({ left: orderSchema, right: orderSchema });
@@ -422,7 +432,8 @@ function inspectInteraction(
     (cp.tokens !== undefined) === (current?.kind === 'token_build') &&
       (cp.board !== undefined) === (current?.kind === 'matching'),
   );
-  check(cp.edits === undefined || (!!cp.edits && (cp.tokens !== undefined || !!cp.board)));
+  check(cp.edits === undefined || (!!cp.edits && (cp.tokens !== undefined || !!cp.board || !!cp.priceLookup)));
+  check(!cp.priceLookup || (current?.kind === 'multiple_choice' && current.priceLookup && cp.edits === 1));
   check(!cp.draft || current?.kind === 'text_input' || current?.kind === 'transform');
   if (cp.tokens)
     check(
@@ -440,7 +451,7 @@ function inspectInteraction(
   const priorSeen = new Set(seen);
   for (let i = start; i <= cursor; i++) {
     const st = steps[i];
-    for (const f of introductionForms(unit, st))
+    for (const f of introductionForms(unit, st, a.revision))
       check(
         db.getAllSync(
           'SELECT 1 FROM course_encounters WHERE courseId=? AND lessonId=? AND stepId=? AND target=? AND form=? AND sense=?',
@@ -472,7 +483,8 @@ function inspectInteraction(
       }
       let responses = 0,
         last: Outcome | undefined,
-        raw: string | null = null;
+        raw: string | null = null,
+        lookedUp = false;
       const savedOrder = here
         ? cp.board
           ? { left: cp.order, right: cp.board.right }
@@ -480,7 +492,7 @@ function inspectInteraction(
         : undefined;
       const order =
         !item.done && item.value.exerciseId === ex.id
-          ? JSON.parse(item.value.presented)
+          ? responsePresentation(ex, item.value).order
           : savedOrder;
       const replay: Checkpoint = { ...cp, board: undefined };
       presentation(ex, replay, order);
@@ -494,14 +506,18 @@ function inspectInteraction(
           sequence++;
         }
         const row = item.value;
+        const shown = responsePresentation(ex, row);
+        check(!lookedUp || shown.priceLookup);
+        lookedUp = shown.priceLookup;
         check(
           row.stepId === st.id &&
             row.revision === a.revision &&
             row.sequence === ++sequence &&
             row.responseNumber === ++responses &&
-            equal(JSON.parse(row.presented), order),
+            equal(shown.order, order),
         );
         raw = row.raw;
+        const saved = outcomeSchema.parse(JSON.parse(row.outcome));
         const key = a.courseId + '/' + ex.id;
         if (ex.kind === 'matching') {
           check(raw !== null);
@@ -526,18 +542,24 @@ function inspectInteraction(
             raw,
             earlier,
             !!supportSource && exposed.has(a.courseId + '/' + supportSource),
-            ex.dimensionSupport?.flatMap(({ exerciseId, dimensions }) =>
-              exposed.has(a.courseId + '/' + exerciseId) ? dimensions : [],
-            ),
+            [
+              ...ex.dimensionSupport?.flatMap(({ exerciseId, dimensions }) =>
+                exposed.has(a.courseId + '/' + exerciseId) ? dimensions : [],
+              ) ?? [],
+              ...(lookedUp ? ['Written total'] : []),
+            ],
+            saved.scorer,
           );
         }
-        check(equal(outcomeSchema.parse(JSON.parse(row.outcome)), outcomeSchema.parse(last)));
+        check(equal(saved, outcomeSchema.parse(last)));
         remember(a.courseId, ex.id, last, seen, exposed);
         item = iterator.next();
       }
       const partial = ex.kind === 'matching' && replay.board!.resolved.length < ex.pairs.length;
       if (!here || done) check(last && !partial);
       if (here) {
+        check(!lookedUp || !!cp.priceLookup);
+        if (cp.pending || done) check(!!cp.priceLookup === lookedUp);
         check(cp.responses === responses && (!cp.pending || !!last));
         if (last && !cp.pending && !done) {
           check(last.canRetry || partial);
@@ -596,7 +618,7 @@ function inspectArchivedInteraction(
       (a.status !== 'completed' || !cp.pending),
   );
   const orders = new Map<string, unknown>();
-  check(!(cp.board && cp.tokens));
+  check(!(cp.board && cp.tokens) && !cp.priceLookup);
   if (cp.tokens)
     check(
       new Set(cp.tokens).size === cp.tokens.length &&
