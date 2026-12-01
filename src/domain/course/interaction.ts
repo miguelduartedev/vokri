@@ -202,7 +202,7 @@ function meetingReply(
 }
 
 export function evaluate(
-  lesson: Lesson,
+  lesson: Pick<Lesson, 'id' | 'normalization'>,
   exercise: Exercise,
   revision: number,
   expectedId: string,

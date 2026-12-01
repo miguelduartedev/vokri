@@ -4,7 +4,7 @@ import { useHapticFeedback } from '@/feedback/haptics';
 import { useStudyFeedback } from '@/feedback/study-feedback';
 import { router, useFocusEffect } from 'expo-router';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { BackHandler, ScrollView, View, useWindowDimensions } from 'react-native';
+import { BackHandler, KeyboardAvoidingView, Platform, ScrollView, View, useWindowDimensions } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { collectionRoute } from './collection-controls';
 import { blankDraft, personalPrefix, type LearningItem } from '@/domain/learning/personal';
@@ -24,6 +24,7 @@ import { useLearning, useInventory } from '@/learning/provider';
 import { Type, Button, Control, Icon, Surface } from '@/ui/primitives';
 import { useTheme } from '@/ui/theme';
 import { Flashcard, RatingActions, ratingColors } from '@/ui/flashcard';
+import { ContextualCard } from './ContextualCard';
 import { DirectionChoices } from '@/ui/preferences';
 import { useLearningAction } from '@/cards/study-controls';
 
@@ -90,6 +91,8 @@ export function Study({
   const scroll = useRef<React.ComponentRef<typeof ScrollView>>(null);
   const cards = session ? store.cards(session.id) : [];
   const card = cards.find((c) => c.pass === session?.phase && c.position === session.cursor);
+  const contextual = session?.mode === 'review_due' ? store.contextualReview(session.id) : [];
+  const contextCard = card?.pass === 'first' && contextual.find(({ position }) => position === card.position);
   let item: LearningItem | undefined = card && store.resolve(language, card.wordId);
   const historical =
     !!card?.contentRevision &&
@@ -107,7 +110,7 @@ export function Study({
       },
     };
 
-  const studying = view === 'study' && !!card && !!item && !presentError;
+  const studying = view === 'study' && !!card && !!(item || contextCard) && !presentError;
   const interact = useStudyActivity(
     session?.languageId ?? language,
     studying ? (review ? 'review' : 'cards') : undefined,
@@ -116,7 +119,7 @@ export function Study({
   const sessionId = session?.id;
   const pass = card?.pass;
   const position = card?.position;
-  const needsPresentation = !!card && (!card.shownAt || !item);
+  const needsPresentation = !!card && (!card.shownAt || (!item && !contextCard));
   useEffect(() => {
     if (view !== 'study' || !sessionId || !pass || position === undefined || !needsPresentation)
       return;
@@ -169,7 +172,10 @@ export function Study({
   });
   const first = cards.filter((c) => c.pass === 'first' && !c.skipped);
   const revisits = cards.filter((c) => c.pass === 'revisit' && !c.skipped);
-  const studied = first.filter((c) => c.rating).length;
+  const objective = contextual.filter(({ receipt }) => receipt);
+  const completedPositions = new Set(objective.map(({ position }) => position));
+  const attempts = first.filter((c) => c.rating || completedPositions.has(c.position));
+  const studied = attempts.length;
   const revisited = revisits.filter((c) => c.rating).length;
   let count = 0;
   if (!session || view === 'replace') {
@@ -268,9 +274,9 @@ export function Study({
     stage = 'PAUSED SESSION';
     body = (
       <Surface>
-        <Type variant="title">{name} flashcards</Type>
+        <Type variant="title">{name} {contextual.length ? 'vocabulary review' : 'flashcards'}</Type>
         <Type>
-          {studied} of {first.length} {review ? 'cards' : 'words'} rated
+          {studied} of {first.length} {review ? 'cards' : 'words'} {contextual.length ? 'attempted' : 'rated'}
         </Type>
       </Surface>
     );
@@ -281,7 +287,7 @@ export function Study({
           label="Start a new session"
           onPress={() => setView('replace')}
         />
-        <Button label="Resume flashcards" onPress={() => setView('study')} />
+        <Button label={contextual.length ? "Resume review" : "Resume flashcards"} onPress={() => setView('study')} />
       </>
     );
   } else if (session.phase === 'offer') {
@@ -346,19 +352,18 @@ export function Study({
           {studied === 0
             ? 'You can start another session from Today.'
             : review
-              ? 'Your ratings set the next review for each direction.'
+              ? (contextual.length ? 'Each result applies to its own review direction.' : 'Your ratings set the next review for each direction.')
               : 'Your ratings are saved on this device.'}
         </Type>
         <Surface>
           <Type>
-            {review ? 'Cards reviewed' : 'New words studied'} · {studied}
+            {review ? (contextual.length ? 'Review directions attempted' : 'Cards reviewed') : 'New words studied'} · {studied}
           </Type>
           {review && (
             <Type variant="title">
               {[
                 ...new Set(
-                  first
-                    .filter((c) => c.rating)
+                  attempts
                     .map(
                       (c) =>
                         c.targetSnapshot ?? store.resolve(language, c.wordId)?.content.displayForm,
@@ -370,15 +375,22 @@ export function Study({
           )}
           {review && (
             <Type>
-              Distinct words · {new Set(first.filter((c) => c.rating).map((c) => c.wordId)).size}
+              Distinct words · {new Set(attempts.map((c) => c.wordId)).size}
             </Type>
           )}
           {review && studied > 0 && (
             <Type variant="caption">
+              {contextual.length ? 'Cards self-ratings · ' : ''}
               {(['Knew It', 'Almost', 'Again'] as const)
                 .map((rating) => rating + ' · ' + first.filter((c) => c.rating === rating).length)
                 .join('   /   ')}
             </Type>
+          )}
+          {!!objective.length && (
+            <>
+              <Type>Objective results · {objective.filter((c) => c.receipt?.action === 'Knew It').length} correct · {objective.filter((c) => c.receipt?.action === 'Again').length} to revisit · {objective.filter((c) => !c.receipt?.action).length} still due</Type>
+              <Type>Supported exercise retries · {objective.filter((c) => c.practice).length}</Type>
+            </>
           )}
           <Type>Items revisited · {revisited}</Type>
           {review && (
@@ -434,6 +446,33 @@ export function Study({
           onPress={() => leave(unifiedCaller ? undefined : { kind: 'today' })}
         />
       </>
+    );
+  } else if (card && contextCard) {
+    const index = first.findIndex((entry) => entry.position === card.position);
+    counter = index + 1 + ' of ' + first.length;
+    stage = 'REVIEW · WRITTEN EXERCISE';
+    progress = (index + Number(!!contextCard.receipt)) / first.length;
+    body = (
+      <ContextualCard
+        occurrence={contextCard}
+        shown={!!card.shownAt}
+        onDraft={(value) => run(() => {
+          interact();
+          store.draftContextual(language, session.id, card, value);
+        })}
+        onSubmit={(value) => run(() => {
+          interact();
+          store.submitContextual(language, session.id, card, value);
+        })}
+        onPractise={() => run(() => {
+          interact();
+          store.practiseContextual(language, session.id, card);
+        })}
+        onNext={() => run(() => {
+          interact();
+          if (store.next(language, session.id, card)) feedback('complete');
+        })}
+      />
     );
   } else if (card && item) {
     const total = card.pass === 'first' ? first.length : revisits.length;
@@ -534,18 +573,20 @@ export function Study({
           minHeight: 60,
         }}
       >
-        <Control accessibilityLabel="Close flashcards" onPress={back}>
+        <Control accessibilityLabel={contextual.length ? 'Close review' : 'Close flashcards'} onPress={back}>
           <Icon name="close" tint={colors.ink} />
         </Control>
         <Type variant="label" style={{ flex: 1 }}>
-          Flashcards
+          {contextual.length ? 'Vocabulary review' : 'Flashcards'}
         </Type>
         {width / fontScale >= 300 && (
           <Type variant="eyebrow">{review ? 'DUE REVIEW' : 'NEW WORDS'}</Type>
         )}
       </View>
+      <KeyboardAvoidingView enabled={!!contextCard} behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1 }}>
       <ScrollView
         ref={scroll}
+        keyboardShouldPersistTaps="handled"
         onScrollBeginDrag={interact}
         contentContainerStyle={{
           flexGrow: 1,
@@ -620,6 +661,7 @@ export function Study({
         {!!error && <Type accessibilityRole="alert">{error}</Type>}
         {actions}
       </ScrollView>
+      </KeyboardAvoidingView>
     </SafeAreaView>
   );
 }
