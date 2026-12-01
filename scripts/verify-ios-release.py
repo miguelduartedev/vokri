@@ -30,6 +30,19 @@ def embedded_assets(app, root):
                     "missing vocabulary ID " + key)
         print(f'{lang["languageId"]}: checked {len(rows)} embedded vocabulary IDs')
 
+    curriculum = root / "src/content/course"
+    for language in ("fi", "sv"):
+        lesson_ids = []
+        for source in sorted(curriculum.glob(language + "-*.json")):
+            package = json.loads(source.read_text())
+            lessons = package["lessons"] if "lessons" in package else [package["lesson"]]
+            lesson_ids.extend(lesson["id"] for lesson in lessons)
+        require(len(lesson_ids) == len(set(lesson_ids)) == 46, "unexpected " + language + " lesson inventory")
+        for key in lesson_ids:
+            require(any(key.encode(enc) in bundle for enc in ("utf-8", "utf-16le")),
+                    "missing authored lesson " + key)
+        print(f"{language}: checked {len(lesson_ids)} embedded lesson IDs")
+
     sources = list((root / "assets/icons").glob("*.svg"))
     sounds = root / "assets/sounds"
     sources.extend(sounds / (name + ".wav") for name in ("knew-it", "almost", "again", "complete"))
@@ -60,7 +73,8 @@ def verify(unpacked, root):
     require(app.name == "VokriCards.app", "unexpected Payload product")
     cfg = json.loads((root / "app.json").read_text())["expo"]
     info = plist(app / "Info.plist")
-    expected = {"CFBundleIdentifier": cfg["ios"]["bundleIdentifier"], "CFBundleDisplayName": cfg["name"],
+    display_name = cfg["ios"].get("infoPlist", {}).get("CFBundleDisplayName", cfg["name"])
+    expected = {"CFBundleIdentifier": cfg["ios"]["bundleIdentifier"], "CFBundleDisplayName": display_name,
                 "CFBundleShortVersionString": cfg["version"], "CFBundleVersion": cfg["ios"]["buildNumber"],
                 "CFBundleSupportedPlatforms": ["iPhoneOS"], "DTPlatformName": "iphoneos"}
     for key, value in expected.items():
@@ -94,7 +108,7 @@ def verify(unpacked, root):
     for pod in ("ExpoNotifications", "RNDateTimePicker", "ExpoAudio", "ExpoHaptics", "ExpoAsset", "ExpoFont", "ExpoSQLite", "ExpoFileSystem", "ExpoDocumentPicker", "ExpoSharing", "RNCAsyncStorage"):
         require(re.search(r"^  - " + pod + r"(?:/| \()", pods, re.MULTILINE), "missing native dependency " + pod)
     embedded_assets(app, root)
-    print(f'{cfg["name"]} {cfg["version"]} ({info["CFBundleVersion"]}), {info["CFBundleIdentifier"]}, arm64/iphoneos')
+    print(f'{display_name} {cfg["version"]} ({info["CFBundleVersion"]}), {info["CFBundleIdentifier"]}, arm64/iphoneos')
 
 
 if __name__ == "__main__":

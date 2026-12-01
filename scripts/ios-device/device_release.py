@@ -113,7 +113,7 @@ def release(ipa, work):
     subprocess.run(["ditto", "-x", "-k", ipa, work], check=True)
     app = work / "Payload" / PRODUCT
     info = plistlib.loads((app / "Info.plist").read_bytes())
-    require(info.get("CFBundleIdentifier") == BUNDLE and info.get("CFBundleDisplayName") == "Vokri Cards"
+    require(info.get("CFBundleIdentifier") == BUNDLE and info.get("CFBundleDisplayName") in ("Vokri", "Vokri Cards")
             and info.get("CFBundleExecutable") == "VokriCards" and info.get("CFBundleSupportedPlatforms") == ["iPhoneOS"]
             and info.get("DTPlatformName") == "iphoneos", "Unexpected Vokri device Release identity.")
     with (app / "main.jsbundle").open("rb") as stream:
