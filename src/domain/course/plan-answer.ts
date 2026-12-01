@@ -4,11 +4,13 @@ type TextExercise = Extract<CourseUnit['lesson']['exercises'][number], { kind: '
 type Scenario = NonNullable<TextExercise['planSuggestion']>;
 
 const days = 'fredag|lördag';
-const hours = '(?:(?:kl|klockan) )?(?:sex|sju|åtta|\\d{1,2}(?:[ :.]00)?)';
-const groupedTime = new RegExp(
-  '^(?:på (?<dayFirst>' + days + ')(?: (?<lateHour>' + hours + '))?|(?<earlyHour>' + hours + ')(?: på (?<dayLast>' + days + '))?)$',
+const hours = '(?:(?:kl|klockan) )?(?:sex|sju|åtta|\\d{1,2}(?::00)?)';
+const groupedTime = (hour: string) => new RegExp(
+  '^(?:på (?<dayFirst>' + days + ')(?: (?<lateHour>' + hour + '))?|(?<earlyHour>' + hour + ')(?: på (?<dayLast>' + days + '))?)$',
   'u',
 );
+const modernClock = groupedTime(hours);
+const legacyClock = groupedTime(hours.replace(':00', '[ :.]00'));
 const proposal =
   /^(?:(vi ska|vi kan|ska vi|vill du|jag ska) )?(en film|film|ett spel|spel|se (?:en )?film|spela(?: ett spel)?|ser (?:en )?film|spelar(?: ett spel)?)(?: (.+))?$/u;
 const frontedPlan = /^(på (?:fredag|lördag)) ska vi (.+)$/u;
@@ -19,15 +21,18 @@ function matchesHour(time: string, hour: number) {
   return value === eveningWord || new RegExp('^' + hour + '(?:[ :.]00)?$', 'u').test(value);
 }
 
-export function assessPlan(answer: string, expected: Scenario) {
+export function assessPlan(answer: string, expected: Scenario, legacy: boolean) {
   const fronted = answer.match(frontedPlan);
   const line = fronted ? 'vi ska ' + fronted[2] : answer;
   const parts = line.match(proposal);
   if (!parts) return;
   const [, lead, activity, time] = parts;
   if (lead === 'jag ska' && !expected.statementOnly) return;
-  const calendar = [fronted?.[1], time].filter(Boolean).join(' ').match(groupedTime)?.groups;
-  const day = calendar?.dayFirst ?? calendar?.dayLast;
+  const timing = [fronted?.[1], time].filter(Boolean).join(' ');
+  const calendar = timing.match(legacy ? legacyClock : modernClock)?.groups;
+  const statedDays = legacy || calendar ? [] : [...timing.matchAll(/(?:^| )på (fredag|lördag)(?=$| )/gu)];
+  const day = calendar?.dayFirst ?? calendar?.dayLast ??
+    (statedDays.length === 1 ? statedDays[0][1] : undefined);
   const hour = calendar?.lateHour ?? calendar?.earlyHour;
   const correctActivity = (activity.includes('film') ? 'film' : 'games') === expected.activity;
   const correctDay = day === expected.day;
@@ -35,7 +40,7 @@ export function assessPlan(answer: string, expected: Scenario) {
   const usesVerb = /^(?:se |ser |spela(?: |$)|spelar(?: |$))/u.test(activity);
   const base = usesVerb && !/^(?:ser |spelar(?: |$))/u.test(activity);
   const sensibleGroup = lead ? base : !usesVerb;
-  const feasible = correctActivity && correctDay && (correctHour || (!hour && expected.implicitHour));
+  const feasible = !!calendar && correctActivity && correctDay && (correctHour || (!hour && expected.implicitHour));
   const statement = lead === 'vi ska' && base;
   let feedbackKey: string | undefined;
   if (expected.statementOnly) {
@@ -52,10 +57,10 @@ export function assessPlan(answer: string, expected: Scenario) {
   }
   return {
     feedbackKey,
-    accepted: !!calendar && feasible && sensibleGroup && (!expected.statementOnly || statement),
+    accepted: feasible && sensibleGroup && (!expected.statementOnly || statement),
     dimensions: {
       Activity: correctActivity ? 'demonstrated' : 'difficulty',
-      Day: correctDay ? 'demonstrated' : day ? 'difficulty' : 'unverified',
+      Day: correctDay ? 'demonstrated' : day || statedDays.length ? 'difficulty' : 'unverified',
       Hour: correctHour ? 'demonstrated' : hour ? 'difficulty' : 'unverified',
       ...(expected.reportConstruction ? { 'Plan construction': lead && base ? ('demonstrated' as const) : ('unverified' as const) } : {}),
       'Feasible suggestion': feasible && sensibleGroup ? 'demonstrated' : 'difficulty',

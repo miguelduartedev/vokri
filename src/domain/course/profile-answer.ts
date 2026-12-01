@@ -14,30 +14,39 @@ const timeFirst = new RegExp(
   '^(?<first>' + dates + ') (?<verb>' + verbs + ')(?: (?<actor>' + actors + '))? (?<detail>.+)$',
   'u',
 );
+const trailingTime = new RegExp('^(?<detail>.+?) (?<time>' + dates + ')$', 'u');
 const middleTime = new RegExp('^(?<time>' + dates + ') (?<detail>.+)$', 'u');
 
 const evidence = (ok: boolean, found = true): Evidence =>
   ok ? 'demonstrated' : found ? 'difficulty' : 'unverified';
 
-function clause(text: string) {
+function clause(text: string, legacy: boolean) {
   const match = (text.match(timeFirst) ?? text.match(subjectFirst))?.groups;
   if (!match) return;
   const middle = match.detail.match(middleTime)?.groups;
+  const detail = middle?.detail ?? match.detail;
+  const trailing = !legacy && match.first ? detail.match(trailingTime)?.groups : undefined;
+  const times = legacy
+    ? [match.first ?? match.last ?? middle?.time]
+    : [match.first, match.last, middle?.time, trailing?.time];
   return {
     actor: match.actor,
     verb: match.verb,
-    detail: middle?.detail ?? match.detail,
-    time: match.first ?? match.last ?? middle?.time,
+    detail: trailing?.detail ?? detail,
+    times: times.filter((time): time is string => !!time),
   };
 }
+
+const isCurrent = (time: string) => ['nu', 'i dag', 'idag'].includes(time);
 
 export function assessProfile(
   raw: string,
   profile: Profile,
   normalize: (value: string) => string,
+  legacy: boolean,
 ) {
   const parts = raw.trim().replace(/[.!?]+$/u, '').split(/\s*[.!?]\s*|\s+och\s+/iu).map(normalize);
-  const claims = parts.map(clause);
+  const claims = parts.map((part) => clause(part, legacy));
   const actor = claims.some(Boolean) && claims.every((part) => !part?.actor || part.actor === 'hon' || part.actor === profile);
   const named = claims.some((part) => part?.actor === profile);
   const dimensions: Record<string, Evidence> = {
@@ -47,8 +56,8 @@ export function assessProfile(
   if (profile === 'elin') {
     const home = claims.find((part) => part && ['bor', 'bodde'].includes(part.verb));
     const work = claims.find((part) => part && ['jobbar', 'jobbade'].includes(part.verb));
-    const currentHome = home?.verb === 'bor' && home.detail === 'i lund' && (!home.time || ['nu', 'i dag', 'idag'].includes(home.time));
-    const currentWork = work?.verb === 'jobbar' && work.detail === 'i malmö' && (!work.time || ['nu', 'i dag', 'idag'].includes(work.time));
+    const currentHome = home?.verb === 'bor' && home.detail === 'i lund' && home.times.every(isCurrent);
+    const currentWork = work?.verb === 'jobbar' && work.detail === 'i malmö' && work.times.every(isCurrent);
     dimensions['Current home'] = evidence(currentHome, !!home);
     dimensions['Current work'] = evidence(currentWork, !!work);
     return { accepted: actor && currentHome && currentWork && parts.length === 2, dimensions };
@@ -60,11 +69,11 @@ export function assessProfile(
   const eventContent = vera
     ? event?.verb === 'flyttade' && event.detail === 'till mora'
     : !!event && ['jobbade', 'arbetade'].includes(event.verb) && event.detail === 'hemma';
-  const eventTime = !!event && (!event.time || (vera ? event.time === 'då' : ['i går', 'igår'].includes(event.time)));
+  const eventTime = !!event && event.times.every((time) => vera ? time === 'då' : ['i går', 'igår'].includes(time));
   const currentContent = vera
     ? !!present && ['jobbar', 'arbetar'].includes(present.verb) && present.detail === 'hemma'
     : present?.verb === 'bor' && present.detail === 'i falun';
-  const currentTime = !!present && (!present.time || ['nu', 'i dag', 'idag'].includes(present.time));
+  const currentTime = !!present && present.times.every(isCurrent);
   const accepted = actor && eventContent && eventTime && currentContent && currentTime && parts.length === 2;
   dimensions['Completed event'] = evidence(eventContent, !!event);
   dimensions['Event time frame'] = evidence(eventTime, !!event);

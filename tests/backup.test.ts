@@ -43,7 +43,7 @@ import {
 import { maxBackupBytes, signature } from '@/backup/format';
 import { decodeVocabulary } from '@/cards/portability-files';
 import {courseLessons,unitLessons} from '@/domain/course';
-import {exerciseAt, boardPage} from '@/domain/course/interaction';
+import {evaluate, exerciseAt, boardPage} from '@/domain/course/interaction';
 import { bilingualInventory } from './backup-inventory';
 import { inspectDatabase, schemaObjects } from '@/backup/validation';
 import { migrateLearning } from '@/learning/database';
@@ -1466,9 +1466,18 @@ it.each(['unit.leisure-plans', 'unit.finished-events'] as const)(
   45_000,
 );
 
-it('restores a Foundations station after price disclosure, then appends individual station practice', async () => {
+it('round-trips completed Foundations, historical scoring and assisted individual station practice', async () => {
   const { db, store } = await learningConnection();
   bilingualInventory(store);
+  const day = store.time.state().openDay;
+  const previous = new Date(day + 'T12:00:00Z');
+  previous.setUTCDate(previous.getUTCDate() - 1);
+  const earlier = previous.toISOString().slice(0, 10);
+  store.time.setGoal(earlier, 15);
+  store.time.credit(1, [{ day: earlier, language: 'fi', activity: 'course', ms: 905123 }], earlier);
+  store.time.setGoal(day, 25);
+  for (const { lesson } of courseLessons('fi')) walkLesson(store.course, store.course.begin('fi', lesson.id));
+  const tables = [...cardsTables, ...courseTables, 'study_time', 'study_clock', 'study_goal_history'];
   const course = store.course;
   const all = courseLessons('sv');
   for (const { lesson } of all.slice(0, -1)) walkLesson(course, course.begin('sv', lesson.id));
@@ -1491,19 +1500,29 @@ it('restores a Foundations station after price disclosure, then appends individu
   expect(at('break-read-the-bun-quote')(current())).toBe(true);
   expect(current().checkpoint.disclosed).toEqual(['ex.then-and-now.break-order-buns']);
   expect(course.foundationsComplete('sv')).toBe(false);
-  const before = inventory(db, [...cardsTables, ...courseTables]);
+  const before = inventory(db, tables);
   const pending = current();
   const candidate = (await pick((await createBackup(prefs())).file.uri))!;
   await freshTarget(null);
   await restoreBackup(candidate, prefs());
   const restored = await learningConnection();
   const resumed = restored.store.course;
-  expect(inventory(restored.db, [...cardsTables, ...courseTables])).toEqual(before);
+  expect(inventory(restored.db, tables)).toEqual(before);
   expect(resumed.current('sv', lesson.id)).toEqual(pending);
-  const original = walkLesson(resumed, pending);
+  const historical = walkLesson(resumed, pending, at('change-send-veras-update'));
+  const historicalEx = exerciseAt(lesson, historical.checkpoint.stepId, historical.checkpoint.child, historical.checkpoint.variant)!;
+  const historicalAnswer = 'Då flyttade Vera i går till Mora. Nu jobbar hon hemma.';
+  resumed.act(historical, { type: 'submit', raw: historicalAnswer });
+  expect(resumed.latest(historical, historicalEx.id)?.outcome.classification).toBe('conflict');
+  const originalReceipt = evaluate(lesson, historicalEx, historical.revision, historicalEx.id, historicalAnswer, false, false, ['Named person'], 1);
+  expect(originalReceipt).toMatchObject({ scorer: 1, classification: 'accepted' });
+  // Simulate the receipt an earlier build saved, preserving its original raw answer and evidence.
+  restored.db.runSync('UPDATE course_submissions SET outcome=? WHERE attemptId=? AND exerciseId=?',
+    JSON.stringify(originalReceipt), historical.id, historicalEx.id);
+  const original = walkLesson(resumed, resumed.current('sv', lesson.id)!);
   expect(original.status).toBe('completed');
   expect(resumed.foundationsComplete('sv')).toBe(true);
-  expect(resumed.foundationsComplete('fi')).toBe(false);
+  expect(resumed.foundationsComplete('fi')).toBe(true);
   const stageEvidence = resumed.foundationsEvidence('sv');
   expect(stageEvidence).toContainEqual({ label: 'Understood in writing', detail: 'Read the seller’s total' });
   expect(stageEvidence).toContainEqual({ label: 'Communicated independently in writing', detail: 'Write the visitor’s relationship' });
@@ -1511,11 +1530,37 @@ it('restores a Foundations station after price disclosure, then appends individu
   const count = resumed.responses('sv').length;
   const practice = resumed.begin('sv', lesson.id, { stationId: 'step.then-and-now.arrange-a-break' });
   expect(practice.checkpoint).toMatchObject({ variant: 'foundations-parallel', practice: true });
-  const done = walkLesson(resumed, practice);
+  const quote = walkLesson(resumed, practice, at('break-read-the-egg-quote'));
+  const encountersBefore = resumed.encounters('sv');
+  resumed.act(quote, { type: 'price_lookup' });
+  expect(resumed.encounters('sv')).toEqual(encountersBefore);
+  const assistedQuote = resumed.current('sv', lesson.id)!;
+  expect(assistedQuote.checkpoint.priceLookup).toBe(true);
+  const output = await createBackup(prefs());
+  expect(output.header).toMatchObject({ version: 3, databaseVersion: 6 });
+  const forRestore = (await pick(output.file.uri))!;
+  const beforeLookupRestore = inventory(restored.db, tables);
+  await freshTarget(null);
+  await restoreBackup(forRestore, prefs());
+  const restoredLookup = await learningConnection();
+  const after = restoredLookup.store.course;
+  expect(inventory(restoredLookup.db, tables)).toEqual(beforeLookupRestore);
+  expect(after.current('sv', lesson.id)).toEqual(assistedQuote);
+  expect(after.latest(original, historicalEx.id)).toMatchObject({ raw: historicalAnswer, outcome: originalReceipt });
+  after.act(assistedQuote, { type: 'submit', raw: 'a' });
+  const pendingPrice = after.current('sv', lesson.id)!;
+  const priceId = 'ex.then-and-now.break-read-the-egg-quote';
+  expect(after.latest(pendingPrice, priceId)?.outcome).toMatchObject({
+    classification: 'accepted', assisted: false, assistedDimensions: ['Written total'],
+  });
+  const done = walkLesson(after, pendingPrice);
   expect(done.checkpoint.acknowledged).toEqual(['step.then-and-now.arrange-a-break']);
-  expect(resumed.responses('sv')).toHaveLength(count + 3);
-  expect(inventory(restored.db, ['course_completions', ...cardsTables])).toEqual(originalRows);
-  expect(resumed.foundationsEvidence('sv')).toEqual(stageEvidence);
+  expect(done.checkpoint.priceLookup).toBeUndefined();
+  expect(after.responses('sv')).toHaveLength(count + 3);
+  expect(after.responses('sv').find(({ exerciseId }) => exerciseId.endsWith('.break-choose-the-later-game'))?.outcome)
+    .toMatchObject({ assisted: false, dimensions: { Hour: 'demonstrated', Day: 'demonstrated' } });
+  expect(inventory(restoredLookup.db, ['course_completions', ...cardsTables])).toEqual(originalRows);
+  expect(after.foundationsEvidence('sv')).toEqual(stageEvidence);
   expect((await pick((await createBackup(prefs())).file.uri))!.header.version).toBe(3);
 }, 45_000);
 

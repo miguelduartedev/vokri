@@ -1,6 +1,6 @@
 import { foundationsSamples, summarizeFoundations } from '../domain/course/foundations';
 import type { Encounter } from '../domain/course/references';
-import { openingUnit, resolveLesson, courseLessons, courseUnits, introductionForms } from '../domain/course';
+import { openingUnit, resolveLesson, courseLessons, courseUnits, introductionForms, canResumeLesson } from '../domain/course';
 import {
   nextPracticeRoute,
   isFoundationStation,
@@ -44,7 +44,7 @@ export type CourseAction =
   | { type: 'submit'; raw: string | null }
   | { type: 'tokens'; tokens: string[] }
   | { type: 'endpoint'; endpoint: Endpoint }
-  | { type: 'retry' | 'continue' | 'skip' };
+  | { type: 'retry' | 'continue' | 'skip' | 'price_lookup' };
 
 export class CourseStore {
   constructor(
@@ -221,16 +221,16 @@ export class CourseStore {
       )
       .map((r) => Date.parse(r.stamp))[0];
   }
-  private introduce(unit: CourseUnit, attemptId: string, cp: Checkpoint, now: number) {
+  private introduce(unit: CourseUnit, attemptId: string, revision: number, cp: Checkpoint, now: number) {
     const step = unit.lesson.steps.find((s) => s.id === cp.stepId)!;
-    for (const { target, form, sense, role } of introductionForms(unit, step)) {
+    for (const { target, form, sense, role } of introductionForms(unit, step, revision)) {
       this.db.runSync(
         `INSERT INTO course_encounters(languageId,courseId,lessonId,revision,stepId,target,form,sense,role,attemptId,createdAt)
         VALUES(?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(languageId,courseId,stepId,target,form,sense) DO NOTHING`,
         unit.language,
         unit.courseId,
         unit.lesson.id,
-        unit.source.contentRevision,
+        revision,
         step.id,
         target,
         form,
@@ -274,7 +274,7 @@ export class CourseStore {
       if (practice && active?.status === 'active') throw Error('Resume your active lesson first.');
       if (unit.lesson.availability !== 'playable') throw new Error('Lesson unavailable.');
       if (current && !practice) {
-        if (current.status === 'completed' || current.revision === unit.source.contentRevision)
+        if (current.status === 'completed' || canResumeLesson(unit, current.revision))
           return current;
         if (options.restartId !== current.id)
           throw new Error('This lesson has changed. Restart explicitly.');
@@ -327,7 +327,7 @@ export class CourseStore {
         now,
         JSON.stringify(cp),
       );
-      this.introduce(unit, id, cp, now);
+      this.introduce(unit, id, unit.source.contentRevision, cp, now);
       return this.current(language, lessonId)!;
     });
   }
@@ -356,8 +356,7 @@ export class CourseStore {
       current.status !== 'active' ||
       current.sequence !== expected.sequence ||
       current.checkpoint.edits !== expected.checkpoint.edits ||
-      current.revision !==
-        resolveLesson(expected.languageId, expected.lessonId).source.contentRevision
+      !canResumeLesson(resolveLesson(expected.languageId, expected.lessonId), current.revision)
     )
       return;
     return current;
@@ -404,6 +403,12 @@ export class CourseStore {
           a.id,
         );
       };
+      if (action.type === 'price_lookup') {
+        if (cp.pending || ex?.kind !== 'multiple_choice' || !ex.priceLookup)
+          throw Error('Price lookup unavailable.');
+        if (!cp.priceLookup) edit({ ...cp, priceLookup: true });
+        return;
+      }
       if (action.type === 'tokens') {
         if (
           cp.pending ||
@@ -489,9 +494,12 @@ export class CourseStore {
             raw,
             seen,
             !!supportSource && wasRevealed(supportSource),
-            ex.dimensionSupport?.flatMap(({ exerciseId, dimensions }) =>
-              wasRevealed(exerciseId) ? dimensions : [],
-            ),
+            [
+              ...ex.dimensionSupport?.flatMap(({ exerciseId, dimensions }) =>
+                wasRevealed(exerciseId) ? dimensions : [],
+              ) ?? [],
+              ...(cp.priceLookup ? ['Written total'] : []),
+            ],
           );
         }
         this.db.runSync(
@@ -504,7 +512,9 @@ export class CourseStore {
           a.revision,
           raw,
           JSON.stringify(result),
-          JSON.stringify(cp.board ? { left: cp.order, right: cp.board.right } : cp.order),
+          JSON.stringify(cp.priceLookup
+            ? { choices: cp.order, priceLookup: true }
+            : cp.board ? { left: cp.order, right: cp.board.right } : cp.order),
           now,
         );
         cp = {
@@ -553,7 +563,7 @@ export class CourseStore {
               lesson, next.id, 0, acknowledged, skipped,
               next.kind === 'checkpoint' && next.station ? cp.variant : undefined,
             );
-            this.introduce(unit, a.id, cp, now);
+            this.introduce(unit, a.id, a.revision, cp, now);
           }
         }
       }

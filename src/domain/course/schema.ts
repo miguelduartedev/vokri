@@ -129,7 +129,11 @@ const concept = z.object({
   role: z.enum(['recognition', 'production', 'support']),
 });
 export const exerciseSchema = z.discriminatedUnion('kind', [
-  exercise.extend({ kind: z.literal('multiple_choice'), choices: z.array(tile).min(2) }),
+  exercise.extend({
+    kind: z.literal('multiple_choice'),
+    choices: z.array(tile).min(2),
+    priceLookup: z.literal(true).optional(),
+  }),
   exercise.extend({
     kind: z.literal('text_input'),
     answerParts: z.object({
@@ -231,6 +235,7 @@ export const unitSchema = z.object({
             form: text,
             sense: text,
             stepId: text.optional(),
+            fromRevision: z.int().positive().optional(),
             role: z.enum(['recognition', 'production']).optional(),
           }),
         )
@@ -244,6 +249,7 @@ export const unitSchema = z.object({
   concepts: z.array(concept).optional(),
   lesson: z.object({
     revision: z.int().positive().optional(),
+    compatibleRecoveryRevision: z.int().positive().optional(),
     id: text,
     title: text,
     objective: text,
@@ -302,7 +308,9 @@ export function validateUnit(unit: CourseUnit) {
     unit.courseId !== 'course.' + language ||
     !unit.unitId.startsWith('unit.') ||
     !lesson.id.startsWith('lesson.' + unitKey + '.') ||
-    lesson.minutes[0] > lesson.minutes[1]
+    lesson.minutes[0] > lesson.minutes[1] ||
+    (lesson.compatibleRecoveryRevision !== undefined &&
+      lesson.compatibleRecoveryRevision >= unit.source.contentRevision)
   )
     throw new Error('Invalid course scope or lesson ownership');
   for (const word of unit.vocabulary) {

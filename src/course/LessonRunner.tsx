@@ -33,6 +33,7 @@ import { Construction, MatchBoard, emphasis } from './CourseManipulatives';
 import {
   introductionForms,
   courseLessons,
+  canResumeLesson,
   lessonNumber,
   unitLessons,
   unitCompletionCopy,
@@ -94,7 +95,7 @@ export function LessonRunner({
   const [error, setError] = useState('');
   if (!attempt || !unit.lesson.prerequisites.every((id) => course.completed(language).has(id)))
     return <Redirect href="/course" />;
-  if (attempt.status !== 'completed' && attempt.revision !== unit.source.contentRevision)
+  if (attempt.status !== 'completed' && !canResumeLesson(unit, attempt.revision))
     return (
       <SafeAreaView style={{ flex: 1, backgroundColor: colors.background, padding: 24, gap: 20 }}>
         <Type variant="display">This lesson has changed.</Type>
@@ -156,6 +157,9 @@ function Interaction({
   const index = lesson.steps.findIndex((s) => s.id === cp.stepId),
     step = lesson.steps[index];
   const ex = exerciseAt(lesson, cp.stepId, cp.child, cp.variant);
+  const priceLookup = ex?.kind === 'multiple_choice' && ex.priceLookup
+    ? unitCompletionCopy('sv', 'unit.daily-timetable').references?.find(({ title }) => title === 'Number lookup')
+    : undefined;
   const response = ex && cp.pending ? course.latest(a, ex.id) : undefined;
   const outcome = response?.outcome;
   const purchaseBaskets = step.kind === 'checkpoint' ? step.purchaseBaskets : undefined;
@@ -527,6 +531,27 @@ function Interaction({
                     </View>
                   )}
                   {ex.stimulus && <Type variant="section">{emphasis(ex.stimulus)}</Type>}
+                  {priceLookup && !cp.pending && (
+                    <View style={{ gap: 6 }}>
+                      <Button
+                        variant="secondary"
+                        label={reference === priceLookup.title ? 'Close number lookup' : 'Open number lookup'}
+                        onPress={() => {
+                          if (reference === priceLookup.title) {
+                            setReference(undefined);
+                            return;
+                          }
+                          interact();
+                          if (save(() => course.act(a, { type: 'price_lookup' }))) setReference(priceLookup.title);
+                        }}
+                      />
+                      {cp.priceLookup && reference === priceLookup.title && (
+                        <Surface>
+                          {priceLookup.lines.map((line) => <Type key={line}>{line}</Type>)}
+                        </Surface>
+                      )}
+                    </View>
+                  )}
                   {ex.kind === 'multiple_choice' ? (
                     cp.order.map((id) => {
                       const choice = ex.choices.find((c) => c.id === id)!;
@@ -617,6 +642,9 @@ function Interaction({
                       lesson.participation.modelAcknowledgement && (
                         <Type>{lesson.participation.modelAcknowledgement}</Type>
                       )}
+                    {cp.priceLookup && outcome.assistedDimensions?.includes('Written total') && (
+                      <Type>You read the total with the number lookup.</Type>
+                    )}
                     {outcome.assisted && outcome.classification === 'accepted' && (
                       <Type>
                         {ex?.kind === 'matching'

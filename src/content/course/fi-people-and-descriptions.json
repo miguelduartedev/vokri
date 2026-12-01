@@ -1208,7 +1208,8 @@
     {
       "id": "lesson.people-and-descriptions.people-close-to-you",
       "title": "People close to you",
-      "revision": 1,
+      "revision": 2,
+      "compatibleRecoveryRevision": 1,
       "minutes": [
         13,
         20
@@ -6432,6 +6433,13 @@
   "participation": {},
   "teachingFormExtensions": {
     "vocab.ystava": [
+      {
+        "form": "ystävä",
+        "sense": "a friend",
+        "stepId": "step.people-and-descriptions.people-close-to-you.relationships",
+        "role": "production",
+        "fromRevision": 2
+      },
       {
         "form": "ystävää",
         "sense": "friend in negative possession",

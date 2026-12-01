@@ -85,6 +85,19 @@ describe('Swedish Unit 6', () => {
       });
     }
   });
+  it('requires an authored numeric clock separator and rejects conflicting hours', () => {
+    for (const raw of ['Spel på fredag 19! 00', 'Spel på fredag 19 00', 'Spel på fredag 19.00 eller 20.00'])
+      expect(assess('games-suggest-an-evening', raw)).toMatchObject({
+        classification: 'conflict',
+        dimensions: { Day: 'demonstrated', Hour: 'unverified', 'Feasible suggestion': 'difficulty' },
+      });
+    expect(assess('games-suggest-an-evening', 'Spel på fredag 19.00 eller på lördag 20.00').dimensions)
+      .toMatchObject({ Day: 'difficulty', 'Feasible suggestion': 'difficulty' });
+    for (const raw of ['Spel på fredag 19.00', 'Spel 19:00 på fredag', 'Vill du spela kl. 19 på fredag?'])
+      expect(assess('games-suggest-an-evening', raw)).toMatchObject({
+        scorer: 2, classification: 'accepted', dimensions: { Hour: 'demonstrated' },
+      });
+  });
   it('scopes earlier support and assesses the independent plan construction as its own turn', () => {
     const result = assess('games-suggest-an-evening', 'Spel på fredag kl. 19', ['Hour']);
     expect(result.assisted).toBe(false);
@@ -147,6 +160,46 @@ const fixtures = [
 
 const quoted = (copy: string) => [...copy.matchAll(/\x60([^\x60]+)\x60/g)].map((m) => m[1]);
 const targetIds = (copy: string) => quoted(copy).filter((id) => /^(vocab|grammar|phrase)\./.test(id));
+const swedishTargets = new Map(
+  (parse(readFileSync('docs/curriculum/swedish/vocabulary/a1_foundations_lexical_targets.csv', 'utf8'),
+    { columns: true },
+  ) as { lemma: string; wordId: string }[]).map((row) => [row.lemma, row.wordId]),
+);
+for (const [label, target] of Object.entries({
+  'like': 'phrase.share-an-interest',
+  'plan-frame': 'phrase.state-a-shared-plan',
+  'invite': 'phrase.invite-someone-along',
+  'like-action': 'grammar.like-an-activity',
+  'agree': 'grammar.adjective-before-a-familiar-noun',
+  'frequency': 'grammar.describe-activity-frequency',
+  'future': 'grammar.ska-plus-infinitive',
+  'leisure-check': 'capability.agree-on-an-activity-and-time',
+  'whole-hour': 'phrase.give-a-whole-hour',
+  'time-first': 'grammar.time-first-main-clause',
+  'ask-start': 'phrase.ask-when-someone-starts',
+  'counter-order': 'phrase.place-a-counter-order',
+  'modal-want': 'grammar.vill-plus-infinitive',
+  'repeat': 'phrase.request-a-repeat',
+  'negation': 'grammar.subject-first-negation',
+  'past-question': 'phrase.ask-what-someone-did',
+  'before-now': 'phrase.contrast-an-earlier-and-current-situation',
+  'finished': 'grammar.report-a-completed-event',
+  'past-be': 'grammar.locate-a-person-in-the-past',
+  'past-negative': 'grammar.negate-a-finished-event',
+  'update-check': 'capability.report-a-finished-event-and-routine',
+  'where': 'phrase.ask-where-someone-lives',
+  'known': 'grammar.known-singular-reference',
+  'routine': 'grammar.subject-first-routine',
+})) swedishTargets.set(label, target);
+
+function authoredSwedishTargets(copy: string) {
+  return copy.trim().split(/\s+/).filter((label) => label && label !== '—').map((label) => {
+    const target = swedishTargets.get(label);
+    if (!target) throw Error('Unknown authored target ' + label);
+    return target;
+  });
+}
+
 function sourceSections(source: string, format: RegExp) {
   const headers = [...source.matchAll(format)];
   return headers.map((header, i) => ({
@@ -284,6 +337,8 @@ describe.each(fixtures)('%s %s manuscript parity', (language, unitId, inventory,
         const prompt = body.split('\n\n')[0].trim();
         const step = stepIds.get(suffix);
         if (step) expect(step.kind).toBe(stepKind);
+        if (step && 'linked' in step)
+          expect(step.linked).toEqual(authoredSwedishTargets(rest.replace(/^ · /, '')));
         if (step && 'blocks' in step) expect(step.blocks[0].text).toBe(prompt);
         if (step?.kind === 'checkpoint') expect(step.instruction).toBe(prompt);
         if (!checkpointChild && stepKind !== 'exercise') continue;
@@ -310,15 +365,39 @@ describe.each(fixtures)('%s %s manuscript parity', (language, unitId, inventory,
           if (e.kind === 'transform') expect(e.stimulus).toBe(field('Materials'));
         }
         const feedback = field('Feedback')!;
-        const diagnostic = [e.feedback.other, ...Object.values(e.feedback.specific), ...Object.values(e.feedback.otherValidForm ?? {})].filter(Boolean);
-        for (const complete of diagnostic.filter((v) => feedback.includes(v!))) {
-          expect(feedback).toContain(complete);
+        const tags = body.match(/^\*\*Linked\*\* · (.*?) · \*\*Scored\*\* · ([^\n]+)/m)!;
+        expect({ id, linked: e.linked, scored: e.scored }).toEqual({
+          id, linked: authoredSwedishTargets(tags[1]), scored: authoredSwedishTargets(tags[2]),
+        });
+
+        const diagnoses = [...feedback.matchAll(/(?:^|(?<=[.!?]) )([^.!?→]+?) → /g)];
+        if (!diagnoses.length || e.kind === 'token_build') {
+          expect(e.feedback.other).toBe(feedback);
+        } else if (e.kind === 'matching') {
+          const shortened: Record<string, string> = {
+            'nu bor jag här': 'nu bor',
+            'förr bodde jag här': 'förr bodde',
+            'jag jobbade här tidigare': 'jobbade tidigare',
+          };
+          const expected = new Map(diagnoses.map((entry, i) => [
+            entry[1].toLowerCase(),
+            feedback.slice(entry.index! + entry[0].length, diagnoses[i + 1]?.index).trim(),
+          ]));
+          expect(e.pairs).toHaveLength(expected.size);
+          for (const pair of e.pairs) {
+            const label = pair.leftText.toLowerCase();
+            const key = shortened[label] ?? (expected.has(label) ? label : pair.form!);
+            expect({ id, key, feedback: pair.feedback }).toEqual({ id, key, feedback: expected.get(key) });
+          }
+        } else {
+          const actual = { ...e.feedback.near, ...e.feedback.otherValidForm, ...e.feedback.specific };
+          diagnoses.forEach((entry, i) => {
+            const expected = feedback.slice(entry.index! + entry[0].length, diagnoses[i + 1]?.index).trim();
+            const keys = entry[1].split(e.kind === 'multiple_choice' ? ' or ' : ' / ');
+            for (const key of keys)
+              expect({ id, key, feedback: actual[key] }).toEqual({ id, key, feedback: expected });
+          });
         }
-        if (e.kind !== 'matching')
-          expect(diagnostic.some((v) => feedback.includes(v!))).toBe(true);
-        if (e.kind === 'matching')
-          for (const pair of e.pairs) expect(feedback).toContain(pair.feedback);
-        if (/\*\*Scored\*\* · —/.test(body)) expect(e.scored).toEqual([]);
       }
       expect([...exerciseIds.keys()]).toEqual(recorded);
       const checkpoint = lesson.steps.find((step) => step.kind === 'checkpoint');
