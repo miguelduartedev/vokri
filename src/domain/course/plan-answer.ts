@@ -57,6 +57,7 @@ export function assessPlan(answer: string, expected: Scenario) {
       Activity: correctActivity ? 'demonstrated' : 'difficulty',
       Day: correctDay ? 'demonstrated' : day ? 'difficulty' : 'unverified',
       Hour: correctHour ? 'demonstrated' : hour ? 'difficulty' : 'unverified',
+      ...(expected.reportConstruction ? { 'Plan construction': lead && base ? ('demonstrated' as const) : ('unverified' as const) } : {}),
       'Feasible suggestion': feasible && sensibleGroup ? 'demonstrated' : 'difficulty',
       ...(expected.statementOnly
         ? {

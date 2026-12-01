@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { assessProfile } from './profile-answer';
 import { assessPlan } from './plan-answer';
 import { checkpointVariant, type CourseUnit } from './schema';
 
@@ -36,6 +37,10 @@ export const checkpointSchema = z.strictObject({
 export type Checkpoint = z.infer<typeof checkpointSchema>;
 
 type CheckpointStep = Extract<Lesson['steps'][number], { kind: 'checkpoint' }>;
+export function isFoundationStation(step: Lesson['steps'][number]): step is CheckpointStep {
+  return step.kind === 'checkpoint' && step.station === true;
+}
+
 export function checkpointRoutes(step: CheckpointStep) {
   if (!step.routes) throw Error('Missing checkpoint route configuration.');
   return step.routes;
@@ -70,6 +75,13 @@ export function exerciseAt(
         ? (parallelRoute(step, variant) ? step.parallel : step.children)?.[child]
         : undefined;
   return id ? lesson.exercises.find((e) => e.id === id) : undefined;
+}
+
+export function updateAnswerLine(draft: string, count: number, position: number, value: string) {
+  const lines = draft.split('\n');
+  return Array.from({ length: count }, (_, index) =>
+    index === position ? value.replace(/[\r\n]+/gu, ' ') : (lines[index] ?? ''),
+  ).join('\n');
 }
 
 // Substitute only the authored boundary characters. Internal apostrophes, letters and length survive.
@@ -137,7 +149,7 @@ function meetingReply(
   raw: string,
   facts: NonNullable<Extract<Exercise, { kind: 'text_input' }>['meetingReply']>,
 ) {
-  const input = raw
+  let input = raw
     .normalize('NFC')
     .toLowerCase()
     .replace(/\b(\d{1,2})[.:](\d{2})\b/g, '$1∶$2')
@@ -145,6 +157,9 @@ function meetingReply(
     .replace(/∶/g, ':')
     .trim()
     .replace(/\s+/g, ' ');
+  if (facts.naturalStart) {
+    input = input.replace(/^vi börjar (?:på )?/u, '').replace(/ på /u, ' ');
+  }
   const hours = [...facts.hour, ...facts.otherHour].flatMap((hour) =>
     ['', 'kl ', 'klockan '].map((prefix) => [prefix + hour, facts.hour.includes(hour)] as const),
   );
@@ -178,6 +193,7 @@ function meetingReply(
       'Building number': evidence(place?.number),
       Place: evidence(correctPlace),
       Hour: evidence(hour),
+      ...(facts.naturalStart ? { 'Written number word': evidence(place?.number && facts.number.some((n) => /^\p{L}+$/u.test(n) && place.label.endsWith(' ' + n)) || undefined) } : {}),
     },
     wrongPlace: correctPlace === false ? place?.label : undefined,
     wrongHour: hour === false ? timeText.replace(/^(?:klockan|kl) /, '').replace(':', '.') : undefined,
@@ -243,6 +259,9 @@ export function evaluate(
     raw !== null && exercise.kind === 'text_input' && exercise.planSuggestion
       ? assessPlan(answer, exercise.planSuggestion)
       : undefined;
+  const profile = raw !== null && exercise.kind === 'text_input' && exercise.profileReply
+    ? assessProfile(raw, exercise.profileReply, normalize)
+    : undefined;
   const keyed = (map?: Record<string, string>, value = answer) =>
     Object.entries(map ?? {}).find(([k]) => normalize(k) === value)?.[1];
   const fb = exercise.feedback;
@@ -277,8 +296,11 @@ export function evaluate(
       },
     ]),
   );
-  const matchesKey =
-    (exercise.kind !== 'text_input' ||
+  const lineKeys = exercise.kind === 'text_input' ? exercise.lineKeys : undefined;
+  const lines = answer.split('\n');
+  const matchesKey = lineKeys
+    ? lines.length === lineKeys.length && lineKeys.every((keys, index) => keys.some((key) => normalize(key) === lines[index]))
+    : (exercise.kind !== 'text_input' ||
       !exercise.lineCount ||
       answer.split('\n').length === exercise.lineCount) &&
     exercise.accepted.some((key) => normalize(key) === answer);
@@ -293,7 +315,7 @@ export function evaluate(
         ? [...slotEvidence.values()].every((slot) => slot.evidence === 'demonstrated')
         : meeting
           ? meeting.dimensions.Place === 'demonstrated' && meeting.dimensions.Hour === 'demonstrated'
-          : plan?.accepted || matchesKey
+          : plan?.accepted || profile?.accepted || matchesKey
   ) {
     kind = 'accepted';
     feedback = fb.correct;
@@ -312,6 +334,7 @@ export function evaluate(
     choice ||
     meeting ||
     plan ||
+    profile ||
     exercise.kind === 'token_build'
   ) {
     kind = 'conflict';
@@ -346,13 +369,33 @@ export function evaluate(
       : kind === 'near' || kind === 'conflict'
         ? 'difficulty'
         : 'unverified';
+  const parts = exercise.kind === 'text_input' ? exercise.answerParts : undefined;
+  let partEvidence: Outcome['dimensions'];
+  if (parts && raw !== null) {
+    const replies = parts.separator === 'word'
+      ? answer.split(' ')
+      : raw.trim().replace(/\.$/u, '').split(/\s*\.\s*|\s*\r?\n\s*/u).map(normalize);
+    partEvidence = {};
+    for (const [index, slot] of parts.slots.entries()) {
+      const supplied = replies[index];
+      partEvidence[slot.axis] = supplied === normalize(slot.form)
+        ? 'demonstrated' : supplied ? 'difficulty' : 'unverified';
+      for (const check of slot.checks ?? []) {
+        const word = supplied?.split(' ').at(check.index);
+        partEvidence[check.axis] = word === normalize(check.form)
+          ? 'demonstrated' : word ? 'difficulty' : 'unverified';
+      }
+    }
+    partEvidence['All parts'] = kind === 'accepted' ? 'demonstrated' : 'unverified';
+  }
   const dimensions: Outcome['dimensions'] =
     raw === null
       ? undefined
-      : (meeting?.dimensions ?? exercise.dimensionsByAnswer?.[answer] ?? plan?.dimensions);
+      : (meeting?.dimensions ?? exercise.dimensionsByAnswer?.[answer] ?? plan?.dimensions ?? profile?.dimensions ?? partEvidence);
   const supportedDimensions = [
     ...new Set([
       ...suppliedDimensions,
+      ...(exercise.providedDimensions ?? []),
       ...(priorSupport ? [exercise.supportFrom?.dimension ?? 'Known noun form'] : []),
     ]),
   ].filter((dimension) => dimensions?.[dimension] === 'demonstrated');

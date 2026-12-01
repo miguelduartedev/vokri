@@ -321,7 +321,7 @@ Each record: `sourceType: original`, `editorialStatus: needs_review`, `reviewedB
 
 ### Lesson completion
 
-**Headline:** “Transport words you can recognise.” **Copy:** “You can name a bus, train, tram, metro and taxi in Finnish. Next, you'll learn the places and tickets connected with journeys.” **Required steps:** 19; **required exercises:** 14; **matching pair decisions:** 5. No assertion of real transit service availability, case mastery, or permanent recall. **Next:** 8.2 Stops, stations and tickets.
+**Headline:** “Transport words.” **Copy:** “You practised naming a bus, train, tram, metro and taxi in Finnish. Next, you'll learn about places and tickets.” **Required steps:** 19; **required exercises:** 14; **matching pair decisions:** 5. No assertion of real transit service availability, case mastery, or permanent recall. **Next:** 8.2 Stops, stations and tickets.
 
 ## Lesson 8.2 — Stops, stations and tickets
 
@@ -540,7 +540,7 @@ Records are `sourceType: original`, `editorialStatus: needs_review` and `learnin
 
 ### Lesson completion
 
-**Headline:** “You can ask for the station.” **Copy:** “You know words for station, stop, ticket and route, and you can ask where a station is. Next you'll learn how to describe a destination downtown.” **Required steps:** 22; **exercises:** 16; **matching pair decisions:** 4. No assumption that every stop is a full station. **Next:** 8.3 Around the city.
+**Headline:** “Asking where the station is.” **Copy:** “You practised station, stop, ticket and route vocabulary and asking where a station is. Next you'll practise describing a destination downtown.” **Required steps:** 22; **exercises:** 16; **matching pair decisions:** 4. No assumption that every stop is a full station. **Next:** 8.3 Around the city.
 
 ## Lesson 8.3 — Around the city
 
@@ -730,7 +730,7 @@ Use unchanged N1, explicit accepted strings and per-option feedback. Do not rewr
 **Wrong feedback:** Minne asks where to, not simply where.  
 **Near feedback:** None unless explicitly authored.  
 **Not sure:** Where are you going?  
-**Hint:** None. **Linked:** `vocab.minne`, `vocab.menna`. **Scored:** `grammar.getting-around.location-destination`. **Review eligible:** true, standalone. **Editorial:** `needs_review`.  
+**Hint:** None. **Linked:** `vocab.minne`, `vocab.menna`, `grammar.getting-around.location-destination`. **Scored:** `grammar.getting-around.location-destination`. **Review eligible:** true, standalone. **Editorial:** `needs_review`.
 
 **C15 — `ex.getting-around.around-the-city.in-or-to-centre`** · `multiple_choice` · intent `contextual_application` · difficulty `contextual`  
 **Prompt:** Which Finnish sentence describes being *in* downtown, without travelling towards it?  
@@ -756,7 +756,7 @@ Use unchanged N1, explicit accepted strings and per-option feedback. Do not rewr
 
 ### Lesson completion
 
-**Headline:** “I'm going downtown.” **Copy:** “You can name the city and its centre and say Menen keskustaan using a taught destination form.” **Required steps:** 21; **required exercises:** 16; **matching decisions:** 4. The learner is not yet independently generating any place's destination case. **Next:** 8.4 Here, there and where to.
+**Headline:** “I'm going downtown.” **Copy:** “You practised city-centre vocabulary and the destination phrase Menen keskustaan.” **Required steps:** 21; **required exercises:** 16; **matching decisions:** 4. The learner is not yet independently generating any place's destination case. **Next:** 8.4 Here, there and where to.
 
 ## Lesson 8.4 — Here, there and where to
 
@@ -914,7 +914,7 @@ All use original content/needs_review, the shared N1 acceptance and answer-speci
 **Wrong feedback:** Use menen plus the direction word sinne.  
 **Near feedback:** None; wrong direction is not a near-success.  
 **Not sure:** Menen sinne.  
-**Hint:** None. **Linked:** `vocab.sinne`, `vocab.menna`. **Scored:** `grammar.getting-around.here-there-movement`. **Review eligible:** false, guided board or tokens. **Editorial:** `needs_review`.  
+**Hint:** None. **Linked:** `vocab.sinne`, `vocab.menna`, `grammar.getting-around.here-there-movement`. **Scored:** `grammar.getting-around.here-there-movement`. **Review eligible:** false, guided board or tokens. **Editorial:** `needs_review`.
 
 **D12 — `ex.getting-around.here-there-where-to.write-going-there`** · `text_input` · intent `contextual_application` · difficulty `contextual`  
 **Prompt:** Independently write 'I'm going there' using the taught forms.  
@@ -936,7 +936,7 @@ All use original content/needs_review, the shared N1 acceptance and answer-speci
 **Wrong feedback:** Minne means where to, not simply where.  
 **Near feedback:** None; wrong direction is not a near-success.  
 **Not sure:** Where are you going?  
-**Hint:** None. **Linked:** `vocab.minne`, `vocab.menna`. **Scored:** `grammar.getting-around.location-destination`. **Review eligible:** true, self-contained. **Editorial:** `needs_review`.  
+**Hint:** None. **Linked:** `vocab.minne`, `vocab.menna`, `grammar.getting-around.location-destination`. **Scored:** `grammar.getting-around.location-destination`. **Review eligible:** true, self-contained. **Editorial:** `needs_review`.
 
 **D14 — `ex.getting-around.here-there-where-to.already-here`** · `multiple_choice` · intent `contextual_application` · difficulty `contextual`  
 **Prompt:** A person says 'I'm here' without moving. Which Finnish sentence is correct?  
@@ -964,7 +964,7 @@ All use original content/needs_review, the shared N1 acceptance and answer-speci
 
 ### Lesson completion
 
-**Headline:** “Here or towards here?” **Copy:** “You can tell when someone is at a place and when they are going towards it.” **Required steps:** 19; **exercises:** 15; **matching pair decisions:** 4. The command Tule tänne is recognised as a fixed phrase, not a general imperative skill. **Next:** 8.5 From there and by bus.
+**Headline:** “Here or towards here?” **Copy:** “You practised distinguishing when someone is at a place and when they are going towards it.” **Required steps:** 19; **exercises:** 15; **matching pair decisions:** 4. The command Tule tänne is recognised as a fixed phrase, not a general imperative skill. **Next:** 8.5 From there and by bus.
 
 ## Lesson 8.5 — From there and by bus
 
@@ -1227,7 +1227,7 @@ All records use original content/needs_review, the existing N1 and scored-target
 
 ### Lesson completion
 
-**Headline:** “From where, and how?” **Copy:** “You can recognise a place someone comes from and describe travelling by bus or train with an explicitly taught form.” **Required steps:** 26; **required exercises:** 19; **matching pair decisions:** 6. This is a finite transport lesson, not mastery of six local cases or arbitrary verb paradigms. **Next:** 8.6 Simple directions.
+**Headline:** “From where, and how?” **Copy:** “You practised recognising where someone comes from and saying how they travel by bus or train.” **Required steps:** 26; **required exercises:** 19; **matching pair decisions:** 6. This is a finite transport lesson, not mastery of six local cases or arbitrary verb paradigms. **Next:** 8.6 Simple directions.
 
 ## Lesson 8.6 — Simple directions
 
@@ -1260,7 +1260,7 @@ Step IDs: `step.getting-around.simple-directions.<suffix>`. The final two `check
 | 17 | `spoken-takas` | `spoken_note` | Optional spoken recognition: **takaisin → takas**. You may also recognise familiar **menen → meen** and **tulen → tuun** from earlier units. Do not type colloquial spellings as standard-Finnish answers. | none | No |
 | 18 | `practice-11` | `exercise` | F11 | none | Yes |
 | 19 | `practice-12` | `exercise` | F12 | none | Yes |
-| 20 | `textual-route` | `example_set` | **Route:** 1. Mene suoraan. (Go straight.) 2. Käänny vasemmalle. (Turn left.) 3. Käänny oikealle. (Turn right.) A short list is enough to practise directions; a map or arrow-only diagram isn't required. | none | Yes |
+| 20 | `textual-route` | `example_set` | **Route:** 1. Mene suoraan. (Go straight.) 2. Käänny vasemmalle. (Turn left.) 3. Käänny oikealle. (Turn right.) A short list is enough to practise directions; a map or arrow-only diagram isn't required. | `grammar.getting-around.direction-instruction` | Yes |
 | 21 | `practice-13` | `exercise` | F13 | none | Yes |
 | 22 | `unit-capability-transition` | `explanation` | **Unit 8 checkpoint.** Next you'll use all five practical abilities: identify transport, ask where a station is, say you're going downtown, understand a from-phrase and follow basic direction order. Recall is tested without requiring new forms. | none | Yes |
 | 23 | `unit8-capability-check` | `checkpoint` | **Unit 8 practical checkpoint F14–F17:** choose the correct mode of transport, independently ask where the station is and say you go downtown, then recognise movement from a known place. Direction-sequence comprehension was checked immediately before this. | none | Yes |
@@ -1509,7 +1509,7 @@ The first thirteen exercises introduce/assess simple directions. **F14–F17** c
 
 **A1 Foundations stage-capstone F18–F21:** F18 recognises a greeting/intro; F19 independently retrieves today's coffee sentence from Units 5–6; F20 independently retrieves a Unit 4/7 house-colour statement; F21 integrates three fixed independent lines about the fictional person Aino: greeting, everyday drink and downtown movement. This is **cross-unit capability evidence**, not a CEFR-certified exam or proof that every one of the 142 unique production lemmas is retained.
 
-**Completion copy:** “You've reached the end of A1 Foundations. You can introduce yourself, use simple everyday Finnish and understand basic travel directions. Your vocabulary will continue returning in scheduled Review.” **Required steps:** 25; **optional spoken note:** one; **required exercise records:** 21; **matching decisions:** 4. **Stage complete flag:** only after all eight units' required lesson/checkpoint tasks have been attempted, regardless of perfect scores; scheduled knowledge, familiarity and due items remain independent. The next curriculum stage is not authored by this document.
+**Completion copy:** “You completed the Finnish A1 Foundations curriculum. You practised introductions, everyday Finnish and basic travel directions. Revisit words and phrases in the Library or practise an earlier lesson.” **Required steps:** 25; **optional spoken note:** one; **required exercise records:** 21; **matching decisions:** 4. **Stage complete flag:** only after all eight units' required lesson/checkpoint tasks have been attempted, regardless of perfect scores; scheduled knowledge, familiarity and due items remain independent. The next curriculum stage is not authored by this document.
 
 ## Part III — Independently authored scheduled-Review variants
 

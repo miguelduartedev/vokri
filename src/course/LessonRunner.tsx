@@ -17,6 +17,8 @@ import { languages, type LearningLanguage } from '../domain/languages';
 import {
   checkpointRoutes,
   nextPracticeRoute,
+  isFoundationStation,
+  updateAnswerLine,
   parallelRoute,
   exerciseAt,
   type Exercise,
@@ -159,6 +161,13 @@ function Interaction({
   const purchaseBaskets = step.kind === 'checkpoint' ? step.purchaseBaskets : undefined;
   const nextBasket = Object.values(purchaseBaskets ?? {}).find((b) => b.orderExerciseId === ex?.id);
   const currentBasket = ex && purchaseBaskets?.[ex.id];
+  const visitorRepairs = step.kind === 'checkpoint' ? step.visitorRepairs : undefined;
+  const nextVisitor = Object.values(visitorRepairs ?? {}).find((repair) => repair.selectionId === ex?.id);
+  const currentVisitor = ex && visitorRepairs?.[ex.id];
+  const replyId = step.kind === 'checkpoint' && ex ? step.repeatableReply?.[ex.id] : undefined;
+  const repeatedReply = replyId && lesson.exercises.find((e) => e.id === replyId)?.prompt;
+  const correctedVisitor = currentVisitor && course.latest(a, currentVisitor.selectionId)?.outcome.classification !== 'accepted'
+    ? currentVisitor.correction : undefined;
   const correctedBasket =
     currentBasket &&
     course.latest(a, currentBasket.orderExerciseId)?.outcome.capability?.result !== 'demonstrated'
@@ -205,6 +214,8 @@ function Interaction({
   const completed = complete && course.completed(unit.language);
   const unitDone =
     completed && lessonIndex === units.length - 1 && units.every((u) => completed.has(u.lesson.id));
+  const stageDone = unitDone && position.unit === unit.foundationsUnits && course.foundationsComplete(unit.language);
+  const stageEvidence = stageDone ? course.foundationsEvidence(unit.language) : [];
   const copy = unitCompletionCopy(unit.language, unit.unitId);
 
   const fresh = unitDone && copy.fresh && course.freshCheckpoint(a);
@@ -219,6 +230,13 @@ function Interaction({
   const next = all[all.indexOf(unit) + 1];
   const following = next && lessonNumber(next);
   const typed = ex?.kind === 'text_input' || ex?.kind === 'transform';
+  const scopedLines = ex?.kind === 'text_input' ? ex.lineKeys : undefined;
+  const drafts = draft.split('\n');
+  const answerFields = scopedLines
+    ? scopedLines.map((_, index) => ({ label: 'Sentence ' + (index + 1), value: drafts[index] ?? '' }))
+    : [{ label: 'Your answer', value: draft }];
+  const stations = lesson.steps.filter(isFoundationStation);
+  const stationEnd = step.kind === 'checkpoint' && step.station && cp.pending && cp.child === step.children.length - 1;
   const controls = complete ? (
     <View style={{ gap: 6 }}>
       {next && (
@@ -227,7 +245,7 @@ function Interaction({
           onPress={() => save(() => open(caller, next.lesson.id, true))}
         />
       )}
-      {unitDone && step.kind === 'checkpoint' && step.parallel && (
+      {unitDone && !stations.length && step.kind === 'checkpoint' && step.parallel && (
         <Button
           variant="secondary"
           label={
@@ -261,7 +279,7 @@ function Interaction({
           disabled={
             ex?.kind === 'token_build'
               ? !ex.sequences.some((seq) => cp.tokens!.length >= seq.length)
-              : !draft.trim()
+              : answerFields.some((field) => !field.value.trim())
           }
           onPress={() =>
             act({
@@ -274,17 +292,30 @@ function Interaction({
         (!ex || cp.pending) && (
           <Button
             label={
-              index === lesson.steps.length - 1 &&
+              (index === lesson.steps.length - 1 || (stationEnd && cp.practice)) &&
               (ex?.kind !== 'matching' || cp.board?.resolved.length === ex.pairs.length) &&
               (step.kind !== 'checkpoint' || cp.child === step.children.length - 1)
                 ? 'Finish lesson'
                 : nextBasket && outcome?.capability?.result !== 'demonstrated'
                   ? 'Continue with ' + nextBasket.basket
-                  : 'Continue'
+                  : nextVisitor && outcome?.classification !== 'accepted'
+                    ? 'Continue with ' + nextVisitor.person
+                    : 'Continue'
             }
             onPress={() => act({ type: 'continue' })}
           />
         )
+      )}
+      {stationEnd && index < lesson.steps.length - 1 && !cp.practice && (
+        <Button
+          variant="secondary"
+          label="Return to Course"
+          onPress={() => {
+            interact();
+            Keyboard.dismiss();
+            if (save(() => course.act(a, { type: 'continue' }))) router.dismissTo('/course');
+          }}
+        />
       )}
       {!step?.required && !complete && (
         <Button
@@ -362,15 +393,27 @@ function Interaction({
           {complete ? (
             <>
               <Type variant="eyebrow">
-                {unitDone ? 'UNIT ' + position.unit + ' COMPLETE' : 'LESSON COMPLETE'}
+                {stageDone ? 'A1 FOUNDATIONS COMPLETE' : unitDone ? 'UNIT ' + position.unit + ' COMPLETE' : 'LESSON COMPLETE'}
               </Type>
               <Type variant="display" accessibilityRole="header">
                 {unitDone ? copy.heading : (lesson.completion.heading ?? lesson.title)}
               </Type>
-              {(!unitDone || copy.body !== lesson.completion.body) && (
+              {(!unitDone || (!stageDone && copy.body !== lesson.completion.body)) && (
                 <Type>{emphasis(lesson.completion.body)}</Type>
               )}
               {unitDone && <Type>{copy.body}</Type>}
+              {stageDone && (
+                <Surface>
+                  {stageEvidence.map(({ label, detail }) => (
+                    <View key={detail} style={{ gap: 3 }}>
+                      <Type variant="label">{label}</Type>
+                      <Type>{detail}</Type>
+                    </View>
+                  ))}
+                  <Type variant="label">Not sampled</Type>
+                  <Type>Listening and speaking.</Type>
+                </Surface>
+              )}
               {unitDone && copy.fresh && !practiceAction && (
                 <Type>{fresh ? copy.fresh : copy.practice}</Type>
               )}
@@ -388,6 +431,14 @@ function Interaction({
               <Type color={colors.secondary}>
                 Lesson {position.unit}.{position.lesson} · {summary?.count} exercises practised
               </Type>
+      {unitDone && stations.map((station) => (
+        <Button
+          key={station.id}
+          variant="secondary"
+          label={'Practise ' + station.heading}
+          onPress={() => save(() => open(caller, lesson.id, true, station.id))}
+        />
+      ))}
               {(unitDone ? copy.references : lesson.completion.references)?.map(({ title, lines }) => (
                   <View key={title} style={{ gap: 6 }}>
                     <Button
@@ -420,6 +471,15 @@ function Interaction({
                     {step.heading}
                   </Type>
                   <Type>{emphasis(step.instruction)}</Type>
+                  {step.station && !cp.practice && (
+                    <Type variant="caption">
+                      Station {stations.findIndex((station) => station.id === step.id) + 1} of {stations.length}
+                      {' · '}{stations.filter((station) => cp.acknowledged.includes(station.id)).length} complete
+                    </Type>
+                  )}
+                  {cp.variant && step.context?.[cp.variant] && (
+                    <Type variant="caption">{emphasis(step.context[cp.variant])}</Type>
+                  )}
                   {cp.disclosed
                     ?.filter((id) => step.facts?.[id])
                     .map((id) => (
@@ -451,10 +511,21 @@ function Interaction({
                 ))}
               {ex && (
                 <>
+                  {correctedVisitor && <Type>{correctedVisitor}</Type>}
                   {correctedBasket && <Type>{correctedBasket}</Type>}
                   <Type variant="title" accessibilityRole="header">
                     {emphasis(ex.prompt)}
                   </Type>
+                  {repeatedReply && (
+                    <View style={{ gap: 6 }}>
+                      <Button
+                        variant="secondary"
+                        label={reference === replyId ? 'Close reply' : 'Read the reply again'}
+                        onPress={() => setReference(reference === replyId ? undefined : replyId)}
+                      />
+                      {reference === replyId && <Type>{emphasis(repeatedReply)}</Type>}
+                    </View>
+                  )}
                   {ex.stimulus && <Type variant="section">{emphasis(ex.stimulus)}</Type>}
                   {ex.kind === 'multiple_choice' ? (
                     cp.order.map((id) => {
@@ -476,41 +547,44 @@ function Interaction({
                   ) : ex.kind === 'matching' ? (
                     <MatchBoard ex={ex} cp={cp} act={act} pendingPair={outcome?.pair?.id} />
                   ) : (
-                    <View style={{ gap: 6 }}>
-                      <Type accessible={false} variant="label">
-                        Your answer
-                      </Type>
-                      <TextInput
-                        accessibilityLabel="Your answer"
-                        placeholder={'Type in ' + languages[unit.language].name}
-                        placeholderTextColor={colors.secondary}
-                        editable={!cp.pending}
-                        value={draft}
-                        multiline={ex.kind === 'text_input' && !!(ex.labelSlots || ex.lineCount)}
-                        autoCapitalize="none"
-                        autoCorrect={false}
-                        spellCheck={false}
-                        autoComplete="off"
-                        maxLength={2000}
-                        onChangeText={(value) => {
-                          interact();
-                          setDraft(value);
-                          save(() => course.draft(a, value));
-                        }}
-                        style={{
-                          color: colors.ink,
-                          backgroundColor: colors.surface,
-                          borderColor: colors.fieldBorder,
-                          borderWidth: 1,
-                          borderRadius: 10,
-                          padding: 14,
-                          minHeight: ex.kind === 'text_input' && ex.lineCount ? 26 * ex.lineCount + 28 : 52,
-                          textAlignVertical: ex.kind === 'text_input' && (ex.labelSlots || ex.lineCount) ? 'top' : undefined,
-                          fontSize: 18,
-                          fontFamily: fonts ? 'Inter' : undefined,
-                        }}
-                      />
-                    </View>
+                    answerFields.map(({ label, value }, i) => (
+                      <View key={label} style={{ gap: 6 }}>
+                        <Type accessible={false} variant="label">{label}</Type>
+                        <TextInput
+                          accessibilityLabel={label}
+                          placeholder={'Type in ' + languages[unit.language].name}
+                          placeholderTextColor={colors.secondary}
+                          editable={!cp.pending}
+                          value={value}
+                          multiline={!scopedLines && ex.kind === 'text_input' && !!(ex.labelSlots || ex.lineCount)}
+                          autoCapitalize="none"
+                          autoCorrect={false}
+                          spellCheck={false}
+                          autoComplete="off"
+                          maxLength={scopedLines ? 400 : 2000}
+                          onChangeText={(text) => {
+                            const next = scopedLines
+                              ? updateAnswerLine(draft, scopedLines.length, i, text)
+                              : text;
+                            interact();
+                            setDraft(next);
+                            save(() => course.draft(a, next));
+                          }}
+                          style={{
+                            color: colors.ink,
+                            backgroundColor: colors.surface,
+                            borderColor: colors.fieldBorder,
+                            borderWidth: 1,
+                            borderRadius: 10,
+                            padding: 14,
+                            minHeight: !scopedLines && ex.kind === 'text_input' && ex.lineCount ? 26 * ex.lineCount + 28 : 52,
+                            textAlignVertical: !scopedLines && ex.kind === 'text_input' && (ex.labelSlots || ex.lineCount) ? 'top' : undefined,
+                            fontSize: 18,
+                            fontFamily: fonts ? 'Inter' : undefined,
+                          }}
+                        />
+                      </View>
+                    ))
                   )}
                 </>
               )}

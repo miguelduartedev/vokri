@@ -8,9 +8,12 @@ import fiActions from '../../content/course/fi-everyday-actions.json';
 import svBelongings from '../../content/course/sv-people-and-things.json';
 import fiLocations from '../../content/course/fi-where-are-you.json';
 import svTimetable from '../../content/course/sv-your-everyday-life.json';
+import fiDirections from '../../content/course/fi-getting-around.json';
 import fiDescriptions from '../../content/course/fi-people-and-descriptions.json';
 import fiDailyLife from '../../content/course/fi-daily-life.json';
 import fiFood from '../../content/course/fi-food-and-quantities.json';
+import svStage from '../../content/course/sv-people-then-and-now.json';
+import svFamily from '../../content/course/sv-family-and-relationships.json';
 import svFinishedEvents from '../../content/course/sv-what-did-you-do.json';
 import svFreeTime from '../../content/course/sv-free-time.json';
 import svShopping from '../../content/course/sv-shopping-and-fika.json';
@@ -20,8 +23,8 @@ import { unitSchema, exerciseSchema, type CourseUnit } from './schema';
 const openings = { fi: finnish, sv: swedish };
 const hello = { fi: fiHello, sv: svHello };
 const manifests = {
-  fi: { revision: 8, following: [fiPeople, fiActions, fiLocations, fiFood, fiDailyLife, fiDescriptions] },
-  sv: { revision: 8, following: [svProfiles, svBelongings, svTimetable, svShopping, svFreeTime, svFinishedEvents] },
+  fi: { revision: 9, following: [fiPeople, fiActions, fiLocations, fiFood, fiDailyLife, fiDescriptions, fiDirections] },
+  sv: { revision: 9, following: [svProfiles, svBelongings, svTimetable, svShopping, svFreeTime, svFinishedEvents, svFamily, svStage] },
 };
 type Completion = {
   heading: string;

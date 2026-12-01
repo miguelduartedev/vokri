@@ -626,7 +626,7 @@ it.each([false, true])(
     expect(output.header).toMatchObject({
       version: 3,
       databaseVersion: 6,
-      courseRevisions: { fi: 8, sv: 8 },
+      courseRevisions: { fi: 9, sv: 9 },
     });
     const current = (await pick(output.file.uri))!;
     // Opening-only V03 snapshots carry a revision-2 envelope and original v1 cursors.
@@ -1079,7 +1079,7 @@ it.each([
     expect(output.header).toMatchObject({
       version: 3,
       databaseVersion: 6,
-      courseRevisions: { sv: 8, fi: 8 },
+      courseRevisions: { sv: 9, fi: 9 },
     });
     let candidate = (await pick(output.file.uri))!;
     if (output.header.version !== 3) throw Error('Expected current envelope');
@@ -1465,3 +1465,82 @@ it.each(['unit.leisure-plans', 'unit.finished-events'] as const)(
   },
   45_000,
 );
+
+it('restores a Foundations station after price disclosure, then appends individual station practice', async () => {
+  const { db, store } = await learningConnection();
+  bilingualInventory(store);
+  const course = store.course;
+  const all = courseLessons('sv');
+  for (const { lesson } of all.slice(0, -1)) walkLesson(course, course.begin('sv', lesson.id));
+  const { lesson } = all.at(-1)!;
+  const current = () => course.current('sv', lesson.id)!;
+  const at = (suffix: string) => (a: ReturnType<typeof current>) =>
+    !!exerciseAt(lesson, a.checkpoint.stepId, a.checkpoint.child, a.checkpoint.variant)?.id.endsWith('.' + suffix);
+  let a = walkLesson(course, course.begin('sv', lesson.id), at('visitor-find-the-local-worker'));
+  course.act(a, { type: 'submit', raw: 'a' });
+  expect(current().checkpoint.disclosed).toEqual([]);
+  course.act(current(), { type: 'continue' });
+  expect(current().checkpoint.disclosed).toEqual(['ex.then-and-now.visitor-find-the-local-worker']);
+  expect(at('visitor-ask-the-home-question')(current())).toBe(true);
+  a = walkLesson(course, current(), at('break-order-buns'));
+  expect(a.checkpoint.variant).toBe('foundations-primary');
+  expect(a.checkpoint.acknowledged).toHaveLength(3);
+  course.act(a, { type: 'submit', raw: 'Tre bullar' });
+  expect(current().checkpoint.disclosed).toEqual([]);
+  course.act(current(), { type: 'continue' });
+  expect(at('break-read-the-bun-quote')(current())).toBe(true);
+  expect(current().checkpoint.disclosed).toEqual(['ex.then-and-now.break-order-buns']);
+  expect(course.foundationsComplete('sv')).toBe(false);
+  const before = inventory(db, [...cardsTables, ...courseTables]);
+  const pending = current();
+  const candidate = (await pick((await createBackup(prefs())).file.uri))!;
+  await freshTarget(null);
+  await restoreBackup(candidate, prefs());
+  const restored = await learningConnection();
+  const resumed = restored.store.course;
+  expect(inventory(restored.db, [...cardsTables, ...courseTables])).toEqual(before);
+  expect(resumed.current('sv', lesson.id)).toEqual(pending);
+  const original = walkLesson(resumed, pending);
+  expect(original.status).toBe('completed');
+  expect(resumed.foundationsComplete('sv')).toBe(true);
+  expect(resumed.foundationsComplete('fi')).toBe(false);
+  const stageEvidence = resumed.foundationsEvidence('sv');
+  expect(stageEvidence).toContainEqual({ label: 'Understood in writing', detail: 'Read the seller’s total' });
+  expect(stageEvidence).toContainEqual({ label: 'Communicated independently in writing', detail: 'Write the visitor’s relationship' });
+  const originalRows = inventory(restored.db, ['course_completions', ...cardsTables]);
+  const count = resumed.responses('sv').length;
+  const practice = resumed.begin('sv', lesson.id, { stationId: 'step.then-and-now.arrange-a-break' });
+  expect(practice.checkpoint).toMatchObject({ variant: 'foundations-parallel', practice: true });
+  const done = walkLesson(resumed, practice);
+  expect(done.checkpoint.acknowledged).toEqual(['step.then-and-now.arrange-a-break']);
+  expect(resumed.responses('sv')).toHaveLength(count + 3);
+  expect(inventory(restored.db, ['course_completions', ...cardsTables])).toEqual(originalRows);
+  expect(resumed.foundationsEvidence('sv')).toEqual(stageEvidence);
+  expect((await pick((await createBackup(prefs())).file.uri))!.header.version).toBe(3);
+}, 45_000);
+
+it('restores the Finnish boundary between the practical check and the independent stage capstone', async () => {
+  const { store } = await learningConnection();
+  bilingualInventory(store);
+  const course = store.course;
+  const all = courseLessons('fi');
+  for (const { lesson } of all.slice(0, -1)) walkLesson(course, course.begin('fi', lesson.id));
+  const { lesson } = all.at(-1)!;
+  const a = walkLesson(course, course.begin('fi', lesson.id), (attempt) =>
+    attempt.checkpoint.stepId.endsWith('.a1-foundations-capstone') && attempt.checkpoint.child === 0,
+  );
+  expect(a.checkpoint.acknowledged).toContain('step.getting-around.simple-directions.unit8-capability-check');
+  expect(course.foundationsComplete('fi')).toBe(false);
+  const candidate = (await pick((await createBackup(prefs())).file.uri))!;
+  await freshTarget(null);
+  await restoreBackup(candidate, prefs());
+  const { store: restored } = await learningConnection();
+  const resumed = restored.course;
+  expect(resumed.current('fi', lesson.id)).toEqual(a);
+  walkLesson(resumed, a, () => false, true);
+  expect(resumed.foundationsComplete('fi')).toBe(true);
+  expect(resumed.foundationsComplete('sv')).toBe(false);
+  expect(resumed.foundationsEvidence('fi')).toContainEqual({
+    label: 'With support', detail: 'Model opened · Write three lines about a fictional day',
+  });
+}, 45_000);
