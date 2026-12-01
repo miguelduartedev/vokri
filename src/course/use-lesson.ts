@@ -11,18 +11,23 @@ export function useLesson(language: LearningLanguage, lessonId?: string) {
   const attempt = store.course.current(language, unit.lesson.id);
   const label =
     attempt?.status === 'completed'
-      ? 'View lesson summary'
+      ? courseSummaryLabel()
       : attempt
         ? 'Resume lesson'
         : 'Start lesson';
+  function courseSummaryLabel() {
+    return unit.lesson.id === store.course.recommended(language).lesson.id && store.course.foundationsComplete(language)
+      ? 'View Foundations summary'
+      : 'View lesson summary';
+  }
   const open = (
     caller: 'home' | 'course',
     id = unit.lesson.id,
     replace = false,
-    practice = false,
+    practice: boolean | string = false,
   ) => {
     if (practice || !store.course.current(language, id))
-      store.course.begin(language, id, { practice });
+      store.course.begin(language, id, typeof practice === 'string' ? { stationId: practice } : { practice });
     const route = {
       pathname: '/learn/[language]/[lessonId]' as const,
       params: { language, lessonId: id, caller },

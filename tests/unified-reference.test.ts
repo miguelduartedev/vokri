@@ -1,4 +1,4 @@
-import { introductionForms, courseLessons, unitLessons } from '@/domain/course';
+import { introductionForms, courseLessons, lessonNumber, unitLessons } from '@/domain/course';
 import { referenceIndex, reachedWords, searchReferences } from '@/domain/course/references';
 import { practicalProgress } from '@/domain/course/progress';
 import { evaluate } from '@/domain/course/interaction';
@@ -19,8 +19,9 @@ it.each(['fi', 'sv'] as const)(
     const { db, store } = fixture(),
       units = unitLessons(language),
       first = units[0];
+    const throughUnitSeven = courseLessons(language).filter((u) => lessonNumber(u).unit <= 7);
     const live = () =>
-      referenceIndex(language, store.course.encounters(language), store.course.readSteps(language));
+      referenceIndex(language, store.course.encounters(language), store.course.readSteps(language), throughUnitSeven);
     const fresh = live();
     expect(fresh.every((r) => !r.met && r.category !== 'vocabulary')).toBe(true);
     expect(
@@ -41,7 +42,7 @@ it.each(['fi', 'sv'] as const)(
     );
     expect(reached).toHaveLength(language === 'fi' ? 24 : 17);
     const sources = new Set(refs.flatMap((r) => r.sources.map((s) => s.lessonId)));
-    const withoutReadAhead = courseLessons(language).map((u) => u.lesson.id).filter((id) => !sources.has(id));
+    const withoutReadAhead = throughUnitSeven.map((u) => u.lesson.id).filter((id) => !sources.has(id));
     expect(withoutReadAhead).toEqual(language === 'fi' ? ['lesson.people-and-descriptions.your-family'] : []);
     expect(new Set(refs.map((r) => r.id)).size).toBe(refs.length);
     const subset = refs.filter((r) => r.category === 'vocabulary');

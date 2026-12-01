@@ -72,8 +72,10 @@ export function inspectCourse(db: Reader) {
     const cp = checkpointSchema.parse(JSON.parse(a.checkpoint));
     check(lesson.prerequisites.every((id) => previousCompletions.has(a.courseId + '/' + id)));
     const completionKey = a.courseId + '/' + a.lessonId;
-    const final = lesson.steps.at(-1);
-    const alternate = parallelRoute(final, cp.variant);
+    const currentStep = lesson.steps.find((step) => step.id === cp.stepId);
+    const station = currentStep?.kind === 'checkpoint' && currentStep.station;
+    const final = station ? currentStep : lesson.steps.at(-1);
+    const alternate = !station && parallelRoute(final, cp.variant);
     if (cp.practice)
       check(
         cp.version === 2 &&
@@ -89,7 +91,7 @@ export function inspectCourse(db: Reader) {
       check(
         final?.kind === 'checkpoint' &&
           final.parallel &&
-          (alternate || cp.variant === checkpointRoutes(final).primary.id),
+          (parallelRoute(final, cp.variant) || cp.variant === checkpointRoutes(final).primary.id),
       );
     if (practice) {
       check(previousCompletions.has(completionKey));
@@ -391,11 +393,17 @@ function inspectInteraction(
   check(cp.child < (children.length || 1));
   const staged = step.kind === 'checkpoint' && (route || step.facts);
   check(equal(cp.disclosed, staged ? children.slice(0, cp.child) : undefined));
-  const start = cp.practice || parallelRoute(step, cp.variant) ? steps.length - 1 : 0;
+  const station = step.kind === 'checkpoint' && step.station;
+  const stationPractice = station && cp.practice;
+  const start = stationPractice
+    ? cursor
+    : cp.practice || (!station && parallelRoute(step, cp.variant))
+      ? steps.length - 1
+      : 0;
   check(cursor >= start);
   check(
     !done ||
-      (cursor === steps.length - 1 && cp.child === (children.length || 1) - 1 && !cp.pending),
+      ((stationPractice || cursor === steps.length - 1) && cp.child === (children.length || 1) - 1 && !cp.pending),
   );
   check(
     equal(

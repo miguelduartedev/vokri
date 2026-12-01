@@ -1,7 +1,9 @@
+import { foundationsSamples, summarizeFoundations } from '../domain/course/foundations';
 import type { Encounter } from '../domain/course/references';
-import { openingUnit, resolveLesson, courseLessons, introductionForms } from '../domain/course';
+import { openingUnit, resolveLesson, courseLessons, courseUnits, introductionForms } from '../domain/course';
 import {
   nextPracticeRoute,
+  isFoundationStation,
   parallelRoute,
   assessedPair,
   checkpointSchema,
@@ -92,6 +94,27 @@ export class CourseStore {
       ) ?? units[units.length - 1]
     );
   }
+  foundationsComplete(language: LearningLanguage) {
+    const groups = courseUnits(language);
+    const done = this.completed(language);
+    return groups.length === openingUnit(language).foundationsUnits &&
+      groups.every((unit) => unit.lessons.every(({ lesson }) => done.has(lesson.id)));
+  }
+
+  foundationsEvidence(language: LearningLanguage) {
+    if (!this.foundationsComplete(language)) return [];
+    const unit = courseLessons(language).at(-1)!;
+    const rows = this.db.getAllSync<{ exerciseId: string; outcome: string }>(
+      'SELECT s.exerciseId,s.outcome FROM course_submissions s JOIN course_completions c ON c.attemptId=s.attemptId WHERE c.languageId=? AND c.courseId=? AND c.lessonId=? AND s.responseNumber=1',
+      language, unit.courseId, unit.lesson.id,
+    );
+    const byTurn = new Map(rows.flatMap(({ exerciseId, outcome }) => {
+      const turn = unit.lesson.exercises.find((exercise) => exercise.id === exerciseId)?.capability;
+      return turn ? [[turn, outcomeSchema.parse(JSON.parse(outcome))] as const] : [];
+    }));
+    return summarizeFoundations(foundationsSamples[language], byTurn);
+  }
+
   freshCheckpoint(attempt: Attempt, separateTurn?: string, dimension?: string) {
     const { lesson } = resolveLesson(attempt.languageId, attempt.lessonId);
     const step = lesson.steps.find((s) => s.id === attempt.checkpoint.stepId);
@@ -224,7 +247,7 @@ export class CourseStore {
   begin(
     language: LearningLanguage,
     lessonId: string,
-    options: { restartId?: string; practice?: boolean } = {},
+    options: { restartId?: string; practice?: boolean; stationId?: string } = {},
   ) {
     return this.commit(() => {
       const unit = resolveLesson(language, lessonId),
@@ -233,8 +256,13 @@ export class CourseStore {
       const done = this.completed(language);
       if (!unit.lesson.prerequisites.every((id) => done.has(id)))
         throw Error('Complete the preceding lesson first.');
-      const final = unit.lesson.steps.at(-1);
-      const practice = options.practice === true;
+      const stationId = options.stationId ?? (options.restartId && current?.checkpoint.practice
+        ? current.checkpoint.stepId
+        : undefined);
+      const station = unit.lesson.steps.filter(isFoundationStation).find((step) => step.id === stationId);
+      if (options.stationId && !station) throw Error('Station practice unavailable.');
+      const final = station || unit.lesson.steps.at(-1);
+      const practice = options.practice === true || !!options.stationId;
       if (practice && (!done.has(lessonId) || final?.kind !== 'checkpoint' || !final.parallel))
         throw Error('Practice unavailable.');
       if (
@@ -257,10 +285,17 @@ export class CourseStore {
         current &&
         options.restartId === current.id &&
         (current.checkpoint.practice || parallelRoute(final, current.checkpoint.variant));
+      const previousStation = station ? this.db.getAllSync<{ checkpoint: string }>(
+        "SELECT checkpoint FROM lesson_attempts WHERE languageId=? AND lessonId=? AND status='completed' AND json_extract(checkpoint,'$.stepId')=? ORDER BY rowid DESC LIMIT 1",
+        language, lessonId, station.id,
+      )[0] : undefined;
+      const priorVariant = station
+        ? previousStation && checkpointSchema.parse(JSON.parse(previousStation.checkpoint)).variant
+        : current?.checkpoint.variant;
       const route =
         final?.kind === 'checkpoint' && (practice || resumePractice)
           ? practice
-            ? nextPracticeRoute(final, current?.checkpoint.variant).id
+            ? nextPracticeRoute(final, priorVariant).id
             : current?.checkpoint.variant
           : undefined;
       const now = this.now(),
@@ -499,7 +534,7 @@ export class CourseStore {
         } else {
           const acknowledged = [...cp.acknowledged, step.id];
           const skipped = action.type === 'skip' ? [...cp.skipped, step.id] : cp.skipped;
-          if (index === lesson.steps.length - 1) {
+          if (index === lesson.steps.length - 1 || (step.kind === 'checkpoint' && step.station && cp.practice)) {
             status = 'completed';
             cp = { ...cp, pending: false, acknowledged, skipped };
             if (!cp.practice && !parallelRoute(step, cp.variant))
@@ -513,7 +548,11 @@ export class CourseStore {
                 now,
               );
           } else {
-            cp = enterStep(lesson, lesson.steps[index + 1].id, 0, acknowledged, skipped);
+            const next = lesson.steps[index + 1];
+            cp = enterStep(
+              lesson, next.id, 0, acknowledged, skipped,
+              next.kind === 'checkpoint' && next.station ? cp.variant : undefined,
+            );
             this.introduce(unit, a.id, cp, now);
           }
         }

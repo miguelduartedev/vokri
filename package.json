@@ -15,7 +15,7 @@
     "lint": "expo lint",
     "test": "jest --runInBand && node --test scripts/vocabulary/pipeline.test.mts",
     "bundle": "expo export --platform android --platform ios",
-    "course:validate": "jest --runInBand tests/course-content.test.ts tests/people-and-things-content.test.ts tests/personal-profiles-content.test.ts tests/unit-three-content.test.ts tests/unit-four-content.test.ts tests/unit-five-content.test.ts tests/unit-six-seven-content.test.ts",
+    "course:validate": "jest --runInBand tests/course-content.test.ts tests/people-and-things-content.test.ts tests/personal-profiles-content.test.ts tests/unit-three-content.test.ts tests/unit-four-content.test.ts tests/unit-five-content.test.ts tests/unit-six-seven-content.test.ts tests/unit-eight-nine-content.test.ts",
     "vocabulary:generate": "node scripts/vocabulary/cli.mts generate",
     "vocabulary:validate": "node scripts/vocabulary/cli.mts validate",
     "vocabulary:check": "node scripts/vocabulary/cli.mts check"

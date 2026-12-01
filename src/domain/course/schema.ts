@@ -18,6 +18,9 @@ export const checkpointVariant = z.enum([
   'games-cafe',
   'missed-screening',
   'free-evening',
+  'directory',
+  'foundations-primary',
+  'foundations-parallel',
 ]);
 const namedRoute = z.object({ id: checkpointVariant, label: text });
 const block = z.object({
@@ -57,6 +60,10 @@ const step = z.discriminatedUnion('kind', [
         alternateInPractice: z.literal(true).optional(),
       })
       .optional(),
+    station: z.literal(true).optional(),
+    context: z.record(text, text).optional(),
+    repeatableReply: z.record(text, text).optional(),
+    visitorRepairs: z.record(text, z.object({ selectionId: text, person: text, correction: text })).optional(),
     freshTurns: ids.min(1).optional(),
     facts: z.record(text, text).optional(),
     purchaseBaskets: z
@@ -71,6 +78,7 @@ const exercise = z.object({
   capability: text.optional(),
   capabilityDimension: text.optional(),
   purchaseOrder: z.literal(true).optional(),
+  providedDimensions: ids.optional(),
   dimensionSupport: z.array(z.object({ exerciseId: text, dimensions: ids.min(1) })).optional(),
   nounSupportFrom: text.optional(),
   supportFrom: z.object({ exerciseId: text, dimension: text }).optional(),
@@ -124,6 +132,16 @@ export const exerciseSchema = z.discriminatedUnion('kind', [
   exercise.extend({ kind: z.literal('multiple_choice'), choices: z.array(tile).min(2) }),
   exercise.extend({
     kind: z.literal('text_input'),
+    answerParts: z.object({
+      separator: z.enum(['word', 'sentence']),
+      slots: z.array(z.object({
+        axis: text,
+        form: text,
+        checks: z.array(z.object({ axis: text, index: z.int(), form: text })).optional(),
+      })).min(2),
+    }).optional(),
+    profileReply: z.enum(['vera', 'asta', 'elin']).optional(),
+    lineKeys: z.array(ids.min(1)).length(3).optional(),
     lineCount: z.int().min(2).max(6).optional(),
     guidedInput: z.literal(true).optional(),
     planSuggestion: z
@@ -133,6 +151,7 @@ export const exerciseSchema = z.discriminatedUnion('kind', [
         hour: z.union([z.literal(19), z.literal(20)]),
         implicitHour: z.boolean(),
         statementOnly: z.literal(true).optional(),
+        reportConstruction: z.literal(true).optional(),
       })
       .optional(),
     meetingReply: z
@@ -143,6 +162,7 @@ export const exerciseSchema = z.discriminatedUnion('kind', [
         otherStreet: text,
         otherNumber: ids.min(1),
         otherHour: ids.min(1),
+        naturalStart: z.literal(true).optional(),
       })
       .optional(),
     labelSlots: z
@@ -350,6 +370,19 @@ export function validateUnit(unit: CourseUnit) {
         throw Error('Unequal checkpoint routes');
       if (!!s.routes !== !!s.parallel || (s.routes && s.routes.primary.id === s.routes.parallel.id))
         throw Error('Invalid checkpoint routes');
+      if (s.station && (!s.parallel || !s.routes?.alternateInPractice ||
+          s.routes.primary.id !== 'foundations-primary' || s.routes.parallel.id !== 'foundations-parallel'))
+        throw Error('Invalid Foundations station routes');
+      for (const [current, previous] of Object.entries(s.repeatableReply ?? {})) {
+        const route = [s.children, s.parallel ?? []].find((ids) => ids.includes(current));
+        if (!route || route[route.indexOf(current) - 1] !== previous)
+          throw Error('Invalid staged repeat');
+      }
+      for (const [question, repair] of Object.entries(s.visitorRepairs ?? {})) {
+        const route = [s.children, s.parallel ?? []].find((ids) => ids.includes(question));
+        if (!route || route[route.indexOf(question) - 1] !== repair.selectionId)
+          throw Error('Invalid visitor correction boundary');
+      }
       if (s.freshTurns) {
         unique(s.freshTurns, 'completion turn');
         for (const route of [s.children, ...(s.parallel ? [s.parallel] : [])]) {
@@ -418,18 +451,26 @@ export function validateUnit(unit: CourseUnit) {
       ...(legacySupport ? [legacySupport] : []),
       ...(e.dimensionSupport ?? []).map((rule) => rule.exerciseId),
     ];
-    if (
-      supportSources.some((source) =>
-        !lesson.steps.some(
-          (step) =>
-            step.kind === 'checkpoint' &&
-            [step.children, step.parallel ?? []].some(
-              (route) => route.includes(source) && route.indexOf(e.id) > route.indexOf(source),
-            ),
-        ),
-      )
-    )
-      throw Error('Invalid support source ' + e.id);
+    const checkpointSteps = lesson.steps.filter((step) => step.kind === 'checkpoint');
+    const invalidSupport = supportSources.some((source) => {
+      const current = checkpointSteps.findIndex((step) =>
+        step.children.includes(e.id) || step.parallel?.includes(e.id),
+      );
+      const related = checkpointSteps.findIndex((step) =>
+        step.children.includes(source) || step.parallel?.includes(source),
+      );
+      if (current < 0 || related < 0 || related > current) return true;
+      const before = checkpointSteps[related];
+      const after = checkpointSteps[current];
+      if (current === related) {
+        return ![after.children, after.parallel ?? []].some((route) =>
+          route.includes(source) && route.indexOf(e.id) > route.indexOf(source),
+        );
+      }
+      return !(before.station && after.station &&
+        before.children.includes(source) === after.children.includes(e.id));
+    });
+    if (invalidSupport) throw Error('Invalid support source ' + e.id);
     for (const [target, form] of Object.entries(e.targetForms ?? {})) {
       const word = unit.vocabulary.find((w) => w.wordId === target);
       if (
@@ -441,9 +482,13 @@ export function validateUnit(unit: CourseUnit) {
     }
     const plan = e.kind === 'text_input' ? e.planSuggestion : undefined;
     const planDimensions = plan ? ['Activity', 'Day', 'Hour', 'Feasible suggestion'] : [];
+    if (plan?.reportConstruction) planDimensions.push('Plan construction');
     if (plan?.statementOnly) planDimensions.push('Plan statement', 'Base action');
     const hasDimension = (dimension: string) =>
       planDimensions.includes(dimension) ||
+      (e.kind === 'text_input' && !!e.profileReply && ['Current home', 'Current work', 'Usable update', 'Named person'].includes(dimension)) ||
+      (e.kind === 'text_input' && !!e.answerParts && (dimension === 'All parts' ||
+        e.answerParts.slots.some((slot) => slot.axis === dimension || slot.checks?.some((check) => check.axis === dimension)))) ||
       Object.values(e.dimensionsByAnswer ?? {}).some((d) => dimension in d);
     for (const [target, dimension] of Object.entries(e.targetDimensions ?? {})) {
       if (!e.scored.includes(target) || !hasDimension(dimension))
@@ -453,6 +498,8 @@ export function validateUnit(unit: CourseUnit) {
       throw Error('Invalid capability dimension ' + e.id);
     if (e.dimensionSupport?.some((rule) => rule.dimensions.some((d) => !hasDimension(d))))
       throw Error('Invalid supported dimension ' + e.id);
+    if (e.kind === 'text_input' && e.lineKeys && (e.lineCount !== e.lineKeys.length || e.scored.length))
+      throw Error('Invalid scoped writing contract ' + e.id);
     if (e.kind === 'text_input' && e.lineCount) {
       if (e.accepted.some((answer) => answer.split(/\r\n|[\r\n]/u).length !== e.lineCount))
         throw Error('Invalid number of accepted lines ' + e.id);

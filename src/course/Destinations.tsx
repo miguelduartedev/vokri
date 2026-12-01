@@ -134,6 +134,7 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
     );
   }
   const activeLesson = attempt?.status === 'active';
+  const stageComplete = store.course.foundationsComplete(language);
   const preferLesson =
     activeLesson &&
     (!session || attempt.updatedAt >= store.course.lastCardsInteraction(session.id));
@@ -169,7 +170,9 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
               ? 'SCHEDULED REVIEW'
               : activeLesson
                 ? 'IN PROGRESS'
-                : attempt
+                : stageComplete
+                  ? 'A1 FOUNDATIONS COMPLETE'
+                  : attempt
                   ? 'UNIT ' + lessonNumber(unit).unit + ' COMPLETE'
                   : done.size
                     ? 'NEXT LESSON'
@@ -236,6 +239,7 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
     done = course.completed(language);
   const position = lessonNumber(unit);
   const complete = groups[position.unit - 1].lessons.every((u) => done.has(u.lesson.id));
+  const stageComplete = course.foundationsComplete(language);
   return (
     <ShellPage language={language}>
       <View style={{ gap: 6 }}>
@@ -251,12 +255,14 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
       </View>
       <Surface>
         <Type variant="eyebrow">
-          {complete
+          {stageComplete
+            ? 'A1 FOUNDATIONS COMPLETE'
+            : complete
             ? 'UNIT ' + position.unit + ' COMPLETE'
             : 'UNIT ' + String(position.unit).padStart(2, '0')}
         </Type>
         <Type variant="page">{unit.unitTitle}</Type>
-        <Type>{unit.lesson.objective}</Type>
+        <Type>{stageComplete ? unit.lesson.completion.body : unit.lesson.objective}</Type>
         <Type variant="caption">
           Lesson {position.unit}.{position.lesson} · {unit.lesson.title} ·{' '}
           {unit.lesson.minutes.join('–')} min
