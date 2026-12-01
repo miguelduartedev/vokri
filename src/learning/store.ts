@@ -32,6 +32,8 @@ import {
   type SessionMode,
 } from '../domain/learning/model';
 import { selectReview, type ReviewCard } from '../domain/learning/review';
+import { contextualReceipt, gradeContextual } from '../domain/learning/contextual-review';
+import { contextualRows, decodeContextual, freezeContextual, reviewStateValue } from './contextual-review';
 import { getReviewState, recordExposure, recordFirstPass } from './review-state';
 import type { LearningDatabase } from './database';
 
@@ -56,6 +58,7 @@ export class LearningStore {
     private curatedAvailable: (language: LearningLanguage, id: string) => boolean,
     readonly now: () => number = () => Date.now(),
   ) {
+    this.contextualEnabled = (db.getAllSync<{ user_version: number }>('PRAGMA user_version')[0]?.user_version ?? 0) >= 7;
     this.time = new StudyTimeStore(db, (operation) => this.commit(operation));
     this.tracker = new StudyTracker(
       sampleClock,
@@ -64,6 +67,7 @@ export class LearningStore {
     );
     this.course = new CourseStore(db, (operation) => this.commit(operation), now);
   }
+  private readonly contextualEnabled: boolean;
   readonly time: StudyTimeStore;
   readonly tracker: StudyTracker;
   readonly course: CourseStore;
@@ -422,14 +426,25 @@ export class LearningStore {
     )[0];
   }
   cards(id: string) {
+    const earlierObjective = this.contextualEnabled
+      ? `AND NOT EXISTS(SELECT 1 FROM contextual_review x
+          JOIN session_cards q USING(sessionId,pass,position) JOIN sessions earlier ON earlier.id=q.sessionId
+          WHERE q.languageId=c.languageId AND q.wordId=c.wordId AND q.direction=c.direction
+            AND earlier.rowid < (SELECT rowid FROM sessions WHERE id=c.sessionId)
+            AND json_extract(x.receipt,'$.action') IS NOT NULL)`
+      : '';
     return this.db.getAllSync<Card>(
-      `SELECT c.*,r.rating, NOT EXISTS(SELECT 1 FROM session_cards prior JOIN ratings pr USING(sessionId,pass,position)
+      `SELECT c.*,r.rating, (NOT EXISTS(SELECT 1 FROM session_cards prior JOIN ratings pr USING(sessionId,pass,position)
         WHERE prior.languageId=c.languageId AND prior.wordId=c.wordId AND prior.direction=c.direction AND prior.pass='first'
-          AND prior.contentRevision IS c.contentRevision AND (r.sequence IS NULL OR pr.sequence<r.sequence)) AS firstPractice
+          AND prior.contentRevision IS c.contentRevision AND (r.sequence IS NULL OR pr.sequence<r.sequence))
+        ${earlierObjective}) AS firstPractice
         FROM session_cards c LEFT JOIN ratings r USING(sessionId,pass,position)
       WHERE c.sessionId=? ORDER BY c.pass,c.position`,
       id,
     );
+  }
+  lastStudyInteraction(id: string) {
+    return Math.max(this.course.lastCardsInteraction(id), ...this.contextualReview(id).map((entry) => entry.receipt?.time ?? 0));
   }
   reviewState(languageId: LearningLanguage, card: Pick<Card, 'wordId' | 'direction'>) {
     return getReviewState(this.db, { languageId, wordId: card.wordId, direction: card.direction });
@@ -568,7 +583,7 @@ export class LearningStore {
         now,
         mode,
       );
-      cards.forEach(({ wordId, direction }, position) =>
+      cards.forEach(({ wordId, direction }, position) => {
         this.db.runSync(
           `INSERT INTO session_cards(sessionId,languageId,wordId,pass,position,direction)
         VALUES(?,?,?,'first',?,?)`,
@@ -577,8 +592,60 @@ export class LearningStore {
           wordId,
           position,
           direction,
-        ),
-      );
+        );
+        if (this.contextualEnabled && mode === 'review_due') {
+          const ref = { languageId: language, wordId, direction };
+          const baseline = getReviewState(this.db, ref);
+          if (baseline && baseline.dueAt <= timestamp) freezeContextual(this.db, ref, id, position, baseline);
+        }
+      });
+    });
+  }
+  contextualReview(id: string) {
+    return this.contextualEnabled ? contextualRows(this.db, id).map(decodeContextual) : [];
+  }
+  private contextualAt(language: LearningLanguage, id: string, key: Occurrence) {
+    const card = this.at(language, id, key);
+    if (!card?.shownAt || card.skipped || key.pass !== 'first') return;
+    return this.contextualReview(id).find(({ position }) => position === key.position);
+  }
+  draftContextual(language: LearningLanguage, id: string, key: Occurrence, draft: string) {
+    this.commit(() => {
+      const current = this.contextualAt(language, id, key);
+      if (!current || draft.length > 2000 ||
+          (current.receipt && (!current.practising || current.practice))) return;
+      this.db.runSync('UPDATE contextual_review SET draft=? WHERE sessionId=? AND position=?',
+        draft, id, key.position);
+    });
+  }
+  practiseContextual(language: LearningLanguage, id: string, key: Occurrence) {
+    this.commit(() => {
+      const current = this.contextualAt(language, id, key);
+      if (!current?.receipt || current.receipt.outcome.classification === 'accepted' || current.practising) return;
+      this.db.runSync("UPDATE contextual_review SET practising=1,draft='' WHERE sessionId=? AND position=?",
+        id, key.position);
+    });
+  }
+  submitContextual(language: LearningLanguage, id: string, key: Occurrence, raw: string | null) {
+    return this.commit(() => {
+      const current = this.contextualAt(language, id, key);
+      if (!current) return false;
+      if (current.receipt) {
+        if (!current.practising || current.practice || raw === null) return false;
+        this.db.runSync("UPDATE contextual_review SET practice=?,draft='' WHERE sessionId=? AND position=?",
+          JSON.stringify({ raw, outcome: gradeContextual(current.prompt, raw, true) }), id, key.position);
+        return true;
+      }
+      const state = getReviewState(this.db, current);
+      if (!state || JSON.stringify(reviewStateValue(state)) !== JSON.stringify(current.baseline))
+        throw Error('This review obligation changed.');
+      const time = this.now();
+      const [{ n }] = this.db.getAllSync<{ n: number }>('SELECT coalesce(max(sequence),0) n FROM ratings');
+      const result = contextualReceipt(current.prompt, current.baseline, raw, time, n);
+      this.db.runSync("UPDATE contextual_review SET receipt=?,draft='' WHERE sessionId=? AND position=?",
+        JSON.stringify(result), id, key.position);
+      if (result.action) recordFirstPass(this.db, current, result.action, time);
+      return true;
     });
   }
   private at(language: LearningLanguage, id: string, key: Occurrence) {
@@ -590,7 +657,8 @@ export class LearningStore {
     this.commit(() => {
       const card = this.at(language, id, key);
       if (!card || card.rating) return;
-      if (!this.available(language, card.wordId)) {
+      if (!this.available(language, card.wordId) &&
+          !(key.pass === 'first' && this.contextualReview(id).some((entry) => entry.position === key.position))) {
         this.db.runSync(
           'UPDATE session_cards SET skipped=1 WHERE sessionId=? AND pass=? AND position=?',
           id,
@@ -612,7 +680,7 @@ export class LearningStore {
   reveal(language: LearningLanguage, id: string, key: Occurrence) {
     return this.commit(() => {
       const card = this.at(language, id, key);
-      if (!card?.shownAt || card.skipped || card.revealedAt || !this.currentContent(language, card))
+      if (this.contextualAt(language, id, key) || !card?.shownAt || card.skipped || card.revealedAt || !this.currentContent(language, card))
         return false;
       const now = this.now();
       this.db.runSync(
@@ -629,7 +697,7 @@ export class LearningStore {
   rate(language: LearningLanguage, id: string, key: Occurrence, rating: Rating) {
     return this.commit(() => {
       const card = this.at(language, id, key);
-      if (!card || card.skipped || card.rating || !this.currentContent(language, card)) return false;
+      if (this.contextualAt(language, id, key) || !card || card.skipped || card.rating || !this.currentContent(language, card)) return false;
       if (!card.revealedAt) throw new Error('Reveal the answer first.');
       const now = this.now();
       this.db.runSync(
@@ -658,7 +726,8 @@ export class LearningStore {
   }
   next(language: LearningLanguage, id: string, key: Occurrence) {
     return this.commit(() => {
-      return !!this.at(language, id, key)?.rating && this.advance(id, key);
+      const card = this.at(language, id, key);
+      return !!(card?.rating || this.contextualAt(language, id, key)?.receipt) && this.advance(id, key);
     });
   }
   private advance(id: string, key: Occurrence) {

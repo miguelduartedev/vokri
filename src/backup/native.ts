@@ -14,7 +14,7 @@ import {
   closeLearningConnection,
   learnerDatabaseName,
 } from '../learning/native';
-import { migrateLearning } from '../learning/database';
+import { currentLearningDatabaseVersion, migrateLearning, type LearningDatabaseVersion } from '../learning/database';
 import { BackupError, maxBackupBytes, requireSpace, strictPreferences } from './format';
 import { packageSnapshot, pickBackup, workDirectory } from './files';
 import { schemaObjects, inspectDatabase } from './validation';
@@ -57,8 +57,8 @@ function openFile(file: File, create = false) {
     file.uri.slice(0, file.uri.lastIndexOf('/')),
   );
 }
-const trusted = new Map<4 | 5 | 6, ReturnType<typeof schemaObjects>>();
-async function reference(version: 4 | 5 | 6) {
+const trusted = new Map<LearningDatabaseVersion, ReturnType<typeof schemaObjects>>();
+async function reference(version: LearningDatabaseVersion) {
   if (!trusted.has(version))
     trusted.set(
       version,
@@ -69,13 +69,13 @@ async function reference(version: 4 | 5 | 6) {
     );
   return trusted.get(version)!;
 }
-async function inspect(db: SQLiteDatabase, version: 4 | 5 | 6 = 6) {
+async function inspect(db: SQLiteDatabase, version: LearningDatabaseVersion = currentLearningDatabaseVersion) {
   return inspectDatabase(db, await reference(version), version);
 }
-const inspectFile = (file: File, version: 4 | 5 | 6) =>
+const inspectFile = (file: File, version: LearningDatabaseVersion) =>
   using(openFile(file), async (db) => {
     const summary = await inspect(db, version);
-    if (version === 6 && !db.getFirstSync('SELECT 1 FROM study_clock'))
+    if (version >= 6 && !db.getFirstSync('SELECT 1 FROM study_clock'))
       throw new BackupError('The backup is missing its tracking coverage.');
     return summary;
   });
@@ -89,7 +89,7 @@ function dbSize(db: SQLiteDatabase) {
 async function copyDatabase(
   sourceDatabase: SQLiteDatabase,
   destDatabase: SQLiteDatabase,
-  version: 4 | 5 | 6 = 6,
+  version: LearningDatabaseVersion = currentLearningDatabaseVersion,
 ) {
   destDatabase.execSync('PRAGMA synchronous=FULL');
   await backupDatabaseAsync({ sourceDatabase, destDatabase });
@@ -100,7 +100,7 @@ async function copyDatabase(
 async function compareRows(
   sourceDatabase: SQLiteDatabase,
   destDatabase: SQLiteDatabase,
-  version: 4 | 5 | 6,
+  version: LearningDatabaseVersion,
 ) {
   const objects = await reference(version);
   const mainFile = (db: SQLiteDatabase) =>
@@ -128,7 +128,7 @@ async function checkDigest(file: File, digest: string) {
   if (!file.exists || (await file.digest('SHA-256')) !== digest)
     throw new BackupError('The staged database checksum does not match.');
 }
-async function install(file: File, digest: string, version: 4 | 5 | 6 = 6) {
+async function install(file: File, digest: string, version: LearningDatabaseVersion = currentLearningDatabaseVersion) {
   await checkDigest(file, digest);
   await using(openFile(file), async (sourceDatabase) => {
     await inspect(sourceDatabase, version);
@@ -211,9 +211,9 @@ export async function createBackup(prefs: PreferenceStore) {
       }
       const result = await packageSnapshot(file, {
         format: 'vokri-cards-backup',
-        version: 3,
+        version: 4,
         createdAt,
-        databaseVersion: 6,
+        databaseVersion: currentLearningDatabaseVersion,
         courseRevisions: {
           fi: packageRevision('fi'),
           sv: packageRevision('sv'),
@@ -242,7 +242,7 @@ export async function chooseBackup() {
       const version = backup.header.databaseVersion;
       let file = backup.db;
       let summary = await inspectFile(file, version);
-      if (version !== 6) {
+      if (version !== currentLearningDatabaseVersion) {
         requireSpace(Paths.availableDiskSpace, file.size * 2 + 1024 * 1024);
         const migrated = new File(dir, 'migrated.db');
         await using(openFile(file), async (source) => {
@@ -250,12 +250,11 @@ export async function chooseBackup() {
             await copyDatabase(source, dest, version);
             dest.execSync('PRAGMA query_only=OFF');
             migrateLearning(dest);
-            summary = await inspect(dest, 6);
+            summary = await inspect(dest);
             await compareRows(source, dest, version);
             for (const table of [
-              'study_time',
-              'study_clock',
-              'study_goal_history',
+              'contextual_review',
+              ...(version < 6 ? ['study_time', 'study_clock', 'study_goal_history'] : []),
               ...(version === 4
                 ? [
                     'course_progress',
@@ -273,7 +272,7 @@ export async function chooseBackup() {
         file = migrated;
       }
       const stagedDigest =
-        version !== 6 ? await file.digest('SHA-256') : backup.header.databaseSha256;
+        version !== currentLearningDatabaseVersion ? await file.digest('SHA-256') : backup.header.databaseSha256;
       return {
         ...backup,
         db: file,

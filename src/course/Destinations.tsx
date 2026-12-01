@@ -52,6 +52,8 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
   if (area === 'review') {
     const batch = session ? store.cards(session.id).filter((c) => !c.skipped) : [];
     const mode = session?.mode === 'learn_new' ? 'Learn New' : 'Review';
+    const contextual = session?.mode === 'review_due' && details ? store.contextualReview(session.id) : [];
+    const objectiveAttempts = contextual.filter(({ receipt }) => receipt).length;
     return (
       <ShellPage language={language}>
         <View style={{ gap: 6 }}>
@@ -113,8 +115,8 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
                 </Type>
                 {session ? (
                   <Type>
-                    {mode} batch · {batch.filter((c) => c.pass === 'first' && c.rating).length} of{' '}
-                    {batch.filter((c) => c.pass === 'first').length} first-pass cards rated.{' '}
+                    {mode} batch · {batch.filter((c) => c.pass === 'first' && c.rating).length + objectiveAttempts} of{' '}
+                    {batch.filter((c) => c.pass === 'first').length} first-pass {contextual.length ? 'directions attempted' : 'cards rated'}.{' '}
                     {batch.filter((c) => c.pass === 'revisit' && c.rating).length} optional revisits
                     rated.
                   </Type>
@@ -137,7 +139,7 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
   const stageComplete = store.course.foundationsComplete(language);
   const preferLesson =
     activeLesson &&
-    (!session || attempt.updatedAt >= store.course.lastCardsInteraction(session.id));
+    (!session || attempt.updatedAt >= store.lastStudyInteraction(session.id));
   const preferCards = !!session && !preferLesson;
   const preferDue =
     !session &&

@@ -8,7 +8,6 @@ import {
   Modal,
   Platform,
   ScrollView,
-  TextInput,
   View,
   useWindowDimensions,
 } from 'react-native';
@@ -28,6 +27,7 @@ import type { CourseUnit } from '../domain/course/schema';
 import { useLearning } from '../learning/provider';
 import type { Attempt, CourseAction } from '../learning/course-store';
 import { Button, Control, Icon, Surface, Type } from '../ui/primitives';
+import { AnswerField } from '../ui/AnswerField';
 import { useTheme } from '../ui/theme';
 import { Construction, MatchBoard, emphasis } from './CourseManipulatives';
 import {
@@ -143,7 +143,7 @@ function Interaction({
   open: ReturnType<typeof useLesson>['open'];
 }) {
   const { course } = useLearning();
-  const { colors, fonts } = useTheme();
+  const { colors } = useTheme();
   const { fontScale, height } = useWindowDimensions();
   const [pause, setPause] = useState(false),
     [error, setError] = useState('');
@@ -573,42 +573,24 @@ function Interaction({
                     <MatchBoard ex={ex} cp={cp} act={act} pendingPair={outcome?.pair?.id} />
                   ) : (
                     answerFields.map(({ label, value }, i) => (
-                      <View key={label} style={{ gap: 6 }}>
-                        <Type accessible={false} variant="label">{label}</Type>
-                        <TextInput
-                          accessibilityLabel={label}
-                          placeholder={'Type in ' + languages[unit.language].name}
-                          placeholderTextColor={colors.secondary}
-                          editable={!cp.pending}
-                          value={value}
-                          multiline={!scopedLines && ex.kind === 'text_input' && !!(ex.labelSlots || ex.lineCount)}
-                          autoCapitalize="none"
-                          autoCorrect={false}
-                          spellCheck={false}
-                          autoComplete="off"
-                          maxLength={scopedLines ? 400 : 2000}
-                          onChangeText={(text) => {
-                            const next = scopedLines
-                              ? updateAnswerLine(draft, scopedLines.length, i, text)
-                              : text;
-                            interact();
-                            setDraft(next);
-                            save(() => course.draft(a, next));
-                          }}
-                          style={{
-                            color: colors.ink,
-                            backgroundColor: colors.surface,
-                            borderColor: colors.fieldBorder,
-                            borderWidth: 1,
-                            borderRadius: 10,
-                            padding: 14,
-                            minHeight: !scopedLines && ex.kind === 'text_input' && ex.lineCount ? 26 * ex.lineCount + 28 : 52,
-                            textAlignVertical: !scopedLines && ex.kind === 'text_input' && (ex.labelSlots || ex.lineCount) ? 'top' : undefined,
-                            fontSize: 18,
-                            fontFamily: fonts ? 'Inter' : undefined,
-                          }}
-                        />
-                      </View>
+                      <AnswerField
+                        key={label}
+                        label={label}
+                        value={value}
+                        language={unit.language}
+                        editable={!cp.pending}
+                        multiline={!scopedLines && ex.kind === 'text_input' && !!(ex.labelSlots || ex.lineCount)}
+                        lineCount={!scopedLines && ex.kind === 'text_input' ? ex.lineCount : undefined}
+                        maxLength={scopedLines ? 400 : 2000}
+                        onChange={(text) => {
+                          const next = scopedLines
+                            ? updateAnswerLine(draft, scopedLines.length, i, text)
+                            : text;
+                          interact();
+                          setDraft(next);
+                          save(() => course.draft(a, next));
+                        }}
+                      />
                     ))
                   )}
                 </>

@@ -1,0 +1,451 @@
+[
+  {
+    "version": 1,
+    "languageId": "fi",
+    "wordId": "vocab.vesi",
+    "direction": "production",
+    "form": "vesi",
+    "sense": "water",
+    "english": "water",
+    "stepId": "step.food-and-quantities.coffee-tea-water.water-milk",
+    "promotion": false,
+    "contentRevision": 1,
+    "scorer": 1,
+    "editorialStatus": "needs_review",
+    "exercise": {
+      "id": "ex.food-and-quantities.coffee-tea-water.recall-vesi",
+      "kind": "text_input",
+      "prompt": "Type the Finnish dictionary word for water.",
+      "stimulus": "water — dictionary form",
+      "hint": null,
+      "intent": "recall",
+      "demand": "controlled recall",
+      "linked": [
+        "vocab.vesi"
+      ],
+      "scored": [
+        "vocab.vesi"
+      ],
+      "feedback": {
+        "correct": "Vesi means water; vettä is a different form of the same noun.",
+        "notSure": "Write vesi.",
+        "specific": {},
+        "other": "Write vesi. The request form is vettä.",
+        "near": {
+          "vettä": "Vettä is the request form; the dictionary form is vesi."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "accepted": [
+        "vesi"
+      ],
+      "scoredForm": "vesi",
+      "difficulty": "controlled",
+      "lessonId": "lesson.food-and-quantities.coffee-tea-water"
+    },
+    "normalization": {
+      "profile": "N1",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": false,
+      "preserveLetters": true
+    }
+  },
+  {
+    "version": 1,
+    "languageId": "fi",
+    "wordId": "vocab.maito",
+    "direction": "production",
+    "form": "maito",
+    "sense": "milk",
+    "english": "milk",
+    "stepId": "step.food-and-quantities.coffee-tea-water.water-milk",
+    "promotion": false,
+    "contentRevision": 1,
+    "scorer": 1,
+    "editorialStatus": "needs_review",
+    "exercise": {
+      "id": "ex.food-and-quantities.coffee-tea-water.recall-maito",
+      "kind": "text_input",
+      "prompt": "Type the Finnish dictionary word for milk.",
+      "stimulus": "milk — dictionary form",
+      "hint": null,
+      "intent": "recall",
+      "demand": "controlled recall",
+      "linked": [
+        "vocab.maito"
+      ],
+      "scored": [
+        "vocab.maito"
+      ],
+      "feedback": {
+        "correct": "Maito means milk.",
+        "notSure": "Write maito.",
+        "specific": {},
+        "other": "Write maito, not maitoa for the dictionary form."
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "accepted": [
+        "maito"
+      ],
+      "scoredForm": "maito",
+      "difficulty": "controlled",
+      "lessonId": "lesson.food-and-quantities.coffee-tea-water"
+    },
+    "normalization": {
+      "profile": "N1",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": false,
+      "preserveLetters": true
+    }
+  },
+  {
+    "version": 1,
+    "languageId": "fi",
+    "wordId": "vocab.leipa",
+    "direction": "production",
+    "form": "leipä",
+    "sense": "bread",
+    "english": "bread",
+    "stepId": "step.food-and-quantities.food-you-use.food-bread",
+    "promotion": false,
+    "contentRevision": 1,
+    "scorer": 1,
+    "editorialStatus": "needs_review",
+    "exercise": {
+      "id": "ex.food-and-quantities.food-you-use.recall-leipa",
+      "kind": "text_input",
+      "prompt": "Type the Finnish dictionary noun for bread.",
+      "stimulus": "bread — dictionary form",
+      "hint": null,
+      "intent": "recall",
+      "demand": "controlled recall",
+      "linked": [
+        "vocab.leipa"
+      ],
+      "scored": [
+        "vocab.leipa"
+      ],
+      "feedback": {
+        "correct": "Leipä means bread.",
+        "notSure": "Write leipä.",
+        "specific": {},
+        "other": "Write leipä with ä.",
+        "near": {
+          "leipa": "Finnish uses ä: leipä."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "accepted": [
+        "leipä"
+      ],
+      "scoredForm": "leipä",
+      "difficulty": "controlled",
+      "lessonId": "lesson.food-and-quantities.food-you-use"
+    },
+    "normalization": {
+      "profile": "N1",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": false,
+      "preserveLetters": true
+    }
+  },
+  {
+    "version": 1,
+    "languageId": "fi",
+    "wordId": "vocab.omena",
+    "direction": "production",
+    "form": "omena",
+    "sense": "apple",
+    "english": "apple",
+    "stepId": "step.food-and-quantities.food-you-use.lunch-apple",
+    "promotion": false,
+    "contentRevision": 1,
+    "scorer": 1,
+    "editorialStatus": "needs_review",
+    "exercise": {
+      "id": "ex.food-and-quantities.food-you-use.recall-omena",
+      "kind": "text_input",
+      "prompt": "Type the Finnish dictionary noun for apple.",
+      "stimulus": "apple — dictionary form",
+      "hint": null,
+      "intent": "recall",
+      "demand": "controlled recall",
+      "linked": [
+        "vocab.omena"
+      ],
+      "scored": [
+        "vocab.omena"
+      ],
+      "feedback": {
+        "correct": "Omena means apple.",
+        "notSure": "Write omena.",
+        "specific": {},
+        "other": "Write omena. Omenaa is a partitive form.",
+        "near": {
+          "omenaa": "This asks for the dictionary word omena, not omenaa."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "accepted": [
+        "omena"
+      ],
+      "scoredForm": "omena",
+      "difficulty": "controlled",
+      "lessonId": "lesson.food-and-quantities.food-you-use"
+    },
+    "normalization": {
+      "profile": "N1",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": false,
+      "preserveLetters": true
+    }
+  },
+  {
+    "version": 1,
+    "languageId": "fi",
+    "wordId": "vocab.maanantai",
+    "direction": "production",
+    "form": "maanantai",
+    "sense": "Monday",
+    "english": "Monday",
+    "stepId": "step.daily-life.monday-thursday.four-days",
+    "promotion": false,
+    "contentRevision": 1,
+    "scorer": 1,
+    "editorialStatus": "needs_review",
+    "exercise": {
+      "id": "ex.daily-life.monday-thursday.write-monday",
+      "kind": "text_input",
+      "prompt": "Type the Finnish dictionary word for Monday.",
+      "stimulus": "Monday",
+      "hint": null,
+      "intent": "recall",
+      "demand": "cued_recall",
+      "difficulty": "controlled",
+      "linked": [
+        "vocab.maanantai"
+      ],
+      "scored": [
+        "vocab.maanantai"
+      ],
+      "feedback": {
+        "correct": "Maanantai means Monday.",
+        "notSure": "Write maanantai.",
+        "specific": {},
+        "other": "Monday is maanantai, not tiistai.",
+        "near": {
+          "manantai": "There are two a letters at the start: maanantai."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "accepted": [
+        "maanantai"
+      ],
+      "lessonId": "lesson.daily-life.monday-thursday",
+      "scoredForm": "maanantai"
+    },
+    "normalization": {
+      "profile": "N1",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": false,
+      "preserveLetters": true
+    }
+  },
+  {
+    "version": 1,
+    "languageId": "fi",
+    "wordId": "vocab.ystava",
+    "direction": "production",
+    "form": "ystävä",
+    "sense": "a friend",
+    "english": "friend",
+    "stepId": "step.people-and-descriptions.people-close-to-you.relationships",
+    "promotion": true,
+    "contentRevision": 2,
+    "scorer": 1,
+    "editorialStatus": "needs_review",
+    "exercise": {
+      "id": "ex.people-and-descriptions.people-close-to-you.write-ystava",
+      "kind": "text_input",
+      "prompt": "Type the Finnish word for 'friend' that you previously recognised in Unit 2; use the established, non-buddy friend term.",
+      "stimulus": "friend — retrieve the earlier-recognised word independently.",
+      "hint": null,
+      "intent": "recall",
+      "demand": "cued_recall",
+      "difficulty": "controlled",
+      "linked": [
+        "vocab.ystava"
+      ],
+      "scored": [
+        "vocab.ystava"
+      ],
+      "feedback": {
+        "correct": "Ystävä is now retrieved as production vocabulary; its earlier Unit 2 recognition history stays intact.",
+        "notSure": "Write ystävä.",
+        "specific": {},
+        "other": "The word is ystävä with ä in both the middle and final syllable.",
+        "near": {
+          "ystava": "Keep Finnish ä letters: ystävä."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "accepted": [
+        "ystävä"
+      ],
+      "lessonId": "lesson.people-and-descriptions.people-close-to-you"
+    },
+    "normalization": {
+      "profile": "N1",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": false,
+      "preserveLetters": true
+    }
+  },
+  {
+    "version": 1,
+    "languageId": "sv",
+    "wordId": "sv-har-29eb189e",
+    "direction": "production",
+    "form": "här",
+    "sense": "here, at this place",
+    "english": "here",
+    "stepId": "step.belongings.here-at-the-counter",
+    "promotion": true,
+    "contentRevision": 1,
+    "scorer": 1,
+    "editorialStatus": "needs_review",
+    "exercise": {
+      "id": "ex.belongings.offer-at-the-door",
+      "lessonId": "lesson.belongings.identify-a-found-item",
+      "kind": "text_input",
+      "intent": "recall",
+      "demand": "written recall",
+      "prompt": "Someone reaches for the item in your hand. Offer it with the one Swedish word for “here”.",
+      "stimulus": null,
+      "hint": null,
+      "accepted": [
+        "Här"
+      ],
+      "linked": [
+        "sv-har-29eb189e"
+      ],
+      "scored": [
+        "sv-har-29eb189e"
+      ],
+      "reviewCandidate": true,
+      "feedback": {
+        "correct": "You’ve directed them to your hand.",
+        "notSure": "Här",
+        "specific": {
+          "Har": "**Har** means “have”. Keep **ä** for “here”."
+        },
+        "other": "**Här!**"
+      },
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "scoredForm": "här"
+    },
+    "normalization": {
+      "profile": "SV-opening",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": true,
+      "preserveLetters": true
+    }
+  }
+]

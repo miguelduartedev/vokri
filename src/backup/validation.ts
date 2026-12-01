@@ -1,6 +1,7 @@
+import { inspectContextualReview } from './contextual-review-validation';
 import { inspectTime } from './time-validation';
 import { inspectCourse } from './course-validation';
-import type { LearningDatabase } from '../learning/database';
+import { currentLearningDatabaseVersion, type LearningDatabaseVersion, type LearningDatabase } from '../learning/database';
 import { BackupError } from './format';
 import { getVocabularyItem } from '../domain/vocabulary/registry';
 import { languageIds, type VocabularyRef } from '../domain/languages';
@@ -19,7 +20,7 @@ export function schemaObjects(db: LearningDatabase) {
 export function inspectDatabase(
   db: InspectionDatabase,
   expected: ReturnType<typeof schemaObjects>,
-  versionExpected: 4 | 5 | 6 = 6,
+  versionExpected: LearningDatabaseVersion = currentLearningDatabaseVersion,
 ) {
   db.execSync('PRAGMA trusted_schema=OFF; PRAGMA query_only=ON; PRAGMA cell_size_check=ON');
   const version = db.getAllSync<{ user_version: number }>('PRAGMA user_version')[0]?.user_version;
@@ -121,7 +122,8 @@ export function inspectDatabase(
     missing++;
   }
   if (version >= 5) inspectCourse(db);
-  if (version === 6) inspectTime(reject);
+  if (version >= 6) inspectTime(reject);
+  if (version === 7) inspectContextualReview(db);
   const languages = languageIds.map((language) => {
     const count = (table: string, extra = '') =>
       db.getAllSync<{ n: number }>(
