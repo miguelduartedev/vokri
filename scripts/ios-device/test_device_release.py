@@ -1,5 +1,7 @@
 import json
 from pathlib import Path
+import plistlib
+import zipfile
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
@@ -93,6 +95,24 @@ class DeviceReleaseTests(unittest.TestCase):
         with patch.object(dev, "installed", return_value=None):
             self.assertFalse(dev.settle_install("phone"))
         self.assertFalse((self.root / "installed.json").exists())
+
+    def test_release_allows_both_vokri_display_names_with_the_same_product(self):
+        ipa = self.root / "sample.ipa"
+        product = "Payload/" + dev.PRODUCT
+        for name in ("Vokri", "Vokri Cards", "Another App"):
+            info = {"CFBundleIdentifier": dev.BUNDLE, "CFBundleDisplayName": name,
+                    "CFBundleExecutable": "VokriCards", "CFBundleSupportedPlatforms": ["iPhoneOS"],
+                    "DTPlatformName": "iphoneos"}
+            with zipfile.ZipFile(ipa, "w") as archive:
+                archive.writestr(product + "/Info.plist", plistlib.dumps(info))
+                archive.writestr(product + "/main.jsbundle", bytes.fromhex("c61fbc03c103191f"))
+            with patch.object(dev.subprocess, "run",
+                              side_effect=lambda *a, **k: zipfile.ZipFile(ipa).extractall(self.root)):
+                if name == "Another App":
+                    with self.assertRaises(dev.DeviceError):
+                        dev.release(ipa, self.root)
+                else:
+                    self.assertEqual(dev.release(ipa, self.root), info)
 
     def test_device_selection_pins_physical_phone_across_transports(self):
         def phone(udid, transport, reality="physical"):

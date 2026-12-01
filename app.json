@@ -38,7 +38,10 @@
     },
     "ios": {
       "bundleIdentifier": "com.miguelduartedev.vokri.cards",
-      "buildNumber": "7",
+      "buildNumber": "8",
+      "infoPlist": {
+        "CFBundleDisplayName": "Vokri"
+      },
       "icon": "./assets/ios-icon.png"
     },
     "android": {
