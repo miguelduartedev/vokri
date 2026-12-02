@@ -1,0 +1,3360 @@
+{
+  "language": "sv",
+  "courseId": "course.sv",
+  "stageId": "stage.a2-confidence",
+  "unitId": "unit.food-preferences",
+  "unitTitle": "Food and preferences",
+  "source": {
+    "manuscript": "docs/curriculum/swedish/authoring/unit-17-food-and-preferences-complete-specification.md",
+    "manuscriptRevision": "1.0",
+    "contentRevision": 1,
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri content. Sequencing informed by V13A and the supplied Rivstart A1+A2 chapter 12 overview."
+  },
+  "vocabulary": [
+    {
+      "languageId": "sv",
+      "wordId": "sv-mat-f16218ff",
+      "form": "mat",
+      "sense": "food for a meal",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "mat",
+          "sense": "food for a meal",
+          "stepId": "step.food-preferences.meal-ingredients",
+          "role": "production"
+        },
+        {
+          "form": "maten",
+          "sense": "food for a meal",
+          "stepId": "step.food-preferences.meal-ingredients",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-laga-bb0b3039",
+      "form": "laga",
+      "sense": "cook food",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "laga",
+          "sense": "cook food",
+          "stepId": "step.food-preferences.meal-ingredients",
+          "role": "production"
+        },
+        {
+          "form": "lagar",
+          "sense": "cook food",
+          "stepId": "step.food-preferences.meal-ingredients",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-ris-e7450e85",
+      "form": "ris",
+      "sense": "rice as food",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "ris",
+          "sense": "rice as food",
+          "stepId": "step.food-preferences.meal-ingredients",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-morot-f285256a",
+      "form": "en morot",
+      "sense": "carrot on a list",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en morot",
+          "sense": "carrot on a list",
+          "stepId": "step.food-preferences.meal-ingredients",
+          "role": "recognition"
+        },
+        {
+          "form": "morötter",
+          "sense": "carrot on a list",
+          "stepId": "step.food-preferences.meal-ingredients",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-recept-e61de28c",
+      "form": "ett recept",
+      "sense": "cooking instructions",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "ett recept",
+          "sense": "cooking instructions",
+          "stepId": "step.food-preferences.meal-ingredients",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-manga-fa1fbb0e",
+      "form": "många",
+      "sense": "many counted items",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "många",
+          "sense": "many counted items",
+          "stepId": "step.food-preferences.count-and-mass",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-lite-f690b7ec",
+      "form": "lite",
+      "sense": "a small amount of a substance",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "lite",
+          "sense": "a small amount of a substance",
+          "stepId": "step.food-preferences.count-and-mass",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-mycket-47cdbc69",
+      "form": "mycket",
+      "sense": "a large amount of a substance",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "mycket",
+          "sense": "a large amount of a substance",
+          "stepId": "step.food-preferences.count-and-mass",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-olja-bbae42bd",
+      "form": "olja",
+      "sense": "oil for cooking",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "olja",
+          "sense": "oil for cooking",
+          "stepId": "step.food-preferences.count-and-mass",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-god-51edf15e",
+      "form": "god",
+      "sense": "pleasant tasting",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "god",
+          "sense": "pleasant tasting",
+          "stepId": "step.food-preferences.taste-and-opinion",
+          "role": "production"
+        },
+        {
+          "form": "gott",
+          "sense": "pleasant tasting",
+          "stepId": "step.food-preferences.taste-and-opinion",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-stark-3a3f7a3c",
+      "form": "stark",
+      "sense": "spicy in taste",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "stark",
+          "sense": "spicy in taste",
+          "stepId": "step.food-preferences.taste-and-opinion",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-tro-9c29dee8",
+      "form": "tror",
+      "sense": "suppose a fact",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "tror",
+          "sense": "suppose a fact",
+          "stepId": "step.food-preferences.belief-and-order",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-ata-18777a45",
+      "form": "äta",
+      "sense": "eat food",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "äta",
+          "sense": "eat food",
+          "stepId": "step.food-preferences.belief-and-order",
+          "role": "production"
+        },
+        {
+          "form": "äter",
+          "sense": "eat food",
+          "stepId": "step.food-preferences.belief-and-order",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-kott-431e79a7",
+      "form": "kött",
+      "sense": "meat as food",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "kött",
+          "sense": "meat as food",
+          "stepId": "step.food-preferences.belief-and-order",
+          "role": "production"
+        }
+      ]
+    }
+  ],
+  "concepts": [],
+  "phrases": [],
+  "reviewBank": [],
+  "participation": {},
+  "completion": {
+    "heading": "Food and preferences",
+    "body": "You practised choosing and communicating a workable shopping list.",
+    "fresh": "On this sitting you worked out a viable shopping list and wrote the key details without a model.",
+    "practice": "Practise the other shopping list"
+  },
+  "reuseVocabulary": [
+    "sv-agg-d54d87de",
+    "sv-brod-44cfa9a7",
+    "sv-finnas-a002bfb6",
+    "sv-ingen-ac9a2a29",
+    "sv-inte-5626e0a3",
+    "sv-tycka-627a647b"
+  ],
+  "reusePhrases": [],
+  "teachingFormExtensions": {
+    "sv-tycka-627a647b": [
+      {
+        "form": "tycker att",
+        "sense": "express an opinion in tycker att plus a clause",
+        "stepId": "step.food-preferences.taste-and-opinion",
+        "role": "production"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "lesson.food-preferences.read-the-meal-plan",
+      "title": "Read a shared meal plan",
+      "objective": "Read what is in stock and ask whether a group has an ingredient.",
+      "minutes": [
+        14,
+        14
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.keeping-in-touch.settle-a-changed-plan"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised reading a meal note and writing an ingredient question."
+      },
+      "steps": [
+        {
+          "id": "step.food-preferences.stock-recall",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.stock-recall"
+        },
+        {
+          "id": "step.food-preferences.negative-recall",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.negative-recall"
+        },
+        {
+          "id": "step.food-preferences.meal-ingredients",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Mat is food and maten refers to the food already in the plan. Laga mat is to cook. Lagar is the form for what someone does now. Ris names rice as food. Read en morot / morötter as a carrot / carrots and ett recept as instructions for cooking. The heading Ingredienser lists ingredients."
+            },
+            {
+              "kind": "example",
+              "text": "Mira lagar maten.",
+              "translation": "Mira is cooking the food."
+            },
+            {
+              "kind": "example",
+              "text": "Hon tycker om att laga mat.",
+              "translation": "She likes cooking."
+            },
+            {
+              "kind": "example",
+              "text": "Har vi ris?",
+              "translation": "Do we have rice?"
+            },
+            {
+              "kind": "example",
+              "text": "Har vi ett recept?",
+              "translation": "Do we have a recipe?"
+            }
+          ],
+          "linked": [
+            "sv-mat-f16218ff",
+            "sv-laga-bb0b3039",
+            "sv-ris-e7450e85",
+            "sv-morot-f285256a",
+            "sv-recept-e61de28c",
+            "sv-tycka-627a647b",
+            "sv-brod-44cfa9a7",
+            "sv-agg-d54d87de"
+          ],
+          "encounters": [
+            "sv-mat-f16218ff",
+            "sv-laga-bb0b3039",
+            "sv-ris-e7450e85",
+            "sv-morot-f285256a",
+            "sv-recept-e61de28c"
+          ]
+        },
+        {
+          "id": "step.food-preferences.prep-missing",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.prep-missing"
+        },
+        {
+          "id": "step.food-preferences.prep-recipe",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.prep-recipe"
+        },
+        {
+          "id": "step.food-preferences.meal-labels",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.meal-labels"
+        },
+        {
+          "id": "step.food-preferences.stock-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.stock-build"
+        },
+        {
+          "id": "step.food-preferences.rice-word",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.rice-word"
+        },
+        {
+          "id": "step.food-preferences.food-known",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.food-known"
+        },
+        {
+          "id": "step.food-preferences.cook-present",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.cook-present"
+        },
+        {
+          "id": "step.food-preferences.rice-inquiry",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.rice-inquiry"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.food-preferences.stock-recall",
+          "lessonId": "lesson.food-preferences.read-the-meal-plan",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Warm-up. Ask if we have bread.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Har vi bröd?"
+          ],
+          "linked": [
+            "sv-brod-44cfa9a7"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Har vi bröd?",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "bröd"
+            },
+            {
+              "id": "b",
+              "text": "Har"
+            },
+            {
+              "id": "c",
+              "text": "vi"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "c",
+              "a"
+            ]
+          ]
+        },
+        {
+          "id": "ex.food-preferences.negative-recall",
+          "lessonId": "lesson.food-preferences.read-the-meal-plan",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Warm-up. Say that we have no bread.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vi har inte bröd."
+          ],
+          "linked": [
+            "sv-brod-44cfa9a7",
+            "sv-inte-5626e0a3"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Vi har inte bröd.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "inte"
+            },
+            {
+              "id": "b",
+              "text": "Vi"
+            },
+            {
+              "id": "c",
+              "text": "bröd"
+            },
+            {
+              "id": "d",
+              "text": "har"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "d",
+              "a",
+              "c"
+            ]
+          ]
+        },
+        {
+          "id": "ex.food-preferences.prep-missing",
+          "lessonId": "lesson.food-preferences.read-the-meal-plan",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "What is missing from the kitchen?",
+          "stimulus": "Ingredienser (ingredients) · Lördag\nMira: Jag lagar maten hemma på lördag. Vi har bröd och två ägg. Det finns också morötter. Jag tycker om att laga mat med Lo.\nLo: Jag har ett recept här. Vi har inte ris hemma. Vi ses i köket på lördag klockan två.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-ris-e7450e85",
+            "sv-morot-f285256a",
+            "sv-brod-44cfa9a7"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Lo says there is no rice at home.",
+            "notSure": "Lo says there is no rice at home.",
+            "specific": {
+              "b": "Mira says there are carrots.",
+              "c": "Mira lists bread among the things they have."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Rice"
+            },
+            {
+              "id": "b",
+              "text": "Carrots"
+            },
+            {
+              "id": "c",
+              "text": "Bread"
+            }
+          ]
+        },
+        {
+          "id": "ex.food-preferences.prep-recipe",
+          "lessonId": "lesson.food-preferences.read-the-meal-plan",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Who has the cooking instructions?",
+          "stimulus": "Ingredienser (ingredients) · Lördag\nMira: Jag lagar maten hemma på lördag. Vi har bröd och två ägg. Det finns också morötter. Jag tycker om att laga mat med Lo.\nLo: Jag har ett recept här. Vi har inte ris hemma. Vi ses i köket på lördag klockan två.",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-recept-e61de28c"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Lo says “Jag har ett recept här.”",
+            "notSure": "Lo says “Jag har ett recept här.”",
+            "specific": {
+              "a": "Mira lists the food she has.",
+              "c": "Lo says the recipe is here."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Mira"
+            },
+            {
+              "id": "b",
+              "text": "Lo"
+            },
+            {
+              "id": "c",
+              "text": "Nobody"
+            }
+          ]
+        },
+        {
+          "id": "ex.food-preferences.meal-labels",
+          "lessonId": "lesson.food-preferences.read-the-meal-plan",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Match the Swedish forms to their meanings.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "p0",
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "linked": [
+            "sv-mat-f16218ff",
+            "sv-laga-bb0b3039",
+            "sv-morot-f285256a",
+            "sv-recept-e61de28c"
+          ],
+          "scored": [
+            "sv-mat-f16218ff",
+            "sv-laga-bb0b3039",
+            "sv-morot-f285256a",
+            "sv-recept-e61de28c"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The pairs are resolved.",
+            "notSure": "Match each Swedish expression to its meaning.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "capacity": 4,
+          "pairs": [
+            {
+              "id": "p0",
+              "left": "l0",
+              "right": "r0",
+              "leftText": "maten",
+              "rightText": "the food already mentioned",
+              "target": "sv-mat-f16218ff",
+              "sense": "food for a meal",
+              "form": "maten",
+              "feedback": "maten — the food already mentioned",
+              "confirmation": "maten — the food already mentioned",
+              "reveal": "maten means the food already mentioned."
+            },
+            {
+              "id": "p1",
+              "left": "l1",
+              "right": "r1",
+              "leftText": "lagar",
+              "rightText": "is cooking",
+              "target": "sv-laga-bb0b3039",
+              "sense": "cook food",
+              "form": "lagar",
+              "feedback": "lagar — is cooking",
+              "confirmation": "lagar — is cooking",
+              "reveal": "lagar means is cooking."
+            },
+            {
+              "id": "p2",
+              "left": "l2",
+              "right": "r2",
+              "leftText": "morötter",
+              "rightText": "carrots",
+              "target": "sv-morot-f285256a",
+              "sense": "carrot on a list",
+              "form": "morötter",
+              "feedback": "morötter — carrots",
+              "confirmation": "morötter — carrots",
+              "reveal": "morötter means carrots."
+            },
+            {
+              "id": "p3",
+              "left": "l3",
+              "right": "r3",
+              "leftText": "ett recept",
+              "rightText": "a recipe",
+              "target": "sv-recept-e61de28c",
+              "sense": "cooking instructions",
+              "form": "ett recept",
+              "feedback": "ett recept — a recipe",
+              "confirmation": "ett recept — a recipe",
+              "reveal": "ett recept means a recipe."
+            }
+          ]
+        },
+        {
+          "id": "ex.food-preferences.stock-build",
+          "lessonId": "lesson.food-preferences.read-the-meal-plan",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Use the tiles to ask whether there are any eggs.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Finns det ägg?"
+          ],
+          "linked": [
+            "sv-finnas-a002bfb6",
+            "sv-agg-d54d87de"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Finns det ägg?",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "ägg"
+            },
+            {
+              "id": "b",
+              "text": "Finns"
+            },
+            {
+              "id": "c",
+              "text": "det"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "c",
+              "a"
+            ]
+          ]
+        },
+        {
+          "id": "ex.food-preferences.rice-word",
+          "lessonId": "lesson.food-preferences.read-the-meal-plan",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write the Swedish word for “rice” as an ingredient.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "ris"
+          ],
+          "linked": [
+            "sv-ris-e7450e85"
+          ],
+          "scored": [
+            "sv-ris-e7450e85"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Ris is the ingredient.",
+            "notSure": "ris",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "ris"
+        },
+        {
+          "id": "ex.food-preferences.food-known",
+          "lessonId": "lesson.food-preferences.read-the-meal-plan",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write “the food” in Swedish, referring to the food already mentioned.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "maten"
+          ],
+          "linked": [
+            "sv-mat-f16218ff"
+          ],
+          "scored": [
+            "sv-mat-f16218ff"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Maten refers back to the known food.",
+            "notSure": "maten",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "maten"
+        },
+        {
+          "id": "ex.food-preferences.cook-present",
+          "lessonId": "lesson.food-preferences.read-the-meal-plan",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write the present-tense word for “is cooking” in a meal note.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "lagar"
+          ],
+          "linked": [
+            "sv-laga-bb0b3039"
+          ],
+          "scored": [
+            "sv-laga-bb0b3039"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Lagar is the present form here.",
+            "notSure": "lagar",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "lagar"
+        },
+        {
+          "id": "ex.food-preferences.rice-inquiry",
+          "lessonId": "lesson.food-preferences.read-the-meal-plan",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "A different kitchen has bread. Write a short Swedish question to ask whether it also has rice.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Har vi ris?",
+            "Finns det ris?",
+            "Har vi också ris?",
+            "Finns det också ris?",
+            "Finns det ris också?",
+            "Har ni ris?",
+            "Har vi ris också?"
+          ],
+          "linked": [
+            "sv-ris-e7450e85",
+            "sv-finnas-a002bfb6"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The question asks about the availability of rice.",
+            "notSure": "Har vi ris?",
+            "specific": {
+              "Har vi bröd?": "This asks about bread. Find out whether there is rice.",
+              "Vi har ris.": "The ingredient is right. Ask whether it is available."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "meal-stock-inquiry",
+          "capabilityDimension": "Inquiry",
+          "dimensionsByAnswer": {
+            "har vi ris": {
+              "Inquiry": "demonstrated",
+              "Ingredient": "demonstrated"
+            },
+            "finns det ris": {
+              "Inquiry": "demonstrated",
+              "Ingredient": "demonstrated"
+            },
+            "har vi också ris": {
+              "Inquiry": "demonstrated",
+              "Ingredient": "demonstrated"
+            },
+            "finns det också ris": {
+              "Inquiry": "demonstrated",
+              "Ingredient": "demonstrated"
+            },
+            "finns det ris också": {
+              "Inquiry": "demonstrated",
+              "Ingredient": "demonstrated"
+            },
+            "har ni ris": {
+              "Inquiry": "demonstrated",
+              "Ingredient": "demonstrated"
+            },
+            "har vi ris också": {
+              "Inquiry": "demonstrated",
+              "Ingredient": "demonstrated"
+            },
+            "har vi bröd": {
+              "Inquiry": "demonstrated",
+              "Ingredient": "difficulty"
+            },
+            "vi har ris": {
+              "Inquiry": "difficulty",
+              "Ingredient": "demonstrated"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesson.food-preferences.choose-the-amount",
+      "title": "Choose the right amount",
+      "objective": "Use a suitable quantity for items you count and food you measure.",
+      "minutes": [
+        15,
+        15
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.food-preferences.read-the-meal-plan"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised reading amounts and choosing a quantity expression for each kind of food."
+      },
+      "steps": [
+        {
+          "id": "step.food-preferences.count-and-mass",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Use många and få with things you count in this lesson, such as eggs. Use lite and mycket for an amount of food such as rice or oil. On these cards the scale gives the intended meaning. The quantity word få means “few” here. Oil is olja. Portion, liter and kilo are optional reading labels for serving, litre and kilo."
+            },
+            {
+              "kind": "example",
+              "text": "Vi har många ägg men lite ris.",
+              "translation": "We have many eggs but little rice."
+            },
+            {
+              "kind": "example",
+              "text": "Det finns få ägg kvar.",
+              "translation": "Few eggs are left."
+            },
+            {
+              "kind": "example",
+              "text": "Här finns mycket ris.",
+              "translation": "There is a lot of rice here."
+            }
+          ],
+          "linked": [
+            "sv-manga-fa1fbb0e",
+            "sv-lite-f690b7ec",
+            "sv-mycket-47cdbc69",
+            "sv-olja-bbae42bd",
+            "sv-agg-d54d87de",
+            "sv-ris-e7450e85",
+            "sv-mat-f16218ff"
+          ],
+          "encounters": [
+            "sv-manga-fa1fbb0e",
+            "sv-lite-f690b7ec",
+            "sv-mycket-47cdbc69",
+            "sv-olja-bbae42bd"
+          ]
+        },
+        {
+          "id": "step.food-preferences.stock-high-count",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.stock-high-count"
+        },
+        {
+          "id": "step.food-preferences.stock-low-mass",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.stock-low-mass"
+        },
+        {
+          "id": "step.food-preferences.stock-oil",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.stock-oil"
+        },
+        {
+          "id": "step.food-preferences.quantity-match",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.quantity-match"
+        },
+        {
+          "id": "step.food-preferences.quantity-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.quantity-build"
+        },
+        {
+          "id": "step.food-preferences.amount-many",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.amount-many"
+        },
+        {
+          "id": "step.food-preferences.amount-little",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.amount-little"
+        },
+        {
+          "id": "step.food-preferences.amount-much",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.amount-much"
+        },
+        {
+          "id": "step.food-preferences.stock-labels",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.stock-labels"
+        },
+        {
+          "id": "step.food-preferences.few-probe",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.few-probe"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.food-preferences.stock-high-count",
+          "lessonId": "lesson.food-preferences.choose-the-amount",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which phrase fits the high egg count?",
+          "stimulus": "Ägg · 18 · High on this card\nRis · 100 g · Low on this card",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-manga-fa1fbb0e",
+            "sv-agg-d54d87de"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Många fits the high count.",
+            "notSure": "Många fits the high count.",
+            "specific": {
+              "b": "Here the eggs are counted one by one.",
+              "c": "Få describes the low end of the count."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "många ägg"
+            },
+            {
+              "id": "b",
+              "text": "lite ägg"
+            },
+            {
+              "id": "c",
+              "text": "få ägg"
+            }
+          ]
+        },
+        {
+          "id": "ex.food-preferences.stock-low-mass",
+          "lessonId": "lesson.food-preferences.choose-the-amount",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which phrase fits this amount of rice?",
+          "stimulus": "Ägg · 1 · Low on this card\nRis · 50 g · Low on this card",
+          "hint": null,
+          "accepted": [
+            "c"
+          ],
+          "linked": [
+            "sv-lite-f690b7ec",
+            "sv-mycket-47cdbc69",
+            "sv-ris-e7450e85"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Lite fits the small amount of rice.",
+            "notSure": "Lite fits the small amount of rice.",
+            "specific": {
+              "a": "The card measures a mass amount of rice.",
+              "b": "Mycket describes a large amount here."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "många ris"
+            },
+            {
+              "id": "b",
+              "text": "mycket ris"
+            },
+            {
+              "id": "c",
+              "text": "lite ris"
+            }
+          ]
+        },
+        {
+          "id": "ex.food-preferences.stock-oil",
+          "lessonId": "lesson.food-preferences.choose-the-amount",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which ingredient is low?",
+          "stimulus": "Olja · 10 ml · Low\nÄgg · 12 · High\nRis · 800 g · High",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-olja-bbae42bd",
+            "sv-agg-d54d87de",
+            "sv-ris-e7450e85"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Olja means oil.",
+            "notSure": "Olja means oil.",
+            "specific": {
+              "b": "The egg count is high.",
+              "c": "The amount of rice is high."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Oil"
+            },
+            {
+              "id": "b",
+              "text": "Eggs"
+            },
+            {
+              "id": "c",
+              "text": "Rice"
+            }
+          ]
+        },
+        {
+          "id": "ex.food-preferences.quantity-match",
+          "lessonId": "lesson.food-preferences.choose-the-amount",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Match each phrase to its label.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "p0",
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The pairs are resolved.",
+            "notSure": "Match each Swedish expression to its meaning.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "capacity": 4,
+          "pairs": [
+            {
+              "id": "p0",
+              "left": "l0",
+              "right": "r0",
+              "leftText": "få ägg",
+              "rightText": "few counted eggs",
+              "target": null,
+              "sense": "few counted items",
+              "feedback": "få ägg — few counted eggs",
+              "confirmation": "få ägg — few counted eggs",
+              "reveal": "få ägg means few counted eggs."
+            },
+            {
+              "id": "p1",
+              "left": "l1",
+              "right": "r1",
+              "leftText": "många ägg",
+              "rightText": "many counted eggs",
+              "target": null,
+              "sense": "many counted items",
+              "feedback": "många ägg — many counted eggs",
+              "confirmation": "många ägg — many counted eggs",
+              "reveal": "många ägg means many counted eggs."
+            },
+            {
+              "id": "p2",
+              "left": "l2",
+              "right": "r2",
+              "leftText": "lite ris",
+              "rightText": "a small amount of rice",
+              "target": null,
+              "sense": "small mass amount",
+              "feedback": "lite ris — a small amount of rice",
+              "confirmation": "lite ris — a small amount of rice",
+              "reveal": "lite ris means a small amount of rice."
+            },
+            {
+              "id": "p3",
+              "left": "l3",
+              "right": "r3",
+              "leftText": "mycket ris",
+              "rightText": "a large amount of rice",
+              "target": null,
+              "sense": "large mass amount",
+              "feedback": "mycket ris — a large amount of rice",
+              "confirmation": "mycket ris — a large amount of rice",
+              "reveal": "mycket ris means a large amount of rice."
+            }
+          ]
+        },
+        {
+          "id": "ex.food-preferences.quantity-build",
+          "lessonId": "lesson.food-preferences.choose-the-amount",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Build the stock message for many eggs and little rice.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vi har många ägg men lite ris."
+          ],
+          "linked": [
+            "sv-manga-fa1fbb0e",
+            "sv-lite-f690b7ec",
+            "sv-agg-d54d87de",
+            "sv-ris-e7450e85"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Vi har många ägg men lite ris.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "lite ris"
+            },
+            {
+              "id": "b",
+              "text": "Vi har"
+            },
+            {
+              "id": "c",
+              "text": "men"
+            },
+            {
+              "id": "d",
+              "text": "många ägg"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "d",
+              "c",
+              "a"
+            ]
+          ]
+        },
+        {
+          "id": "ex.food-preferences.amount-many",
+          "lessonId": "lesson.food-preferences.choose-the-amount",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write only the quantity word for a high count of eggs, “many”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "många"
+          ],
+          "linked": [
+            "sv-manga-fa1fbb0e"
+          ],
+          "scored": [
+            "sv-manga-fa1fbb0e"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Många fits this card.",
+            "notSure": "många",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "många"
+        },
+        {
+          "id": "ex.food-preferences.amount-little",
+          "lessonId": "lesson.food-preferences.choose-the-amount",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write only the quantity word for a small amount of rice, “little”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "lite"
+          ],
+          "linked": [
+            "sv-lite-f690b7ec"
+          ],
+          "scored": [
+            "sv-lite-f690b7ec"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Lite fits this card.",
+            "notSure": "lite",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "lite"
+        },
+        {
+          "id": "ex.food-preferences.amount-much",
+          "lessonId": "lesson.food-preferences.choose-the-amount",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write only the quantity word for a large amount of rice, “a lot of”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "mycket"
+          ],
+          "linked": [
+            "sv-mycket-47cdbc69"
+          ],
+          "scored": [
+            "sv-mycket-47cdbc69"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Mycket fits this card.",
+            "notSure": "mycket",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "mycket"
+        },
+        {
+          "id": "ex.food-preferences.stock-labels",
+          "lessonId": "lesson.food-preferences.choose-the-amount",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "A fresh stock card shows 20 eggs (many) and 2 kg of rice (a large amount). Write one Swedish label on each line. Spell out the quantity word.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Många ägg\nMycket ris"
+          ],
+          "linked": [
+            "sv-manga-fa1fbb0e",
+            "sv-mycket-47cdbc69",
+            "sv-agg-d54d87de",
+            "sv-ris-e7450e85"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The two parts of the message are checked separately.",
+            "notSure": "Många ägg\nMycket ris",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "meal-stock-labels",
+          "capabilityDimension": "Egg quantity",
+          "lineCount": 2,
+          "lineKeys": [
+            [
+              "Många ägg",
+              "Vi har många ägg.",
+              "Det finns många ägg."
+            ],
+            [
+              "Mycket ris",
+              "Vi har mycket ris.",
+              "Det finns mycket ris."
+            ]
+          ],
+          "lineEvidence": [
+            {
+              "många ägg": {
+                "Egg quantity": "demonstrated",
+                "Count food": "demonstrated"
+              },
+              "vi har många ägg": {
+                "Egg quantity": "demonstrated",
+                "Count food": "demonstrated"
+              },
+              "det finns många ägg": {
+                "Egg quantity": "demonstrated",
+                "Count food": "demonstrated"
+              },
+              "få ägg": {
+                "Egg quantity": "difficulty",
+                "Count food": "demonstrated"
+              },
+              "lite ägg": {
+                "Egg quantity": "difficulty",
+                "Count food": "demonstrated"
+              }
+            },
+            {
+              "mycket ris": {
+                "Rice quantity": "demonstrated",
+                "Mass food": "demonstrated"
+              },
+              "vi har mycket ris": {
+                "Rice quantity": "demonstrated",
+                "Mass food": "demonstrated"
+              },
+              "det finns mycket ris": {
+                "Rice quantity": "demonstrated",
+                "Mass food": "demonstrated"
+              },
+              "lite ris": {
+                "Rice quantity": "difficulty",
+                "Mass food": "demonstrated"
+              },
+              "många ris": {
+                "Rice quantity": "difficulty",
+                "Mass food": "demonstrated"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ex.food-preferences.few-probe",
+          "lessonId": "lesson.food-preferences.choose-the-amount",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "A new count card has very few eggs. Write just the Swedish quantity word meaning “few”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "få"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Få goes with the low count here.",
+            "notSure": "få",
+            "specific": {
+              "lite": "Lite is for an amount here. Write the word for few counted eggs.",
+              "många": "The count is low."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "meal-few"
+        }
+      ]
+    },
+    {
+      "id": "lesson.food-preferences.give-an-opinion",
+      "title": "Say what you think of the food",
+      "objective": "Communicate a taste judgement and distinguish it from liking an activity.",
+      "minutes": [
+        15,
+        15
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.food-preferences.choose-the-amount"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised stating a taste judgement and writing a clause after tycker att."
+      },
+      "steps": [
+        {
+          "id": "step.food-preferences.taste-and-opinion",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Tycker om can take a thing: tycker om kaffe. It can also introduce an activity with att plus its base verb: tycker om att laga mat. Tycker att gives a judgement. After att, the thing being judged has its own subject and a verb. Use god with maten and gott with ris in these examples. Stark describes spicy food here."
+            },
+            {
+              "kind": "example",
+              "text": "Jag tycker om kaffe.",
+              "translation": "I like coffee."
+            },
+            {
+              "kind": "example",
+              "text": "Jag tycker om att laga mat.",
+              "translation": "I like cooking."
+            },
+            {
+              "kind": "example",
+              "text": "Jag tycker att maten är god.",
+              "translation": "I think the food tastes good."
+            },
+            {
+              "kind": "example",
+              "text": "Ris är gott.",
+              "translation": "Rice tastes good."
+            },
+            {
+              "kind": "example",
+              "text": "Maten är stark.",
+              "translation": "The food is spicy."
+            }
+          ],
+          "linked": [
+            "sv-god-51edf15e",
+            "sv-stark-3a3f7a3c",
+            "sv-tycka-627a647b",
+            "sv-laga-bb0b3039",
+            "sv-mat-f16218ff",
+            "sv-ris-e7450e85"
+          ],
+          "encounters": [
+            "sv-god-51edf15e",
+            "sv-stark-3a3f7a3c",
+            "sv-tycka-627a647b"
+          ]
+        },
+        {
+          "id": "step.food-preferences.taste-speaker",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.taste-speaker"
+        },
+        {
+          "id": "step.food-preferences.taste-subject",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.taste-subject"
+        },
+        {
+          "id": "step.food-preferences.taste-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.taste-build"
+        },
+        {
+          "id": "step.food-preferences.taste-good",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.taste-good"
+        },
+        {
+          "id": "step.food-preferences.taste-good-neuter",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.taste-good-neuter"
+        },
+        {
+          "id": "step.food-preferences.taste-message",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.taste-message"
+        },
+        {
+          "id": "step.food-preferences.spicy-probe",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.spicy-probe"
+        },
+        {
+          "id": "step.food-preferences.spicy-word",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.spicy-word"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.food-preferences.taste-speaker",
+          "lessonId": "lesson.food-preferences.give-an-opinion",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Who gives a judgement about the food itself?",
+          "stimulus": "Lo: Jag tycker om att laga mat.\nMira: Jag tycker att maten är stark.",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-tycka-627a647b",
+            "sv-stark-3a3f7a3c",
+            "sv-laga-bb0b3039",
+            "sv-mat-f16218ff"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Mira says the food is spicy. Lo likes cooking.",
+            "notSure": "Mira says the food is spicy. Lo likes cooking.",
+            "specific": {
+              "a": "Lo says which activity they like.",
+              "c": "Only one speaker describes the taste."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Lo"
+            },
+            {
+              "id": "b",
+              "text": "Mira"
+            },
+            {
+              "id": "c",
+              "text": "Both"
+            }
+          ]
+        },
+        {
+          "id": "ex.food-preferences.taste-subject",
+          "lessonId": "lesson.food-preferences.give-an-opinion",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "What is the subject of the part after att?",
+          "stimulus": "Jag tycker att maten är god.",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-tycka-627a647b",
+            "sv-mat-f16218ff",
+            "sv-god-51edf15e"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Maten is what the part after att is about.",
+            "notSure": "Maten is what the part after att is about.",
+            "specific": {
+              "a": "Jag identifies the person giving the judgement.",
+              "c": "God describes maten."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Jag"
+            },
+            {
+              "id": "b",
+              "text": "Maten"
+            },
+            {
+              "id": "c",
+              "text": "God"
+            }
+          ]
+        },
+        {
+          "id": "ex.food-preferences.taste-build",
+          "lessonId": "lesson.food-preferences.give-an-opinion",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Build the judgement that the rice tastes good.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag tycker att ris är gott."
+          ],
+          "linked": [
+            "sv-tycka-627a647b",
+            "sv-ris-e7450e85",
+            "sv-god-51edf15e"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Jag tycker att ris är gott.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "ris är gott"
+            },
+            {
+              "id": "b",
+              "text": "Jag tycker"
+            },
+            {
+              "id": "c",
+              "text": "att"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "c",
+              "a"
+            ]
+          ]
+        },
+        {
+          "id": "ex.food-preferences.taste-good",
+          "lessonId": "lesson.food-preferences.give-an-opinion",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Describe a food’s good taste in the short line “Maten är ___”. Write just the missing word.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "god"
+          ],
+          "linked": [
+            "sv-god-51edf15e"
+          ],
+          "scored": [
+            "sv-god-51edf15e"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "God fits maten.",
+            "notSure": "god",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "god"
+        },
+        {
+          "id": "ex.food-preferences.taste-good-neuter",
+          "lessonId": "lesson.food-preferences.give-an-opinion",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Describe the rice’s good taste in “Riset är ___”. Write just the missing word.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "gott"
+          ],
+          "linked": [
+            "sv-god-51edf15e"
+          ],
+          "scored": [
+            "sv-god-51edf15e"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Gott fits the neuter word riset.",
+            "notSure": "gott",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "gott"
+        },
+        {
+          "id": "ex.food-preferences.taste-message",
+          "lessonId": "lesson.food-preferences.give-an-opinion",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "You tried a different meal and thought the food tasted good. Write a brief Swedish message about the food.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag tycker att maten är god.",
+            "Jag tycker att maten smakar gott.",
+            "Jag gillar maten.",
+            "Maten är god.",
+            "Maten är god, tycker jag."
+          ],
+          "linked": [
+            "sv-tycka-627a647b",
+            "sv-god-51edf15e",
+            "sv-mat-f16218ff"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The message communicates a positive judgement about the food.",
+            "notSure": "Jag tycker att maten är god.",
+            "specific": {
+              "Jag tycker om att laga mat.": "That expresses a preference for cooking. Tell your friend about the taste of the food."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "meal-taste-message",
+          "capabilityDimension": "Taste judgement",
+          "dimensionsByAnswer": {
+            "jag tycker att maten är god": {
+              "Taste judgement": "demonstrated",
+              "Opinion clause": "demonstrated"
+            },
+            "jag tycker att maten smakar gott": {
+              "Taste judgement": "demonstrated",
+              "Opinion clause": "demonstrated"
+            },
+            "jag gillar maten": {
+              "Taste judgement": "demonstrated",
+              "Opinion clause": "unverified"
+            },
+            "maten är god": {
+              "Taste judgement": "demonstrated",
+              "Opinion clause": "unverified"
+            },
+            "maten är god tycker jag": {
+              "Taste judgement": "demonstrated",
+              "Opinion clause": "unverified"
+            },
+            "jag tycker om att laga mat": {
+              "Taste judgement": "difficulty",
+              "Opinion clause": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.food-preferences.spicy-probe",
+          "lessonId": "lesson.food-preferences.give-an-opinion",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "You get a new meal. Say “I think the food is spicy” in Swedish. Use the opinion clause pattern.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag tycker att maten är stark."
+          ],
+          "linked": [
+            "sv-stark-3a3f7a3c",
+            "sv-mat-f16218ff",
+            "sv-tycka-627a647b"
+          ],
+          "scored": [
+            "sv-tycka-627a647b"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Tycker att is followed by the subject and verb of the food judgement.",
+            "notSure": "Jag tycker att maten är stark.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "tycker att",
+          "capability": "meal-opinion-form",
+          "capabilityDimension": "Opinion clause",
+          "dimensionsByAnswer": {
+            "jag tycker att maten är stark": {
+              "Taste judgement": "demonstrated",
+              "Opinion clause": "demonstrated"
+            },
+            "maten är stark": {
+              "Taste judgement": "demonstrated",
+              "Opinion clause": "unverified"
+            }
+          },
+          "scoredDimension": "Opinion clause"
+        },
+        {
+          "id": "ex.food-preferences.spicy-word",
+          "lessonId": "lesson.food-preferences.give-an-opinion",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write just the Swedish word for “spicy” in the line “Maten är ___”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "stark"
+          ],
+          "linked": [
+            "sv-stark-3a3f7a3c"
+          ],
+          "scored": [
+            "sv-stark-3a3f7a3c"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Stark describes the taste here.",
+            "notSure": "stark",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "stark"
+        }
+      ]
+    },
+    {
+      "id": "lesson.food-preferences.check-a-belief",
+      "title": "Say what you think someone eats",
+      "objective": "Report an uncertain food fact and distinguish it from a confirmation.",
+      "minutes": [
+        15,
+        15
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.food-preferences.give-an-opinion"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised distinguishing a personal belief from someone’s confirmed preference."
+      },
+      "steps": [
+        {
+          "id": "step.food-preferences.belief-and-order",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Tror introduces a belief about a fact. The person after att can differ from the person who believes. In a main clause such as Hon äter inte kött, äter carries the tense and inte follows it. In the ordinary att clause taught here, put the subject first, then inte, then the verb carrying the tense. Äta is the base form, äter the present form. Kött is meat. Ask the person before treating a belief as confirmed."
+            },
+            {
+              "kind": "example",
+              "text": "Hon äter inte kött.",
+              "translation": "She does not eat meat."
+            },
+            {
+              "kind": "example",
+              "text": "Jag tror att hon inte äter kött.",
+              "translation": "I think she does not eat meat."
+            },
+            {
+              "kind": "example",
+              "text": "Lo vill äta ris.",
+              "translation": "Lo wants to eat rice."
+            },
+            {
+              "kind": "example",
+              "text": "Äter du kött?",
+              "translation": "Do you eat meat?"
+            }
+          ],
+          "linked": [
+            "sv-tro-9c29dee8",
+            "sv-ata-18777a45",
+            "sv-kott-431e79a7",
+            "sv-inte-5626e0a3",
+            "sv-ris-e7450e85"
+          ],
+          "encounters": [
+            "sv-tro-9c29dee8",
+            "sv-ata-18777a45",
+            "sv-kott-431e79a7"
+          ]
+        },
+        {
+          "id": "step.food-preferences.belief-source",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.belief-source"
+        },
+        {
+          "id": "step.food-preferences.belief-main-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.belief-main-build"
+        },
+        {
+          "id": "step.food-preferences.belief-embedded-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.belief-embedded-build"
+        },
+        {
+          "id": "step.food-preferences.belief-verb",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.belief-verb"
+        },
+        {
+          "id": "step.food-preferences.meat-word",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.meat-word"
+        },
+        {
+          "id": "step.food-preferences.eat-base",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.eat-base"
+        },
+        {
+          "id": "step.food-preferences.belief-fresh",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.belief-fresh"
+        },
+        {
+          "id": "step.food-preferences.ask-for-confirmation",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.ask-for-confirmation"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.food-preferences.belief-source",
+          "lessonId": "lesson.food-preferences.check-a-belief",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which statement gives a diet fact directly from the person concerned?",
+          "stimulus": "Mira: Jag tror att Lo inte äter kött.\nKim: Jag äter inte kött.",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-tro-9c29dee8",
+            "sv-ata-18777a45",
+            "sv-kott-431e79a7",
+            "sv-inte-5626e0a3"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Kim speaks about their own preference. Mira expresses a belief.",
+            "notSure": "Kim speaks about their own preference. Mira expresses a belief.",
+            "specific": {
+              "a": "Tror introduces a belief about Lo.",
+              "c": "Lo has not spoken in this exchange."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Mira’s belief about Lo"
+            },
+            {
+              "id": "b",
+              "text": "Kim’s statement about themself"
+            },
+            {
+              "id": "c",
+              "text": "Both statements"
+            }
+          ]
+        },
+        {
+          "id": "ex.food-preferences.belief-main-build",
+          "lessonId": "lesson.food-preferences.check-a-belief",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Build “Noor does not eat meat” as a main clause.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Noor äter inte kött."
+          ],
+          "linked": [
+            "sv-ata-18777a45",
+            "sv-kott-431e79a7",
+            "sv-inte-5626e0a3"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Noor äter inte kött.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "kött"
+            },
+            {
+              "id": "b",
+              "text": "Noor"
+            },
+            {
+              "id": "c",
+              "text": "inte"
+            },
+            {
+              "id": "d",
+              "text": "äter"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "d",
+              "c",
+              "a"
+            ]
+          ]
+        },
+        {
+          "id": "ex.food-preferences.belief-embedded-build",
+          "lessonId": "lesson.food-preferences.check-a-belief",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Build “Lo thinks Noor does not eat meat”. Put inte inside Noor’s clause.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Lo tror att Noor inte äter kött."
+          ],
+          "linked": [
+            "sv-tro-9c29dee8",
+            "sv-ata-18777a45",
+            "sv-kott-431e79a7",
+            "sv-inte-5626e0a3"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Lo tror att Noor inte äter kött.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "äter"
+            },
+            {
+              "id": "b",
+              "text": "Lo tror att"
+            },
+            {
+              "id": "c",
+              "text": "kött"
+            },
+            {
+              "id": "d",
+              "text": "inte"
+            },
+            {
+              "id": "e",
+              "text": "Noor"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "e",
+              "d",
+              "a",
+              "c"
+            ]
+          ]
+        },
+        {
+          "id": "ex.food-preferences.belief-verb",
+          "lessonId": "lesson.food-preferences.check-a-belief",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write just the present-tense verb meaning “think” in the sense of supposing a fact.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "tror"
+          ],
+          "linked": [
+            "sv-tro-9c29dee8"
+          ],
+          "scored": [
+            "sv-tro-9c29dee8"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Tror marks a belief.",
+            "notSure": "tror",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "tror"
+        },
+        {
+          "id": "ex.food-preferences.meat-word",
+          "lessonId": "lesson.food-preferences.check-a-belief",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write the Swedish food word for “meat”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "kött"
+          ],
+          "linked": [
+            "sv-kott-431e79a7"
+          ],
+          "scored": [
+            "sv-kott-431e79a7"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Kött means meat here.",
+            "notSure": "kött",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "kött"
+        },
+        {
+          "id": "ex.food-preferences.eat-base",
+          "lessonId": "lesson.food-preferences.check-a-belief",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Complete “Lo vill ___ ris” with the base form of “eat”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "äta"
+          ],
+          "linked": [
+            "sv-ata-18777a45"
+          ],
+          "scored": [
+            "sv-ata-18777a45"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The base form after vill is äta.",
+            "notSure": "äta",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "äta"
+        },
+        {
+          "id": "ex.food-preferences.belief-fresh",
+          "lessonId": "lesson.food-preferences.check-a-belief",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "English fact card. Kim thinks Lo does not eat rice. Lo has not confirmed this. Write Kim’s belief in the third person.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Kim tror att Lo inte äter ris.",
+            "Kim tror inte att Lo äter ris."
+          ],
+          "linked": [
+            "sv-tro-9c29dee8",
+            "sv-ata-18777a45",
+            "sv-inte-5626e0a3",
+            "sv-ris-e7450e85"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The belief, people, food and negation are checked separately.",
+            "notSure": "Kim tror att Lo inte äter ris.",
+            "specific": {
+              "Kim tror att Lo äter inte ris.": "The intended belief is clear. In the clause after att place inte before äter.",
+              "Kim tror att Lo äter ris.": "This expresses a belief that the person eats rice. Express the negative.",
+              "Lo äter inte ris.": "This states the diet as a fact. Say who thinks it might be true.",
+              "Lo tror att Kim inte äter ris.": "The two people have switched roles. Keep the believer separate from the person who eats."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "meal-belief",
+          "capabilityDimension": "Negation order",
+          "dimensionsByAnswer": {
+            "kim tror att lo inte äter ris": {
+              "Belief holder": "demonstrated",
+              "Diet subject": "demonstrated",
+              "Food": "demonstrated",
+              "Polarity": "demonstrated",
+              "Uncertainty": "demonstrated",
+              "Complement": "demonstrated",
+              "Negation order": "demonstrated"
+            },
+            "kim tror inte att lo äter ris": {
+              "Belief holder": "demonstrated",
+              "Diet subject": "demonstrated",
+              "Food": "demonstrated",
+              "Polarity": "demonstrated",
+              "Uncertainty": "demonstrated",
+              "Complement": "demonstrated",
+              "Negation order": "unverified"
+            },
+            "kim tror att lo äter inte ris": {
+              "Belief holder": "demonstrated",
+              "Diet subject": "demonstrated",
+              "Food": "demonstrated",
+              "Polarity": "demonstrated",
+              "Uncertainty": "demonstrated",
+              "Complement": "demonstrated",
+              "Negation order": "difficulty"
+            },
+            "kim tror att lo äter ris": {
+              "Belief holder": "demonstrated",
+              "Diet subject": "demonstrated",
+              "Food": "demonstrated",
+              "Uncertainty": "demonstrated",
+              "Complement": "demonstrated",
+              "Polarity": "difficulty",
+              "Negation order": "unverified"
+            },
+            "lo äter inte ris": {
+              "Diet subject": "demonstrated",
+              "Food": "demonstrated",
+              "Polarity": "demonstrated",
+              "Uncertainty": "difficulty",
+              "Belief holder": "unverified",
+              "Complement": "unverified",
+              "Negation order": "unverified"
+            },
+            "lo tror att kim inte äter ris": {
+              "Food": "demonstrated",
+              "Polarity": "demonstrated",
+              "Uncertainty": "demonstrated",
+              "Complement": "demonstrated",
+              "Negation order": "demonstrated",
+              "Belief holder": "difficulty",
+              "Diet subject": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.food-preferences.ask-for-confirmation",
+          "lessonId": "lesson.food-preferences.check-a-belief",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "You are now speaking to Lo about a different food. Ask directly whether Lo eats meat.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Äter du kött?",
+            "Brukar du äta kött?"
+          ],
+          "linked": [
+            "sv-ata-18777a45",
+            "sv-kott-431e79a7"
+          ],
+          "scored": [
+            "sv-kott-431e79a7"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This asks Lo directly about meat.",
+            "notSure": "Äter du kött?",
+            "specific": {
+              "Lo äter inte kött.": "That states a fact. Ask Lo a direct question."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "kött",
+          "capability": "meal-confirm-diet"
+        }
+      ]
+    },
+    {
+      "id": "lesson.food-preferences.agree-on-a-shopping-list",
+      "title": "Agree on a shopping list",
+      "objective": "Choose amounts and requirements from a meal plan and report them.",
+      "minutes": [
+        16,
+        16
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.food-preferences.check-a-belief"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised choosing and communicating a workable shopping list."
+      },
+      "steps": [
+        {
+          "id": "step.food-preferences.shopping-warmup",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.shopping-warmup"
+        },
+        {
+          "id": "step.food-preferences.shopping-warmup-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.food-preferences.shopping-warmup-build"
+        },
+        {
+          "id": "step.food-preferences.meal-checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Agree on a shopping list",
+          "instruction": "Read the stock note and confirmed preference first. Then send a short message and try a fresh form check.",
+          "linked": [],
+          "children": [
+            "ex.food-preferences.meal-primary-select",
+            "ex.food-preferences.meal-primary-write",
+            "ex.food-preferences.meal-primary-probe"
+          ],
+          "parallel": [
+            "ex.food-preferences.meal-parallel-select",
+            "ex.food-preferences.meal-parallel-write",
+            "ex.food-preferences.meal-parallel-probe"
+          ],
+          "routes": {
+            "primary": {
+              "id": "meal-plan-primary",
+              "label": "Eggs for Lo’s group"
+            },
+            "parallel": {
+              "id": "meal-plan-parallel",
+              "label": "Rice for Mira’s group"
+            },
+            "alternateInPractice": true
+          },
+          "freshTurns": [
+            "meal-check-selection",
+            "meal-check-message"
+          ],
+          "visitorRepairs": {
+            "ex.food-preferences.meal-primary-write": {
+              "selectionId": "ex.food-preferences.meal-primary-select",
+              "person": "the corrected shopping list",
+              "correction": "Add four eggs. Lo does not eat meat. You have enough rice."
+            },
+            "ex.food-preferences.meal-parallel-write": {
+              "selectionId": "ex.food-preferences.meal-parallel-select",
+              "person": "the corrected shopping list",
+              "correction": "Buy a little rice. Do not buy milk. No more eggs are needed."
+            }
+          }
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.food-preferences.shopping-warmup",
+          "lessonId": "lesson.food-preferences.agree-on-a-shopping-list",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Warm-up. Which description fits this separate tray?",
+          "stimulus": "Maten är stark. Det finns morötter.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-stark-3a3f7a3c",
+            "sv-morot-f285256a",
+            "sv-mat-f16218ff"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Stark describes the taste. Morötter names carrots.",
+            "notSure": "Stark describes the taste. Morötter names carrots.",
+            "specific": {
+              "b": "Stark describes spicy taste. Check the named food.",
+              "c": "The label mentions carrots."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "The food is spicy and there are carrots"
+            },
+            {
+              "id": "b",
+              "text": "The food is cold and there is oil"
+            },
+            {
+              "id": "c",
+              "text": "There are eggs and no carrots"
+            }
+          ]
+        },
+        {
+          "id": "ex.food-preferences.shopping-warmup-build",
+          "lessonId": "lesson.food-preferences.agree-on-a-shopping-list",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Warm-up. Build a message saying there is plenty of oil for the food.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Det finns mycket olja till maten."
+          ],
+          "linked": [
+            "sv-mycket-47cdbc69",
+            "sv-olja-bbae42bd",
+            "sv-mat-f16218ff"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Det finns mycket olja till maten.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "mycket olja"
+            },
+            {
+              "id": "b",
+              "text": "Det finns"
+            },
+            {
+              "id": "c",
+              "text": "till maten"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "a",
+              "c"
+            ]
+          ]
+        },
+        {
+          "id": "ex.food-preferences.meal-primary-select",
+          "lessonId": "lesson.food-preferences.agree-on-a-shopping-list",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which shopping list fits the plan and the confirmed preference?",
+          "stimulus": "Mat till gruppen\nVi behöver sex ägg. Det finns två ägg hemma. Det finns mycket ris.\nLo bekräftar (confirms): Jag äter inte kött.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-agg-d54d87de",
+            "sv-ris-e7450e85",
+            "sv-kott-431e79a7"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The amount and confirmed preference both fit.",
+            "notSure": "The amount and confirmed preference both fit.",
+            "specific": {
+              "b": "Six eggs are needed and there are two. Add four eggs.",
+              "c": "Lo confirmed that they do not eat meat."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "meal-check-selection",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Four eggs. No meat."
+            },
+            {
+              "id": "b",
+              "text": "Two eggs. No meat."
+            },
+            {
+              "id": "c",
+              "text": "Four eggs and meat."
+            }
+          ]
+        },
+        {
+          "id": "ex.food-preferences.meal-primary-write",
+          "lessonId": "lesson.food-preferences.agree-on-a-shopping-list",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Tell your shopping partner in Swedish what to buy and what to leave out. Two short sentences work.",
+          "stimulus": "Add four eggs. Lo does not eat meat. You have enough rice.",
+          "hint": null,
+          "accepted": [
+            "Vi ska köpa fyra ägg. Lo äter inte kött.",
+            "Vi ska köpa fyra ägg. Inget kött.",
+            "Vi ska köpa fyra ägg. Köp inget kött.",
+            "Vi ska köpa fyra ägg. Vi köper inget kött.",
+            "Vi behöver fyra ägg. Lo äter inte kött.",
+            "Vi behöver fyra ägg. Inget kött.",
+            "Vi behöver fyra ägg. Köp inget kött.",
+            "Vi behöver fyra ägg. Vi köper inget kött.",
+            "Köp fyra ägg. Lo äter inte kött.",
+            "Köp fyra ägg. Inget kött.",
+            "Köp fyra ägg. Köp inget kött.",
+            "Köp fyra ägg. Vi köper inget kött.",
+            "Fyra ägg. Lo äter inte kött.",
+            "Fyra ägg. Inget kött.",
+            "Fyra ägg. Köp inget kött.",
+            "Fyra ägg. Vi köper inget kött.",
+            "Köp 4 ägg. Lo äter inte kött.",
+            "Köp 4 ägg. Inget kött.",
+            "Köp 4 ägg. Köp inget kött.",
+            "Köp 4 ägg. Vi köper inget kött.",
+            "4 ägg. Lo äter inte kött.",
+            "4 ägg. Inget kött.",
+            "4 ägg. Köp inget kött.",
+            "4 ägg. Vi köper inget kött."
+          ],
+          "linked": [
+            "sv-agg-d54d87de",
+            "sv-kott-431e79a7",
+            "sv-ata-18777a45"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The amount and exclusion are checked separately.",
+            "notSure": "Vi ska köpa fyra ägg. Lo äter inte kött.",
+            "specific": {
+              "Vi ska köpa fyra ägg.": "The amount is right. Add the confirmed exclusion.",
+              "Vi behöver fyra ägg.": "The amount is right. Add the confirmed exclusion.",
+              "Köp fyra ägg.": "The amount is right. Add the confirmed exclusion.",
+              "Fyra ägg.": "The amount is right. Add the confirmed exclusion.",
+              "Köp 4 ägg.": "The amount is right. Add the confirmed exclusion.",
+              "4 ägg.": "The amount is right. Add the confirmed exclusion.",
+              "Lo äter inte kött.": "The exclusion is right. Add the amount to buy.",
+              "Inget kött.": "The exclusion is right. Add the amount to buy.",
+              "Köp inget kött.": "The exclusion is right. Add the amount to buy.",
+              "Vi köper inget kött.": "The exclusion is right. Add the amount to buy.",
+              "Två ägg. Lo äter inte kött.": "Check the amount and the confirmed exclusion separately.",
+              "Två ägg. Inget kött.": "Check the amount and the confirmed exclusion separately.",
+              "Två ägg. Köp inget kött.": "Check the amount and the confirmed exclusion separately.",
+              "Två ägg. Vi köper inget kött.": "Check the amount and the confirmed exclusion separately.",
+              "Sex ägg. Lo äter inte kött.": "Check the amount and the confirmed exclusion separately.",
+              "Sex ägg. Inget kött.": "Check the amount and the confirmed exclusion separately.",
+              "Sex ägg. Köp inget kött.": "Check the amount and the confirmed exclusion separately.",
+              "Sex ägg. Vi köper inget kött.": "Check the amount and the confirmed exclusion separately.",
+              "Vi ska köpa fyra ägg. Köp kött.": "Check the amount and the confirmed exclusion separately.",
+              "Vi ska köpa fyra ägg. Ingen mjölk.": "Check the amount and the confirmed exclusion separately.",
+              "Vi behöver fyra ägg. Köp kött.": "Check the amount and the confirmed exclusion separately.",
+              "Vi behöver fyra ägg. Ingen mjölk.": "Check the amount and the confirmed exclusion separately.",
+              "Köp fyra ägg. Köp kött.": "Check the amount and the confirmed exclusion separately.",
+              "Köp fyra ägg. Ingen mjölk.": "Check the amount and the confirmed exclusion separately.",
+              "Fyra ägg. Köp kött.": "Check the amount and the confirmed exclusion separately.",
+              "Fyra ägg. Ingen mjölk.": "Check the amount and the confirmed exclusion separately.",
+              "Köp 4 ägg. Köp kött.": "Check the amount and the confirmed exclusion separately.",
+              "Köp 4 ägg. Ingen mjölk.": "Check the amount and the confirmed exclusion separately.",
+              "4 ägg. Köp kött.": "Check the amount and the confirmed exclusion separately.",
+              "4 ägg. Ingen mjölk.": "Check the amount and the confirmed exclusion separately."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "meal-check-message",
+          "dimensionsByAnswer": {
+            "vi ska köpa fyra ägg lo äter inte kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "vi ska köpa fyra ägg inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "vi ska köpa fyra ägg köp inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "vi ska köpa fyra ägg vi köper inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "vi behöver fyra ägg lo äter inte kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "vi behöver fyra ägg inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "vi behöver fyra ägg köp inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "vi behöver fyra ägg vi köper inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "köp fyra ägg lo äter inte kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "köp fyra ägg inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "köp fyra ägg köp inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "köp fyra ägg vi köper inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "fyra ägg lo äter inte kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "fyra ägg inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "fyra ägg köp inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "fyra ägg vi köper inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "köp 4 ägg lo äter inte kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "köp 4 ägg inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "köp 4 ägg köp inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "köp 4 ägg vi köper inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "4 ägg lo äter inte kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "4 ägg inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "4 ägg köp inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "4 ägg vi köper inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "vi ska köpa fyra ägg": {
+              "Amount": "demonstrated",
+              "Exclusion": "unverified"
+            },
+            "vi behöver fyra ägg": {
+              "Amount": "demonstrated",
+              "Exclusion": "unverified"
+            },
+            "köp fyra ägg": {
+              "Amount": "demonstrated",
+              "Exclusion": "unverified"
+            },
+            "fyra ägg": {
+              "Amount": "demonstrated",
+              "Exclusion": "unverified"
+            },
+            "köp 4 ägg": {
+              "Amount": "demonstrated",
+              "Exclusion": "unverified"
+            },
+            "4 ägg": {
+              "Amount": "demonstrated",
+              "Exclusion": "unverified"
+            },
+            "lo äter inte kött": {
+              "Exclusion": "demonstrated",
+              "Amount": "unverified"
+            },
+            "inget kött": {
+              "Exclusion": "demonstrated",
+              "Amount": "unverified"
+            },
+            "köp inget kött": {
+              "Exclusion": "demonstrated",
+              "Amount": "unverified"
+            },
+            "vi köper inget kött": {
+              "Exclusion": "demonstrated",
+              "Amount": "unverified"
+            },
+            "två ägg lo äter inte kött": {
+              "Exclusion": "demonstrated",
+              "Amount": "difficulty"
+            },
+            "två ägg inget kött": {
+              "Exclusion": "demonstrated",
+              "Amount": "difficulty"
+            },
+            "två ägg köp inget kött": {
+              "Exclusion": "demonstrated",
+              "Amount": "difficulty"
+            },
+            "två ägg vi köper inget kött": {
+              "Exclusion": "demonstrated",
+              "Amount": "difficulty"
+            },
+            "sex ägg lo äter inte kött": {
+              "Exclusion": "demonstrated",
+              "Amount": "difficulty"
+            },
+            "sex ägg inget kött": {
+              "Exclusion": "demonstrated",
+              "Amount": "difficulty"
+            },
+            "sex ägg köp inget kött": {
+              "Exclusion": "demonstrated",
+              "Amount": "difficulty"
+            },
+            "sex ägg vi köper inget kött": {
+              "Exclusion": "demonstrated",
+              "Amount": "difficulty"
+            },
+            "vi ska köpa fyra ägg köp kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "difficulty"
+            },
+            "vi ska köpa fyra ägg ingen mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "difficulty"
+            },
+            "vi behöver fyra ägg köp kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "difficulty"
+            },
+            "vi behöver fyra ägg ingen mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "difficulty"
+            },
+            "köp fyra ägg köp kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "difficulty"
+            },
+            "köp fyra ägg ingen mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "difficulty"
+            },
+            "fyra ägg köp kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "difficulty"
+            },
+            "fyra ägg ingen mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "difficulty"
+            },
+            "köp 4 ägg köp kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "difficulty"
+            },
+            "köp 4 ägg ingen mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "difficulty"
+            },
+            "4 ägg köp kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "difficulty"
+            },
+            "4 ägg ingen mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "difficulty"
+            }
+          },
+          "dimensionSupport": [
+            {
+              "exerciseId": "ex.food-preferences.meal-primary-select",
+              "dimensions": [
+                "Amount",
+                "Exclusion"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex.food-preferences.meal-primary-probe",
+          "lessonId": "lesson.food-preferences.agree-on-a-shopping-list",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Fresh facts. You think Noor does not eat bread. This is your belief. Write it in Swedish using a clause with att, with the negative inside that clause.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag tror att Noor inte äter bröd.",
+            "Jag tror inte att Noor äter bröd."
+          ],
+          "linked": [
+            "sv-tro-9c29dee8",
+            "sv-ata-18777a45",
+            "sv-inte-5626e0a3",
+            "sv-brod-44cfa9a7"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The belief, people, food and negation are checked separately.",
+            "notSure": "Jag tror att Noor inte äter bröd.",
+            "specific": {
+              "Jag tror att Noor äter inte bröd.": "The intended belief is clear. In the clause after att place inte before äter.",
+              "Jag tror att Noor äter bröd.": "This expresses a belief that the person eats bread. Express the negative.",
+              "Noor äter inte bröd.": "This states the diet as a fact. Say who thinks it might be true.",
+              "Noor tror att jag inte äter bröd.": "The two people have switched roles. Keep the believer separate from the person who eats."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "meal-check-order",
+          "capabilityDimension": "Negation order",
+          "dimensionsByAnswer": {
+            "jag tror att noor inte äter bröd": {
+              "Belief holder": "demonstrated",
+              "Diet subject": "demonstrated",
+              "Food": "demonstrated",
+              "Polarity": "demonstrated",
+              "Uncertainty": "demonstrated",
+              "Complement": "demonstrated",
+              "Negation order": "demonstrated"
+            },
+            "jag tror inte att noor äter bröd": {
+              "Belief holder": "demonstrated",
+              "Diet subject": "demonstrated",
+              "Food": "demonstrated",
+              "Polarity": "demonstrated",
+              "Uncertainty": "demonstrated",
+              "Complement": "demonstrated",
+              "Negation order": "unverified"
+            },
+            "jag tror att noor äter inte bröd": {
+              "Belief holder": "demonstrated",
+              "Diet subject": "demonstrated",
+              "Food": "demonstrated",
+              "Polarity": "demonstrated",
+              "Uncertainty": "demonstrated",
+              "Complement": "demonstrated",
+              "Negation order": "difficulty"
+            },
+            "jag tror att noor äter bröd": {
+              "Belief holder": "demonstrated",
+              "Diet subject": "demonstrated",
+              "Food": "demonstrated",
+              "Uncertainty": "demonstrated",
+              "Complement": "demonstrated",
+              "Polarity": "difficulty",
+              "Negation order": "unverified"
+            },
+            "noor äter inte bröd": {
+              "Diet subject": "demonstrated",
+              "Food": "demonstrated",
+              "Polarity": "demonstrated",
+              "Uncertainty": "difficulty",
+              "Belief holder": "unverified",
+              "Complement": "unverified",
+              "Negation order": "unverified"
+            },
+            "noor tror att jag inte äter bröd": {
+              "Food": "demonstrated",
+              "Polarity": "demonstrated",
+              "Uncertainty": "demonstrated",
+              "Complement": "demonstrated",
+              "Negation order": "demonstrated",
+              "Belief holder": "difficulty",
+              "Diet subject": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.food-preferences.meal-parallel-select",
+          "lessonId": "lesson.food-preferences.agree-on-a-shopping-list",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which shopping list fits the plan and the confirmed preference?",
+          "stimulus": "Mat till gruppen\nVi behöver inga fler ägg. Det finns lite ris kvar. Vi behöver en liten portion till maten (one small serving).\nMira bekräftar (confirms): Jag dricker inte mjölk.",
+          "hint": null,
+          "accepted": [
+            "c"
+          ],
+          "linked": [
+            "sv-lite-f690b7ec",
+            "sv-ris-e7450e85"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The amount and confirmed preference both fit.",
+            "notSure": "The amount and confirmed preference both fit.",
+            "specific": {
+              "a": "Mira confirmed that she does not drink milk.",
+              "b": "The plan asks for a small amount of rice."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "meal-check-selection",
+          "choices": [
+            {
+              "id": "a",
+              "text": "A little rice and milk."
+            },
+            {
+              "id": "b",
+              "text": "A lot of rice. No milk."
+            },
+            {
+              "id": "c",
+              "text": "A little rice. No milk."
+            }
+          ]
+        },
+        {
+          "id": "ex.food-preferences.meal-parallel-write",
+          "lessonId": "lesson.food-preferences.agree-on-a-shopping-list",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Tell your shopping partner in Swedish what to buy and what to leave out. Two short sentences work.",
+          "stimulus": "Buy a little rice. Do not buy milk. No more eggs are needed.",
+          "hint": null,
+          "accepted": [
+            "Vi ska köpa lite ris. Ingen mjölk.",
+            "Vi ska köpa lite ris. Köp ingen mjölk.",
+            "Vi ska köpa lite ris. Vi köper ingen mjölk.",
+            "Vi ska köpa lite ris. Mira dricker inte mjölk.",
+            "Vi behöver lite ris. Ingen mjölk.",
+            "Vi behöver lite ris. Köp ingen mjölk.",
+            "Vi behöver lite ris. Vi köper ingen mjölk.",
+            "Vi behöver lite ris. Mira dricker inte mjölk.",
+            "Köp lite ris. Ingen mjölk.",
+            "Köp lite ris. Köp ingen mjölk.",
+            "Köp lite ris. Vi köper ingen mjölk.",
+            "Köp lite ris. Mira dricker inte mjölk.",
+            "Lite ris. Ingen mjölk.",
+            "Lite ris. Köp ingen mjölk.",
+            "Lite ris. Vi köper ingen mjölk.",
+            "Lite ris. Mira dricker inte mjölk."
+          ],
+          "linked": [
+            "sv-ris-e7450e85",
+            "sv-lite-f690b7ec"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The amount and exclusion are checked separately.",
+            "notSure": "Vi ska köpa lite ris. Ingen mjölk.",
+            "specific": {
+              "Vi ska köpa lite ris.": "The amount is right. Add the confirmed exclusion.",
+              "Vi behöver lite ris.": "The amount is right. Add the confirmed exclusion.",
+              "Köp lite ris.": "The amount is right. Add the confirmed exclusion.",
+              "Lite ris.": "The amount is right. Add the confirmed exclusion.",
+              "Ingen mjölk.": "The exclusion is right. Add the amount to buy.",
+              "Köp ingen mjölk.": "The exclusion is right. Add the amount to buy.",
+              "Vi köper ingen mjölk.": "The exclusion is right. Add the amount to buy.",
+              "Mira dricker inte mjölk.": "The exclusion is right. Add the amount to buy.",
+              "Mycket ris. Ingen mjölk.": "Check the amount and the confirmed exclusion separately.",
+              "Mycket ris. Köp ingen mjölk.": "Check the amount and the confirmed exclusion separately.",
+              "Mycket ris. Vi köper ingen mjölk.": "Check the amount and the confirmed exclusion separately.",
+              "Mycket ris. Mira dricker inte mjölk.": "Check the amount and the confirmed exclusion separately.",
+              "Köp fler ägg. Ingen mjölk.": "Check the amount and the confirmed exclusion separately.",
+              "Köp fler ägg. Köp ingen mjölk.": "Check the amount and the confirmed exclusion separately.",
+              "Köp fler ägg. Vi köper ingen mjölk.": "Check the amount and the confirmed exclusion separately.",
+              "Köp fler ägg. Mira dricker inte mjölk.": "Check the amount and the confirmed exclusion separately.",
+              "Vi ska köpa lite ris. Köp mjölk.": "Check the amount and the confirmed exclusion separately.",
+              "Vi ska köpa lite ris. Inget kött.": "Check the amount and the confirmed exclusion separately.",
+              "Vi behöver lite ris. Köp mjölk.": "Check the amount and the confirmed exclusion separately.",
+              "Vi behöver lite ris. Inget kött.": "Check the amount and the confirmed exclusion separately.",
+              "Köp lite ris. Köp mjölk.": "Check the amount and the confirmed exclusion separately.",
+              "Köp lite ris. Inget kött.": "Check the amount and the confirmed exclusion separately.",
+              "Lite ris. Köp mjölk.": "Check the amount and the confirmed exclusion separately.",
+              "Lite ris. Inget kött.": "Check the amount and the confirmed exclusion separately."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "meal-check-message",
+          "dimensionsByAnswer": {
+            "vi ska köpa lite ris ingen mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "vi ska köpa lite ris köp ingen mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "vi ska köpa lite ris vi köper ingen mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "vi ska köpa lite ris mira dricker inte mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "vi behöver lite ris ingen mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "vi behöver lite ris köp ingen mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "vi behöver lite ris vi köper ingen mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "vi behöver lite ris mira dricker inte mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "köp lite ris ingen mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "köp lite ris köp ingen mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "köp lite ris vi köper ingen mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "köp lite ris mira dricker inte mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "lite ris ingen mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "lite ris köp ingen mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "lite ris vi köper ingen mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "lite ris mira dricker inte mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "demonstrated"
+            },
+            "vi ska köpa lite ris": {
+              "Amount": "demonstrated",
+              "Exclusion": "unverified"
+            },
+            "vi behöver lite ris": {
+              "Amount": "demonstrated",
+              "Exclusion": "unverified"
+            },
+            "köp lite ris": {
+              "Amount": "demonstrated",
+              "Exclusion": "unverified"
+            },
+            "lite ris": {
+              "Amount": "demonstrated",
+              "Exclusion": "unverified"
+            },
+            "ingen mjölk": {
+              "Exclusion": "demonstrated",
+              "Amount": "unverified"
+            },
+            "köp ingen mjölk": {
+              "Exclusion": "demonstrated",
+              "Amount": "unverified"
+            },
+            "vi köper ingen mjölk": {
+              "Exclusion": "demonstrated",
+              "Amount": "unverified"
+            },
+            "mira dricker inte mjölk": {
+              "Exclusion": "demonstrated",
+              "Amount": "unverified"
+            },
+            "mycket ris ingen mjölk": {
+              "Exclusion": "demonstrated",
+              "Amount": "difficulty"
+            },
+            "mycket ris köp ingen mjölk": {
+              "Exclusion": "demonstrated",
+              "Amount": "difficulty"
+            },
+            "mycket ris vi köper ingen mjölk": {
+              "Exclusion": "demonstrated",
+              "Amount": "difficulty"
+            },
+            "mycket ris mira dricker inte mjölk": {
+              "Exclusion": "demonstrated",
+              "Amount": "difficulty"
+            },
+            "köp fler ägg ingen mjölk": {
+              "Exclusion": "demonstrated",
+              "Amount": "difficulty"
+            },
+            "köp fler ägg köp ingen mjölk": {
+              "Exclusion": "demonstrated",
+              "Amount": "difficulty"
+            },
+            "köp fler ägg vi köper ingen mjölk": {
+              "Exclusion": "demonstrated",
+              "Amount": "difficulty"
+            },
+            "köp fler ägg mira dricker inte mjölk": {
+              "Exclusion": "demonstrated",
+              "Amount": "difficulty"
+            },
+            "vi ska köpa lite ris köp mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "difficulty"
+            },
+            "vi ska köpa lite ris inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "difficulty"
+            },
+            "vi behöver lite ris köp mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "difficulty"
+            },
+            "vi behöver lite ris inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "difficulty"
+            },
+            "köp lite ris köp mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "difficulty"
+            },
+            "köp lite ris inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "difficulty"
+            },
+            "lite ris köp mjölk": {
+              "Amount": "demonstrated",
+              "Exclusion": "difficulty"
+            },
+            "lite ris inget kött": {
+              "Amount": "demonstrated",
+              "Exclusion": "difficulty"
+            }
+          },
+          "dimensionSupport": [
+            {
+              "exerciseId": "ex.food-preferences.meal-parallel-select",
+              "dimensions": [
+                "Amount",
+                "Exclusion"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex.food-preferences.meal-parallel-probe",
+          "lessonId": "lesson.food-preferences.agree-on-a-shopping-list",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Fresh facts. You think Kim does not eat eggs. This is your belief. Write it in Swedish using a clause with att, with the negative inside that clause.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag tror att Kim inte äter ägg.",
+            "Jag tror inte att Kim äter ägg."
+          ],
+          "linked": [
+            "sv-tro-9c29dee8",
+            "sv-ata-18777a45",
+            "sv-inte-5626e0a3",
+            "sv-agg-d54d87de"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The belief, people, food and negation are checked separately.",
+            "notSure": "Jag tror att Kim inte äter ägg.",
+            "specific": {
+              "Jag tror att Kim äter inte ägg.": "The intended belief is clear. In the clause after att place inte before äter.",
+              "Jag tror att Kim äter ägg.": "This expresses a belief that the person eats eggs. Express the negative.",
+              "Kim äter inte ägg.": "This states the diet as a fact. Say who thinks it might be true.",
+              "Kim tror att jag inte äter ägg.": "The two people have switched roles. Keep the believer separate from the person who eats."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "meal-check-order",
+          "capabilityDimension": "Negation order",
+          "dimensionsByAnswer": {
+            "jag tror att kim inte äter ägg": {
+              "Belief holder": "demonstrated",
+              "Diet subject": "demonstrated",
+              "Food": "demonstrated",
+              "Polarity": "demonstrated",
+              "Uncertainty": "demonstrated",
+              "Complement": "demonstrated",
+              "Negation order": "demonstrated"
+            },
+            "jag tror inte att kim äter ägg": {
+              "Belief holder": "demonstrated",
+              "Diet subject": "demonstrated",
+              "Food": "demonstrated",
+              "Polarity": "demonstrated",
+              "Uncertainty": "demonstrated",
+              "Complement": "demonstrated",
+              "Negation order": "unverified"
+            },
+            "jag tror att kim äter inte ägg": {
+              "Belief holder": "demonstrated",
+              "Diet subject": "demonstrated",
+              "Food": "demonstrated",
+              "Polarity": "demonstrated",
+              "Uncertainty": "demonstrated",
+              "Complement": "demonstrated",
+              "Negation order": "difficulty"
+            },
+            "jag tror att kim äter ägg": {
+              "Belief holder": "demonstrated",
+              "Diet subject": "demonstrated",
+              "Food": "demonstrated",
+              "Uncertainty": "demonstrated",
+              "Complement": "demonstrated",
+              "Polarity": "difficulty",
+              "Negation order": "unverified"
+            },
+            "kim äter inte ägg": {
+              "Diet subject": "demonstrated",
+              "Food": "demonstrated",
+              "Polarity": "demonstrated",
+              "Uncertainty": "difficulty",
+              "Belief holder": "unverified",
+              "Complement": "unverified",
+              "Negation order": "unverified"
+            },
+            "kim tror att jag inte äter ägg": {
+              "Food": "demonstrated",
+              "Polarity": "demonstrated",
+              "Uncertainty": "demonstrated",
+              "Complement": "demonstrated",
+              "Negation order": "demonstrated",
+              "Belief holder": "difficulty",
+              "Diet subject": "difficulty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

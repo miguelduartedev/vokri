@@ -6,7 +6,7 @@ import { View } from 'react-native';
 import { useLanguage } from '../cards/discover-controls';
 import { useDailyLearning, localDueTime } from '../cards/use-daily-learning';
 import { openStudy, useLearningAction } from '../cards/study-controls';
-import { courseUnits, courseLessons, lessonNumber, openingUnit } from '../domain/course';
+import { a2FoundationsPlan, courseUnits, courseLessons, lessonNumber, openingUnit } from '../domain/course';
 import { extensionExit } from '../domain/course/extension';
 import { languages, type LearningLanguage } from '../domain/languages';
 import { useLearning } from '../learning/provider';
@@ -16,6 +16,10 @@ import { Button, Surface, Type } from '../ui/primitives';
 import { useTheme } from '../ui/theme';
 
 import { useLesson } from './use-lesson';
+
+function publishedUnits(count: number, planned: number) {
+  return `${count} ${count === 1 ? 'unit' : 'units'} published · ${planned} units planned`;
+}
 
 function words(n: number) {
   return n + (n === 1 ? ' word' : ' words');
@@ -140,6 +144,7 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
   const stageLabel = unit.stageId === 'stage.a1-foundations' && store.course.foundationsComplete(language)
     ? 'A1 FOUNDATIONS COMPLETE'
     : unit.lesson.id === extensionExit.lessonId && store.course.extensionComplete(language) ? 'A1 EXTENSION COMPLETE' : null;
+  const showA2 = unit.stageId === a2FoundationsPlan.stageId;
   const preferLesson =
     activeLesson &&
     (!session || attempt.updatedAt >= store.lastStudyInteraction(session.id));
@@ -183,6 +188,7 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
                     ? 'NEXT LESSON'
                     : 'FIRST LESSON'}
         </Type>
+        {showA2 && !preferCards && !preferDue && <Type color={colors.secondary}>{unit.stageTitle}</Type>}
         <Type variant="page">
           {attempt?.status === 'completed' && !preferCards && !preferDue ? unit.unitTitle : title}
         </Type>
@@ -250,6 +256,8 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
     ? 'A1 FOUNDATIONS COMPLETE'
     : unit.lesson.id === extensionExit.lessonId && extensionComplete ? 'A1 EXTENSION COMPLETE' : null;
   const extensionUnits = groups.filter((group) => group.stageId === 'stage.a1-everyday').length;
+  const a2Units = groups.filter((group) => group.stageId === a2FoundationsPlan.stageId);
+  const a2CompletedCount = a2Units.flatMap(({ lessons }) => lessons).filter(({ lesson }) => done.has(lesson.id)).length;
   const hasExtension = extensionUnits > 0;
   return (
     <ShellPage language={language}>
@@ -261,7 +269,8 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
           {hasExtension ? 'Swedish course.' : unit.stageTitle + '.'}
         </Type>
         <Type color={colors.secondary}>
-          {hasExtension ? 'Foundations and A1 Extension' : unit.foundationsUnits + ' units of everyday ' + languages[language].name + '.'}
+          {a2Units.length ? 'A1 Foundations, A1 Extension and A2 Foundations'
+            : hasExtension ? 'Foundations and A1 Extension' : unit.foundationsUnits + ' units of everyday ' + languages[language].name + '.'}
         </Type>
       </View>
       <Surface>
@@ -296,9 +305,14 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
               <Type color={colors.secondary}>
                 {group.stageId === 'stage.a1-foundations'
                   ? foundationsComplete ? 'Stage complete' : unit.foundationsUnits + ' units'
-                  : extensionComplete ? 'Stage complete · ' + extensionExit.lessons + ' lessons'
-                    : extensionUnits + (extensionUnits === 1 ? ' unit' : ' units') + ' published · ' + extensionExit.units + ' units planned'}
+                  : group.stageId === a2FoundationsPlan.stageId
+                    ? publishedUnits(a2Units.length, a2FoundationsPlan.units)
+                    : extensionComplete ? 'Stage complete · ' + extensionExit.lessons + ' lessons'
+                      : publishedUnits(extensionUnits, extensionExit.units)}
               </Type>
+              {group.stageId === a2FoundationsPlan.stageId && (
+                <Type color={colors.secondary}>{a2CompletedCount} of {a2FoundationsPlan.lessons} planned lessons complete</Type>
+              )}
             </View>
           )}
           <Type variant="eyebrow">
