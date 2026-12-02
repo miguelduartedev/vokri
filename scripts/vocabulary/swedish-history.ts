@@ -13,7 +13,20 @@ interface Correction {
 }
 
 // Record a reviewed spelling or POS correction here, on its original ID.
-const corrections: readonly Correction[] = [];
+const corrections: readonly Correction[] = [
+  {
+    wordId: 'sv-gifta-00135fe4',
+    from: ['gifta', 'verb'],
+    to: ['gifta sig', 'verb'],
+    reason: 'The existing marriage example and sense use the reflexive verb.',
+  },
+  {
+    wordId: 'sv-reda-264dbffa',
+    from: ['reda', 'noun'],
+    to: ['reda', 'verb'],
+    reason: 'The existing meaning and example are the verb in reda ut.',
+  },
+];
 const key = (lemma: string, pos: string) => JSON.stringify([lemma.normalize('NFC'), pos]);
 
 function identities(csv: string) {

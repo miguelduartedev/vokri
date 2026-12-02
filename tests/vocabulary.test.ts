@@ -101,14 +101,48 @@ test('Swedish articles, optional morphology, plural-only and mass forms follow t
   });
   const vatten = lookup('sv-vatten-e20cc41e');
   expect(vatten?.displayForm).toBe('vatten');
-  expect(vatten?.languageId === 'sv' && vatten.noun).toEqual({ gender: 'ett' });
-  for (const [wordId, lemma] of [
-    ['sv-glasogon-464f502b', 'glasögon'],
-    ['sv-pengar-c901392d', 'pengar'],
+  expect(vatten?.languageId === 'sv' && vatten.noun).toEqual({
+    gender: 'ett',
+    definiteSingular: 'vattnet',
+  });
+  for (const [wordId, lemma, definite] of [
+    ['sv-glasogon-464f502b', 'glasögon', 'glasögonen'],
+    ['sv-pengar-c901392d', 'pengar', 'pengarna'],
   ]) {
     expect(lookup(wordId)).toMatchObject({ lemma, displayForm: lemma });
-    expect(lookup(wordId)).not.toHaveProperty('noun');
+    const item = lookup(wordId);
+    expect(item?.languageId === 'sv' && item.noun).toEqual({
+      indefinitePlural: lemma,
+      definitePlural: definite,
+    });
   }
+});
+
+test('Swedish enrichment selects the intended homograph, reflexive and deponent forms', () => {
+  const swedish = getVocabulary('sv');
+  const lookup = (lemma: string) => swedish.find((item) => item.lemma === lemma);
+  expect(lookup('lag')).toMatchObject({
+    displayForm: 'en lag',
+    english: 'law',
+    noun: { gender: 'en', indefinitePlural: 'lagar', definitePlural: 'lagarna' },
+  });
+  expect(lookup('finnas')).toMatchObject({
+    verb: { present: 'finns', past: 'fanns', supine: 'funnits' },
+  });
+  expect(lookup('gifta sig')).toMatchObject({
+    wordId: 'sv-gifta-00135fe4',
+    verb: { present: 'gifter sig', past: 'gifte sig', supine: 'gift sig' },
+    editorial: { morphology: 'unreviewed', publicTeaching: 'pending' },
+  });
+  expect(lookup('reda')).toMatchObject({
+    wordId: 'sv-reda-264dbffa',
+    displayForm: 'reda ut',
+    partOfSpeech: 'verb',
+    verb: { present: 'reder', past: 'redde', supine: 'rett' },
+  });
+  expect(lookup('rädd')).toMatchObject({ adjective: { plural: 'rädda' } });
+  expect(lookup('rädd')).not.toHaveProperty('adjective.neuter');
+  expect(lookup('gym')).toMatchObject({ noun: { definiteSingular: 'gymmet', definitePlural: 'gymmen' } });
 });
 
 test('search matches canonical, display and English fields once each in relevance order', () => {

@@ -5,6 +5,8 @@
 **Output:** `swedish_2000_curated.csv` (UTF-8 with BOM)  
 **Status:** **structurally valid, editorial review still required for production grammar and examples**.
 
+This report records the initial curation. The current counts and row-level provenance are in the [V10 audit](swedish_v10_audit.json) and [enrichment report](../../handoff/unified-vokri/v10-swedish-vocabulary-enrichment.md).
+
 ## 1. Structural validation
 
 | Check | Measured result | Status |

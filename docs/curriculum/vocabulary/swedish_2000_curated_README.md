@@ -4,6 +4,8 @@
 **Files:** `swedish_2000_curated.csv`, `swedish_2000_curated_README.md`, `swedish_2000_curated_QA.md`  
 **Learning language:** Swedish (`sv`); interface translation language: English.
 
+The [V10 enrichment report](../../handoff/unified-vokri/v10-swedish-vocabulary-enrichment.md) describes the current catalogue and its SALDOM attribution. The initial curation and figures below describe the November 2026 baseline.
+
 ## Purpose and status
 
 This dataset contains **exactly 2,000 distinct Swedish learning entries** for the shared vocabulary foundation of **Vokri** and **Vokri Cards**. It is intended for roughly A1–B1 vocabulary discovery and flashcards, organised into four **pedagogical** tiers of 500 items each:
