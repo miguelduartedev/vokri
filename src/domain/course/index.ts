@@ -18,6 +18,8 @@ import svFinishedEvents from '../../content/course/sv-what-did-you-do.json';
 import svFreeTime from '../../content/course/sv-free-time.json';
 import svShopping from '../../content/course/sv-shopping-and-fika.json';
 import svListings from '../../content/course/sv-shopping-and-comparisons.json';
+import svExperiences from '../../content/course/sv-experiences-and-memories.json';
+import svWeather from '../../content/course/sv-weather-and-dates.json';
 import type { LearningLanguage } from '../languages';
 import { unitSchema, exerciseSchema, type CourseUnit } from './schema';
 
@@ -25,7 +27,7 @@ const openings = { fi: finnish, sv: swedish };
 const hello = { fi: fiHello, sv: svHello };
 const manifests = {
   fi: { revision: 9, following: [fiPeople, fiActions, fiLocations, fiFood, fiDailyLife, fiDescriptions, fiDirections] },
-  sv: { revision: 10, following: [svProfiles, svBelongings, svTimetable, svShopping, svFreeTime, svFinishedEvents, svFamily, svStage, svListings] },
+  sv: { revision: 11, following: [svProfiles, svBelongings, svTimetable, svShopping, svFreeTime, svFinishedEvents, svFamily, svStage, svListings, svExperiences, svWeather] },
 };
 type Completion = {
   heading: string;

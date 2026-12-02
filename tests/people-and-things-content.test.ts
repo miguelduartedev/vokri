@@ -32,15 +32,15 @@ it('keeps both Hello packages intact and orders stages, units, lessons and recov
   expect(courseUnits('fi').map((u) => u.unitId)).toEqual(['unit.hello', content.unitId, 'unit.everyday-actions', 'unit.where-are-you', 'unit.food-and-quantities', 'unit.daily-life', 'unit.people-and-descriptions', 'unit.getting-around']);
   expect(courseUnits('sv').map((u) => u.unitId)).toEqual([
     'unit.first-meetings',
-    'unit.personal-profiles', 'unit.belongings', 'unit.daily-timetable', 'unit.cafe-and-market', 'unit.leisure-plans', 'unit.finished-events', 'unit.people-close-to-me', 'unit.then-and-now', 'unit.choosing-goods',
+    'unit.personal-profiles', 'unit.belongings', 'unit.daily-timetable', 'unit.cafe-and-market', 'unit.leisure-plans', 'unit.finished-events', 'unit.people-close-to-me', 'unit.then-and-now', 'unit.choosing-goods', 'unit.sharing-experiences', 'unit.weather-and-dates',
   ]);
   expect([fi.length, sv.length, packageRevision('fi'), packageRevision('sv')]).toEqual([
-    46, 51, 9, 10,
+    46, 61, 9, 11,
   ]);
   for (const lessons of [fi, sv]) {
     lessons.forEach((u, i) => {
       validateUnit(u);
-      expect(u.stageId).toBe(u.unitId === 'unit.choosing-goods' ? 'stage.a1-everyday' : 'stage.a1-foundations');
+      expect(u.stageId).toBe(u.language === 'sv' && i >= 46 ? 'stage.a1-everyday' : 'stage.a1-foundations');
       const correctedPossessionLesson = u.lesson.id === 'lesson.people-and-descriptions.people-close-to-you';
       expect(u.source.contentRevision).toBe(!i || correctedPossessionLesson ? 2 : 1);
       expect(u.lesson.compatibleRecoveryRevision).toBe(correctedPossessionLesson ? 1 : undefined);
@@ -60,8 +60,8 @@ it('keeps both Hello packages intact and orders stages, units, lessons and recov
     [13, 13, 9],
     [16, 16, 16],
   ]);
-  expect([fi, sv].flat().flatMap((u) => u.lesson.steps)).toHaveLength(1399);
-  expect([fi, sv].flat().flatMap((u) => u.lesson.exercises)).toHaveLength(1139);
+  expect([fi, sv].flat().flatMap((u) => u.lesson.steps)).toHaveLength(1482);
+  expect([fi, sv].flat().flatMap((u) => u.lesson.exercises)).toHaveLength(1222);
   expect(
     units.reduce(([a, b], u) => [a + u.lesson.minutes[0], b + u.lesson.minutes[1]], [0, 0]),
   ).toEqual([41, 61]);

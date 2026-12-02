@@ -1,0 +1,2908 @@
+{
+  "language": "sv",
+  "courseId": "course.sv",
+  "stageId": "stage.a1-everyday",
+  "unitId": "unit.weather-and-dates",
+  "unitTitle": "Weather and dates",
+  "source": {
+    "manuscript": "docs/curriculum/swedish/authoring/unit-12-weather-and-dates-complete-specification.md",
+    "manuscriptRevision": "1.0",
+    "contentRevision": 1,
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri content. Sequencing informed by the supplied Rivstart A1+A2 chapter 8 overview and V12A."
+  },
+  "vocabulary": [
+    {
+      "languageId": "sv",
+      "wordId": "sv-regn-91cffd9c",
+      "form": "regn",
+      "sense": "rain in a forecast",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "regn",
+          "sense": "rain in a forecast",
+          "stepId": "step.weather-and-dates.forecast-labels",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-sol-fe751b17",
+      "form": "sol",
+      "sense": "sun or sunshine in a forecast",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "sol",
+          "sense": "sun or sunshine in a forecast",
+          "stepId": "step.weather-and-dates.forecast-labels",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-varm-7fc557fa",
+      "form": "varmt",
+      "sense": "warm weather",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "varmt",
+          "sense": "warm weather",
+          "stepId": "step.weather-and-dates.weather-sentences",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-kall-4b38a27a",
+      "form": "kallt",
+      "sense": "cold weather",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "kallt",
+          "sense": "cold weather",
+          "stepId": "step.weather-and-dates.weather-sentences",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-vader-49d35b3e",
+      "form": "väder",
+      "sense": "weather conditions",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "väder",
+          "sense": "weather conditions",
+          "stepId": "step.weather-and-dates.forecast-labels",
+          "role": "recognition"
+        },
+        {
+          "form": "vädret",
+          "sense": "weather conditions",
+          "stepId": "step.weather-and-dates.forecast-labels",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-forsta-46c0c34c",
+      "form": "första",
+      "sense": "first",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "första",
+          "sense": "first",
+          "stepId": "step.weather-and-dates.date-ordinals",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-andra-90b0d7a4",
+      "form": "andra",
+      "sense": "second day as ordinal",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "andra",
+          "sense": "second day as ordinal",
+          "stepId": "step.weather-and-dates.date-ordinals",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-tredje-aa59847b",
+      "form": "tredje",
+      "sense": "third",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "tredje",
+          "sense": "third",
+          "stepId": "step.weather-and-dates.date-ordinals",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-maj-55efad41",
+      "form": "maj",
+      "sense": "May as a month name",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "maj",
+          "sense": "May as a month name",
+          "stepId": "step.weather-and-dates.date-months",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-juni-05a81aa2",
+      "form": "juni",
+      "sense": "June as a month name",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "juni",
+          "sense": "June as a month name",
+          "stepId": "step.weather-and-dates.date-months",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-nasta-ceef0b50",
+      "form": "nästa",
+      "sense": "next day as calendar label",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "nästa",
+          "sense": "next day as calendar label",
+          "stepId": "step.weather-and-dates.date-ordinals",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-ute-1ea126c6",
+      "form": "ute",
+      "sense": "located outside",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "ute",
+          "sense": "located outside",
+          "stepId": "step.weather-and-dates.static-map",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-inne-03a2139a",
+      "form": "inne",
+      "sense": "located inside",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "inne",
+          "sense": "located inside",
+          "stepId": "step.weather-and-dates.static-map",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-hit-22be2294",
+      "form": "hit",
+      "sense": "toward the speaker’s reference point",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "hit",
+          "sense": "toward the speaker’s reference point",
+          "stepId": "step.weather-and-dates.endpoints",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-dit-55d485c4",
+      "form": "dit",
+      "sense": "toward another place",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "dit",
+          "sense": "toward another place",
+          "stepId": "step.weather-and-dates.endpoints",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-hem-baadb5df",
+      "form": "hem",
+      "sense": "going home",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "hem",
+          "sense": "going home",
+          "stepId": "step.weather-and-dates.endpoints",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-in-c4be1427",
+      "form": "in",
+      "sense": "toward the inside",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "in",
+          "sense": "toward the inside",
+          "stepId": "step.weather-and-dates.endpoint-reference",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-ut-bdca74e3",
+      "form": "ut",
+      "sense": "toward the outside",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "ut",
+          "sense": "toward the outside",
+          "stepId": "step.weather-and-dates.endpoint-reference",
+          "role": "recognition"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "grammar.weather-and-dates.weather-det",
+      "expression": "Det är varmt.",
+      "english": "Talk about the weather with det and the supplied neuter form.",
+      "role": "production"
+    },
+    {
+      "id": "grammar.weather-and-dates.calendar-date",
+      "expression": "den tredje juni",
+      "english": "Use den with an ordinal and month for a specific date.",
+      "role": "production"
+    },
+    {
+      "id": "grammar.weather-and-dates.destination",
+      "expression": "här → hit",
+      "english": "Choose the word for the destination when there is movement.",
+      "role": "production"
+    }
+  ],
+  "phrases": [],
+  "reviewBank": [],
+  "participation": {},
+  "completion": {
+    "heading": "Weather and dates",
+    "body": "You practised using forecasts, dates and locations to change a plan. Unit 12 is complete.",
+    "fresh": "You read the forecast, chose a feasible change and independently sent the new date and place.",
+    "independentTurns": [
+      {
+        "turn": "rescheduling-ordinal",
+        "copy": "You wrote an ordinal for a different date."
+      },
+      {
+        "turn": "rescheduling-direction",
+        "dimension": "Directional word",
+        "copy": "You used the directional word from the stated viewpoint."
+      }
+    ]
+  },
+  "reuseVocabulary": [
+    "sv-dar-3ed1da43",
+    "sv-ga-0dffbd99",
+    "sv-har-29eb189e",
+    "sv-hemma-10a61d0c",
+    "sv-komma-049d99ec",
+    "sv-men-154f6e0c",
+    "sv-tid-417847e0",
+    "sv-vanta-c409e478",
+    "sv-vara-a02d9458"
+  ],
+  "reusePhrases": [],
+  "teachingFormExtensions": {
+    "sv-vanta-c409e478": [
+      {
+        "form": "väntar",
+        "sense": "wait at the meeting place",
+        "stepId": "step.weather-and-dates.static-map",
+        "role": "production"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "lesson.weather-and-dates.read-a-forecast",
+      "title": "Read a short forecast",
+      "objective": "Choose a suitable day from a short written forecast.",
+      "minutes": [
+        12,
+        12
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.sharing-experiences.exchange-a-memory"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised reading forecasts and writing short weather statements."
+      },
+      "steps": [
+        {
+          "id": "step.weather-and-dates.forecast-labels",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Forecasts often use short labels. Read regn for rain and sol for sunshine. Väder and vädret both refer to weather."
+            },
+            {
+              "kind": "example",
+              "text": "Väder · fredag: regn. Lördag: sol.",
+              "translation": "Weather · Friday: rain. Saturday: sunshine."
+            },
+            {
+              "kind": "example",
+              "text": "Vädret på fredag.",
+              "translation": "The weather on Friday."
+            }
+          ],
+          "linked": [
+            "sv-regn-91cffd9c",
+            "sv-sol-fe751b17",
+            "sv-vader-49d35b3e"
+          ],
+          "encounters": [
+            "sv-regn-91cffd9c",
+            "sv-sol-fe751b17",
+            "sv-vader-49d35b3e"
+          ]
+        },
+        {
+          "id": "step.weather-and-dates.weather-sentences",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "In these weather statements, det is the subject. Use varmt or kallt in the pattern Det är … . Blir means “will be” in the supplied example."
+            },
+            {
+              "kind": "example",
+              "text": "Det är kallt på fredag.",
+              "translation": "It’s cold on Friday."
+            },
+            {
+              "kind": "example",
+              "text": "På lördag blir det varmt.",
+              "translation": "It will be warm on Saturday."
+            },
+            {
+              "kind": "example",
+              "text": "Det är varmt på lördag.",
+              "translation": "It’s warm on Saturday."
+            }
+          ],
+          "linked": [
+            "sv-varm-7fc557fa",
+            "sv-kall-4b38a27a",
+            "grammar.weather-and-dates.weather-det"
+          ],
+          "encounters": [
+            "sv-varm-7fc557fa",
+            "sv-kall-4b38a27a",
+            "grammar.weather-and-dates.weather-det"
+          ]
+        },
+        {
+          "id": "step.weather-and-dates.forecast-activity",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.forecast-activity"
+        },
+        {
+          "id": "step.weather-and-dates.forecast-gloss",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.forecast-gloss"
+        },
+        {
+          "id": "step.weather-and-dates.forecast-words",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.forecast-words"
+        },
+        {
+          "id": "step.weather-and-dates.forecast-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.forecast-build"
+        },
+        {
+          "id": "step.weather-and-dates.forecast-label-regn",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.forecast-label-regn"
+        },
+        {
+          "id": "step.weather-and-dates.forecast-label-sol",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.forecast-label-sol"
+        },
+        {
+          "id": "step.weather-and-dates.forecast-write-warm",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.forecast-write-warm"
+        },
+        {
+          "id": "step.weather-and-dates.forecast-write-cold",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.forecast-write-cold"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.weather-and-dates.forecast-activity",
+          "lessonId": "lesson.weather-and-dates.read-a-forecast",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Both days are free. The group wants sunshine for outdoor painting. Which day suits them?",
+          "stimulus": "Fredag · regn och kallt\nLördag · sol och varmt",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-regn-91cffd9c",
+            "sv-sol-fe751b17",
+            "sv-varm-7fc557fa",
+            "sv-kall-4b38a27a"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Saturday is the sunny day.",
+            "notSure": "Saturday is the sunny day.",
+            "specific": {
+              "a": "Regn means rain.",
+              "c": "The forecast gives sun on just one day."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "forecast-choice",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Friday"
+            },
+            {
+              "id": "b",
+              "text": "Saturday"
+            },
+            {
+              "id": "c",
+              "text": "Either day"
+            }
+          ]
+        },
+        {
+          "id": "ex.weather-and-dates.forecast-gloss",
+          "lessonId": "lesson.weather-and-dates.read-a-forecast",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which weather should this visitor prepare for?",
+          "stimulus": "Det regnar. (It’s raining.)",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-regn-91cffd9c"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Det regnar means it is raining.",
+            "notSure": "Det regnar means it is raining.",
+            "specific": {
+              "b": "The shared gloss identifies rain."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Rain"
+            },
+            {
+              "id": "b",
+              "text": "Sun"
+            }
+          ],
+          "suppliedCue": true
+        },
+        {
+          "id": "ex.weather-and-dates.forecast-words",
+          "lessonId": "lesson.weather-and-dates.read-a-forecast",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Match the forecast labels to their meanings.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "p0",
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "linked": [
+            "sv-regn-91cffd9c",
+            "sv-sol-fe751b17",
+            "sv-kall-4b38a27a",
+            "sv-varm-7fc557fa"
+          ],
+          "scored": [
+            "sv-regn-91cffd9c",
+            "sv-sol-fe751b17",
+            "sv-kall-4b38a27a",
+            "sv-varm-7fc557fa"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The pairs are resolved.",
+            "notSure": "Match each Swedish expression to its meaning.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "capacity": 4,
+          "pairs": [
+            {
+              "id": "p0",
+              "left": "l0",
+              "right": "r0",
+              "leftText": "regn",
+              "rightText": "rain",
+              "target": "sv-regn-91cffd9c",
+              "sense": "rain in a forecast",
+              "form": "regn",
+              "feedback": "regn — rain",
+              "confirmation": "regn — rain",
+              "reveal": "regn means rain."
+            },
+            {
+              "id": "p1",
+              "left": "l1",
+              "right": "r1",
+              "leftText": "sol",
+              "rightText": "sunshine",
+              "target": "sv-sol-fe751b17",
+              "sense": "sunshine in a forecast",
+              "form": "sol",
+              "feedback": "sol — sunshine",
+              "confirmation": "sol — sunshine",
+              "reveal": "sol means sunshine."
+            },
+            {
+              "id": "p2",
+              "left": "l2",
+              "right": "r2",
+              "leftText": "kallt",
+              "rightText": "cold",
+              "target": "sv-kall-4b38a27a",
+              "sense": "cold weather",
+              "form": "kallt",
+              "feedback": "kallt — cold",
+              "confirmation": "kallt — cold",
+              "reveal": "kallt means cold."
+            },
+            {
+              "id": "p3",
+              "left": "l3",
+              "right": "r3",
+              "leftText": "varmt",
+              "rightText": "warm",
+              "target": "sv-varm-7fc557fa",
+              "sense": "warm weather",
+              "form": "varmt",
+              "feedback": "varmt — warm",
+              "confirmation": "varmt — warm",
+              "reveal": "varmt means warm."
+            }
+          ]
+        },
+        {
+          "id": "ex.weather-and-dates.forecast-build",
+          "lessonId": "lesson.weather-and-dates.read-a-forecast",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Build the weather statement “It’s warm on Friday”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Det är varmt på fredag."
+          ],
+          "linked": [
+            "grammar.weather-and-dates.weather-det",
+            "sv-varm-7fc557fa"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Det är varmt på fredag.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "på fredag"
+            },
+            {
+              "id": "b",
+              "text": "är"
+            },
+            {
+              "id": "c",
+              "text": "varmt"
+            },
+            {
+              "id": "d",
+              "text": "Det"
+            }
+          ],
+          "sequences": [
+            [
+              "d",
+              "b",
+              "c",
+              "a"
+            ]
+          ]
+        },
+        {
+          "id": "ex.weather-and-dates.forecast-label-regn",
+          "lessonId": "lesson.weather-and-dates.read-a-forecast",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "From a new English forecast: rain. Write the Swedish weather label, without an article.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "regn"
+          ],
+          "linked": [
+            "sv-regn-91cffd9c"
+          ],
+          "scored": [
+            "sv-regn-91cffd9c"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This is the forecast label.",
+            "notSure": "regn",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "regn"
+        },
+        {
+          "id": "ex.weather-and-dates.forecast-label-sol",
+          "lessonId": "lesson.weather-and-dates.read-a-forecast",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "From a new English forecast: sunshine. Write the Swedish weather label, without an article.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "sol"
+          ],
+          "linked": [
+            "sv-sol-fe751b17"
+          ],
+          "scored": [
+            "sv-sol-fe751b17"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This is the forecast label.",
+            "notSure": "sol",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "sol"
+        },
+        {
+          "id": "ex.weather-and-dates.forecast-write-warm",
+          "lessonId": "lesson.weather-and-dates.read-a-forecast",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Tell a friend it is warm on Friday. The earlier forecasts are closed.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Det är varmt på fredag.",
+            "På fredag är det varmt."
+          ],
+          "linked": [
+            "grammar.weather-and-dates.weather-det",
+            "sv-varm-7fc557fa"
+          ],
+          "scored": [
+            "sv-varm-7fc557fa"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "That reports the right weather using det and the taught form.",
+            "notSure": "Det är varmt på fredag.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Det är varm på fredag.": "Use varmt after Det är for the weather."
+            }
+          },
+          "scoredForm": "varmt",
+          "capability": "forecast-statement"
+        },
+        {
+          "id": "ex.weather-and-dates.forecast-write-cold",
+          "lessonId": "lesson.weather-and-dates.read-a-forecast",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Tell a friend it is cold on Friday. The earlier forecasts are closed.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Det är kallt på fredag.",
+            "På fredag är det kallt."
+          ],
+          "linked": [
+            "grammar.weather-and-dates.weather-det",
+            "sv-kall-4b38a27a"
+          ],
+          "scored": [
+            "sv-kall-4b38a27a"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "That reports the right weather using det and the taught form.",
+            "notSure": "Det är kallt på fredag.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Det är kall på fredag.": "Use kallt after Det är for the weather."
+            }
+          },
+          "scoredForm": "kallt",
+          "capability": "forecast-statement"
+        }
+      ]
+    },
+    {
+      "id": "lesson.weather-and-dates.read-and-write-a-date",
+      "title": "Pass on the correct date",
+      "objective": "Pass on an exact new date after reading a scheduling notice.",
+      "minutes": [
+        13,
+        13
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.weather-and-dates.read-a-forecast"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised reading dates and writing ordinals and month names.",
+        "references": [
+          {
+            "title": "Other dates and months",
+            "lines": [
+              "4 fjärde · 5 femte · 6 sjätte",
+              "januari · februari · mars · april · maj · juni",
+              "juli · augusti · september · oktober · november · december"
+            ]
+          }
+        ]
+      },
+      "steps": [
+        {
+          "id": "step.weather-and-dates.date-ordinals",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Name the day of a month using the appropriate ordinal. The calendar today uses day 1, 2 or 3. Nästa appears in a label meaning next."
+            },
+            {
+              "kind": "example",
+              "text": "den första",
+              "translation": "the first"
+            },
+            {
+              "kind": "example",
+              "text": "den andra",
+              "translation": "the second"
+            },
+            {
+              "kind": "example",
+              "text": "den tredje",
+              "translation": "the third"
+            },
+            {
+              "kind": "example",
+              "text": "Nästa tid",
+              "translation": "Next time slot"
+            }
+          ],
+          "linked": [
+            "sv-forsta-46c0c34c",
+            "sv-andra-90b0d7a4",
+            "sv-tredje-aa59847b",
+            "sv-nasta-ceef0b50",
+            "sv-tid-417847e0"
+          ],
+          "encounters": [
+            "sv-forsta-46c0c34c",
+            "sv-andra-90b0d7a4",
+            "sv-tredje-aa59847b",
+            "sv-nasta-ceef0b50"
+          ]
+        },
+        {
+          "id": "step.weather-and-dates.date-ordinal-pairs",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.date-ordinal-pairs"
+        },
+        {
+          "id": "step.weather-and-dates.date-months",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Now add the month. Den plus an ordinal and a month specifies the day. I plus the month can give a broader period. Months are normally written with a lower-case initial in these dates."
+            },
+            {
+              "kind": "example",
+              "text": "Vi ses den tredje juni.",
+              "translation": "We’re meeting on the third of June."
+            },
+            {
+              "kind": "example",
+              "text": "Jag var där i maj.",
+              "translation": "I was there in May."
+            },
+            {
+              "kind": "example",
+              "text": "Nästa tid: den andra maj.",
+              "translation": "Next time slot: the second of May."
+            }
+          ],
+          "linked": [
+            "sv-maj-55efad41",
+            "sv-juni-05a81aa2",
+            "grammar.weather-and-dates.calendar-date",
+            "sv-tid-417847e0",
+            "sv-nasta-ceef0b50"
+          ],
+          "encounters": [
+            "sv-maj-55efad41",
+            "sv-juni-05a81aa2",
+            "grammar.weather-and-dates.calendar-date"
+          ]
+        },
+        {
+          "id": "step.weather-and-dates.date-interpret",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.date-interpret"
+        },
+        {
+          "id": "step.weather-and-dates.date-clock-refresh",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.date-clock-refresh"
+        },
+        {
+          "id": "step.weather-and-dates.date-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.date-build"
+        },
+        {
+          "id": "step.weather-and-dates.date-report",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.date-report"
+        },
+        {
+          "id": "step.weather-and-dates.date-ordinal-första",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.date-ordinal-första"
+        },
+        {
+          "id": "step.weather-and-dates.date-ordinal-andra",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.date-ordinal-andra"
+        },
+        {
+          "id": "step.weather-and-dates.date-ordinal-tredje",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.date-ordinal-tredje"
+        },
+        {
+          "id": "step.weather-and-dates.date-month-maj",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.date-month-maj"
+        },
+        {
+          "id": "step.weather-and-dates.date-month-juni",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.date-month-juni"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.weather-and-dates.date-ordinal-pairs",
+          "lessonId": "lesson.weather-and-dates.read-and-write-a-date",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Match the calendar words to day numbers.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The pairs are resolved.",
+            "notSure": "Match each Swedish expression to its meaning.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "capacity": 3,
+          "pairs": [
+            {
+              "id": "p0",
+              "left": "l0",
+              "right": "r0",
+              "leftText": "första",
+              "rightText": "day 1",
+              "target": null,
+              "sense": "first",
+              "feedback": "första — day 1",
+              "confirmation": "första — day 1",
+              "reveal": "första means day 1."
+            },
+            {
+              "id": "p1",
+              "left": "l1",
+              "right": "r1",
+              "leftText": "andra",
+              "rightText": "day 2",
+              "target": null,
+              "sense": "second",
+              "feedback": "andra — day 2",
+              "confirmation": "andra — day 2",
+              "reveal": "andra means day 2."
+            },
+            {
+              "id": "p2",
+              "left": "l2",
+              "right": "r2",
+              "leftText": "tredje",
+              "rightText": "day 3",
+              "target": null,
+              "sense": "third",
+              "feedback": "tredje — day 3",
+              "confirmation": "tredje — day 3",
+              "reveal": "tredje means day 3."
+            }
+          ]
+        },
+        {
+          "id": "ex.weather-and-dates.date-interpret",
+          "lessonId": "lesson.weather-and-dates.read-and-write-a-date",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which calendar entry matches the notice?",
+          "stimulus": "Nästa tid: den tredje juni.",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-nasta-ceef0b50",
+            "sv-tredje-aa59847b",
+            "sv-juni-05a81aa2",
+            "grammar.weather-and-dates.calendar-date"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Den tredje juni gives day 3 in June.",
+            "notSure": "Den tredje juni gives day 3 in June.",
+            "specific": {
+              "a": "Juni means June.",
+              "c": "Tredje is the ordinal here. Juni is June."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Day 3 · May"
+            },
+            {
+              "id": "b",
+              "text": "Day 3 · June"
+            },
+            {
+              "id": "c",
+              "text": "Day 6 · March"
+            }
+          ]
+        },
+        {
+          "id": "ex.weather-and-dates.date-clock-refresh",
+          "lessonId": "lesson.weather-and-dates.read-and-write-a-date",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Both appointments are in the morning. Which are their times?",
+          "stimulus": "A: klockan åtta\nB: halv nio",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Halv nio is half an hour before nine.",
+            "notSure": "Halv nio is half an hour before nine.",
+            "specific": {
+              "b": "Halv nio is before nine.",
+              "c": "The second entry is a half hour."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "08.00 and 08.30"
+            },
+            {
+              "id": "b",
+              "text": "08.00 and 09.30"
+            },
+            {
+              "id": "c",
+              "text": "08.00 and 09.00"
+            }
+          ]
+        },
+        {
+          "id": "ex.weather-and-dates.date-build",
+          "lessonId": "lesson.weather-and-dates.read-and-write-a-date",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Build the appointment reply “We’re meeting on the first of May”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vi ses den första maj."
+          ],
+          "linked": [
+            "grammar.weather-and-dates.calendar-date",
+            "sv-forsta-46c0c34c",
+            "sv-maj-55efad41"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Vi ses den första maj.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "första"
+            },
+            {
+              "id": "b",
+              "text": "maj"
+            },
+            {
+              "id": "c",
+              "text": "Vi ses"
+            },
+            {
+              "id": "d",
+              "text": "den"
+            }
+          ],
+          "sequences": [
+            [
+              "c",
+              "d",
+              "a",
+              "b"
+            ]
+          ]
+        },
+        {
+          "id": "ex.weather-and-dates.date-report",
+          "lessonId": "lesson.weather-and-dates.read-and-write-a-date",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write the appointment date. A numeric date in day/month order works. If you spell it out, use Swedish.",
+          "stimulus": "Calendar entry · Day 2 · Month June",
+          "hint": null,
+          "accepted": [
+            "den andra juni",
+            "2 juni",
+            "2/6",
+            "Vi ses den andra juni.",
+            "Vi ses 2/6."
+          ],
+          "linked": [
+            "grammar.weather-and-dates.calendar-date",
+            "sv-andra-90b0d7a4",
+            "sv-juni-05a81aa2"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The day and month identify the appointment. Only a spelled-out ordinal shows the ordinal form.",
+            "notSure": "den andra juni",
+            "specific": {
+              "3/6": "The month is right. Check the day number.",
+              "2 maj": "The day is right. Check the month name."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "pass-on-date",
+          "capabilityDimension": "Date",
+          "dimensionsByAnswer": {
+            "den andra juni": {
+              "Day": "demonstrated",
+              "Month": "demonstrated",
+              "Ordinal": "demonstrated",
+              "Date": "demonstrated"
+            },
+            "2 juni": {
+              "Day": "demonstrated",
+              "Month": "demonstrated",
+              "Ordinal": "unverified",
+              "Date": "demonstrated"
+            },
+            "2/6": {
+              "Day": "demonstrated",
+              "Month": "demonstrated",
+              "Ordinal": "unverified",
+              "Date": "demonstrated"
+            },
+            "vi ses den andra juni": {
+              "Day": "demonstrated",
+              "Month": "demonstrated",
+              "Ordinal": "demonstrated",
+              "Date": "demonstrated"
+            },
+            "vi ses 2/6": {
+              "Day": "demonstrated",
+              "Month": "demonstrated",
+              "Ordinal": "unverified",
+              "Date": "demonstrated"
+            },
+            "3/6": {
+              "Day": "difficulty",
+              "Month": "demonstrated",
+              "Ordinal": "unverified",
+              "Date": "difficulty"
+            },
+            "2 maj": {
+              "Day": "demonstrated",
+              "Month": "difficulty",
+              "Ordinal": "unverified",
+              "Date": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.weather-and-dates.date-ordinal-första",
+          "lessonId": "lesson.weather-and-dates.read-and-write-a-date",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write just the Swedish ordinal for day 1. No date or digits in this answer.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "första"
+          ],
+          "linked": [
+            "sv-forsta-46c0c34c"
+          ],
+          "scored": [
+            "sv-forsta-46c0c34c"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Första is the ordinal for day 1.",
+            "notSure": "första",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "första"
+        },
+        {
+          "id": "ex.weather-and-dates.date-ordinal-andra",
+          "lessonId": "lesson.weather-and-dates.read-and-write-a-date",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write just the Swedish ordinal for day 2. No date or digits in this answer.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "andra"
+          ],
+          "linked": [
+            "sv-andra-90b0d7a4"
+          ],
+          "scored": [
+            "sv-andra-90b0d7a4"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Andra is the ordinal for day 2.",
+            "notSure": "andra",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "andra"
+        },
+        {
+          "id": "ex.weather-and-dates.date-ordinal-tredje",
+          "lessonId": "lesson.weather-and-dates.read-and-write-a-date",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write just the Swedish ordinal for day 3. No date or digits in this answer.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "tredje"
+          ],
+          "linked": [
+            "sv-tredje-aa59847b"
+          ],
+          "scored": [
+            "sv-tredje-aa59847b"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Tredje is the ordinal for day 3.",
+            "notSure": "tredje",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "tredje"
+        },
+        {
+          "id": "ex.weather-and-dates.date-month-maj",
+          "lessonId": "lesson.weather-and-dates.read-and-write-a-date",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write the Swedish month name for May.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "maj"
+          ],
+          "linked": [
+            "sv-maj-55efad41"
+          ],
+          "scored": [
+            "sv-maj-55efad41"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "That is the Swedish month name.",
+            "notSure": "maj",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "maj"
+        },
+        {
+          "id": "ex.weather-and-dates.date-month-juni",
+          "lessonId": "lesson.weather-and-dates.read-and-write-a-date",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write the Swedish month name for June.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "juni"
+          ],
+          "linked": [
+            "sv-juni-05a81aa2"
+          ],
+          "scored": [
+            "sv-juni-05a81aa2"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "That is the Swedish month name.",
+            "notSure": "juni",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "juni"
+        }
+      ]
+    },
+    {
+      "id": "lesson.weather-and-dates.tell-where-you-are",
+      "title": "Tell someone where you are",
+      "objective": "Describe a location from a specified person’s position.",
+      "minutes": [
+        11,
+        11
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.weather-and-dates.read-and-write-a-date"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised static location reports and saying where someone is waiting."
+      },
+      "steps": [
+        {
+          "id": "step.weather-and-dates.static-map",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Start from forms you already know. Här is here for the person speaking, där is there, and hemma is at home. Inne is inside and ute is outside. In the present, väntar says someone is waiting."
+            },
+            {
+              "kind": "example",
+              "text": "Jag är inne.",
+              "translation": "I’m inside."
+            },
+            {
+              "kind": "example",
+              "text": "Jag är ute.",
+              "translation": "I’m outside."
+            },
+            {
+              "kind": "example",
+              "text": "Lo väntar där.",
+              "translation": "Lo is waiting there."
+            }
+          ],
+          "linked": [
+            "sv-inne-03a2139a",
+            "sv-ute-1ea126c6",
+            "sv-vanta-c409e478",
+            "sv-har-29eb189e",
+            "sv-dar-3ed1da43",
+            "sv-hemma-10a61d0c",
+            "sv-vara-a02d9458"
+          ],
+          "encounters": [
+            "sv-inne-03a2139a",
+            "sv-ute-1ea126c6",
+            "sv-vanta-c409e478"
+          ]
+        },
+        {
+          "id": "step.weather-and-dates.static-referent",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.static-referent"
+        },
+        {
+          "id": "step.weather-and-dates.static-labels",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.static-labels"
+        },
+        {
+          "id": "step.weather-and-dates.static-wait-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.static-wait-build"
+        },
+        {
+          "id": "step.weather-and-dates.static-write-outside",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.static-write-outside"
+        },
+        {
+          "id": "step.weather-and-dates.static-write-inside",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.static-write-inside"
+        },
+        {
+          "id": "step.weather-and-dates.static-wait-write",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.static-wait-write"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.weather-and-dates.static-referent",
+          "lessonId": "lesson.weather-and-dates.tell-where-you-are",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "You are at the entrance. Mira points to the hall and writes this message. Where is Lo?",
+          "stimulus": "Här: entrance. Där: hall.\nMira: Lo väntar där.",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-har-29eb189e",
+            "sv-dar-3ed1da43",
+            "sv-vanta-c409e478",
+            "sv-hemma-10a61d0c"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Där points to the hall in this message.",
+            "notSure": "Där points to the hall in this message.",
+            "specific": {
+              "a": "Mira points to another place.",
+              "c": "Hemma would say at home."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "At the entrance with you"
+            },
+            {
+              "id": "b",
+              "text": "At the hall"
+            },
+            {
+              "id": "c",
+              "text": "At home"
+            }
+          ]
+        },
+        {
+          "id": "ex.weather-and-dates.static-labels",
+          "lessonId": "lesson.weather-and-dates.tell-where-you-are",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Match the static messages with the locations.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The pairs are resolved.",
+            "notSure": "Match each Swedish expression to its meaning.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "capacity": 3,
+          "pairs": [
+            {
+              "id": "p0",
+              "left": "l0",
+              "right": "r0",
+              "leftText": "Jag är ute.",
+              "rightText": "Outside",
+              "target": null,
+              "sense": "outside",
+              "feedback": "Jag är ute. — Outside",
+              "confirmation": "Jag är ute. — Outside",
+              "reveal": "Jag är ute. means Outside."
+            },
+            {
+              "id": "p1",
+              "left": "l1",
+              "right": "r1",
+              "leftText": "Jag är inne.",
+              "rightText": "Inside",
+              "target": null,
+              "sense": "inside",
+              "feedback": "Jag är inne. — Inside",
+              "confirmation": "Jag är inne. — Inside",
+              "reveal": "Jag är inne. means Inside."
+            },
+            {
+              "id": "p2",
+              "left": "l2",
+              "right": "r2",
+              "leftText": "Jag är hemma.",
+              "rightText": "At home",
+              "target": null,
+              "sense": "at home",
+              "feedback": "Jag är hemma. — At home",
+              "confirmation": "Jag är hemma. — At home",
+              "reveal": "Jag är hemma. means At home."
+            }
+          ]
+        },
+        {
+          "id": "ex.weather-and-dates.static-wait-build",
+          "lessonId": "lesson.weather-and-dates.tell-where-you-are",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Say that Liv is waiting here, where you are.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Liv väntar här."
+          ],
+          "linked": [
+            "sv-har-29eb189e",
+            "sv-vanta-c409e478"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Liv väntar här.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "här"
+            },
+            {
+              "id": "b",
+              "text": "väntar"
+            },
+            {
+              "id": "c",
+              "text": "Liv"
+            }
+          ],
+          "sequences": [
+            [
+              "c",
+              "b",
+              "a"
+            ]
+          ]
+        },
+        {
+          "id": "ex.weather-and-dates.static-write-outside",
+          "lessonId": "lesson.weather-and-dates.tell-where-you-are",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "A friend asks where you are. Say in Swedish “I am outside”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag är ute."
+          ],
+          "linked": [
+            "sv-ute-1ea126c6"
+          ],
+          "scored": [
+            "sv-ute-1ea126c6"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Your message gives a static position.",
+            "notSure": "Jag är ute.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "ute"
+        },
+        {
+          "id": "ex.weather-and-dates.static-write-inside",
+          "lessonId": "lesson.weather-and-dates.tell-where-you-are",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "A friend asks where you are. Say in Swedish “I am inside”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag är inne."
+          ],
+          "linked": [
+            "sv-inne-03a2139a"
+          ],
+          "scored": [
+            "sv-inne-03a2139a"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Your message gives a static position.",
+            "notSure": "Jag är inne.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "inne"
+        },
+        {
+          "id": "ex.weather-and-dates.static-wait-write",
+          "lessonId": "lesson.weather-and-dates.tell-where-you-are",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "You are beside the entrance. Noor has not arrived. Tell them “I’m waiting here”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag väntar här."
+          ],
+          "linked": [
+            "sv-har-29eb189e",
+            "sv-vanta-c409e478"
+          ],
+          "scored": [
+            "sv-vanta-c409e478"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Väntar gives the current action and här points to your location.",
+            "notSure": "Jag väntar här.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "väntar"
+        }
+      ]
+    },
+    {
+      "id": "lesson.weather-and-dates.tell-where-you-are-going",
+      "title": "Choose the destination word",
+      "objective": "Tell a friend where someone is heading from a stated viewpoint.",
+      "minutes": [
+        13,
+        13
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.weather-and-dates.tell-where-you-are"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised choosing destination words and distinguishing them from location."
+      },
+      "steps": [
+        {
+          "id": "step.weather-and-dates.endpoints",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Read the positions first. Choose här, där or hemma for a location. Use hit towards the speaker’s place, dit towards another place, and hem towards home."
+            },
+            {
+              "kind": "example",
+              "text": "You are at the community room. Noor is at the station. Kan du komma hit?",
+              "translation": "Can you come here, to the community room?"
+            },
+            {
+              "kind": "example",
+              "text": "You are at the station. Noor is at the community room. Jag kommer dit.",
+              "translation": "I’m coming there, to the community room."
+            },
+            {
+              "kind": "example",
+              "text": "Jag är hemma. Vi går hem nu.",
+              "translation": "I’m at home. We’re going home now."
+            }
+          ],
+          "linked": [
+            "sv-hit-22be2294",
+            "sv-dit-55d485c4",
+            "sv-hem-baadb5df",
+            "grammar.weather-and-dates.destination",
+            "sv-har-29eb189e",
+            "sv-dar-3ed1da43",
+            "sv-hemma-10a61d0c"
+          ],
+          "encounters": [
+            "sv-hit-22be2294",
+            "sv-dit-55d485c4",
+            "sv-hem-baadb5df",
+            "grammar.weather-and-dates.destination"
+          ]
+        },
+        {
+          "id": "step.weather-and-dates.endpoint-reference",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Recognise these movement instructions in writing. You can compare them with the static ute and inne."
+            },
+            {
+              "kind": "example",
+              "text": "Gå in!",
+              "translation": "Go inside!"
+            },
+            {
+              "kind": "example",
+              "text": "Gå ut!",
+              "translation": "Go outside!"
+            }
+          ],
+          "linked": [
+            "sv-in-c4be1427",
+            "sv-ut-bdca74e3",
+            "sv-inne-03a2139a",
+            "sv-ute-1ea126c6"
+          ],
+          "encounters": [
+            "sv-in-c4be1427",
+            "sv-ut-bdca74e3"
+          ]
+        },
+        {
+          "id": "step.weather-and-dates.endpoint-map",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.endpoint-map"
+        },
+        {
+          "id": "step.weather-and-dates.endpoint-read",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.endpoint-read"
+        },
+        {
+          "id": "step.weather-and-dates.endpoint-change",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.endpoint-change"
+        },
+        {
+          "id": "step.weather-and-dates.endpoint-visit",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.endpoint-visit"
+        },
+        {
+          "id": "step.weather-and-dates.endpoint-write-hit",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.endpoint-write-hit"
+        },
+        {
+          "id": "step.weather-and-dates.endpoint-write-hem",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.endpoint-write-hem"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.weather-and-dates.endpoint-map",
+          "lessonId": "lesson.weather-and-dates.tell-where-you-are-going",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Match each route description with the destination word.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The pairs are resolved.",
+            "notSure": "Match each Swedish expression to its meaning.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "capacity": 3,
+          "pairs": [
+            {
+              "id": "p0",
+              "left": "l0",
+              "right": "r0",
+              "leftText": "Towards the place where the speaker is now",
+              "rightText": "hit",
+              "target": null,
+              "sense": "towards the speaker",
+              "feedback": "Towards the place where the speaker is now — hit",
+              "confirmation": "Towards the place where the speaker is now — hit",
+              "reveal": "Towards the place where the speaker is now means hit."
+            },
+            {
+              "id": "p1",
+              "left": "l1",
+              "right": "r1",
+              "leftText": "Towards the other place the speaker mentions",
+              "rightText": "dit",
+              "target": null,
+              "sense": "towards another place",
+              "feedback": "Towards the other place the speaker mentions — dit",
+              "confirmation": "Towards the other place the speaker mentions — dit",
+              "reveal": "Towards the other place the speaker mentions means dit."
+            },
+            {
+              "id": "p2",
+              "left": "l2",
+              "right": "r2",
+              "leftText": "Towards home",
+              "rightText": "hem",
+              "target": null,
+              "sense": "home as destination",
+              "feedback": "Towards home — hem",
+              "confirmation": "Towards home — hem",
+              "reveal": "Towards home means hem."
+            }
+          ]
+        },
+        {
+          "id": "ex.weather-and-dates.endpoint-read",
+          "lessonId": "lesson.weather-and-dates.tell-where-you-are-going",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "You are at the hall. The group outside sees the message **Gå in!** What does it tell them to do?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-in-c4be1427",
+            "sv-ut-bdca74e3"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "In gives the direction towards the inside.",
+            "notSure": "In gives the direction towards the inside.",
+            "specific": {
+              "b": "This is a direction to move.",
+              "c": "Hem is the direction home."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Go inside"
+            },
+            {
+              "id": "b",
+              "text": "Wait outside"
+            },
+            {
+              "id": "c",
+              "text": "Go home"
+            }
+          ]
+        },
+        {
+          "id": "ex.weather-and-dates.endpoint-change",
+          "lessonId": "lesson.weather-and-dates.tell-where-you-are-going",
+          "kind": "transform",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "The message is **Jag är hemma**. Change it to say “I’m going home now”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag går hem nu.",
+            "Nu går jag hem."
+          ],
+          "linked": [
+            "grammar.weather-and-dates.destination",
+            "sv-hem-baadb5df",
+            "sv-hemma-10a61d0c"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Movement towards home takes hem.",
+            "notSure": "Jag går hem nu.",
+            "specific": {},
+            "other": "Check the source facts and compare the model.",
+            "near": {
+              "Jag går hemma nu.": "Use hem to describe going home."
+            }
+          },
+          "preserve": "Jag …",
+          "dimensions": [
+            "Home as destination"
+          ]
+        },
+        {
+          "id": "ex.weather-and-dates.endpoint-visit",
+          "lessonId": "lesson.weather-and-dates.tell-where-you-are-going",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "You are at the station. Your friend is in the community room. Tell your friend you are coming there.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag kommer dit.",
+            "Jag ska komma dit.",
+            "Jag kommer till lokalen."
+          ],
+          "linked": [
+            "grammar.weather-and-dates.destination",
+            "sv-dit-55d485c4"
+          ],
+          "scored": [
+            "sv-dit-55d485c4"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The update gives the right destination. A named place can communicate it without showing dit.",
+            "notSure": "Jag kommer dit.",
+            "specific": {
+              "Jag kommer hit.": "You are at the station, but the destination is the community room. Use dit."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Jag kommer där.": "The reference is understandable. Use dit for movement towards that place."
+            }
+          },
+          "scoredForm": "dit",
+          "capability": "destination-update",
+          "capabilityDimension": "Destination",
+          "dimensionsByAnswer": {
+            "jag kommer dit": {
+              "Destination": "demonstrated",
+              "Directional word": "demonstrated"
+            },
+            "jag ska komma dit": {
+              "Destination": "demonstrated",
+              "Directional word": "demonstrated"
+            },
+            "jag kommer till lokalen": {
+              "Destination": "demonstrated",
+              "Directional word": "unverified"
+            },
+            "jag kommer hit": {
+              "Destination": "difficulty",
+              "Directional word": "difficulty"
+            },
+            "jag kommer där": {
+              "Destination": "demonstrated",
+              "Directional word": "difficulty"
+            }
+          },
+          "scoredDimension": "Directional word"
+        },
+        {
+          "id": "ex.weather-and-dates.endpoint-write-hit",
+          "lessonId": "lesson.weather-and-dates.tell-where-you-are-going",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "You are at a different room. Ask Noor “Can you come here?”",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Kan du komma hit?"
+          ],
+          "linked": [
+            "grammar.weather-and-dates.destination",
+            "sv-hit-22be2294"
+          ],
+          "scored": [
+            "sv-hit-22be2294"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Use the destination word when there is movement.",
+            "notSure": "Kan du komma hit?",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Kan du komma här?": "That is a static form. Choose hit for the destination."
+            }
+          },
+          "scoredForm": "hit"
+        },
+        {
+          "id": "ex.weather-and-dates.endpoint-write-hem",
+          "lessonId": "lesson.weather-and-dates.tell-where-you-are-going",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "You and your friend are leaving the station. Say “We’re going home now”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vi går hem nu.",
+            "Nu går vi hem."
+          ],
+          "linked": [
+            "grammar.weather-and-dates.destination",
+            "sv-hem-baadb5df"
+          ],
+          "scored": [
+            "sv-hem-baadb5df"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Use the destination word when there is movement.",
+            "notSure": "Vi går hem nu.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Vi går hemma nu.": "That is a static form. Choose hem for the destination."
+            }
+          },
+          "scoredForm": "hem"
+        }
+      ]
+    },
+    {
+      "id": "lesson.weather-and-dates.move-a-meeting",
+      "title": "Move a meeting because of the weather",
+      "objective": "Use a forecast and availability to agree on a new meeting date and place.",
+      "minutes": [
+        15,
+        15
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.weather-and-dates.tell-where-you-are-going"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised rescheduling and writing clear location and destination messages."
+      },
+      "steps": [
+        {
+          "id": "step.weather-and-dates.reschedule-example",
+          "kind": "example_set",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Send the factual weather reason first if useful. Give the new date and place in a second sentence."
+            },
+            {
+              "kind": "example",
+              "text": "Det är kallt i maj. Vi ses inne den tredje juni.",
+              "translation": "It’s cold in May. We’ll meet inside on the third of June."
+            }
+          ],
+          "linked": [
+            "grammar.weather-and-dates.weather-det",
+            "grammar.weather-and-dates.calendar-date",
+            "sv-kall-4b38a27a",
+            "sv-inne-03a2139a"
+          ],
+          "encounters": []
+        },
+        {
+          "id": "step.weather-and-dates.reschedule-practice",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.weather-and-dates.reschedule-practice"
+        },
+        {
+          "id": "step.weather-and-dates.weather-checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Move a meeting",
+          "instruction": "Choose the feasible plan, then confirm the agreed date and place. The final probes use different facts.",
+          "linked": [],
+          "children": [
+            "ex.weather-and-dates.meeting-primary-read",
+            "ex.weather-and-dates.meeting-primary-choose",
+            "ex.weather-and-dates.meeting-primary-confirm",
+            "ex.weather-and-dates.meeting-primary-ordinal",
+            "ex.weather-and-dates.meeting-primary-static",
+            "ex.weather-and-dates.meeting-primary-motion"
+          ],
+          "parallel": [
+            "ex.weather-and-dates.meeting-parallel-read",
+            "ex.weather-and-dates.meeting-parallel-choose",
+            "ex.weather-and-dates.meeting-parallel-confirm",
+            "ex.weather-and-dates.meeting-parallel-ordinal",
+            "ex.weather-and-dates.meeting-parallel-static",
+            "ex.weather-and-dates.meeting-parallel-motion"
+          ],
+          "routes": {
+            "primary": {
+              "id": "weather-primary",
+              "label": "Outdoor lesson"
+            },
+            "parallel": {
+              "id": "weather-parallel",
+              "label": "Walk"
+            },
+            "alternateInPractice": true
+          },
+          "freshTurns": [
+            "rescheduling-weather",
+            "rescheduling-slot",
+            "rescheduling-confirmation"
+          ],
+          "visitorRepairs": {
+            "ex.weather-and-dates.meeting-primary-confirm": {
+              "selectionId": "ex.weather-and-dates.meeting-primary-choose",
+              "person": "2 June",
+              "correction": "Continue with the feasible plan on 2 June at 18.00."
+            },
+            "ex.weather-and-dates.meeting-parallel-confirm": {
+              "selectionId": "ex.weather-and-dates.meeting-parallel-choose",
+              "person": "3 May",
+              "correction": "Continue with the feasible plan on 3 May at 14.00."
+            }
+          }
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.weather-and-dates.reschedule-practice",
+          "lessonId": "lesson.weather-and-dates.move-a-meeting",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Both people can meet at either time. The activity needs sunshine. Which slot works?",
+          "stimulus": "1 maj · regn\n2 maj · sol",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-regn-91cffd9c",
+            "sv-sol-fe751b17",
+            "sv-maj-55efad41"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The second forecast gives sunshine.",
+            "notSure": "The second forecast gives sunshine.",
+            "specific": {
+              "a": "Regn means rain."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "1 May 11.00"
+            },
+            {
+              "id": "b",
+              "text": "2 May 11.00"
+            }
+          ]
+        },
+        {
+          "id": "ex.weather-and-dates.meeting-primary-read",
+          "lessonId": "lesson.weather-and-dates.move-a-meeting",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "What does the forecast give for the original outdoor plan?",
+          "stimulus": "Outdoor lesson · 1 June at 18.00 · forecast: regn",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-regn-91cffd9c"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Regn means rain.",
+            "notSure": "Regn means rain.",
+            "specific": {
+              "b": "The label reports rain.",
+              "c": "The forecast does not give dry weather."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "rescheduling-weather",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Rain"
+            },
+            {
+              "id": "b",
+              "text": "Cold weather"
+            },
+            {
+              "id": "c",
+              "text": "Warm and dry"
+            }
+          ]
+        },
+        {
+          "id": "ex.weather-and-dates.meeting-primary-choose",
+          "lessonId": "lesson.weather-and-dates.move-a-meeting",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which alternative fits the forecast and both calendars?",
+          "stimulus": "1 June · regn · no indoor room available\n2 June · sol · both free at 18.00 only",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "grammar.weather-and-dates.calendar-date",
+            "sv-regn-91cffd9c",
+            "sv-sol-fe751b17"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The group can meet at the park on 2 June at 18.00.",
+            "notSure": "The group can meet at the park on 2 June at 18.00.",
+            "specific": {
+              "a": "The indoor option on day 1 is unavailable.",
+              "c": "Both are free at 18.00, not at 17.00."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "rescheduling-slot",
+          "choices": [
+            {
+              "id": "a",
+              "text": "1 June · 18.00 · indoors"
+            },
+            {
+              "id": "b",
+              "text": "2 June · 18.00 · park"
+            },
+            {
+              "id": "c",
+              "text": "2 June · 17.00 · park"
+            }
+          ]
+        },
+        {
+          "id": "ex.weather-and-dates.meeting-primary-confirm",
+          "lessonId": "lesson.weather-and-dates.move-a-meeting",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Send a short Swedish message with the revised date and meeting location. The time is already agreed. You may write the date in day/month figures.",
+          "stimulus": "Agreed plan · Day 2 · Month June · 18.00 (evening) · Meet by the park.",
+          "hint": null,
+          "accepted": [
+            "Vi ses vid parken den andra juni.",
+            "Vi ses vid parken 2/6.",
+            "Vi ses den andra juni vid parken.",
+            "Vi ses vid parken den andra juni kl. 18.00.",
+            "Vi ses den andra juni.",
+            "Vi ses vid parken."
+          ],
+          "linked": [
+            "grammar.weather-and-dates.calendar-date",
+            "sv-andra-90b0d7a4",
+            "sv-juni-05a81aa2"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The date and place are checked separately. Digits identify the date when its day and month are clear.",
+            "notSure": "Vi ses vid parken den andra juni.",
+            "specific": {
+              "Vi ses vid parken den första juni.": "The place and month are right. Check the agreed day.",
+              "Vi ses vid parken den andra maj.": "The day and place are right. Check the agreed month.",
+              "Vi ses inne den andra juni.": "The date is right. The group is meeting outside."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "rescheduling-confirmation",
+          "capabilityDimension": "Confirmation",
+          "dimensionsByAnswer": {
+            "vi ses vid parken den andra juni": {
+              "Day": "demonstrated",
+              "Month": "demonstrated",
+              "Place": "demonstrated",
+              "Ordinal": "demonstrated",
+              "Confirmation": "demonstrated"
+            },
+            "vi ses vid parken 2/6": {
+              "Day": "demonstrated",
+              "Month": "demonstrated",
+              "Place": "demonstrated",
+              "Ordinal": "unverified",
+              "Confirmation": "demonstrated"
+            },
+            "vi ses den andra juni vid parken": {
+              "Day": "demonstrated",
+              "Month": "demonstrated",
+              "Place": "demonstrated",
+              "Ordinal": "demonstrated",
+              "Confirmation": "demonstrated"
+            },
+            "vi ses vid parken den andra juni kl 18 00": {
+              "Day": "demonstrated",
+              "Month": "demonstrated",
+              "Place": "demonstrated",
+              "Ordinal": "demonstrated",
+              "Confirmation": "demonstrated"
+            },
+            "vi ses den andra juni": {
+              "Day": "demonstrated",
+              "Month": "demonstrated",
+              "Place": "unverified",
+              "Ordinal": "demonstrated",
+              "Confirmation": "unverified"
+            },
+            "vi ses vid parken": {
+              "Day": "unverified",
+              "Month": "unverified",
+              "Place": "demonstrated",
+              "Ordinal": "unverified",
+              "Confirmation": "unverified"
+            },
+            "vi ses vid parken den första juni": {
+              "Day": "difficulty",
+              "Month": "demonstrated",
+              "Place": "demonstrated",
+              "Ordinal": "unverified",
+              "Confirmation": "difficulty"
+            },
+            "vi ses vid parken den andra maj": {
+              "Day": "demonstrated",
+              "Month": "difficulty",
+              "Place": "demonstrated",
+              "Ordinal": "demonstrated",
+              "Confirmation": "difficulty"
+            },
+            "vi ses inne den andra juni": {
+              "Day": "demonstrated",
+              "Month": "demonstrated",
+              "Place": "difficulty",
+              "Ordinal": "demonstrated",
+              "Confirmation": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.weather-and-dates.meeting-primary-ordinal",
+          "lessonId": "lesson.weather-and-dates.move-a-meeting",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "On a different calendar, give just the Swedish ordinal for day 1. Write a word, not a figure.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "första"
+          ],
+          "linked": [
+            "sv-forsta-46c0c34c"
+          ],
+          "scored": [
+            "sv-forsta-46c0c34c"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "That is the ordinal word for the new day.",
+            "notSure": "första",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "första",
+          "capability": "rescheduling-ordinal"
+        },
+        {
+          "id": "ex.weather-and-dates.meeting-primary-static",
+          "lessonId": "lesson.weather-and-dates.move-a-meeting",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "New message: you are already at home. Say “I’m at home”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag är hemma."
+          ],
+          "linked": [
+            "sv-hemma-10a61d0c"
+          ],
+          "scored": [
+            "sv-hemma-10a61d0c"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Hemma describes where you are.",
+            "notSure": "Jag är hemma.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Jag är hem.": "Use hemma for a location."
+            }
+          },
+          "scoredForm": "hemma",
+          "capability": "rescheduling-static"
+        },
+        {
+          "id": "ex.weather-and-dates.meeting-primary-motion",
+          "lessonId": "lesson.weather-and-dates.move-a-meeting",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "New message: you are at the hall. Liv is at the park. Tell Liv you are coming there.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag kommer dit.",
+            "Jag ska komma dit.",
+            "Jag kommer till parken."
+          ],
+          "linked": [
+            "grammar.weather-and-dates.destination",
+            "sv-dit-55d485c4"
+          ],
+          "scored": [
+            "sv-dit-55d485c4"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The answer gives the intended destination. Only dit shows the requested directional word.",
+            "notSure": "Jag kommer dit.",
+            "specific": {
+              "Jag kommer hit.": "Your destination is the park, away from your current place."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Jag kommer där.": "Use dit with movement towards the other place."
+            }
+          },
+          "scoredForm": "dit",
+          "capability": "rescheduling-direction",
+          "capabilityDimension": "Destination",
+          "dimensionsByAnswer": {
+            "jag kommer dit": {
+              "Destination": "demonstrated",
+              "Directional word": "demonstrated"
+            },
+            "jag ska komma dit": {
+              "Destination": "demonstrated",
+              "Directional word": "demonstrated"
+            },
+            "jag kommer till parken": {
+              "Destination": "demonstrated",
+              "Directional word": "unverified"
+            },
+            "jag kommer där": {
+              "Destination": "demonstrated",
+              "Directional word": "difficulty"
+            },
+            "jag kommer hit": {
+              "Destination": "difficulty",
+              "Directional word": "difficulty"
+            }
+          },
+          "scoredDimension": "Directional word"
+        },
+        {
+          "id": "ex.weather-and-dates.meeting-parallel-read",
+          "lessonId": "lesson.weather-and-dates.move-a-meeting",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "What does the forecast give for the original outdoor plan?",
+          "stimulus": "Walk · 2 May at 14.00 · forecast: kallt",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-kall-4b38a27a"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Kallt means cold weather.",
+            "notSure": "Kallt means cold weather.",
+            "specific": {
+              "a": "Kallt describes temperature.",
+              "c": "Varmt means warm. This forecast says kallt."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "rescheduling-weather",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Rain"
+            },
+            {
+              "id": "b",
+              "text": "Cold weather"
+            },
+            {
+              "id": "c",
+              "text": "Warm and dry"
+            }
+          ]
+        },
+        {
+          "id": "ex.weather-and-dates.meeting-parallel-choose",
+          "lessonId": "lesson.weather-and-dates.move-a-meeting",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which alternative fits the forecast and both calendars?",
+          "stimulus": "1 May · kallt · both free\n2 May at 14.00 · kallt\n3 May at 14.00 · varmt · both free",
+          "hint": null,
+          "accepted": [
+            "c"
+          ],
+          "linked": [
+            "grammar.weather-and-dates.calendar-date",
+            "sv-kall-4b38a27a",
+            "sv-varm-7fc557fa"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Both are free on 3 May at 14.00. The forecast is warm.",
+            "notSure": "Both are free on 3 May at 14.00. The forecast is warm.",
+            "specific": {
+              "a": "This date is also too cold for the walk.",
+              "b": "This is the original cold-weather slot."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "rescheduling-slot",
+          "choices": [
+            {
+              "id": "a",
+              "text": "1 May · 14.00 · outside"
+            },
+            {
+              "id": "b",
+              "text": "2 May · 14.00 · outside"
+            },
+            {
+              "id": "c",
+              "text": "3 May · 14.00 · outside"
+            }
+          ]
+        },
+        {
+          "id": "ex.weather-and-dates.meeting-parallel-confirm",
+          "lessonId": "lesson.weather-and-dates.move-a-meeting",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Send a short Swedish message with the revised date and meeting location. The time is already agreed. You may write the date in day/month figures.",
+          "stimulus": "Agreed plan · Day 3 · Month May · 14.00 (afternoon) · Meet outside in front of the community room.",
+          "hint": null,
+          "accepted": [
+            "Vi ses ute den tredje maj.",
+            "Vi ses ute 3/5.",
+            "Vi ses den tredje maj ute.",
+            "Vi ses ute den tredje maj kl. 14.00.",
+            "Vi ses den tredje maj.",
+            "Vi ses ute."
+          ],
+          "linked": [
+            "grammar.weather-and-dates.calendar-date",
+            "sv-tredje-aa59847b",
+            "sv-maj-55efad41"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The date and place are checked separately. Digits identify the date when its day and month are clear.",
+            "notSure": "Vi ses ute den tredje maj.",
+            "specific": {
+              "Vi ses ute den andra maj.": "The place and month are right. Check the agreed day.",
+              "Vi ses ute den tredje juni.": "The day and place are right. Check the agreed month.",
+              "Vi ses inne den tredje maj.": "The date is right. The group is meeting outside."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "rescheduling-confirmation",
+          "capabilityDimension": "Confirmation",
+          "dimensionsByAnswer": {
+            "vi ses ute den tredje maj": {
+              "Day": "demonstrated",
+              "Month": "demonstrated",
+              "Place": "demonstrated",
+              "Ordinal": "demonstrated",
+              "Confirmation": "demonstrated"
+            },
+            "vi ses ute 3/5": {
+              "Day": "demonstrated",
+              "Month": "demonstrated",
+              "Place": "demonstrated",
+              "Ordinal": "unverified",
+              "Confirmation": "demonstrated"
+            },
+            "vi ses den tredje maj ute": {
+              "Day": "demonstrated",
+              "Month": "demonstrated",
+              "Place": "demonstrated",
+              "Ordinal": "demonstrated",
+              "Confirmation": "demonstrated"
+            },
+            "vi ses ute den tredje maj kl 14 00": {
+              "Day": "demonstrated",
+              "Month": "demonstrated",
+              "Place": "demonstrated",
+              "Ordinal": "demonstrated",
+              "Confirmation": "demonstrated"
+            },
+            "vi ses den tredje maj": {
+              "Day": "demonstrated",
+              "Month": "demonstrated",
+              "Place": "unverified",
+              "Ordinal": "demonstrated",
+              "Confirmation": "unverified"
+            },
+            "vi ses ute": {
+              "Day": "unverified",
+              "Month": "unverified",
+              "Place": "demonstrated",
+              "Ordinal": "unverified",
+              "Confirmation": "unverified"
+            },
+            "vi ses ute den andra maj": {
+              "Day": "difficulty",
+              "Month": "demonstrated",
+              "Place": "demonstrated",
+              "Ordinal": "unverified",
+              "Confirmation": "difficulty"
+            },
+            "vi ses ute den tredje juni": {
+              "Day": "demonstrated",
+              "Month": "difficulty",
+              "Place": "demonstrated",
+              "Ordinal": "demonstrated",
+              "Confirmation": "difficulty"
+            },
+            "vi ses inne den tredje maj": {
+              "Day": "demonstrated",
+              "Month": "demonstrated",
+              "Place": "difficulty",
+              "Ordinal": "demonstrated",
+              "Confirmation": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.weather-and-dates.meeting-parallel-ordinal",
+          "lessonId": "lesson.weather-and-dates.move-a-meeting",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "On a different calendar, give just the Swedish ordinal for day 2. Write a word, not a figure.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "andra"
+          ],
+          "linked": [
+            "sv-andra-90b0d7a4"
+          ],
+          "scored": [
+            "sv-andra-90b0d7a4"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "That is the ordinal word for the new day.",
+            "notSure": "andra",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "andra",
+          "capability": "rescheduling-ordinal"
+        },
+        {
+          "id": "ex.weather-and-dates.meeting-parallel-static",
+          "lessonId": "lesson.weather-and-dates.move-a-meeting",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "New message: the visit is over and you are already inside the hall. Say “I’m inside”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag är inne."
+          ],
+          "linked": [
+            "sv-inne-03a2139a"
+          ],
+          "scored": [
+            "sv-inne-03a2139a"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Inne describes where you are.",
+            "notSure": "Jag är inne.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Jag är in.": "Use inne for a location."
+            }
+          },
+          "scoredForm": "inne",
+          "capability": "rescheduling-static"
+        },
+        {
+          "id": "ex.weather-and-dates.meeting-parallel-motion",
+          "lessonId": "lesson.weather-and-dates.move-a-meeting",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "New message: you are at the hall. Liv is at the park. Ask Liv “Can you come here?” so they come to your hall.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Kan du komma hit?",
+            "Kan du komma till hallen?",
+            "Kom hit!"
+          ],
+          "linked": [
+            "grammar.weather-and-dates.destination",
+            "sv-hit-22be2294"
+          ],
+          "scored": [
+            "sv-hit-22be2294"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The message directs Liv to your place. The word hit has its own observation.",
+            "notSure": "Kan du komma hit?",
+            "specific": {
+              "Kan du komma dit?": "You are already at the place Liv needs to come to. Use hit."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Kan du komma här?": "Use hit for movement towards your location."
+            }
+          },
+          "scoredForm": "hit",
+          "capability": "rescheduling-direction",
+          "capabilityDimension": "Destination",
+          "dimensionsByAnswer": {
+            "kan du komma hit": {
+              "Destination": "demonstrated",
+              "Directional word": "demonstrated"
+            },
+            "kan du komma till hallen": {
+              "Destination": "demonstrated",
+              "Directional word": "unverified"
+            },
+            "kom hit": {
+              "Destination": "demonstrated",
+              "Directional word": "demonstrated"
+            },
+            "kan du komma här": {
+              "Destination": "demonstrated",
+              "Directional word": "difficulty"
+            },
+            "kan du komma dit": {
+              "Destination": "difficulty",
+              "Directional word": "difficulty"
+            }
+          },
+          "scoredDimension": "Directional word"
+        }
+      ]
+    }
+  ]
+}

@@ -630,7 +630,7 @@ it.each([false, true])(
     expect(output.header).toMatchObject({
       version: 5,
       databaseVersion: 8,
-      courseRevisions: { fi: 9, sv: 10 },
+      courseRevisions: { fi: 9, sv: 11 },
     });
     const current = (await pick(output.file.uri))!;
     // Opening-only V03 snapshots carry a revision-2 envelope and original v1 cursors.
@@ -1083,7 +1083,7 @@ it.each([
     expect(output.header).toMatchObject({
       version: 5,
       databaseVersion: 8,
-      courseRevisions: { sv: 10, fi: 9 },
+      courseRevisions: { sv: 11, fi: 9 },
     });
     let candidate = (await pick(output.file.uri))!;
     if (output.header.version !== 5) throw Error('Expected current envelope');
@@ -1779,7 +1779,7 @@ it('restores a revision-9 Foundations snapshot and a pending Unit 10 seller inqu
   const tables = [...cardsTables, ...courseTables, 'contextual_review', 'word_match', 'study_time'];
   const before = inventory(restored.db, tables);
   const candidate = (await pick((await createBackup(prefs())).file.uri))!;
-  expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 10 } });
+  expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 11 } });
   await freshTarget(null);
   await restoreBackup(candidate, prefs());
   const final = await learningConnection();
@@ -1791,3 +1791,100 @@ it('restores a revision-9 Foundations snapshot and a pending Unit 10 seller inqu
   expect(exerciseAt(lesson, ready.checkpoint.stepId, ready.checkpoint.child, ready.checkpoint.variant)?.stimulus)
     .toBe('Ja, stolarna finns kvar.');
 });
+
+it('restores a Unit 10 revision-10 draft and both new routed checkpoints without losing history', async () => {
+  let connection = await learningConnection();
+  let { store, db } = connection;
+  bilingualInventory(store);
+  const all = courseLessons('sv');
+  for (const { lesson } of all.slice(0, 50))
+    walkLesson(store.course, store.course.begin('sv', lesson.id), () => false, true);
+  store.wordMatch.start('sv', { source: 'learned', size: 10 });
+  const unrelated = inventory(db, [...cardsTables, 'contextual_review', 'word_match']);
+  const unit10 = all[50].lesson;
+  const previous = walkLesson(store.course, store.course.begin('sv', unit10.id),
+    (a) => a.checkpoint.variant === 'listing-primary' && a.checkpoint.child === 1);
+  store.course.draft(previous, 'Är stolarna');
+  const historicDraft = store.course.current('sv', unit10.id)!;
+  const original = await createBackup(prefs());
+  if (original.header.version !== 5) throw Error('Expected backup envelope v5');
+  const staged = (await pick(original.file.uri))!;
+  const rewrapped = await packageSnapshot(staged.db, {
+    ...original.header,
+    courseRevisions: { fi: 9, sv: 10 },
+  });
+  const legacy = (await pick(rewrapped.file.uri))!;
+  expect(legacy.courseRevisionChanged).toBe(true);
+  await freshTarget(null);
+  await restoreBackup(legacy, prefs());
+  connection = await learningConnection();
+  store = connection.store;
+  db = connection.db;
+  expect(store.course.current('sv')).toEqual(historicDraft);
+  const foundations = store.course.foundationsEvidence('sv');
+  expect(foundations).toHaveLength(8);
+  walkLesson(store.course, historicDraft);
+
+  const serializable = [...cardsTables, ...courseTables, 'contextual_review', 'word_match', 'study_time'];
+  for (const [unitId, primary, parallel] of [
+    ['unit.sharing-experiences', 'experience-primary', 'experience-parallel'],
+    ['unit.weather-and-dates', 'weather-primary', 'weather-parallel'],
+  ] as const) {
+    const units = unitLessons('sv', unitId);
+    expect(() => store.course.begin('sv', units[4].lesson.id)).toThrow();
+    for (const { lesson } of units.slice(0, -1)) {
+      expect(store.course.recommended('sv').lesson.id).toBe(lesson.id);
+      const started = store.course.begin('sv', lesson.id);
+      expect(walkLesson(store.course, started).status).toBe('completed');
+    }
+    const last = units[4].lesson;
+    const exercise = (a: ReturnType<typeof store.course.begin>) =>
+      exerciseAt(last, a.checkpoint.stepId, a.checkpoint.child, a.checkpoint.variant)!;
+    let active = walkLesson(store.course, store.course.begin('sv', last.id),
+      (a) => a.checkpoint.variant === primary && a.checkpoint.child === (primary === 'experience-primary' ? 0 : 1));
+    expect(active.checkpoint.variant).toBe(primary);
+    const question = exercise(active);
+    if (primary === 'experience-primary') {
+      expect(question.prompt).toContain('Kvällsljus');
+      store.course.draft(active, 'Har du sett');
+      active = store.course.current('sv', last.id)!;
+      expect(active.checkpoint.draft).toBe('Har du sett');
+    }
+    store.course.act(active, { type: 'submit', raw: primary === 'experience-primary' ? 'Har du sett filmen?' : 'a' });
+    const pending = store.course.current('sv', last.id)!;
+    expect(pending.checkpoint.pending).toBe(true);
+    expect(exercise(pending).id).toBe(question.id);
+    const snapshot = inventory(db, serializable);
+    const candidate = (await pick((await createBackup(prefs())).file.uri))!;
+    expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 11 } });
+    await freshTarget(null);
+    await restoreBackup(candidate, prefs());
+    connection = await learningConnection();
+    store = connection.store;
+    db = connection.db;
+    expect(inventory(db, serializable)).toEqual(snapshot);
+    expect(store.course.current('sv', last.id)).toEqual(pending);
+    store.course.act(pending, { type: 'continue' });
+    const next = store.course.current('sv', last.id)!;
+    expect(next.checkpoint.variant).toBe(primary);
+    expect(exercise(next).stimulus).toContain(primary === 'experience-primary' ? 'Ja, jag såg den i går.' : 'Day 2 · Month June');
+    expect(walkLesson(store.course, next).status).toBe('completed');
+    const before = inventory(db, ['course_completions']);
+    const correct = store.course.begin('sv', last.id, { practice: true });
+    expect(correct.checkpoint.variant).toBe(parallel);
+    const alternate = walkLesson(store.course, correct);
+    expect(alternate.status).toBe('completed');
+    expect(store.course.freshCheckpoint(alternate)).toBe(true);
+    for (const variant of [primary, parallel]) {
+      const reveal = store.course.begin('sv', last.id, { practice: true });
+      expect(reveal.checkpoint.variant).toBe(variant);
+      expect(store.course.freshCheckpoint(walkLesson(store.course, reveal, () => false, true))).toBe(false);
+    }
+    expect(inventory(db, ['course_completions'])).toEqual(before);
+  }
+  expect(store.course.completed('sv').size).toBe(61);
+  expect(store.course.completed('fi').size).toBe(0);
+  expect(store.course.foundationsEvidence('sv')).toEqual(foundations);
+  expect(inventory(db, [...cardsTables, 'contextual_review', 'word_match'])).toEqual(unrelated);
+  expect(store.course.recommended('sv').unitId).toBe('unit.weather-and-dates');
+}, 45_000);
