@@ -84,7 +84,7 @@ export function VocabularyDetail({ item }: { item: VocabularyItem }) {
       <Type variant="eyebrow" color={colors.secondary}>
         {languages[item.languageId].name.toUpperCase()} / {item.partOfSpeech.toUpperCase()}
       </Type>
-      <Type accessibilityRole="header" variant="display" style={{ fontSize: 46, lineHeight: 52 }}>
+      <Type accessibilityRole="header" variant="display" style={{ fontSize: 42, lineHeight: 47 }}>
         {item.displayForm}
       </Type>
       <Type variant="section">{item.english}</Type>

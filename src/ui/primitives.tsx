@@ -14,9 +14,9 @@ import {
 import { useTheme } from './theme';
 
 const variants = StyleSheet.create({
-  display: { fontSize: 38, lineHeight: 40 },
-  page: { fontSize: 34, lineHeight: 38 },
-  title: { fontSize: 26, lineHeight: 30 },
+  display: { fontSize: 35, lineHeight: 38 },
+  page: { fontSize: 31, lineHeight: 35 },
+  title: { fontSize: 24, lineHeight: 28 },
   section: { fontSize: 17, lineHeight: 24 },
   body: { fontSize: 15, lineHeight: 22 },
   label: { fontSize: 15, lineHeight: 20 },
@@ -212,7 +212,7 @@ export function Wordmark({ unified = false }: { unified?: boolean }) {
       accessibilityLabel={unified ? "Vokri" : "Vokri Cards"}
       style={{ flexDirection: 'row', alignItems: 'baseline', gap: 6 }}
     >
-      <Type variant="title" style={{ fontSize: 30, lineHeight: 37 }}>
+      <Type variant="title" style={{ fontSize: 28, lineHeight: 34 }}>
         vokri
       </Type>
       {!unified && <Type variant="eyebrow" color={colors.secondary} style={{ fontSize: 10 }}>

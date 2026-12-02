@@ -1,15 +1,15 @@
 import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { openingUnit } from '@/domain/course';
-import { evaluate, normalizeResponse } from '@/domain/course/interaction';
+import { courseLessons, openingUnit } from '@/domain/course';
+import { boardPage, evaluate, exerciseAt, normalizeResponse } from '@/domain/course/interaction';
 import type { LearningLanguage } from '@/domain/languages';
 import { migrateLearning } from '@/learning/database';
 import { LearningStore } from '@/learning/store';
 import { inspectCourse } from '@/backup/course-validation';
 import { testDatabase } from './learning-db';
 import { bilingualInventory } from './backup-inventory';
-import { cardsTables, courseTables, inventory, participate } from './course-fixture';
+import { cardsTables, courseTables, inventory, participate, walkLesson } from './course-fixture';
 
 const cases: [LearningLanguage, number, string | null, string, string][] = [
   ['fi', 7, 'kiitos', 'accepted', 'independent_retrieval'],
@@ -202,3 +202,74 @@ it('preserves unsupported history and carries earlier feedback into the explicit
   inspectCourse(db);
   db.closeSync();
 });
+
+it.each(['current', 'saved pending'] as const)(
+  'preserves pair evidence and page boundaries for a %s matching board',
+  (mode) => {
+    const db = testDatabase();
+    try {
+      migrateLearning(db);
+      const { course } = new LearningStore(db, () => true);
+      const lessons = courseLessons('fi');
+      const target = lessons.findIndex(({ lesson }) => lesson.id === 'lesson.hello.first-review');
+      for (const { lesson } of lessons.slice(0, target)) walkLesson(course, course.begin('fi', lesson.id));
+      const { lesson } = lessons[target];
+      const current = () => course.current('fi', lesson.id)!;
+      const start = walkLesson(course, course.begin('fi', lesson.id), ({ checkpoint }) =>
+        exerciseAt(lesson, checkpoint.stepId, checkpoint.child)?.kind === 'matching');
+      const ex = exerciseAt(lesson, start.checkpoint.stepId, start.checkpoint.child)!;
+      if (ex.kind !== 'matching') throw Error('Expected the authored matching board.');
+      const page = boardPage(ex, start.checkpoint);
+      const resolve = (left: string) => {
+        const pair = ex.pairs.find((item) => item.left === left)!;
+        course.act(current(), { type: 'endpoint', endpoint: { side: 'left', id: pair.left } });
+        const selected = current();
+        const answer = { type: 'endpoint', endpoint: { side: 'right', id: pair.right } } as const;
+        return { selected, answer, pair };
+      };
+      const { selected, answer, pair } = resolve(page.left[0]);
+
+      db.execSync("CREATE TEMP TRIGGER fail_cursor BEFORE UPDATE ON lesson_attempts BEGIN SELECT RAISE(ABORT, 'write failed'); END;");
+      expect(() => course.act(selected, answer)).toThrow('write failed');
+      expect(current()).toEqual(selected);
+      expect(course.latest(current(), ex.id)).toBeUndefined();
+      db.execSync('DROP TRIGGER fail_cursor');
+
+      expect(course.act(selected, answer)).toMatchObject({
+        classification: 'accepted', assisted: false, pair: { id: pair.id },
+        observations: [expect.objectContaining({ target: pair.target, evidence: 'demonstrated' })],
+      });
+      expect(course.act(selected, answer)).toBeUndefined();
+      expect(current()).toMatchObject({
+        sequence: selected.sequence + 2,
+        checkpoint: { pending: false, responses: 1, board: { resolved: [pair.id] } },
+      });
+      if (mode === 'saved pending') {
+        // Recreate the legacy cursor after submission and before the learner pressed Continue.
+        db.runSync("UPDATE lesson_attempts SET sequence=sequence-1,checkpoint=json_set(checkpoint,'$.pending',json('true')) WHERE id=?", current().id);
+        inspectCourse(db);
+        expect(current().checkpoint.pending).toBe(true);
+        course.act(current(), { type: 'continue' });
+      }
+      inspectCourse(db);
+
+      for (const left of page.left.slice(1)) {
+        const { selected, answer } = resolve(left);
+        course.act(selected, answer);
+      }
+      expect(current().checkpoint.pending).toBe(false);
+      expect(course.latest(current(), ex.id)?.outcome).toMatchObject({ assisted: true, pair: { forced: true } });
+      const secondPage = boardPage(ex, current().checkpoint);
+      expect(secondPage.left).toHaveLength(ex.pairs.length - page.left.length);
+      expect(secondPage.left).not.toContain(page.left[0]);
+      for (const left of secondPage.left) {
+        const { selected, answer } = resolve(left);
+        course.act(selected, answer);
+      }
+      expect(current().checkpoint).toMatchObject({ pending: true, responses: ex.pairs.length });
+      inspectCourse(db);
+    } finally {
+      db.closeSync();
+    }
+  },
+);

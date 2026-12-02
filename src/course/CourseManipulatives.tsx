@@ -1,4 +1,12 @@
-import { Text, View, useWindowDimensions } from 'react-native';
+import { useRef, useState } from 'react';
+import {
+  Animated,
+  Text,
+  View,
+  useWindowDimensions,
+  type GestureResponderEvent,
+  type LayoutRectangle,
+} from 'react-native';
 import {
   boardPage,
   type Checkpoint,
@@ -21,66 +29,183 @@ export function emphasis(text: string) {
   );
 }
 type InteractionProps = { cp: Checkpoint; act: (action: CourseAction) => void };
+function SelectedTile({
+  text,
+  index,
+  count,
+  disabled,
+  onRemove,
+  onMove,
+  onDrop,
+  onDragChange,
+  onLayout,
+}: {
+  text: string;
+  index: number;
+  count: number;
+  disabled: boolean;
+  onRemove: () => void;
+  onMove: (to: number) => void;
+  onDrop: (dx: number, dy: number) => void;
+  onDragChange: (dragging: boolean) => void;
+  onLayout: (layout: LayoutRectangle) => void;
+}) {
+  const { colors } = useTheme();
+  const [offset] = useState(() => new Animated.ValueXY());
+  const [dragging, setDragging] = useState(false);
+  const start = useRef<{ x: number; y: number } | null>(null);
+  function displacement(event: GestureResponderEvent) {
+    const { pageX, pageY } = event.nativeEvent;
+    return start.current
+      ? { x: pageX - start.current.x, y: pageY - start.current.y }
+      : { x: 0, y: 0 };
+  }
+  function finish() {
+    start.current = null;
+    offset.setValue({ x: 0, y: 0 });
+    setDragging(false);
+    onDragChange(false);
+  }
+
+  return (
+    <Animated.View
+      onLayout={(event) => onLayout(event.nativeEvent.layout)}
+      style={{
+        flexDirection: 'row',
+        alignItems: 'center',
+        maxWidth: '100%',
+        backgroundColor: colors.selected,
+        borderColor: dragging ? colors.action : colors.fieldBorder,
+        borderWidth: 1,
+        borderRadius: 8,
+        zIndex: dragging ? 1 : 0,
+        transform: offset.getTranslateTransform(),
+      }}
+    >
+      <Control
+        accessibilityLabel={'Remove ' + text}
+        accessibilityValue={{ text: index + 1 + ' of ' + count }}
+        accessibilityActions={[
+          ...(!disabled && index > 0 ? [{ name: 'earlier', label: 'Move earlier' }] : []),
+          ...(!disabled && index < count - 1 ? [{ name: 'later', label: 'Move later' }] : []),
+        ]}
+        onAccessibilityAction={({ nativeEvent }) => {
+          if (disabled) return;
+          if (nativeEvent.actionName === 'earlier' && index > 0) onMove(index - 1);
+          if (nativeEvent.actionName === 'later' && index < count - 1) onMove(index + 1);
+        }}
+        disabled={disabled}
+        onPress={onRemove}
+        style={{ flexShrink: 1, paddingHorizontal: 10, paddingVertical: 6 }}
+      >
+        <Type variant="label" color={colors.onSelected}>
+          {text}
+        </Type>
+      </Control>
+      {!disabled && count > 1 && (
+        <View
+          onStartShouldSetResponder={() => true}
+          onResponderGrant={(event) => {
+            start.current = { x: event.nativeEvent.pageX, y: event.nativeEvent.pageY };
+            setDragging(true);
+            onDragChange(true);
+          }}
+          onResponderMove={(event) => offset.setValue(displacement(event))}
+          onResponderRelease={(event) => {
+            const { x, y } = displacement(event);
+            finish();
+            if (Math.hypot(x, y) >= 10) onDrop(x, y);
+          }}
+          onResponderTerminate={finish}
+          onResponderTerminationRequest={() => false}
+          accessible={false}
+          accessibilityElementsHidden
+          importantForAccessibility="no-hide-descendants"
+          style={{
+            minWidth: 44,
+            alignSelf: 'stretch',
+            alignItems: 'center',
+            justifyContent: 'center',
+          }}
+        >
+          <Type color={colors.onSelected}>⠿</Type>
+        </View>
+      )}
+    </Animated.View>
+  );
+}
+
 export function Construction({
   ex,
   cp,
   act,
-}: InteractionProps & { ex: Extract<Exercise, { kind: 'token_build' }> }) {
+  onDragChange,
+}: InteractionProps & {
+  ex: Extract<Exercise, { kind: 'token_build' }>;
+  onDragChange: (dragging: boolean) => void;
+}) {
   const selected = cp.tokens!;
+  const layouts = useRef(new Map<string, LayoutRectangle>());
   const { colors } = useTheme();
   const label = (id: string) => ex.tokens.find((t) => t.id === id)!.text;
   function move(from: number, to: number) {
+    if (from === to) return;
     const next = [...selected];
     next.splice(to, 0, next.splice(from, 1)[0]);
     act({ type: 'tokens', tokens: next });
+  }
+  function drop(from: number, dx: number, dy: number) {
+    const origin = layouts.current.get(selected[from]);
+    if (!origin) return;
+    const x = origin.x + origin.width / 2 + dx;
+    const y = origin.y + origin.height / 2 + dy;
+    let to = from;
+    let distance = Math.hypot(dx, dy);
+    selected.forEach((id, i) => {
+      const tile = layouts.current.get(id);
+      if (!tile) return;
+      const next = Math.hypot(x - tile.x - tile.width / 2, y - tile.y - tile.height / 2);
+      if (next < distance) {
+        to = i;
+        distance = next;
+      }
+    });
+    move(from, to);
   }
   return (
     <View style={{ gap: 12 }}>
       <Type variant="label">Your construction</Type>
       <View
         style={{
-          padding: 12,
+          flexDirection: 'row',
+          flexWrap: 'wrap',
+          gap: 8,
+          padding: 8,
           borderWidth: 1,
           borderColor: colors.fieldBorder,
           borderRadius: 10,
-          gap: 8,
         }}
       >
         {!selected.length && <Type color={colors.secondary}>Choose words from the bank.</Type>}
         {selected.map((id, i) => (
-          <View
+          <SelectedTile
             key={id}
-            style={{ flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap', gap: 4 }}
-          >
-            <Control
-              accessibilityLabel={'Remove ' + label(id)}
-              disabled={cp.pending}
-              onPress={() => act({ type: 'tokens', tokens: selected.filter((t) => t !== id) })}
-              style={{ flexGrow: 1, maxWidth: '100%' }}
-            >
-              <Type variant="section">
-                {ex.capitalizeFirst && i === 0 ? label(id).replace(/^./u, (first) => first.toUpperCase()) : label(id)}
-              </Type>
-            </Control>
-            {!cp.pending && selected.length > 1 && (
-              <>
-                <Control
-                  accessibilityLabel={'Move ' + label(id) + ' earlier'}
-                  disabled={i === 0}
-                  onPress={() => move(i, i - 1)}
-                >
-                  <Type>Earlier</Type>
-                </Control>
-                <Control
-                  accessibilityLabel={'Move ' + label(id) + ' later'}
-                  disabled={i === selected.length - 1}
-                  onPress={() => move(i, i + 1)}
-                >
-                  <Type>Later</Type>
-                </Control>
-              </>
-            )}
-          </View>
+            text={
+              ex.capitalizeFirst && i === 0
+                ? label(id).replace(/^./u, (first) => first.toUpperCase())
+                : label(id)
+            }
+            index={i}
+            count={selected.length}
+            disabled={cp.pending}
+            onRemove={() => act({ type: 'tokens', tokens: selected.filter((t) => t !== id) })}
+            onMove={(to) => move(i, to)}
+            onDrop={(dx, dy) => drop(i, dx, dy)}
+            onDragChange={onDragChange}
+            onLayout={(rect) => {
+              layouts.current.set(id, rect);
+            }}
+          />
         ))}
       </View>
       <Type variant="label">Word bank</Type>
@@ -107,51 +232,77 @@ export function MatchBoard({
   cp,
   act,
   pendingPair,
-}: InteractionProps & { ex: Matching; pendingPair?: string }) {
+  incorrect,
+}: InteractionProps & {
+  ex: Matching;
+  pendingPair?: string;
+  incorrect?: { first: { side: 'left' | 'right'; id: string }; second: string | null };
+}) {
   const { width, fontScale } = useWindowDimensions(),
-    { colors } = useTheme();
+    { colors, dark } = useTheme();
   const board = cp.board!;
   const page = boardPage(ex, cp, pendingPair);
   return (
     <View style={{ gap: 10 }}>
-      <Type variant="caption">
+      <Type variant="caption" accessibilityLiveRegion="polite">
         {board.resolved.length} of {ex.pairs.length} pairs resolved
       </Type>
       <View style={{ flexDirection: width / fontScale < 330 ? 'column' : 'row', gap: 10 }}>
         {(['left', 'right'] as const).map((side) => (
           <View key={side} style={{ flex: 1, gap: 6 }}>
-            <Type variant="label">{side === 'left' ? 'Left' : 'Right'}</Type>
             {page[side].map((id) => {
               const pair = ex.pairs.find((p) => p[side] === id)!;
               const value = side === 'left' ? pair.leftText : pair.rightText;
               const selected = board.selected?.side === side && board.selected.id === id,
                 resolved = board.resolved.includes(pair.id);
               const mark = value.match(/\*\*(.+?)\*\*/)?.[1];
-              const status = resolved ? 'Matched' : selected ? 'Selected' : '';
+              const missed =
+                incorrect &&
+                (incorrect.first.side === side ? incorrect.first.id : incorrect.second) === id;
+              const status = resolved
+                ? 'Matched'
+                : missed
+                  ? 'Incorrect pair'
+                  : selected
+                    ? 'Selected'
+                    : '';
               return (
-                <Control
-                  key={id}
-                  accessibilityLabel={[
-                    side,
-                    value.replace(/\*\*/g, ''),
-                    mark && 'highlighted ' + mark,
-                    status,
-                  ]
-                    .filter(Boolean)
-                    .join(', ')}
-                  accessibilityState={{ selected, disabled: resolved || cp.pending }}
-                  disabled={resolved || cp.pending}
-                  onPress={() => act({ type: 'endpoint', endpoint: { side, id } })}
-                  style={{
-                    padding: 10,
-                    borderWidth: selected ? 2 : 1,
-                    borderColor: selected ? colors.action : colors.fieldBorder,
-                    borderRadius: 8,
-                  }}
-                >
-                  <Type>{emphasis(value)}</Type>
-                  {!!status && <Type variant="caption">{status}</Type>}
-                </Control>
+                <View key={id} style={{ opacity: resolved ? 0.52 : 1 }}>
+                  <Control
+                    haptic="action"
+                    accessibilityLabel={[
+                      side,
+                      value.replace(/\*\*/g, ''),
+                      mark && 'highlighted ' + mark,
+                      status,
+                    ]
+                      .filter(Boolean)
+                      .join(', ')}
+                    accessibilityState={{ selected, disabled: resolved || cp.pending }}
+                    disabled={resolved || cp.pending}
+                    onPress={() => act({ type: 'endpoint', endpoint: { side, id } })}
+                    style={{
+                      padding: 10,
+                      borderWidth: 2,
+                      borderColor: missed
+                        ? dark
+                          ? '#DE9D8F'
+                          : '#9A4939'
+                        : selected
+                          ? colors.action
+                          : colors.fieldBorder,
+                      backgroundColor: selected ? colors.selected : undefined,
+                      borderRadius: 8,
+                    }}
+                  >
+                    <Type
+                      color={selected ? colors.onSelected : undefined}
+                      style={{ textAlign: 'center' }}
+                    >
+                      {emphasis(value)}
+                    </Type>
+                  </Control>
+                </View>
               );
             })}
           </View>

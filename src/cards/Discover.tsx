@@ -77,7 +77,7 @@ function DeckCard({ deck, featured = false }: { deck: CuratedDeck; featured?: bo
         <Type variant="eyebrow" color={colors.onAction}>
           A GOOD PLACE TO BEGIN
         </Type>
-        <Type variant="title" color={colors.onAction} style={{ fontSize: 30, lineHeight: 34 }}>
+        <Type variant="title" color={colors.onAction} style={{ fontSize: 28, lineHeight: 32 }}>
           {deck.title}
         </Type>
         <Type color={colors.onAction}>

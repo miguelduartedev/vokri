@@ -4,8 +4,8 @@ import { useHapticFeedback } from '@/feedback/haptics';
 import { useStudyFeedback } from '@/feedback/study-feedback';
 import { router, useFocusEffect } from 'expo-router';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { BackHandler, KeyboardAvoidingView, Platform, ScrollView, View, useWindowDimensions } from 'react-native';
-import { SafeAreaView } from 'react-native-safe-area-context';
+import { BackHandler, ScrollView, View, useWindowDimensions } from 'react-native';
+import { LearningFrame } from '@/ui/LearningFrame';
 import { collectionRoute } from './collection-controls';
 import { blankDraft, personalPrefix, type LearningItem } from '@/domain/learning/personal';
 import { getVocabularyItem } from '@/domain/vocabulary/registry';
@@ -24,7 +24,7 @@ import { useLearning, useInventory } from '@/learning/provider';
 import { Type, Button, Control, Icon, Surface } from '@/ui/primitives';
 import { useTheme } from '@/ui/theme';
 import { Flashcard, RatingActions, ratingColors } from '@/ui/flashcard';
-import { ContextualCard } from './ContextualCard';
+import { ContextualCard, contextualControls } from './ContextualCard';
 import { DirectionChoices } from '@/ui/preferences';
 import { useLearningAction } from '@/cards/study-controls';
 
@@ -191,7 +191,8 @@ export function Study({
     counter = '',
     progress = 0,
     body: ReactNode,
-    actions: ReactNode;
+    actions: ReactNode,
+    secondary: ReactNode;
   if (!session) {
     title = review
       ? count
@@ -225,7 +226,10 @@ export function Study({
         onPress={() => run(() => startSession())}
       />
     ) : review ? (
-      <Button label={returnLabel} onPress={() => leave(unifiedCaller ? undefined : { kind: 'today' })} />
+      <Button
+        label={returnLabel}
+        onPress={() => leave(unifiedCaller ? undefined : { kind: 'today' })}
+      />
     ) : (
       <Button label="Explore words" onPress={() => router.dismissTo(cardsRoutes.discover)} />
     );
@@ -233,12 +237,8 @@ export function Study({
     title = 'Leave for now?';
     stage = 'A SHORT PAUSE';
     body = <Type>Your ratings are saved. You can pick up with this card when you return.</Type>;
-    actions = (
-      <>
-        <Button variant="secondary" label="Leave session" onPress={() => leave()} />
-        <Button label="Continue studying" onPress={() => setView('study')} />
-      </>
-    );
+    secondary = <Button variant="secondary" label="Leave session" onPress={() => leave()} />;
+    actions = <Button label="Continue studying" onPress={() => setView('study')} />;
   } else if (view === 'replace') {
     title = 'Start a new session?';
     body = (
@@ -251,44 +251,42 @@ export function Study({
         )}
       </>
     );
+    secondary = (
+      <Button variant="secondary" label="Keep current session" onPress={() => setView('resume')} />
+    );
     actions = (
-      <>
-        <Button
-          variant="secondary"
-          label="Keep current session"
-          onPress={() => setView('resume')}
-        />
-        <Button
-          label={count ? 'End and start new' : 'End unfinished session'}
-          onPress={() =>
-            run(() => {
-              startSession(session.id);
-              setView('study');
-            })
-          }
-        />
-      </>
+      <Button
+        label={count ? 'End and start new' : 'End unfinished session'}
+        onPress={() =>
+          run(() => {
+            startSession(session.id);
+            setView('study');
+          })
+        }
+      />
     );
   } else if (view === 'resume' && session.phase !== 'completed') {
     title = 'Continue where you left off.';
     stage = 'PAUSED SESSION';
     body = (
       <Surface>
-        <Type variant="title">{name} {contextual.length ? 'vocabulary review' : 'flashcards'}</Type>
+        <Type variant="title">
+          {name} {contextual.length ? 'vocabulary review' : 'flashcards'}
+        </Type>
         <Type>
-          {studied} of {first.length} {review ? 'cards' : 'words'} {contextual.length ? 'attempted' : 'rated'}
+          {studied} of {first.length} {review ? 'cards' : 'words'}{' '}
+          {contextual.length ? 'attempted' : 'rated'}
         </Type>
       </Surface>
     );
+    secondary = (
+      <Button variant="secondary" label="Start a new session" onPress={() => setView('replace')} />
+    );
     actions = (
-      <>
-        <Button
-          variant="secondary"
-          label="Start a new session"
-          onPress={() => setView('replace')}
-        />
-        <Button label={contextual.length ? "Resume review" : "Resume flashcards"} onPress={() => setView('study')} />
-      </>
+      <Button
+        label={contextual.length ? 'Resume review' : 'Resume flashcards'}
+        onPress={() => setView('study')}
+      />
     );
   } else if (session.phase === 'offer') {
     title = 'A few to revisit.';
@@ -310,31 +308,33 @@ export function Study({
         </Surface>
       </>
     );
-    actions = (
-      <>
-        <Button
-          variant="secondary"
-          haptic="action"
-          label="Finish session"
-          onPress={() => run(() => {
+    secondary = (
+      <Button
+        variant="secondary"
+        haptic="action"
+        label="Finish session"
+        onPress={() =>
+          run(() => {
             if (store.chooseRevisit(language, session.id, false)) feedback('complete');
-          })}
-        />
-        <Button
-          label={
-            'Revisit ' +
-            revisits.length +
-            (review
-              ? revisits.length === 1
-                ? ' card'
-                : ' cards'
-              : revisits.length === 1
-                ? ' word'
-                : ' words')
-          }
-          onPress={() => run(() => store.chooseRevisit(language, session.id, true))}
-        />
-      </>
+          })
+        }
+      />
+    );
+    actions = (
+      <Button
+        label={
+          'Revisit ' +
+          revisits.length +
+          (review
+            ? revisits.length === 1
+              ? ' card'
+              : ' cards'
+            : revisits.length === 1
+              ? ' word'
+              : ' words')
+        }
+        onPress={() => run(() => store.chooseRevisit(language, session.id, true))}
+      />
     );
   } else if (session.phase === 'completed') {
     title =
@@ -404,14 +404,24 @@ export function Study({
         </Surface>
       </>
     );
-    actions = (
+    const moreDue = review && daily.dueWords > 0;
+    const returnButton = (
+      <Button
+        label={returnLabel}
+        variant={moreDue ? 'secondary' : 'primary'}
+        onPress={() => leave(unifiedCaller ? undefined : { kind: 'today' })}
+      />
+    );
+    actions = moreDue ? (
+      <Button
+        label="Continue reviewing"
+        onPress={() => run(() => store.continueReview(language, session.id))}
+      />
+    ) : (
+      returnButton
+    );
+    secondary = (
       <>
-        {review && daily.dueWords > 0 && (
-          <Button
-            label="Continue reviewing"
-            onPress={() => run(() => store.continueReview(language, session.id))}
-          />
-        )}
         {review && (
           <Button
             variant="secondary"
@@ -441,10 +451,7 @@ export function Study({
             onPress={() => leave(source)}
           />
         )}
-        <Button
-          label={returnLabel}
-          onPress={() => leave(unifiedCaller ? undefined : { kind: 'today' })}
-        />
+        {moreDue && returnButton}
       </>
     );
   } else if (card && contextCard) {
@@ -452,28 +459,32 @@ export function Study({
     counter = index + 1 + ' of ' + first.length;
     stage = 'REVIEW · WRITTEN EXERCISE';
     progress = (index + Number(!!contextCard.receipt)) / first.length;
-    body = (
-      <ContextualCard
-        occurrence={contextCard}
-        shown={!!card.shownAt}
-        onDraft={(value) => run(() => {
+    const contextualProps = {
+      occurrence: contextCard,
+      shown: !!card.shownAt,
+      onDraft: (value: string) =>
+        run(() => {
           interact();
           store.draftContextual(language, session.id, card, value);
-        })}
-        onSubmit={(value) => run(() => {
+        }),
+      onSubmit: (value: string | null) =>
+        run(() => {
           interact();
           store.submitContextual(language, session.id, card, value);
-        })}
-        onPractise={() => run(() => {
+        }),
+      onPractise: () =>
+        run(() => {
           interact();
           store.practiseContextual(language, session.id, card);
-        })}
-        onNext={() => run(() => {
+        }),
+      onNext: () =>
+        run(() => {
           interact();
           if (store.next(language, session.id, card)) feedback('complete');
-        })}
-      />
-    );
+        }),
+    };
+    body = <ContextualCard {...contextualProps} />;
+    ({ primary: actions, secondary } = contextualControls(contextualProps));
   } else if (card && item) {
     const total = card.pass === 'first' ? first.length : revisits.length;
     const index = (card.pass === 'first' ? first : revisits).findIndex(
@@ -546,122 +557,138 @@ export function Study({
       </>
     );
     actions = card.rating ? (
-      <Button haptic="action" label="Next card" onPress={() => run(() => {
-          interact();
-          if (store.next(language, session.id, card)) feedback('complete');
-          else tap();
-        })} />
+      <Button
+        haptic="action"
+        label="Next card"
+        onPress={() =>
+          run(() => {
+            interact();
+            if (store.next(language, session.id, card)) feedback('complete');
+            else tap();
+          })
+        }
+      />
     ) : card.revealedAt ? (
       <RatingActions
-        onRate={(rating) => run(() => {
-          interact();
-          if (store.rate(language, session.id, card, rating)) feedback(rating);
-        })}
+        onRate={(rating) =>
+          run(() => {
+            interact();
+            if (store.rate(language, session.id, card, rating)) feedback(rating);
+          })
+        }
       />
     ) : (
-      <Button haptic="action" android_disableSound label="Show answer" disabled={!card.shownAt} onPress={reveal} />
+      <Button
+        haptic="action"
+        android_disableSound
+        label="Show answer"
+        disabled={!card.shownAt}
+        onPress={reveal}
+      />
     );
   }
   return (
-    <SafeAreaView style={{ flex: 1, backgroundColor: colors.background }}>
-      <View
-        style={{
-          paddingHorizontal: 24,
-          flexDirection: 'row',
-          gap: 10,
-          alignItems: 'center',
-          minHeight: 60,
-        }}
-      >
-        <Control accessibilityLabel={contextual.length ? 'Close review' : 'Close flashcards'} onPress={back}>
-          <Icon name="close" tint={colors.ink} />
-        </Control>
-        <Type variant="label" style={{ flex: 1 }}>
-          {contextual.length ? 'Vocabulary review' : 'Flashcards'}
-        </Type>
-        {width / fontScale >= 300 && (
-          <Type variant="eyebrow">{review ? 'DUE REVIEW' : 'NEW WORDS'}</Type>
-        )}
-      </View>
-      <KeyboardAvoidingView enabled={!!contextCard} behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1 }}>
-      <ScrollView
-        ref={scroll}
-        keyboardShouldPersistTaps="handled"
-        onScrollBeginDrag={interact}
-        contentContainerStyle={{
-          flexGrow: 1,
-          paddingHorizontal: 24,
-          paddingTop: 12,
-          paddingBottom: 22,
-          gap: 18,
-        }}
-      >
-        <View
-          style={{
-            flexDirection: width / fontScale < 320 ? 'column' : 'row',
-            flexWrap: 'wrap',
-            justifyContent: 'space-between',
-            gap: 6,
-          }}
-        >
-          <Type variant="eyebrow" color={colors.secondary}>
-            {stage}
-          </Type>
-          <Type variant="caption" accessibilityLiveRegion="polite">
-            {counter}
-          </Type>
-        </View>
-        {!!counter && !(review && session?.phase === 'completed') && (
+    <LearningFrame
+      scrollRef={scroll}
+      scrollProps={{ onScrollBeginDrag: interact }}
+      primary={
+        presentError ? (
+          <Button label="Retry opening card" onPress={() => setRetry((n) => n + 1)} />
+        ) : (
+          actions
+        )
+      }
+      secondary={secondary}
+      header={
+        <>
           <View
-            accessibilityRole="progressbar"
-            accessibilityValue={{ min: 0, max: 100, now: Math.round(progress * 100) }}
-            style={{ height: 4, borderRadius: 3, backgroundColor: colors.border, marginBottom: 12 }}
-          >
-            <View
-              style={{
-                height: 4,
-                borderRadius: 3,
-                backgroundColor: colors.action,
-                width: `${progress * 100}%`,
-              }}
-            />
-          </View>
-        )}
-        {session?.phase === 'completed' && !review && (
-          <View
-            accessible={false}
-            importantForAccessibility="no"
             style={{
-              height: 48,
-              width: 48,
-              borderRadius: 24,
+              paddingHorizontal: 24,
+              flexDirection: 'row',
+              gap: 10,
               alignItems: 'center',
-              justifyContent: 'center',
-              backgroundColor: colors.selected,
+              minHeight: 60,
             }}
           >
-            <Type variant="title" color={colors.onSelected}>
-              ✓
+            <Control
+              accessibilityLabel={contextual.length ? 'Close review' : 'Close flashcards'}
+              onPress={back}
+            >
+              <Icon name="close" tint={colors.ink} />
+            </Control>
+            <Type variant="label" style={{ flex: 1 }}>
+              {contextual.length ? 'Vocabulary review' : 'Flashcards'}
             </Type>
+            {width / fontScale >= 300 && (
+              <Type variant="eyebrow">{review ? 'DUE REVIEW' : 'NEW WORDS'}</Type>
+            )}
           </View>
-        )}
-        {!!title && (
-          <Type accessibilityRole="header" variant="display">
-            {title}
+          <View style={{ paddingHorizontal: 24, gap: 6 }}>
+            <View
+              style={{
+                flexDirection: width / fontScale < 320 ? 'column' : 'row',
+                flexWrap: 'wrap',
+                justifyContent: 'space-between',
+                gap: 6,
+              }}
+            >
+              <Type variant="eyebrow" color={colors.secondary}>
+                {stage}
+              </Type>
+              {!!counter && (
+                <Type variant="caption" accessibilityLiveRegion="polite">
+                  {counter}
+                </Type>
+              )}
+            </View>
+            {!!counter && !(review && session?.phase === 'completed') && (
+              <View
+                accessibilityRole="progressbar"
+                accessibilityValue={{ min: 0, max: 100, now: Math.round(progress * 100) }}
+                style={{ height: 4, borderRadius: 3, backgroundColor: colors.border }}
+              >
+                <View
+                  style={{
+                    height: 4,
+                    borderRadius: 3,
+                    backgroundColor: colors.action,
+                    width: `${progress * 100}%`,
+                  }}
+                />
+              </View>
+            )}
+          </View>
+        </>
+      }
+    >
+      {session?.phase === 'completed' && !review && (
+        <View
+          accessible={false}
+          importantForAccessibility="no"
+          style={{
+            height: 48,
+            width: 48,
+            borderRadius: 24,
+            alignItems: 'center',
+            justifyContent: 'center',
+            backgroundColor: colors.selected,
+          }}
+        >
+          <Type variant="title" color={colors.onSelected}>
+            ✓
           </Type>
-        )}
-        {body}
-        {cards.some((c) => c.skipped) && (
-          <Type accessibilityLiveRegion="polite">A changed or unavailable entry was skipped.</Type>
-        )}
-        <View style={{ flex: 1, minHeight: 4 }} />
-        {presentError && (
-          <Button label="Retry opening card" onPress={() => setRetry((n) => n + 1)} />
-        )}
-        {!!error && <Type accessibilityRole="alert">{error}</Type>}
-        {actions}
-      </ScrollView>
-      </KeyboardAvoidingView>
-    </SafeAreaView>
+        </View>
+      )}
+      {!!title && (
+        <Type accessibilityRole="header" variant="display">
+          {title}
+        </Type>
+      )}
+      {body}
+      {cards.some((c) => c.skipped) && (
+        <Type accessibilityLiveRegion="polite">A changed or unavailable entry was skipped.</Type>
+      )}
+      {!!error && <Type accessibilityRole="alert">{error}</Type>}
+    </LearningFrame>
   );
 }
