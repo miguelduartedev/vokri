@@ -32,6 +32,7 @@ const finnish = z.strictObject({
   ...common,
   example_fi: text,
   original_frequency_rank: z.union([z.literal(''), positive]),
+  morphology: z.string(),
 });
 const swedish = z.strictObject({
   ...common,
@@ -172,12 +173,14 @@ export function adaptSource(
       const entry = assignments.get(key);
       if (!entry) throw new Error('Unmapped Finnish source identity: ' + key);
       consumed.add(key);
+      const morphology: unknown = row.morphology ? JSON.parse(row.morphology) : undefined;
       return itemSchema.parse({
         ...commonFields(row, row.example_fi),
         languageId: 'fi',
         wordId: entry.wordId,
         displayForm: row.lemma,
-        editorial: { ...unreviewed, morphology: 'not-supplied' },
+        morphology,
+        editorial: { ...unreviewed, morphology: morphology ? 'unreviewed' : 'not-supplied' },
         provenance: {
           dataset: 'finnish_2000_curated',
           originalFrequencyRank: row.original_frequency_rank || undefined,

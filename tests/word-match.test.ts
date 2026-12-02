@@ -181,6 +181,29 @@ it('recovers the frozen labels of a Swedish deck built before catalogue enrichme
   expect(store.today('sv').due).toEqual([]);
 });
 
+it('keeps Finnish deck labels frozen through a catalogue key or glossary correction', () => {
+  const pairs: MatchPair[] = [
+    { wordId: 'vocab.karsi', target: 'karsi', english: 'pen; enclosure' },
+    { wordId: 'vocab.tosi', target: 'tosi', english: 'really; true' },
+    { wordId: 'vocab.kauppa', target: 'kauppa', english: 'shop; store' },
+    { wordId: 'vocab.haluta', target: 'haluta', english: 'to want' },
+  ];
+  const started = beginMatch(pairs, { source: 'learned', size: 10 }, () => 0.6)!;
+  const roundId = 'c'.repeat(32);
+  db.runSync(
+    'INSERT INTO word_match (languageId,id,revision,deck,checkpoint) VALUES (?,?,?,?,?)',
+    'fi', roundId, 0, JSON.stringify(started.deck), JSON.stringify(started.checkpoint),
+  );
+  inspectWordMatch(db);
+  db.closeSync();
+  open();
+  const resumed = store.wordMatch.current('fi')!;
+  expect(resumed.id).toBe(roundId);
+  expect(resumed.deck.pairs).toEqual(expect.arrayContaining(pairs));
+  expect(finish(resumed).checkpoint.matched).toHaveLength(4);
+  expect(store.today('fi').due).toEqual([]);
+});
+
 it('requires four simultaneously eligible pairs and shuffles both columns independently', () => {
   const pool = fixtures.map(
     ([target, english], i): MatchPair => ({ wordId: id(i), target, english }),

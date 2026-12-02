@@ -1,5 +1,7 @@
 # Finnish 2000 Curated Vocabulary Dataset
 
+The [V11 audit and enrichment report](../../handoff/unified-vokri/v11-finnish-vocabulary-enrichment.md) documents the current morphology and spoken Finnish coverage. The curation and frequency provenance below describe the original catalogue.
+
 ## What this is
 
 `finnish_2000_curated.csv` is a pedagogically curated set of **2,000 Finnish lemmas**
@@ -34,6 +36,7 @@ Each tier contains exactly 500 unique lemmas.
 - `usefulness_score` — AI-curated pedagogical score (50–100), derived from final rank
 - `original_frequency_rank` — rank from the supplied Yle-based backbone where retained
 - `notes` — learner clarification only when useful
+- `morphology` — optional compact JSON object with the selected standard Finnish forms
 
 ## Sources and how they were used
 

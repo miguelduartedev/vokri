@@ -8,7 +8,7 @@ import {
   getVocabularyItem,
   searchVocabulary,
 } from '../src/domain/vocabulary/registry';
-import { tiers, vocabularyRefSchema } from '../src/domain/vocabulary/schema';
+import { itemSchema, tiers, vocabularyRefSchema } from '../src/domain/vocabulary/schema';
 
 test('available languages expose ranked, complete, isolated catalogues and exact filters', () => {
   expect(vocabularyLanguages).toEqual(['fi', 'sv']);
@@ -55,7 +55,7 @@ test('canonical lookup respects both halves of a reference and handles external 
 test('Finnish teaching forms and prose spellings resolve only through their intended context', () => {
   expect(getVocabularyItem(finnishCurriculumRef('vocab.haluta'))).toMatchObject({
     displayForm: 'haluta',
-    spokenForms: 'haluun; haluut',
+    spokenForms: 'haluan → haluun; haluat → haluut',
     example: { learning: 'Haluan kupin kahvia.', english: 'I want a cup of coffee.' },
   });
   expect(getVocabularyItem(finnishCurriculumRef('vocab.minä'))?.wordId).toBe('vocab.mina');
@@ -74,6 +74,60 @@ test('Finnish teaching forms and prose spellings resolve only through their inte
   ]) {
     expect(getVocabularyItem({ languageId: 'fi', wordId: 'vocab.' + word })).toBeUndefined();
   }
+});
+
+test('Finnish catalogue publishes bounded case forms, compounds, gradation and principal verb forms', () => {
+  const lookup = (wordId: string) => getVocabularyItem({ languageId: 'fi', wordId });
+  expect(lookup('vocab.kauppa')).toMatchObject({
+    morphology: {
+      kind: 'nominal', genitive: 'kaupan', partitive: 'kauppaa', plural: 'kaupat',
+      pluralPartitive: 'kauppoja', inessive: 'kaupassa', illative: 'kauppaan',
+      elative: 'kaupasta', gradation: 'pp ↔ p',
+    },
+  });
+  expect(lookup('vocab.kylä')).toMatchObject({
+    morphology: { inessive: 'kylässä', illative: 'kylään', elative: 'kylästä' },
+  });
+  expect(lookup('vocab.koti')).toMatchObject({ morphology: { illative: 'kotiin' } });
+  expect(lookup('vocab.koti')).not.toHaveProperty('morphology.inessive');
+  expect(lookup('vocab.ovikoodi')).toMatchObject({
+    morphology: { genitive: 'ovikoodin', pluralPartitive: 'ovikoodeja' },
+  });
+  expect(lookup('vocab.haluta')).toMatchObject({
+    morphology: {
+      kind: 'verb', present1: 'haluan', present3: 'haluaa', past1: 'halusin',
+      negative: 'en halua', pastParticiple: 'halunnut', verbType: 4,
+    },
+  });
+  expect(lookup('vocab.hyva')).toMatchObject({
+    morphology: { genitive: 'hyvän', partitive: 'hyvää', comparative: 'parempi', superlative: 'paras' },
+  });
+  expect(lookup('vocab.mina')).toMatchObject({
+    morphology: { kind: 'pronoun', genitive: 'minun', partitive: 'minua', allative: 'minulle', adessive: 'minulla' },
+  });
+  expect(lookup('vocab.karsi')).toMatchObject({ lemma: 'karsina' });
+});
+
+test('Finnish defective and restricted paradigms stay distinct from ordinary forms', () => {
+  const lookup = (wordId: string) => getVocabularyItem({ languageId: 'fi', wordId });
+  const milk = lookup('vocab.maito')!;
+  expect(milk).toMatchObject({ morphology: { scope: 'mass', genitive: 'maidon', partitive: 'maitoa' } });
+  expect(milk).not.toHaveProperty('morphology.plural');
+  expect(lookup('vocab.housut')).toMatchObject({
+    morphology: { scope: 'plural', pluralGenitive: 'housujen', pluralPartitive: 'housuja' },
+  });
+  expect(lookup('vocab.housut')).not.toHaveProperty('morphology.genitive');
+  expect(lookup('vocab.sataa')).toMatchObject({
+    morphology: { scope: 'impersonal', present3: 'sataa', negative: 'ei sada' },
+  });
+  expect(lookup('vocab.sataa')).not.toHaveProperty('morphology.present1');
+  expect(lookup('vocab.ei')).toMatchObject({
+    morphology: { kind: 'negativeVerb', present1: 'en', present6: 'eivät' },
+  });
+  expect(lookup('vocab.eri')).not.toHaveProperty('morphology');
+  if (milk.languageId !== 'fi') throw Error('Expected Finnish milk');
+  expect(itemSchema.safeParse({ ...milk, morphology: { ...milk.morphology, plural: 'maidot' } }).success).toBe(false);
+  expect(itemSchema.safeParse({ ...milk, partOfSpeech: 'verb' }).success).toBe(false);
 });
 
 test('Swedish articles, optional morphology, plural-only and mass forms follow the source', () => {

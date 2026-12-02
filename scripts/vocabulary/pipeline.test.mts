@@ -65,6 +65,10 @@ test('parser fails explicitly on invalid UTF-8, malformed records and unexpected
   }
 });
 
+function canonicalJson(fields: object) {
+  return JSON.stringify(fields, Object.keys(fields).sort());
+}
+
 // Reconstruct the source vocabulary columns from GENERATED records. This also checks omitted cells.
 function sourceView(item: VocabularyItem): Row {
   const shared = {
@@ -84,6 +88,7 @@ function sourceView(item: VocabularyItem): Row {
       ...shared,
       example_fi: item.example!.learning,
       original_frequency_rank: String(item.provenance.originalFrequencyRank ?? ''),
+      morphology: item.morphology ? canonicalJson(item.morphology) : '',
     };
   return {
     ...shared,
@@ -122,7 +127,10 @@ for (const language of manifest.languages) {
       assert.equal(rows.length, items.length);
       assert.equal(new Set(items.map((i) => i.wordId)).size, items.length);
       assert.equal(new Set(rows.map((r) => r.lemma.normalize('NFC'))).size, rows.length);
-      const byRank = new Map(rows.map((row) => [Number(row.rank), row]));
+      const byRank = new Map(rows.map((row) => [Number(row.rank), {
+        ...row,
+        ...(row.morphology ? { morphology: canonicalJson(JSON.parse(row.morphology)) } : {}),
+      }]));
       items.forEach((item, i) => {
         assert.equal(item.rank, i + 1);
         assert.equal(item.tier, tiers[Math.floor(i / 500)]);

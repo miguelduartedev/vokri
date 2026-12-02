@@ -52,9 +52,64 @@ const common = {
   }),
 };
 
+const optionalForm = text.optional();
+const localForms = {
+  inessive: optionalForm,
+  illative: optionalForm,
+  elative: optionalForm,
+  adessive: optionalForm,
+  allative: optionalForm,
+  ablative: optionalForm,
+};
+const finnishMorphology = z.discriminatedUnion('kind', [
+  z.strictObject({
+    kind: z.literal('nominal'),
+    scope: z.enum(['mass', 'plural']).optional(),
+    genitive: optionalForm,
+    partitive: optionalForm,
+    plural: optionalForm,
+    pluralPartitive: optionalForm,
+    pluralGenitive: optionalForm,
+    comparative: optionalForm,
+    superlative: optionalForm,
+    gradation: optionalForm,
+    ...localForms,
+  }),
+  z.strictObject({
+    kind: z.literal('verb'),
+    scope: z.literal('impersonal').optional(),
+    verbType: z.int().min(1).max(6).optional(),
+    present1: optionalForm,
+    present3: optionalForm,
+    past1: optionalForm,
+    past3: optionalForm,
+    negative: optionalForm,
+    pastParticiple: optionalForm,
+    gradation: optionalForm,
+  }),
+  z.strictObject({
+    kind: z.literal('negativeVerb'),
+    present1: text,
+    present2: text,
+    present3: text,
+    present4: text,
+    present5: text,
+    present6: text,
+  }),
+  z.strictObject({
+    kind: z.literal('pronoun'),
+    genitive: optionalForm,
+    partitive: optionalForm,
+    object: optionalForm,
+    adessive: optionalForm,
+    allative: optionalForm,
+  }),
+]);
+
 const finnish = z.strictObject({
   ...common,
   languageId: z.literal('fi'),
+  morphology: finnishMorphology.optional(),
   provenance: z.strictObject({
     dataset: z.literal('finnish_2000_curated'),
     originalFrequencyRank: z.int().positive().optional(),
@@ -93,7 +148,31 @@ const swedish = z.strictObject({
 export const itemSchema = z
   .discriminatedUnion('languageId', [finnish, swedish])
   .superRefine((item, ctx) => {
-    if (item.languageId !== 'sv') return;
+    if (item.languageId === 'fi') {
+      const forms = item.morphology;
+      if (!forms) return;
+      const pos = item.partOfSpeech;
+      const conflict =
+        (forms.kind === 'nominal' && pos !== 'noun' && pos !== 'adjective') ||
+        (forms.kind === 'pronoun' && pos !== 'pronoun') ||
+        (forms.kind === 'verb' && (pos !== 'verb' || item.lemma === 'ei')) ||
+        (forms.kind === 'negativeVerb' && (pos !== 'verb' || item.lemma !== 'ei'));
+      const invalidScope =
+        (forms.kind === 'nominal' &&
+          ((forms.scope === 'mass' && (forms.plural || forms.pluralGenitive || forms.pluralPartitive)) ||
+            (forms.scope === 'plural' && (forms.genitive || forms.partitive)) ||
+            (pos !== 'adjective' && (forms.comparative || forms.superlative)))) ||
+        (forms.kind === 'verb' && forms.scope === 'impersonal' &&
+          (forms.present1 || forms.past1 || forms.verbType));
+      if (conflict || invalidScope) {
+        ctx.addIssue({
+          code: 'custom',
+          path: ['morphology'],
+          message: 'Finnish morphology conflicts with the entry’s word class or scope',
+        });
+      }
+      return;
+    }
     for (const pos of ['noun', 'verb', 'adjective'] as const) {
       if (item[pos] && pos !== item.partOfSpeech) {
         ctx.addIssue({

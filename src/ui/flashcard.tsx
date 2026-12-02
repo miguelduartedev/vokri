@@ -3,7 +3,7 @@ import { languages } from '../domain/languages';
 import { ratings, type Direction, type Rating } from '../domain/learning/model';
 import type { LearningItem } from '../domain/learning/personal';
 import { Control, Surface, Type } from './primitives';
-import { suppliedForms } from './vocabulary';
+import { FinnishCatalogueForms, suppliedForms } from './vocabulary';
 import { useTheme } from './theme';
 
 export function Flashcard({
@@ -96,7 +96,10 @@ export function Flashcard({
         </View>
       )}
       {!!details && <Type variant="caption">{details}</Type>}
-      {item.source === 'curated' && !!item.content.spokenForms && (
+      {item.source === 'curated' && item.content.languageId === 'fi' && (
+        <FinnishCatalogueForms key={item.content.wordId + direction} item={item.content} />
+      )}
+      {item.source === 'curated' && item.content.languageId === 'sv' && !!item.content.spokenForms && (
         <Type variant="caption">Spoken · {item.content.spokenForms}</Type>
       )}
       {item.source === 'curated' && item.content.languageId === 'sv' && item.content.notes && (
