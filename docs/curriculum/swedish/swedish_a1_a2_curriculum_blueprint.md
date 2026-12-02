@@ -19,16 +19,16 @@ The [stage contracts](#stage-contracts) describe the conditions under which a le
 | Stage and proposed local ID | Units | Estimated lessons | Rivstart anchor | Decision at exit |
 |---|---:|---:|---|---|
 | 1 · A1 Foundations · `stage.a1-foundations` | 1–9 | 46 | 1–6 | Exchange personal details and distinguish a usual day from one finished event |
-| 2 · A1 Everyday Swedish · `stage.a1-everyday` | 10–16 | 42 | 7–11 | Use an ad, a timetable and a message to agree on an achievable plan |
+| 2 · A1 Extension (Everyday Swedish) · `stage.a1-everyday` | 10–16 | 34 | 7–11 | Use an ad, a timetable and a message to agree on an achievable plan |
 | 3 · A2 Building confidence · `stage.a2-confidence` | 17–24 | 48 | 12–16 | Explain a need or constraint and respond to another person's plans |
 | 4 · A2 Everyday independence · `stage.a2-independence` | 25–31 | 42 | 17–20 | Extract a practical detail, check it and relay it to someone else |
-| **Course** | **31** | **178** | **1–20** | **Evidence across several familiar situations and modes** |
+| **Course, including A2 estimates** | **31** | **170** | **1–20** | **Evidence across several familiar situations and modes** |
 
 These stage names organise Vokri instruction. The Council of Europe's A1 and A2 descriptions inform the degree of support, length and familiarity of tasks. Individual topics can occur across levels. Neither the boundaries nor completion constitute a Rivstart classification or a CEFR certificate. A learner who handles a written timetable may still need slow repetition to follow its spoken equivalent. [Council of Europe, self-assessment grid, Table 2](https://book.coe.int/en/attachment?id_attachment=1870)
 
 **Stage 1.** The [detailed Foundations blueprint](swedish_a1_foundations_curriculum_blueprint.md) separates familiar routine statements from time-first production in U4. Enter with no Swedish assumed. Use a short profile, name badge, menu or family caption to identify who, what or how much. Write a name exchange, a routine and a dated two-sentence caption from familiar words. Present-tense statements and questions, article plus noun, time-first statements and a few past forms make this possible. The [Foundations allocation](vocabulary/a1_foundations_vocabulary_allocation.md) sets 117 productive targets, 66 further recognition-only targets and 31 reusable constructions or fixed expressions, including a request to repeat. With reviewed audio, pick out a name, price or time in slow clear speech. With a partner, introduce a fictional person and repair a misunderstanding. Exit task in U9 combines a short profile and two diary entries. Change the person and time for a second attempt.
 
-**Stage 2.** Enter able to ask a direct question and say what happened on a specified day. Read a short listing, forecast, public notice and familiar route. Write a two- or three-line message giving a meeting point and changed departure. Develop plural reference, comparison, experience versus dated event, and place versus movement. Add about 172 production targets and 25 patterns for choosing, navigating and responding. With audio, identify a stop or change from a short clear announcement. Practise asking a partner to confirm it. Exit task in U16 combines a poster, timetable and chat. Judge whether the resulting meeting is possible at the stated place and time.
+**Stage 2.** The [V12A Extension blueprint](swedish_a1_extension_curriculum_blueprint.md) sets the 34-lesson written sequence, the assessment routes and the grammar dependencies. Enter after the 46 playable Foundations lessons. Use listings, short forecasts, itineraries and local notices to make a choice and send a short reply. Develop plural reference, price and size comparison, a bounded present perfect, and destination versus static location. Add 67 direct production IDs, 38 recognition IDs and five promotions. U16 combines a notice, a timetable and a staged chat. The seven master unit IDs and their chapter anchors are preserved. [Extension vocabulary ledger](vocabulary/a1_extension_vocabulary_allocation.md)
 
 **Stage 3.** Enter able to make a plan and understand a simple reason when supplied. Read an invitation, short professional email or course listing, then locate a constraint. Write a brief reply with a reason and an alternative. Build typical subordinate clauses, indirect questions, relative descriptions and time frames for work and study. Add about 216 production targets and 30 constructions for explaining, relaying and negotiating. With audio, identify the detail a speaker corrects. With a partner, answer a follow-up about availability. Exit task in U24 asks for a suitable course, one relevant qualification and an availability question. Supply institutional terms as needed.
 
@@ -150,6 +150,8 @@ The parent stage is the heading above each group. The number is display order. E
 
 
 ### Stage 2 · A1 Everyday Swedish
+
+**V12A update.** The outlines below record the Milestone 01 proposals. Use the [Extension blueprint](swedish_a1_extension_curriculum_blueprint.md) for the current lesson and assessment sequence. Its seven unit IDs follow the same order. U12 is now Weather and dates, with the wider season and calendar inventory supplied as reference rather than assessed. U15 has four lessons and consolidates reading instead of adding a grammar strand. U16 embeds the separate unit and stage checks. The new allocation replaces the earlier 172-production / 90-recognition estimate after reviewing what Foundations actually teaches. A2 retains its original planning scope.
 
 #### 10. Shopping and comparisons
 
@@ -512,19 +514,16 @@ Use the [Swedish CSV](../vocabulary/swedish_2000_curated.csv) as the primary sou
 
 ### Budget ledger
 
-**Foundations update.** The original projections in the table and unit headers below predate sense-level allocation. For Stage 1 use the [Milestone 03 unit and lesson totals](vocabulary/a1_foundations_vocabulary_allocation.md) of 117 P, 77 R introductions, 11 promotions and 183 distinct IDs. The later stages and the cumulative course figures below are original planning estimates.
+The A1 rows use the playable Foundations allocation and V12A Extension plan. The A2 rows remain estimates. P counts new production roles, including promotions. R counts new recognition introductions. Cumulative recognition-only stock equals all R introductions minus promotions to date. Distinct targets equal cumulative P plus that stock. Glossed support, proper names and phrase frames are outside this count.
 
-Stage and unit figures are planning estimates pending sense-level allocation. P is the number of **new production targets** in the stage. R is the number of **new recognition-first targets**. Promotions are a subset of P drawn from previously introduced R, including earlier units in the same stage. A directly introduced P still receives recognition practice first. The cumulative recognition-only stock equals all R introductions minus promotions to date. Distinct targets equal cumulative P plus that stock. Glossed support, proper names, repeated uses and phrase frames are outside this arithmetic.
+| Stage | Lessons | New P | New R | R promoted (in P) | Cumulative P | Cumulative recognition-only | Cumulative distinct |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 1 · Foundations baseline | 46 | 117 | 77 | 11 | 117 | 66 | 183 |
+| 2 · Extension plan | 34 | 72 | 38 | 5 | 189 | 99 | 288 |
+| 3 · A2 estimate | 48 | 216 | 114 | 40 | 405 | 173 | 578 |
+| 4 · A2 estimate | 42 | 190 | 114 | 44 | 595 | 243 | 838 |
 
-| Stage | Lessons | New P | New R | R promoted (in P) | Cumulative P | Cumulative recognition-only | Cumulative distinct | New phrase frames, approx. |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 46 | 180 | 84 | 12 | 180 | 72 | 252 | 30 |
-| 2 | 42 | 172 | 90 | 28 | 352 | 134 | 486 | 25 |
-| 3 | 48 | 216 | 114 | 40 | 568 | 208 | 776 | 30 |
-| 4 | 42 | 190 | 114 | 44 | 758 | 278 | 1,036 | 25 |
-| **Total introductions** | **178** | **758** | **402** | **124** | | | | **110** |
-
-**Why plan below 800–1,000 active lemmas?** With 178 lessons, 758 P averages 4.3 first productive targets per lesson, including check lessons. Reserving the final lesson of each unit largely for transfer leaves about 5.2 per teaching lesson. At 1,000 the latter figure approaches seven before recognition targets, chunks, inflections and retrieval of older material. Aim for about three to six new productive targets in a teaching lesson, occasionally seven with familiar referents. U19's 32 P across five teaching lessons is an upper-end case. Its last lesson should retrieve verbs already used in describing and changing a shift. If novices need a model at the later check, reduce or promote fewer targets before expanding the list. Retain the rest of the catalogue for Cards and reference. The planned 758 is a teaching commitment, not a prediction of how many words any learner will retain.
+Extension aims for two to four new productive targets in most teaching lessons, with five in the date lesson and none in checkpoints. Count unfamiliar inflections and frames alongside the headline lexical load. A2 allocations can be updated once the lesson demands are specified.
 
 **Grammar and repetition budget.** Plan one teachable form contrast per introduction lesson, one or two short model exchanges and at least one later retrieval in a different unit. Give new productive items a meaning encounter, a supported change and a retrieval without the displayed answer. Revisit after intervening lessons and again at a later practical decision. Use much of the last lesson for recombination, particularly in U9, U15, U24 and U31. If an author needs a new tense, new terminology and unfamiliar content nouns to make a single check work, simplify the situation. No numerical quota substitutes for a feasible session or a successful exchange.
 
@@ -607,7 +606,7 @@ For example, the unit reference is `(sv, unit.belongings)`. A lesson in this uni
 | Speech presented as verified | A pronunciation editor checks the audio model, intended contrast, pace, stress and transcript. Try a listen-only and a partner task. | Keep text-only awareness and label listening/speaking evidence pending. |
 | Inflated progress or level claims | Audit the scored target, modality, cues and later independent use of each exit capability. | Narrow the claim, retain separate observations and add a transfer opportunity. |
 
-**Milestone 01 self-review.** The chapter map traces 20 chapter starts. U15 and U31 reserve space for consolidation. Each unit identifies the practical check, prerequisites, language to retrieve and a deferred demand. The four stage budgets reconcile to 178 outlined lessons and 1,036 distinct planned targets after promotions. These checks establish coverage and arithmetic. Examples, timing, acceptance rules, audio, accessibility in actual activities and learner outcomes still require editorial or learner validation. The blueprint awaits independent linguistic review under the repository status `needs_review`. The Swedish blueprint lives outside the eight-specification Finnish authoring directory. [Existing vocabulary validation contract](../../architecture/vocabulary-engine-validation.md)
+**Milestone 01 self-review.** The chapter map traces 20 chapter starts. U15 and U31 reserve space for consolidation. Each unit identifies the practical check, prerequisites, language to retrieve and a deferred demand. The initial projection was 178 lessons and 1,036 distinct planned targets. The current A1 numbers and provisional course totals are in the budget ledger above. These checks establish coverage and arithmetic. Examples, timing, acceptance rules, audio, accessibility in actual activities and learner outcomes still require editorial or learner validation. The blueprint awaits independent linguistic review under the repository status `needs_review`. The Swedish blueprint lives outside the eight-specification Finnish authoring directory. [Existing vocabulary validation contract](../../architecture/vocabulary-engine-validation.md)
 
 ## Sources and attribution
 
