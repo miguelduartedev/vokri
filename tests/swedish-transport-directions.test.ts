@@ -26,11 +26,14 @@ it.each([
   expect(authored.shift()).toEqual(metadata);
   for (const { steps, exercises, ...header } of records) {
     expect(authored.shift()).toEqual(header);
+    const used: string[] = [];
     for (const step of steps) {
       expect(authored.shift()).toEqual(step);
       const uses: string[] = step.exerciseId ? [step.exerciseId] : [...step.children ?? [], ...step.parallel ?? []];
       for (const id of uses) expect(authored.shift()).toEqual(exercises.find((e: { id: string }) => e.id === id));
+      used.push(...uses);
     }
+    expect(exercises.map((e: { id: string }) => e.id).sort()).toEqual(used.sort());
   }
   expect(authored).toEqual([]);
 
