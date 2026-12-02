@@ -10,7 +10,7 @@ import {
   type Rating,
 } from '@/domain/learning/model';
 import { LearningStore } from '@/learning/store';
-import { migrateLearning } from '@/learning/database';
+import { currentLearningDatabaseVersion, migrateLearning } from '@/learning/database';
 import { testDatabase } from './learning-db';
 
 let directory: string, path: string, db: ReturnType<typeof testDatabase>, store: LearningStore;
@@ -58,7 +58,7 @@ afterEach(() => {
 it('applies migration once and preserves newer database versions', () => {
   store.enrol('fi', ['a']);
   migrateLearning(db);
-  db.execSync('PRAGMA user_version=8');
+  db.execSync('PRAGMA user_version=' + (currentLearningDatabaseVersion + 1));
   expect(() => migrateLearning(db)).toThrow(/newer app/);
   expect(store.inventory('fi').eligible).toEqual(['a']);
 });

@@ -211,7 +211,7 @@ export async function createBackup(prefs: PreferenceStore) {
       }
       const result = await packageSnapshot(file, {
         format: 'vokri-cards-backup',
-        version: 4,
+        version: 5,
         createdAt,
         databaseVersion: currentLearningDatabaseVersion,
         courseRevisions: {
@@ -253,7 +253,8 @@ export async function chooseBackup() {
             summary = await inspect(dest);
             await compareRows(source, dest, version);
             for (const table of [
-              'contextual_review',
+              'word_match',
+              ...(version < 7 ? ['contextual_review'] : []),
               ...(version < 6 ? ['study_time', 'study_clock', 'study_goal_history'] : []),
               ...(version === 4
                 ? [

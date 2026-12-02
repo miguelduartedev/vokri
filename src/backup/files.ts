@@ -74,7 +74,8 @@ export async function packageSnapshot(
     | Omit<Extract<BackupHeader, { version: 1 }>, 'databaseBytes' | 'databaseSha256'>
     | Omit<Extract<BackupHeader, { version: 2 }>, 'databaseBytes' | 'databaseSha256'>
     | Omit<Extract<BackupHeader, { version: 3 }>, 'databaseBytes' | 'databaseSha256'>
-    | Omit<Extract<BackupHeader, { version: 4 }>, 'databaseBytes' | 'databaseSha256'>,
+    | Omit<Extract<BackupHeader, { version: 4 }>, 'databaseBytes' | 'databaseSha256'>
+    | Omit<Extract<BackupHeader, { version: 5 }>, 'databaseBytes' | 'databaseSha256'>,
 ) {
   const dir = db.parentDirectory;
   const header = headerSchema.parse({

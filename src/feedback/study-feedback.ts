@@ -30,9 +30,9 @@ export function useStudyFeedback(studying: boolean) {
       sounds.current = null;
     };
   }, [soundEnabled, studying]));
-  return (cue: StudyCue) => {
+  return (cue: StudyCue, pulse: Parameters<typeof haptic>[0] = cue) => {
     if (!focused.current || AppState.currentState !== 'active') return;
-    haptic(cue);
+    haptic(pulse);
     if (soundEnabled && cue !== 'reveal') sounds.current?.play(cue);
   };
 }
