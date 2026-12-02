@@ -27,6 +27,10 @@ export const checkpointVariant = z.enum([
   'experience-parallel',
   'weather-primary',
   'weather-parallel',
+  'transport-primary',
+  'transport-parallel',
+  'directions-primary',
+  'directions-parallel',
 ]);
 const namedRoute = z.object({ id: checkpointVariant, label: text });
 const block = z.object({

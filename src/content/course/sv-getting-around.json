@@ -1,0 +1,2869 @@
+{
+  "language": "sv",
+  "courseId": "course.sv",
+  "stageId": "stage.a1-everyday",
+  "unitId": "unit.transport-choices",
+  "unitTitle": "Getting around",
+  "source": {
+    "manuscript": "docs/curriculum/swedish/authoring/unit-13-getting-around-complete-specification.md",
+    "manuscriptRevision": "1.0",
+    "contentRevision": 1,
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri content. Sequencing informed by the supplied Rivstart A1+A2 chapter 8 overview and V12A."
+  },
+  "vocabulary": [
+    {
+      "languageId": "sv",
+      "wordId": "sv-aka-c256d1f5",
+      "form": "åka",
+      "sense": "to go by transport; ride",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "åka",
+          "sense": "to go by transport; ride",
+          "stepId": "step.transport-choices.transport-models",
+          "role": "production"
+        },
+        {
+          "form": "åker",
+          "sense": "to go by transport; ride",
+          "stepId": "step.transport-choices.transport-models",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-buss-8c61d3e5",
+      "form": "en buss",
+      "sense": "bus as means of transport or vehicle",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en buss",
+          "sense": "bus as means of transport or vehicle",
+          "stepId": "step.transport-choices.transport-models",
+          "role": "production"
+        },
+        {
+          "form": "buss",
+          "sense": "bus as means of transport or vehicle",
+          "stepId": "step.transport-choices.transport-models",
+          "role": "production"
+        },
+        {
+          "form": "bussen",
+          "sense": "bus as means of transport or vehicle",
+          "stepId": "step.transport-choices.scheduled-go",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-tag-bdb877a9",
+      "form": "ett tåg",
+      "sense": "train as means of transport or vehicle",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "ett tåg",
+          "sense": "train as means of transport or vehicle",
+          "stepId": "step.transport-choices.transport-models",
+          "role": "production"
+        },
+        {
+          "form": "tåg",
+          "sense": "train as means of transport or vehicle",
+          "stepId": "step.transport-choices.transport-models",
+          "role": "production"
+        },
+        {
+          "form": "tåget",
+          "sense": "train as means of transport or vehicle",
+          "stepId": "step.transport-choices.scheduled-go",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-cykel-62138e74",
+      "form": "en cykel",
+      "sense": "bicycle as means of transport",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en cykel",
+          "sense": "bicycle as means of transport",
+          "stepId": "step.transport-choices.transport-models",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-station-9b9cd418",
+      "form": "en station",
+      "sense": "passenger station",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en station",
+          "sense": "passenger station",
+          "stepId": "step.transport-choices.departure-board",
+          "role": "production"
+        },
+        {
+          "form": "stationen",
+          "sense": "passenger station",
+          "stepId": "step.transport-choices.departure-board",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-linje-40af1323",
+      "form": "en linje",
+      "sense": "numbered transit service",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en linje",
+          "sense": "numbered transit service",
+          "stepId": "step.transport-choices.departure-board",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-avgang-dabaf45f",
+      "form": "avgång",
+      "sense": "departure",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "avgång",
+          "sense": "departure",
+          "stepId": "step.transport-choices.departure-board",
+          "role": "recognition"
+        },
+        {
+          "form": "avgångar",
+          "sense": "departure",
+          "stepId": "step.transport-choices.departure-board",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-ankomst-b5c1e0bf",
+      "form": "ankomst",
+      "sense": "arrival",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "ankomst",
+          "sense": "arrival",
+          "stepId": "step.transport-choices.departure-board",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-via-f5a87737",
+      "form": "via",
+      "sense": "through a named intermediate stop",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "via",
+          "sense": "through a named intermediate stop",
+          "stepId": "step.transport-choices.departure-board",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-hallplats-6235c679",
+      "form": "en hållplats",
+      "sense": "stop for public transport",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en hållplats",
+          "sense": "stop for public transport",
+          "stepId": "step.transport-choices.boarding-point",
+          "role": "production"
+        },
+        {
+          "form": "hållplatsen",
+          "sense": "stop for public transport",
+          "stepId": "step.transport-choices.boarding-point",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-vid-50b3735b",
+      "form": "vid",
+      "sense": "next to a landmark or stop",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "vid",
+          "sense": "next to a landmark or stop",
+          "stepId": "step.transport-choices.boarding-point",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-centrum-2b4c8492",
+      "form": "centrum",
+      "sense": "town centre as a destination",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "centrum",
+          "sense": "town centre as a destination",
+          "stepId": "step.transport-choices.boarding-point",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-byta-31172993",
+      "form": "byt",
+      "sense": "transfer to a different service",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "byt",
+          "sense": "transfer to a different service",
+          "stepId": "step.transport-choices.alighting-models",
+          "role": "production"
+        },
+        {
+          "form": "byter",
+          "sense": "transfer to a different service",
+          "stepId": "step.transport-choices.alighting-models",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-stanna-615ef7a2",
+      "form": "stannar",
+      "sense": "stop during a journey",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "stannar",
+          "sense": "stop during a journey",
+          "stepId": "step.transport-choices.alighting-models",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-av-20055672",
+      "form": "av",
+      "sense": "off as part of the read boarding contrast",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "av",
+          "sense": "off as part of the read boarding contrast",
+          "stepId": "step.transport-choices.alighting-models",
+          "role": "recognition"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "grammar.transport-choices.means",
+      "expression": "gå till fots · åka buss",
+      "english": "Say who is travelling and how.",
+      "role": "production"
+    },
+    {
+      "id": "grammar.transport-choices.scheduled-service",
+      "expression": "Bussen går 18.20.",
+      "english": "Use går for a service that is scheduled to depart.",
+      "role": "production"
+    },
+    {
+      "id": "grammar.transport-choices.boarding",
+      "expression": "Gå på bussen.",
+      "english": "Read an instruction to get on a bus.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.transport-choices.alighting",
+      "expression": "Gå av vid stationen.",
+      "english": "Say where to get off or change services.",
+      "role": "production"
+    }
+  ],
+  "phrases": [],
+  "reviewBank": [],
+  "participation": {},
+  "completion": {
+    "heading": "Getting around",
+    "body": "You practised interpreting a departure board and handing over a feasible route. Unit 13 is complete.",
+    "fresh": "You chose a feasible line and passed on its alighting stop independently.",
+    "independentTurns": [
+      {
+        "turn": "timetable-service-message",
+        "dimension": "Service form",
+        "copy": "You used the scheduled-service form for the departure."
+      }
+    ]
+  },
+  "reuseVocabulary": [
+    "sv-biljett-6072b47d",
+    "sv-ga-0dffbd99",
+    "sv-har-29eb189e",
+    "sv-hem-baadb5df",
+    "sv-resa-964d6699"
+  ],
+  "reusePhrases": [],
+  "teachingFormExtensions": {
+    "sv-ga-0dffbd99": [
+      {
+        "form": "gå",
+        "sense": "walk or go in a taught motion expression",
+        "stepId": "step.transport-choices.transport-models",
+        "role": "production"
+      },
+      {
+        "form": "går",
+        "sense": "a service runs or departs",
+        "stepId": "step.transport-choices.scheduled-go",
+        "role": "production"
+      }
+    ],
+    "sv-biljett-6072b47d": [
+      {
+        "form": "en biljett",
+        "sense": "ticket for travel",
+        "stepId": "step.transport-choices.ticket-forms",
+        "role": "production"
+      },
+      {
+        "form": "biljetten",
+        "sense": "ticket for travel",
+        "stepId": "step.transport-choices.ticket-forms",
+        "role": "production"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "lesson.transport-choices.choose-transport",
+      "title": "Choose how to travel",
+      "objective": "Tell a friend how you and another person will travel.",
+      "minutes": [
+        12,
+        12
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.weather-and-dates.move-a-meeting"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised describing travel by foot, bus or train."
+      },
+      "steps": [
+        {
+          "id": "step.transport-choices.transport-models",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Use gå for going on foot and åka for travelling by vehicle. Åker is the present form. After ska use åka or gå. In the means expressions åka buss and åka tåg, leave out the article. The ordinary labels en buss and ett tåg still use their articles."
+            },
+            {
+              "kind": "example",
+              "text": "Jag går hem.",
+              "translation": "I’m walking home."
+            },
+            {
+              "kind": "example",
+              "text": "Vi åker buss till centrum.",
+              "translation": "We’re going by bus to the town centre."
+            },
+            {
+              "kind": "example",
+              "text": "Jag ska åka buss.",
+              "translation": "I’m going to take the bus."
+            },
+            {
+              "kind": "example",
+              "text": "En buss, ett tåg, en cykel.",
+              "translation": "A bus, a train, a bicycle."
+            }
+          ],
+          "linked": [
+            "sv-aka-c256d1f5",
+            "sv-buss-8c61d3e5",
+            "sv-tag-bdb877a9",
+            "sv-cykel-62138e74",
+            "sv-ga-0dffbd99",
+            "grammar.transport-choices.means",
+            "sv-hem-baadb5df"
+          ],
+          "encounters": [
+            "sv-aka-c256d1f5",
+            "sv-buss-8c61d3e5",
+            "sv-tag-bdb877a9",
+            "sv-cykel-62138e74",
+            "sv-ga-0dffbd99",
+            "grammar.transport-choices.means"
+          ]
+        },
+        {
+          "id": "step.transport-choices.transport-choice",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.transport-choice"
+        },
+        {
+          "id": "step.transport-choices.transport-words",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.transport-words"
+        },
+        {
+          "id": "step.transport-choices.transport-train-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.transport-train-build"
+        },
+        {
+          "id": "step.transport-choices.transport-bus-label",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.transport-bus-label"
+        },
+        {
+          "id": "step.transport-choices.transport-train-label",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.transport-train-label"
+        },
+        {
+          "id": "step.transport-choices.transport-foot-plan",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.transport-foot-plan"
+        },
+        {
+          "id": "step.transport-choices.transport-plan",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.transport-plan"
+        },
+        {
+          "id": "step.transport-choices.transport-present-verb",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.transport-present-verb"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.transport-choices.transport-choice",
+          "lessonId": "lesson.transport-choices.choose-transport",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Who will go on foot?",
+          "stimulus": "Liv: Jag ska åka tåg.\nMira: Jag går hem.\nNoor: Jag ska åka buss.",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-aka-c256d1f5",
+            "sv-ga-0dffbd99",
+            "sv-tag-bdb877a9",
+            "sv-buss-8c61d3e5"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Mira says she is walking home.",
+            "notSure": "Mira says she is walking home.",
+            "specific": {
+              "a": "Liv plans to travel by train.",
+              "c": "Noor plans to travel by bus."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Liv"
+            },
+            {
+              "id": "b",
+              "text": "Mira"
+            },
+            {
+              "id": "c",
+              "text": "Noor"
+            }
+          ]
+        },
+        {
+          "id": "ex.transport-choices.transport-words",
+          "lessonId": "lesson.transport-choices.choose-transport",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Match the vehicle labels.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "linked": [
+            "sv-buss-8c61d3e5",
+            "sv-tag-bdb877a9",
+            "sv-cykel-62138e74"
+          ],
+          "scored": [
+            "sv-buss-8c61d3e5",
+            "sv-tag-bdb877a9",
+            "sv-cykel-62138e74"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The pairs are resolved.",
+            "notSure": "Match each Swedish expression to its meaning.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "capacity": 3,
+          "pairs": [
+            {
+              "id": "p0",
+              "left": "l0",
+              "right": "r0",
+              "leftText": "en buss",
+              "rightText": "a bus",
+              "target": "sv-buss-8c61d3e5",
+              "sense": "bus as means of transport or vehicle",
+              "form": "en buss",
+              "feedback": "en buss — a bus",
+              "confirmation": "en buss — a bus",
+              "reveal": "en buss means a bus."
+            },
+            {
+              "id": "p1",
+              "left": "l1",
+              "right": "r1",
+              "leftText": "ett tåg",
+              "rightText": "a train",
+              "target": "sv-tag-bdb877a9",
+              "sense": "train as means of transport or vehicle",
+              "form": "ett tåg",
+              "feedback": "ett tåg — a train",
+              "confirmation": "ett tåg — a train",
+              "reveal": "ett tåg means a train."
+            },
+            {
+              "id": "p2",
+              "left": "l2",
+              "right": "r2",
+              "leftText": "en cykel",
+              "rightText": "a bicycle",
+              "target": "sv-cykel-62138e74",
+              "sense": "bicycle as means of transport",
+              "form": "en cykel",
+              "feedback": "en cykel — a bicycle",
+              "confirmation": "en cykel — a bicycle",
+              "reveal": "en cykel means a bicycle."
+            }
+          ]
+        },
+        {
+          "id": "ex.transport-choices.transport-train-build",
+          "lessonId": "lesson.transport-choices.choose-transport",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Build the plan “I’m going by train to Lund”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag ska åka tåg till Lund."
+          ],
+          "linked": [
+            "sv-aka-c256d1f5",
+            "sv-tag-bdb877a9",
+            "grammar.transport-choices.means"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Jag ska åka tåg till Lund.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "till Lund"
+            },
+            {
+              "id": "b",
+              "text": "ska"
+            },
+            {
+              "id": "c",
+              "text": "Jag"
+            },
+            {
+              "id": "d",
+              "text": "åka tåg"
+            }
+          ],
+          "sequences": [
+            [
+              "c",
+              "b",
+              "d",
+              "a"
+            ]
+          ]
+        },
+        {
+          "id": "ex.transport-choices.transport-bus-label",
+          "lessonId": "lesson.transport-choices.choose-transport",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write the ordinary Swedish label “a bus”, including the article.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "en buss"
+          ],
+          "linked": [
+            "sv-buss-8c61d3e5"
+          ],
+          "scored": [
+            "sv-buss-8c61d3e5"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The ordinary label is en buss.",
+            "notSure": "en buss",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "en buss"
+        },
+        {
+          "id": "ex.transport-choices.transport-train-label",
+          "lessonId": "lesson.transport-choices.choose-transport",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write the ordinary Swedish label “a train”, including the article.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "ett tåg"
+          ],
+          "linked": [
+            "sv-tag-bdb877a9"
+          ],
+          "scored": [
+            "sv-tag-bdb877a9"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The ordinary label is ett tåg.",
+            "notSure": "ett tåg",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "ett tåg"
+        },
+        {
+          "id": "ex.transport-choices.transport-foot-plan",
+          "lessonId": "lesson.transport-choices.choose-transport",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Say “I’m going to walk home”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag ska gå hem."
+          ],
+          "linked": [
+            "sv-hem-baadb5df",
+            "sv-ga-0dffbd99"
+          ],
+          "scored": [
+            "sv-ga-0dffbd99"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "After ska use gå.",
+            "notSure": "Jag ska gå hem.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "gå"
+        },
+        {
+          "id": "ex.transport-choices.transport-plan",
+          "lessonId": "lesson.transport-choices.choose-transport",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Tomorrow you are going by bus. Liv is walking home. Message a friend about **your own** planned means of travel.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag ska åka buss.",
+            "Jag ska ta bussen.",
+            "Jag åker buss i morgon."
+          ],
+          "linked": [
+            "grammar.transport-choices.means",
+            "sv-aka-c256d1f5",
+            "sv-buss-8c61d3e5"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The message gives your own means of travel. Taking the bus also works in this context.",
+            "notSure": "Jag ska åka buss.",
+            "specific": {
+              "Liv ska åka buss.": "Bus is right. Tell your friend about your own plan.",
+              "Jag ska gå hem.": "You are the traveller. Your plan is to take the bus."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "travel-plan",
+          "capabilityDimension": "Plan",
+          "dimensionsByAnswer": {
+            "jag ska åka buss": {
+              "Traveller": "demonstrated",
+              "Means": "demonstrated",
+              "Plan": "demonstrated",
+              "Travel verb": "demonstrated"
+            },
+            "jag ska ta bussen": {
+              "Traveller": "demonstrated",
+              "Means": "demonstrated",
+              "Plan": "demonstrated",
+              "Travel verb": "unverified"
+            },
+            "jag åker buss i morgon": {
+              "Traveller": "demonstrated",
+              "Means": "demonstrated",
+              "Plan": "demonstrated",
+              "Travel verb": "demonstrated"
+            },
+            "liv ska åka buss": {
+              "Traveller": "difficulty",
+              "Means": "demonstrated",
+              "Plan": "difficulty",
+              "Travel verb": "demonstrated"
+            },
+            "jag ska gå hem": {
+              "Traveller": "demonstrated",
+              "Means": "difficulty",
+              "Plan": "difficulty",
+              "Travel verb": "unverified"
+            }
+          }
+        },
+        {
+          "id": "ex.transport-choices.transport-present-verb",
+          "lessonId": "lesson.transport-choices.choose-transport",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "You and your friend are travelling by bus now. Write “We’re going by bus” with the present form of åka.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vi åker buss."
+          ],
+          "linked": [
+            "sv-buss-8c61d3e5",
+            "sv-aka-c256d1f5"
+          ],
+          "scored": [
+            "sv-aka-c256d1f5"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Åker is the present form.",
+            "notSure": "Vi åker buss.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Vi åka buss.": "Use åker for the present here."
+            }
+          },
+          "scoredForm": "åker"
+        }
+      ]
+    },
+    {
+      "id": "lesson.transport-choices.read-a-departure",
+      "title": "Read the departure board",
+      "objective": "Choose a service by arrival and report when it departs.",
+      "minutes": [
+        13,
+        13
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.transport-choices.choose-transport"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised reading departure and arrival columns and reporting scheduled departures."
+      },
+      "steps": [
+        {
+          "id": "step.transport-choices.departure-board",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Avgång is departure. Ankomst is arrival. Via shows an intermediate location. En linje identifies a numbered service. En station becomes stationen when the station is known. Read fyran as “line 4” and perrong as “platform” if these labels appear."
+            },
+            {
+              "kind": "example",
+              "text": "Linje 4 · Avgång 18.20 · Ankomst 18.50 · Via Lund.",
+              "translation": "Line 4 · departs 18.20 · arrives 18.50 · via Lund."
+            },
+            {
+              "kind": "example",
+              "text": "Avgångar · stationen.",
+              "translation": "Departures · the station."
+            }
+          ],
+          "linked": [
+            "sv-station-9b9cd418",
+            "sv-linje-40af1323",
+            "sv-avgang-dabaf45f",
+            "sv-ankomst-b5c1e0bf",
+            "sv-via-f5a87737"
+          ],
+          "encounters": [
+            "sv-station-9b9cd418",
+            "sv-linje-40af1323",
+            "sv-avgang-dabaf45f",
+            "sv-ankomst-b5c1e0bf",
+            "sv-via-f5a87737"
+          ]
+        },
+        {
+          "id": "step.transport-choices.scheduled-go",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "In a timetable, bussen, tåget or linje 4 can be the subject of går. The service runs or departs. A person can say Jag ska åka to describe their plan. A scheduled time cannot confirm that any traveller completed the journey."
+            },
+            {
+              "kind": "example",
+              "text": "Tåget går 18.20 på fredag.",
+              "translation": "The train leaves at 18.20 on Friday."
+            },
+            {
+              "kind": "example",
+              "text": "Linje 4 går till stationen.",
+              "translation": "Line 4 goes to the station."
+            },
+            {
+              "kind": "example",
+              "text": "Jag ska åka med linje 4.",
+              "translation": "I’m going to take line 4."
+            },
+            {
+              "kind": "example",
+              "text": "Bussen går 09.10 i morgon.",
+              "translation": "The bus leaves at 09.10 tomorrow."
+            }
+          ],
+          "linked": [
+            "sv-ga-0dffbd99",
+            "sv-buss-8c61d3e5",
+            "sv-tag-bdb877a9",
+            "grammar.transport-choices.scheduled-service",
+            "sv-station-9b9cd418",
+            "sv-linje-40af1323",
+            "sv-aka-c256d1f5",
+            "sv-resa-964d6699"
+          ],
+          "encounters": [
+            "sv-ga-0dffbd99",
+            "sv-buss-8c61d3e5",
+            "sv-tag-bdb877a9",
+            "grammar.transport-choices.scheduled-service"
+          ]
+        },
+        {
+          "id": "step.transport-choices.board-headings",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.board-headings"
+        },
+        {
+          "id": "step.transport-choices.board-departure",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.board-departure"
+        },
+        {
+          "id": "step.transport-choices.board-choose",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.board-choose"
+        },
+        {
+          "id": "step.transport-choices.travel-actual",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.travel-actual"
+        },
+        {
+          "id": "step.transport-choices.board-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.board-build"
+        },
+        {
+          "id": "step.transport-choices.board-retrieve-station",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.board-retrieve-station"
+        },
+        {
+          "id": "step.transport-choices.board-retrieve-line",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.board-retrieve-line"
+        },
+        {
+          "id": "step.transport-choices.board-retrieve-train",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.board-retrieve-train"
+        },
+        {
+          "id": "step.transport-choices.board-write-departure",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.board-write-departure"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.transport-choices.board-headings",
+          "lessonId": "lesson.transport-choices.read-a-departure",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Match the board headings to their functions.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The pairs are resolved.",
+            "notSure": "Match each Swedish expression to its meaning.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "capacity": 3,
+          "pairs": [
+            {
+              "id": "p0",
+              "left": "l0",
+              "right": "r0",
+              "leftText": "Avgång",
+              "rightText": "Departure",
+              "target": null,
+              "sense": "departure",
+              "feedback": "Avgång — Departure",
+              "confirmation": "Avgång — Departure",
+              "reveal": "Avgång means Departure."
+            },
+            {
+              "id": "p1",
+              "left": "l1",
+              "right": "r1",
+              "leftText": "Ankomst",
+              "rightText": "Arrival",
+              "target": null,
+              "sense": "arrival",
+              "feedback": "Ankomst — Arrival",
+              "confirmation": "Ankomst — Arrival",
+              "reveal": "Ankomst means Arrival."
+            },
+            {
+              "id": "p2",
+              "left": "l2",
+              "right": "r2",
+              "leftText": "Via",
+              "rightText": "Intermediate location",
+              "target": null,
+              "sense": "via",
+              "feedback": "Via — Intermediate location",
+              "confirmation": "Via — Intermediate location",
+              "reveal": "Via means Intermediate location."
+            }
+          ]
+        },
+        {
+          "id": "ex.transport-choices.board-departure",
+          "lessonId": "lesson.transport-choices.read-a-departure",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "When does line 5 leave?",
+          "stimulus": "Linje 5 · Avgång 15.10 · Ankomst 15.35 · Stationen",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-linje-40af1323",
+            "sv-avgang-dabaf45f",
+            "sv-ankomst-b5c1e0bf"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Avgång is 15.10. The line reaches the station at 15.35.",
+            "notSure": "Avgång is 15.10. The line reaches the station at 15.35.",
+            "specific": {
+              "b": "15.35 is arrival, not departure.",
+              "c": "15.45 is not given for line 5."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "timetable-departure",
+          "choices": [
+            {
+              "id": "a",
+              "text": "15.10"
+            },
+            {
+              "id": "b",
+              "text": "15.35"
+            },
+            {
+              "id": "c",
+              "text": "15.45"
+            }
+          ]
+        },
+        {
+          "id": "ex.transport-choices.board-choose",
+          "lessonId": "lesson.transport-choices.read-a-departure",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "You need to arrive by 16.00. Which service works?",
+          "stimulus": "Linje 6 · Avgång 15.25 · Ankomst 16.05\nLinje 8 · Avgång 15.30 · Ankomst 15.55",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-linje-40af1323",
+            "sv-avgang-dabaf45f",
+            "sv-ankomst-b5c1e0bf"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Line 8 arrives at 15.55.",
+            "notSure": "Line 8 arrives at 15.55.",
+            "specific": {
+              "a": "Line 6 arrives after 16.00.",
+              "c": "Line 8 meets your deadline."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "timetable-feasible",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Line 6"
+            },
+            {
+              "id": "b",
+              "text": "Line 8"
+            },
+            {
+              "id": "c",
+              "text": "Neither"
+            }
+          ]
+        },
+        {
+          "id": "ex.transport-choices.travel-actual",
+          "lessonId": "lesson.transport-choices.read-a-departure",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which line confirms that Noor actually made the trip?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "c"
+          ],
+          "linked": [
+            "sv-resa-964d6699",
+            "sv-ga-0dffbd99",
+            "sv-tag-bdb877a9",
+            "sv-aka-c256d1f5"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Reste reports a past trip.",
+            "notSure": "Reste reports a past trip.",
+            "specific": {
+              "a": "A schedule describes the service.",
+              "b": "An intention is not a travel record."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "travel-log",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tåget går 09.10."
+            },
+            {
+              "id": "b",
+              "text": "Noor: Jag ska åka tåg."
+            },
+            {
+              "id": "c",
+              "text": "Noor: Jag reste i går."
+            }
+          ]
+        },
+        {
+          "id": "ex.transport-choices.board-build",
+          "lessonId": "lesson.transport-choices.read-a-departure",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Build a schedule statement for a train that leaves at 16.30.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Tåget går 16.30."
+          ],
+          "linked": [
+            "grammar.transport-choices.scheduled-service",
+            "sv-tag-bdb877a9"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Tåget går 16.30.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "16.30"
+            },
+            {
+              "id": "b",
+              "text": "går"
+            },
+            {
+              "id": "c",
+              "text": "Tåget"
+            }
+          ],
+          "sequences": [
+            [
+              "c",
+              "b",
+              "a"
+            ]
+          ]
+        },
+        {
+          "id": "ex.transport-choices.board-retrieve-station",
+          "lessonId": "lesson.transport-choices.read-a-departure",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write “a station” as a Swedish label.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "en station"
+          ],
+          "linked": [
+            "sv-station-9b9cd418"
+          ],
+          "scored": [
+            "sv-station-9b9cd418"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The label identifies the intended route feature.",
+            "notSure": "en station",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "en station"
+        },
+        {
+          "id": "ex.transport-choices.board-retrieve-line",
+          "lessonId": "lesson.transport-choices.read-a-departure",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write “a line” as a Swedish label.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "en linje"
+          ],
+          "linked": [
+            "sv-linje-40af1323"
+          ],
+          "scored": [
+            "sv-linje-40af1323"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The label identifies the intended route feature.",
+            "notSure": "en linje",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "en linje"
+        },
+        {
+          "id": "ex.transport-choices.board-retrieve-train",
+          "lessonId": "lesson.transport-choices.read-a-departure",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write “the train” as a Swedish label.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "tåget"
+          ],
+          "linked": [
+            "sv-tag-bdb877a9"
+          ],
+          "scored": [
+            "sv-tag-bdb877a9"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The label identifies the intended route feature.",
+            "notSure": "tåget",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "tåget"
+        },
+        {
+          "id": "ex.transport-choices.board-write-departure",
+          "lessonId": "lesson.transport-choices.read-a-departure",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write a Swedish statement of the service’s scheduled departure. Use the time in figures. This turn also checks the scheduled-service verb.",
+          "stimulus": "Service: Bussen\nDeparture: 08.45\nArrival: 09.15",
+          "hint": null,
+          "accepted": [
+            "Bussen går 08.45.",
+            "Bussen avgår 08.45.",
+            "Bussen går kl. 08.45.",
+            "Bussen går 08:45.",
+            "Bussen går klockan 08.45."
+          ],
+          "linked": [
+            "grammar.transport-choices.scheduled-service",
+            "sv-ga-0dffbd99"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The clock time and the scheduled-service form are checked separately.",
+            "notSure": "Bussen går 08.45.",
+            "specific": {
+              "Bussen går 09.15.": "That is the arrival time. Report the departure."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Bussen åker 08.45.": "The time is right. Use går for the service on this board."
+            }
+          },
+          "capability": "timetable-service-probe",
+          "capabilityDimension": "Departure message",
+          "dimensionsByAnswer": {
+            "bussen går 08 45": {
+              "Departure": "demonstrated",
+              "Service form": "demonstrated",
+              "Departure message": "demonstrated"
+            },
+            "bussen avgår 08 45": {
+              "Departure": "demonstrated",
+              "Service form": "unverified",
+              "Departure message": "demonstrated"
+            },
+            "bussen går kl 08 45": {
+              "Departure": "demonstrated",
+              "Service form": "demonstrated",
+              "Departure message": "demonstrated"
+            },
+            "bussen går 08:45": {
+              "Departure": "demonstrated",
+              "Service form": "demonstrated",
+              "Departure message": "demonstrated"
+            },
+            "bussen går klockan 08 45": {
+              "Departure": "demonstrated",
+              "Service form": "demonstrated",
+              "Departure message": "demonstrated"
+            },
+            "bussen åker 08 45": {
+              "Departure": "demonstrated",
+              "Service form": "difficulty",
+              "Departure message": "demonstrated"
+            },
+            "bussen går 09 15": {
+              "Departure": "difficulty",
+              "Service form": "demonstrated",
+              "Departure message": "difficulty"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesson.transport-choices.find-the-boarding-point",
+      "title": "Find where to get on",
+      "objective": "Tell a friend where to wait and ask for a ticket.",
+      "minutes": [
+        13,
+        13
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.transport-choices.read-a-departure"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised locating a boarding point and making a ticket request."
+      },
+      "steps": [
+        {
+          "id": "step.transport-choices.boarding-point",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "En hållplats is a public transport stop. Stationen is the station. Use vid to say beside or at a known place. In this fixed instruction, gå på bussen means get on the bus."
+            },
+            {
+              "kind": "example",
+              "text": "Vi väntar vid hållplatsen.",
+              "translation": "We’ll wait by the stop."
+            },
+            {
+              "kind": "example",
+              "text": "Gå på bussen vid stationen.",
+              "translation": "Get on the bus at the station."
+            },
+            {
+              "kind": "example",
+              "text": "Till centrum.",
+              "translation": "To the town centre."
+            }
+          ],
+          "linked": [
+            "sv-hallplats-6235c679",
+            "sv-vid-50b3735b",
+            "sv-centrum-2b4c8492",
+            "grammar.transport-choices.boarding",
+            "sv-ga-0dffbd99",
+            "sv-station-9b9cd418"
+          ],
+          "encounters": [
+            "sv-hallplats-6235c679",
+            "sv-vid-50b3735b",
+            "sv-centrum-2b4c8492",
+            "grammar.transport-choices.boarding"
+          ]
+        },
+        {
+          "id": "step.transport-choices.ticket-forms",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "The ticket appeared in your experience lesson. Here you will ask for one, then refer back to the same ticket."
+            },
+            {
+              "kind": "example",
+              "text": "En biljett, tack.",
+              "translation": "One ticket, please."
+            },
+            {
+              "kind": "example",
+              "text": "Har du biljetten?",
+              "translation": "Do you have the ticket?"
+            }
+          ],
+          "linked": [
+            "sv-biljett-6072b47d"
+          ],
+          "encounters": [
+            "sv-biljett-6072b47d"
+          ],
+          "promotions": [
+            "sv-biljett-6072b47d"
+          ]
+        },
+        {
+          "id": "step.transport-choices.boarding-labels",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.boarding-labels"
+        },
+        {
+          "id": "step.transport-choices.boarding-follow",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.boarding-follow"
+        },
+        {
+          "id": "step.transport-choices.boarding-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.boarding-build"
+        },
+        {
+          "id": "step.transport-choices.boarding-meeting",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.boarding-meeting"
+        },
+        {
+          "id": "step.transport-choices.ticket-known",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.ticket-known"
+        },
+        {
+          "id": "step.transport-choices.ticket-request",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.ticket-request"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.transport-choices.boarding-labels",
+          "lessonId": "lesson.transport-choices.find-the-boarding-point",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Match the boarding labels to their meanings.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "linked": [
+            "sv-hallplats-6235c679",
+            "sv-station-9b9cd418",
+            "sv-centrum-2b4c8492"
+          ],
+          "scored": [
+            "sv-hallplats-6235c679",
+            "sv-station-9b9cd418",
+            "sv-centrum-2b4c8492"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The pairs are resolved.",
+            "notSure": "Match each Swedish expression to its meaning.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "capacity": 3,
+          "pairs": [
+            {
+              "id": "p0",
+              "left": "l0",
+              "right": "r0",
+              "leftText": "hållplatsen",
+              "rightText": "the stop",
+              "target": "sv-hallplats-6235c679",
+              "sense": "stop for public transport",
+              "form": "hållplatsen",
+              "feedback": "hållplatsen — the stop",
+              "confirmation": "hållplatsen — the stop",
+              "reveal": "hållplatsen means the stop."
+            },
+            {
+              "id": "p1",
+              "left": "l1",
+              "right": "r1",
+              "leftText": "stationen",
+              "rightText": "the station",
+              "target": "sv-station-9b9cd418",
+              "sense": "passenger station",
+              "form": "stationen",
+              "feedback": "stationen — the station",
+              "confirmation": "stationen — the station",
+              "reveal": "stationen means the station."
+            },
+            {
+              "id": "p2",
+              "left": "l2",
+              "right": "r2",
+              "leftText": "centrum",
+              "rightText": "town centre",
+              "target": "sv-centrum-2b4c8492",
+              "sense": "town centre as a destination",
+              "form": "centrum",
+              "feedback": "centrum — town centre",
+              "confirmation": "centrum — town centre",
+              "reveal": "centrum means town centre."
+            }
+          ]
+        },
+        {
+          "id": "ex.transport-choices.boarding-follow",
+          "lessonId": "lesson.transport-choices.find-the-boarding-point",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Where does this instruction tell you to get on?",
+          "stimulus": "Gå på bussen vid stationen.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "grammar.transport-choices.boarding",
+            "sv-station-9b9cd418"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Vid stationen gives the boarding point.",
+            "notSure": "Vid stationen gives the boarding point.",
+            "specific": {
+              "b": "The instruction says stationen.",
+              "c": "No home location is given."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "read-boarding-point",
+          "choices": [
+            {
+              "id": "a",
+              "text": "At the station"
+            },
+            {
+              "id": "b",
+              "text": "At the town centre"
+            },
+            {
+              "id": "c",
+              "text": "At your home"
+            }
+          ]
+        },
+        {
+          "id": "ex.transport-choices.boarding-build",
+          "lessonId": "lesson.transport-choices.find-the-boarding-point",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Tell a friend the group will wait at the station.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vi väntar vid stationen."
+          ],
+          "linked": [
+            "sv-vid-50b3735b",
+            "sv-station-9b9cd418"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Vi väntar vid stationen.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "stationen"
+            },
+            {
+              "id": "b",
+              "text": "väntar"
+            },
+            {
+              "id": "c",
+              "text": "Vi"
+            },
+            {
+              "id": "d",
+              "text": "vid"
+            }
+          ],
+          "sequences": [
+            [
+              "c",
+              "b",
+              "d",
+              "a"
+            ]
+          ]
+        },
+        {
+          "id": "ex.transport-choices.boarding-meeting",
+          "lessonId": "lesson.transport-choices.find-the-boarding-point",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "You and your group will wait by the bus stop, away from the train station. Send a Swedish message to a friend.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vi väntar vid hållplatsen.",
+            "Vi väntar vid busshållplatsen.",
+            "Vid hållplatsen."
+          ],
+          "linked": [
+            "sv-vid-50b3735b",
+            "sv-hallplats-6235c679"
+          ],
+          "scored": [
+            "sv-hallplats-6235c679"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "That directs your friend to the stop.",
+            "notSure": "Vi väntar vid hållplatsen.",
+            "specific": {
+              "Vi väntar vid stationen.": "The station is the wrong meeting point. Use the bus stop."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "hållplatsen",
+          "capability": "meeting-at-stop",
+          "capabilityDimension": "Meeting point",
+          "dimensionsByAnswer": {
+            "vi väntar vid hållplatsen": {
+              "Meeting point": "demonstrated",
+              "Taught stop form": "demonstrated"
+            },
+            "vid hållplatsen": {
+              "Meeting point": "demonstrated",
+              "Taught stop form": "demonstrated"
+            },
+            "vi väntar vid busshållplatsen": {
+              "Meeting point": "demonstrated",
+              "Taught stop form": "unverified"
+            },
+            "vi väntar vid stationen": {
+              "Meeting point": "difficulty",
+              "Taught stop form": "unverified"
+            }
+          },
+          "scoredDimension": "Taught stop form"
+        },
+        {
+          "id": "ex.transport-choices.ticket-known",
+          "lessonId": "lesson.transport-choices.find-the-boarding-point",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "You already have the ticket. Write “the ticket” as a Swedish label.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "biljetten"
+          ],
+          "linked": [
+            "sv-biljett-6072b47d"
+          ],
+          "scored": [
+            "sv-biljett-6072b47d"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Biljetten refers to the known ticket.",
+            "notSure": "biljetten",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "biljetten"
+        },
+        {
+          "id": "ex.transport-choices.ticket-request",
+          "lessonId": "lesson.transport-choices.find-the-boarding-point",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "At another counter, ask for a ticket in Swedish. A short polite request works.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "En biljett, tack.",
+            "Kan jag få en biljett?",
+            "Jag vill ha en biljett, tack."
+          ],
+          "linked": [
+            "sv-biljett-6072b47d"
+          ],
+          "scored": [
+            "sv-biljett-6072b47d"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The request identifies one ticket.",
+            "notSure": "En biljett, tack.",
+            "specific": {
+              "Två biljetter, tack.": "This asks for two. Ask for one ticket."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "en biljett",
+          "capability": "request-ticket"
+        }
+      ]
+    },
+    {
+      "id": "lesson.transport-choices.follow-an-alighting-instruction",
+      "title": "Know where to get off",
+      "objective": "Tell someone where to get off or change services.",
+      "minutes": [
+        13,
+        13
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.transport-choices.find-the-boarding-point"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised reading and writing short alighting and transfer instructions."
+      },
+      "steps": [
+        {
+          "id": "step.transport-choices.alighting-models",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Gå av means get off in this fixed travel expression. For a transfer, byta till names the service you switch to. In an instruction use byt. Byter reports a transfer. Stannar says where a vehicle stops."
+            },
+            {
+              "kind": "example",
+              "text": "Gå av vid parken.",
+              "translation": "Get off at the park."
+            },
+            {
+              "kind": "example",
+              "text": "Byt till linje 3 vid stationen.",
+              "translation": "Change to line 3 at the station."
+            },
+            {
+              "kind": "example",
+              "text": "Bussen stannar vid hållplatsen. Vi byter till linje 3.",
+              "translation": "The bus stops at the stop. We change to line 3."
+            }
+          ],
+          "linked": [
+            "sv-byta-31172993",
+            "sv-stanna-615ef7a2",
+            "sv-av-20055672",
+            "grammar.transport-choices.alighting",
+            "sv-vid-50b3735b",
+            "sv-station-9b9cd418",
+            "sv-hallplats-6235c679",
+            "sv-linje-40af1323"
+          ],
+          "encounters": [
+            "sv-byta-31172993",
+            "sv-stanna-615ef7a2",
+            "sv-av-20055672",
+            "grammar.transport-choices.alighting"
+          ]
+        },
+        {
+          "id": "step.transport-choices.alight-reading",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.alight-reading"
+        },
+        {
+          "id": "step.transport-choices.alight-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.alight-build"
+        },
+        {
+          "id": "step.transport-choices.transfer-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.transfer-build"
+        },
+        {
+          "id": "step.transport-choices.alight-fresh",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.alight-fresh"
+        },
+        {
+          "id": "step.transport-choices.transfer-write",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.transfer-write"
+        },
+        {
+          "id": "step.transport-choices.transfer-imperative",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.transfer-imperative"
+        },
+        {
+          "id": "step.transport-choices.stops-write",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.stops-write"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.transport-choices.alight-reading",
+          "lessonId": "lesson.transport-choices.follow-an-alighting-instruction",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "At which place do you change buses?",
+          "stimulus": "Start: hållplatsen i centrum.\nVid stationen: gå av. Byt till linje 3.\nLinje 3 stannar vid parken.",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-byta-31172993",
+            "sv-stanna-615ef7a2",
+            "sv-av-20055672",
+            "sv-station-9b9cd418"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Byt till linje 3 vid stationen gives the transfer location.",
+            "notSure": "Byt till linje 3 vid stationen gives the transfer location.",
+            "specific": {
+              "a": "This is where you start.",
+              "c": "This is your final stop."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "read-transfer",
+          "choices": [
+            {
+              "id": "a",
+              "text": "At the stop in town"
+            },
+            {
+              "id": "b",
+              "text": "At the station"
+            },
+            {
+              "id": "c",
+              "text": "At the park"
+            }
+          ]
+        },
+        {
+          "id": "ex.transport-choices.alight-build",
+          "lessonId": "lesson.transport-choices.follow-an-alighting-instruction",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Build the instruction “Get off by the park”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Gå av vid parken."
+          ],
+          "linked": [
+            "grammar.transport-choices.alighting",
+            "sv-vid-50b3735b"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Gå av vid parken.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "vid parken"
+            },
+            {
+              "id": "b",
+              "text": "Gå av"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "a"
+            ]
+          ]
+        },
+        {
+          "id": "ex.transport-choices.transfer-build",
+          "lessonId": "lesson.transport-choices.follow-an-alighting-instruction",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Tell a friend to change to line 6 at the station.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Byt till linje 6 vid stationen."
+          ],
+          "linked": [
+            "sv-byta-31172993",
+            "sv-linje-40af1323",
+            "sv-station-9b9cd418"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Byt till linje 6 vid stationen.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "vid stationen"
+            },
+            {
+              "id": "b",
+              "text": "Byt"
+            },
+            {
+              "id": "c",
+              "text": "till linje 6"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "c",
+              "a"
+            ]
+          ]
+        },
+        {
+          "id": "ex.transport-choices.alight-fresh",
+          "lessonId": "lesson.transport-choices.follow-an-alighting-instruction",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Your friend is on the bus. They need to get off at the station. Write one Swedish instruction.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Gå av vid stationen.",
+            "Stig av vid stationen.",
+            "Av vid stationen."
+          ],
+          "linked": [
+            "grammar.transport-choices.alighting",
+            "sv-station-9b9cd418",
+            "sv-vid-50b3735b"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The instruction gives the station. Only the taught verb group shows gå av.",
+            "notSure": "Gå av vid stationen.",
+            "specific": {
+              "Gå på vid stationen.": "The station is right. Gå på asks them to board.",
+              "Gå av vid hållplatsen.": "The action is right. The requested place is the station."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "write-alighting",
+          "capabilityDimension": "Stop",
+          "dimensionsByAnswer": {
+            "gå av vid stationen": {
+              "Stop": "demonstrated",
+              "Verb group": "demonstrated"
+            },
+            "stig av vid stationen": {
+              "Stop": "demonstrated",
+              "Verb group": "unverified"
+            },
+            "av vid stationen": {
+              "Stop": "demonstrated",
+              "Verb group": "unverified"
+            },
+            "gå på vid stationen": {
+              "Stop": "demonstrated",
+              "Verb group": "difficulty"
+            },
+            "gå av vid hållplatsen": {
+              "Stop": "difficulty",
+              "Verb group": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.transport-choices.transfer-write",
+          "lessonId": "lesson.transport-choices.follow-an-alighting-instruction",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Your own group will change to line 9. Write “We change to line 9” in Swedish.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vi byter till linje 9."
+          ],
+          "linked": [
+            "sv-linje-40af1323",
+            "sv-byta-31172993"
+          ],
+          "scored": [
+            "sv-byta-31172993"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Byter reports the transfer.",
+            "notSure": "Vi byter till linje 9.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "byter"
+        },
+        {
+          "id": "ex.transport-choices.transfer-imperative",
+          "lessonId": "lesson.transport-choices.follow-an-alighting-instruction",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "In a new message, tell someone “Change to line 8”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Byt till linje 8."
+          ],
+          "linked": [
+            "sv-linje-40af1323",
+            "sv-byta-31172993"
+          ],
+          "scored": [
+            "sv-byta-31172993"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Byt is the instruction.",
+            "notSure": "Byt till linje 8.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "byt"
+        },
+        {
+          "id": "ex.transport-choices.stops-write",
+          "lessonId": "lesson.transport-choices.follow-an-alighting-instruction",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write “The bus stops at the station”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Bussen stannar vid stationen."
+          ],
+          "linked": [
+            "sv-buss-8c61d3e5",
+            "sv-station-9b9cd418",
+            "sv-stanna-615ef7a2"
+          ],
+          "scored": [
+            "sv-stanna-615ef7a2"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Stannar reports where the bus stops.",
+            "notSure": "Bussen stannar vid stationen.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "stannar"
+        }
+      ]
+    },
+    {
+      "id": "lesson.transport-choices.pick-a-journey",
+      "title": "Pick a route that gets you there",
+      "objective": "Choose a feasible service, then tell someone which line you will take and where you will get off.",
+      "minutes": [
+        15,
+        15
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.transport-choices.follow-an-alighting-instruction"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised reading a timetable and passing on a line and stop."
+      },
+      "steps": [
+        {
+          "id": "step.transport-choices.journey-warm-up",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.journey-warm-up"
+        },
+        {
+          "id": "step.transport-choices.journey-warm-up-tell",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.transport-choices.journey-warm-up-tell"
+        },
+        {
+          "id": "step.transport-choices.transport-checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Pick a route that gets you there",
+          "instruction": "Choose the timely service and tell someone where you’ll get off. Read the arrival and then report the departure.",
+          "linked": [],
+          "children": [
+            "ex.transport-choices.journey-primary-select",
+            "ex.transport-choices.journey-primary-handover",
+            "ex.transport-choices.journey-primary-arrival",
+            "ex.transport-choices.journey-primary-departure"
+          ],
+          "parallel": [
+            "ex.transport-choices.journey-parallel-select",
+            "ex.transport-choices.journey-parallel-handover",
+            "ex.transport-choices.journey-parallel-arrival",
+            "ex.transport-choices.journey-parallel-departure"
+          ],
+          "routes": {
+            "primary": {
+              "id": "transport-primary",
+              "label": "Station journey"
+            },
+            "parallel": {
+              "id": "transport-parallel",
+              "label": "Park journey"
+            },
+            "alternateInPractice": true
+          },
+          "freshTurns": [
+            "journey-feasible",
+            "journey-handover",
+            "journey-arrival"
+          ],
+          "visitorRepairs": {
+            "ex.transport-choices.journey-primary-handover": {
+              "selectionId": "ex.transport-choices.journey-primary-select",
+              "person": "line 4",
+              "correction": "Use line 4. It reaches the station by 18.30."
+            },
+            "ex.transport-choices.journey-parallel-handover": {
+              "selectionId": "ex.transport-choices.journey-parallel-select",
+              "person": "line 2",
+              "correction": "Use line 2. It reaches the park by 10.00."
+            }
+          }
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.transport-choices.journey-warm-up",
+          "lessonId": "lesson.transport-choices.pick-a-journey",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "You must arrive by 12.00. Which service is on time?",
+          "stimulus": "Linje 5 · Avgång 11.25 · Ankomst 12.05\nLinje 8 · Avgång 11.35 · Ankomst 11.55",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-linje-40af1323",
+            "sv-avgang-dabaf45f",
+            "sv-ankomst-b5c1e0bf"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Line 8 arrives before noon.",
+            "notSure": "Line 8 arrives before noon.",
+            "specific": {
+              "a": "12.05 misses the deadline.",
+              "c": "Line 8 arrives in time."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Line 5"
+            },
+            {
+              "id": "b",
+              "text": "Line 8"
+            },
+            {
+              "id": "c",
+              "text": "Neither"
+            }
+          ]
+        },
+        {
+          "id": "ex.transport-choices.journey-warm-up-tell",
+          "lessonId": "lesson.transport-choices.pick-a-journey",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Tell a friend you will take line 8.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag åker med linje 8."
+          ],
+          "linked": [
+            "sv-aka-c256d1f5",
+            "sv-linje-40af1323"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Jag åker med linje 8.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "linje 8"
+            },
+            {
+              "id": "b",
+              "text": "Jag"
+            },
+            {
+              "id": "c",
+              "text": "åker med"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "c",
+              "a"
+            ]
+          ]
+        },
+        {
+          "id": "ex.transport-choices.journey-primary-select",
+          "lessonId": "lesson.transport-choices.pick-a-journey",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "You must reach the station by 18.30. Which service arrives in time?",
+          "stimulus": "Linje 4 · Avgång 18.05 · Ankomst 18.20 · Stationen\nLinje 7 · Avgång 18.15 · Ankomst 18.40 · Stationen",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-linje-40af1323",
+            "sv-avgang-dabaf45f",
+            "sv-ankomst-b5c1e0bf"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Line 4 meets the deadline.",
+            "notSure": "Line 4 meets the deadline.",
+            "specific": {
+              "b": "Line 7 arrives after the deadline.",
+              "c": "Line 4 arrives in time."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "journey-feasible",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Linje 4"
+            },
+            {
+              "id": "b",
+              "text": "Linje 7"
+            },
+            {
+              "id": "c",
+              "text": "Neither"
+            }
+          ]
+        },
+        {
+          "id": "ex.transport-choices.journey-primary-handover",
+          "lessonId": "lesson.transport-choices.pick-a-journey",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write a Swedish update giving the line you’ll take and where you’ll get off.",
+          "stimulus": "Your chosen journey · Line 4 · Get off at the station.",
+          "hint": null,
+          "accepted": [
+            "Jag åker med linje 4. Jag går av vid stationen.",
+            "Jag tar linje 4 och stiger av vid stationen.",
+            "Linje 4. Av vid stationen.",
+            "Jag åker med linje 4.",
+            "Jag går av vid stationen."
+          ],
+          "linked": [
+            "sv-aka-c256d1f5",
+            "sv-linje-40af1323",
+            "grammar.transport-choices.alighting"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The line, alighting stop and forms are checked separately.",
+            "notSure": "Jag åker med linje 4. Jag går av vid stationen.",
+            "specific": {
+              "Jag åker med linje 7. Jag går av vid stationen.": "The stop is right. Take line 4.",
+              "Jag åker med linje 4. Jag går av vid parken.": "The line is right. Get off at the station.",
+              "Jag åker med linje 4. Jag går på vid stationen.": "The line is right. Gå på is the boarding action."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "journey-handover",
+          "capabilityDimension": "Handover",
+          "dimensionsByAnswer": {
+            "jag åker med linje 4 jag går av vid stationen": {
+              "Line": "demonstrated",
+              "Stop": "demonstrated",
+              "Handover": "demonstrated",
+              "Travel form": "demonstrated",
+              "Alighting form": "demonstrated"
+            },
+            "jag tar linje 4 och stiger av vid stationen": {
+              "Line": "demonstrated",
+              "Stop": "demonstrated",
+              "Handover": "demonstrated",
+              "Travel form": "unverified",
+              "Alighting form": "unverified"
+            },
+            "linje 4 av vid stationen": {
+              "Line": "demonstrated",
+              "Stop": "demonstrated",
+              "Handover": "demonstrated",
+              "Travel form": "unverified",
+              "Alighting form": "unverified"
+            },
+            "jag åker med linje 4": {
+              "Line": "demonstrated",
+              "Stop": "unverified",
+              "Handover": "unverified",
+              "Travel form": "demonstrated",
+              "Alighting form": "unverified"
+            },
+            "jag går av vid stationen": {
+              "Line": "unverified",
+              "Stop": "demonstrated",
+              "Handover": "unverified",
+              "Travel form": "unverified",
+              "Alighting form": "demonstrated"
+            },
+            "jag åker med linje 7 jag går av vid stationen": {
+              "Line": "difficulty",
+              "Stop": "demonstrated",
+              "Handover": "difficulty",
+              "Travel form": "demonstrated",
+              "Alighting form": "demonstrated"
+            },
+            "jag åker med linje 4 jag går av vid parken": {
+              "Line": "demonstrated",
+              "Stop": "difficulty",
+              "Handover": "difficulty",
+              "Travel form": "demonstrated",
+              "Alighting form": "demonstrated"
+            },
+            "jag åker med linje 4 jag går på vid stationen": {
+              "Line": "demonstrated",
+              "Stop": "unverified",
+              "Handover": "difficulty",
+              "Travel form": "demonstrated",
+              "Alighting form": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.transport-choices.journey-primary-arrival",
+          "lessonId": "lesson.transport-choices.pick-a-journey",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "When is line 4 due to arrive at the station?",
+          "stimulus": "Linje 4 · Avgång 18.05 · Ankomst 18.20",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-ankomst-b5c1e0bf",
+            "sv-linje-40af1323"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Ankomst gives the scheduled arrival.",
+            "notSure": "Ankomst gives the scheduled arrival.",
+            "specific": {
+              "a": "Avgång gives the time the service leaves.",
+              "c": "That is the arrival time for the other line."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "journey-arrival",
+          "choices": [
+            {
+              "id": "a",
+              "text": "18.05"
+            },
+            {
+              "id": "b",
+              "text": "18.20"
+            },
+            {
+              "id": "c",
+              "text": "18.40"
+            }
+          ]
+        },
+        {
+          "id": "ex.transport-choices.journey-primary-departure",
+          "lessonId": "lesson.transport-choices.pick-a-journey",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write a Swedish statement of the service’s scheduled departure. Use the time in figures. This turn also checks the scheduled-service verb.",
+          "stimulus": "Service: Linje 4\nDeparture: 18.05\nArrival: 18.20",
+          "hint": null,
+          "accepted": [
+            "Linje 4 går 18.05.",
+            "Linje 4 avgår 18.05.",
+            "Linje 4 går kl. 18.05.",
+            "Linje 4 går 18:05.",
+            "Linje 4 går klockan 18.05."
+          ],
+          "linked": [
+            "grammar.transport-choices.scheduled-service",
+            "sv-ga-0dffbd99"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The clock time and the scheduled-service form are checked separately.",
+            "notSure": "Linje 4 går 18.05.",
+            "specific": {
+              "Linje 4 går 18.20.": "That is the arrival time. Report the departure."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Linje 4 åker 18.05.": "The time is right. Use går for the service on this board."
+            }
+          },
+          "capability": "timetable-service-message",
+          "capabilityDimension": "Departure message",
+          "dimensionsByAnswer": {
+            "linje 4 går 18 05": {
+              "Departure": "demonstrated",
+              "Service form": "demonstrated",
+              "Departure message": "demonstrated"
+            },
+            "linje 4 avgår 18 05": {
+              "Departure": "demonstrated",
+              "Service form": "unverified",
+              "Departure message": "demonstrated"
+            },
+            "linje 4 går kl 18 05": {
+              "Departure": "demonstrated",
+              "Service form": "demonstrated",
+              "Departure message": "demonstrated"
+            },
+            "linje 4 går 18:05": {
+              "Departure": "demonstrated",
+              "Service form": "demonstrated",
+              "Departure message": "demonstrated"
+            },
+            "linje 4 går klockan 18 05": {
+              "Departure": "demonstrated",
+              "Service form": "demonstrated",
+              "Departure message": "demonstrated"
+            },
+            "linje 4 åker 18 05": {
+              "Departure": "demonstrated",
+              "Service form": "difficulty",
+              "Departure message": "demonstrated"
+            },
+            "linje 4 går 18 20": {
+              "Departure": "difficulty",
+              "Service form": "demonstrated",
+              "Departure message": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.transport-choices.journey-parallel-select",
+          "lessonId": "lesson.transport-choices.pick-a-journey",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "You must reach the park by 10.00. Which service arrives in time?",
+          "stimulus": "Linje 2 · Avgång 09.40 · Ankomst 09.55 · Parken\nLinje 3 · Avgång 09.50 · Ankomst 10.10 · Parken",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-linje-40af1323",
+            "sv-avgang-dabaf45f",
+            "sv-ankomst-b5c1e0bf"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Line 2 meets the deadline.",
+            "notSure": "Line 2 meets the deadline.",
+            "specific": {
+              "b": "Line 3 arrives after the deadline.",
+              "c": "Line 2 arrives in time."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "journey-feasible",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Linje 2"
+            },
+            {
+              "id": "b",
+              "text": "Linje 3"
+            },
+            {
+              "id": "c",
+              "text": "Neither"
+            }
+          ]
+        },
+        {
+          "id": "ex.transport-choices.journey-parallel-handover",
+          "lessonId": "lesson.transport-choices.pick-a-journey",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write a Swedish update giving the line you’ll take and where you’ll get off.",
+          "stimulus": "Your chosen journey · Line 2 · Get off at the park.",
+          "hint": null,
+          "accepted": [
+            "Jag åker med linje 2. Jag går av vid parken.",
+            "Jag tar linje 2 och stiger av vid parken.",
+            "Linje 2. Av vid parken.",
+            "Jag åker med linje 2.",
+            "Jag går av vid parken."
+          ],
+          "linked": [
+            "sv-aka-c256d1f5",
+            "sv-linje-40af1323",
+            "grammar.transport-choices.alighting"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The line, alighting stop and forms are checked separately.",
+            "notSure": "Jag åker med linje 2. Jag går av vid parken.",
+            "specific": {
+              "Jag åker med linje 3. Jag går av vid parken.": "The stop is right. Take line 2.",
+              "Jag åker med linje 2. Jag går av vid stationen.": "The line is right. Get off at the park.",
+              "Jag åker med linje 2. Jag går på vid parken.": "The line is right. Gå på is the boarding action."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "journey-handover",
+          "capabilityDimension": "Handover",
+          "dimensionsByAnswer": {
+            "jag åker med linje 2 jag går av vid parken": {
+              "Line": "demonstrated",
+              "Stop": "demonstrated",
+              "Handover": "demonstrated",
+              "Travel form": "demonstrated",
+              "Alighting form": "demonstrated"
+            },
+            "jag tar linje 2 och stiger av vid parken": {
+              "Line": "demonstrated",
+              "Stop": "demonstrated",
+              "Handover": "demonstrated",
+              "Travel form": "unverified",
+              "Alighting form": "unverified"
+            },
+            "linje 2 av vid parken": {
+              "Line": "demonstrated",
+              "Stop": "demonstrated",
+              "Handover": "demonstrated",
+              "Travel form": "unverified",
+              "Alighting form": "unverified"
+            },
+            "jag åker med linje 2": {
+              "Line": "demonstrated",
+              "Stop": "unverified",
+              "Handover": "unverified",
+              "Travel form": "demonstrated",
+              "Alighting form": "unverified"
+            },
+            "jag går av vid parken": {
+              "Line": "unverified",
+              "Stop": "demonstrated",
+              "Handover": "unverified",
+              "Travel form": "unverified",
+              "Alighting form": "demonstrated"
+            },
+            "jag åker med linje 3 jag går av vid parken": {
+              "Line": "difficulty",
+              "Stop": "demonstrated",
+              "Handover": "difficulty",
+              "Travel form": "demonstrated",
+              "Alighting form": "demonstrated"
+            },
+            "jag åker med linje 2 jag går av vid stationen": {
+              "Line": "demonstrated",
+              "Stop": "difficulty",
+              "Handover": "difficulty",
+              "Travel form": "demonstrated",
+              "Alighting form": "demonstrated"
+            },
+            "jag åker med linje 2 jag går på vid parken": {
+              "Line": "demonstrated",
+              "Stop": "unverified",
+              "Handover": "difficulty",
+              "Travel form": "demonstrated",
+              "Alighting form": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.transport-choices.journey-parallel-arrival",
+          "lessonId": "lesson.transport-choices.pick-a-journey",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "When is line 2 due to arrive at the park?",
+          "stimulus": "Linje 2 · Avgång 09.40 · Ankomst 09.55",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-ankomst-b5c1e0bf",
+            "sv-linje-40af1323"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Ankomst gives the scheduled arrival.",
+            "notSure": "Ankomst gives the scheduled arrival.",
+            "specific": {
+              "a": "Avgång gives the time the service leaves.",
+              "c": "That is the arrival time for the other line."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "journey-arrival",
+          "choices": [
+            {
+              "id": "a",
+              "text": "09.40"
+            },
+            {
+              "id": "b",
+              "text": "09.55"
+            },
+            {
+              "id": "c",
+              "text": "10.10"
+            }
+          ]
+        },
+        {
+          "id": "ex.transport-choices.journey-parallel-departure",
+          "lessonId": "lesson.transport-choices.pick-a-journey",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write a Swedish statement of the service’s scheduled departure. Use the time in figures. This turn also checks the scheduled-service verb.",
+          "stimulus": "Service: Linje 2\nDeparture: 09.40\nArrival: 09.55",
+          "hint": null,
+          "accepted": [
+            "Linje 2 går 09.40.",
+            "Linje 2 avgår 09.40.",
+            "Linje 2 går kl. 09.40.",
+            "Linje 2 går 09:40.",
+            "Linje 2 går klockan 09.40."
+          ],
+          "linked": [
+            "grammar.transport-choices.scheduled-service",
+            "sv-ga-0dffbd99"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The clock time and the scheduled-service form are checked separately.",
+            "notSure": "Linje 2 går 09.40.",
+            "specific": {
+              "Linje 2 går 09.55.": "That is the arrival time. Report the departure."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Linje 2 åker 09.40.": "The time is right. Use går for the service on this board."
+            }
+          },
+          "capability": "timetable-service-message",
+          "capabilityDimension": "Departure message",
+          "dimensionsByAnswer": {
+            "linje 2 går 09 40": {
+              "Departure": "demonstrated",
+              "Service form": "demonstrated",
+              "Departure message": "demonstrated"
+            },
+            "linje 2 avgår 09 40": {
+              "Departure": "demonstrated",
+              "Service form": "unverified",
+              "Departure message": "demonstrated"
+            },
+            "linje 2 går kl 09 40": {
+              "Departure": "demonstrated",
+              "Service form": "demonstrated",
+              "Departure message": "demonstrated"
+            },
+            "linje 2 går 09:40": {
+              "Departure": "demonstrated",
+              "Service form": "demonstrated",
+              "Departure message": "demonstrated"
+            },
+            "linje 2 går klockan 09 40": {
+              "Departure": "demonstrated",
+              "Service form": "demonstrated",
+              "Departure message": "demonstrated"
+            },
+            "linje 2 åker 09 40": {
+              "Departure": "demonstrated",
+              "Service form": "difficulty",
+              "Departure message": "demonstrated"
+            },
+            "linje 2 går 09 55": {
+              "Departure": "difficulty",
+              "Service form": "demonstrated",
+              "Departure message": "difficulty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

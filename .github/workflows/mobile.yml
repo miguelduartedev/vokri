@@ -28,4 +28,7 @@ jobs:
       - run: python3 -B -m unittest discover -s scripts/ios-device
       - run: npx expo config --type public
       - run: npx expo install --check
+        env:
+          # Validate against the compatibility map bundled by the locked Expo SDK.
+          EXPO_OFFLINE: '1'
       - run: npm run bundle

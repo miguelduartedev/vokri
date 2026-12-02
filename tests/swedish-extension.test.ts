@@ -22,8 +22,8 @@ it('keeps the original bilingual Foundations inventory and validates every autho
   expect(courseUnits('fi')).toHaveLength(8);
   expect(courseLessons('fi')).toHaveLength(46);
   expect(foundationsUnits('sv').flatMap(({ lessons }) => lessons)).toHaveLength(46);
-  expect(courseUnits('sv')).toHaveLength(12);
-  expect(courseLessons('sv')).toHaveLength(61);
+  expect(courseUnits('sv')).toHaveLength(14);
+  expect(courseLessons('sv')).toHaveLength(71);
   expect(extension.stageTitle).toBe('A1 Extension — Everyday Swedish');
 
   const source = readFileSync(pkg.source.manuscript, 'utf8');
