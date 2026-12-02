@@ -20,9 +20,9 @@ The [stage contracts](#stage-contracts) describe the conditions under which a le
 |---|---:|---:|---|---|
 | 1 · A1 Foundations · `stage.a1-foundations` | 1–9 | 46 | 1–6 | Exchange personal details and distinguish a usual day from one finished event |
 | 2 · A1 Extension (Everyday Swedish) · `stage.a1-everyday` | 10–16 | 34 | 7–11 | Use an ad, a timetable and a message to agree on an achievable plan |
-| 3 · A2 Building confidence · `stage.a2-confidence` | 17–24 | 48 | 12–16 | Explain a need or constraint and respond to another person's plans |
+| 3 · A2 Foundations — Building confidence · `stage.a2-confidence` | 17–24 | 44 | 12–16 | Explain a need or constraint and respond to another person's plans |
 | 4 · A2 Everyday independence · `stage.a2-independence` | 25–31 | 42 | 17–20 | Extract a practical detail, check it and relay it to someone else |
-| **Course, including A2 estimates** | **31** | **170** | **1–20** | **Evidence across several familiar situations and modes** |
+| **Course, including A2 estimates** | **31** | **166** | **1–20** | **Evidence across several familiar situations and modes** |
 
 These stage names organise Vokri instruction. The Council of Europe's A1 and A2 descriptions inform the degree of support, length and familiarity of tasks. Individual topics can occur across levels. Neither the boundaries nor completion constitute a Rivstart classification or a CEFR certificate. A learner who handles a written timetable may still need slow repetition to follow its spoken equivalent. [Council of Europe, self-assessment grid, Table 2](https://book.coe.int/en/attachment?id_attachment=1870)
 
@@ -30,7 +30,7 @@ These stage names organise Vokri instruction. The Council of Europe's A1 and A2 
 
 **Stage 2.** The [V12A Extension blueprint](swedish_a1_extension_curriculum_blueprint.md) sets the 34-lesson written sequence, the assessment routes and the grammar dependencies. Enter after the 46 playable Foundations lessons. Use listings, short forecasts, itineraries and local notices to make a choice and send a short reply. Develop plural reference, price and size comparison, a bounded present perfect, and destination versus static location. Add 67 direct production IDs, 38 recognition IDs and five promotions. U16 combines a notice, a timetable and a staged chat. The seven master unit IDs and their chapter anchors are preserved. [Extension vocabulary ledger](vocabulary/a1_extension_vocabulary_allocation.md)
 
-**Stage 3.** Enter able to make a plan and understand a simple reason when supplied. Read an invitation, short professional email or course listing, then locate a constraint. Write a brief reply with a reason and an alternative. Build typical subordinate clauses, indirect questions, relative descriptions and time frames for work and study. Add about 216 production targets and 30 constructions for explaining, relaying and negotiating. With audio, identify the detail a speaker corrects. With a partner, answer a follow-up about availability. Exit task in U24 asks for a suitable course, one relevant qualification and an availability question. Supply institutional terms as needed.
+**Stage 3.** Start from the implemented A1 Extension exit. Read two practical sources, locate a constraint and write a brief reply with a reason or an alternative. Teach typical subordinate order, indirect questions, relative descriptions, ownership and work/study time frames. The plan adds 88 first productive assignments including promotions. The final written exit compares course requirements, asks and interprets a follow-up, and confirms a changed plan. Future audio and partner work remain optional. [V13A sequence and requirements](swedish_a2_foundations_curriculum_blueprint.md)
 
 **Stage 4.** Enter able to explain a preference, refer back to a person and relay a simple question. Read short housing listings, workplace notes, appointment messages and edited news briefs. Write a handover or appointment reply with the necessary detail. Extend noun phrases, comparison and frequency, and practise earlier clause patterns under reduced support. Add about 190 production targets and 25 reusable constructions. With reviewed audio, extract the action from a short clear call or bulletin. With a partner, check a time or give a simple response to advice. Exit task in U31 uses a local update that changes a plan. Ask for the main point, one usable detail and a short personal response. Save the extended interview, fast live news and sustained debate for later study.
 
@@ -238,101 +238,103 @@ The parent stage is the heading above each group. The number is display order. E
 **I can reply to friends and settle a plan in a short message.** For the stage check, combine an event notice, departure time and a friend's preference. Compose a two-line reply with a feasible alternative and meeting detail. In a later chat, identify what *länken* refers to. **Later.** U17 develops *tror/tycker*. Tone in extended online debate is beyond this course.
 
 
-### Stage 3 · A2 Building confidence
+### Stage 3 · A2 Foundations — Building confidence
+
+V13A defines the exact sequence, authored teaching budget and exit contract. The sequence sketches in this overview locate each topic. [Lesson blueprint](swedish_a2_foundations_curriculum_blueprint.md) · [A2 Foundations assessment](swedish_a2_foundations_assessment.md)
 
 #### 17. Food and preferences
 
-`unit.food-preferences` · Chapter 12 · 26 P / 12 R
+`unit.food-preferences` · Chapter 12 · V13A 11 P / 3 R
 
 **Starting point and purpose.** Use U5 food orders and U16 preferences to agree on what to bring to a shared meal.
 
-**Language.** Ingredients, portions, count and amount. Contrast *få/många ägg* with *lite/mycket ris*. Introduce both *Jag tycker om kaffe* and *Jag tycker om att laga mat*. Use *Jag tycker att …* for a view and *Jag tror att …* for a belief about a fact. Introduce a clause inside a larger sentence (subordinate clause). Model subject before verb and *inte* before the tensed verb in *Jag tror att hon inte äter kött*. Reuse subject-first negatives separately. **Speech.** Group quantity plus item into one spoken phrase. Listen for the stressed amount when someone corrects the shopping list.
+**Language.** Ingredients, portions, count and amount. Contrast *få/många ägg* with *lite/mycket ris*. Retrieve both *Jag tycker om kaffe* and *Jag tycker om att laga mat*. Use *Jag tycker att …* for a view and *Jag tror att …* for a belief about a fact. Introduce a clause inside a larger sentence (subordinate clause). Model subject before verb and *inte* before the tensed verb in *Jag tror att hon inte äter kött*. Reuse subject-first negatives separately. **Speech.** Group quantity plus item into one spoken phrase. Listen for the stressed amount when someone corrects the shopping list.
 
-**Lessons.** Read the meal plan → Ask how much is needed → Distinguish a view from a guess → Report a food preference → Explain a restriction with a model → Agree on a shopping list.
+**Sequence sketch.** Read a shared meal plan → Choose the right amount → Say what you think of the food → Say what you think someone eats → Agree on a shopping list.
 
 **I can describe food preferences and choose suitable quantities.** Use two short messages to fill a shopping list. Guide one *att* clause with an explicit subject. Score its order separately from the food decision. **Later.** U18 guides reasons with *eftersom*. Allergy and dietary labels require direct confirmation in a real exchange.
 
 #### 18. At the restaurant
 
-`unit.restaurant-requests` · Chapter 12 · 26 P / 14 R
+`unit.restaurant-requests` · Chapter 12 · V13A 11 P / 4 R
 
 **Starting point and purpose.** Reuse U5 polite requests and U17 preferences to order a suitable meal and clarify a misunderstanding.
 
-**Language.** Menu sections, dishes, table objects and requests. Extend typical subordinate order to *eftersom jag inte äter fisk*. Introduce *sitter, står, ligger* for where someone or something is (*vi sitter vid fönstret, glaset står på bordet, menyn ligger här*). Reuse *finns det …?*, quantity and demonstratives. **Speech.** Listen to phrase stress that distinguishes the dish ordered from a replacement. Practise asking a server to repeat an ingredient.
+**Language.** Menu sections, dishes, table objects and requests. Extend typical subordinate order to *eftersom jag inte äter fisk*. Teach the bounded contrast *sitter, står, ligger* for where someone or something is (*vi sitter vid fönstret, glaset står på bordet, menyn ligger här*). Reuse *finns det …?*, quantity and demonstratives. **Speech.** Listen to phrase stress that distinguishes the dish ordered from a replacement. Practise asking a server to repeat an ingredient.
 
-**Lessons.** Read a menu description → Locate the table and menu → Ask about ingredients → Give a reason for a request → Correct an order → Confirm the replacement.
+**Sequence sketch.** Read a short menu → Say where things are at the table → Make a request with a reason → Correct a mixed-up order → Agree on a suitable replacement.
 
 **I can make a restaurant request and explain a preference.** Read a menu and server's reply, identify a suitable dish, then complete a request with a reason. A check succeeds when the alternative fits the stated preference. **Later.** U25 extends position verbs to housing. Specialised dietary assurance is outside the language task.
 
 #### 19. Work and professions
 
-`unit.working-day` · Chapter 13 · 32 P / 16 R
+`unit.working-day` · Chapter 13 · V13A 12 P / 4 R
 
 **Starting point and purpose.** Use U2 occupations, U12 movement and U14 travel timing to describe a working day and notify a colleague of a change.
 
 **Language.** Tasks, locations, shifts and simple professional email. Complete the location family (*här/hit/härifrån, där/dit/därifrån*). Contrast a modal with bare infinitive (*kan byta*) and a verb frame with *att* (*försöker att byta*, with *försöker byta* also possible). Compare *Jag har tid att byta pass* with *Jag kan byta pass*. Revisit *tycker om att* and use fixed *för att* to give a purpose. Teach the infinitive with the expression that introduces it. **Speech.** Use focus stress to distinguish a changed place from a changed time. Have a partner say which detail was corrected.
 
-**Lessons.** Describe a job task → Say where a shift starts → Explain movement between sites → Ask to swap a shift → Give the purpose of a change → Email a colleague.
+**Sequence sketch.** Describe a job task → Read a shift roster → Say where you travel from → Ask to swap a shift → Give the purpose of a change → Write to a colleague about a shift.
 
 **I can write a brief professional message about a shift.** From a roster and two sites, write the change and ask for confirmation. For infinitive selection use a frame with a clear accepted range, such as *kan byta*. **Later.** U20 expands past time frames. Independent interview answers come in U24.
 
 #### 20. Talking about the past at work
 
-`unit.work-history` · Chapter 13 · 26 P / 12 R
+`unit.work-history` · Chapter 13 · V13A 10 P / 2 R
 
 **Starting point and purpose.** Build on U7 events, U11 experience and U19 shifts. Distinguish what is already done from what happened on a particular shift.
 
 **Language.** Past jobs, completed tasks and outstanding work. Contrast open periods with finished ones (*Den här veckan har jag jobbat hemma. I måndags jobbade jag på kontoret*). Contrast *nu/då, i går/dagen före* when reporting from another day. Reuse verb groups, preterite, supine and temporal fronting. **Speech.** Move focus between the task and date to correct an inaccurate handover. Listen for the relevance of a short *redan* update.
 
-**Lessons.** Read a handover → Identify finished tasks → Date a specific event → Set an earlier time reference → Ask about previous work → Write a handover update.
+**Sequence sketch.** Read a log and a current update → Show what still needs doing → Anchor an earlier work detail → Ask about earlier work → Write a short work handover.
 
 **I can give a dated work detail and say what has been done.** Given a dated log and an unfinished weekly checklist, write one line for each purpose. Allow more than one tense if the scenario genuinely admits different perspectives. **Later.** Past perfect and automatic tense-shifting rules stay outside the production syllabus.
 
 #### 21. Holidays and traditions
 
-`unit.shared-occasions` · Chapter 14 · 24 P / 16 R
+`unit.shared-occasions` · Chapter 14 · V13A 10 P / 5 R
 
 **Starting point and purpose.** Use U12 dates and U18 reasons to understand an invitation to a particular household's gathering and pass on one detail.
 
 **Language.** Celebrations, countryside, travel and hosts. Revisit identifying *som* and introduce a place-relative with *där* (*en gård där vi brukar ses*). Move from a short direct quote to a report (*Vi ses vid sjön* → *De säger att vi ses vid sjön*, when the reporter is attending). Use *när* for timing, and *Vad trevligt!* for a response. **Speech.** Break up then rejoin a compound such as *sommarfest*. In a message, hear the time or place under focus.
 
-**Lessons.** Read one host's invitation → Identify the place described → Find when guests meet → Respond to the news → Pass on the host's words → Describe the occasion to a friend.
+**Sequence sketch.** Read a host’s invitation → Describe which guest you mean → Identify the place in an invitation → Pass on what the host said → Relay a celebration plan.
 
 **I can understand and relay details of a celebration.** Choose the right location from two descriptions, then relay one detail to another guest. State explicitly who speaks and who is attending before changing pronouns. **Later.** U22 extends reported speech to questions. Teach a particular host's practice without generalising to everyone in Sweden.
 
 #### 22. Invitations and etiquette
 
-`unit.invitation-replies` · Chapter 14 · 26 P / 12 R
+`unit.invitation-replies` · Chapter 14 · V13A 11 P / 2 R
 
 **Starting point and purpose.** Use U16 chat and U21 reporting to accept, decline or ask for clarification without losing the social purpose.
 
 **Language.** Availability, bringing things and polite requests. Teach indirect questions with a question word (*Vet du när festen börjar?*) and with *om* for a yes/no issue (*Jag undrar om det finns plats*). Compare with direct *När börjar festen?* Guide *om* in a simple condition too, with clear context. Reuse *skulle vilja* and reason clauses. **Speech.** Listen for the difference between a neutral request and an emphatic correction. Practise short invitation and refusal turns at an unhurried pace.
 
-**Lessons.** Identify what the host asks → Accept and offer to help → Decline with a short reason → Ask about the start time → Check whether a guest can come → Send a complete reply.
+**Sequence sketch.** Accept and offer help → Decline and give a reason → Ask indirectly about a time → Check whether there is room → Make an offer with a condition → Send a complete invitation reply.
 
 **I can respond to an invitation and clarify a missing detail.** Reply to a new invitation with a decision and one relevant question. To check embedded order specifically, give the opening *Vet du …* and distinguish that prompted evidence from the open reply. **Later.** Embedded subject questions such as *vem som …* need separate later teaching. Free production here uses non-subject question words or *om*.
 
 #### 23. Small talk and personal belongings
 
-`unit.small-talk` · Chapter 15 · 24 P / 14 R
+`unit.small-talk` · Chapter 15 · V13A 10 P / 3 R
 
 **Starting point and purpose.** Draw on U8 people, U16 agreement and U22 polite questions to talk to a new colleague and return something to its owner.
 
 **Language.** Names, shared spaces, everyday customs and belongings. Use pronouns independently when the noun is understood (*Är det din kopp? Nej, min står här*). For a clear third-person subject contrast own versus someone else's (*Mira hämtar sin jacka/hennes jacka* with another owner identified). Choose *sin/sitt/sina* by the thing owned. Reuse *hans/hennes/deras* in unambiguous stories. **Speech.** Ask how a name is pronounced and repeat it back. Revisit stress, reductions and spelling clues to length. The person's own pronunciation guides practice.
 
-**Lessons.** Open a conversation → Check a name → Read a short shared-space note → Identify whose things they are → Return a misplaced object → Close the exchange politely.
+**Sequence sketch.** Start a conversation and check a name → Say which one is yours → Tell whose object someone takes → Match the possessive to the thing → Return a misplaced object.
 
 **I can handle a short social exchange and identify an owner.** Use a diagram with two named owners and a bag, card and keys. Match the intended owner and write one simple same-clause ownership statement. Avoid guessing a person's background from a name. **Later.** Reference across nested clauses and ambiguous possessors is deferred.
 
 #### 24. Education and future plans
 
-`unit.study-and-work-plans` · Chapter 16 · 32 P / 18 R
+`unit.study-and-work-plans` · Chapter 16 · V13A 13 P / 6 R
 
 **Starting point and purpose.** Use U19 jobs, U20 work history and U22 questions to choose a course and explain availability in a short interview.
 
 **Language.** Course listings, skills, qualifications, deadlines and plans. Contrast a planned *ska*, scheduled present and a prediction with *kommer att*. Extend *som* with a sentence adverb (*en kurs som inte börjar så tidigt*). Reuse subordinate time or condition clauses and last year's work experience. Use *söka till* and *fylla i* in application contexts. **Speech.** Hear the stressed particle in *fylla i* and *skriva upp*. Transfer focus stress to the one qualification or time that matters.
 
-**Lessons.** Read an entry requirement → Describe a relevant skill → Filter courses by time → Explain an intention → Answer an interview follow-up → Write an availability enquiry.
+**Sequence sketch.** Read a course requirement → Describe one relevant skill → Filter courses by time → Say what you plan and expect → Answer an interview follow-up → Confirm an application next step → Choose a course and arrange the next step.
 
 **I can describe a qualification and ask about a feasible next step.** For the stage check, choose between two course listings for a fictional applicant. Give one relevant experience, state an intention and ask a time question. A partner follow-up supplies separate interaction evidence. **Later.** Complex admissions rules, predictions without a clear context and long formal applications stay outside the check.
 
@@ -514,16 +516,16 @@ Use the [Swedish CSV](../vocabulary/swedish_2000_curated.csv) as the primary sou
 
 ### Budget ledger
 
-The A1 rows use the playable Foundations allocation and V12A Extension plan. The A2 rows remain estimates. P counts new production roles, including promotions. R counts new recognition introductions. Cumulative recognition-only stock equals all R introductions minus promotions to date. Distinct targets equal cumulative P plus that stock. Glossed support, proper names and phrase frames are outside this count.
+The A1 rows reflect playable allocations. A2 Foundations uses the V13A plan. A2 Extension remains an estimate. P counts new production roles, including promotions. R counts new recognition introductions. Cumulative recognition-only stock equals all R introductions minus promotions to date. Distinct targets equal cumulative P plus that stock. Glossed support, proper names and phrase frames are outside this count.
 
 | Stage | Lessons | New P | New R | R promoted (in P) | Cumulative P | Cumulative recognition-only | Cumulative distinct |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 1 · Foundations baseline | 46 | 117 | 77 | 11 | 117 | 66 | 183 |
-| 2 · Extension plan | 34 | 72 | 38 | 5 | 189 | 99 | 288 |
-| 3 · A2 estimate | 48 | 216 | 114 | 40 | 405 | 173 | 578 |
-| 4 · A2 estimate | 42 | 190 | 114 | 44 | 595 | 243 | 838 |
+| 2 · Extension implemented | 34 | 72 | 38 | 5 | 189 | 99 | 288 |
+| 3 · A2 Foundations plan | 44 | 88 | 29 | 14 | 277 | 114 | 391 |
+| 4 · A2 Extension estimate | 42 | 190 | 114 | 44 | 467 | 184 | 651 |
 
-Extension aims for two to four new productive targets in most teaching lessons, with five in the date lesson and none in checkpoints. Count unfamiliar inflections and frames alongside the headline lexical load. A2 allocations can be updated once the lesson demands are specified.
+Extension aims for two to four new productive targets in most teaching lessons, with five in the date lesson and none in checkpoints. Count unfamiliar inflections and frames alongside the headline lexical load. V13A records the exact A2 Foundations forms and budgets. Revisit the later estimate after the next stage is planned.
 
 **Grammar and repetition budget.** Plan one teachable form contrast per introduction lesson, one or two short model exchanges and at least one later retrieval in a different unit. Give new productive items a meaning encounter, a supported change and a retrieval without the displayed answer. Revisit after intervening lessons and again at a later practical decision. Use much of the last lesson for recombination, particularly in U9, U15, U24 and U31. If an author needs a new tense, new terminology and unfamiliar content nouns to make a single check work, simplify the situation. No numerical quota substitutes for a feasible session or a successful exchange.
 
