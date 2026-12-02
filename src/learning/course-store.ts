@@ -1,9 +1,10 @@
-import { foundationsSamples, summarizeFoundations } from '../domain/course/foundations';
+import { foundationsSamples, summarizeWritingSamples } from '../domain/course/foundations';
+import { extensionExit, extensionSamples } from '../domain/course/extension';
 import type { Encounter } from '../domain/course/references';
-import { openingUnit, resolveLesson, courseLessons, foundationsUnits, finalFoundationsLesson, introductionForms, canResumeLesson } from '../domain/course';
+import { openingUnit, resolveLesson, courseLessons, courseUnits, foundationsUnits, finalFoundationsLesson, introductionForms, canResumeLesson } from '../domain/course';
 import {
   nextPracticeRoute,
-  isFoundationStation,
+  isCheckpointStation,
   parallelRoute,
   assessedPair,
   checkpointSchema,
@@ -103,16 +104,49 @@ export class CourseStore {
 
   foundationsEvidence(language: LearningLanguage) {
     if (!this.foundationsComplete(language)) return [];
-    const unit = finalFoundationsLesson(language);
+    return summarizeWritingSamples(foundationsSamples[language], this.completionOutcomes(finalFoundationsLesson(language)));
+  }
+
+  private completedExtension(language: LearningLanguage) {
+    if (language !== 'sv') return undefined;
+    const groups = courseUnits(language).filter(({ stageId }) => stageId === 'stage.a1-everyday');
+    const lessons = groups.flatMap(({ lessons }) => lessons);
+    if (groups.length !== extensionExit.units || lessons.length !== extensionExit.lessons) return undefined;
+    const done = this.completed(language);
+    const exit = lessons.at(-1)!;
+    if (exit.lesson.id !== extensionExit.lessonId || !lessons.every(({ lesson }) => done.has(lesson.id)))
+      return undefined;
+    const record = this.db.getAllSync<{ checkpoint: string }>(
+      `SELECT a.checkpoint FROM course_completions c JOIN lesson_attempts a ON a.id=c.attemptId
+      WHERE c.languageId=? AND c.courseId=? AND c.lessonId=? AND a.status='completed'`,
+      language, exit.courseId, exit.lesson.id,
+    )[0];
+    if (!record) return undefined;
+    const cursor = checkpointSchema.parse(JSON.parse(record.checkpoint));
+    const required = [extensionExit.opener, ...extensionExit.stations];
+    return !cursor.practice && required.every((id) =>
+      cursor.acknowledged.includes(id) && exit.lesson.steps.some((step) => step.id === id && isCheckpointStation(step)),
+    ) ? exit : undefined;
+  }
+
+  extensionComplete(language: LearningLanguage) {
+    return !!this.completedExtension(language);
+  }
+
+  extensionEvidence(language: LearningLanguage) {
+    const exit = this.completedExtension(language);
+    return exit ? summarizeWritingSamples(extensionSamples, this.completionOutcomes(exit)) : [];
+  }
+
+  private completionOutcomes(unit: CourseUnit) {
     const rows = this.db.getAllSync<{ exerciseId: string; outcome: string }>(
       'SELECT s.exerciseId,s.outcome FROM course_submissions s JOIN course_completions c ON c.attemptId=s.attemptId WHERE c.languageId=? AND c.courseId=? AND c.lessonId=? AND s.responseNumber=1',
-      language, unit.courseId, unit.lesson.id,
+      unit.language, unit.courseId, unit.lesson.id,
     );
-    const byTurn = new Map(rows.flatMap(({ exerciseId, outcome }) => {
+    return new Map(rows.flatMap(({ exerciseId, outcome }) => {
       const turn = unit.lesson.exercises.find((exercise) => exercise.id === exerciseId)?.capability;
       return turn ? [[turn, outcomeSchema.parse(JSON.parse(outcome))] as const] : [];
     }));
-    return summarizeFoundations(foundationsSamples[language], byTurn);
   }
 
   freshCheckpoint(attempt: Attempt, separateTurn?: string, dimension?: string) {
@@ -259,7 +293,7 @@ export class CourseStore {
       const stationId = options.stationId ?? (options.restartId && current?.checkpoint.practice
         ? current.checkpoint.stepId
         : undefined);
-      const station = unit.lesson.steps.filter(isFoundationStation).find((step) => step.id === stationId);
+      const station = unit.lesson.steps.filter(isCheckpointStation).find((step) => step.id === stationId);
       if (options.stationId && !station) throw Error('Station practice unavailable.');
       const final = station || unit.lesson.steps.at(-1);
       const practice = options.practice === true || !!options.stationId;

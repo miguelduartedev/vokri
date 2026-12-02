@@ -44,6 +44,7 @@ import { maxBackupBytes, signature } from '@/backup/format';
 import { decodeVocabulary } from '@/cards/portability-files';
 import { courseLessons, foundationsUnits, unitLessons } from '@/domain/course';
 import {evaluate, exerciseAt, boardPage} from '@/domain/course/interaction';
+import { extensionExit } from '@/domain/course/extension';
 import { bilingualInventory } from './backup-inventory';
 import { inspectDatabase, schemaObjects } from '@/backup/validation';
 import { migrateLearning } from '@/learning/database';
@@ -630,7 +631,7 @@ it.each([false, true])(
     expect(output.header).toMatchObject({
       version: 5,
       databaseVersion: 8,
-      courseRevisions: { fi: 9, sv: 12 },
+      courseRevisions: { fi: 9, sv: 13 },
     });
     const current = (await pick(output.file.uri))!;
     // Opening-only V03 snapshots carry a revision-2 envelope and original v1 cursors.
@@ -1083,7 +1084,7 @@ it.each([
     expect(output.header).toMatchObject({
       version: 5,
       databaseVersion: 8,
-      courseRevisions: { sv: 12, fi: 9 },
+      courseRevisions: { sv: 13, fi: 9 },
     });
     let candidate = (await pick(output.file.uri))!;
     if (output.header.version !== 5) throw Error('Expected current envelope');
@@ -1779,7 +1780,7 @@ it('restores a revision-9 Foundations snapshot and a pending Unit 10 seller inqu
   const tables = [...cardsTables, ...courseTables, 'contextual_review', 'word_match', 'study_time'];
   const before = inventory(restored.db, tables);
   const candidate = (await pick((await createBackup(prefs())).file.uri))!;
-  expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 12 } });
+  expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 13 } });
   await freshTarget(null);
   await restoreBackup(candidate, prefs());
   const final = await learningConnection();
@@ -1856,7 +1857,7 @@ it('restores a Unit 10 revision-10 draft and both new routed checkpoints without
     expect(exercise(pending).id).toBe(question.id);
     const snapshot = inventory(db, serializable);
     const candidate = (await pick((await createBackup(prefs())).file.uri))!;
-    expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 12 } });
+    expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 13 } });
     await freshTarget(null);
     await restoreBackup(candidate, prefs());
     connection = await learningConnection();
@@ -1927,7 +1928,7 @@ it('restores a revision-11 weather draft and transport and directions checkpoint
     const before = inventory(db, serializable);
     const attempt = store.course.current('sv')!;
     const candidate = (await pick((await createBackup(prefs())).file.uri))!;
-    expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 12 } });
+    expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 13 } });
     await freshTarget(null);
     await restoreBackup(candidate, prefs());
     connection = await learningConnection();
@@ -1995,5 +1996,147 @@ it('restores a revision-11 weather draft and transport and directions checkpoint
   expect(store.course.completed('fi').size).toBe(0);
   expect(store.course.foundationsEvidence('sv')).toEqual(foundations);
   expect(inventory(db, [...cardsTables, 'contextual_review', 'word_match'])).toEqual(unrelated);
-  expect(store.course.recommended('sv').unitId).toBe('unit.route-changes');
+  expect(store.course.recommended('sv').unitId).toBe('unit.public-notices');
+}, 45_000);
+
+it('restores the Extension exit with pinned stations, separate written evidence and preserved prior history', async () => {
+  let { db, store } = await learningConnection();
+  bilingualInventory(store);
+  const all = courseLessons('sv');
+  for (const { lesson } of all.slice(0, 70))
+    walkLesson(store.course, store.course.begin('sv', lesson.id), () => false, true);
+  store.wordMatch.start('sv', { source: 'learned', size: 10 });
+  const unrelatedTables = [...cardsTables, 'contextual_review', 'word_match', 'study_time'];
+  const unrelated = inventory(db, unrelatedTables);
+  const foundations = store.course.foundationsEvidence('sv');
+  expect(foundations).toHaveLength(8);
+  expect(store.course.extensionComplete('sv')).toBe(false);
+  expect(store.course.extensionEvidence('sv')).toEqual([]);
+
+  const restore = async (revision?: number) => {
+    const attempt = store.course.current('sv');
+    const tables = [...unrelatedTables, ...courseTables];
+    const before = inventory(db, tables);
+    const backup = await createBackup(prefs());
+    if (backup.header.version !== 5) throw Error('Expected backup envelope v5');
+    expect(backup.header).toMatchObject({ databaseVersion: 8, courseRevisions: { sv: 13 } });
+    let candidate = (await pick(backup.file.uri))!;
+    if (revision !== undefined) {
+      const wrapped = await packageSnapshot(candidate.db, {
+        ...backup.header, courseRevisions: { fi: 9, sv: revision },
+      });
+      candidate = (await pick(wrapped.file.uri))!;
+      expect(candidate.courseRevisionChanged).toBe(true);
+    }
+    await freshTarget(null);
+    await restoreBackup(candidate, prefs());
+    ({ db, store } = await learningConnection());
+    expect(inventory(db, tables)).toEqual(before);
+    expect(store.course.current('sv')).toEqual(attempt);
+    return store.course.current('sv')!;
+  };
+
+  const lastDirection = all[70].lesson;
+  const draftDirection = walkLesson(store.course, store.course.begin('sv', lastDirection.id),
+    (a) => a.checkpoint.variant === 'directions-primary' && a.checkpoint.child === 2);
+  store.course.draft(draftDirection, 'Jag kommer 18.');
+  const historical = await restore(12);
+  expect(historical.checkpoint.draft).toBe('Jag kommer 18.');
+  walkLesson(store.course, historical);
+
+  const lastNotice = unitLessons('sv', 'unit.public-notices').at(-1)!.lesson;
+  for (const { lesson } of unitLessons('sv', 'unit.public-notices').slice(0, -1)) {
+    expect(store.course.recommended('sv').lesson.id).toBe(lesson.id);
+    walkLesson(store.course, store.course.begin('sv', lesson.id));
+  }
+  const current = () => store.course.current('sv')!;
+  let notice = walkLesson(store.course, store.course.begin('sv', lastNotice.id),
+    ({ checkpoint }) => checkpoint.variant === 'notice-primary');
+  store.course.act(notice, { type: 'submit', raw: 'b' });
+  notice = await restore();
+  expect(notice.checkpoint.pending).toBe(true);
+  expect(store.course.freshCheckpoint(walkLesson(store.course, notice))).toBe(false);
+  const altNotice = store.course.begin('sv', lastNotice.id, { practice: true });
+  expect(altNotice.checkpoint.variant).toBe('notice-parallel');
+  expect(store.course.freshCheckpoint(walkLesson(store.course, altNotice))).toBe(true);
+
+  for (const { lesson } of unitLessons('sv', 'unit.keeping-in-touch').slice(0, -1)) {
+    expect(store.course.recommended('sv').lesson.id).toBe(lesson.id);
+    walkLesson(store.course, store.course.begin('sv', lesson.id));
+  }
+  const exit = all.at(-1)!.lesson;
+  const exAt = ({ checkpoint: cp }: ReturnType<typeof current>) => exerciseAt(exit, cp.stepId, cp.child, cp.variant);
+  const at = (suffix: string) => (attempt: ReturnType<typeof current>) =>
+    exAt(attempt)?.id.endsWith('.exit-primary-' + suffix) === true;
+  let live = walkLesson(store.course, store.course.begin('sv', exit.id), at('visit-select'));
+  expect(live.checkpoint.acknowledged).toContain(extensionExit.opener);
+  expect(live.checkpoint.variant).toBe('extension-primary');
+  store.course.act(live, { type: 'submit', raw: 'b' });
+  live = walkLesson(store.course, current(), at('service'));
+  expect(live.checkpoint.acknowledged).toContain(extensionExit.stations[0]);
+  store.course.act(live, { type: 'submit', raw: 'b' });
+  store.course.act(current(), { type: 'continue' });
+  live = current();
+  expect(at('meeting-question')(live)).toBe(true);
+  const questionId = exAt(live)!.id;
+  expect(live.checkpoint.disclosed).not.toContain(questionId);
+  store.course.draft(live, 'Var ska vi');
+  live = await restore();
+  expect(live.checkpoint.draft).toBe('Var ska vi');
+  store.course.act(live, { type: 'submit', raw: null });
+  live = await restore();
+  expect(live.checkpoint.pending).toBe(true);
+  expect(live.checkpoint.disclosed).not.toContain(questionId);
+  expect(live.checkpoint.acknowledged).not.toContain(extensionExit.stations[1]);
+  store.course.act(live, { type: 'continue' });
+  expect(current().checkpoint.disclosed).toContain(questionId);
+  expect(store.course.act(current(), { type: 'submit', raw: 'a' }))
+    .toMatchObject({ assisted: false, modality: 'written_recognition' });
+  expect(at('meeting-read')(current())).toBe(true);
+  expect(current().checkpoint.stepId).toBe(extensionExit.stations[1]);
+  expect(store.course.extensionComplete('sv')).toBe(false);
+  store.course.act(current(), { type: 'continue' });
+  live = current();
+  expect(at('booking-update')(live)).toBe(true);
+  expect(live.checkpoint.acknowledged).toContain(extensionExit.stations[1]);
+  store.course.draft(live, 'Platsen är bokad.\nVi ses');
+  live = await restore();
+  expect(live.checkpoint.draft).toBe('Platsen är bokad.\nVi ses');
+  expect(store.course.act(live, { type: 'submit', raw: 'Platsen är bokad.\nVi ses vid hållplatsen 13:45.' }))
+    .toMatchObject({ assisted: false, dimensions: { Booking: 'demonstrated', Place: 'demonstrated', Time: 'demonstrated' } });
+  store.course.act(current(), { type: 'continue' });
+  store.course.act(current(), { type: 'submit', raw: exAt(current())!.accepted[0] });
+  const finalFeedback = await restore();
+  expect(finalFeedback.checkpoint.pending).toBe(true);
+  expect(store.course.extensionComplete('sv')).toBe(false);
+  store.course.act(finalFeedback, { type: 'continue' });
+  expect(store.course.extensionComplete('sv')).toBe(true);
+  expect(store.course.extensionComplete('fi')).toBe(false);
+  expect(store.course.completed('sv').size).toBe(80);
+  expect(store.course.completed('fi').size).toBe(0);
+  expect(store.course.foundationsEvidence('sv')).toEqual(foundations);
+  const proof = store.course.extensionEvidence('sv');
+  expect(proof.map(({ label }) => label)).toEqual([
+    'Worth revisiting', 'Understood in writing', 'With support', 'Worth revisiting', 'With support',
+    'Understood in writing', 'Communicated independently in writing', 'Communicated independently in writing',
+    'Communicated independently in writing', 'Communicated independently in writing',
+  ]);
+  const completion = inventory(db, ['course_completions']);
+  const submissionCount = store.course.responses('sv').length;
+  for (const stationId of [extensionExit.opener, ...extensionExit.stations]) {
+    const alternate = store.course.begin('sv', exit.id, { stationId });
+    expect(alternate.checkpoint.variant).toBe('extension-parallel');
+    expect(alternate.checkpoint.stepId).toBe(stationId);
+    expect(walkLesson(store.course, alternate).checkpoint.acknowledged).toEqual([stationId]);
+    expect(store.course.extensionEvidence('sv')).toEqual(proof);
+  }
+  const practice = store.course.begin('sv', exit.id, { stationId: extensionExit.stations[2] });
+  expect(practice.checkpoint.variant).toBe('extension-primary');
+  const restoredPractice = await restore();
+  expect(walkLesson(store.course, restoredPractice, () => false, true).status).toBe('completed');
+  expect(store.course.responses('sv').length).toBeGreaterThan(submissionCount);
+  expect(inventory(db, ['course_completions'])).toEqual(completion);
+  expect(inventory(db, unrelatedTables)).toEqual(unrelated);
+  expect(store.wordMatch.pool('sv', { source: 'unit', unitId: 'unit.keeping-in-touch' }).length).toBeGreaterThan(3);
+  expect(store.course.encountered('sv')).toContain('sv-lank-51711983');
 }, 45_000);

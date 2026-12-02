@@ -133,7 +133,7 @@ it('separates place-first form, route meaning, instruction order and delay', () 
 
 it('reconciles all Swedish canonical vocabulary through Unit 14', () => {
   const known = new Map<string, 'production' | 'recognition'>();
-  for (const unit of courseLessons('sv'))
+  for (const unit of courseLessons('sv').slice(0, 71))
     for (const step of unit.lesson.steps)
       for (const form of introductionForms(unit, step))
         if (form.target.startsWith('sv-') && form.role !== 'support' && known.get(form.target) !== 'production')

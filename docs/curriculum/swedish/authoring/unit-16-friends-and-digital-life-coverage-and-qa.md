@@ -1,0 +1,10 @@
+# Swedish Unit 16 · Coverage and QA
+
+**Manuscript revision 1.0 · `needs_review`**
+
+- In 16.1 the known link and an indefinite link can both support a resend request. Only the definite form demonstrates known reference. The file scheduled for later has yet to be sent.
+- In 16.2 positive and negative agreement have separate keys. A plain negative can share the preference without demonstrating `inte heller`. `Kanske` leaves the decision open. In 16.3 a correct day with the wrong hour is partial. In 16.4 changing the place does not imply a reply confirmed it. `Dom` is optional awareness with no lexical encounter.
+- The opener proposes Saturday 16.00 or Friday 18.00. The primary reply confirms. The parallel reply is tentative. Verify the friend’s reply is hidden through submitted proposal feedback. Correct an infeasible proposal before interpreting the reply.
+- At the visit station, correct the choice before reading the workable event’s access line. Keep the date/time proposal supported if the earlier selection required correction. At the service station, correct the line, accept a location question and withhold the reply until acknowledgement. The meeting point differs from the event venue. A model question does not supply the answer to the reading question.
+- At the relay station, make the English fact card available only on entry. Type two lines. Check completed booking, place and time separately, including supported place after a reading correction, a wrong place with right time, and an unkeyed line with the other line correct. The separate grammar probe uses a different person and time. A subject-first answer can give its facts without demonstrating the requested order.
+- Complete and restore the primary route with reveals or independently keyed turns. Traverse the parallel facts at all four practice boundaries. Check acknowledgements, variant IDs, draft, pending feedback, support and original completion across restore. The stage report samples only the three exit stations from the original completion.

@@ -31,6 +31,10 @@ export const checkpointVariant = z.enum([
   'transport-parallel',
   'directions-primary',
   'directions-parallel',
+  'notice-primary',
+  'notice-parallel',
+  'extension-primary',
+  'extension-parallel',
 ]);
 const namedRoute = z.object({ id: checkpointVariant, label: text });
 const block = z.object({
@@ -81,6 +85,7 @@ const step = z.discriminatedUnion('kind', [
       .optional(),
   }),
 ]);
+const answerDimensions = z.record(text, z.record(text, z.enum(['demonstrated', 'difficulty', 'unverified'])));
 const exercise = z.object({
   id: text,
   lessonId: text,
@@ -97,9 +102,7 @@ const exercise = z.object({
   scoredDimension: text.optional(),
   targetForms: z.record(text, text).optional(),
   targetDimensions: z.record(text, text).optional(),
-  dimensionsByAnswer: z
-    .record(text, z.record(text, z.enum(['demonstrated', 'difficulty', 'unverified'])))
-    .optional(),
+  dimensionsByAnswer: answerDimensions.optional(),
   demand: text,
   difficulty: text.optional(),
   suppliedCue: z.literal(true).optional(),
@@ -155,7 +158,8 @@ export const exerciseSchema = z.discriminatedUnion('kind', [
       })).min(2),
     }).optional(),
     profileReply: z.enum(['vera', 'asta', 'elin']).optional(),
-    lineKeys: z.array(ids.min(1)).length(3).optional(),
+    lineKeys: z.array(ids.min(1)).min(2).max(3).optional(),
+    lineEvidence: z.array(answerDimensions).length(2).optional(),
     lineCount: z.int().min(2).max(6).optional(),
     guidedInput: z.literal(true).optional(),
     planSuggestion: z
@@ -389,9 +393,10 @@ export function validateUnit(unit: CourseUnit) {
         throw Error('Unequal checkpoint routes');
       if (!!s.routes !== !!s.parallel || (s.routes && s.routes.primary.id === s.routes.parallel.id))
         throw Error('Invalid checkpoint routes');
+      const stationRoute = unit.stageId === 'stage.a1-everyday' ? 'extension' : 'foundations';
       if (s.station && (!s.parallel || !s.routes?.alternateInPractice ||
-          s.routes.primary.id !== 'foundations-primary' || s.routes.parallel.id !== 'foundations-parallel'))
-        throw Error('Invalid Foundations station routes');
+          s.routes.primary.id !== stationRoute + '-primary' || s.routes.parallel.id !== stationRoute + '-parallel'))
+        throw Error('Invalid stage station routes');
       for (const [current, previous] of Object.entries(s.repeatableReply ?? {})) {
         const route = [s.children, s.parallel ?? []].find((ids) => ids.includes(current));
         if (!route || route[route.indexOf(current) - 1] !== previous)
@@ -508,7 +513,9 @@ export function validateUnit(unit: CourseUnit) {
       (e.kind === 'text_input' && !!e.profileReply && ['Current home', 'Current work', 'Usable update', 'Named person'].includes(dimension)) ||
       (e.kind === 'text_input' && !!e.answerParts && (dimension === 'All parts' ||
         e.answerParts.slots.some((slot) => slot.axis === dimension || slot.checks?.some((check) => check.axis === dimension)))) ||
-      Object.values(e.dimensionsByAnswer ?? {}).some((d) => dimension in d);
+      Object.values(e.dimensionsByAnswer ?? {}).some((d) => dimension in d) ||
+      (e.kind === 'text_input' && e.lineEvidence?.some((keys) =>
+        Object.values(keys).some((d) => dimension in d)));
     for (const [target, dimension] of Object.entries(e.targetDimensions ?? {})) {
       if (!e.scored.includes(target) || !hasDimension(dimension))
         throw Error('Invalid target dimension ' + e.id);
@@ -517,6 +524,9 @@ export function validateUnit(unit: CourseUnit) {
       throw Error('Invalid capability dimension ' + e.id);
     if (e.dimensionSupport?.some((rule) => rule.dimensions.some((d) => !hasDimension(d))))
       throw Error('Invalid supported dimension ' + e.id);
+    if (e.kind === 'text_input' && e.lineEvidence &&
+      (e.lineKeys?.length !== e.lineEvidence.length || e.dimensionsByAnswer || e.answerParts))
+      throw Error('Invalid line evidence in ' + e.id);
     if (e.kind === 'text_input' && e.lineKeys && (e.lineCount !== e.lineKeys.length || e.scored.length))
       throw Error('Invalid scoped writing contract ' + e.id);
     if (e.kind === 'text_input' && e.lineCount) {

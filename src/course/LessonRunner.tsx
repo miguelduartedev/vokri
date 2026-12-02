@@ -7,7 +7,7 @@ import { languages, type LearningLanguage } from '../domain/languages';
 import {
   checkpointRoutes,
   nextPracticeRoute,
-  isFoundationStation,
+  isCheckpointStation,
   updateAnswerLine,
   parallelRoute,
   pairAnswer,
@@ -15,6 +15,7 @@ import {
   type Exercise,
   type Outcome,
 } from '../domain/course/interaction';
+import { extensionExit } from '../domain/course/extension';
 import type { CourseUnit } from '../domain/course/schema';
 import { useLearning } from '../learning/provider';
 import type { Attempt, CourseAction } from '../learning/course-store';
@@ -225,8 +226,14 @@ function Interaction({
   const completed = complete && course.completed(unit.language);
   const unitDone =
     completed && lessonIndex === units.length - 1 && units.every((u) => completed.has(u.lesson.id));
-  const stageDone = unitDone && unit.stageId === 'stage.a1-foundations' && position.unit === unit.foundationsUnits && course.foundationsComplete(unit.language);
-  const stageEvidence = stageDone ? course.foundationsEvidence(unit.language) : [];
+  const foundationsDone = unitDone && unit.stageId === 'stage.a1-foundations' &&
+    position.unit === unit.foundationsUnits && course.foundationsComplete(unit.language);
+  const extensionDone = unitDone && lesson.id === extensionExit.lessonId && course.extensionComplete(unit.language);
+  const stageDone = foundationsDone || extensionDone;
+  const stageEvidence = extensionDone
+    ? course.extensionEvidence(unit.language)
+    : foundationsDone ? course.foundationsEvidence(unit.language) : [];
+  const stageLabel = extensionDone ? 'A1 EXTENSION COMPLETE' : 'A1 FOUNDATIONS COMPLETE';
   const copy = unitCompletionCopy(unit.language, unit.unitId);
 
   const fresh = unitDone && copy.fresh && course.freshCheckpoint(a);
@@ -246,7 +253,9 @@ function Interaction({
   const answerFields = scopedLines
     ? scopedLines.map((_, index) => ({ label: 'Sentence ' + (index + 1), value: drafts[index] ?? '' }))
     : [{ label: 'Your answer', value: draft }];
-  const stations = lesson.steps.filter(isFoundationStation);
+  const stations = lesson.steps.filter(isCheckpointStation);
+  const exitStations = stations.filter((station) => station.id !== extensionExit.opener);
+  const stationIndex = exitStations.findIndex((station) => station.id === step.id);
   const stationEnd = step.kind === 'checkpoint' && step.station && cp.pending && cp.child === step.children.length - 1;
   const finalPair = ex?.kind === 'matching' && cp.board?.resolved.length === ex.pairs.length;
   const backToCourse = (
@@ -451,7 +460,7 @@ function Interaction({
       {complete ? (
         <>
           <Type variant="eyebrow">
-            {stageDone ? 'A1 FOUNDATIONS COMPLETE' : unitDone ? 'UNIT ' + position.unit + ' COMPLETE' : 'LESSON COMPLETE'}
+            {stageDone ? stageLabel : unitDone ? 'UNIT ' + position.unit + ' COMPLETE' : 'LESSON COMPLETE'}
           </Type>
           <Type variant="display" accessibilityRole="header">
             {unitDone ? copy.heading : (lesson.completion.heading ?? lesson.title)}
@@ -459,9 +468,11 @@ function Interaction({
           {(!unitDone || (!stageDone && copy.body !== lesson.completion.body)) && (
             <Type>{emphasis(lesson.completion.body)}</Type>
           )}
+          {extensionDone && <Type>You completed the Swedish A1 Extension written pathway.</Type>}
           {unitDone && <Type>{copy.body}</Type>}
           {stageDone && (
             <Surface>
+              {extensionDone && <Type variant="label">Written exit report · First sitting</Type>}
               {stageEvidence.map(({ label, detail }) => (
                 <View key={detail} style={{ gap: 3 }}>
                   <Type variant="label">{label}</Type>
@@ -469,7 +480,7 @@ function Interaction({
                 </View>
               ))}
               <Type variant="label">Not sampled</Type>
-              <Type>Listening and speaking.</Type>
+              <Type>{extensionDone ? 'Listening, speaking, pronunciation and later retention.' : 'Listening and speaking.'}</Type>
             </Surface>
           )}
           {unitDone && copy.fresh && !practiceAction && (
@@ -531,8 +542,10 @@ function Interaction({
               <Type>{emphasis(step.instruction)}</Type>
               {step.station && !cp.practice && (
                 <Type variant="caption">
-                  Station {stations.findIndex((station) => station.id === step.id) + 1} of {stations.length}
-                  {' · '}{stations.filter((station) => cp.acknowledged.includes(station.id)).length} complete
+                  {stationIndex < 0
+                    ? 'Unit 16 checkpoint'
+                    : 'Station ' + (stationIndex + 1) + ' of ' + exitStations.length +
+                      ' · ' + exitStations.filter((station) => cp.acknowledged.includes(station.id)).length + ' complete'}
                 </Type>
               )}
               {cp.variant && step.context?.[cp.variant] && (

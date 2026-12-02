@@ -38,7 +38,7 @@ export const checkpointSchema = z.strictObject({
 export type Checkpoint = z.infer<typeof checkpointSchema>;
 
 type CheckpointStep = Extract<Lesson['steps'][number], { kind: 'checkpoint' }>;
-export function isFoundationStation(step: Lesson['steps'][number]): step is CheckpointStep {
+export function isCheckpointStation(step: Lesson['steps'][number]): step is CheckpointStep {
   return step.kind === 'checkpoint' && step.station === true;
 }
 
@@ -396,10 +396,14 @@ export function evaluate(
     }
     partEvidence['All parts'] = kind === 'accepted' ? 'demonstrated' : 'unverified';
   }
+  const lineEvidence = exercise.kind === 'text_input' ? exercise.lineEvidence : undefined;
+  const lineDimensions = lineEvidence && lines.length <= lineEvidence.length
+    ? Object.assign({}, ...lineEvidence.map((keys, index) => keys[lines[index]]))
+    : undefined;
   const dimensions: Outcome['dimensions'] =
     raw === null
       ? undefined
-      : (meeting?.dimensions ?? exercise.dimensionsByAnswer?.[answer] ?? plan?.dimensions ?? profile?.dimensions ?? partEvidence);
+      : (meeting?.dimensions ?? exercise.dimensionsByAnswer?.[answer] ?? plan?.dimensions ?? profile?.dimensions ?? lineDimensions ?? partEvidence);
   const supportedDimensions = [
     ...new Set([
       ...suppliedDimensions,
