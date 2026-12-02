@@ -119,7 +119,9 @@ it('separates forecast, date components and location from exact written forms', 
 
 it('reconciles cumulative Swedish canonical vocabulary through Unit 12', () => {
   const role = new Map<string, 'production' | 'recognition'>();
-  for (const unit of courseLessons('sv'))
+  const all = courseLessons('sv');
+  const last = unitLessons('sv', 'unit.weather-and-dates').at(-1)!;
+  for (const unit of all.slice(0, all.indexOf(last) + 1))
     for (const step of unit.lesson.steps)
       for (const form of introductionForms(unit, step))
         if (form.target.startsWith('sv-') && form.role !== 'support' && role.get(form.target) !== 'production')

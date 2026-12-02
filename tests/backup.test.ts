@@ -630,7 +630,7 @@ it.each([false, true])(
     expect(output.header).toMatchObject({
       version: 5,
       databaseVersion: 8,
-      courseRevisions: { fi: 9, sv: 11 },
+      courseRevisions: { fi: 9, sv: 12 },
     });
     const current = (await pick(output.file.uri))!;
     // Opening-only V03 snapshots carry a revision-2 envelope and original v1 cursors.
@@ -1083,7 +1083,7 @@ it.each([
     expect(output.header).toMatchObject({
       version: 5,
       databaseVersion: 8,
-      courseRevisions: { sv: 11, fi: 9 },
+      courseRevisions: { sv: 12, fi: 9 },
     });
     let candidate = (await pick(output.file.uri))!;
     if (output.header.version !== 5) throw Error('Expected current envelope');
@@ -1779,7 +1779,7 @@ it('restores a revision-9 Foundations snapshot and a pending Unit 10 seller inqu
   const tables = [...cardsTables, ...courseTables, 'contextual_review', 'word_match', 'study_time'];
   const before = inventory(restored.db, tables);
   const candidate = (await pick((await createBackup(prefs())).file.uri))!;
-  expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 11 } });
+  expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 12 } });
   await freshTarget(null);
   await restoreBackup(candidate, prefs());
   const final = await learningConnection();
@@ -1856,7 +1856,7 @@ it('restores a Unit 10 revision-10 draft and both new routed checkpoints without
     expect(exercise(pending).id).toBe(question.id);
     const snapshot = inventory(db, serializable);
     const candidate = (await pick((await createBackup(prefs())).file.uri))!;
-    expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 11 } });
+    expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 12 } });
     await freshTarget(null);
     await restoreBackup(candidate, prefs());
     connection = await learningConnection();
@@ -1886,5 +1886,114 @@ it('restores a Unit 10 revision-10 draft and both new routed checkpoints without
   expect(store.course.completed('fi').size).toBe(0);
   expect(store.course.foundationsEvidence('sv')).toEqual(foundations);
   expect(inventory(db, [...cardsTables, 'contextual_review', 'word_match'])).toEqual(unrelated);
-  expect(store.course.recommended('sv').unitId).toBe('unit.weather-and-dates');
+  expect(store.course.recommended('sv').unitId).toBe('unit.transport-choices');
+}, 45_000);
+
+it('restores a revision-11 weather draft and transport and directions checkpoints', async () => {
+  let connection = await learningConnection();
+  let { store, db } = connection;
+  bilingualInventory(store);
+  const all = courseLessons('sv');
+  for (const { lesson } of all.slice(0, 60))
+    walkLesson(store.course, store.course.begin('sv', lesson.id), () => false, true);
+  store.wordMatch.start('sv', { source: 'learned', size: 10 });
+  const unrelated = inventory(db, [...cardsTables, 'contextual_review', 'word_match']);
+  const weather = all[60].lesson;
+  const previous = walkLesson(store.course, store.course.begin('sv', weather.id),
+    (a) => a.checkpoint.variant === 'weather-primary' && a.checkpoint.child === 2);
+  store.course.draft(previous, 'Vi ses vid parken');
+  const historicDraft = store.course.current('sv', weather.id)!;
+  const original = await createBackup(prefs());
+  if (original.header.version !== 5) throw Error('Expected backup envelope v5');
+  const staged = (await pick(original.file.uri))!;
+  const rewrapped = await packageSnapshot(staged.db, {
+    ...original.header,
+    courseRevisions: { fi: 9, sv: 11 },
+  });
+  const legacy = (await pick(rewrapped.file.uri))!;
+  expect(legacy.courseRevisionChanged).toBe(true);
+  await freshTarget(null);
+  await restoreBackup(legacy, prefs());
+  connection = await learningConnection();
+  store = connection.store;
+  db = connection.db;
+  expect(store.course.current('sv')).toEqual(historicDraft);
+  const foundations = store.course.foundationsEvidence('sv');
+  expect(foundations).toHaveLength(8);
+  walkLesson(store.course, historicDraft);
+
+  const serializable = [...cardsTables, ...courseTables, 'contextual_review', 'word_match', 'study_time'];
+  const roundTrip = async () => {
+    const before = inventory(db, serializable);
+    const attempt = store.course.current('sv')!;
+    const candidate = (await pick((await createBackup(prefs())).file.uri))!;
+    expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 12 } });
+    await freshTarget(null);
+    await restoreBackup(candidate, prefs());
+    connection = await learningConnection();
+    store = connection.store;
+    db = connection.db;
+    expect(inventory(db, serializable)).toEqual(before);
+    expect(store.course.current('sv')).toEqual(attempt);
+    return attempt;
+  };
+
+  for (const [unitId, primary, parallel] of [
+    ['unit.transport-choices', 'transport-primary', 'transport-parallel'],
+    ['unit.route-changes', 'directions-primary', 'directions-parallel'],
+  ] as const) {
+    const units = unitLessons('sv', unitId);
+    expect(() => store.course.begin('sv', units[4].lesson.id)).toThrow();
+    for (const { lesson } of units.slice(0, -1)) {
+      expect(store.course.recommended('sv').lesson.id).toBe(lesson.id);
+      let active = store.course.begin('sv', lesson.id);
+      if (lesson.id === 'lesson.route-changes.ask-for-directions') {
+        active = walkLesson(store.course, active, (a) => a.checkpoint.stepId.endsWith('.direction-exchange'));
+        expect(active.checkpoint.disclosed).toEqual([]);
+        store.course.act(active, { type: 'submit', raw: 'Hur kommer jag till hållplatsen?' });
+        const saved = await roundTrip();
+        expect(saved.checkpoint.disclosed).toEqual([]);
+        store.course.act(saved, { type: 'continue' });
+        active = store.course.current('sv', lesson.id)!;
+        expect(active.checkpoint.disclosed).toEqual(['ex.route-changes.direction-ask']);
+      }
+      expect(walkLesson(store.course, active).status).toBe('completed');
+    }
+    const last = units[4].lesson;
+    const exAt = (a: ReturnType<typeof store.course.begin>) =>
+      exerciseAt(last, a.checkpoint.stepId, a.checkpoint.child, a.checkpoint.variant)!;
+    let active = walkLesson(store.course, store.course.begin('sv', last.id),
+      (a) => a.checkpoint.variant === primary && a.checkpoint.child === 1);
+    expect(active.checkpoint.variant).toBe(primary);
+    const question = exAt(active);
+    store.course.draft(active, question.accepted[0].slice(0, 8));
+    active = await roundTrip();
+    expect(active.checkpoint.draft).toBe(question.accepted[0].slice(0, 8));
+    store.course.act(active, { type: 'submit', raw: question.accepted[0] });
+    const pending = await roundTrip();
+    expect(pending.checkpoint.pending).toBe(true);
+    expect(exAt(pending).id).toBe(question.id);
+    const completed = walkLesson(store.course, pending);
+    expect(completed.status).toBe('completed');
+    expect(store.course.freshCheckpoint(completed)).toBe(true);
+
+    const originalCompletion = inventory(db, ['course_completions']);
+    const correct = store.course.begin('sv', last.id, { practice: true });
+    expect(correct.checkpoint.variant).toBe(parallel);
+    const alternate = walkLesson(store.course, correct);
+    expect(alternate.status).toBe('completed');
+    expect(store.course.freshCheckpoint(alternate)).toBe(true);
+    for (const variant of [primary, parallel]) {
+      const reveal = store.course.begin('sv', last.id, { practice: true });
+      expect(reveal.checkpoint.variant).toBe(variant);
+      expect(store.course.freshCheckpoint(walkLesson(store.course, reveal, () => false, true))).toBe(false);
+    }
+    expect(inventory(db, ['course_completions'])).toEqual(originalCompletion);
+    expect(store.wordMatch.pool('sv', { source: 'unit', unitId }).length).toBeGreaterThan(3);
+  }
+  expect(store.course.completed('sv').size).toBe(71);
+  expect(store.course.completed('fi').size).toBe(0);
+  expect(store.course.foundationsEvidence('sv')).toEqual(foundations);
+  expect(inventory(db, [...cardsTables, 'contextual_review', 'word_match'])).toEqual(unrelated);
+  expect(store.course.recommended('sv').unitId).toBe('unit.route-changes');
 }, 45_000);

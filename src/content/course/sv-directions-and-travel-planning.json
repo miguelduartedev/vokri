@@ -1,0 +1,2899 @@
+{
+  "language": "sv",
+  "courseId": "course.sv",
+  "stageId": "stage.a1-everyday",
+  "unitId": "unit.route-changes",
+  "unitTitle": "Directions and travel planning",
+  "source": {
+    "manuscript": "docs/curriculum/swedish/authoring/unit-14-directions-and-travel-planning-complete-specification.md",
+    "manuscriptRevision": "1.0",
+    "contentRevision": 1,
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri content. Sequencing informed by the supplied Rivstart A1+A2 chapter 8 overview and V12A."
+  },
+  "vocabulary": [
+    {
+      "languageId": "sv",
+      "wordId": "sv-park-12a6c789",
+      "form": "en park",
+      "sense": "park",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en park",
+          "sense": "park",
+          "stepId": "step.route-changes.landmark-words",
+          "role": "production"
+        },
+        {
+          "form": "parken",
+          "sense": "park",
+          "stepId": "step.route-changes.landmark-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-vag-4542b4d9",
+      "form": "en väg",
+      "sense": "road for directions",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en väg",
+          "sense": "road for directions",
+          "stepId": "step.route-changes.landmark-words",
+          "role": "production"
+        },
+        {
+          "form": "vägen",
+          "sense": "road for directions",
+          "stepId": "step.route-changes.landmark-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-utanfor-7a0410a9",
+      "form": "utanför",
+      "sense": "outside",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "utanför",
+          "sense": "outside",
+          "stepId": "step.route-changes.landmark-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-nara-d81f58e7",
+      "form": "nära",
+      "sense": "near; close",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "nära",
+          "sense": "near; close",
+          "stepId": "step.route-changes.landmark-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-bakom-01ce1c32",
+      "form": "bakom",
+      "sense": "behind",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "bakom",
+          "sense": "behind",
+          "stepId": "step.route-changes.landmark-words",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-framfor-aac59d62",
+      "form": "framför",
+      "sense": "in front of",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "framför",
+          "sense": "in front of",
+          "stepId": "step.route-changes.landmark-words",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-till-518f20df",
+      "form": "till",
+      "sense": "toward a stated destination",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "till",
+          "sense": "toward a stated destination",
+          "stepId": "step.route-changes.direction-questions",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-hoger-65c28044",
+      "form": "höger",
+      "sense": "right-hand direction",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "höger",
+          "sense": "right-hand direction",
+          "stepId": "step.route-changes.direction-questions",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-vanster-1fa0825f",
+      "form": "vänster",
+      "sense": "left-hand direction",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "vänster",
+          "sense": "left-hand direction",
+          "stepId": "step.route-changes.direction-questions",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-forbi-1ed43aba",
+      "form": "förbi",
+      "sense": "past a landmark",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "förbi",
+          "sense": "past a landmark",
+          "stepId": "step.route-changes.direction-questions",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-rakt-ff3e3911",
+      "form": "rakt",
+      "sense": "straight; directly",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "rakt",
+          "sense": "straight; directly",
+          "stepId": "step.route-changes.route-order",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-fram-10e3abd6",
+      "form": "fram",
+      "sense": "ahead in rakt fram",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "fram",
+          "sense": "ahead in rakt fram",
+          "stepId": "step.route-changes.route-order",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-over-7c328f79",
+      "form": "över",
+      "sense": "over; above",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "över",
+          "sense": "over; above",
+          "stepId": "step.route-changes.route-order",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-mellan-871cae5e",
+      "form": "mellan",
+      "sense": "between",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "mellan",
+          "sense": "between",
+          "stepId": "step.route-changes.route-order",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-minut-e48172d3",
+      "form": "en minut",
+      "sense": "minute",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en minut",
+          "sense": "minute",
+          "stepId": "step.route-changes.delay-words",
+          "role": "production"
+        },
+        {
+          "form": "minuter",
+          "sense": "minute",
+          "stepId": "step.route-changes.delay-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-forsening-73f7d3b9",
+      "form": "en försening",
+      "sense": "delay",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en försening",
+          "sense": "delay",
+          "stepId": "step.route-changes.delay-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-maste-b4c4ef7e",
+      "form": "måste",
+      "sense": "have to before base verb",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "måste",
+          "sense": "have to before base verb",
+          "stepId": "step.route-changes.delay-necessity",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-sen-49ddd8d0",
+      "form": "sen",
+      "sense": "late for an arrival",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "sen",
+          "sense": "late for an arrival",
+          "stepId": "step.route-changes.delay-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-timme-99a2d810",
+      "form": "en timme",
+      "sense": "hour",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en timme",
+          "sense": "hour",
+          "stepId": "step.route-changes.delay-words",
+          "role": "recognition"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "grammar.route-changes.place-first",
+      "expression": "Utanför stationen väntar Liv.",
+      "english": "Keep the location together. Follow the initial group with the finite verb and then the subject.",
+      "role": "production"
+    },
+    {
+      "id": "grammar.route-changes.route-question",
+      "expression": "Hur kommer jag till …?",
+      "english": "Ask for the route from here to a destination.",
+      "role": "production"
+    },
+    {
+      "id": "grammar.route-changes.ordered-directions",
+      "expression": "Gå rakt fram. Gå sedan till vänster.",
+      "english": "Indicate the order of two route instructions.",
+      "role": "production"
+    },
+    {
+      "id": "grammar.route-changes.time-interval",
+      "expression": "om tio minuter · i tio minuter",
+      "english": "Distinguish time until an event from its duration.",
+      "role": "production"
+    },
+    {
+      "id": "grammar.route-changes.necessity",
+      "expression": "Jag måste byta buss.",
+      "english": "Use the base verb after måste.",
+      "role": "production"
+    }
+  ],
+  "phrases": [],
+  "reviewBank": [],
+  "participation": {},
+  "completion": {
+    "heading": "Directions and travel planning",
+    "body": "You practised turning route and time information into a revised meeting message. Unit 14 is complete.",
+    "fresh": "You read the route and wrote a useful turn and arrival update independently.",
+    "independentTurns": [
+      {
+        "turn": "directions-interval",
+        "dimension": "Interval",
+        "copy": "You wrote an interval using om."
+      },
+      {
+        "turn": "directions-place-first",
+        "dimension": "Place first",
+        "copy": "You wrote a statement beginning with the complete place group."
+      }
+    ]
+  },
+  "reuseVocabulary": [
+    "sv-adress-cec5c239",
+    "sv-aka-c256d1f5",
+    "sv-dar-3ed1da43",
+    "sv-ga-0dffbd99",
+    "sv-gata-183cc4d0",
+    "sv-hallplats-6235c679",
+    "sv-har-29eb189e",
+    "sv-komma-049d99ec",
+    "sv-ligga-b5eedd0f",
+    "sv-men-154f6e0c",
+    "sv-station-9b9cd418",
+    "sv-vanta-c409e478",
+    "sv-var-8c299951",
+    "sv-vid-50b3735b"
+  ],
+  "reusePhrases": [],
+  "teachingFormExtensions": {
+    "sv-gata-183cc4d0": [
+      {
+        "form": "gatan",
+        "sense": "street",
+        "stepId": "step.route-changes.route-order",
+        "role": "production"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "lesson.route-changes.locate-a-landmark",
+      "title": "Give a landmark",
+      "objective": "Locate a person or room relative to a landmark and use the place as the starting point of a statement.",
+      "minutes": [
+        12,
+        12
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.transport-choices.pick-a-journey"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised describing locations and leading a statement with a complete place group."
+      },
+      "steps": [
+        {
+          "id": "step.route-changes.landmark-words",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "The road and the park are the two landmarks. Use nära for near and utanför for outside. Read bakom as behind and framför as in front of."
+            },
+            {
+              "kind": "example",
+              "text": "En park → parken. En väg → vägen.",
+              "translation": "A park → the park. A road → the road."
+            },
+            {
+              "kind": "example",
+              "text": "Rummet ligger nära parken.",
+              "translation": "The room is near the park."
+            },
+            {
+              "kind": "example",
+              "text": "Cykeln står bakom stationen. Bussen står framför stationen.",
+              "translation": "The bicycle is behind the station. The bus is in front of the station."
+            }
+          ],
+          "linked": [
+            "sv-park-12a6c789",
+            "sv-vag-4542b4d9",
+            "sv-utanfor-7a0410a9",
+            "sv-nara-d81f58e7",
+            "sv-bakom-01ce1c32",
+            "sv-framfor-aac59d62",
+            "sv-ligga-b5eedd0f"
+          ],
+          "encounters": [
+            "sv-park-12a6c789",
+            "sv-vag-4542b4d9",
+            "sv-utanfor-7a0410a9",
+            "sv-nara-d81f58e7",
+            "sv-bakom-01ce1c32",
+            "sv-framfor-aac59d62"
+          ]
+        },
+        {
+          "id": "step.route-changes.landmark-v2",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "You already know what happens when you put the time first. A whole location group can also occupy the first position. Put the finite verb next, then the subject in these place-first statements."
+            },
+            {
+              "kind": "example",
+              "text": "Liv väntar utanför stationen.",
+              "translation": "Liv is waiting outside the station."
+            },
+            {
+              "kind": "example",
+              "text": "Utanför stationen väntar Liv.",
+              "translation": "Outside the station, Liv is waiting."
+            }
+          ],
+          "linked": [
+            "grammar.route-changes.place-first",
+            "sv-utanfor-7a0410a9"
+          ],
+          "encounters": [
+            "grammar.route-changes.place-first"
+          ]
+        },
+        {
+          "id": "step.route-changes.landmark-map",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.landmark-map"
+        },
+        {
+          "id": "step.route-changes.landmark-read",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.landmark-read"
+        },
+        {
+          "id": "step.route-changes.landmark-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.landmark-build"
+        },
+        {
+          "id": "step.route-changes.landmark-park",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.landmark-park"
+        },
+        {
+          "id": "step.route-changes.landmark-road",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.landmark-road"
+        },
+        {
+          "id": "step.route-changes.landmark-message",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.landmark-message"
+        },
+        {
+          "id": "step.route-changes.landmark-place-first",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.landmark-place-first"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.route-changes.landmark-map",
+          "lessonId": "lesson.route-changes.locate-a-landmark",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Match the written labels to their positions.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The pairs are resolved.",
+            "notSure": "Match each Swedish expression to its meaning.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "capacity": 3,
+          "pairs": [
+            {
+              "id": "p0",
+              "left": "l0",
+              "right": "r0",
+              "leftText": "bakom stationen",
+              "rightText": "behind the station",
+              "target": null,
+              "sense": "behind",
+              "feedback": "bakom stationen — behind the station",
+              "confirmation": "bakom stationen — behind the station",
+              "reveal": "bakom stationen means behind the station."
+            },
+            {
+              "id": "p1",
+              "left": "l1",
+              "right": "r1",
+              "leftText": "framför stationen",
+              "rightText": "in front of the station",
+              "target": null,
+              "sense": "in front of",
+              "feedback": "framför stationen — in front of the station",
+              "confirmation": "framför stationen — in front of the station",
+              "reveal": "framför stationen means in front of the station."
+            },
+            {
+              "id": "p2",
+              "left": "l2",
+              "right": "r2",
+              "leftText": "nära parken",
+              "rightText": "near the park",
+              "target": null,
+              "sense": "near",
+              "feedback": "nära parken — near the park",
+              "confirmation": "nära parken — near the park",
+              "reveal": "nära parken means near the park."
+            }
+          ]
+        },
+        {
+          "id": "ex.route-changes.landmark-read",
+          "lessonId": "lesson.route-changes.locate-a-landmark",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which place does the message identify for the room?",
+          "stimulus": "Rummet ligger nära parken.",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-nara-d81f58e7",
+            "sv-park-12a6c789",
+            "sv-ligga-b5eedd0f"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Nära parken gives the position.",
+            "notSure": "Nära parken gives the position.",
+            "specific": {
+              "a": "This is a different landmark.",
+              "c": "The message does not use hållplatsen."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "By the entrance to the station"
+            },
+            {
+              "id": "b",
+              "text": "Near the park"
+            },
+            {
+              "id": "c",
+              "text": "At the bus stop"
+            }
+          ]
+        },
+        {
+          "id": "ex.route-changes.landmark-build",
+          "lessonId": "lesson.route-changes.locate-a-landmark",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Begin with the full location “near the park”. Say the room is here, relative to that location.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Nära parken ligger rummet."
+          ],
+          "linked": [
+            "grammar.route-changes.place-first",
+            "sv-nara-d81f58e7",
+            "sv-park-12a6c789",
+            "sv-ligga-b5eedd0f"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Nära parken ligger rummet.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "ligger"
+            },
+            {
+              "id": "b",
+              "text": "Nära parken"
+            },
+            {
+              "id": "c",
+              "text": "rummet"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "a",
+              "c"
+            ]
+          ]
+        },
+        {
+          "id": "ex.route-changes.landmark-park",
+          "lessonId": "lesson.route-changes.locate-a-landmark",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write “a park” as a Swedish label.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "en park"
+          ],
+          "linked": [
+            "sv-park-12a6c789"
+          ],
+          "scored": [
+            "sv-park-12a6c789"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The noun takes en.",
+            "notSure": "en park",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "en park"
+        },
+        {
+          "id": "ex.route-changes.landmark-road",
+          "lessonId": "lesson.route-changes.locate-a-landmark",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write “the road” as a Swedish label.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "vägen"
+          ],
+          "linked": [
+            "sv-vag-4542b4d9"
+          ],
+          "scored": [
+            "sv-vag-4542b4d9"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Vägen identifies the known road.",
+            "notSure": "vägen",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "vägen"
+        },
+        {
+          "id": "ex.route-changes.landmark-message",
+          "lessonId": "lesson.route-changes.locate-a-landmark",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Text a visitor that Mira is waiting outside by the station. Either normal statement order works.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Mira väntar utanför stationen.",
+            "Utanför stationen väntar Mira."
+          ],
+          "linked": [
+            "grammar.route-changes.place-first",
+            "sv-utanfor-7a0410a9"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The position is right. Only the place-first sentence demonstrates place-first order.",
+            "notSure": "Mira väntar utanför stationen.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Utanför stationen Mira väntar.": "The position is clear. Put väntar before Mira after the whole place group."
+            }
+          },
+          "capability": "give-waiting-landmark",
+          "capabilityDimension": "Location",
+          "dimensionsByAnswer": {
+            "mira väntar utanför stationen": {
+              "Location": "demonstrated",
+              "Place first": "unverified"
+            },
+            "utanför stationen väntar mira": {
+              "Location": "demonstrated",
+              "Place first": "demonstrated"
+            },
+            "utanför stationen mira väntar": {
+              "Location": "demonstrated",
+              "Place first": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.route-changes.landmark-place-first",
+          "lessonId": "lesson.route-changes.locate-a-landmark",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Noor is waiting by the stop. Write a Swedish message beginning with the complete place group.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vid hållplatsen väntar Noor."
+          ],
+          "linked": [
+            "grammar.route-changes.place-first"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The finite verb follows the complete place group.",
+            "notSure": "Vid hållplatsen väntar Noor.",
+            "specific": {
+              "Noor väntar vid hållplatsen.": "The place is right. This probe asks you to begin with the location."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Vid hållplatsen Noor väntar.": "Keep the location group together and put the verb next."
+            }
+          },
+          "capability": "place-first-probe",
+          "capabilityDimension": "Place first",
+          "dimensionsByAnswer": {
+            "vid hållplatsen väntar noor": {
+              "Location": "demonstrated",
+              "Place first": "demonstrated"
+            },
+            "noor väntar vid hållplatsen": {
+              "Location": "demonstrated",
+              "Place first": "unverified"
+            },
+            "vid hållplatsen noor väntar": {
+              "Location": "demonstrated",
+              "Place first": "difficulty"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesson.route-changes.ask-for-directions",
+      "title": "Ask which way to go",
+      "objective": "Ask for the route from a known starting point to the right destination.",
+      "minutes": [
+        12,
+        12
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.route-changes.locate-a-landmark"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised asking a direct route question and reading the reply."
+      },
+      "steps": [
+        {
+          "id": "step.route-changes.direction-questions",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Use Var ligger …? to ask where a place is. Use Hur kommer jag till …? to ask how to get there. Till points towards the destination. Use till höger and till vänster for turns. Förbi means past a landmark in the written reply."
+            },
+            {
+              "kind": "example",
+              "text": "Var ligger stationen?",
+              "translation": "Where is the station?"
+            },
+            {
+              "kind": "example",
+              "text": "Hur kommer jag till parken?",
+              "translation": "How do I get to the park?"
+            },
+            {
+              "kind": "example",
+              "text": "Var ska vi vänta?",
+              "translation": "Where should we wait?"
+            },
+            {
+              "kind": "example",
+              "text": "Gå förbi parken. Gå till vänster.",
+              "translation": "Go past the park. Go left."
+            },
+            {
+              "kind": "example",
+              "text": "Till höger.",
+              "translation": "To the right."
+            }
+          ],
+          "linked": [
+            "sv-till-518f20df",
+            "sv-hoger-65c28044",
+            "sv-vanster-1fa0825f",
+            "sv-forbi-1ed43aba",
+            "grammar.route-changes.route-question",
+            "sv-ligga-b5eedd0f",
+            "sv-var-8c299951",
+            "sv-vag-4542b4d9",
+            "sv-komma-049d99ec",
+            "sv-nara-d81f58e7",
+            "sv-utanfor-7a0410a9"
+          ],
+          "encounters": [
+            "sv-till-518f20df",
+            "sv-hoger-65c28044",
+            "sv-vanster-1fa0825f",
+            "sv-forbi-1ed43aba",
+            "grammar.route-changes.route-question"
+          ]
+        },
+        {
+          "id": "step.route-changes.direction-purpose",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.direction-purpose"
+        },
+        {
+          "id": "step.route-changes.direction-question-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.direction-question-build"
+        },
+        {
+          "id": "step.route-changes.direction-right",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.direction-right"
+        },
+        {
+          "id": "step.route-changes.direction-left",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.direction-left"
+        },
+        {
+          "id": "step.route-changes.direction-exchange",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Ask a local",
+          "instruction": "Ask for the route. Read the local’s reply after you acknowledge the answer or model.",
+          "children": [
+            "ex.route-changes.direction-ask",
+            "ex.route-changes.direction-reply"
+          ],
+          "linked": [
+            "grammar.route-changes.route-question"
+          ],
+          "facts": {
+            "ex.route-changes.direction-ask": "Local: Gå förbi parken. Hållplatsen ligger till höger."
+          }
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.route-changes.direction-purpose",
+          "lessonId": "lesson.route-changes.ask-for-directions",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "You know where the park is on the map. What question asks how to reach it from here?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "grammar.route-changes.route-question",
+            "sv-till-518f20df"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Hur kommer jag till …? asks for a route.",
+            "notSure": "Hur kommer jag till …? asks for a route.",
+            "specific": {
+              "a": "This asks for the location.",
+              "c": "This asks for the waiting point."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Var ligger parken?"
+            },
+            {
+              "id": "b",
+              "text": "Hur kommer jag till parken?"
+            },
+            {
+              "id": "c",
+              "text": "Var ska vi vänta?"
+            }
+          ]
+        },
+        {
+          "id": "ex.route-changes.direction-question-build",
+          "lessonId": "lesson.route-changes.ask-for-directions",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Build the question “How do I get to the station?”",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Hur kommer jag till stationen?"
+          ],
+          "linked": [
+            "grammar.route-changes.route-question",
+            "sv-till-518f20df"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Hur kommer jag till stationen?",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "stationen"
+            },
+            {
+              "id": "b",
+              "text": "kommer"
+            },
+            {
+              "id": "c",
+              "text": "Hur"
+            },
+            {
+              "id": "d",
+              "text": "jag till"
+            }
+          ],
+          "sequences": [
+            [
+              "c",
+              "b",
+              "d",
+              "a"
+            ]
+          ]
+        },
+        {
+          "id": "ex.route-changes.direction-right",
+          "lessonId": "lesson.route-changes.ask-for-directions",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write just the Swedish word for “right” as a direction.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "höger"
+          ],
+          "linked": [
+            "sv-hoger-65c28044"
+          ],
+          "scored": [
+            "sv-hoger-65c28044"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Höger is the right-hand direction.",
+            "notSure": "höger",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "höger"
+        },
+        {
+          "id": "ex.route-changes.direction-left",
+          "lessonId": "lesson.route-changes.ask-for-directions",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write just the Swedish word for “left” as a direction.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "vänster"
+          ],
+          "linked": [
+            "sv-vanster-1fa0825f"
+          ],
+          "scored": [
+            "sv-vanster-1fa0825f"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Vänster is the left-hand direction.",
+            "notSure": "vänster",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "vänster"
+        },
+        {
+          "id": "ex.route-changes.direction-ask",
+          "lessonId": "lesson.route-changes.ask-for-directions",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "You are by the station. Ask a local in Swedish how to get to the bus stop.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Hur kommer jag till hållplatsen?",
+            "Hur kommer man till hållplatsen?",
+            "Kan du visa vägen till hållplatsen?",
+            "Var ligger hållplatsen?"
+          ],
+          "linked": [
+            "grammar.route-changes.route-question",
+            "sv-till-518f20df"
+          ],
+          "scored": [
+            "sv-till-518f20df"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The question locates the intended stop. A direct route construction has separate evidence.",
+            "notSure": "Hur kommer jag till hållplatsen?",
+            "specific": {
+              "Hur kommer jag till parken?": "This asks for a route, but the destination should be the bus stop."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "till",
+          "capability": "ask-for-route",
+          "capabilityDimension": "Inquiry",
+          "dimensionsByAnswer": {
+            "hur kommer jag till hållplatsen": {
+              "Inquiry": "demonstrated",
+              "Destination": "demonstrated",
+              "Route construction": "demonstrated",
+              "Destination preposition": "demonstrated"
+            },
+            "hur kommer man till hållplatsen": {
+              "Inquiry": "demonstrated",
+              "Destination": "demonstrated",
+              "Route construction": "demonstrated",
+              "Destination preposition": "demonstrated"
+            },
+            "kan du visa vägen till hållplatsen": {
+              "Inquiry": "demonstrated",
+              "Destination": "demonstrated",
+              "Route construction": "unverified",
+              "Destination preposition": "demonstrated"
+            },
+            "var ligger hållplatsen": {
+              "Inquiry": "demonstrated",
+              "Destination": "demonstrated",
+              "Route construction": "unverified",
+              "Destination preposition": "unverified"
+            },
+            "hur kommer jag till parken": {
+              "Inquiry": "difficulty",
+              "Destination": "difficulty",
+              "Route construction": "demonstrated",
+              "Destination preposition": "demonstrated"
+            }
+          },
+          "scoredDimension": "Destination preposition"
+        },
+        {
+          "id": "ex.route-changes.direction-reply",
+          "lessonId": "lesson.route-changes.ask-for-directions",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "On which side is the stop after you pass the park?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-forbi-1ed43aba",
+            "sv-hoger-65c28044"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Till höger gives the right-hand side.",
+            "notSure": "Till höger gives the right-hand side.",
+            "specific": {
+              "a": "Till vänster would mean on the left.",
+              "c": "The reply names the right-hand side after the park."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "read-route-reply",
+          "choices": [
+            {
+              "id": "a",
+              "text": "On the left"
+            },
+            {
+              "id": "b",
+              "text": "On the right"
+            },
+            {
+              "id": "c",
+              "text": "Behind the station"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson.route-changes.follow-two-directions",
+      "title": "Follow two written directions",
+      "objective": "Follow two ordered directions and write the crucial turn.",
+      "minutes": [
+        13,
+        13
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.route-changes.ask-for-directions"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised following and composing two-step directions in order."
+      },
+      "steps": [
+        {
+          "id": "step.route-changes.route-order",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Rakt fram means straight ahead. Gatan is the street you already have in mind. Read över for across or over and mellan for between."
+            },
+            {
+              "kind": "example",
+              "text": "Gå rakt fram. Gå sedan till vänster vid parken.",
+              "translation": "Go straight ahead. Then go left at the park."
+            },
+            {
+              "kind": "example",
+              "text": "Gå över gatan.",
+              "translation": "Cross the street."
+            },
+            {
+              "kind": "example",
+              "text": "Hållplatsen ligger mellan stationen och parken.",
+              "translation": "The stop is between the station and the park."
+            }
+          ],
+          "linked": [
+            "sv-rakt-ff3e3911",
+            "sv-fram-10e3abd6",
+            "sv-over-7c328f79",
+            "sv-mellan-871cae5e",
+            "sv-gata-183cc4d0",
+            "grammar.route-changes.ordered-directions",
+            "sv-vanster-1fa0825f",
+            "sv-hoger-65c28044",
+            "sv-ga-0dffbd99",
+            "sv-park-12a6c789",
+            "sv-forbi-1ed43aba"
+          ],
+          "encounters": [
+            "sv-rakt-ff3e3911",
+            "sv-fram-10e3abd6",
+            "sv-over-7c328f79",
+            "sv-mellan-871cae5e",
+            "sv-gata-183cc4d0",
+            "grammar.route-changes.ordered-directions"
+          ]
+        },
+        {
+          "id": "step.route-changes.route-spoken-note",
+          "kind": "spoken_note",
+          "required": false,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "In everyday conversation, you may hear sen where a written instruction uses sedan (then). That is a different use from sen meaning late."
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.route-changes.route-order-read",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.route-order-read"
+        },
+        {
+          "id": "step.route-changes.route-crossing",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.route-crossing"
+        },
+        {
+          "id": "step.route-changes.route-chunks",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.route-chunks"
+        },
+        {
+          "id": "step.route-changes.route-street",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.route-street"
+        },
+        {
+          "id": "step.route-changes.route-address",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.route-address"
+        },
+        {
+          "id": "step.route-changes.route-straight-write",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.route-straight-write"
+        },
+        {
+          "id": "step.route-changes.route-new-turn",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.route-new-turn"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.route-changes.route-order-read",
+          "lessonId": "lesson.route-changes.follow-two-directions",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which order matches the written instructions?",
+          "stimulus": "Gå rakt fram till parken. Gå sedan till vänster.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-rakt-ff3e3911",
+            "sv-fram-10e3abd6",
+            "sv-vanster-1fa0825f",
+            "sv-park-12a6c789",
+            "grammar.route-changes.ordered-directions"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Straight first, then left at the park.",
+            "notSure": "Straight first, then left at the park.",
+            "specific": {
+              "b": "Sedan gives the second action, the turn.",
+              "c": "The landmark is the park and the turn is left."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "read-ordered-directions",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Straight to the park, then turn left"
+            },
+            {
+              "id": "b",
+              "text": "Turn left, then go straight to the park"
+            },
+            {
+              "id": "c",
+              "text": "Straight to the station, then right"
+            }
+          ]
+        },
+        {
+          "id": "ex.route-changes.route-crossing",
+          "lessonId": "lesson.route-changes.follow-two-directions",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which instruction says to cross the street?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-over-7c328f79",
+            "sv-gata-183cc4d0",
+            "sv-forbi-1ed43aba",
+            "sv-mellan-871cae5e"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Över gatan means across the street.",
+            "notSure": "Över gatan means across the street.",
+            "specific": {
+              "a": "This says to go past the park.",
+              "c": "This gives a waiting point."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Gå förbi parken."
+            },
+            {
+              "id": "b",
+              "text": "Gå över gatan."
+            },
+            {
+              "id": "c",
+              "text": "Vänta mellan stationen och parken."
+            }
+          ]
+        },
+        {
+          "id": "ex.route-changes.route-chunks",
+          "lessonId": "lesson.route-changes.follow-two-directions",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Arrange the two whole instructions: first go straight to the station, then turn right.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Gå rakt fram till stationen. Gå sedan till höger."
+          ],
+          "linked": [
+            "grammar.route-changes.ordered-directions",
+            "sv-rakt-ff3e3911",
+            "sv-fram-10e3abd6",
+            "sv-hoger-65c28044"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Gå rakt fram till stationen. Gå sedan till höger.",
+            "specific": {},
+            "other": "Go straight to the station first. The turn comes second."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "Gå sedan till höger."
+            },
+            {
+              "id": "b",
+              "text": "Gå rakt fram till stationen."
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "a"
+            ]
+          ]
+        },
+        {
+          "id": "ex.route-changes.route-street",
+          "lessonId": "lesson.route-changes.follow-two-directions",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "A sign refers to the same street you already read about. Write “the street” as a Swedish label.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "gatan"
+          ],
+          "linked": [
+            "sv-gata-183cc4d0"
+          ],
+          "scored": [
+            "sv-gata-183cc4d0"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Gatan identifies the street already mentioned.",
+            "notSure": "gatan",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "gatan"
+        },
+        {
+          "id": "ex.route-changes.route-address",
+          "lessonId": "lesson.route-changes.follow-two-directions",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "The English record needs a Swedish label for “an address”. Include the article.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "en adress"
+          ],
+          "linked": [
+            "sv-adress-cec5c239"
+          ],
+          "scored": [
+            "sv-adress-cec5c239"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "En adress labels the street-and-number information.",
+            "notSure": "en adress",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "en adress"
+        },
+        {
+          "id": "ex.route-changes.route-straight-write",
+          "lessonId": "lesson.route-changes.follow-two-directions",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write “Go straight ahead” in Swedish.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Gå rakt fram."
+          ],
+          "linked": [
+            "sv-fram-10e3abd6",
+            "grammar.route-changes.ordered-directions",
+            "sv-rakt-ff3e3911"
+          ],
+          "scored": [
+            "sv-rakt-ff3e3911"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Rakt fram gives the direction.",
+            "notSure": "Gå rakt fram.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "rakt"
+        },
+        {
+          "id": "ex.route-changes.route-new-turn",
+          "lessonId": "lesson.route-changes.follow-two-directions",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "The friend has reached the stop. Tell them to go left at the stop in Swedish.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Gå till vänster vid hållplatsen.",
+            "Till vänster vid hållplatsen."
+          ],
+          "linked": [
+            "grammar.route-changes.ordered-directions",
+            "sv-vanster-1fa0825f"
+          ],
+          "scored": [
+            "sv-vanster-1fa0825f"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "That gives the turn and landmark.",
+            "notSure": "Gå till vänster vid hållplatsen.",
+            "specific": {
+              "Gå till höger vid hållplatsen.": "The landmark is right, but turn left.",
+              "Gå till vänster vid stationen.": "Turn left at the stop, not the station."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "vänster",
+          "capability": "write-one-turn",
+          "capabilityDimension": "Turn instruction",
+          "dimensionsByAnswer": {
+            "gå till vänster vid hållplatsen": {
+              "Left turn": "demonstrated",
+              "Landmark": "demonstrated",
+              "Construction": "demonstrated",
+              "Turn instruction": "demonstrated"
+            },
+            "till vänster vid hållplatsen": {
+              "Left turn": "demonstrated",
+              "Landmark": "demonstrated",
+              "Construction": "unverified",
+              "Turn instruction": "demonstrated"
+            },
+            "gå till höger vid hållplatsen": {
+              "Left turn": "difficulty",
+              "Landmark": "demonstrated",
+              "Construction": "demonstrated",
+              "Turn instruction": "difficulty"
+            },
+            "gå till vänster vid stationen": {
+              "Left turn": "demonstrated",
+              "Landmark": "difficulty",
+              "Construction": "demonstrated",
+              "Turn instruction": "difficulty"
+            }
+          },
+          "scoredDimension": "Left turn"
+        }
+      ]
+    },
+    {
+      "id": "lesson.route-changes.send-a-delay",
+      "title": "Send a delay message",
+      "objective": "Tell someone when you will arrive and distinguish time until arrival from duration.",
+      "minutes": [
+        14,
+        14
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.route-changes.follow-two-directions"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised sending a delay update and distinguishing om from i."
+      },
+      "steps": [
+        {
+          "id": "step.route-changes.delay-words",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "En minut is one minute. Use minuter for more than one. En försening means a delay. Sen here describes someone who is late. Read en timme as one hour."
+            },
+            {
+              "kind": "example",
+              "text": "En minut. Tio minuter. En timme.",
+              "translation": "One minute. Ten minutes. One hour."
+            },
+            {
+              "kind": "example",
+              "text": "En försening. Jag är sen.",
+              "translation": "A delay. I am late."
+            }
+          ],
+          "linked": [
+            "sv-minut-e48172d3",
+            "sv-forsening-73f7d3b9",
+            "sv-sen-49ddd8d0",
+            "sv-timme-99a2d810"
+          ],
+          "encounters": [
+            "sv-minut-e48172d3",
+            "sv-forsening-73f7d3b9",
+            "sv-sen-49ddd8d0",
+            "sv-timme-99a2d810"
+          ]
+        },
+        {
+          "id": "step.route-changes.delay-intervals",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "In these messages om tells how long until a future moment. I tells how long the activity lasts. These short phrases have different purposes."
+            },
+            {
+              "kind": "example",
+              "text": "Jag kommer om tio minuter.",
+              "translation": "I’ll arrive in ten minutes."
+            },
+            {
+              "kind": "example",
+              "text": "Jag väntar här i tio minuter.",
+              "translation": "I’m waiting here for ten minutes."
+            }
+          ],
+          "linked": [
+            "grammar.route-changes.time-interval",
+            "sv-minut-e48172d3",
+            "sv-vanta-c409e478"
+          ],
+          "encounters": [
+            "grammar.route-changes.time-interval"
+          ]
+        },
+        {
+          "id": "step.route-changes.delay-necessity",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "After måste use the base verb. Say what you need to do before you can arrive."
+            },
+            {
+              "kind": "example",
+              "text": "Jag måste byta buss.",
+              "translation": "I have to change buses."
+            },
+            {
+              "kind": "example",
+              "text": "Jag är sen, men jag kommer.",
+              "translation": "I’m late, but I’m coming."
+            }
+          ],
+          "linked": [
+            "sv-maste-b4c4ef7e",
+            "grammar.route-changes.necessity",
+            "sv-sen-49ddd8d0",
+            "sv-aka-c256d1f5",
+            "sv-men-154f6e0c"
+          ],
+          "encounters": [
+            "sv-maste-b4c4ef7e",
+            "grammar.route-changes.necessity"
+          ]
+        },
+        {
+          "id": "step.route-changes.delay-phrases",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.delay-phrases"
+        },
+        {
+          "id": "step.route-changes.delay-distinguish",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.delay-distinguish"
+        },
+        {
+          "id": "step.route-changes.delay-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.delay-build"
+        },
+        {
+          "id": "step.route-changes.delay-necessity-write",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.delay-necessity-write"
+        },
+        {
+          "id": "step.route-changes.delay-delay-label",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.delay-delay-label"
+        },
+        {
+          "id": "step.route-changes.delay-late-write",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.delay-late-write"
+        },
+        {
+          "id": "step.route-changes.delay-minute-label",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.delay-minute-label"
+        },
+        {
+          "id": "step.route-changes.delay-message",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.delay-message"
+        },
+        {
+          "id": "step.route-changes.delay-time-until",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.delay-time-until"
+        },
+        {
+          "id": "step.route-changes.delay-duration",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.delay-duration"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.route-changes.delay-phrases",
+          "lessonId": "lesson.route-changes.send-a-delay",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Match the message to what the time expression tells you.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The pairs are resolved.",
+            "notSure": "Match each Swedish expression to its meaning.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "capacity": 3,
+          "pairs": [
+            {
+              "id": "p0",
+              "left": "l0",
+              "right": "r0",
+              "leftText": "om tio minuter",
+              "rightText": "ten minutes from now",
+              "target": null,
+              "sense": "future interval",
+              "feedback": "om tio minuter — ten minutes from now",
+              "confirmation": "om tio minuter — ten minutes from now",
+              "reveal": "om tio minuter means ten minutes from now."
+            },
+            {
+              "id": "p1",
+              "left": "l1",
+              "right": "r1",
+              "leftText": "i tio minuter",
+              "rightText": "for ten minutes",
+              "target": null,
+              "sense": "duration",
+              "feedback": "i tio minuter — for ten minutes",
+              "confirmation": "i tio minuter — for ten minutes",
+              "reveal": "i tio minuter means for ten minutes."
+            },
+            {
+              "id": "p2",
+              "left": "l2",
+              "right": "r2",
+              "leftText": "en timme",
+              "rightText": "one hour",
+              "target": null,
+              "sense": "unit of time",
+              "feedback": "en timme — one hour",
+              "confirmation": "en timme — one hour",
+              "reveal": "en timme means one hour."
+            }
+          ]
+        },
+        {
+          "id": "ex.route-changes.delay-distinguish",
+          "lessonId": "lesson.route-changes.send-a-delay",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which message says when someone will be there?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "grammar.route-changes.time-interval",
+            "sv-minut-e48172d3",
+            "sv-sen-49ddd8d0"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Om tio minuter gives time until arrival.",
+            "notSure": "Om tio minuter gives time until arrival.",
+            "specific": {
+              "a": "This gives duration.",
+              "c": "This does not say when."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Jag väntar i tio minuter."
+            },
+            {
+              "id": "b",
+              "text": "Jag kommer om tio minuter."
+            },
+            {
+              "id": "c",
+              "text": "Jag är sen."
+            }
+          ]
+        },
+        {
+          "id": "ex.route-changes.delay-build",
+          "lessonId": "lesson.route-changes.send-a-delay",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Build “I have to go by bus”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag måste åka buss."
+          ],
+          "linked": [
+            "sv-maste-b4c4ef7e",
+            "grammar.route-changes.necessity",
+            "sv-aka-c256d1f5"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Jag måste åka buss.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "buss"
+            },
+            {
+              "id": "b",
+              "text": "måste"
+            },
+            {
+              "id": "c",
+              "text": "Jag"
+            },
+            {
+              "id": "d",
+              "text": "åka"
+            }
+          ],
+          "sequences": [
+            [
+              "c",
+              "b",
+              "d",
+              "a"
+            ]
+          ]
+        },
+        {
+          "id": "ex.route-changes.delay-necessity-write",
+          "lessonId": "lesson.route-changes.send-a-delay",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "The bus is cancelled. Tell someone you have to go by train.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag måste åka tåg.",
+            "Jag måste ta tåget."
+          ],
+          "linked": [
+            "grammar.route-changes.necessity",
+            "sv-maste-b4c4ef7e"
+          ],
+          "scored": [
+            "sv-maste-b4c4ef7e"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "After måste use the base verb.",
+            "notSure": "Jag måste åka tåg.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Jag måste åker tåg.": "Use åka, the base form, after måste."
+            }
+          },
+          "scoredForm": "måste"
+        },
+        {
+          "id": "ex.route-changes.delay-delay-label",
+          "lessonId": "lesson.route-changes.send-a-delay",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write “a delay” as a Swedish notice label.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "en försening"
+          ],
+          "linked": [
+            "sv-forsening-73f7d3b9"
+          ],
+          "scored": [
+            "sv-forsening-73f7d3b9"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "A delay is en försening.",
+            "notSure": "en försening",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "en försening"
+        },
+        {
+          "id": "ex.route-changes.delay-late-write",
+          "lessonId": "lesson.route-changes.send-a-delay",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Tell a friend “I am late”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag är sen."
+          ],
+          "linked": [
+            "sv-sen-49ddd8d0"
+          ],
+          "scored": [
+            "sv-sen-49ddd8d0"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Sen describes a late arrival here.",
+            "notSure": "Jag är sen.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "sen"
+        },
+        {
+          "id": "ex.route-changes.delay-minute-label",
+          "lessonId": "lesson.route-changes.send-a-delay",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write “one minute” as a Swedish label.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "en minut"
+          ],
+          "linked": [
+            "sv-minut-e48172d3"
+          ],
+          "scored": [
+            "sv-minut-e48172d3"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "En minut gives one minute.",
+            "notSure": "en minut",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "en minut"
+        },
+        {
+          "id": "ex.route-changes.delay-message",
+          "lessonId": "lesson.route-changes.send-a-delay",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "It is 14.20. You’ll arrive in ten minutes. Tell the group when you will come and say to wait at the station.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag kommer om tio minuter. Vänta vid stationen.",
+            "Jag kommer 14.30. Vänta vid stationen.",
+            "Jag kommer kl. 14.30. Vänta vid stationen.",
+            "Jag kommer om tio minuter."
+          ],
+          "linked": [
+            "sv-minut-e48172d3",
+            "grammar.route-changes.time-interval"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The arrival time and waiting point are checked separately.",
+            "notSure": "Jag kommer om tio minuter. Vänta vid stationen.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Jag kommer i tio minuter. Vänta vid stationen.": "The waiting point is right. Use om for time until the arrival."
+            }
+          },
+          "capability": "send-delay-update",
+          "capabilityDimension": "Delay message",
+          "dimensionsByAnswer": {
+            "jag kommer om tio minuter vänta vid stationen": {
+              "Arrival": "demonstrated",
+              "Place": "demonstrated",
+              "Delay message": "demonstrated",
+              "Interval": "demonstrated"
+            },
+            "jag kommer 14 30 vänta vid stationen": {
+              "Arrival": "demonstrated",
+              "Place": "demonstrated",
+              "Delay message": "demonstrated",
+              "Interval": "unverified"
+            },
+            "jag kommer kl 14 30 vänta vid stationen": {
+              "Arrival": "demonstrated",
+              "Place": "demonstrated",
+              "Delay message": "demonstrated",
+              "Interval": "unverified"
+            },
+            "jag kommer om tio minuter": {
+              "Arrival": "demonstrated",
+              "Place": "unverified",
+              "Delay message": "unverified",
+              "Interval": "demonstrated"
+            },
+            "jag kommer i tio minuter vänta vid stationen": {
+              "Arrival": "unverified",
+              "Place": "demonstrated",
+              "Delay message": "difficulty",
+              "Interval": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.route-changes.delay-time-until",
+          "lessonId": "lesson.route-changes.send-a-delay",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "For a different event, write only the Swedish time phrase “in 5 minutes from now”. Use the Swedish number word.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "om fem minuter"
+          ],
+          "linked": [
+            "grammar.route-changes.time-interval",
+            "sv-minut-e48172d3"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Om marks time until the future moment.",
+            "notSure": "om fem minuter",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "i fem minuter": "The quantity is right. Use om for time until it happens."
+            }
+          },
+          "capability": "interval-word",
+          "capabilityDimension": "Interval",
+          "dimensionsByAnswer": {
+            "om fem minuter": {
+              "Interval": "demonstrated",
+              "Quantity": "demonstrated"
+            },
+            "i fem minuter": {
+              "Interval": "difficulty",
+              "Quantity": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.route-changes.delay-duration",
+          "lessonId": "lesson.route-changes.send-a-delay",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write only the time phrase “for two minutes”, giving the waiting duration.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "i två minuter"
+          ],
+          "linked": [
+            "grammar.route-changes.time-interval",
+            "sv-minut-e48172d3"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "I marks how long the wait lasts.",
+            "notSure": "i två minuter",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "om två minuter": "Om gives time until an event. Here give the length of the wait."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesson.route-changes.guide-someone-to-the-meeting",
+      "title": "Guide someone to the revised meeting",
+      "objective": "Give an accurate turn, revised arrival and waiting point.",
+      "minutes": [
+        15,
+        15
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.route-changes.send-a-delay"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised directing someone to a revised meeting point."
+      },
+      "steps": [
+        {
+          "id": "step.route-changes.delay-warm-up",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.route-changes.delay-warm-up"
+        },
+        {
+          "id": "step.route-changes.directions-checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Guide a friend to the revised meeting",
+          "instruction": "Follow the route and pass on the turn and arrival update. The grammar probes use separate facts.",
+          "linked": [],
+          "children": [
+            "ex.route-changes.meeting-route-primary-read",
+            "ex.route-changes.meeting-route-primary-turn",
+            "ex.route-changes.meeting-route-primary-update",
+            "ex.route-changes.meeting-route-primary-wait",
+            "ex.route-changes.meeting-route-primary-interval",
+            "ex.route-changes.meeting-route-primary-place-first"
+          ],
+          "parallel": [
+            "ex.route-changes.meeting-route-parallel-read",
+            "ex.route-changes.meeting-route-parallel-turn",
+            "ex.route-changes.meeting-route-parallel-update",
+            "ex.route-changes.meeting-route-parallel-wait",
+            "ex.route-changes.meeting-route-parallel-interval",
+            "ex.route-changes.meeting-route-parallel-place-first"
+          ],
+          "routes": {
+            "primary": {
+              "id": "directions-primary",
+              "label": "Station to park"
+            },
+            "parallel": {
+              "id": "directions-parallel",
+              "label": "Park to station"
+            },
+            "alternateInPractice": true
+          },
+          "freshTurns": [
+            "read-meeting-route",
+            "relay-meeting-turn",
+            "relay-delay-update",
+            "relay-meeting-point"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.route-changes.delay-warm-up",
+          "lessonId": "lesson.route-changes.guide-someone-to-the-meeting",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "The visitor can wait outside the hall. Which message gives a new arrival time and tells them where to wait?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The first reply gives both needed facts.",
+            "notSure": "The first reply gives both needed facts.",
+            "specific": {
+              "b": "This updates the time only.",
+              "c": "It gives neither the arrival nor the waiting point."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Wait outside the hall. I’ll come at 08.50."
+            },
+            {
+              "id": "b",
+              "text": "I’ll come at 08.50."
+            },
+            {
+              "id": "c",
+              "text": "The hall is closed."
+            }
+          ]
+        },
+        {
+          "id": "ex.route-changes.meeting-route-primary-read",
+          "lessonId": "lesson.route-changes.guide-someone-to-the-meeting",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which sequence follows the itinerary?",
+          "stimulus": "Fictional itinerary · Start: the station\n1. Go straight to the park.\n2. Turn right there.\n3. Wait outside the hall.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "grammar.route-changes.ordered-directions"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Go straight first. The turn comes at the landmark.",
+            "notSure": "Go straight first. The turn comes at the landmark.",
+            "specific": {
+              "b": "The turn comes after reaching the landmark.",
+              "c": "The landmark is right. The turn is right."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "read-meeting-route",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Straight to the park, then right"
+            },
+            {
+              "id": "b",
+              "text": "Turn right, then straight to the park"
+            },
+            {
+              "id": "c",
+              "text": "Straight to the park, then left"
+            }
+          ]
+        },
+        {
+          "id": "ex.route-changes.meeting-route-primary-turn",
+          "lessonId": "lesson.route-changes.guide-someone-to-the-meeting",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write the crucial turn and its landmark in a short Swedish message.",
+          "stimulus": "Turn right at the park.",
+          "hint": null,
+          "accepted": [
+            "Gå till höger vid parken.",
+            "Till höger vid parken.",
+            "Till höger."
+          ],
+          "linked": [
+            "grammar.route-changes.ordered-directions",
+            "sv-hoger-65c28044"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The turn and the landmark are checked separately.",
+            "notSure": "Gå till höger vid parken.",
+            "specific": {
+              "Gå till vänster vid parken.": "The landmark is right. Turn right.",
+              "Gå till höger vid stationen.": "The turn is right. Give the park as the landmark."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "relay-meeting-turn",
+          "capabilityDimension": "Turn instruction",
+          "dimensionsByAnswer": {
+            "gå till höger vid parken": {
+              "Direction": "demonstrated",
+              "Landmark": "demonstrated",
+              "Construction": "demonstrated",
+              "Turn instruction": "demonstrated"
+            },
+            "till höger vid parken": {
+              "Direction": "demonstrated",
+              "Landmark": "demonstrated",
+              "Construction": "unverified",
+              "Turn instruction": "demonstrated"
+            },
+            "till höger": {
+              "Direction": "demonstrated",
+              "Landmark": "unverified",
+              "Construction": "unverified",
+              "Turn instruction": "unverified"
+            },
+            "gå till vänster vid parken": {
+              "Direction": "difficulty",
+              "Landmark": "demonstrated",
+              "Construction": "demonstrated",
+              "Turn instruction": "difficulty"
+            },
+            "gå till höger vid stationen": {
+              "Direction": "demonstrated",
+              "Landmark": "difficulty",
+              "Construction": "demonstrated",
+              "Turn instruction": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.route-changes.meeting-route-primary-update",
+          "lessonId": "lesson.route-changes.guide-someone-to-the-meeting",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Send the revised arrival time. Figures or an accurate time-until phrase work.",
+          "stimulus": "Current time 18.30 · New arrival 18.40 (ten minutes from now).",
+          "hint": null,
+          "accepted": [
+            "Jag kommer 18.40.",
+            "Jag kommer kl. 18.40.",
+            "Jag kommer 18:40.",
+            "Jag kommer om tio minuter."
+          ],
+          "linked": [
+            "grammar.route-changes.time-interval",
+            "sv-minut-e48172d3"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "A clock time gives the arrival. The interval form is checked separately.",
+            "notSure": "Jag kommer 18.40.",
+            "specific": {
+              "Jag kommer 18.30.": "You gave the current time. Send the revised arrival."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Jag kommer i tio minuter.": "Use om to say when you will arrive."
+            }
+          },
+          "capability": "relay-delay-update",
+          "capabilityDimension": "Arrival",
+          "dimensionsByAnswer": {
+            "jag kommer 18 40": {
+              "Arrival": "demonstrated",
+              "Interval form": "unverified"
+            },
+            "jag kommer kl 18 40": {
+              "Arrival": "demonstrated",
+              "Interval form": "unverified"
+            },
+            "jag kommer 18:40": {
+              "Arrival": "demonstrated",
+              "Interval form": "unverified"
+            },
+            "jag kommer om tio minuter": {
+              "Arrival": "demonstrated",
+              "Interval form": "demonstrated"
+            },
+            "jag kommer 18 30": {
+              "Arrival": "difficulty",
+              "Interval form": "unverified"
+            },
+            "jag kommer i tio minuter": {
+              "Arrival": "unverified",
+              "Interval form": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.route-changes.meeting-route-primary-wait",
+          "lessonId": "lesson.route-changes.guide-someone-to-the-meeting",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Now tell the same friend where to wait. Give only the place instruction.",
+          "stimulus": "Agreed waiting point: outside the hall (the hall is hallen).",
+          "hint": null,
+          "accepted": [
+            "Vänta utanför hallen.",
+            "Vi ses utanför hallen.",
+            "Utanför hallen."
+          ],
+          "linked": [
+            "sv-utanfor-7a0410a9"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The waiting point is correct.",
+            "notSure": "Vänta utanför hallen.",
+            "specific": {
+              "Vänta vid hållplatsen.": "Check the waiting point in this itinerary."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "relay-meeting-point",
+          "capabilityDimension": "Meeting point",
+          "dimensionsByAnswer": {
+            "vänta utanför hallen": {
+              "Meeting point": "demonstrated"
+            },
+            "vi ses utanför hallen": {
+              "Meeting point": "demonstrated"
+            },
+            "utanför hallen": {
+              "Meeting point": "demonstrated"
+            },
+            "vänta vid hållplatsen": {
+              "Meeting point": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.route-changes.meeting-route-primary-interval",
+          "lessonId": "lesson.route-changes.guide-someone-to-the-meeting",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "For a different event, write only the Swedish time phrase “in 2 minutes from now”. Use the Swedish number word.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "om två minuter"
+          ],
+          "linked": [
+            "grammar.route-changes.time-interval",
+            "sv-minut-e48172d3"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Om marks time until the future moment.",
+            "notSure": "om två minuter",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "i två minuter": "The quantity is right. Use om for time until it happens."
+            }
+          },
+          "capability": "directions-interval",
+          "capabilityDimension": "Interval",
+          "dimensionsByAnswer": {
+            "om två minuter": {
+              "Interval": "demonstrated",
+              "Quantity": "demonstrated"
+            },
+            "i två minuter": {
+              "Interval": "difficulty",
+              "Quantity": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.route-changes.meeting-route-primary-place-first",
+          "lessonId": "lesson.route-changes.guide-someone-to-the-meeting",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Liv is waiting by the stop. Write a Swedish message beginning with the complete place group.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vid hållplatsen väntar Liv."
+          ],
+          "linked": [
+            "grammar.route-changes.place-first"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The finite verb follows the complete place group.",
+            "notSure": "Vid hållplatsen väntar Liv.",
+            "specific": {
+              "Liv väntar vid hållplatsen.": "The place is right. This probe asks you to begin with the location."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Vid hållplatsen Liv väntar.": "Keep the location group together and put the verb next."
+            }
+          },
+          "capability": "directions-place-first",
+          "capabilityDimension": "Place first",
+          "dimensionsByAnswer": {
+            "vid hållplatsen väntar liv": {
+              "Location": "demonstrated",
+              "Place first": "demonstrated"
+            },
+            "liv väntar vid hållplatsen": {
+              "Location": "demonstrated",
+              "Place first": "unverified"
+            },
+            "vid hållplatsen liv väntar": {
+              "Location": "demonstrated",
+              "Place first": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.route-changes.meeting-route-parallel-read",
+          "lessonId": "lesson.route-changes.guide-someone-to-the-meeting",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which sequence follows the itinerary?",
+          "stimulus": "Fictional itinerary · Start: the park\n1. Go straight to the station.\n2. Turn left there.\n3. Wait by the bus stop.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "grammar.route-changes.ordered-directions"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Go straight first. The turn comes at the landmark.",
+            "notSure": "Go straight first. The turn comes at the landmark.",
+            "specific": {
+              "b": "The turn comes after reaching the landmark.",
+              "c": "The landmark is right. The turn is left."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "read-meeting-route",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Straight to the station, then left"
+            },
+            {
+              "id": "b",
+              "text": "Turn left, then straight to the station"
+            },
+            {
+              "id": "c",
+              "text": "Straight to the station, then right"
+            }
+          ]
+        },
+        {
+          "id": "ex.route-changes.meeting-route-parallel-turn",
+          "lessonId": "lesson.route-changes.guide-someone-to-the-meeting",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write the crucial turn and its landmark in a short Swedish message.",
+          "stimulus": "Turn left at the station.",
+          "hint": null,
+          "accepted": [
+            "Gå till vänster vid stationen.",
+            "Till vänster vid stationen.",
+            "Till vänster."
+          ],
+          "linked": [
+            "grammar.route-changes.ordered-directions",
+            "sv-vanster-1fa0825f"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The turn and the landmark are checked separately.",
+            "notSure": "Gå till vänster vid stationen.",
+            "specific": {
+              "Gå till höger vid stationen.": "The landmark is right. Turn left.",
+              "Gå till vänster vid parken.": "The turn is right. Give the station as the landmark."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "relay-meeting-turn",
+          "capabilityDimension": "Turn instruction",
+          "dimensionsByAnswer": {
+            "gå till vänster vid stationen": {
+              "Direction": "demonstrated",
+              "Landmark": "demonstrated",
+              "Construction": "demonstrated",
+              "Turn instruction": "demonstrated"
+            },
+            "till vänster vid stationen": {
+              "Direction": "demonstrated",
+              "Landmark": "demonstrated",
+              "Construction": "unverified",
+              "Turn instruction": "demonstrated"
+            },
+            "till vänster": {
+              "Direction": "demonstrated",
+              "Landmark": "unverified",
+              "Construction": "unverified",
+              "Turn instruction": "unverified"
+            },
+            "gå till höger vid stationen": {
+              "Direction": "difficulty",
+              "Landmark": "demonstrated",
+              "Construction": "demonstrated",
+              "Turn instruction": "difficulty"
+            },
+            "gå till vänster vid parken": {
+              "Direction": "demonstrated",
+              "Landmark": "difficulty",
+              "Construction": "demonstrated",
+              "Turn instruction": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.route-changes.meeting-route-parallel-update",
+          "lessonId": "lesson.route-changes.guide-someone-to-the-meeting",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Send the revised arrival time. Figures or an accurate time-until phrase work.",
+          "stimulus": "Current time 10.45 · New arrival 10.55 (ten minutes from now).",
+          "hint": null,
+          "accepted": [
+            "Jag kommer 10.55.",
+            "Jag kommer kl. 10.55.",
+            "Jag kommer 10:55.",
+            "Jag kommer om tio minuter."
+          ],
+          "linked": [
+            "grammar.route-changes.time-interval",
+            "sv-minut-e48172d3"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "A clock time gives the arrival. The interval form is checked separately.",
+            "notSure": "Jag kommer 10.55.",
+            "specific": {
+              "Jag kommer 10.45.": "You gave the current time. Send the revised arrival."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Jag kommer i tio minuter.": "Use om to say when you will arrive."
+            }
+          },
+          "capability": "relay-delay-update",
+          "capabilityDimension": "Arrival",
+          "dimensionsByAnswer": {
+            "jag kommer 10 55": {
+              "Arrival": "demonstrated",
+              "Interval form": "unverified"
+            },
+            "jag kommer kl 10 55": {
+              "Arrival": "demonstrated",
+              "Interval form": "unverified"
+            },
+            "jag kommer 10:55": {
+              "Arrival": "demonstrated",
+              "Interval form": "unverified"
+            },
+            "jag kommer om tio minuter": {
+              "Arrival": "demonstrated",
+              "Interval form": "demonstrated"
+            },
+            "jag kommer 10 45": {
+              "Arrival": "difficulty",
+              "Interval form": "unverified"
+            },
+            "jag kommer i tio minuter": {
+              "Arrival": "unverified",
+              "Interval form": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.route-changes.meeting-route-parallel-wait",
+          "lessonId": "lesson.route-changes.guide-someone-to-the-meeting",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Now tell the same friend where to wait. Give only the place instruction.",
+          "stimulus": "Agreed waiting point: by the bus stop.",
+          "hint": null,
+          "accepted": [
+            "Vänta vid hållplatsen.",
+            "Vi ses vid hållplatsen.",
+            "Vid hållplatsen."
+          ],
+          "linked": [
+            "sv-vid-50b3735b",
+            "sv-hallplats-6235c679"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The waiting point is correct.",
+            "notSure": "Vänta vid hållplatsen.",
+            "specific": {
+              "Vänta utanför hallen.": "Check the waiting point in this itinerary."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "relay-meeting-point",
+          "capabilityDimension": "Meeting point",
+          "dimensionsByAnswer": {
+            "vänta vid hållplatsen": {
+              "Meeting point": "demonstrated"
+            },
+            "vi ses vid hållplatsen": {
+              "Meeting point": "demonstrated"
+            },
+            "vid hållplatsen": {
+              "Meeting point": "demonstrated"
+            },
+            "vänta utanför hallen": {
+              "Meeting point": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.route-changes.meeting-route-parallel-interval",
+          "lessonId": "lesson.route-changes.guide-someone-to-the-meeting",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "For a different event, write only the Swedish time phrase “in 5 minutes from now”. Use the Swedish number word.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "om fem minuter"
+          ],
+          "linked": [
+            "grammar.route-changes.time-interval",
+            "sv-minut-e48172d3"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Om marks time until the future moment.",
+            "notSure": "om fem minuter",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "i fem minuter": "The quantity is right. Use om for time until it happens."
+            }
+          },
+          "capability": "directions-interval",
+          "capabilityDimension": "Interval",
+          "dimensionsByAnswer": {
+            "om fem minuter": {
+              "Interval": "demonstrated",
+              "Quantity": "demonstrated"
+            },
+            "i fem minuter": {
+              "Interval": "difficulty",
+              "Quantity": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.route-changes.meeting-route-parallel-place-first",
+          "lessonId": "lesson.route-changes.guide-someone-to-the-meeting",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Noor is waiting outside the station. Write a Swedish message beginning with the complete place group.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Utanför stationen väntar Noor."
+          ],
+          "linked": [
+            "grammar.route-changes.place-first"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The finite verb follows the complete place group.",
+            "notSure": "Utanför stationen väntar Noor.",
+            "specific": {
+              "Noor väntar utanför stationen.": "The place is right. This probe asks you to begin with the location."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Utanför stationen Noor väntar.": "Keep the location group together and put the verb next."
+            }
+          },
+          "capability": "directions-place-first",
+          "capabilityDimension": "Place first",
+          "dimensionsByAnswer": {
+            "utanför stationen väntar noor": {
+              "Location": "demonstrated",
+              "Place first": "demonstrated"
+            },
+            "noor väntar utanför stationen": {
+              "Location": "demonstrated",
+              "Place first": "unverified"
+            },
+            "utanför stationen noor väntar": {
+              "Location": "demonstrated",
+              "Place first": "difficulty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
