@@ -185,12 +185,7 @@ it('recovers from an unknown vocabulary reference without creating learner recor
 
 it.each([
   ['sv-vatten-e20cc41e', 'vatten', 'Gender · ett', 'Indefinite plural'],
-  [
-    'sv-glasogon-464f502b',
-    'glasögon',
-    'Plural-only common noun; no singular article in display.',
-    'FORMS',
-  ],
+  ['sv-glasogon-464f502b', 'glasögon', 'Definite plural · glasögonen', 'Gender ·|Definite singular ·'],
   ['sv-stor-25e3d254', 'stor', 'Neuter · stort', 'Gender ·'],
   ['sv-ata-18777a45', 'äta', 'Supine · ätit', 'Gender ·'],
 ])(
@@ -1137,6 +1132,23 @@ it('preserves a filtered Library list and times only its focused authored detail
     leave.mockRestore();
   }
 });
+it('shows Swedish catalogue forms beside the unchanged authored Library sense', async () => {
+  await AsyncStorage.setItem(
+    preferencesKey,
+    JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'light' }),
+  );
+  const { course } = await openLearningStore();
+  const lessons = [...unitLessons('sv'), ...unitLessons('sv', 'unit.personal-profiles')];
+  for (const { lesson } of lessons) walkLesson(course, course.begin('sv', lesson.id));
+  await renderRouter(routes, { initialUrl: '/library/category?language=sv&category=vocabulary' });
+  await fireEvent.changeText(await screen.findByLabelText('Search vocabulary'), 'ett land');
+  await fireEvent.press(await screen.findByLabelText('ett land, country of origin'));
+  expect(await screen.findByText('country of origin')).toBeOnTheScreen();
+  expect(screen.getByText('CATALOGUE FORMS')).toBeOnTheScreen();
+  expect(screen.getByText('Indefinite plural · länder')).toBeOnTheScreen();
+  expect(screen.getByText('Definite plural · länderna')).toBeOnTheScreen();
+});
+
 it.each([
   ['/reference?language=sv&category=grammar&id=grammar.personal-pronouns-mina-sina', '/library'],
   ['/reference?language=fi&category=grammar&id=unknown', '/library/category'],

@@ -20,6 +20,7 @@ import { SearchField } from '../ui/SearchField';
 import { ReadingPage } from '../ui/ReadingPage';
 import { Control, Icon, Type } from '../ui/primitives';
 import { useTheme } from '../ui/theme';
+import { suppliedForms } from '../ui/vocabulary';
 
 function useIndex(language: LearningLanguage) {
   const store = useLearning(),
@@ -178,6 +179,7 @@ function ScopedDetail({
     listing = categoryRoute(language, category);
   if (!ref) return <Redirect href={listing} />;
   const item = ref.wordId && getVocabularyItem({ languageId: language, wordId: ref.wordId });
+  const catalogueForms = item && item.languageId === 'sv' ? suppliedForms(item) : [];
   return (
     <ReadingPage
       back={fromSearch ? 'Library' : categories[category]}
@@ -217,6 +219,18 @@ function ScopedDetail({
           )
           .join(' / ')}
       </Type>
+      {catalogueForms.length > 0 && (
+        <View style={{ gap: 4 }}>
+          <Type variant="eyebrow" color={colors.secondary}>
+            CATALOGUE FORMS
+          </Type>
+          {catalogueForms.map(([label, form]) => (
+            <Type key={label} variant="caption">
+              {label} · {form}
+            </Type>
+          ))}
+        </View>
+      )}
       {item && (
         <ActionRow
           title={'View ' + item.displayForm + ' in Cards'}

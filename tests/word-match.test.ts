@@ -158,6 +158,29 @@ it('admits short personal phrases, deduplicates equivalent meanings and defers a
   inspectWordMatch(db);
 });
 
+it('recovers the frozen labels of a Swedish deck built before catalogue enrichment', () => {
+  const pairs: MatchPair[] = [
+    { wordId: 'sv-resa-964d6699', target: 'resa', english: 'to travel; trip' },
+    { wordId: 'sv-gifta-00135fe4', target: 'gifta', english: 'to marry; married (plural)' },
+    { wordId: 'sv-bok-9992bfa7', target: 'en bok', english: 'book' },
+    { wordId: 'sv-hus-a331d508', target: 'ett hus', english: 'house' },
+  ];
+  const started = beginMatch(pairs, { source: 'learned', size: 10 }, () => 0.6)!;
+  const roundId = 'c'.repeat(32);
+  db.runSync(
+    'INSERT INTO word_match (languageId,id,revision,deck,checkpoint) VALUES (?,?,?,?,?)',
+    'sv', roundId, 0, JSON.stringify(started.deck), JSON.stringify(started.checkpoint),
+  );
+  inspectWordMatch(db);
+  db.closeSync();
+  open();
+  const resumed = store.wordMatch.current('sv')!;
+  expect(resumed.id).toBe(roundId);
+  expect(resumed.deck.pairs).toEqual(expect.arrayContaining(pairs));
+  expect(finish(resumed).checkpoint.matched).toHaveLength(4);
+  expect(store.today('sv').due).toEqual([]);
+});
+
 it('requires four simultaneously eligible pairs and shuffles both columns independently', () => {
   const pool = fixtures.map(
     ([target, english], i): MatchPair => ({ wordId: id(i), target, english }),

@@ -99,6 +99,11 @@ export function Flashcard({
       {item.source === 'curated' && !!item.content.spokenForms && (
         <Type variant="caption">Spoken · {item.content.spokenForms}</Type>
       )}
+      {item.source === 'curated' && item.content.languageId === 'sv' && item.content.notes && (
+        <Type variant="caption" color={colors.secondary}>
+          {item.content.notes}
+        </Type>
+      )}
     </Surface>
   );
 }
