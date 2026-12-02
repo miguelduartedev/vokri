@@ -384,7 +384,7 @@ export class CourseStore {
     });
   }
   act(expected: Attempt, action: CourseAction) {
-    this.commit(() => {
+    return this.commit(() => {
       const a = this.match(expected);
       if (!a) return;
       const unit = resolveLesson(a.languageId, a.lessonId),
@@ -395,6 +395,8 @@ export class CourseStore {
         step = lesson.steps[index];
       const ex = exerciseAt(lesson, step.id, cp.child, cp.variant);
       let status = a.status;
+      let advanceBy = 1;
+      let saved: Outcome | undefined;
       const edit = (next: Checkpoint) => {
         this.db.runSync(
           'UPDATE lesson_attempts SET checkpoint=?,updatedAt=? WHERE id=?',
@@ -461,7 +463,11 @@ export class CourseStore {
               pair.id,
             ).length > 0;
           result = evaluatePair(ex, cp, raw, a.revision, past);
-          cp = { ...cp, board: applyPair(ex, cp, result) };
+          const updatedBoard = applyPair(ex, cp, result);
+          cp = { ...cp, board: updatedBoard };
+          // Commit correct intermediate matches and their acknowledgement together.
+          if (result.classification === 'accepted' && updatedBoard.resolved.length < ex.pairs.length)
+            advanceBy = 2;
         } else {
           if (ex.kind === 'token_build' && raw !== null && raw !== JSON.stringify(cp.tokens))
             throw Error('Construction changed');
@@ -517,9 +523,10 @@ export class CourseStore {
             : cp.board ? { left: cp.order, right: cp.board.right } : cp.order),
           now,
         );
+        saved = result;
         cp = {
           ...cp,
-          pending: true,
+          pending: advanceBy === 1,
           responses: cp.responses + 1,
           draft:
             (ex.kind === 'text_input' || ex.kind === 'transform') && raw !== null ? raw : cp.draft,
@@ -568,12 +575,14 @@ export class CourseStore {
         }
       }
       this.db.runSync(
-        'UPDATE lesson_attempts SET checkpoint=?,sequence=sequence+1,status=?,updatedAt=? WHERE id=?',
+        'UPDATE lesson_attempts SET checkpoint=?,sequence=sequence+?,status=?,updatedAt=? WHERE id=?',
         JSON.stringify(cp),
+        advanceBy,
         status,
         now,
         a.id,
       );
+      return saved;
     });
   }
 }

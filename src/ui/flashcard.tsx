@@ -40,7 +40,7 @@ export function Flashcard({
       <Type variant="eyebrow" color={colors.secondary}>
         {(forward ? language : 'English').toUpperCase()} / {revealed ? 'REVEALED' : 'RECALL'}
       </Type>
-      <Type variant="display" accessibilityRole="header" style={{ fontSize: 46, lineHeight: 52 }}>
+      <Type variant="display" accessibilityRole="header" style={{ fontSize: 42, lineHeight: 47 }}>
         {prompt}
       </Type>
     </>
