@@ -22,8 +22,8 @@ it('keeps the original bilingual Foundations inventory and validates every autho
   expect(courseUnits('fi')).toHaveLength(8);
   expect(courseLessons('fi')).toHaveLength(46);
   expect(foundationsUnits('sv').flatMap(({ lessons }) => lessons)).toHaveLength(46);
-  expect(courseUnits('sv')).toHaveLength(10);
-  expect(courseLessons('sv')).toHaveLength(51);
+  expect(courseUnits('sv')).toHaveLength(12);
+  expect(courseLessons('sv')).toHaveLength(61);
   expect(extension.stageTitle).toBe('A1 Extension — Everyday Swedish');
 
   const source = readFileSync(pkg.source.manuscript, 'utf8');
@@ -185,7 +185,7 @@ it('continues an existing Foundations history and restores both listing routes w
     const original = inventory(db, ['course_completions']);
     expect(store.course.foundationsEvidence('sv')).toEqual(evidence);
     expect(store.course.completed('sv').size).toBe(51);
-    expect(store.course.recommended('sv').lesson.id).toBe(last.lesson.id);
+    expect(store.course.recommended('sv').lesson.id).toBe('lesson.sharing-experiences.read-an-experience');
 
     a = store.course.begin('sv', last.lesson.id, { practice: true });
     expect(a.checkpoint.variant).toBe('listing-parallel');
