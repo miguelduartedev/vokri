@@ -24,6 +24,8 @@ import svTransport from '../../content/course/sv-getting-around.json';
 import svDirectionsPlanning from '../../content/course/sv-directions-and-travel-planning.json';
 import svNotices from '../../content/course/sv-sweden-in-everyday-notices.json';
 import svFriends from '../../content/course/sv-friends-and-digital-life.json';
+import svFoodPreferences from '../../content/course/sv-food-and-preferences.json';
+import svRestaurant from '../../content/course/sv-at-the-restaurant.json';
 import type { LearningLanguage } from '../languages';
 import { unitSchema, exerciseSchema, type CourseUnit } from './schema';
 
@@ -31,7 +33,7 @@ const openings = { fi: finnish, sv: swedish };
 const hello = { fi: fiHello, sv: svHello };
 const manifests = {
   fi: { revision: 9, following: [fiPeople, fiActions, fiLocations, fiFood, fiDailyLife, fiDescriptions, fiDirections] },
-  sv: { revision: 13, following: [svProfiles, svBelongings, svTimetable, svShopping, svFreeTime, svFinishedEvents, svFamily, svStage, svListings, svExperiences, svWeather, svTransport, svDirectionsPlanning, svNotices, svFriends] },
+  sv: { revision: 14, following: [svProfiles, svBelongings, svTimetable, svShopping, svFreeTime, svFinishedEvents, svFamily, svStage, svListings, svExperiences, svWeather, svTransport, svDirectionsPlanning, svNotices, svFriends, svFoodPreferences, svRestaurant] },
 };
 type Completion = {
   heading: string;
@@ -51,6 +53,17 @@ type UnitPackage = {
   completion: Completion;
   reviewBank: ReturnType<typeof exerciseSchema.parse>[];
 };
+export const a2FoundationsPlan = {
+  stageId: 'stage.a2-confidence',
+  units: 8,
+  lessons: 44,
+} as const;
+
+const swedishStageTitles: Partial<Record<CourseUnit['stageId'], string>> = {
+  'stage.a1-everyday': 'A1 Extension — Everyday Swedish',
+  [a2FoundationsPlan.stageId]: 'A2 Foundations — Building confidence',
+};
+
 const cache = new Map<LearningLanguage, UnitPackage[]>();
 
 function lookup<T>(registry: Map<string, T>, id: string) {
@@ -100,7 +113,7 @@ export function courseUnits(language: LearningLanguage): UnitPackage[] {
         language: pkg.language,
         courseId: pkg.courseId,
         stageId: pkg.stageId,
-        stageTitle: pkg.stageId === 'stage.a1-everyday' ? 'A1 Extension — Everyday Swedish' : first.stageTitle,
+        stageTitle: swedishStageTitles[pkg.stageId as CourseUnit['stageId']] ?? first.stageTitle,
         foundationsUnits: first.foundationsUnits,
         unitId: pkg.unitId,
         unitTitle: pkg.unitTitle,

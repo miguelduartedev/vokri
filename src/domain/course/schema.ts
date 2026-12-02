@@ -35,6 +35,10 @@ export const checkpointVariant = z.enum([
   'notice-parallel',
   'extension-primary',
   'extension-parallel',
+  'meal-plan-primary',
+  'meal-plan-parallel',
+  'restaurant-primary',
+  'restaurant-parallel',
 ]);
 const namedRoute = z.object({ id: checkpointVariant, label: text });
 const block = z.object({
@@ -224,7 +228,7 @@ export const exerciseSchema = z.discriminatedUnion('kind', [
 export const unitSchema = z.object({
   language: z.enum(['fi', 'sv']),
   courseId: text,
-  stageId: z.enum(['stage.a1-foundations', 'stage.a1-everyday']),
+  stageId: z.enum(['stage.a1-foundations', 'stage.a1-everyday', 'stage.a2-confidence']),
   stageTitle: text,
   unitId: text,
   unitTitle: text,
@@ -393,8 +397,9 @@ export function validateUnit(unit: CourseUnit) {
         throw Error('Unequal checkpoint routes');
       if (!!s.routes !== !!s.parallel || (s.routes && s.routes.primary.id === s.routes.parallel.id))
         throw Error('Invalid checkpoint routes');
-      const stationRoute = unit.stageId === 'stage.a1-everyday' ? 'extension' : 'foundations';
-      if (s.station && (!s.parallel || !s.routes?.alternateInPractice ||
+      const stationRoute = unit.stageId === 'stage.a1-foundations' ? 'foundations'
+        : unit.stageId === 'stage.a1-everyday' ? 'extension' : undefined;
+      if (s.station && (!stationRoute || !s.parallel || !s.routes?.alternateInPractice ||
           s.routes.primary.id !== stationRoute + '-primary' || s.routes.parallel.id !== stationRoute + '-parallel'))
         throw Error('Invalid stage station routes');
       for (const [current, previous] of Object.entries(s.repeatableReply ?? {})) {

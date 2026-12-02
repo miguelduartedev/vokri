@@ -326,13 +326,13 @@ it('recomputes the playable route, bank and bilingual inventory', () => {
   const all = [...courseLessons('fi'), ...courseLessons('sv')].map((u) => u.lesson);
   expect(
     all.reduce(([s, e, r], l) => measures(l).map((v, i) => v + [s, e, r][i]), [0, 0, 0]),
-  ).toEqual([1622, 1294, 1484]);
+  ).toEqual([1704, 1374, 1575]);
   expect([
     all.length,
     all.flatMap((l) => l.exercises).length,
     reviewBank('fi').length,
     reviewBank('sv').length,
-  ]).toEqual([126, 1384, 67, 0]);
+  ]).toEqual([136, 1471, 67, 0]);
 });
 
 it.each([

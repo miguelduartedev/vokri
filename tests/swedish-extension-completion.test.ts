@@ -158,7 +158,7 @@ it('keeps eight exit responses separate from the opener in both variants', () =>
 
 it('reconciles all Swedish canonical vocabulary through the end of Extension', () => {
   const known = new Map<string, 'production' | 'recognition'>();
-  for (const unit of courseLessons('sv'))
+  for (const unit of courseLessons('sv').filter((u) => u.stageId !== 'stage.a2-confidence'))
     for (const step of unit.lesson.steps)
       for (const form of introductionForms(unit, step))
         if (form.target.startsWith('sv-') && form.role !== 'support' && known.get(form.target) !== 'production')
@@ -173,7 +173,7 @@ it.each([false, true])('completes the full first sitting with reveal mode %s', (
   try {
     migrateLearning(db);
     const { course } = new LearningStore(db, () => true);
-    for (const { lesson } of courseLessons('sv')) {
+    for (const { lesson } of courseLessons('sv').filter((u) => u.stageId !== 'stage.a2-confidence')) {
       expect(course.extensionComplete('sv')).toBe(false);
       const done = walkLesson(course, course.begin('sv', lesson.id), () => false, reveal);
       expect(done.status).toBe('completed');
