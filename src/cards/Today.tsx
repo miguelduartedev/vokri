@@ -62,6 +62,8 @@ function DailyDashboard({ language }: { language: LearningLanguage }) {
   const explore = () => router.navigate(cardsRoutes.discover);
   const store = useLearning();
   const { run, error } = useLearningAction();
+  const match = store.wordMatch.current(language);
+  const resumeMatch = match && match.checkpoint.phase !== 'summary';
   const start = (mode: 'learn_new' | 'review_due') =>
     run(() => {
       const origin = { kind: 'today' } as const;
@@ -146,6 +148,14 @@ function DailyDashboard({ language }: { language: LearningLanguage }) {
               />
             </Surface>
           )}
+          <Surface>
+            <Type variant="title">Word Match</Type>
+            <Type>Pair words with their meanings for as many rounds as you like.</Type>
+            <Button
+              label={resumeMatch ? 'Resume Word Match' : 'Open Word Match'}
+              onPress={() => router.push({ pathname: '/word-match', params: { language } })}
+            />
+          </Surface>
           <Surface
             style={{
               minHeight: 210,

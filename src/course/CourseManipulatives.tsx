@@ -14,6 +14,7 @@ import {
   type Matching,
 } from '../domain/course/interaction';
 import { Button, Control, Type } from '../ui/primitives';
+import { MatchTileControl } from '../ui/MatchTile';
 import { useTheme } from '../ui/theme';
 import type { CourseAction } from '../learning/course-store';
 
@@ -238,8 +239,7 @@ export function MatchBoard({
   pendingPair?: string;
   incorrect?: { first: { side: 'left' | 'right'; id: string }; second: string | null };
 }) {
-  const { width, fontScale } = useWindowDimensions(),
-    { colors, dark } = useTheme();
+  const { width, fontScale } = useWindowDimensions();
   const board = cp.board!;
   const page = boardPage(ex, cp, pendingPair);
   return (
@@ -267,42 +267,18 @@ export function MatchBoard({
                     ? 'Selected'
                     : '';
               return (
-                <View key={id} style={{ opacity: resolved ? 0.52 : 1 }}>
-                  <Control
-                    haptic="action"
-                    accessibilityLabel={[
-                      side,
-                      value.replace(/\*\*/g, ''),
-                      mark && 'highlighted ' + mark,
-                      status,
-                    ]
-                      .filter(Boolean)
-                      .join(', ')}
-                    accessibilityState={{ selected, disabled: resolved || cp.pending }}
-                    disabled={resolved || cp.pending}
-                    onPress={() => act({ type: 'endpoint', endpoint: { side, id } })}
-                    style={{
-                      padding: 10,
-                      borderWidth: 2,
-                      borderColor: missed
-                        ? dark
-                          ? '#DE9D8F'
-                          : '#9A4939'
-                        : selected
-                          ? colors.action
-                          : colors.fieldBorder,
-                      backgroundColor: selected ? colors.selected : undefined,
-                      borderRadius: 8,
-                    }}
-                  >
-                    <Type
-                      color={selected ? colors.onSelected : undefined}
-                      style={{ textAlign: 'center' }}
-                    >
-                      {emphasis(value)}
-                    </Type>
-                  </Control>
-                </View>
+                <MatchTileControl
+                  key={id}
+                  label={[side, value.replace(/\*\*/g, ''), mark && 'highlighted ' + mark, status]
+                    .filter(Boolean).join(', ')}
+                  selected={selected}
+                  missed={missed}
+                  resolved={resolved}
+                  disabled={cp.pending}
+                  onPress={() => act({ type: 'endpoint', endpoint: { side, id } })}
+                >
+                  {emphasis(value)}
+                </MatchTileControl>
               );
             })}
           </View>

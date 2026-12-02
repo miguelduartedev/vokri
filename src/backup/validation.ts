@@ -1,3 +1,4 @@
+import { inspectWordMatch } from '../learning/word-match-store';
 import { inspectContextualReview } from './contextual-review-validation';
 import { inspectTime } from './time-validation';
 import { inspectCourse } from './course-validation';
@@ -123,7 +124,8 @@ export function inspectDatabase(
   }
   if (version >= 5) inspectCourse(db);
   if (version >= 6) inspectTime(reject);
-  if (version === 7) inspectContextualReview(db);
+  if (version >= 7) inspectContextualReview(db);
+  if (version >= 8) inspectWordMatch(db);
   const languages = languageIds.map((language) => {
     const count = (table: string, extra = '') =>
       db.getAllSync<{ n: number }>(
