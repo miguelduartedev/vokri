@@ -2,7 +2,7 @@ import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { inspectCourse } from '@/backup/course-validation';
-import { courseLessons, courseUnits, introductionForms, reviewBank } from '@/domain/course';
+import { courseLessons, foundationsUnits, finalFoundationsLesson, introductionForms, reviewBank } from '@/domain/course';
 import { foundationsSamples, summarizeFoundations } from '@/domain/course/foundations';
 import { evaluate, exerciseAt, isFoundationStation, type Outcome } from '@/domain/course/interaction';
 import { validateUnit } from '@/domain/course/schema';
@@ -23,10 +23,10 @@ it('reconciles all stable identifiers, prerequisite order, encounters and exerci
     identities.add(id);
   };
   for (const language of languages) {
-    const all = courseLessons(language);
+    const all = foundationsUnits(language).flatMap(({ lessons }) => lessons);
     expect(all).toHaveLength(46);
     expect(getVocabulary(language)).toHaveLength(2000);
-    totals[0] += courseUnits(language).length;
+    totals[0] += foundationsUnits(language).length;
     const known = new Map<string, string>();
     const supportOnly = new Set<string>();
     for (const { lesson, ...unit } of all) {
@@ -93,7 +93,7 @@ it.each(['authored', 'reveal'] as const)('completes both stages on the %s route,
     for (const language of languages) {
       const other = language === 'fi' ? 'sv' : 'fi';
       const otherBefore = store.course.completed(other);
-      const all = courseLessons(language);
+      const all = foundationsUnits(language).flatMap(({ lessons }) => lessons);
       for (const [index, { lesson, unitId }] of all.entries()) {
         const course = store.course;
         expect(course.recommended(language).lesson.id).toBe(lesson.id);
@@ -130,7 +130,9 @@ it.each(['authored', 'reveal'] as const)('completes both stages on the %s route,
       }
       expect(store.course.completed(other)).toEqual(otherBefore);
       expect(store.course.foundationsComplete(language)).toBe(true);
-      expect(store.course.recommended(language).lesson.id).toBe(all.at(-1)!.lesson.id);
+      expect(store.course.recommended(language).lesson.id).toBe(
+        language === 'sv' ? 'lesson.choosing-goods.read-a-listing' : all.at(-1)!.lesson.id,
+      );
       const labels = store.course.foundationsEvidence(language).map(({ label }) => label);
       expect(labels).toHaveLength(8);
       if (route === 'reveal') expect(labels.every((label) => label === 'With support')).toBe(true);
@@ -142,7 +144,7 @@ it.each(['authored', 'reveal'] as const)('completes both stages on the %s route,
       expect(results).toHaveLength(1193);
       expect(results.filter(({ outcome }) => outcome.classification !== 'accepted')).toEqual([]);
       const language = 'sv';
-      const { lesson } = courseLessons(language).at(-1)!;
+      const { lesson } = finalFoundationsLesson(language);
       const course = store.course;
       const firstSummary = course.foundationsEvidence(language);
       const stations = lesson.steps.filter(isFoundationStation);

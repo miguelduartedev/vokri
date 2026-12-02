@@ -136,7 +136,7 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
     );
   }
   const activeLesson = attempt?.status === 'active';
-  const stageComplete = store.course.foundationsComplete(language);
+  const stageComplete = unit.stageId === 'stage.a1-foundations' && store.course.foundationsComplete(language);
   const preferLesson =
     activeLesson &&
     (!session || attempt.updatedAt >= store.lastStudyInteraction(session.id));
@@ -241,7 +241,10 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
     done = course.completed(language);
   const position = lessonNumber(unit);
   const complete = groups[position.unit - 1].lessons.every((u) => done.has(u.lesson.id));
-  const stageComplete = course.foundationsComplete(language);
+  const foundationsComplete = course.foundationsComplete(language);
+  const stageComplete = unit.stageId === 'stage.a1-foundations' && foundationsComplete;
+  const extensionUnits = groups.filter((group) => group.stageId === 'stage.a1-everyday').length;
+  const hasExtension = extensionUnits > 0;
   return (
     <ShellPage language={language}>
       <View style={{ gap: 6 }}>
@@ -249,10 +252,10 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
           {'YOUR COURSE   /   ' + languages[language].name.toUpperCase()}
         </Type>
         <Type variant="display" accessibilityRole="header">
-          {unit.stageTitle}.
+          {hasExtension ? 'Swedish course.' : unit.stageTitle + '.'}
         </Type>
         <Type color={colors.secondary}>
-          {unit.foundationsUnits} units of everyday {languages[language].name}.
+          {hasExtension ? 'Foundations and A1 Extension' : unit.foundationsUnits + ' units of everyday ' + languages[language].name + '.'}
         </Type>
       </View>
       <Surface>
@@ -263,11 +266,12 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
             ? 'UNIT ' + position.unit + ' COMPLETE'
             : 'UNIT ' + String(position.unit).padStart(2, '0')}
         </Type>
+        {hasExtension && <Type color={colors.secondary}>{unit.stageTitle}</Type>}
         <Type variant="page">{unit.unitTitle}</Type>
         <Type>{stageComplete ? unit.lesson.completion.body : unit.lesson.objective}</Type>
         <Type variant="caption">
           Lesson {position.unit}.{position.lesson} · {unit.lesson.title} ·{' '}
-          {unit.lesson.minutes.join('–')} min
+          {[...new Set(unit.lesson.minutes)].join('–')} min
         </Type>
         <Button label={label} onPress={() => run(() => open('course'))} />
         {unit === openingUnit(language) && (
@@ -280,6 +284,16 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
       </Surface>
       {groups.map((group, unitIndex) => (
         <View key={group.unitId}>
+          {hasExtension && groups[unitIndex - 1]?.stageId !== group.stageId && (
+            <View style={{ gap: 6, marginBottom: 16 }}>
+              <Type variant="section" accessibilityRole="header">{group.stageTitle}</Type>
+              <Type color={colors.secondary}>
+                {group.stageId === 'stage.a1-foundations'
+                  ? foundationsComplete ? 'Stage complete' : unit.foundationsUnits + ' units'
+                  : extensionUnits + (extensionUnits === 1 ? ' unit' : ' units') + ' published · 7 units planned'}
+              </Type>
+            </View>
+          )}
           <Type variant="eyebrow">
             {group.unitTitle.toUpperCase()} ·{' '}
             {group.lessons.filter((u) => done.has(u.lesson.id)).length} OF {group.lessons.length}{' '}

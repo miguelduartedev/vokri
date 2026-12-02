@@ -52,6 +52,16 @@ const capabilityNames: Record<string, string> = {
   'recover-the-detail': 'Ask for a missing detail',
   'identify-the-person': 'Identify the visitor',
   'leave-the-table': 'Say goodbye',
+  'listing-inquiry': 'Ask about a jacket in the right size',
+  'stock-chair': 'Ask whether a chair is available',
+  'stock-status': 'Report whether any chairs are left',
+  'known-jackets': 'Ask about a known set of jackets',
+  'seller-selection': 'Choose a listing that fits',
+  'seller-inquiry': 'Ask a seller about a listing',
+  'seller-reply': 'Interpret the seller’s reply',
+  'compare-two-chairs': 'Compare two prices',
+  'compare-costlier-chair': 'Identify the more expensive chair',
+  'price-comparison': 'Communicate a price comparison',
 };
 function describe(row: EvidenceRow, ex: Exercise) {
   const o = row.outcome,

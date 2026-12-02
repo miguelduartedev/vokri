@@ -225,7 +225,7 @@ function Interaction({
   const completed = complete && course.completed(unit.language);
   const unitDone =
     completed && lessonIndex === units.length - 1 && units.every((u) => completed.has(u.lesson.id));
-  const stageDone = unitDone && position.unit === unit.foundationsUnits && course.foundationsComplete(unit.language);
+  const stageDone = unitDone && unit.stageId === 'stage.a1-foundations' && position.unit === unit.foundationsUnits && course.foundationsComplete(unit.language);
   const stageEvidence = stageDone ? course.foundationsEvidence(unit.language) : [];
   const copy = unitCompletionCopy(unit.language, unit.unitId);
 
