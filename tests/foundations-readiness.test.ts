@@ -3,8 +3,8 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { inspectCourse } from '@/backup/course-validation';
 import { courseLessons, foundationsUnits, finalFoundationsLesson, introductionForms, reviewBank } from '@/domain/course';
-import { foundationsSamples, summarizeFoundations } from '@/domain/course/foundations';
-import { evaluate, exerciseAt, isFoundationStation, type Outcome } from '@/domain/course/interaction';
+import { foundationsSamples, summarizeWritingSamples } from '@/domain/course/foundations';
+import { evaluate, exerciseAt, isCheckpointStation, type Outcome } from '@/domain/course/interaction';
 import { validateUnit } from '@/domain/course/schema';
 import { getVocabulary } from '@/domain/vocabulary/registry';
 import { migrateLearning } from '@/learning/database';
@@ -147,7 +147,7 @@ it.each(['authored', 'reveal'] as const)('completes both stages on the %s route,
       const { lesson } = finalFoundationsLesson(language);
       const course = store.course;
       const firstSummary = course.foundationsEvidence(language);
-      const stations = lesson.steps.filter(isFoundationStation);
+      const stations = lesson.steps.filter(isCheckpointStation);
       const completions = inventory(db, ['course_completions']);
       for (const station of stations) {
         const application = course.begin(language, lesson.id, { stationId: station.id });
@@ -186,14 +186,14 @@ it('labels actual written evidence and keeps models and guided constructions out
   const earned = evaluate(lesson, ex, 1, ex.id, ex.accepted[0], false);
   const revealed = evaluate(lesson, ex, 1, ex.id, null, false);
   const sample = foundationsSamples.fi.filter(({ turn }) => turn === ex.capability);
-  const label = (outcome: Outcome) => summarizeFoundations(sample, new Map([[ex.capability!, outcome]]))[0];
+  const label = (outcome: Outcome) => summarizeWritingSamples(sample, new Map([[ex.capability!, outcome]]))[0];
   expect(label(earned).label).toBe('Communicated independently in writing');
   expect(label({ ...earned, modality: 'written_recognition' }).label).toBe('Understood in writing');
   for (const modality of ['guided_construction', 'transformation', 'cued_retrieval', 'supported_production'] as const)
     expect(label({ ...earned, modality }).label).toBe('With support');
   expect(label(revealed)).toEqual({ label: 'With support', detail: 'Model opened · Write three lines about a fictional day' });
   const unrelated = { ...earned, dimensions: { Form: 'demonstrated' }, assistedDimensions: ['Hour'] } as const;
-  expect(summarizeFoundations([{ ...sample[0], dimension: 'Form' }], new Map([[ex.capability!, { ...unrelated, assistedDimensions: ['Hour'] }]]))[0].label)
+  expect(summarizeWritingSamples([{ ...sample[0], dimension: 'Form' }], new Map([[ex.capability!, { ...unrelated, assistedDimensions: ['Hour'] }]]))[0].label)
     .toBe('Communicated independently in writing');
 });
 

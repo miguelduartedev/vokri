@@ -32,10 +32,10 @@ it('keeps both Hello packages intact and orders stages, units, lessons and recov
   expect(courseUnits('fi').map((u) => u.unitId)).toEqual(['unit.hello', content.unitId, 'unit.everyday-actions', 'unit.where-are-you', 'unit.food-and-quantities', 'unit.daily-life', 'unit.people-and-descriptions', 'unit.getting-around']);
   expect(courseUnits('sv').map((u) => u.unitId)).toEqual([
     'unit.first-meetings',
-    'unit.personal-profiles', 'unit.belongings', 'unit.daily-timetable', 'unit.cafe-and-market', 'unit.leisure-plans', 'unit.finished-events', 'unit.people-close-to-me', 'unit.then-and-now', 'unit.choosing-goods', 'unit.sharing-experiences', 'unit.weather-and-dates', 'unit.transport-choices', 'unit.route-changes',
+    'unit.personal-profiles', 'unit.belongings', 'unit.daily-timetable', 'unit.cafe-and-market', 'unit.leisure-plans', 'unit.finished-events', 'unit.people-close-to-me', 'unit.then-and-now', 'unit.choosing-goods', 'unit.sharing-experiences', 'unit.weather-and-dates', 'unit.transport-choices', 'unit.route-changes', 'unit.public-notices', 'unit.keeping-in-touch',
   ]);
   expect([fi.length, sv.length, packageRevision('fi'), packageRevision('sv')]).toEqual([
-    46, 71, 9, 12,
+    46, 80, 9, 13,
   ]);
   for (const lessons of [fi, sv]) {
     lessons.forEach((u, i) => {
@@ -60,8 +60,8 @@ it('keeps both Hello packages intact and orders stages, units, lessons and recov
     [13, 13, 9],
     [16, 16, 16],
   ]);
-  expect([fi, sv].flat().flatMap((u) => u.lesson.steps)).toHaveLength(1560);
-  expect([fi, sv].flat().flatMap((u) => u.lesson.exercises)).toHaveLength(1305);
+  expect([fi, sv].flat().flatMap((u) => u.lesson.steps)).toHaveLength(1622);
+  expect([fi, sv].flat().flatMap((u) => u.lesson.exercises)).toHaveLength(1384);
   expect(
     units.reduce(([a, b], u) => [a + u.lesson.minutes[0], b + u.lesson.minutes[1]], [0, 0]),
   ).toEqual([41, 61]);

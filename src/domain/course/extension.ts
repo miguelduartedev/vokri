@@ -1,0 +1,26 @@
+import type { WritingSample } from './foundations';
+
+export const extensionExit = {
+  lessonId: 'lesson.keeping-in-touch.settle-a-changed-plan',
+  opener: 'step.keeping-in-touch.extension-plan-change',
+  stations: [
+    'step.keeping-in-touch.extension-workable-visit',
+    'step.keeping-in-touch.extension-missing-meeting-point',
+    'step.keeping-in-touch.extension-two-line-update',
+  ],
+  units: 7,
+  lessons: 34,
+};
+
+export const extensionSamples: WritingSample[] = [
+  { turn: 'extension-visit-choice', task: 'Choose a visit that fits the budget and schedule' },
+  { turn: 'extension-visit-access', task: 'Identify the booking requirement' },
+  { turn: 'extension-visit-proposal', task: 'Propose the workable date and time' },
+  { turn: 'extension-service', task: 'Choose a service that arrives before the deadline' },
+  { turn: 'extension-meeting-question', task: 'Ask for the missing meeting point' },
+  { turn: 'extension-meeting-read', task: 'Read where to meet before the visit' },
+  { turn: 'extension-booking-update', task: 'Say that booking is complete', dimension: 'Booking' },
+  { turn: 'extension-booking-update', task: 'Relay the agreed meeting place', dimension: 'Place' },
+  { turn: 'extension-booking-update', task: 'Relay the agreed meeting time', dimension: 'Time' },
+  { turn: 'extension-time-first', task: 'Start a sentence with the time and put the verb next', dimension: 'Time first' },
+];

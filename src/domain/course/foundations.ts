@@ -1,8 +1,8 @@
 import type { Outcome } from './interaction';
 
-type Sample = { turn: string; task: string; dimension?: string; suppliedOpening?: true };
+export type WritingSample = { turn: string; task: string; dimension?: string; suppliedOpening?: true };
 
-export const foundationsSamples: Record<'fi' | 'sv', Sample[]> = {
+export const foundationsSamples: Record<'fi' | 'sv', WritingSample[]> = {
   fi: [
     { turn: 'route-sequence', task: 'Follow a written straight, left and right sequence' },
     { turn: 'unit8-ask-station', task: 'Ask where the station is' },
@@ -25,7 +25,7 @@ export const foundationsSamples: Record<'fi' | 'sv', Sample[]> = {
   ],
 };
 
-export function summarizeFoundations(samples: Sample[], outcomes: ReadonlyMap<string, Outcome>) {
+export function summarizeWritingSamples(samples: WritingSample[], outcomes: ReadonlyMap<string, Outcome>) {
   return samples.map(({ turn, task, dimension, suppliedOpening }) => {
     const outcome = outcomes.get(turn);
     const result = dimension ? outcome?.dimensions?.[dimension] : outcome?.capability?.result;

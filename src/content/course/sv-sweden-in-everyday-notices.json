@@ -1,0 +1,2117 @@
+{
+  "language": "sv",
+  "courseId": "course.sv",
+  "stageId": "stage.a1-everyday",
+  "unitId": "unit.public-notices",
+  "unitTitle": "Sweden in everyday notices",
+  "source": {
+    "manuscript": "docs/curriculum/swedish/authoring/unit-15-sweden-in-everyday-notices-complete-specification.md",
+    "manuscriptRevision": "1.0",
+    "contentRevision": 1,
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri content. Sequencing informed by the supplied Rivstart A1+A2 chapter 10 overview and V12A."
+  },
+  "vocabulary": [
+    {
+      "languageId": "sv",
+      "wordId": "sv-aktivitet-fe48f96a",
+      "form": "en aktivitet",
+      "sense": "activity",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en aktivitet",
+          "sense": "activity",
+          "stepId": "step.public-notices.notice-labels",
+          "role": "production"
+        },
+        {
+          "form": "aktiviteten",
+          "sense": "activity",
+          "stepId": "step.public-notices.notice-labels",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-oppen-b42e3db0",
+      "form": "öppet",
+      "sense": "open to visitors",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "öppet",
+          "sense": "open to visitors",
+          "stepId": "step.public-notices.notice-labels",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-kommun-69390f34",
+      "form": "en kommun",
+      "sense": "municipality",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en kommun",
+          "sense": "municipality",
+          "stepId": "step.public-notices.notice-labels",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-information-835c3cad",
+      "form": "information",
+      "sense": "information",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "information",
+          "sense": "information",
+          "stepId": "step.public-notices.notice-labels",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-galla-63c27e9c",
+      "form": "gäller",
+      "sense": "apply to a stated group or time",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "gäller",
+          "sense": "apply to a stated group or time",
+          "stepId": "step.public-notices.notice-labels",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-oppna-4da4c309",
+      "form": "öppnar",
+      "sense": "open to visitors at a stated hour",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "öppnar",
+          "sense": "open to visitors at a stated hour",
+          "stepId": "step.public-notices.opening-times",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-stanga-506e9663",
+      "form": "stänger",
+      "sense": "close at a stated hour",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "stänger",
+          "sense": "close at a stated hour",
+          "stepId": "step.public-notices.opening-times",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-gratis-51eb7ce0",
+      "form": "gratis",
+      "sense": "free of charge",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "gratis",
+          "sense": "free of charge",
+          "stepId": "step.public-notices.opening-times",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-regel-762fa328",
+      "form": "en regel",
+      "sense": "rule",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en regel",
+          "sense": "rule",
+          "stepId": "step.public-notices.opening-times",
+          "role": "recognition"
+        },
+        {
+          "form": "regler",
+          "sense": "rule",
+          "stepId": "step.public-notices.opening-times",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-boka-f9fb0615",
+      "form": "boka",
+      "sense": "reserve a place",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "boka",
+          "sense": "reserve a place",
+          "stepId": "step.public-notices.booking-forms",
+          "role": "production"
+        },
+        {
+          "form": "bokar",
+          "sense": "reserve a place",
+          "stepId": "step.public-notices.booking-forms",
+          "role": "production"
+        },
+        {
+          "form": "bokat",
+          "sense": "reserve a place",
+          "stepId": "step.public-notices.booking-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-visning-b12f04f0",
+      "form": "en visning",
+      "sense": "showing or viewing event",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en visning",
+          "sense": "showing or viewing event",
+          "stepId": "step.public-notices.booking-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-kostnad-b95edb33",
+      "form": "en kostnad",
+      "sense": "cost of admission",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en kostnad",
+          "sense": "cost of admission",
+          "stepId": "step.public-notices.booking-forms",
+          "role": "recognition"
+        }
+      ]
+    }
+  ],
+  "concepts": [],
+  "phrases": [],
+  "reviewBank": [],
+  "participation": {},
+  "completion": {
+    "heading": "Sweden in everyday notices",
+    "body": "You practised using notices and opening hours to plan a visit. Unit 15 is complete.",
+    "fresh": "You chose a feasible visit, interpreted its cost and access rule, and sent a written confirmation."
+  },
+  "reuseVocabulary": [
+    "sv-billig-e594ee8d",
+    "sv-forsta-46c0c34c",
+    "sv-juni-05a81aa2",
+    "sv-maj-55efad41",
+    "sv-nara-d81f58e7",
+    "sv-park-12a6c789",
+    "sv-plats-892c130e",
+    "sv-redan-076ab5d5",
+    "sv-regn-91cffd9c",
+    "sv-stor-25e3d254",
+    "sv-tredje-aa59847b",
+    "sv-vid-50b3735b"
+  ],
+  "reusePhrases": [],
+  "teachingFormExtensions": {
+    "sv-plats-892c130e": [
+      {
+        "form": "en plats",
+        "sense": "spot at an activity or meeting",
+        "stepId": "step.public-notices.booking-forms",
+        "role": "production"
+      },
+      {
+        "form": "platsen",
+        "sense": "spot at an activity or meeting",
+        "stepId": "step.public-notices.booking-forms",
+        "role": "production"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "lesson.public-notices.read-a-notice",
+      "title": "Work out what a notice is for",
+      "objective": "Find the purpose, audience and location of a practical public notice.",
+      "minutes": [
+        12,
+        12
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.route-changes.guide-someone-to-the-meeting"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised reading a notice and telling someone where to go."
+      },
+      "steps": [
+        {
+          "id": "step.public-notices.notice-labels",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Public notices often start with a short heading. En kommun is a municipality. Information gives details. Gäller tells you whom or when a notice applies to. En aktivitet introduces an activity. Aktiviteten refers back to the same activity. Use öppet with ett center. Centret is the centre."
+            },
+            {
+              "kind": "example",
+              "text": "Ny aktivitet på fredag.",
+              "translation": "New activity on Friday."
+            },
+            {
+              "kind": "example",
+              "text": "Aktiviteten är vid parken.",
+              "translation": "The activity is by the park."
+            },
+            {
+              "kind": "example",
+              "text": "Centret är öppet på fredag.",
+              "translation": "The centre is open on Friday."
+            },
+            {
+              "kind": "example",
+              "text": "Information från kommunen. Det här gäller grupp A.",
+              "translation": "Information from the municipality. This applies to group A."
+            }
+          ],
+          "linked": [
+            "sv-aktivitet-fe48f96a",
+            "sv-oppen-b42e3db0",
+            "sv-kommun-69390f34",
+            "sv-information-835c3cad",
+            "sv-galla-63c27e9c",
+            "sv-vid-50b3735b",
+            "sv-park-12a6c789"
+          ],
+          "encounters": [
+            "sv-aktivitet-fe48f96a",
+            "sv-oppen-b42e3db0",
+            "sv-kommun-69390f34",
+            "sv-information-835c3cad",
+            "sv-galla-63c27e9c"
+          ]
+        },
+        {
+          "id": "step.public-notices.notice-heading-match",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.public-notices.notice-heading-match"
+        },
+        {
+          "id": "step.public-notices.notice-purpose",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.public-notices.notice-purpose"
+        },
+        {
+          "id": "step.public-notices.notice-audience",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.public-notices.notice-audience"
+        },
+        {
+          "id": "step.public-notices.notice-venue",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.public-notices.notice-venue"
+        },
+        {
+          "id": "step.public-notices.notice-location-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.public-notices.notice-location-build"
+        },
+        {
+          "id": "step.public-notices.notice-open-word",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.public-notices.notice-open-word"
+        },
+        {
+          "id": "step.public-notices.notice-send-location",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.public-notices.notice-send-location"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.public-notices.notice-heading-match",
+          "lessonId": "lesson.public-notices.read-a-notice",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Match each heading to the kind of information it gives.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "p0",
+            "p1",
+            "p2"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The pairs are resolved.",
+            "notSure": "Match each Swedish expression to its meaning.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "capacity": 3,
+          "pairs": [
+            {
+              "id": "p0",
+              "left": "l0",
+              "right": "r0",
+              "leftText": "Öppet på fredag",
+              "rightText": "When to go in",
+              "target": null,
+              "sense": "Hours",
+              "feedback": "Öppet på fredag — When to go in",
+              "confirmation": "Öppet på fredag — When to go in",
+              "reveal": "Öppet på fredag means When to go in."
+            },
+            {
+              "id": "p1",
+              "left": "l1",
+              "right": "r1",
+              "leftText": "Information för grupp A",
+              "rightText": "Who the message is for",
+              "target": null,
+              "sense": "Audience",
+              "feedback": "Information för grupp A — Who the message is for",
+              "confirmation": "Information för grupp A — Who the message is for",
+              "reveal": "Information för grupp A means Who the message is for."
+            },
+            {
+              "id": "p2",
+              "left": "l2",
+              "right": "r2",
+              "leftText": "Ny aktivitet vid parken",
+              "rightText": "What is happening",
+              "target": null,
+              "sense": "Activity",
+              "feedback": "Ny aktivitet vid parken — What is happening",
+              "confirmation": "Ny aktivitet vid parken — What is happening",
+              "reveal": "Ny aktivitet vid parken means What is happening."
+            }
+          ]
+        },
+        {
+          "id": "ex.public-notices.notice-purpose",
+          "lessonId": "lesson.public-notices.read-a-notice",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "What is the Friday notice for?",
+          "stimulus": "Information från kommunen · Fredag\nCentret är öppet från 14.00. Det finns en aktivitet för nya besökare. Den gäller grupp B. Kom till rummet vid parken. Vi väntar vid dörren. Grupp A ses på lördag.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-aktivitet-fe48f96a",
+            "sv-information-835c3cad"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The notice advertises an upcoming activity.",
+            "notSure": "The notice advertises an upcoming activity.",
+            "specific": {
+              "b": "No bus service is mentioned.",
+              "c": "The notice tells people to come on Friday."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Tell visitors about an activity"
+            },
+            {
+              "id": "b",
+              "text": "Announce a late bus"
+            },
+            {
+              "id": "c",
+              "text": "Report a completed visit"
+            }
+          ]
+        },
+        {
+          "id": "ex.public-notices.notice-audience",
+          "lessonId": "lesson.public-notices.read-a-notice",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Who is the Friday activity for?",
+          "stimulus": "Information från kommunen · Fredag\nCentret är öppet från 14.00. Det finns en aktivitet för nya besökare. Den gäller grupp B. Kom till rummet vid parken. Vi väntar vid dörren. Grupp A ses på lördag.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-galla-63c27e9c"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Gäller grupp B identifies the Friday group.",
+            "notSure": "Gäller grupp B identifies the Friday group.",
+            "specific": {
+              "b": "Group A meets on Saturday.",
+              "c": "The notice assigns each group its own day."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "notice-audience",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Group B"
+            },
+            {
+              "id": "b",
+              "text": "Group A"
+            },
+            {
+              "id": "c",
+              "text": "Everyone at either session"
+            }
+          ]
+        },
+        {
+          "id": "ex.public-notices.notice-venue",
+          "lessonId": "lesson.public-notices.read-a-notice",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Where should the Friday group go?",
+          "stimulus": "Information från kommunen · Fredag\nCentret är öppet från 14.00. Det finns en aktivitet för nya besökare. Den gäller grupp B. Kom till rummet vid parken. Vi väntar vid dörren. Grupp A ses på lördag.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-vid-50b3735b",
+            "sv-park-12a6c789"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Rummet vid parken is the venue.",
+            "notSure": "Rummet vid parken is the venue.",
+            "specific": {
+              "b": "This notice names the room by the park.",
+              "c": "The centre’s opening time does not change the stated venue."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "The room by the park"
+            },
+            {
+              "id": "b",
+              "text": "The station"
+            },
+            {
+              "id": "c",
+              "text": "Outside the centre"
+            }
+          ]
+        },
+        {
+          "id": "ex.public-notices.notice-location-build",
+          "lessonId": "lesson.public-notices.read-a-notice",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Use the tiles to tell a visitor that the activity is near the station.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Aktiviteten är nära stationen."
+          ],
+          "linked": [
+            "sv-aktivitet-fe48f96a",
+            "sv-nara-d81f58e7"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Aktiviteten är nära stationen.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "nära stationen"
+            },
+            {
+              "id": "b",
+              "text": "Aktiviteten"
+            },
+            {
+              "id": "c",
+              "text": "är"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "c",
+              "a"
+            ]
+          ]
+        },
+        {
+          "id": "ex.public-notices.notice-open-word",
+          "lessonId": "lesson.public-notices.read-a-notice",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write just the Swedish word for “open” in a sign about an ett center.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "öppet"
+          ],
+          "linked": [
+            "sv-oppen-b42e3db0"
+          ],
+          "scored": [
+            "sv-oppen-b42e3db0"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Öppet fits centret here.",
+            "notSure": "öppet",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "öppet"
+        },
+        {
+          "id": "ex.public-notices.notice-send-location",
+          "lessonId": "lesson.public-notices.read-a-notice",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "A different activity is in the room by the park. Tell the visitor where the activity is in Swedish. The notice itself is closed.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Aktiviteten är i rummet vid parken.",
+            "Aktiviteten är i lokalen vid parken.",
+            "Vi ses i rummet vid parken.",
+            "I rummet vid parken."
+          ],
+          "linked": [
+            "sv-aktivitet-fe48f96a",
+            "sv-vid-50b3735b",
+            "sv-park-12a6c789"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The reply identifies the room by the park.",
+            "notSure": "Aktiviteten är i rummet vid parken.",
+            "specific": {
+              "Aktiviteten är i rummet vid stationen.": "The room is by the park."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "notice-locate",
+          "capabilityDimension": "Venue",
+          "dimensionsByAnswer": {
+            "aktiviteten är i rummet vid parken": {
+              "Venue": "demonstrated",
+              "Known activity": "demonstrated"
+            },
+            "aktiviteten är i lokalen vid parken": {
+              "Venue": "demonstrated",
+              "Known activity": "demonstrated"
+            },
+            "vi ses i rummet vid parken": {
+              "Venue": "demonstrated",
+              "Known activity": "unverified"
+            },
+            "i rummet vid parken": {
+              "Venue": "demonstrated",
+              "Known activity": "unverified"
+            },
+            "aktiviteten är i rummet vid stationen": {
+              "Venue": "difficulty",
+              "Known activity": "demonstrated"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesson.public-notices.check-hours-and-restrictions",
+      "title": "Check the hours and terms",
+      "objective": "Use the time window, price and booking rule to decide whether you can go.",
+      "minutes": [
+        13,
+        13
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.public-notices.read-a-notice"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised separating hours, price and access before writing a reminder."
+      },
+      "steps": [
+        {
+          "id": "step.public-notices.opening-times",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Öppnar tells you when the doors open. Stänger is when they close. Öppet describes the state in between. Gratis says there is no charge. Check the rules separately. Anmälan is registration. Treat it as a supplied word for reading here."
+            },
+            {
+              "kind": "example",
+              "text": "Centret öppnar klockan nio.",
+              "translation": "The centre opens at nine."
+            },
+            {
+              "kind": "example",
+              "text": "På fredag stänger det klockan fyra.",
+              "translation": "On Friday it closes at four."
+            },
+            {
+              "kind": "example",
+              "text": "Det är gratis. En regel: anmälan krävs.",
+              "translation": "It is free. One rule: registration is required."
+            },
+            {
+              "kind": "example",
+              "text": "Regler för besökare.",
+              "translation": "Rules for visitors."
+            }
+          ],
+          "linked": [
+            "sv-oppna-4da4c309",
+            "sv-stanga-506e9663",
+            "sv-gratis-51eb7ce0",
+            "sv-regel-762fa328",
+            "sv-oppen-b42e3db0",
+            "sv-redan-076ab5d5",
+            "sv-galla-63c27e9c"
+          ],
+          "encounters": [
+            "sv-oppna-4da4c309",
+            "sv-stanga-506e9663",
+            "sv-gratis-51eb7ce0",
+            "sv-regel-762fa328"
+          ]
+        },
+        {
+          "id": "step.public-notices.hours-window",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.public-notices.hours-window"
+        },
+        {
+          "id": "step.public-notices.hours-cost",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.public-notices.hours-cost"
+        },
+        {
+          "id": "step.public-notices.hours-rule",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.public-notices.hours-rule"
+        },
+        {
+          "id": "step.public-notices.hours-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.public-notices.hours-build"
+        },
+        {
+          "id": "step.public-notices.hours-reminder",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.public-notices.hours-reminder"
+        },
+        {
+          "id": "step.public-notices.hours-opening",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.public-notices.hours-opening"
+        },
+        {
+          "id": "step.public-notices.hours-closing",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.public-notices.hours-closing"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.public-notices.hours-window",
+          "lessonId": "lesson.public-notices.check-hours-and-restrictions",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which arrival time is inside the opening hours?",
+          "stimulus": "Onsdag 3 juni · Aktivitet 15.00 · Gratis\nAnmälan krävs (registration required).\nÖppettider onsdag · Öppnar 12.00 · Stänger 16.00",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-oppna-4da4c309",
+            "sv-stanga-506e9663"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "15.00 is within the stated Wednesday hours.",
+            "notSure": "15.00 is within the stated Wednesday hours.",
+            "specific": {
+              "a": "The centre opens at 12.00.",
+              "c": "The centre closes at 16.00."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "notice-hours",
+          "choices": [
+            {
+              "id": "a",
+              "text": "11.50"
+            },
+            {
+              "id": "b",
+              "text": "15.00"
+            },
+            {
+              "id": "c",
+              "text": "16.10"
+            }
+          ]
+        },
+        {
+          "id": "ex.public-notices.hours-cost",
+          "lessonId": "lesson.public-notices.check-hours-and-restrictions",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "How much is admission?",
+          "stimulus": "Onsdag 3 juni · Aktivitet 15.00 · Gratis\nAnmälan krävs (registration required).\nÖppettider onsdag · Öppnar 12.00 · Stänger 16.00",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-gratis-51eb7ce0"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Gratis means free of charge.",
+            "notSure": "Gratis means free of charge.",
+            "specific": {
+              "b": "15.00 is the time, not the price.",
+              "c": "Gratis answers the price question."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "notice-cost",
+          "choices": [
+            {
+              "id": "a",
+              "text": "0 kr"
+            },
+            {
+              "id": "b",
+              "text": "15 kr"
+            },
+            {
+              "id": "c",
+              "text": "The notice does not say"
+            }
+          ]
+        },
+        {
+          "id": "ex.public-notices.hours-rule",
+          "lessonId": "lesson.public-notices.check-hours-and-restrictions",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "You have not registered. Can you just go in?",
+          "stimulus": "Onsdag 3 juni · Aktivitet 15.00 · Gratis\nAnmälan krävs (registration required).\nÖppettider onsdag · Öppnar 12.00 · Stänger 16.00",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-regel-762fa328",
+            "sv-gratis-51eb7ce0"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The visit is free and still requires registration.",
+            "notSure": "The visit is free and still requires registration.",
+            "specific": {
+              "a": "Gratis is about cost. Check anmälan separately.",
+              "c": "Arriving during opening hours does not meet the registration rule."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "notice-access",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Yes, because it is free"
+            },
+            {
+              "id": "b",
+              "text": "No, registration is required"
+            },
+            {
+              "id": "c",
+              "text": "Yes, once it opens"
+            }
+          ]
+        },
+        {
+          "id": "ex.public-notices.hours-build",
+          "lessonId": "lesson.public-notices.check-hours-and-restrictions",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Tell a friend that the centre closes at five.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Centret stänger klockan fem."
+          ],
+          "linked": [
+            "sv-stanga-506e9663"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Centret stänger klockan fem.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "klockan fem"
+            },
+            {
+              "id": "b",
+              "text": "Centret"
+            },
+            {
+              "id": "c",
+              "text": "stänger"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "c",
+              "a"
+            ]
+          ]
+        },
+        {
+          "id": "ex.public-notices.hours-reminder",
+          "lessonId": "lesson.public-notices.check-hours-and-restrictions",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "A different community room closes at 16.00. Send a Swedish reminder. The setting is clear to your friend.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Det stänger klockan fyra.",
+            "Det stänger kl. 16.00.",
+            "De stänger klockan fyra.",
+            "Det är öppet till 16.00."
+          ],
+          "linked": [
+            "sv-stanga-506e9663",
+            "sv-oppen-b42e3db0"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This gives the closing time. The verb stänger is checked separately.",
+            "notSure": "Det stänger klockan fyra.",
+            "specific": {
+              "Det öppnar klockan fyra.": "Four is the closing time. Öppnar means opens.",
+              "Det stänger klockan fem.": "The closing verb fits. The room closes at four."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "notice-closing-reminder",
+          "capabilityDimension": "Closing time",
+          "dimensionsByAnswer": {
+            "det stänger klockan fyra": {
+              "Closing time": "demonstrated",
+              "Closing form": "demonstrated"
+            },
+            "det stänger kl 16 00": {
+              "Closing time": "demonstrated",
+              "Closing form": "demonstrated"
+            },
+            "de stänger klockan fyra": {
+              "Closing time": "demonstrated",
+              "Closing form": "demonstrated"
+            },
+            "det är öppet till 16 00": {
+              "Closing time": "demonstrated",
+              "Closing form": "unverified"
+            },
+            "det öppnar klockan fyra": {
+              "Closing time": "difficulty",
+              "Closing form": "difficulty"
+            },
+            "det stänger klockan fem": {
+              "Closing time": "difficulty",
+              "Closing form": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.public-notices.hours-opening",
+          "lessonId": "lesson.public-notices.check-hours-and-restrictions",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Supply just the Swedish verb meaning “opens” for an hours card.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "öppnar"
+          ],
+          "linked": [
+            "sv-oppna-4da4c309"
+          ],
+          "scored": [
+            "sv-oppna-4da4c309"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This is the present-tense verb used on the hours card.",
+            "notSure": "öppnar",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "öppnar"
+        },
+        {
+          "id": "ex.public-notices.hours-closing",
+          "lessonId": "lesson.public-notices.check-hours-and-restrictions",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Supply just the Swedish verb meaning “closes” for an hours card.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "stänger"
+          ],
+          "linked": [
+            "sv-stanga-506e9663"
+          ],
+          "scored": [
+            "sv-stanga-506e9663"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This is the present-tense verb used on the hours card.",
+            "notSure": "stänger",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "stänger"
+        }
+      ]
+    },
+    {
+      "id": "lesson.public-notices.compare-two-visits",
+      "title": "Compare two possible visits",
+      "objective": "Recommend a visit and ask about reserving a place.",
+      "minutes": [
+        13,
+        13
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.public-notices.check-hours-and-restrictions"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised choosing a visit, asking about a reservation and reporting that booking is done."
+      },
+      "steps": [
+        {
+          "id": "step.public-notices.booking-forms",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Boka means to reserve. After kan use boka. Bokar is the present form. After har use bokat to report a completed booking. En plats is a spot at the event and platsen is that spot once it is known. Read en visning as a showing and en kostnad as a cost."
+            },
+            {
+              "kind": "example",
+              "text": "Visning B är billigare än visning A.",
+              "translation": "Showing B is cheaper than showing A."
+            },
+            {
+              "kind": "example",
+              "text": "Vi kan boka en plats.",
+              "translation": "We can book a place."
+            },
+            {
+              "kind": "example",
+              "text": "Jag har bokat en plats.",
+              "translation": "I have booked a place."
+            },
+            {
+              "kind": "example",
+              "text": "Jag bokar en plats nu.",
+              "translation": "I’m booking a place now."
+            },
+            {
+              "kind": "example",
+              "text": "Platsen är bokad.",
+              "translation": "The place is booked."
+            }
+          ],
+          "linked": [
+            "sv-boka-f9fb0615",
+            "sv-plats-892c130e",
+            "sv-visning-b12f04f0",
+            "sv-kostnad-b95edb33",
+            "sv-gratis-51eb7ce0"
+          ],
+          "encounters": [
+            "sv-boka-f9fb0615",
+            "sv-plats-892c130e",
+            "sv-visning-b12f04f0",
+            "sv-kostnad-b95edb33"
+          ],
+          "promotions": [
+            "sv-plats-892c130e"
+          ]
+        },
+        {
+          "id": "step.public-notices.booking-choose",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.public-notices.booking-choose"
+        },
+        {
+          "id": "step.public-notices.booking-compare-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.public-notices.booking-compare-build"
+        },
+        {
+          "id": "step.public-notices.booking-recommend",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.public-notices.booking-recommend"
+        },
+        {
+          "id": "step.public-notices.booking-question",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.public-notices.booking-question"
+        },
+        {
+          "id": "step.public-notices.booking-status",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.public-notices.booking-status"
+        },
+        {
+          "id": "step.public-notices.booking-comparative",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.public-notices.booking-comparative"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.public-notices.booking-choose",
+          "lessonId": "lesson.public-notices.compare-two-visits",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Liv is free on 3 June and can pay 25 kr. Which visit fits?",
+          "stimulus": "A · En visning den första juni kl. 16.00. Kostnad 60 kr. Vi ses i rummet vid stationen. Du kan boka en plats. Centret stänger kl. 18.00.\nB · En visning den tredje juni kl. 16.00. Kostnad 20 kr. Vi ses i rummet vid parken. Du kan boka en plats. Centret stänger kl. 18.00.",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-visning-b12f04f0",
+            "sv-kostnad-b95edb33"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Showing B is on 3 June and costs 20 kr.",
+            "notSure": "Showing B is on 3 June and costs 20 kr.",
+            "specific": {
+              "a": "A is on 1 June and is over Liv’s limit.",
+              "c": "B meets both constraints."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "notice-compare-choice",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Showing A"
+            },
+            {
+              "id": "b",
+              "text": "Showing B"
+            },
+            {
+              "id": "c",
+              "text": "Neither visit"
+            }
+          ]
+        },
+        {
+          "id": "ex.public-notices.booking-compare-build",
+          "lessonId": "lesson.public-notices.compare-two-visits",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Arrange a short comparison of the two prices.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Visning B är billigare än visning A."
+          ],
+          "linked": [
+            "sv-visning-b12f04f0"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Visning B är billigare än visning A.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "än visning A"
+            },
+            {
+              "id": "b",
+              "text": "Visning B"
+            },
+            {
+              "id": "c",
+              "text": "billigare"
+            },
+            {
+              "id": "d",
+              "text": "är"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "d",
+              "c",
+              "a"
+            ]
+          ]
+        },
+        {
+          "id": "ex.public-notices.booking-recommend",
+          "lessonId": "lesson.public-notices.compare-two-visits",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "New listing facts. Your friend is free on 3 May. On 3 May the visit is free. On 2 May it costs 35 kr. Suggest the feasible date and say that it is free. Two short sentences work.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vi kan ses den tredje maj. Det är gratis.",
+            "Vi ses 3 maj. Det är gratis.",
+            "Passar 3/5? Det är gratis.",
+            "Vi ses 3 maj."
+          ],
+          "linked": [
+            "sv-maj-55efad41",
+            "sv-tredje-aa59847b",
+            "sv-gratis-51eb7ce0"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The date and reason are checked separately.",
+            "notSure": "Vi kan ses den tredje maj. Det är gratis.",
+            "specific": {
+              "Vi ses 2 maj. Det är gratis.": "The free visit is on 3 May.",
+              "Vi ses 3 maj. Det kostar 35 kronor.": "The date is right. That day is free."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "notice-recommend",
+          "capabilityDimension": "Recommendation",
+          "dimensionsByAnswer": {
+            "vi kan ses den tredje maj det är gratis": {
+              "Date": "demonstrated",
+              "Reason": "demonstrated",
+              "Recommendation": "demonstrated"
+            },
+            "vi ses 3 maj det är gratis": {
+              "Date": "demonstrated",
+              "Reason": "demonstrated",
+              "Recommendation": "demonstrated"
+            },
+            "passar 3/5 det är gratis": {
+              "Date": "demonstrated",
+              "Reason": "demonstrated",
+              "Recommendation": "demonstrated"
+            },
+            "vi ses 3 maj": {
+              "Date": "demonstrated",
+              "Reason": "unverified",
+              "Recommendation": "unverified"
+            },
+            "vi ses 2 maj det är gratis": {
+              "Date": "difficulty",
+              "Reason": "difficulty",
+              "Recommendation": "difficulty"
+            },
+            "vi ses 3 maj det kostar 35 kronor": {
+              "Date": "demonstrated",
+              "Reason": "difficulty",
+              "Recommendation": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.public-notices.booking-question",
+          "lessonId": "lesson.public-notices.compare-two-visits",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "At a different event, ask the organiser if you can reserve a place.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Kan jag boka en plats?",
+            "Kan vi boka en plats?",
+            "Går det att boka en plats?"
+          ],
+          "linked": [
+            "sv-plats-892c130e",
+            "sv-boka-f9fb0615"
+          ],
+          "scored": [
+            "sv-boka-f9fb0615"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The question asks for a reservation.",
+            "notSure": "Kan jag boka en plats?",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "boka",
+          "capability": "notice-book-question"
+        },
+        {
+          "id": "ex.public-notices.booking-status",
+          "lessonId": "lesson.public-notices.compare-two-visits",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Your reservation for a different visit is complete. Write a Swedish status update with the perfect construction.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag har bokat en plats.",
+            "Jag har bokat platsen.",
+            "Jag har redan bokat en plats."
+          ],
+          "linked": [
+            "sv-plats-892c130e",
+            "sv-boka-f9fb0615"
+          ],
+          "scored": [
+            "sv-boka-f9fb0615"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Har bokat reports the completed action.",
+            "notSure": "Jag har bokat en plats.",
+            "specific": {
+              "Jag bokar en plats.": "Bokar says you are booking it. Report that it is already done."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "bokat",
+          "capability": "notice-book-status"
+        },
+        {
+          "id": "ex.public-notices.booking-comparative",
+          "lessonId": "lesson.public-notices.compare-two-visits",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Visit A costs 22 kr. Visit B costs 40 kr. Write that visit A is cheaper than B. Use letters for the visits.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "A är billigare än B."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Billigare än expresses the comparison in the stated direction.",
+            "notSure": "A är billigare än B.",
+            "specific": {
+              "B är billigare än A.": "The comparison form fits. A is the cheaper visit."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "dimensionsByAnswer": {
+            "a är billigare än b": {
+              "Direction": "demonstrated",
+              "Comparative": "demonstrated"
+            },
+            "b är billigare än a": {
+              "Direction": "difficulty",
+              "Comparative": "demonstrated"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesson.public-notices.plan-a-visit",
+      "title": "Use a notice to plan a visit",
+      "objective": "Combine a notice with hours and tell someone when to go and what to do before arrival.",
+      "minutes": [
+        15,
+        15
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.public-notices.compare-two-visits"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised choosing a workable visit and sharing its conditions."
+      },
+      "steps": [
+        {
+          "id": "step.public-notices.notice-warmup",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.public-notices.notice-warmup"
+        },
+        {
+          "id": "step.public-notices.notice-checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Use a notice to plan a visit",
+          "instruction": "Read the notice and hours together. Then tell your friend what you decided.",
+          "linked": [],
+          "children": [
+            "ex.public-notices.visit-primary-select",
+            "ex.public-notices.visit-primary-hours",
+            "ex.public-notices.visit-primary-cost",
+            "ex.public-notices.visit-primary-rule",
+            "ex.public-notices.visit-primary-message"
+          ],
+          "parallel": [
+            "ex.public-notices.visit-parallel-select",
+            "ex.public-notices.visit-parallel-hours",
+            "ex.public-notices.visit-parallel-cost",
+            "ex.public-notices.visit-parallel-rule",
+            "ex.public-notices.visit-parallel-message"
+          ],
+          "routes": {
+            "primary": {
+              "id": "notice-primary",
+              "label": "Free June visit"
+            },
+            "parallel": {
+              "id": "notice-parallel",
+              "label": "May showing"
+            },
+            "alternateInPractice": true
+          },
+          "freshTurns": [
+            "notice-check-choice",
+            "notice-check-hours",
+            "notice-check-cost",
+            "notice-check-access",
+            "notice-check-message"
+          ],
+          "visitorRepairs": {
+            "ex.public-notices.visit-primary-hours": {
+              "selectionId": "ex.public-notices.visit-primary-select",
+              "person": "the 2 June at 13.00 visit",
+              "correction": "Use the visit on 2 June at 13.00. It fits the given hours and venue."
+            },
+            "ex.public-notices.visit-parallel-hours": {
+              "selectionId": "ex.public-notices.visit-parallel-select",
+              "person": "the 3 May at 14.00 visit",
+              "correction": "Use the visit on 3 May at 14.00. It fits the given hours and venue."
+            }
+          }
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.public-notices.notice-warmup",
+          "lessonId": "lesson.public-notices.plan-a-visit",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Two texts for the same venue agree. When can you attend the activity?",
+          "stimulus": "Aktivitet vid stationen: 13.00.\nÖppet: 12.00–15.00.",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-aktivitet-fe48f96a",
+            "sv-oppen-b42e3db0"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The activity is at 13.00 and the venue is open.",
+            "notSure": "The activity is at 13.00 and the venue is open.",
+            "specific": {
+              "a": "The room opens at 12.00.",
+              "c": "The venue closes at 15.00."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "At 11.00"
+            },
+            {
+              "id": "b",
+              "text": "At 13.00"
+            },
+            {
+              "id": "c",
+              "text": "At 16.00"
+            }
+          ]
+        },
+        {
+          "id": "ex.public-notices.visit-primary-select",
+          "lessonId": "lesson.public-notices.plan-a-visit",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which visit can go ahead?",
+          "stimulus": "GRATIS BESÖK · 2 juni kl. 13.00. Boka en plats.\nÖPPET 2 juni · 12.00–16.00.\n1 juni · Rummet är inte tillgängligt (the room is unavailable).",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-visning-b12f04f0",
+            "sv-oppen-b42e3db0",
+            "sv-stanga-506e9663"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "2 June at 13.00 fits the hours and venue.",
+            "notSure": "2 June at 13.00 fits the hours and venue.",
+            "specific": {
+              "b": "The room is unavailable on 1 June.",
+              "c": "2 June at 13.00 is feasible."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "notice-check-choice",
+          "choices": [
+            {
+              "id": "a",
+              "text": "2 June at 13.00"
+            },
+            {
+              "id": "b",
+              "text": "1 June"
+            },
+            {
+              "id": "c",
+              "text": "Neither"
+            }
+          ]
+        },
+        {
+          "id": "ex.public-notices.visit-primary-hours",
+          "lessonId": "lesson.public-notices.plan-a-visit",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "At what time does this venue close on the day of the workable visit?",
+          "stimulus": "GRATIS BESÖK · 2 juni kl. 13.00. Boka en plats.\nÖPPET 2 juni · 12.00–16.00.\n1 juni · Rummet är inte tillgängligt (the room is unavailable).",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-oppen-b42e3db0",
+            "sv-stanga-506e9663"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The venue closes at 16.00.",
+            "notSure": "The venue closes at 16.00.",
+            "specific": {
+              "a": "That is the opening time.",
+              "c": "13.00 is the visit time."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "notice-check-hours",
+          "choices": [
+            {
+              "id": "a",
+              "text": "12.00"
+            },
+            {
+              "id": "b",
+              "text": "16.00"
+            },
+            {
+              "id": "c",
+              "text": "13.00"
+            }
+          ]
+        },
+        {
+          "id": "ex.public-notices.visit-primary-cost",
+          "lessonId": "lesson.public-notices.plan-a-visit",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "What will this feasible visit cost?",
+          "stimulus": "GRATIS BESÖK · 2 juni kl. 13.00. Boka en plats.\nÖPPET 2 juni · 12.00–16.00.\n1 juni · Rummet är inte tillgängligt (the room is unavailable).",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-gratis-51eb7ce0",
+            "sv-kostnad-b95edb33"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The notice says it is free.",
+            "notSure": "The notice says it is free.",
+            "specific": {
+              "b": "Gratis is 0 kr.",
+              "c": "This visit is free."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "notice-check-cost",
+          "choices": [
+            {
+              "id": "a",
+              "text": "0 kr"
+            },
+            {
+              "id": "b",
+              "text": "30 kr"
+            },
+            {
+              "id": "c",
+              "text": "40 kr"
+            }
+          ]
+        },
+        {
+          "id": "ex.public-notices.visit-primary-rule",
+          "lessonId": "lesson.public-notices.plan-a-visit",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "What do you need to do before this visit?",
+          "stimulus": "GRATIS BESÖK · 2 juni kl. 13.00. Boka en plats.\nÖPPET 2 juni · 12.00–16.00.\n1 juni · Rummet är inte tillgängligt (the room is unavailable).",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-boka-f9fb0615",
+            "sv-plats-892c130e"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Boka en plats tells you to reserve a place.",
+            "notSure": "Boka en plats tells you to reserve a place.",
+            "specific": {
+              "b": "The notice requires a booking and gives no prepayment rule.",
+              "c": "The notice requires a booking."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "notice-check-access",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Book a place"
+            },
+            {
+              "id": "b",
+              "text": "Pay before you book"
+            },
+            {
+              "id": "c",
+              "text": "Go in without a booking"
+            }
+          ]
+        },
+        {
+          "id": "ex.public-notices.visit-primary-message",
+          "lessonId": "lesson.public-notices.plan-a-visit",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Send a brief Swedish confirmation to your friend. Include the date, time and booking action. Two short sentences work.",
+          "stimulus": "Agreed visit · 2 June at 13.00. Reserve a place before you go. Admission: free.",
+          "hint": null,
+          "accepted": [
+            "Vi ses den andra juni klockan ett. Jag bokar en plats.",
+            "Vi ses 2 juni kl. 13.00. Jag bokar en plats.",
+            "Vi ses 2 juni 13.00. Vi måste boka en plats.",
+            "Vi ses 2 juni 13:00. Vi måste boka.",
+            "Vi ses 2 juni kl. 13.00."
+          ],
+          "linked": [
+            "sv-boka-f9fb0615",
+            "sv-plats-892c130e"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The date, time and booking action are checked separately.",
+            "notSure": "Vi ses den andra juni klockan ett. Jag bokar en plats.",
+            "specific": {
+              "Vi ses 1 juni kl. 13.00. Jag bokar en plats.": "Booking is right. Confirm 2 June at 13.00.",
+              "Vi ses 2 juni kl. 13.00. Vi behöver inte boka.": "The slot is right. Booking is required."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "notice-check-message",
+          "capabilityDimension": "Confirmation",
+          "dimensionsByAnswer": {
+            "vi ses den andra juni klockan ett jag bokar en plats": {
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "Booking": "demonstrated",
+              "Confirmation": "demonstrated"
+            },
+            "vi ses 2 juni kl 13 00 jag bokar en plats": {
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "Booking": "demonstrated",
+              "Confirmation": "demonstrated"
+            },
+            "vi ses 2 juni 13 00 vi måste boka en plats": {
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "Booking": "demonstrated",
+              "Confirmation": "demonstrated"
+            },
+            "vi ses 2 juni 13:00 vi måste boka": {
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "Booking": "demonstrated",
+              "Confirmation": "demonstrated"
+            },
+            "vi ses 2 juni kl 13 00": {
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "Booking": "unverified",
+              "Confirmation": "unverified"
+            },
+            "vi ses 1 juni kl 13 00 jag bokar en plats": {
+              "Date": "difficulty",
+              "Time": "demonstrated",
+              "Booking": "demonstrated",
+              "Confirmation": "difficulty"
+            },
+            "vi ses 2 juni kl 13 00 vi behöver inte boka": {
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "Booking": "difficulty",
+              "Confirmation": "difficulty"
+            }
+          },
+          "dimensionSupport": [
+            {
+              "exerciseId": "ex.public-notices.visit-primary-select",
+              "dimensions": [
+                "Date",
+                "Time",
+                "Confirmation"
+              ]
+            },
+            {
+              "exerciseId": "ex.public-notices.visit-primary-rule",
+              "dimensions": [
+                "Booking",
+                "Confirmation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex.public-notices.visit-parallel-select",
+          "lessonId": "lesson.public-notices.plan-a-visit",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "You can pay up to 40 kr and must stay in the permitted area. Which visit can go ahead?",
+          "stimulus": "VISNING · 3 maj kl. 14.00 · 30 kr. Boka en plats.\nCentret stänger kl. 15.00.\n16.00 · Visning på annan plats (different venue outside the permitted area).",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-visning-b12f04f0",
+            "sv-oppen-b42e3db0",
+            "sv-stanga-506e9663"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "3 May at 14.00 fits the hours and venue.",
+            "notSure": "3 May at 14.00 fits the hours and venue.",
+            "specific": {
+              "b": "The 16.00 alternative is outside the permitted area and after this centre closes.",
+              "c": "3 May at 14.00 is feasible."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "notice-check-choice",
+          "choices": [
+            {
+              "id": "a",
+              "text": "3 May at 14.00"
+            },
+            {
+              "id": "b",
+              "text": "3 May at 16.00"
+            },
+            {
+              "id": "c",
+              "text": "Neither"
+            }
+          ]
+        },
+        {
+          "id": "ex.public-notices.visit-parallel-hours",
+          "lessonId": "lesson.public-notices.plan-a-visit",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "At what time does this venue close on the day of the workable visit?",
+          "stimulus": "VISNING · 3 maj kl. 14.00 · 30 kr. Boka en plats.\nCentret stänger kl. 15.00.\n16.00 · Visning på annan plats (different venue outside the permitted area).",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-oppen-b42e3db0",
+            "sv-stanga-506e9663"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The venue closes at 15.00.",
+            "notSure": "The venue closes at 15.00.",
+            "specific": {
+              "a": "14.00 is the showing time.",
+              "c": "16.00 is the alternative showing at another venue."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "notice-check-hours",
+          "choices": [
+            {
+              "id": "a",
+              "text": "14.00"
+            },
+            {
+              "id": "b",
+              "text": "15.00"
+            },
+            {
+              "id": "c",
+              "text": "16.00"
+            }
+          ]
+        },
+        {
+          "id": "ex.public-notices.visit-parallel-cost",
+          "lessonId": "lesson.public-notices.plan-a-visit",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "What will this feasible visit cost?",
+          "stimulus": "VISNING · 3 maj kl. 14.00 · 30 kr. Boka en plats.\nCentret stänger kl. 15.00.\n16.00 · Visning på annan plats (different venue outside the permitted area).",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-gratis-51eb7ce0",
+            "sv-kostnad-b95edb33"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The notice says 30 kr. Your 40 kr limit is different from the price.",
+            "notSure": "The notice says 30 kr. Your 40 kr limit is different from the price.",
+            "specific": {
+              "a": "The showing costs 30 kr.",
+              "c": "40 kr is your budget, not the cost."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "notice-check-cost",
+          "choices": [
+            {
+              "id": "a",
+              "text": "0 kr"
+            },
+            {
+              "id": "b",
+              "text": "30 kr"
+            },
+            {
+              "id": "c",
+              "text": "40 kr"
+            }
+          ]
+        },
+        {
+          "id": "ex.public-notices.visit-parallel-rule",
+          "lessonId": "lesson.public-notices.plan-a-visit",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "What do you need to do before this visit?",
+          "stimulus": "VISNING · 3 maj kl. 14.00 · 30 kr. Boka en plats.\nCentret stänger kl. 15.00.\n16.00 · Visning på annan plats (different venue outside the permitted area).",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-boka-f9fb0615",
+            "sv-plats-892c130e"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Boka en plats tells you to reserve a place.",
+            "notSure": "Boka en plats tells you to reserve a place.",
+            "specific": {
+              "b": "The notice requires a booking and gives no prepayment rule.",
+              "c": "The notice requires a booking."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "notice-check-access",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Book a place"
+            },
+            {
+              "id": "b",
+              "text": "Pay before you book"
+            },
+            {
+              "id": "c",
+              "text": "Go in without a booking"
+            }
+          ]
+        },
+        {
+          "id": "ex.public-notices.visit-parallel-message",
+          "lessonId": "lesson.public-notices.plan-a-visit",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Send a brief Swedish confirmation to your friend. Include the date, time and booking action. Two short sentences work.",
+          "stimulus": "Agreed visit · 3 May at 14.00. Reserve a place before you go. Admission: 30 kr.",
+          "hint": null,
+          "accepted": [
+            "Vi ses den tredje maj klockan två. Jag bokar en plats.",
+            "Vi ses 3 maj kl. 14.00. Jag bokar en plats.",
+            "Vi ses 3 maj 14.00. Vi måste boka en plats.",
+            "Vi ses 3 maj 14:00. Vi måste boka.",
+            "Vi ses 3 maj kl. 14.00."
+          ],
+          "linked": [
+            "sv-boka-f9fb0615",
+            "sv-plats-892c130e"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The date, time and booking action are checked separately.",
+            "notSure": "Vi ses den tredje maj klockan två. Jag bokar en plats.",
+            "specific": {
+              "Vi ses 3 maj kl. 16.00. Jag bokar en plats.": "Booking is right. Confirm 3 May at 14.00.",
+              "Vi ses 3 maj kl. 14.00. Vi behöver inte boka.": "The slot is right. Booking is required."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "notice-check-message",
+          "capabilityDimension": "Confirmation",
+          "dimensionsByAnswer": {
+            "vi ses den tredje maj klockan två jag bokar en plats": {
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "Booking": "demonstrated",
+              "Confirmation": "demonstrated"
+            },
+            "vi ses 3 maj kl 14 00 jag bokar en plats": {
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "Booking": "demonstrated",
+              "Confirmation": "demonstrated"
+            },
+            "vi ses 3 maj 14 00 vi måste boka en plats": {
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "Booking": "demonstrated",
+              "Confirmation": "demonstrated"
+            },
+            "vi ses 3 maj 14:00 vi måste boka": {
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "Booking": "demonstrated",
+              "Confirmation": "demonstrated"
+            },
+            "vi ses 3 maj kl 14 00": {
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "Booking": "unverified",
+              "Confirmation": "unverified"
+            },
+            "vi ses 3 maj kl 16 00 jag bokar en plats": {
+              "Date": "demonstrated",
+              "Time": "difficulty",
+              "Booking": "demonstrated",
+              "Confirmation": "difficulty"
+            },
+            "vi ses 3 maj kl 14 00 vi behöver inte boka": {
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "Booking": "difficulty",
+              "Confirmation": "difficulty"
+            }
+          },
+          "dimensionSupport": [
+            {
+              "exerciseId": "ex.public-notices.visit-parallel-select",
+              "dimensions": [
+                "Date",
+                "Time",
+                "Confirmation"
+              ]
+            },
+            {
+              "exerciseId": "ex.public-notices.visit-parallel-rule",
+              "dimensions": [
+                "Booking",
+                "Confirmation"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

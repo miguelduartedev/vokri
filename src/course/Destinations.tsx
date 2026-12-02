@@ -7,6 +7,7 @@ import { useLanguage } from '../cards/discover-controls';
 import { useDailyLearning, localDueTime } from '../cards/use-daily-learning';
 import { openStudy, useLearningAction } from '../cards/study-controls';
 import { courseUnits, courseLessons, lessonNumber, openingUnit } from '../domain/course';
+import { extensionExit } from '../domain/course/extension';
 import { languages, type LearningLanguage } from '../domain/languages';
 import { useLearning } from '../learning/provider';
 import { courseWordsRoute, lessonPreview } from '../navigation/destinations';
@@ -136,7 +137,9 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
     );
   }
   const activeLesson = attempt?.status === 'active';
-  const stageComplete = unit.stageId === 'stage.a1-foundations' && store.course.foundationsComplete(language);
+  const stageLabel = unit.stageId === 'stage.a1-foundations' && store.course.foundationsComplete(language)
+    ? 'A1 FOUNDATIONS COMPLETE'
+    : unit.lesson.id === extensionExit.lessonId && store.course.extensionComplete(language) ? 'A1 EXTENSION COMPLETE' : null;
   const preferLesson =
     activeLesson &&
     (!session || attempt.updatedAt >= store.lastStudyInteraction(session.id));
@@ -172,8 +175,8 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
               ? 'SCHEDULED REVIEW'
               : activeLesson
                 ? 'IN PROGRESS'
-                : stageComplete
-                  ? 'A1 FOUNDATIONS COMPLETE'
+                : stageLabel
+                  ? stageLabel
                   : attempt
                   ? 'UNIT ' + lessonNumber(unit).unit + ' COMPLETE'
                   : done.size
@@ -242,7 +245,10 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
   const position = lessonNumber(unit);
   const complete = groups[position.unit - 1].lessons.every((u) => done.has(u.lesson.id));
   const foundationsComplete = course.foundationsComplete(language);
-  const stageComplete = unit.stageId === 'stage.a1-foundations' && foundationsComplete;
+  const extensionComplete = course.extensionComplete(language);
+  const stageLabel = unit.stageId === 'stage.a1-foundations' && foundationsComplete
+    ? 'A1 FOUNDATIONS COMPLETE'
+    : unit.lesson.id === extensionExit.lessonId && extensionComplete ? 'A1 EXTENSION COMPLETE' : null;
   const extensionUnits = groups.filter((group) => group.stageId === 'stage.a1-everyday').length;
   const hasExtension = extensionUnits > 0;
   return (
@@ -260,15 +266,15 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
       </View>
       <Surface>
         <Type variant="eyebrow">
-          {stageComplete
-            ? 'A1 FOUNDATIONS COMPLETE'
+          {stageLabel
+            ? stageLabel
             : complete
             ? 'UNIT ' + position.unit + ' COMPLETE'
             : 'UNIT ' + String(position.unit).padStart(2, '0')}
         </Type>
         {hasExtension && <Type color={colors.secondary}>{unit.stageTitle}</Type>}
         <Type variant="page">{unit.unitTitle}</Type>
-        <Type>{stageComplete ? unit.lesson.completion.body : unit.lesson.objective}</Type>
+        <Type>{stageLabel ? unit.lesson.completion.body : unit.lesson.objective}</Type>
         <Type variant="caption">
           Lesson {position.unit}.{position.lesson} · {unit.lesson.title} ·{' '}
           {[...new Set(unit.lesson.minutes)].join('–')} min
@@ -290,7 +296,8 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
               <Type color={colors.secondary}>
                 {group.stageId === 'stage.a1-foundations'
                   ? foundationsComplete ? 'Stage complete' : unit.foundationsUnits + ' units'
-                  : extensionUnits + (extensionUnits === 1 ? ' unit' : ' units') + ' published · 7 units planned'}
+                  : extensionComplete ? 'Stage complete · ' + extensionExit.lessons + ' lessons'
+                    : extensionUnits + (extensionUnits === 1 ? ' unit' : ' units') + ' published · ' + extensionExit.units + ' units planned'}
               </Type>
             </View>
           )}

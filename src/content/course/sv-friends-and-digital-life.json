@@ -1,0 +1,3474 @@
+{
+  "language": "sv",
+  "courseId": "course.sv",
+  "stageId": "stage.a1-everyday",
+  "unitId": "unit.keeping-in-touch",
+  "unitTitle": "Friends and digital life",
+  "source": {
+    "manuscript": "docs/curriculum/swedish/authoring/unit-16-friends-and-digital-life-complete-specification.md",
+    "manuscriptRevision": "1.0",
+    "contentRevision": 1,
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri content. Sequencing informed by the supplied Rivstart A1+A2 chapter 11 overview and V12A."
+  },
+  "vocabulary": [
+    {
+      "languageId": "sv",
+      "wordId": "sv-lank-51711983",
+      "form": "en länk",
+      "sense": "digital link",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en länk",
+          "sense": "digital link",
+          "stepId": "step.keeping-in-touch.chat-items",
+          "role": "production"
+        },
+        {
+          "form": "länken",
+          "sense": "digital link",
+          "stepId": "step.keeping-in-touch.chat-items",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-skicka-2c3ddae7",
+      "form": "skicka",
+      "sense": "to send",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "skicka",
+          "sense": "to send",
+          "stepId": "step.keeping-in-touch.chat-items",
+          "role": "production"
+        },
+        {
+          "form": "skickar",
+          "sense": "to send",
+          "stepId": "step.keeping-in-touch.chat-items",
+          "role": "production"
+        },
+        {
+          "form": "skickat",
+          "sense": "to send",
+          "stepId": "step.keeping-in-touch.chat-items",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-meddelande-1705aee6",
+      "form": "ett meddelande",
+      "sense": "message",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "ett meddelande",
+          "sense": "message",
+          "stepId": "step.keeping-in-touch.chat-items",
+          "role": "production"
+        },
+        {
+          "form": "meddelandet",
+          "sense": "message",
+          "stepId": "step.keeping-in-touch.chat-items",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-fil-d030d083",
+      "form": "en fil",
+      "sense": "digital file",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en fil",
+          "sense": "digital file",
+          "stepId": "step.keeping-in-touch.chat-items",
+          "role": "recognition"
+        },
+        {
+          "form": "filen",
+          "sense": "digital file",
+          "stepId": "step.keeping-in-touch.chat-items",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-klicka-22fe41e1",
+      "form": "klicka",
+      "sense": "to click",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "klicka",
+          "sense": "to click",
+          "stepId": "step.keeping-in-touch.chat-items",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-sida-6947f7dc",
+      "form": "en sida",
+      "sense": "page linked from a message",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en sida",
+          "sense": "page linked from a message",
+          "stepId": "step.keeping-in-touch.chat-items",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-skarm-7b447aea",
+      "form": "en skärm",
+      "sense": "screen",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en skärm",
+          "sense": "screen",
+          "stepId": "step.keeping-in-touch.chat-items",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-heller-2496699e",
+      "form": "heller",
+      "sense": "either in negative agreement",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "heller",
+          "sense": "either in negative agreement",
+          "stepId": "step.keeping-in-touch.agreement-models",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-garna-ebded074",
+      "form": "gärna",
+      "sense": "willing agreement",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "gärna",
+          "sense": "willing agreement",
+          "stepId": "step.keeping-in-touch.agreement-models",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-absolut-1e001788",
+      "form": "absolut",
+      "sense": "absolutely",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "absolut",
+          "sense": "absolutely",
+          "stepId": "step.keeping-in-touch.agreement-models",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-intresse-f3598726",
+      "form": "ett intresse",
+      "sense": "interest",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "ett intresse",
+          "sense": "interest",
+          "stepId": "step.keeping-in-touch.agreement-models",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-eller-afc8116c",
+      "form": "eller",
+      "sense": "or",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "eller",
+          "sense": "or",
+          "stepId": "step.keeping-in-touch.alternatives-models",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-passa-70c8881c",
+      "form": "passar",
+      "sense": "suit a schedule",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "passar",
+          "sense": "suit a schedule",
+          "stepId": "step.keeping-in-touch.alternatives-models",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-hinna-172dc474",
+      "form": "hinner",
+      "sense": "have enough time to make a plan",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "hinner",
+          "sense": "have enough time to make a plan",
+          "stepId": "step.keeping-in-touch.alternatives-models",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-forslag-6e106d90",
+      "form": "ett förslag",
+      "sense": "proposal; suggestion",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "ett förslag",
+          "sense": "proposal; suggestion",
+          "stepId": "step.keeping-in-touch.alternatives-models",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-grupp-dde02695",
+      "form": "en grupp",
+      "sense": "group of chat participants",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en grupp",
+          "sense": "group of chat participants",
+          "stepId": "step.keeping-in-touch.group-models",
+          "role": "production"
+        },
+        {
+          "form": "gruppen",
+          "sense": "group of chat participants",
+          "stepId": "step.keeping-in-touch.group-models",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-svara-09b1ec84",
+      "form": "svarar",
+      "sense": "reply to a message",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "svarar",
+          "sense": "reply to a message",
+          "stepId": "step.keeping-in-touch.group-models",
+          "role": "production"
+        },
+        {
+          "form": "svara",
+          "sense": "reply to a message",
+          "stepId": "step.keeping-in-touch.group-models",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-andring-680f1333",
+      "form": "en ändring",
+      "sense": "change to an arrangement",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en ändring",
+          "sense": "change to an arrangement",
+          "stepId": "step.keeping-in-touch.group-models",
+          "role": "production"
+        },
+        {
+          "form": "ändringen",
+          "sense": "change to an arrangement",
+          "stepId": "step.keeping-in-touch.group-models",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-kontrollera-c3ee4eb3",
+      "form": "kontrollera",
+      "sense": "to check; control",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "kontrollera",
+          "sense": "to check; control",
+          "stepId": "step.keeping-in-touch.group-models",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-mobil-368c84b8",
+      "form": "en mobil",
+      "sense": "mobile phone",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en mobil",
+          "sense": "mobile phone",
+          "stepId": "step.keeping-in-touch.group-models",
+          "role": "recognition"
+        }
+      ]
+    }
+  ],
+  "concepts": [],
+  "phrases": [],
+  "reviewBank": [],
+  "participation": {},
+  "completion": {
+    "heading": "Friends and digital life",
+    "body": "A2 lessons are not available yet."
+  },
+  "reuseVocabulary": [
+    "sv-aktivitet-fe48f96a",
+    "sv-andra-53b2462b",
+    "sv-ankomst-b5c1e0bf",
+    "sv-avgang-dabaf45f",
+    "sv-boka-f9fb0615",
+    "sv-de-ac9863ae",
+    "sv-dem-64f036c3",
+    "sv-forsening-73f7d3b9",
+    "sv-fortfarande-a48dfb8d",
+    "sv-glad-94953c4e",
+    "sv-gora-e132b6a9",
+    "sv-gratis-51eb7ce0",
+    "sv-hallplats-6235c679",
+    "sv-inne-03a2139a",
+    "sv-inte-5626e0a3",
+    "sv-juni-05a81aa2",
+    "sv-kostnad-b95edb33",
+    "sv-kunna-0b8ce1d6",
+    "sv-ledig-7f99ae8f",
+    "sv-linje-40af1323",
+    "sv-maj-55efad41",
+    "sv-men-154f6e0c",
+    "sv-min-330c2d50",
+    "sv-ocksa-ad47e469",
+    "sv-oppna-4da4c309",
+    "sv-plats-892c130e",
+    "sv-rolig-2bd011d5",
+    "sv-skriva-89844e17",
+    "sv-stanga-506e9663",
+    "sv-station-9b9cd418",
+    "sv-tid-417847e0",
+    "sv-tredje-aa59847b",
+    "sv-utanfor-7a0410a9",
+    "sv-vanta-c409e478",
+    "sv-varm-7fc557fa",
+    "sv-vid-50b3735b"
+  ],
+  "reusePhrases": [],
+  "teachingFormExtensions": {
+    "sv-ocksa-ad47e469": [
+      {
+        "form": "också",
+        "sense": "too in positive agreement",
+        "stepId": "step.keeping-in-touch.agreement-models",
+        "role": "production"
+      }
+    ],
+    "sv-andra-53b2462b": [
+      {
+        "form": "ändra",
+        "sense": "alter a plan",
+        "stepId": "step.keeping-in-touch.alternatives-models",
+        "role": "production"
+      },
+      {
+        "form": "ändrar",
+        "sense": "alter a plan",
+        "stepId": "step.keeping-in-touch.alternatives-models",
+        "role": "production"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "lesson.keeping-in-touch.identify-the-right-link",
+      "title": "Identify the link in a chat",
+      "objective": "Identify which link or file was sent and ask for the known link again.",
+      "minutes": [
+        12,
+        12
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.public-notices.plan-a-visit"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised reading chat references and asking for a link again."
+      },
+      "steps": [
+        {
+          "id": "step.keeping-in-touch.chat-items",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Use en länk when first mentioning a link, then länken for the same link. Ett meddelande becomes meddelandet. A file is en fil. Filen points back to it. Klicka means click, en sida is a page, and en skärm is a screen. All items here are fictional labels."
+            },
+            {
+              "kind": "example",
+              "text": "Jag har skickat en länk.",
+              "translation": "I’ve sent a link."
+            },
+            {
+              "kind": "example",
+              "text": "Kan du skicka länken igen?",
+              "translation": "Can you send the link again?"
+            },
+            {
+              "kind": "example",
+              "text": "Jag skickar ett meddelande.",
+              "translation": "I’m sending a message."
+            },
+            {
+              "kind": "example",
+              "text": "Jag har skickat filen.",
+              "translation": "I’ve sent the file."
+            }
+          ],
+          "linked": [
+            "sv-lank-51711983",
+            "sv-skicka-2c3ddae7",
+            "sv-meddelande-1705aee6",
+            "sv-fil-d030d083",
+            "sv-klicka-22fe41e1",
+            "sv-sida-6947f7dc",
+            "sv-skarm-7b447aea"
+          ],
+          "encounters": [
+            "sv-lank-51711983",
+            "sv-skicka-2c3ddae7",
+            "sv-meddelande-1705aee6",
+            "sv-fil-d030d083",
+            "sv-klicka-22fe41e1",
+            "sv-sida-6947f7dc",
+            "sv-skarm-7b447aea"
+          ]
+        },
+        {
+          "id": "step.keeping-in-touch.chat-match",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.chat-match"
+        },
+        {
+          "id": "step.keeping-in-touch.chat-identify",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.chat-identify"
+        },
+        {
+          "id": "step.keeping-in-touch.chat-link-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.chat-link-build"
+        },
+        {
+          "id": "step.keeping-in-touch.chat-form-link",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.chat-form-link"
+        },
+        {
+          "id": "step.keeping-in-touch.chat-form-message",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.chat-form-message"
+        },
+        {
+          "id": "step.keeping-in-touch.chat-form-send",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.chat-form-send"
+        },
+        {
+          "id": "step.keeping-in-touch.chat-repeat-request",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.chat-repeat-request"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.keeping-in-touch.chat-match",
+          "lessonId": "lesson.keeping-in-touch.identify-the-right-link",
+          "kind": "matching",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Match the chat labels to their meanings.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "p0",
+            "p1",
+            "p2",
+            "p3"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The pairs are resolved.",
+            "notSure": "Match each Swedish expression to its meaning.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "capacity": 4,
+          "pairs": [
+            {
+              "id": "p0",
+              "left": "l0",
+              "right": "r0",
+              "leftText": "en länk",
+              "rightText": "a link",
+              "target": null,
+              "sense": "Link",
+              "feedback": "en länk — a link",
+              "confirmation": "en länk — a link",
+              "reveal": "en länk means a link."
+            },
+            {
+              "id": "p1",
+              "left": "l1",
+              "right": "r1",
+              "leftText": "ett meddelande",
+              "rightText": "a message",
+              "target": null,
+              "sense": "Message",
+              "feedback": "ett meddelande — a message",
+              "confirmation": "ett meddelande — a message",
+              "reveal": "ett meddelande means a message."
+            },
+            {
+              "id": "p2",
+              "left": "l2",
+              "right": "r2",
+              "leftText": "en fil",
+              "rightText": "a file",
+              "target": null,
+              "sense": "File",
+              "feedback": "en fil — a file",
+              "confirmation": "en fil — a file",
+              "reveal": "en fil means a file."
+            },
+            {
+              "id": "p3",
+              "left": "l3",
+              "right": "r3",
+              "leftText": "en skärm",
+              "rightText": "a screen",
+              "target": null,
+              "sense": "Screen",
+              "feedback": "en skärm — a screen",
+              "confirmation": "en skärm — a screen",
+              "reveal": "en skärm means a screen."
+            }
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.chat-identify",
+          "lessonId": "lesson.keeping-in-touch.identify-the-right-link",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which item has Mira already sent?",
+          "stimulus": "Mira: Jag har skickat länken till aktiviteten. Filen skickar jag i kväll.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-lank-51711983",
+            "sv-skicka-2c3ddae7",
+            "sv-fil-d030d083"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Har skickat describes the link she has sent. Skickar i kväll refers to a later action.",
+            "notSure": "Har skickat describes the link she has sent. Skickar i kväll refers to a later action.",
+            "specific": {
+              "b": "The file is planned for this evening.",
+              "c": "Only the link has been sent."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "chat-identify-item",
+          "choices": [
+            {
+              "id": "a",
+              "text": "The link for the activity"
+            },
+            {
+              "id": "b",
+              "text": "The schedule file"
+            },
+            {
+              "id": "c",
+              "text": "Both items"
+            }
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.chat-link-build",
+          "lessonId": "lesson.keeping-in-touch.identify-the-right-link",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Put together a request to send the same link again.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Kan du skicka länken igen?"
+          ],
+          "linked": [
+            "sv-lank-51711983",
+            "sv-skicka-2c3ddae7"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Kan du skicka länken igen?",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "länken igen"
+            },
+            {
+              "id": "b",
+              "text": "du"
+            },
+            {
+              "id": "c",
+              "text": "Kan"
+            },
+            {
+              "id": "d",
+              "text": "skicka"
+            }
+          ],
+          "sequences": [
+            [
+              "c",
+              "b",
+              "d",
+              "a"
+            ]
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.chat-form-link",
+          "lessonId": "lesson.keeping-in-touch.identify-the-right-link",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write “a link” in Swedish.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "en länk"
+          ],
+          "linked": [
+            "sv-lank-51711983"
+          ],
+          "scored": [
+            "sv-lank-51711983"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This is the taught form for the stated context.",
+            "notSure": "en länk",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "en länk"
+        },
+        {
+          "id": "ex.keeping-in-touch.chat-form-message",
+          "lessonId": "lesson.keeping-in-touch.identify-the-right-link",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write “the message already mentioned” in Swedish.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "meddelandet"
+          ],
+          "linked": [
+            "sv-meddelande-1705aee6"
+          ],
+          "scored": [
+            "sv-meddelande-1705aee6"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This is the taught form for the stated context.",
+            "notSure": "meddelandet",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "meddelandet"
+        },
+        {
+          "id": "ex.keeping-in-touch.chat-form-send",
+          "lessonId": "lesson.keeping-in-touch.identify-the-right-link",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write “sent, after the Swedish perfect auxiliary” in Swedish.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "skickat"
+          ],
+          "linked": [
+            "sv-skicka-2c3ddae7"
+          ],
+          "scored": [
+            "sv-skicka-2c3ddae7"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This is the taught form for the stated context.",
+            "notSure": "skickat",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "skickat"
+        },
+        {
+          "id": "ex.keeping-in-touch.chat-repeat-request",
+          "lessonId": "lesson.keeping-in-touch.identify-the-right-link",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "You and your friend have already discussed one file and one link. Ask your friend to send the known link again in Swedish.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Kan du skicka länken igen?",
+            "Skicka länken igen, tack.",
+            "Kan du skicka länken en gång till?",
+            "Kan du skicka en länk igen?"
+          ],
+          "linked": [
+            "sv-lank-51711983",
+            "sv-skicka-2c3ddae7"
+          ],
+          "scored": [
+            "sv-lank-51711983"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The request and reference to the known link are checked separately.",
+            "notSure": "Kan du skicka länken igen?",
+            "specific": {
+              "Kan du skicka filen igen?": "You ask for a resend. Ask for the link rather than the file."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "länken",
+          "capability": "chat-request-link",
+          "capabilityDimension": "Repeat request",
+          "dimensionsByAnswer": {
+            "kan du skicka länken igen": {
+              "Repeat request": "demonstrated",
+              "Known link": "demonstrated"
+            },
+            "skicka länken igen tack": {
+              "Repeat request": "demonstrated",
+              "Known link": "demonstrated"
+            },
+            "kan du skicka länken en gång till": {
+              "Repeat request": "demonstrated",
+              "Known link": "demonstrated"
+            },
+            "kan du skicka en länk igen": {
+              "Repeat request": "demonstrated",
+              "Known link": "difficulty"
+            },
+            "kan du skicka filen igen": {
+              "Repeat request": "difficulty",
+              "Known link": "unverified"
+            }
+          },
+          "scoredDimension": "Known link"
+        }
+      ]
+    },
+    {
+      "id": "lesson.keeping-in-touch.agree-and-disagree",
+      "title": "Agree or disagree in a chat",
+      "objective": "Reply to a friend with matching agreement, another preference or a tentative answer.",
+      "minutes": [
+        12,
+        12
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.keeping-in-touch.identify-the-right-link"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised answering a positive or negative preference."
+      },
+      "steps": [
+        {
+          "id": "step.keeping-in-touch.agreement-models",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Use också for agreement with a positive statement. Use inte heller or Inte jag heller when you share a negative preference. Gärna makes a willing yes. Absolut can express a firm yes. Ett intresse is an interest."
+            },
+            {
+              "kind": "example",
+              "text": "Jag vill också gå dit.",
+              "translation": "I want to go there too."
+            },
+            {
+              "kind": "example",
+              "text": "Jag vill inte heller gå dit.",
+              "translation": "I don’t want to go there either."
+            },
+            {
+              "kind": "example",
+              "text": "Inte jag heller.",
+              "translation": "Me neither."
+            },
+            {
+              "kind": "example",
+              "text": "Ja, gärna!",
+              "translation": "Yes, I’d like to!"
+            },
+            {
+              "kind": "example",
+              "text": "Nej tack, men vi kan ses på lördag.",
+              "translation": "No thanks, but we can meet on Saturday."
+            }
+          ],
+          "linked": [
+            "sv-ocksa-ad47e469",
+            "sv-heller-2496699e",
+            "sv-garna-ebded074",
+            "sv-absolut-1e001788",
+            "sv-intresse-f3598726"
+          ],
+          "encounters": [
+            "sv-ocksa-ad47e469",
+            "sv-heller-2496699e",
+            "sv-garna-ebded074",
+            "sv-absolut-1e001788",
+            "sv-intresse-f3598726"
+          ]
+        },
+        {
+          "id": "step.keeping-in-touch.agreement-retrieve-possessive",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.agreement-retrieve-possessive"
+        },
+        {
+          "id": "step.keeping-in-touch.agreement-retrieve-singular",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.agreement-retrieve-singular"
+        },
+        {
+          "id": "step.keeping-in-touch.agreement-retrieve-plural",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.agreement-retrieve-plural"
+        },
+        {
+          "id": "step.keeping-in-touch.agreement-firmness",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.agreement-firmness"
+        },
+        {
+          "id": "step.keeping-in-touch.agreement-negative-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.agreement-negative-build"
+        },
+        {
+          "id": "step.keeping-in-touch.agreement-negative",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.agreement-negative"
+        },
+        {
+          "id": "step.keeping-in-touch.agreement-positive",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.agreement-positive"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.keeping-in-touch.agreement-retrieve-possessive",
+          "lessonId": "lesson.keeping-in-touch.agree-and-disagree",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "In a fictional chat, write “my child”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "mitt barn"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This recalls the familiar expression in the stated situation.",
+            "notSure": "mitt barn",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          }
+        },
+        {
+          "id": "ex.keeping-in-touch.agreement-retrieve-singular",
+          "lessonId": "lesson.keeping-in-touch.agree-and-disagree",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write “It’s fun” about a single activity.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Det är roligt."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This recalls the familiar expression in the stated situation.",
+            "notSure": "Det är roligt.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          }
+        },
+        {
+          "id": "ex.keeping-in-touch.agreement-retrieve-plural",
+          "lessonId": "lesson.keeping-in-touch.agree-and-disagree",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write “They are happy” about two people.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "De är glada."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This recalls the familiar expression in the stated situation.",
+            "notSure": "De är glada.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          }
+        },
+        {
+          "id": "ex.keeping-in-touch.agreement-firmness",
+          "lessonId": "lesson.keeping-in-touch.agree-and-disagree",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "How firm is the reply?",
+          "stimulus": "Liv: Kan vi ses på lördag?\nLo: Kanske. Jag svarar senare (I’ll reply later).",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-ocksa-ad47e469"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Kanske leaves the decision open.",
+            "notSure": "Kanske leaves the decision open.",
+            "specific": {
+              "a": "Kanske is not a firm yes.",
+              "c": "The speaker has not said no."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "chat-firmness",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Confirmed"
+            },
+            {
+              "id": "b",
+              "text": "Tentative"
+            },
+            {
+              "id": "c",
+              "text": "Refused"
+            }
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.agreement-negative-build",
+          "lessonId": "lesson.keeping-in-touch.agree-and-disagree",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Agree with “I don’t want to go there” using the tiles.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag vill inte heller gå dit."
+          ],
+          "linked": [
+            "sv-heller-2496699e"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Jag vill inte heller gå dit.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "gå dit"
+            },
+            {
+              "id": "b",
+              "text": "Jag"
+            },
+            {
+              "id": "c",
+              "text": "inte heller"
+            },
+            {
+              "id": "d",
+              "text": "vill"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "d",
+              "c",
+              "a"
+            ]
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.agreement-negative",
+          "lessonId": "lesson.keeping-in-touch.agree-and-disagree",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Your friend does not want to go to the park. You share that preference. Tell them in Swedish.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Inte jag heller.",
+            "Jag vill inte heller gå dit.",
+            "Jag vill inte dit."
+          ],
+          "linked": [
+            "sv-heller-2496699e"
+          ],
+          "scored": [
+            "sv-heller-2496699e"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The answer can share the preference. The agreement expression has separate evidence.",
+            "notSure": "Inte jag heller.",
+            "specific": {
+              "Jag vill också gå dit.": "Your friend does not want to go. Use a negative reply to share that preference."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "heller",
+          "capability": "chat-negative-agree",
+          "capabilityDimension": "Polarity",
+          "dimensionsByAnswer": {
+            "inte jag heller": {
+              "Polarity": "demonstrated",
+              "Agreement form": "demonstrated"
+            },
+            "jag vill inte heller gå dit": {
+              "Polarity": "demonstrated",
+              "Agreement form": "demonstrated"
+            },
+            "jag vill inte dit": {
+              "Polarity": "demonstrated",
+              "Agreement form": "unverified"
+            },
+            "jag vill också gå dit": {
+              "Polarity": "difficulty",
+              "Agreement form": "difficulty"
+            }
+          },
+          "scoredDimension": "Agreement form"
+        },
+        {
+          "id": "ex.keeping-in-touch.agreement-positive",
+          "lessonId": "lesson.keeping-in-touch.agree-and-disagree",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Your friend wants to meet on Sunday. You want to meet too. Reply positively in Swedish.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag vill också ses på söndag.",
+            "Jag vill också ses.",
+            "Ja, gärna!"
+          ],
+          "linked": [
+            "sv-ocksa-ad47e469",
+            "sv-garna-ebded074"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The reply conveys agreement with the positive plan.",
+            "notSure": "Jag vill också ses på söndag.",
+            "specific": {
+              "Inte jag heller.": "This agrees with a negative statement. Your friend wants to meet."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "chat-positive-agree",
+          "capabilityDimension": "Polarity",
+          "dimensionsByAnswer": {
+            "jag vill också ses på söndag": {
+              "Polarity": "demonstrated",
+              "Agreement form": "demonstrated"
+            },
+            "jag vill också ses": {
+              "Polarity": "demonstrated",
+              "Agreement form": "demonstrated"
+            },
+            "ja gärna": {
+              "Polarity": "demonstrated",
+              "Agreement form": "unverified"
+            },
+            "inte jag heller": {
+              "Polarity": "difficulty",
+              "Agreement form": "difficulty"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesson.keeping-in-touch.offer-an-alternative",
+      "title": "Offer a plan that fits",
+      "objective": "Acknowledge a scheduling constraint and propose an available time.",
+      "minutes": [
+        13,
+        13
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.keeping-in-touch.agree-and-disagree"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised offering an alternative that fits someone’s schedule."
+      },
+      "steps": [
+        {
+          "id": "step.keeping-in-touch.alternatives-models",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Passar says whether a time suits someone. Hinner says whether there is enough time. Eller introduces an option. A suggestion is ett förslag. Ändra means change a plan. The present is ändrar."
+            },
+            {
+              "kind": "example",
+              "text": "Fredag passar inte.",
+              "translation": "Friday does not suit."
+            },
+            {
+              "kind": "example",
+              "text": "Hinner du på lördag?",
+              "translation": "Do you have time on Saturday?"
+            },
+            {
+              "kind": "example",
+              "text": "Fredag eller lördag?",
+              "translation": "Friday or Saturday?"
+            },
+            {
+              "kind": "example",
+              "text": "Kan vi ändra tiden?",
+              "translation": "Can we change the time?"
+            },
+            {
+              "kind": "example",
+              "text": "Vi ändrar tiden.",
+              "translation": "We’re changing the time."
+            },
+            {
+              "kind": "example",
+              "text": "Kan vi ses på lördag i stället?",
+              "translation": "Can we meet on Saturday instead?"
+            }
+          ],
+          "linked": [
+            "sv-eller-afc8116c",
+            "sv-passa-70c8881c",
+            "sv-hinna-172dc474",
+            "sv-forslag-6e106d90",
+            "sv-andra-53b2462b",
+            "sv-ledig-7f99ae8f",
+            "sv-garna-ebded074",
+            "sv-heller-2496699e"
+          ],
+          "encounters": [
+            "sv-eller-afc8116c",
+            "sv-passa-70c8881c",
+            "sv-hinna-172dc474",
+            "sv-forslag-6e106d90",
+            "sv-andra-53b2462b"
+          ],
+          "promotions": [
+            "sv-andra-53b2462b"
+          ]
+        },
+        {
+          "id": "step.keeping-in-touch.alternatives-constraint",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.alternatives-constraint"
+        },
+        {
+          "id": "step.keeping-in-touch.alternatives-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.alternatives-build"
+        },
+        {
+          "id": "step.keeping-in-touch.alternatives-change",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.alternatives-change"
+        },
+        {
+          "id": "step.keeping-in-touch.alternatives-enough",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.alternatives-enough"
+        },
+        {
+          "id": "step.keeping-in-touch.alternatives-write",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.alternatives-write"
+        },
+        {
+          "id": "step.keeping-in-touch.alternatives-tentative",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.alternatives-tentative"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.keeping-in-touch.alternatives-constraint",
+          "lessonId": "lesson.keeping-in-touch.offer-an-alternative",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which option fits both people?",
+          "stimulus": "Noor: Jag hinner inte på fredag. Lördag passar.\nKim: Jag är ledig på lördag efter 16.00.",
+          "hint": null,
+          "accepted": [
+            "c"
+          ],
+          "linked": [
+            "sv-hinna-172dc474",
+            "sv-passa-70c8881c",
+            "sv-ledig-7f99ae8f"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Both people can make Saturday at 19.00.",
+            "notSure": "Both people can make Saturday at 19.00.",
+            "specific": {
+              "a": "Noor has no time Friday.",
+              "b": "Kim is free after 16.00 on Saturday."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "chat-find-constraint",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Friday at 16.00"
+            },
+            {
+              "id": "b",
+              "text": "Saturday at 10.00"
+            },
+            {
+              "id": "c",
+              "text": "Saturday at 19.00"
+            }
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.alternatives-build",
+          "lessonId": "lesson.keeping-in-touch.offer-an-alternative",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Offer the workable alternative from a different conversation.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Kan vi ses på fredag i stället?"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Kan vi ses på fredag i stället?",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "på fredag"
+            },
+            {
+              "id": "b",
+              "text": "Kan vi"
+            },
+            {
+              "id": "c",
+              "text": "i stället"
+            },
+            {
+              "id": "d",
+              "text": "ses"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "d",
+              "a",
+              "c"
+            ]
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.alternatives-change",
+          "lessonId": "lesson.keeping-in-touch.offer-an-alternative",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write “We’re changing the time” to tell someone about the change now.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vi ändrar tiden."
+          ],
+          "linked": [
+            "sv-andra-53b2462b"
+          ],
+          "scored": [
+            "sv-andra-53b2462b"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Ändrar is the present form.",
+            "notSure": "Vi ändrar tiden.",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "ändrar"
+        },
+        {
+          "id": "ex.keeping-in-touch.alternatives-enough",
+          "lessonId": "lesson.keeping-in-touch.offer-an-alternative",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write “Do you have time at three?” using the taught verb for having enough time.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Hinner du klockan tre?"
+          ],
+          "linked": [
+            "sv-hinna-172dc474"
+          ],
+          "scored": [
+            "sv-hinna-172dc474"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Hinner asks if there is enough time.",
+            "notSure": "Hinner du klockan tre?",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "hinner"
+        },
+        {
+          "id": "ex.keeping-in-touch.alternatives-write",
+          "lessonId": "lesson.keeping-in-touch.offer-an-alternative",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Your friend cannot meet on Friday. Both of you are free on Saturday after 15.00, with options at 14.00 and 17.00. Suggest the feasible time in Swedish.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Kan vi ses på lördag kl. 17.00?",
+            "Passar lördag klockan fem?",
+            "Fredag passar inte. Vi kan ses på lördag kl. 17.00.",
+            "Kan vi ses på lördag?"
+          ],
+          "linked": [
+            "sv-passa-70c8881c"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "A complete alternative gives the day and the workable time. A proposal is the next step toward an agreement.",
+            "notSure": "Kan vi ses på lördag kl. 17.00?",
+            "specific": {
+              "Kan vi ses på lördag kl. 14.00?": "Saturday works. 14.00 is before you are both free."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "chat-propose-alternative",
+          "capabilityDimension": "Feasible proposal",
+          "dimensionsByAnswer": {
+            "kan vi ses på lördag kl 17 00": {
+              "Day": "demonstrated",
+              "Time": "demonstrated",
+              "Feasible proposal": "demonstrated"
+            },
+            "passar lördag klockan fem": {
+              "Day": "demonstrated",
+              "Time": "demonstrated",
+              "Feasible proposal": "demonstrated"
+            },
+            "fredag passar inte vi kan ses på lördag kl 17 00": {
+              "Day": "demonstrated",
+              "Time": "demonstrated",
+              "Feasible proposal": "demonstrated"
+            },
+            "kan vi ses på lördag": {
+              "Day": "demonstrated",
+              "Time": "unverified",
+              "Feasible proposal": "unverified"
+            },
+            "kan vi ses på lördag kl 14 00": {
+              "Day": "demonstrated",
+              "Time": "difficulty",
+              "Feasible proposal": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.keeping-in-touch.alternatives-tentative",
+          "lessonId": "lesson.keeping-in-touch.offer-an-alternative",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Has the other person confirmed the new plan?",
+          "stimulus": "Kim: Passar tisdag kl. 17.00?\nLo: Kanske. Jag svarar i kväll.",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-passa-70c8881c"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Kanske leaves the decision open.",
+            "notSure": "Kanske leaves the decision open.",
+            "specific": {
+              "a": "The reply contains no firm yes.",
+              "c": "A tentative reply is not a refusal."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Yes"
+            },
+            {
+              "id": "b",
+              "text": "No, the reply is tentative"
+            },
+            {
+              "id": "c",
+              "text": "No, the person refused"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson.keeping-in-touch.confirm-a-change",
+      "title": "Confirm the change to everyone",
+      "objective": "Update a group with the new time and place and check whether replies settle the change.",
+      "minutes": [
+        14,
+        14
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.keeping-in-touch.offer-an-alternative"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised writing a practical update and distinguishing firm and open replies."
+      },
+      "steps": [
+        {
+          "id": "step.keeping-in-touch.group-models",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "En grupp becomes gruppen when everyone knows which group. En ändring is a change and ändringen is that same change. Svarar is the present form and svara follows kan. Recognise kontrollera, “to check”, and en mobil, “a mobile phone”."
+            },
+            {
+              "kind": "example",
+              "text": "Vi ses vid stationen på lördag.",
+              "translation": "We’ll meet at the station on Saturday."
+            },
+            {
+              "kind": "example",
+              "text": "Det passar mig.",
+              "translation": "That suits me."
+            },
+            {
+              "kind": "example",
+              "text": "Jag skickar ett meddelande till gruppen.",
+              "translation": "I’m sending a message to the group."
+            },
+            {
+              "kind": "example",
+              "text": "Kan du svara i kväll?",
+              "translation": "Can you reply this evening?"
+            },
+            {
+              "kind": "example",
+              "text": "De svarar i kväll.",
+              "translation": "They’ll reply this evening."
+            },
+            {
+              "kind": "example",
+              "text": "Kontrollera ändringen i mobilen.",
+              "translation": "Check the change on your phone."
+            }
+          ],
+          "linked": [
+            "sv-grupp-dde02695",
+            "sv-svara-09b1ec84",
+            "sv-andring-680f1333",
+            "sv-kontrollera-c3ee4eb3",
+            "sv-mobil-368c84b8",
+            "sv-lank-51711983",
+            "sv-meddelande-1705aee6",
+            "sv-fil-d030d083",
+            "sv-passa-70c8881c",
+            "sv-andra-53b2462b"
+          ],
+          "encounters": [
+            "sv-grupp-dde02695",
+            "sv-svara-09b1ec84",
+            "sv-andring-680f1333",
+            "sv-kontrollera-c3ee4eb3",
+            "sv-mobil-368c84b8"
+          ]
+        },
+        {
+          "id": "step.keeping-in-touch.group-dom",
+          "kind": "spoken_note",
+          "required": false,
+          "blocks": [
+            {
+              "kind": "text",
+              "text": "Optional spoken awareness. In Sweden, de (“they”) and dem (“them”) commonly sound like dom. You may also see dom in informal chat. The standard written forms are de and dem. The spelling dom here represents a pronoun, with no vocabulary target attached."
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.keeping-in-touch.group-pronouns",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.group-pronouns"
+        },
+        {
+          "id": "step.keeping-in-touch.group-reply-confirm",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.group-reply-confirm"
+        },
+        {
+          "id": "step.keeping-in-touch.group-confirm-build",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.group-confirm-build"
+        },
+        {
+          "id": "step.keeping-in-touch.group-retrieve-group",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.group-retrieve-group"
+        },
+        {
+          "id": "step.keeping-in-touch.group-retrieve-change",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.group-retrieve-change"
+        },
+        {
+          "id": "step.keeping-in-touch.group-retrieve-reply",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.group-retrieve-reply"
+        },
+        {
+          "id": "step.keeping-in-touch.group-write-change",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.group-write-change"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.keeping-in-touch.group-pronouns",
+          "lessonId": "lesson.keeping-in-touch.confirm-a-change",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Who receives the message in the second line?",
+          "stimulus": "De är nya i gruppen. Liv skickar ett meddelande till dem.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-grupp-dde02695",
+            "sv-meddelande-1705aee6"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Dem refers to the participants receiving the message.",
+            "notSure": "Dem refers to the participants receiving the message.",
+            "specific": {
+              "b": "Liv is the sender.",
+              "c": "The recipients are the participants."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "The new participants"
+            },
+            {
+              "id": "b",
+              "text": "Liv"
+            },
+            {
+              "id": "c",
+              "text": "The writer"
+            }
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.group-reply-confirm",
+          "lessonId": "lesson.keeping-in-touch.confirm-a-change",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which reply confirms the suggested time?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-passa-70c8881c",
+            "sv-svara-09b1ec84"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Det passar mig confirms the time in this reply.",
+            "notSure": "Det passar mig confirms the time in this reply.",
+            "specific": {
+              "b": "This leaves the question open.",
+              "c": "This rejects the time."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "chat-confirmed-reply",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ja, det passar mig."
+            },
+            {
+              "id": "b",
+              "text": "Kanske. Jag svarar i kväll."
+            },
+            {
+              "id": "c",
+              "text": "Nej, jag hinner inte."
+            }
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.group-confirm-build",
+          "lessonId": "lesson.keeping-in-touch.confirm-a-change",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Build the announcement “We’ll meet by the park on Friday”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vi ses vid parken på fredag."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This sequence expresses the intended message.",
+            "notSure": "Vi ses vid parken på fredag.",
+            "specific": {},
+            "other": "Check the source facts and compare the model."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "vid parken"
+            },
+            {
+              "id": "b",
+              "text": "Vi"
+            },
+            {
+              "id": "c",
+              "text": "på fredag"
+            },
+            {
+              "id": "d",
+              "text": "ses"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "d",
+              "a",
+              "c"
+            ]
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.group-retrieve-group",
+          "lessonId": "lesson.keeping-in-touch.confirm-a-change",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write just the Swedish form for “the group already mentioned”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "gruppen"
+          ],
+          "linked": [
+            "sv-grupp-dde02695"
+          ],
+          "scored": [
+            "sv-grupp-dde02695"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The form fits this context.",
+            "notSure": "gruppen",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "gruppen"
+        },
+        {
+          "id": "ex.keeping-in-touch.group-retrieve-change",
+          "lessonId": "lesson.keeping-in-touch.confirm-a-change",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write just the Swedish form for “the change already mentioned”.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "ändringen"
+          ],
+          "linked": [
+            "sv-andring-680f1333"
+          ],
+          "scored": [
+            "sv-andring-680f1333"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The form fits this context.",
+            "notSure": "ändringen",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "ändringen"
+        },
+        {
+          "id": "ex.keeping-in-touch.group-retrieve-reply",
+          "lessonId": "lesson.keeping-in-touch.confirm-a-change",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write just the Swedish form for “reply after “can””.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "svara"
+          ],
+          "linked": [
+            "sv-svara-09b1ec84"
+          ],
+          "scored": [
+            "sv-svara-09b1ec84"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The form fits this context.",
+            "notSure": "svara",
+            "specific": {},
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "scoredForm": "svara"
+        },
+        {
+          "id": "ex.keeping-in-touch.group-write-change",
+          "lessonId": "lesson.keeping-in-touch.confirm-a-change",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "The group originally planned to meet by the park on Friday. You have all agreed to meet by the station on Saturday at 14.00. Send the changed place and time in Swedish.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vi ses vid stationen på lördag kl. 14.00.",
+            "På lördag ses vi vid stationen klockan två.",
+            "Vi ses vid stationen på lördag."
+          ],
+          "linked": [
+            "sv-grupp-dde02695",
+            "sv-andring-680f1333"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The new place, day and hour are checked separately.",
+            "notSure": "Vi ses vid stationen på lördag kl. 14.00.",
+            "specific": {
+              "Vi ses vid parken på lördag kl. 14.00.": "The new day and time are right. The place changed to the station.",
+              "Vi ses vid stationen på fredag kl. 14.00.": "The new place and hour are right. The day changed to Saturday."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "chat-share-new-plan",
+          "capabilityDimension": "Update",
+          "dimensionsByAnswer": {
+            "vi ses vid stationen på lördag kl 14 00": {
+              "Place": "demonstrated",
+              "Day": "demonstrated",
+              "Hour": "demonstrated",
+              "Update": "demonstrated"
+            },
+            "på lördag ses vi vid stationen klockan två": {
+              "Place": "demonstrated",
+              "Day": "demonstrated",
+              "Hour": "demonstrated",
+              "Update": "demonstrated"
+            },
+            "vi ses vid stationen på lördag": {
+              "Place": "demonstrated",
+              "Day": "demonstrated",
+              "Hour": "unverified",
+              "Update": "unverified"
+            },
+            "vi ses vid parken på lördag kl 14 00": {
+              "Place": "difficulty",
+              "Day": "demonstrated",
+              "Hour": "demonstrated",
+              "Update": "difficulty"
+            },
+            "vi ses vid stationen på fredag kl 14 00": {
+              "Place": "demonstrated",
+              "Day": "difficulty",
+              "Hour": "demonstrated",
+              "Update": "difficulty"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesson.keeping-in-touch.settle-a-changed-plan",
+      "title": "Settle a plan after a change",
+      "objective": "Use a notice, a board and a chat to agree a visit and send a usable update.",
+      "minutes": [
+        18,
+        18
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.keeping-in-touch.confirm-a-change"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised using written information to make a plan and send an update."
+      },
+      "steps": [
+        {
+          "id": "step.keeping-in-touch.exit-warmup",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.keeping-in-touch.exit-warmup"
+        },
+        {
+          "id": "step.keeping-in-touch.extension-plan-change",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Offer an alternative in chat",
+          "instruction": "Propose the available slot. Read the friend’s reply after the conversation advances.",
+          "linked": [],
+          "children": [
+            "ex.keeping-in-touch.exit-primary-opener-proposal",
+            "ex.keeping-in-touch.exit-primary-opener-reply"
+          ],
+          "parallel": [
+            "ex.keeping-in-touch.exit-parallel-opener-proposal",
+            "ex.keeping-in-touch.exit-parallel-opener-reply"
+          ],
+          "station": true,
+          "routes": {
+            "primary": {
+              "id": "extension-primary",
+              "label": "Primary route"
+            },
+            "parallel": {
+              "id": "extension-parallel",
+              "label": "Alternate route"
+            },
+            "alternateInPractice": true
+          },
+          "facts": {
+            "ex.keeping-in-touch.exit-primary-opener-proposal": "Friend: Ja, gärna!",
+            "ex.keeping-in-touch.exit-parallel-opener-proposal": "Friend: Kanske, jag svarar i kväll."
+          },
+          "visitorRepairs": {
+            "ex.keeping-in-touch.exit-primary-opener-reply": {
+              "selectionId": "ex.keeping-in-touch.exit-primary-opener-proposal",
+              "person": "the workable slot",
+              "correction": "The reply is to the proposal for Saturday at 16.00."
+            },
+            "ex.keeping-in-touch.exit-parallel-opener-reply": {
+              "selectionId": "ex.keeping-in-touch.exit-parallel-opener-proposal",
+              "person": "the workable slot",
+              "correction": "The reply is to the proposal for Friday at 18.00."
+            }
+          }
+        },
+        {
+          "id": "step.keeping-in-touch.extension-workable-visit",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Choose a workable visit",
+          "instruction": "Use the date, budget and access rule to propose a workable visit.",
+          "linked": [],
+          "children": [
+            "ex.keeping-in-touch.exit-primary-visit-select",
+            "ex.keeping-in-touch.exit-primary-visit-rule",
+            "ex.keeping-in-touch.exit-primary-visit-proposal"
+          ],
+          "parallel": [
+            "ex.keeping-in-touch.exit-parallel-visit-select",
+            "ex.keeping-in-touch.exit-parallel-visit-rule",
+            "ex.keeping-in-touch.exit-parallel-visit-proposal"
+          ],
+          "station": true,
+          "routes": {
+            "primary": {
+              "id": "extension-primary",
+              "label": "Primary route"
+            },
+            "parallel": {
+              "id": "extension-parallel",
+              "label": "Alternate route"
+            },
+            "alternateInPractice": true
+          },
+          "visitorRepairs": {
+            "ex.keeping-in-touch.exit-primary-visit-rule": {
+              "selectionId": "ex.keeping-in-touch.exit-primary-visit-select",
+              "person": "event A",
+              "correction": "Use the free jacket exchange on 3 June at 14.00."
+            },
+            "ex.keeping-in-touch.exit-parallel-visit-rule": {
+              "selectionId": "ex.keeping-in-touch.exit-parallel-visit-select",
+              "person": "event A",
+              "correction": "Use the free games visit on 2 May at 16.00."
+            }
+          }
+        },
+        {
+          "id": "step.keeping-in-touch.extension-missing-meeting-point",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Choose the line and ask for the missing fact",
+          "instruction": "Choose the service and ask where to wait. Read the reply when it arrives.",
+          "linked": [],
+          "children": [
+            "ex.keeping-in-touch.exit-primary-service",
+            "ex.keeping-in-touch.exit-primary-meeting-question",
+            "ex.keeping-in-touch.exit-primary-meeting-read"
+          ],
+          "parallel": [
+            "ex.keeping-in-touch.exit-parallel-service",
+            "ex.keeping-in-touch.exit-parallel-meeting-question",
+            "ex.keeping-in-touch.exit-parallel-meeting-read"
+          ],
+          "station": true,
+          "routes": {
+            "primary": {
+              "id": "extension-primary",
+              "label": "Primary route"
+            },
+            "parallel": {
+              "id": "extension-parallel",
+              "label": "Alternate route"
+            },
+            "alternateInPractice": true
+          },
+          "facts": {
+            "ex.keeping-in-touch.exit-primary-meeting-question": "Friend: Vänta vid hållplatsen.",
+            "ex.keeping-in-touch.exit-parallel-meeting-question": "Friend: Vänta utanför stationen."
+          },
+          "visitorRepairs": {
+            "ex.keeping-in-touch.exit-primary-meeting-question": {
+              "selectionId": "ex.keeping-in-touch.exit-primary-service",
+              "person": "line 4",
+              "correction": "Use line 4. It reaches the park at 13.40."
+            },
+            "ex.keeping-in-touch.exit-parallel-meeting-question": {
+              "selectionId": "ex.keeping-in-touch.exit-parallel-service",
+              "person": "line 2",
+              "correction": "Use line 2. It reaches the station at 15.45."
+            }
+          }
+        },
+        {
+          "id": "step.keeping-in-touch.extension-two-line-update",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Send a two-line update",
+          "instruction": "Pass on the booking and the agreed meeting. Then use new facts for the word-order check.",
+          "linked": [],
+          "children": [
+            "ex.keeping-in-touch.exit-primary-booking-update",
+            "ex.keeping-in-touch.exit-primary-time-first"
+          ],
+          "parallel": [
+            "ex.keeping-in-touch.exit-parallel-booking-update",
+            "ex.keeping-in-touch.exit-parallel-time-first"
+          ],
+          "station": true,
+          "routes": {
+            "primary": {
+              "id": "extension-primary",
+              "label": "Primary route"
+            },
+            "parallel": {
+              "id": "extension-parallel",
+              "label": "Alternate route"
+            },
+            "alternateInPractice": true
+          }
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.keeping-in-touch.exit-warmup",
+          "lessonId": "lesson.keeping-in-touch.settle-a-changed-plan",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Does this practice plan fit both the venue and the time?",
+          "stimulus": "Practice notice · Aktivitet 11.30 eller 17.00.\nÖppet 10.00–14.00.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-eller-afc8116c",
+            "sv-oppna-4da4c309",
+            "sv-stanga-506e9663"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The 11.30 activity is during opening hours.",
+            "notSure": "The 11.30 activity is during opening hours.",
+            "specific": {
+              "b": "The venue closes at 14.00.",
+              "c": "The 11.30 activity fits."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Yes, use 11.30"
+            },
+            {
+              "id": "b",
+              "text": "Yes, use 17.00"
+            },
+            {
+              "id": "c",
+              "text": "Neither time works"
+            }
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.exit-primary-opener-proposal",
+          "lessonId": "lesson.keeping-in-touch.settle-a-changed-plan",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write a Swedish proposal for the activity using the workable day and time.",
+          "stimulus": "Friend: Fredag passar inte. Jag är ledig på lördag efter 15.00.\nOnly free activity: Saturday at 16.00.",
+          "hint": null,
+          "accepted": [
+            "Kan vi ses på lördag kl. 16.00?",
+            "Passar lördag klockan fyra?",
+            "Kan vi ses på lördag 16:00?",
+            "Kan vi ses på lördag?"
+          ],
+          "linked": [
+            "sv-passa-70c8881c"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The proposed day and hour are checked separately.",
+            "notSure": "Kan vi ses på lördag kl. 16.00?",
+            "specific": {
+              "Kan vi ses på lördag kl. 15.00?": "The day is available. Use the time that meets the stated constraint."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "extension-chat-proposal",
+          "capabilityDimension": "Proposal",
+          "dimensionsByAnswer": {
+            "kan vi ses på lördag kl 16 00": {
+              "Day": "demonstrated",
+              "Hour": "demonstrated",
+              "Proposal": "demonstrated"
+            },
+            "passar lördag klockan fyra": {
+              "Day": "demonstrated",
+              "Hour": "demonstrated",
+              "Proposal": "demonstrated"
+            },
+            "kan vi ses på lördag 16:00": {
+              "Day": "demonstrated",
+              "Hour": "demonstrated",
+              "Proposal": "demonstrated"
+            },
+            "kan vi ses på lördag": {
+              "Day": "demonstrated",
+              "Hour": "unverified",
+              "Proposal": "unverified"
+            },
+            "kan vi ses på lördag kl 15 00": {
+              "Day": "demonstrated",
+              "Hour": "difficulty",
+              "Proposal": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.keeping-in-touch.exit-primary-opener-reply",
+          "lessonId": "lesson.keeping-in-touch.settle-a-changed-plan",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "How firm is the reply?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-garna-ebded074",
+            "sv-svara-09b1ec84"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Ja, gärna! confirms the proposal.",
+            "notSure": "Ja, gärna! confirms the proposal.",
+            "specific": {
+              "b": "Ja, gärna! is a willing yes.",
+              "c": "The friend says yes."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "extension-chat-reply",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Confirmed"
+            },
+            {
+              "id": "b",
+              "text": "Tentative"
+            },
+            {
+              "id": "c",
+              "text": "Refused"
+            }
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.exit-parallel-opener-proposal",
+          "lessonId": "lesson.keeping-in-touch.settle-a-changed-plan",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write a Swedish proposal for the activity using the workable day and time.",
+          "stimulus": "Friend: Lördag passar inte. Jag är ledig på fredag efter 17.00.\nOnly suitable activity: Friday at 18.00.",
+          "hint": null,
+          "accepted": [
+            "Kan vi ses på fredag kl. 18.00?",
+            "Passar fredag klockan sex?",
+            "Kan vi ses på fredag 18:00?",
+            "Kan vi ses på fredag?"
+          ],
+          "linked": [
+            "sv-passa-70c8881c"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The proposed day and hour are checked separately.",
+            "notSure": "Kan vi ses på fredag kl. 18.00?",
+            "specific": {
+              "Kan vi ses på fredag kl. 17.00?": "The day is available. Use the time that meets the stated constraint."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "extension-chat-proposal",
+          "capabilityDimension": "Proposal",
+          "dimensionsByAnswer": {
+            "kan vi ses på fredag kl 18 00": {
+              "Day": "demonstrated",
+              "Hour": "demonstrated",
+              "Proposal": "demonstrated"
+            },
+            "passar fredag klockan sex": {
+              "Day": "demonstrated",
+              "Hour": "demonstrated",
+              "Proposal": "demonstrated"
+            },
+            "kan vi ses på fredag 18:00": {
+              "Day": "demonstrated",
+              "Hour": "demonstrated",
+              "Proposal": "demonstrated"
+            },
+            "kan vi ses på fredag": {
+              "Day": "demonstrated",
+              "Hour": "unverified",
+              "Proposal": "unverified"
+            },
+            "kan vi ses på fredag kl 17 00": {
+              "Day": "demonstrated",
+              "Hour": "difficulty",
+              "Proposal": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.keeping-in-touch.exit-parallel-opener-reply",
+          "lessonId": "lesson.keeping-in-touch.settle-a-changed-plan",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "How firm is the reply?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-garna-ebded074",
+            "sv-svara-09b1ec84"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Kanske leaves the decision open until the friend replies again.",
+            "notSure": "Kanske leaves the decision open until the friend replies again.",
+            "specific": {
+              "a": "Kanske is tentative.",
+              "c": "The person has not said no."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "extension-chat-reply",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Confirmed"
+            },
+            {
+              "id": "b",
+              "text": "Tentative"
+            },
+            {
+              "id": "c",
+              "text": "Refused"
+            }
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.exit-primary-visit-select",
+          "lessonId": "lesson.keeping-in-touch.settle-a-changed-plan",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which event fits your friend’s time and budget?",
+          "stimulus": "Your friend is free after 13.00 and can pay at most 25 kr.\nA · Klädbyte (jacket exchange) · 3 juni kl. 14.00. Gratis. Boka en plats. I rummet vid parken.\nB · 3 juni kl. 12.00. Kostar 50 kr. Ingen bokning.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-gratis-51eb7ce0",
+            "sv-aktivitet-fe48f96a",
+            "sv-kostnad-b95edb33"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The free event fits both constraints.",
+            "notSure": "The free event fits both constraints.",
+            "specific": {
+              "b": "12.00 is too early and 50 kr exceeds the 25 kr limit.",
+              "c": "A is free and fits the available time."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "extension-visit-choice",
+          "choices": [
+            {
+              "id": "a",
+              "text": "A · 14.00"
+            },
+            {
+              "id": "b",
+              "text": "B · 12.00"
+            },
+            {
+              "id": "c",
+              "text": "Neither"
+            }
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.exit-primary-visit-rule",
+          "lessonId": "lesson.keeping-in-touch.settle-a-changed-plan",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "What must you do before the workable event?",
+          "stimulus": "A · Klädbyte (jacket exchange) · 3 juni kl. 14.00. Gratis. Boka en plats. I rummet vid parken.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-gratis-51eb7ce0",
+            "sv-boka-f9fb0615",
+            "sv-plats-892c130e"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Boka en plats is the access rule.",
+            "notSure": "Boka en plats is the access rule.",
+            "specific": {
+              "b": "25 kr is the limit, and the notice says the workable event is free.",
+              "c": "This activity requires booking even though it is free."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "extension-visit-access",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Book a place"
+            },
+            {
+              "id": "b",
+              "text": "Pay 25 kr"
+            },
+            {
+              "id": "c",
+              "text": "Go without a booking"
+            }
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.exit-primary-visit-proposal",
+          "lessonId": "lesson.keeping-in-touch.settle-a-changed-plan",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write a new Swedish message proposing the event. Give the date and time.",
+          "stimulus": "Workable visit · jacket exchange · 3 June at 14.00.",
+          "hint": null,
+          "accepted": [
+            "Kan vi ses den tredje juni klockan två?",
+            "Vi kan ses 3 juni kl. 14.00.",
+            "Passar 3 juni 14:00?",
+            "Kan vi ses 3 juni kl. 14.00?",
+            "Kan vi ses 3 juni?"
+          ],
+          "linked": [
+            "sv-passa-70c8881c",
+            "sv-tredje-aa59847b",
+            "sv-maj-55efad41",
+            "sv-juni-05a81aa2"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The proposed day and hour are checked separately.",
+            "notSure": "Kan vi ses den tredje juni klockan två?",
+            "specific": {
+              "Kan vi ses 3 juni kl. 12.00?": "The day is available. Use the time that meets the stated constraint."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "extension-visit-proposal",
+          "capabilityDimension": "Proposal",
+          "dimensionsByAnswer": {
+            "kan vi ses den tredje juni klockan två": {
+              "Day": "demonstrated",
+              "Hour": "demonstrated",
+              "Proposal": "demonstrated"
+            },
+            "vi kan ses 3 juni kl 14 00": {
+              "Day": "demonstrated",
+              "Hour": "demonstrated",
+              "Proposal": "demonstrated"
+            },
+            "passar 3 juni 14:00": {
+              "Day": "demonstrated",
+              "Hour": "demonstrated",
+              "Proposal": "demonstrated"
+            },
+            "kan vi ses 3 juni kl 14 00": {
+              "Day": "demonstrated",
+              "Hour": "demonstrated",
+              "Proposal": "demonstrated"
+            },
+            "kan vi ses 3 juni": {
+              "Day": "demonstrated",
+              "Hour": "unverified",
+              "Proposal": "unverified"
+            },
+            "kan vi ses 3 juni kl 12 00": {
+              "Day": "demonstrated",
+              "Hour": "difficulty",
+              "Proposal": "difficulty"
+            }
+          },
+          "dimensionSupport": [
+            {
+              "exerciseId": "ex.keeping-in-touch.exit-primary-visit-select",
+              "dimensions": [
+                "Day",
+                "Hour",
+                "Proposal"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.exit-parallel-visit-select",
+          "lessonId": "lesson.keeping-in-touch.settle-a-changed-plan",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which event fits your friend’s time and budget?",
+          "stimulus": "Your friend must leave by 17.00 and can pay at most 25 kr.\nA · Spelträff (games visit) · 2 maj kl. 16.00. Gratis. Boka en plats. I rummet utanför stationen.\nB · 2 maj kl. 18.00. Kostar 50 kr.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-gratis-51eb7ce0",
+            "sv-aktivitet-fe48f96a",
+            "sv-kostnad-b95edb33"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The free event fits both constraints.",
+            "notSure": "The free event fits both constraints.",
+            "specific": {
+              "b": "18.00 is too late and 50 kr exceeds the 25 kr limit.",
+              "c": "A is free and fits the available time."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "extension-visit-choice",
+          "choices": [
+            {
+              "id": "a",
+              "text": "A · 16.00"
+            },
+            {
+              "id": "b",
+              "text": "B · 18.00"
+            },
+            {
+              "id": "c",
+              "text": "Neither"
+            }
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.exit-parallel-visit-rule",
+          "lessonId": "lesson.keeping-in-touch.settle-a-changed-plan",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "What must you do before the workable event?",
+          "stimulus": "A · Spelträff (games visit) · 2 maj kl. 16.00. Gratis. Boka en plats. I rummet utanför stationen.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-gratis-51eb7ce0",
+            "sv-boka-f9fb0615",
+            "sv-plats-892c130e"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Boka en plats is the access rule.",
+            "notSure": "Boka en plats is the access rule.",
+            "specific": {
+              "b": "25 kr is the limit, and the notice says the workable event is free.",
+              "c": "This activity requires booking even though it is free."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "extension-visit-access",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Book a place"
+            },
+            {
+              "id": "b",
+              "text": "Pay 25 kr"
+            },
+            {
+              "id": "c",
+              "text": "Go without a booking"
+            }
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.exit-parallel-visit-proposal",
+          "lessonId": "lesson.keeping-in-touch.settle-a-changed-plan",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write a new Swedish message proposing the event. Give the date and time.",
+          "stimulus": "Workable visit · games visit · 2 May at 16.00.",
+          "hint": null,
+          "accepted": [
+            "Kan vi ses den andra maj klockan fyra?",
+            "Vi kan ses 2 maj kl. 16.00.",
+            "Passar 2 maj 16:00?",
+            "Kan vi ses 2 maj kl. 16.00?",
+            "Kan vi ses 2 maj?"
+          ],
+          "linked": [
+            "sv-passa-70c8881c",
+            "sv-tredje-aa59847b",
+            "sv-maj-55efad41",
+            "sv-juni-05a81aa2"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The proposed day and hour are checked separately.",
+            "notSure": "Kan vi ses den andra maj klockan fyra?",
+            "specific": {
+              "Kan vi ses 2 maj kl. 18.00?": "The day is available. Use the time that meets the stated constraint."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "extension-visit-proposal",
+          "capabilityDimension": "Proposal",
+          "dimensionsByAnswer": {
+            "kan vi ses den andra maj klockan fyra": {
+              "Day": "demonstrated",
+              "Hour": "demonstrated",
+              "Proposal": "demonstrated"
+            },
+            "vi kan ses 2 maj kl 16 00": {
+              "Day": "demonstrated",
+              "Hour": "demonstrated",
+              "Proposal": "demonstrated"
+            },
+            "passar 2 maj 16:00": {
+              "Day": "demonstrated",
+              "Hour": "demonstrated",
+              "Proposal": "demonstrated"
+            },
+            "kan vi ses 2 maj kl 16 00": {
+              "Day": "demonstrated",
+              "Hour": "demonstrated",
+              "Proposal": "demonstrated"
+            },
+            "kan vi ses 2 maj": {
+              "Day": "demonstrated",
+              "Hour": "unverified",
+              "Proposal": "unverified"
+            },
+            "kan vi ses 2 maj kl 18 00": {
+              "Day": "demonstrated",
+              "Hour": "difficulty",
+              "Proposal": "difficulty"
+            }
+          },
+          "dimensionSupport": [
+            {
+              "exerciseId": "ex.keeping-in-touch.exit-parallel-visit-select",
+              "dimensions": [
+                "Day",
+                "Hour",
+                "Proposal"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.exit-primary-service",
+          "lessonId": "lesson.keeping-in-touch.settle-a-changed-plan",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which line gets you there before the deadline?",
+          "stimulus": "Before 14.00 · reach the park.\nLinje 4 · Avgång 13.20 · Ankomst 13.40.\nLinje 7 · Avgång 13.35 · Ankomst 14.10.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-linje-40af1323",
+            "sv-avgang-dabaf45f",
+            "sv-ankomst-b5c1e0bf"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Line 4 arrives at 13.40.",
+            "notSure": "Line 4 arrives at 13.40.",
+            "specific": {
+              "b": "Line 7 arrives at 14.10, after the deadline.",
+              "c": "Line 4 arrives in time."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "extension-service",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Linje 4"
+            },
+            {
+              "id": "b",
+              "text": "Linje 7"
+            },
+            {
+              "id": "c",
+              "text": "Neither"
+            }
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.exit-primary-meeting-question",
+          "lessonId": "lesson.keeping-in-touch.settle-a-changed-plan",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "You will meet your friend before the event. The meeting point is missing. Write a Swedish question asking where to meet or wait.",
+          "stimulus": "Your planned service is line 4. Your friend has not given the pre-event meeting point.",
+          "hint": null,
+          "accepted": [
+            "Var ska vi vänta?",
+            "Var ska vi ses?",
+            "Var väntar vi?",
+            "Var ses vi?",
+            "Var ska jag vänta?",
+            "Var träffas vi?"
+          ],
+          "linked": [
+            "sv-vanta-c409e478"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Your friend can give the missing location.",
+            "notSure": "Var ska vi vänta?",
+            "specific": {
+              "När ska vi ses?": "This asks when. Ask for the missing place."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "extension-meeting-question",
+          "capabilityDimension": "Location question",
+          "dimensionsByAnswer": {
+            "var ska vi vänta": {
+              "Location question": "demonstrated"
+            },
+            "var ska vi ses": {
+              "Location question": "demonstrated"
+            },
+            "var väntar vi": {
+              "Location question": "demonstrated"
+            },
+            "var ses vi": {
+              "Location question": "demonstrated"
+            },
+            "var ska jag vänta": {
+              "Location question": "demonstrated"
+            },
+            "var träffas vi": {
+              "Location question": "demonstrated"
+            },
+            "när ska vi ses": {
+              "Location question": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.keeping-in-touch.exit-primary-meeting-read",
+          "lessonId": "lesson.keeping-in-touch.settle-a-changed-plan",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "What meeting point did your friend set?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-hallplats-6235c679",
+            "sv-vid-50b3735b"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Vid hållplatsen means by the stop.",
+            "notSure": "Vid hållplatsen means by the stop.",
+            "specific": {
+              "b": "The reply names the stop.",
+              "c": "The meeting point is separate from the event room."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "extension-meeting-read",
+          "choices": [
+            {
+              "id": "a",
+              "text": "By the bus stop"
+            },
+            {
+              "id": "b",
+              "text": "Outside the station"
+            },
+            {
+              "id": "c",
+              "text": "At the event room"
+            }
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.exit-parallel-service",
+          "lessonId": "lesson.keeping-in-touch.settle-a-changed-plan",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "Which line gets you there before the deadline?",
+          "stimulus": "Before 16.00 · reach the station.\nLinje 2 · Avgång 15.20 · Ankomst 15.45.\nLinje 3 · Avgång 15.40 · Ankomst 16.10.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-linje-40af1323",
+            "sv-avgang-dabaf45f",
+            "sv-ankomst-b5c1e0bf"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Line 2 arrives at 15.45.",
+            "notSure": "Line 2 arrives at 15.45.",
+            "specific": {
+              "b": "Line 3 arrives at 16.10, after the deadline.",
+              "c": "Line 2 arrives in time."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "extension-service",
+          "choices": [
+            {
+              "id": "a",
+              "text": "Linje 2"
+            },
+            {
+              "id": "b",
+              "text": "Linje 3"
+            },
+            {
+              "id": "c",
+              "text": "Neither"
+            }
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.exit-parallel-meeting-question",
+          "lessonId": "lesson.keeping-in-touch.settle-a-changed-plan",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "You will meet your friend before the event. The meeting point is missing. Write a Swedish question asking where to meet or wait.",
+          "stimulus": "Your planned service is line 2. Your friend has not given the pre-event meeting point.",
+          "hint": null,
+          "accepted": [
+            "Var ska vi vänta?",
+            "Var ska vi ses?",
+            "Var väntar vi?",
+            "Var ses vi?",
+            "Var ska jag vänta?",
+            "Var träffas vi?"
+          ],
+          "linked": [
+            "sv-vanta-c409e478"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Your friend can give the missing location.",
+            "notSure": "Var ska vi vänta?",
+            "specific": {
+              "När ska vi ses?": "This asks when. Ask for the missing place."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "extension-meeting-question",
+          "capabilityDimension": "Location question",
+          "dimensionsByAnswer": {
+            "var ska vi vänta": {
+              "Location question": "demonstrated"
+            },
+            "var ska vi ses": {
+              "Location question": "demonstrated"
+            },
+            "var väntar vi": {
+              "Location question": "demonstrated"
+            },
+            "var ses vi": {
+              "Location question": "demonstrated"
+            },
+            "var ska jag vänta": {
+              "Location question": "demonstrated"
+            },
+            "var träffas vi": {
+              "Location question": "demonstrated"
+            },
+            "när ska vi ses": {
+              "Location question": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.keeping-in-touch.exit-parallel-meeting-read",
+          "lessonId": "lesson.keeping-in-touch.settle-a-changed-plan",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "interpret written source",
+          "prompt": "What meeting point did your friend set?",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-utanfor-7a0410a9",
+            "sv-station-9b9cd418"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Utanför stationen means outside the station.",
+            "notSure": "Utanför stationen means outside the station.",
+            "specific": {
+              "a": "The reply says outside the station.",
+              "c": "The meeting point is outside the station, separate from the event room."
+            },
+            "other": "Check the source facts and compare the model."
+          },
+          "capability": "extension-meeting-read",
+          "choices": [
+            {
+              "id": "a",
+              "text": "By the bus stop"
+            },
+            {
+              "id": "b",
+              "text": "Outside the station"
+            },
+            {
+              "id": "c",
+              "text": "At the event room"
+            }
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.exit-primary-booking-update",
+          "lessonId": "lesson.keeping-in-touch.settle-a-changed-plan",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write two short Swedish lines. Tell the group that the booking is done. Then tell them where and when to meet.",
+          "stimulus": "Confirmed facts · Booking is complete. Meet by the bus stop at 13.45.",
+          "hint": null,
+          "accepted": [
+            "Jag har bokat en plats.\nVi ses vid hållplatsen kl. 13.45."
+          ],
+          "linked": [
+            "sv-boka-f9fb0615",
+            "sv-plats-892c130e"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The booking, meeting place and time have their own results.",
+            "notSure": "Jag har bokat en plats.\nVi ses vid hållplatsen kl. 13.45.",
+            "specific": {
+              "Jag bokar en plats nu.": "Bokar … nu leaves the booking in progress. Say that it is done.",
+              "Vi ses utanför stationen kl. 13.45.": "The time is right. Meet by the bus stop.",
+              "Vi ses vid hållplatsen kl. 13.50.": "The place is right. The agreed time is 13.45.",
+              "Vi ses vid parken kl. 13.45.": "The time is right. Use the pre-visit meeting point by the bus stop."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "extension-booking-update",
+          "capabilityDimension": "Meeting relay",
+          "lineCount": 2,
+          "lineKeys": [
+            [
+              "Jag har bokat en plats.",
+              "Platsen är bokad.",
+              "Vi har bokat en plats.",
+              "Jag har bokat platsen."
+            ],
+            [
+              "Vi ses vid hållplatsen kl. 13.45.",
+              "Vi ses vid hållplatsen 13.45.",
+              "Vi ses vid hållplatsen 13:45.",
+              "Vi ses vid hållplatsen klockan 13.45.",
+              "Vi träffas vid hållplatsen kl. 13.45."
+            ]
+          ],
+          "lineEvidence": [
+            {
+              "jag har bokat en plats": {
+                "Booking": "demonstrated"
+              },
+              "platsen är bokad": {
+                "Booking": "demonstrated"
+              },
+              "vi har bokat en plats": {
+                "Booking": "demonstrated"
+              },
+              "jag har bokat platsen": {
+                "Booking": "demonstrated"
+              },
+              "jag bokar en plats nu": {
+                "Booking": "difficulty"
+              },
+              "jag har inte bokat en plats": {
+                "Booking": "difficulty"
+              }
+            },
+            {
+              "vi ses vid hållplatsen kl 13 45": {
+                "Place": "demonstrated",
+                "Time": "demonstrated",
+                "Meeting relay": "demonstrated"
+              },
+              "vi ses vid hållplatsen 13 45": {
+                "Place": "demonstrated",
+                "Time": "demonstrated",
+                "Meeting relay": "demonstrated"
+              },
+              "vi ses vid hållplatsen 13:45": {
+                "Place": "demonstrated",
+                "Time": "demonstrated",
+                "Meeting relay": "demonstrated"
+              },
+              "vi ses vid hållplatsen klockan 13 45": {
+                "Place": "demonstrated",
+                "Time": "demonstrated",
+                "Meeting relay": "demonstrated"
+              },
+              "vi träffas vid hållplatsen kl 13 45": {
+                "Place": "demonstrated",
+                "Time": "demonstrated",
+                "Meeting relay": "demonstrated"
+              },
+              "vi ses utanför stationen kl 13 45": {
+                "Place": "difficulty",
+                "Time": "demonstrated",
+                "Meeting relay": "difficulty"
+              },
+              "vi ses vid parken kl 13 45": {
+                "Place": "difficulty",
+                "Time": "demonstrated",
+                "Meeting relay": "difficulty"
+              },
+              "vi ses kl 13 45": {
+                "Place": "unverified",
+                "Time": "demonstrated",
+                "Meeting relay": "unverified"
+              },
+              "vi ses vid hållplatsen": {
+                "Place": "demonstrated",
+                "Time": "unverified",
+                "Meeting relay": "unverified"
+              },
+              "vi ses vid hållplatsen kl 13 50": {
+                "Place": "demonstrated",
+                "Time": "difficulty",
+                "Meeting relay": "difficulty"
+              }
+            }
+          ],
+          "dimensionSupport": [
+            {
+              "exerciseId": "ex.keeping-in-touch.exit-primary-meeting-read",
+              "dimensions": [
+                "Place",
+                "Meeting relay"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.exit-primary-time-first",
+          "lessonId": "lesson.keeping-in-touch.settle-a-changed-plan",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write a separate Swedish note about a different person. Start with the whole time expression.",
+          "stimulus": "Lo waits by the bus stop at 13.50. The earlier group meeting has its own time.",
+          "hint": null,
+          "accepted": [
+            "Klockan 13.50 väntar Lo vid hållplatsen.",
+            "Kl. 13.50 väntar Lo vid hållplatsen.",
+            "13.50 väntar Lo vid hållplatsen.",
+            "Klockan 13:50 väntar Lo vid hållplatsen.",
+            "Lo väntar vid hållplatsen klockan 13.50."
+          ],
+          "linked": [
+            "sv-vanta-c409e478"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The facts and initial time order are checked separately.",
+            "notSure": "Klockan 13.50 väntar Lo vid hållplatsen.",
+            "specific": {
+              "Klockan 13.45 väntar Lo vid hållplatsen.": "The word order fits. Use the new time 13.50."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Klockan 13.50 Lo väntar vid hållplatsen.": "After the whole time group, put the verb before the subject."
+            }
+          },
+          "capability": "extension-time-first",
+          "capabilityDimension": "Time first",
+          "dimensionsByAnswer": {
+            "klockan 13 50 väntar lo vid hållplatsen": {
+              "Time": "demonstrated",
+              "Place": "demonstrated",
+              "Time first": "demonstrated"
+            },
+            "kl 13 50 väntar lo vid hållplatsen": {
+              "Time": "demonstrated",
+              "Place": "demonstrated",
+              "Time first": "demonstrated"
+            },
+            "13 50 väntar lo vid hållplatsen": {
+              "Time": "demonstrated",
+              "Place": "demonstrated",
+              "Time first": "demonstrated"
+            },
+            "klockan 13:50 väntar lo vid hållplatsen": {
+              "Time": "demonstrated",
+              "Place": "demonstrated",
+              "Time first": "demonstrated"
+            },
+            "klockan 13 50 lo väntar vid hållplatsen": {
+              "Time": "demonstrated",
+              "Place": "demonstrated",
+              "Time first": "difficulty"
+            },
+            "lo väntar vid hållplatsen klockan 13 50": {
+              "Time": "demonstrated",
+              "Place": "demonstrated",
+              "Time first": "unverified"
+            },
+            "klockan 13 45 väntar lo vid hållplatsen": {
+              "Time": "difficulty",
+              "Place": "demonstrated",
+              "Time first": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.keeping-in-touch.exit-parallel-booking-update",
+          "lessonId": "lesson.keeping-in-touch.settle-a-changed-plan",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write two short Swedish lines. Tell the group that the booking is done. Then tell them where and when to meet.",
+          "stimulus": "Confirmed facts · Booking is complete. Meet outside the station at 15.50.",
+          "hint": null,
+          "accepted": [
+            "Jag har bokat en plats.\nVi ses utanför stationen kl. 15.50."
+          ],
+          "linked": [
+            "sv-boka-f9fb0615",
+            "sv-plats-892c130e"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The booking, meeting place and time have their own results.",
+            "notSure": "Jag har bokat en plats.\nVi ses utanför stationen kl. 15.50.",
+            "specific": {
+              "Jag bokar en plats nu.": "Bokar … nu leaves the booking in progress. Say that it is done.",
+              "Vi ses vid hållplatsen kl. 15.50.": "The time is right. Meet outside the station.",
+              "Vi ses utanför stationen kl. 15.55.": "The place is right. The agreed time is 15.50.",
+              "Vi ses i rummet kl. 15.50.": "The time is right. Use the pre-visit meeting point outside the station."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue."
+          },
+          "capability": "extension-booking-update",
+          "capabilityDimension": "Meeting relay",
+          "lineCount": 2,
+          "lineKeys": [
+            [
+              "Jag har bokat en plats.",
+              "Platsen är bokad.",
+              "Vi har bokat en plats.",
+              "Jag har bokat platsen."
+            ],
+            [
+              "Vi ses utanför stationen kl. 15.50.",
+              "Vi ses utanför stationen 15.50.",
+              "Vi ses utanför stationen 15:50.",
+              "Vi ses utanför stationen klockan 15.50.",
+              "Vi träffas utanför stationen kl. 15.50."
+            ]
+          ],
+          "lineEvidence": [
+            {
+              "jag har bokat en plats": {
+                "Booking": "demonstrated"
+              },
+              "platsen är bokad": {
+                "Booking": "demonstrated"
+              },
+              "vi har bokat en plats": {
+                "Booking": "demonstrated"
+              },
+              "jag har bokat platsen": {
+                "Booking": "demonstrated"
+              },
+              "jag bokar en plats nu": {
+                "Booking": "difficulty"
+              },
+              "jag har inte bokat en plats": {
+                "Booking": "difficulty"
+              }
+            },
+            {
+              "vi ses utanför stationen kl 15 50": {
+                "Place": "demonstrated",
+                "Time": "demonstrated",
+                "Meeting relay": "demonstrated"
+              },
+              "vi ses utanför stationen 15 50": {
+                "Place": "demonstrated",
+                "Time": "demonstrated",
+                "Meeting relay": "demonstrated"
+              },
+              "vi ses utanför stationen 15:50": {
+                "Place": "demonstrated",
+                "Time": "demonstrated",
+                "Meeting relay": "demonstrated"
+              },
+              "vi ses utanför stationen klockan 15 50": {
+                "Place": "demonstrated",
+                "Time": "demonstrated",
+                "Meeting relay": "demonstrated"
+              },
+              "vi träffas utanför stationen kl 15 50": {
+                "Place": "demonstrated",
+                "Time": "demonstrated",
+                "Meeting relay": "demonstrated"
+              },
+              "vi ses vid hållplatsen kl 15 50": {
+                "Place": "difficulty",
+                "Time": "demonstrated",
+                "Meeting relay": "difficulty"
+              },
+              "vi ses i rummet kl 15 50": {
+                "Place": "difficulty",
+                "Time": "demonstrated",
+                "Meeting relay": "difficulty"
+              },
+              "vi ses kl 15 50": {
+                "Place": "unverified",
+                "Time": "demonstrated",
+                "Meeting relay": "unverified"
+              },
+              "vi ses utanför stationen": {
+                "Place": "demonstrated",
+                "Time": "unverified",
+                "Meeting relay": "unverified"
+              },
+              "vi ses utanför stationen kl 15 55": {
+                "Place": "demonstrated",
+                "Time": "difficulty",
+                "Meeting relay": "difficulty"
+              }
+            }
+          ],
+          "dimensionSupport": [
+            {
+              "exerciseId": "ex.keeping-in-touch.exit-parallel-meeting-read",
+              "dimensions": [
+                "Place",
+                "Meeting relay"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ex.keeping-in-touch.exit-parallel-time-first",
+          "lessonId": "lesson.keeping-in-touch.settle-a-changed-plan",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write a separate Swedish note about a different person. Start with the whole time expression.",
+          "stimulus": "Liv waits outside the station at 15.55. The earlier group meeting has its own time.",
+          "hint": null,
+          "accepted": [
+            "Klockan 15.55 väntar Liv utanför stationen.",
+            "Kl. 15.55 väntar Liv utanför stationen.",
+            "15.55 väntar Liv utanför stationen.",
+            "Klockan 15:55 väntar Liv utanför stationen.",
+            "Liv väntar utanför stationen klockan 15.55."
+          ],
+          "linked": [
+            "sv-vanta-c409e478"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The facts and initial time order are checked separately.",
+            "notSure": "Klockan 15.55 väntar Liv utanför stationen.",
+            "specific": {
+              "Klockan 15.50 väntar Liv utanför stationen.": "The word order fits. Use the new time 15.55."
+            },
+            "other": "This response is outside the checked answers. Compare the model and try again or continue.",
+            "near": {
+              "Klockan 15.55 Liv väntar utanför stationen.": "After the whole time group, put the verb before the subject."
+            }
+          },
+          "capability": "extension-time-first",
+          "capabilityDimension": "Time first",
+          "dimensionsByAnswer": {
+            "klockan 15 55 väntar liv utanför stationen": {
+              "Time": "demonstrated",
+              "Place": "demonstrated",
+              "Time first": "demonstrated"
+            },
+            "kl 15 55 väntar liv utanför stationen": {
+              "Time": "demonstrated",
+              "Place": "demonstrated",
+              "Time first": "demonstrated"
+            },
+            "15 55 väntar liv utanför stationen": {
+              "Time": "demonstrated",
+              "Place": "demonstrated",
+              "Time first": "demonstrated"
+            },
+            "klockan 15:55 väntar liv utanför stationen": {
+              "Time": "demonstrated",
+              "Place": "demonstrated",
+              "Time first": "demonstrated"
+            },
+            "klockan 15 55 liv väntar utanför stationen": {
+              "Time": "demonstrated",
+              "Place": "demonstrated",
+              "Time first": "difficulty"
+            },
+            "liv väntar utanför stationen klockan 15 55": {
+              "Time": "demonstrated",
+              "Place": "demonstrated",
+              "Time first": "unverified"
+            },
+            "klockan 15 50 väntar liv utanför stationen": {
+              "Time": "difficulty",
+              "Place": "demonstrated",
+              "Time first": "demonstrated"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
