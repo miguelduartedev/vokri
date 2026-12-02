@@ -15,6 +15,7 @@ The generator writes one UTF-8 JSON array per language, one entry per line in pe
 | Both · `lemma`, `english`, `part_of_speech`, `rank`, `tier`, `topic`, `usefulness_score` | `lemma`, `english`, `partOfSpeech`, `rank`, `tier`, `topic`, `usefulnessScore`. Rank, tier and score describe editorial teaching order. |
 | Both · `spoken_forms`, `notes` | Optional `spokenForms` and `notes` preserve source text, including punctuation and usage labels. |
 | `example_fi` or `example_sv`, plus `example_en` | `example.learning` and `example.english`. The shared schema permits an absent example. Both current source editions require the pair. |
+| Finnish · `morphology` | Optional compact reference forms for nominals, verbs and pronouns. These are catalogue examples, with no runtime generation or changes to Course answer contracts. |
 | Finnish · `original_frequency_rank` | Optional positive `provenance.originalFrequencyRank` from the retained frequency backbone. The adapter supplies `languageId: 'fi'`, the assigned `wordId`, the lemma as `displayForm` and the dataset identifier. |
 | Swedish · `language_id`, `word_id`, `display_form` | `languageId`, `wordId`, `displayForm` verbatim. A bare display expression can still have a supplied gender. |
 | Swedish · `noun_gender`, `definite_singular`, `plural_indefinite`, `plural_definite` | `noun.gender` (`en` or `ett`), `definiteSingular`, `indefinitePlural`, `definitePlural` under the optional noun object. |

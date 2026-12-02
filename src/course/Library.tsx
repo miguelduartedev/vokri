@@ -20,7 +20,7 @@ import { SearchField } from '../ui/SearchField';
 import { ReadingPage } from '../ui/ReadingPage';
 import { Control, Icon, Type } from '../ui/primitives';
 import { useTheme } from '../ui/theme';
-import { suppliedForms } from '../ui/vocabulary';
+import { FinnishCatalogueForms, suppliedForms } from '../ui/vocabulary';
 
 function useIndex(language: LearningLanguage) {
   const store = useLearning(),
@@ -219,6 +219,14 @@ function ScopedDetail({
           )
           .join(' / ')}
       </Type>
+      {item && item.languageId === 'fi' && (item.morphology || item.notes || item.spokenForms) && (
+        <View style={{ gap: 4 }}>
+          <Type variant="eyebrow" color={colors.secondary}>
+            CATALOGUE FORMS AND USAGE
+          </Type>
+          <FinnishCatalogueForms key={item.wordId} item={item} />
+        </View>
+      )}
       {catalogueForms.length > 0 && (
         <View style={{ gap: 4 }}>
           <Type variant="eyebrow" color={colors.secondary}>
