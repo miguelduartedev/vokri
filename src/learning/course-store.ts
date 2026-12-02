@@ -1,6 +1,6 @@
 import { foundationsSamples, summarizeFoundations } from '../domain/course/foundations';
 import type { Encounter } from '../domain/course/references';
-import { openingUnit, resolveLesson, courseLessons, courseUnits, introductionForms, canResumeLesson } from '../domain/course';
+import { openingUnit, resolveLesson, courseLessons, foundationsUnits, finalFoundationsLesson, introductionForms, canResumeLesson } from '../domain/course';
 import {
   nextPracticeRoute,
   isFoundationStation,
@@ -95,7 +95,7 @@ export class CourseStore {
     );
   }
   foundationsComplete(language: LearningLanguage) {
-    const groups = courseUnits(language);
+    const groups = foundationsUnits(language);
     const done = this.completed(language);
     return groups.length === openingUnit(language).foundationsUnits &&
       groups.every((unit) => unit.lessons.every(({ lesson }) => done.has(lesson.id)));
@@ -103,7 +103,7 @@ export class CourseStore {
 
   foundationsEvidence(language: LearningLanguage) {
     if (!this.foundationsComplete(language)) return [];
-    const unit = courseLessons(language).at(-1)!;
+    const unit = finalFoundationsLesson(language);
     const rows = this.db.getAllSync<{ exerciseId: string; outcome: string }>(
       'SELECT s.exerciseId,s.outcome FROM course_submissions s JOIN course_completions c ON c.attemptId=s.attemptId WHERE c.languageId=? AND c.courseId=? AND c.lessonId=? AND s.responseNumber=1',
       language, unit.courseId, unit.lesson.id,

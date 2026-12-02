@@ -21,6 +21,8 @@ export const checkpointVariant = z.enum([
   'directory',
   'foundations-primary',
   'foundations-parallel',
+  'listing-primary',
+  'listing-parallel',
 ]);
 const namedRoute = z.object({ id: checkpointVariant, label: text });
 const block = z.object({
@@ -210,7 +212,7 @@ export const exerciseSchema = z.discriminatedUnion('kind', [
 export const unitSchema = z.object({
   language: z.enum(['fi', 'sv']),
   courseId: text,
-  stageId: z.literal('stage.a1-foundations'),
+  stageId: z.enum(['stage.a1-foundations', 'stage.a1-everyday']),
   stageTitle: text,
   unitId: text,
   unitTitle: text,
@@ -306,6 +308,7 @@ export function validateUnit(unit: CourseUnit) {
   const unitKey = unit.unitId.replace(/^unit\./, '');
   if (
     unit.courseId !== 'course.' + language ||
+    (language === 'fi' && unit.stageId !== 'stage.a1-foundations') ||
     !unit.unitId.startsWith('unit.') ||
     !lesson.id.startsWith('lesson.' + unitKey + '.') ||
     lesson.minutes[0] > lesson.minutes[1] ||

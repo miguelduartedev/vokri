@@ -17,6 +17,7 @@ import svFamily from '../../content/course/sv-family-and-relationships.json';
 import svFinishedEvents from '../../content/course/sv-what-did-you-do.json';
 import svFreeTime from '../../content/course/sv-free-time.json';
 import svShopping from '../../content/course/sv-shopping-and-fika.json';
+import svListings from '../../content/course/sv-shopping-and-comparisons.json';
 import type { LearningLanguage } from '../languages';
 import { unitSchema, exerciseSchema, type CourseUnit } from './schema';
 
@@ -24,7 +25,7 @@ const openings = { fi: finnish, sv: swedish };
 const hello = { fi: fiHello, sv: svHello };
 const manifests = {
   fi: { revision: 9, following: [fiPeople, fiActions, fiLocations, fiFood, fiDailyLife, fiDescriptions, fiDirections] },
-  sv: { revision: 9, following: [svProfiles, svBelongings, svTimetable, svShopping, svFreeTime, svFinishedEvents, svFamily, svStage] },
+  sv: { revision: 10, following: [svProfiles, svBelongings, svTimetable, svShopping, svFreeTime, svFinishedEvents, svFamily, svStage, svListings] },
 };
 type Completion = {
   heading: string;
@@ -38,6 +39,8 @@ type Completion = {
 type UnitPackage = {
   unitId: string;
   unitTitle: string;
+  stageId: CourseUnit['stageId'];
+  stageTitle: string;
   lessons: CourseUnit[];
   completion: Completion;
   reviewBank: ReturnType<typeof exerciseSchema.parse>[];
@@ -91,7 +94,7 @@ export function courseUnits(language: LearningLanguage): UnitPackage[] {
         language: pkg.language,
         courseId: pkg.courseId,
         stageId: pkg.stageId,
-        stageTitle: first.stageTitle,
+        stageTitle: pkg.stageId === 'stage.a1-everyday' ? 'A1 Extension — Everyday Swedish' : first.stageTitle,
         foundationsUnits: first.foundationsUnits,
         unitId: pkg.unitId,
         unitTitle: pkg.unitTitle,
@@ -117,6 +120,8 @@ export function courseUnits(language: LearningLanguage): UnitPackage[] {
     built.push({
       unitId: pkg.unitId,
       unitTitle: pkg.unitTitle,
+      stageId: lessons[0].stageId,
+      stageTitle: lessons[0].stageTitle,
       lessons,
       completion: pkg.completion,
       reviewBank: pkg.reviewBank.map((e) => exerciseSchema.parse(e)),
@@ -130,6 +135,10 @@ export const unitLessons = (language: LearningLanguage, id = openings[language].
   courseUnits(language).find((u) => u.unitId === id)?.lessons ?? [];
 export const courseLessons = (language: LearningLanguage) =>
   courseUnits(language).flatMap((u) => u.lessons);
+export const foundationsUnits = (language: LearningLanguage) =>
+  courseUnits(language).filter(({ stageId }) => stageId === 'stage.a1-foundations');
+export const finalFoundationsLesson = (language: LearningLanguage) =>
+  foundationsUnits(language).at(-1)!.lessons.at(-1)!;
 export const openingUnit = (language: LearningLanguage) => unitLessons(language)[0];
 export function resolveLesson(language: LearningLanguage, id: string) {
   const unit = courseLessons(language).find((u) => u.lesson.id === id);

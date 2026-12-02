@@ -42,7 +42,7 @@ import {
 } from '@/backup/native';
 import { maxBackupBytes, signature } from '@/backup/format';
 import { decodeVocabulary } from '@/cards/portability-files';
-import {courseLessons,unitLessons} from '@/domain/course';
+import { courseLessons, foundationsUnits, unitLessons } from '@/domain/course';
 import {evaluate, exerciseAt, boardPage} from '@/domain/course/interaction';
 import { bilingualInventory } from './backup-inventory';
 import { inspectDatabase, schemaObjects } from '@/backup/validation';
@@ -630,7 +630,7 @@ it.each([false, true])(
     expect(output.header).toMatchObject({
       version: 5,
       databaseVersion: 8,
-      courseRevisions: { fi: 9, sv: 9 },
+      courseRevisions: { fi: 9, sv: 10 },
     });
     const current = (await pick(output.file.uri))!;
     // Opening-only V03 snapshots carry a revision-2 envelope and original v1 cursors.
@@ -1083,7 +1083,7 @@ it.each([
     expect(output.header).toMatchObject({
       version: 5,
       databaseVersion: 8,
-      courseRevisions: { sv: 9, fi: 9 },
+      courseRevisions: { sv: 10, fi: 9 },
     });
     let candidate = (await pick(output.file.uri))!;
     if (output.header.version !== 5) throw Error('Expected current envelope');
@@ -1483,7 +1483,7 @@ it('round-trips completed Foundations, historical scoring and assisted individua
   for (const { lesson } of courseLessons('fi')) walkLesson(store.course, store.course.begin('fi', lesson.id));
   const tables = [...cardsTables, ...courseTables, 'study_time', 'study_clock', 'study_goal_history'];
   const course = store.course;
-  const all = courseLessons('sv');
+  const all = foundationsUnits('sv').flatMap(({ lessons }) => lessons);
   for (const { lesson } of all.slice(0, -1)) walkLesson(course, course.begin('sv', lesson.id));
   const { lesson } = all.at(-1)!;
   const current = () => course.current('sv', lesson.id)!;
@@ -1742,4 +1742,52 @@ it('resolves a committed v3 restore journal before upgrading its v6 database', a
   expect(inventory(hydrated.db, tables)).toEqual(original);
   expect(hydrated.db.getAllSync('SELECT * FROM contextual_review')).toEqual([]);
   expect(hydrated.db.getAllSync('PRAGMA user_version')).toEqual([{ user_version: 8 }]);
+});
+
+it('restores a revision-9 Foundations snapshot and a pending Unit 10 seller inquiry', async () => {
+  const { store } = await learningConnection();
+  bilingualInventory(store);
+  for (const { lesson } of foundationsUnits('sv').flatMap(({ lessons }) => lessons))
+    walkLesson(store.course, store.course.begin('sv', lesson.id), () => false, true);
+  const completed = await createBackup(prefs());
+  if (completed.header.version !== 5) throw Error('Expected backup envelope v5');
+  const staged = (await pick(completed.file.uri))!;
+  const old = await packageSnapshot(staged.db, {
+    ...completed.header,
+    courseRevisions: { fi: 9, sv: 9 },
+  });
+  const historical = (await pick(old.file.uri))!;
+  expect(historical.courseRevisionChanged).toBe(true);
+  await freshTarget(null);
+  await restoreBackup(historical, prefs());
+  const restored = await learningConnection();
+  const course = restored.store.course;
+  const evidence = course.foundationsEvidence('sv');
+  expect(evidence).toHaveLength(8);
+  expect(course.foundationsComplete('sv')).toBe(true);
+  const units = unitLessons('sv', 'unit.choosing-goods');
+  expect(course.recommended('sv').lesson.id).toBe(units[0].lesson.id);
+  for (const { lesson } of units.slice(0, -1))
+    walkLesson(course, course.begin('sv', lesson.id));
+  const { lesson } = units.at(-1)!;
+  const inquiry = walkLesson(course, course.begin('sv', lesson.id), (a) =>
+    a.checkpoint.variant === 'listing-primary' && a.checkpoint.child === 1,
+  );
+  course.act(inquiry, { type: 'submit', raw: null });
+  const pending = course.current('sv', lesson.id)!;
+  expect(pending.checkpoint.pending).toBe(true);
+  const tables = [...cardsTables, ...courseTables, 'contextual_review', 'word_match', 'study_time'];
+  const before = inventory(restored.db, tables);
+  const candidate = (await pick((await createBackup(prefs())).file.uri))!;
+  expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 10 } });
+  await freshTarget(null);
+  await restoreBackup(candidate, prefs());
+  const final = await learningConnection();
+  expect(inventory(final.db, tables)).toEqual(before);
+  expect(final.store.course.current('sv', lesson.id)).toEqual(pending);
+  expect(final.store.course.foundationsEvidence('sv')).toEqual(evidence);
+  final.store.course.act(pending, { type: 'continue' });
+  const ready = final.store.course.current('sv', lesson.id)!;
+  expect(exerciseAt(lesson, ready.checkpoint.stepId, ready.checkpoint.child, ready.checkpoint.variant)?.stimulus)
+    .toBe('Ja, stolarna finns kvar.');
 });
