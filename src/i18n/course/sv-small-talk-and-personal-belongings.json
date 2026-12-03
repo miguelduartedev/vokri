@@ -1,0 +1,1042 @@
+{
+  "unitTitle": {
+    "sv": "Småprat och personliga saker",
+    "fi": "Pienet keskustelut ja omat tavarat"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Småprat och personliga saker",
+      "fi": "Pienet keskustelut ja omat tavarat"
+    },
+    "body": {
+      "sv": "Du kontrollerade ett namn, identifierade ägare och ordnade en överlämning.",
+      "fi": "Tarkistit nimen, tunnistit omistajat ja sovit tavaran luovutuksesta."
+    },
+    "independentTurns": {}
+  },
+  "lessons": {
+    "lesson.small-talk.open-a-conversation": {
+      "title": {
+        "sv": "Börja prata och kontrollera ett namn",
+        "fi": "Aloita keskustelu ja tarkista nimi"
+      },
+      "objective": {
+        "sv": "Be om en stavning som saknas och läs svaret.",
+        "fi": "Kysy puuttuvaa kirjoitusasua ja lue vastaus."
+      },
+      "completion": {
+        "sv": "Du övade på den här situationen i skrift.",
+        "fi": "Harjoittelit tätä tilannetta kirjallisesti."
+      },
+      "blocks": {
+        "step.small-talk.names": {
+          "pronounce": {
+            "translation": {
+              "sv": "How do you pronounce your first name? I’d like to say it correctly.",
+              "fi": "Miten äännät etunimesi? Haluaisin sanoa sen oikein."
+            }
+          }
+        },
+        "step.small-talk.spelling": {
+          "spell": {
+            "translation": {
+              "sv": "How do you spell your family name?",
+              "fi": "Miten sukunimesi kirjoitetaan?"
+            }
+          },
+          "written-awareness": {
+            "text": {
+              "sv": "Stavar handlar om hur namnet skrivs. Låt personen själv visa stavningen. Namnet i sig ger ingen säker uppgift om uttalet.",
+              "fi": "Stavar tarkoittaa kirjoitusasua. Henkilön oma vastaus kertoo kirjoitusasun. Pelkästä nimestä ei voi päätellä ääntämistä."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.small-talk.name-gap": {
+          "instruction": {
+            "sv": "Vilken uppgift saknas ännu?",
+            "fi": "Mikä tieto puuttuu vielä?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kim behöver efternamnets stavning.",
+              "fi": "Kim tarvitsee sukunimen kirjoitusasun."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          },
+          "choices": {}
+        },
+        "ex.small-talk.assemble-name-check": {
+          "instruction": {
+            "sv": "Bygg en vänlig fråga om hur förnamnet stavas.",
+            "fi": "Muodosta kohtelias kysymys etunimen kirjoitusasusta."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Efter hur kommer det finita verbet stavar.",
+              "fi": "Hur-sanan jälkeen tulee finiittiverbi stavar."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          }
+        },
+        "ex.small-talk.name-inquiry": {
+          "instruction": {
+            "sv": "Förnamnet står redan på kortet. Fråga efter efternamnets stavning.",
+            "fi": "Etunimi on jo kortissa. Kysy sukunimen kirjoitusasua."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du bad om stavningen som saknas.",
+              "fi": "Kysyit puuttuvaa kirjoitusasua."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          }
+        },
+        "ex.small-talk.name-reply": {
+          "instruction": {
+            "sv": "Vilken stavning ska stå på listan?",
+            "fi": "Mikä kirjoitusasu merkitään luetteloon?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det avslutande h:et hör till namnet i det här svaret.",
+              "fi": "Vastauksessa sukunimen loppuun kuuluu h."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          },
+          "choices": {}
+        },
+        "ex.small-talk.ask-how-to-say": {
+          "instruction": {
+            "sv": "Fråga Niki om förnamnets uttal. Skriv en svensk fråga.",
+            "fi": "Kysy Nikiltä etunimen ääntämisestä. Kirjoita ruotsinkielinen kysymys."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det här är en skriftlig fråga om uttal.",
+              "fi": "Tämä on kirjallinen kysymys ääntämisestä."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          }
+        }
+      },
+      "checkpoints": {
+        "step.small-talk.spelling-exchange": {
+          "heading": {
+            "sv": "Kontrollera namnet",
+            "fi": "Tarkista nimi"
+          },
+          "instruction": {
+            "sv": "Be först om uppgiften som saknas. Läs sedan svaret.",
+            "fi": "Kysy ensin puuttuvaa tietoa. Lue sitten kirjallinen vastaus."
+          },
+          "routes": {},
+          "repairs": {}
+        }
+      },
+      "senses": {
+        "step.small-talk.names": {
+          "sv-uttala-cb352bab": {
+            "sv": "säga namnet med rätt ljud",
+            "fi": "ääntää"
+          },
+          "sv-fornamn-556ddc1e": {
+            "sv": "personens givna namn",
+            "fi": "etunimi"
+          },
+          "sv-efternamn-5da1abc2": {
+            "sv": "personens familjenamn",
+            "fi": "sukunimi"
+          },
+          "sv-trivas-82f738a6": {
+            "sv": "känna sig hemma någonstans",
+            "fi": "viihtyä"
+          }
+        }
+      }
+    },
+    "lesson.small-talk.say-which-one-is-yours": {
+      "title": {
+        "sv": "Säg vilken som är din",
+        "fi": "Kerro, mikä on sinun"
+      },
+      "objective": {
+        "sv": "Välj ett fristående possessivt pronomen efter det underförstådda substantivet.",
+        "fi": "Valitse itsenäinen possessiivipronomini lauseesta pois jätetyn substantiivin mukaan."
+      },
+      "completion": {
+        "sv": "Du övade på den här situationen i skrift.",
+        "fi": "Harjoittelit tätä tilannetta kirjallisesti."
+      },
+      "blocks": {
+        "step.small-talk.shared-cups": {
+          "common-own": {
+            "translation": {
+              "sv": "Is that your cup? No, mine is over here.",
+              "fi": "Onko tuo sinun kuppisi? Ei, minun on tässä."
+            }
+          },
+          "common-note": {
+            "text": {
+              "sv": "Till en kopp passar min eller din även när koppen är underförstådd.",
+              "fi": "Muoto min tai din sopii sanaan en kopp myös silloin, kun sanaa ei toisteta."
+            }
+          }
+        },
+        "step.small-talk.independent-possessive": {
+          "neuter-own": {
+            "translation": {
+              "sv": "Is that your glass? Yes, mine is by the window.",
+              "fi": "Onko tuo sinun lasisi? Kyllä, minun lasini on ikkunan luona."
+            }
+          },
+          "plural-own": {
+            "translation": {
+              "sv": "Are those your keys? No, mine are over there.",
+              "fi": "Ovatko nuo sinun avaimesi? Eivät, minun ovat tuolla."
+            }
+          },
+          "plural-note": {
+            "text": {
+              "sv": "Använd mitt eller ditt till ett glas och mina eller dina till flera nycklar. Tänk först på substantivet.",
+              "fi": "Käytä muodosta ett glas muotoa mitt tai ditt. Useiden avainten kanssa käytetään muotoa mina tai dina. Päättele ensin substantiivi."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.small-talk.shared-room-reading": {
+          "instruction": {
+            "sv": "Vilken sak saknas fortfarande på hyllan?",
+            "fi": "Mikä tavara puuttuu edelleen hyllyltä?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kims glas står redan på hyllan. Noors flaska saknas.",
+              "fi": "Kimin lasi on jo hyllyllä. Noorin pullo puuttuu."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          },
+          "choices": {}
+        },
+        "ex.small-talk.independent-neuter": {
+          "instruction": {
+            "sv": "Någon frågar om ett glas. Svara ja och ange att det är ditt utan att upprepa substantivet.",
+            "fi": "Joku kysyy lasista (glas). Vastaa myöntävästi ja kerro omistavasi sen toistamatta substantiivia."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Mitt hör ihop med det underförstådda ett glas.",
+              "fi": "Mitt sopii pois jätettyyn sanaan ett glas."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Ja, det är min.": {
+                "sv": "Ägaren är tydlig. Använd mitt till glas.",
+                "fi": "Omistaja käy ilmi. Käytä lasista muotoa mitt."
+              }
+            }
+          }
+        },
+        "ex.small-talk.build-plural-reference": {
+          "instruction": {
+            "sv": "Svara att nycklarna som du äger ligger där. Utelämna substantivet.",
+            "fi": "Kerro, että omat avaimesi ovat tuolla. Jätä substantiivi pois."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Mina syftar på nycklarna.",
+              "fi": "Mina viittaa avaimiin."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          }
+        },
+        "ex.small-talk.independent-common": {
+          "instruction": {
+            "sv": "En vän frågar om koppen på bordet tillhör dig. Svara att koppen du äger står här. Utelämna substantivet.",
+            "fi": "Ystävä kysyy, onko pöydällä oleva kuppi sinun. Kerro, että omasi on tässä. Jätä substantiivi pois."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Min passar till det kända en-ordet.",
+              "fi": "Min sopii tilanteessa mainittuun en-sukuiseen sanaan."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.small-talk.shared-cups": {
+          "sv-kopp-28a3bcc6": {
+            "sv": "kopp",
+            "fi": "kuppi"
+          },
+          "sv-flaska-1e1c68b4": {
+            "sv": "flaska",
+            "fi": "pullo"
+          },
+          "sv-min-330c2d50": {
+            "sv": "som tillhör mig",
+            "fi": "minun"
+          },
+          "sv-din-c85aaa8e": {
+            "sv": "som tillhör dig",
+            "fi": "sinun"
+          },
+          "sv-gemensam-8c56a7f6": {
+            "sv": "som flera delar",
+            "fi": "yhteinen"
+          }
+        }
+      }
+    },
+    "lesson.small-talk.distinguish-the-two-owners": {
+      "title": {
+        "sv": "Säg vems sak någon tar",
+        "fi": "Kerro, kenen tavaran joku ottaa"
+      },
+      "objective": {
+        "sv": "Skilj personen som handlar från ägaren.",
+        "fi": "Erota toimija tavaran omistajasta."
+      },
+      "completion": {
+        "sv": "Du övade på den här situationen i skrift.",
+        "fi": "Harjoittelit tätä tilannetta kirjallisesti."
+      },
+      "blocks": {
+        "step.small-talk.owner-words": {
+          "belongs": {
+            "translation": {
+              "sv": "The jacket belongs to Lo.",
+              "fi": "Takki kuuluu Lolle."
+            }
+          }
+        },
+        "step.small-talk.same-owner": {
+          "own-jacket": {
+            "translation": {
+              "sv": "Mira picks up her own jacket.",
+              "fi": "Mira hakee oman takkinsa."
+            }
+          },
+          "other-owner": {
+            "text": {
+              "sv": "Lo har också en jacka. I nästa exempel syftar hennes på Lo. Mira är fortfarande den som hämtar.",
+              "fi": "Lollakin on takki. Seuraavassa esimerkissä hennes viittaa Loon. Hakijana on edelleen Mira."
+            }
+          },
+          "other-jacket": {
+            "translation": {
+              "sv": "Mira picks up Lo’s jacket.",
+              "fi": "Mira hakee Lon takin."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.small-talk.two-owners-reading": {
+          "instruction": {
+            "sv": "Vems jacka tar Mira först?",
+            "fi": "Kenen takin Mira ottaa ensin?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Mira hämtar Los jacka först. Mira handlar och Lo äger jackan.",
+              "fi": "Mira hakee ensin Lon takin. Mira on toimija ja Lo omistaja."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          },
+          "choices": {}
+        },
+        "ex.small-talk.whose-bottle": {
+          "instruction": {
+            "sv": "Mira hämtar en flaska som hon äger själv. Skriv vem som hämtar den och vem den tillhör. Välj formulering själv.",
+            "fi": "Mira hakee itselleen kuuluvan pullon. Kerro, kuka hakee pullon ja kuka sen omistaa. Valitse sanamuoto itse."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den som hämtar flaskan äger den också.",
+              "fi": "Pullon hakija on myös sen omistaja."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          }
+        },
+        "ex.small-talk.other-owner-probe": {
+          "instruction": {
+            "sv": "Lo äger koppen. Mira hämtar den. Skriv en mening med ett possessivt pronomen som syftar på Lo.",
+            "fi": "Kuppi kuuluu Lolle. Mira hakee sen. Kirjoita lause possessiivipronominilla, joka viittaa Loon."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hennes syftar här på Lo, som inte är subjekt.",
+              "fi": "Hennes viittaa Loon, joka ei ole lauseen subjekti."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Mira hämtar sin kopp.": {
+                "sv": "Sin skulle göra Mira till ägaren.",
+                "fi": "Sin tarkoittaisi, että kuppi on Miran."
+              }
+            }
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.small-talk.owner-words": {
+          "sv-sin-045b8ecd": {
+            "sv": "subjektets egen sak",
+            "fi": "tekijän oma"
+          },
+          "sv-hennes-8b4506ad": {
+            "sv": "som tillhör en tidigare nämnd kvinna",
+            "fi": "hänen, toisesta henkilöstä"
+          },
+          "sv-tillhora-97922940": {
+            "sv": "vara någons egendom",
+            "fi": "kuulua jollekulle"
+          },
+          "sv-agare-babdb44f": {
+            "sv": "person som äger något",
+            "fi": "omistaja"
+          }
+        }
+      }
+    },
+    "lesson.small-talk.match-possession-to-the-object": {
+      "title": {
+        "sv": "Böj possessivet efter saken",
+        "fi": "Valitse possessiivin muoto tavaran mukaan"
+      },
+      "objective": {
+        "sv": "Identifiera ägaren och välj form efter saken eller gruppen.",
+        "fi": "Tunnista omistaja ja valitse muoto tavaran tai tavaroiden mukaan."
+      },
+      "completion": {
+        "sv": "Du övade på den här situationen i skrift.",
+        "fi": "Harjoittelit tätä tilannetta kirjallisesti."
+      },
+      "blocks": {
+        "step.small-talk.all-forms": {
+          "found": {
+            "translation": {
+              "sv": "I found the bag by the table.",
+              "fi": "Löysin laukun pöydän luota."
+            }
+          }
+        },
+        "step.small-talk.reflexive-agreement": {
+          "own-glass": {
+            "translation": {
+              "sv": "Kim takes their own glass.",
+              "fi": "Kim ottaa oman lasinsa."
+            }
+          },
+          "own-keys": {
+            "translation": {
+              "sv": "Lo collects her own keys.",
+              "fi": "Lo hakee omat avaimensa."
+            }
+          },
+          "agreement-rule": {
+            "text": {
+              "sv": "Använd sin till en kopp, sitt till ett glas och sina till flera nycklar. Formen följer den sak som ägs.",
+              "fi": "Käytä en kopp -sanan kanssa sin, ett glas -sanan kanssa sitt ja monikon nycklar kanssa sina. Muoto määräytyy omistetun tavaran mukaan."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.small-talk.handover-note": {
+          "instruction": {
+            "sv": "Vilka saker hämtas före mötet?",
+            "fi": "Mitkä tavarat palautetaan omistajilleen ennen kokousta?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Lo hämtar nycklarna före mötet. Väskan och glaset hämtas senare.",
+              "fi": "Lo hakee avaimet ennen kokousta. Laukku ja lasi haetaan myöhemmin."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          },
+          "choices": {}
+        },
+        "ex.small-talk.build-plural-owned": {
+          "instruction": {
+            "sv": "Bygg meningen om att Sam hämtar nycklar som tillhör Sam.",
+            "fi": "Muodosta lause, jossa Sam hakee omat avaimensa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nycklarna är flera och tillhör Sam.",
+              "fi": "Avaimia on useita, ja ne kuuluvat Samille."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          }
+        },
+        "ex.small-talk.fresh-neuter-owned": {
+          "instruction": {
+            "sv": "Liv hämtar ett glas som Liv själv äger. Ordet glas är givet. Skriv om hämtningen med ett reflexivt possessivt pronomen.",
+            "fi": "Liv hakee oman lasinsa. Sana glas on annettu. Kirjoita luovutuksesta käyttäen refleksiivistä possessiivipronominia."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Sitt hör ihop med glas och Liv är ägaren.",
+              "fi": "Sitt sopii lasista kertovaan sanaan glas, ja Liv on omistaja."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Liv hämtar sin glas.": {
+                "sv": "Ägaren och saken är tydliga. Glas tar sitt.",
+                "fi": "Omistaja ja tavara ovat selvät. Lasista käytetään muotoa sitt."
+              }
+            }
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.small-talk.all-forms": {
+          "sv-sin-045b8ecd": {
+            "sv": "subjektets eget eller egna",
+            "fi": "tekijän oma tai omat"
+          },
+          "sv-nyckel-028224fb": {
+            "sv": "nycklar i plural",
+            "fi": "avaimet"
+          },
+          "sv-vaska-2d8807de": {
+            "sv": "väska",
+            "fi": "laukku"
+          },
+          "sv-hitta-0ef53e52": {
+            "sv": "finna",
+            "fi": "löytää"
+          }
+        }
+      }
+    },
+    "lesson.small-talk.return-a-misplaced-object": {
+      "title": {
+        "sv": "Lämna tillbaka en borttappad sak",
+        "fi": "Palauta hukattu tavara"
+      },
+      "objective": {
+        "sv": "Matcha ägare och sak, fråga var den hämtas och förmedla beskedet.",
+        "fi": "Yhdistä omistaja ja tavara, kysy hakupaikka ja välitä tieto luovutuksesta."
+      },
+      "completion": {
+        "sv": "Du övade på den här situationen i skrift.",
+        "fi": "Harjoittelit tätä tilannetta kirjallisesti."
+      },
+      "blocks": {},
+      "exercises": {
+        "ex.small-talk.shared-space-practice": {
+          "instruction": {
+            "sv": "Skriv tre till fem meningar till Ren. Rätta det äldre beskedet, ange var saken är och när den kan hämtas. Be om bekräftelse.",
+            "fi": "Kirjoita Renille ruotsiksi kolmesta viiteen virkettä. Korjaa aiempi käsitys, kerro tavaran nykyinen sijainti ja hakuaika. Pyydä vahvistus."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Jämför punkt för punkt.",
+              "fi": "Vertaa vastausta kohta kohdalta."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          },
+          "checklist": {
+            "owner": {
+              "sv": "Skilde jag på de två ägarna?",
+              "fi": "Erotinko kaksi omistajaa toisistaan?"
+            },
+            "where": {
+              "sv": "Angav jag var väskan finns nu?",
+              "fi": "Kerroinko laukun nykyisen sijainnin?"
+            },
+            "when": {
+              "sv": "Förklarade jag när väskan kan hämtas?",
+              "fi": "Kerroinko, milloin laukun voi hakea?"
+            },
+            "reply": {
+              "sv": "Bad jag om bekräftelse?",
+              "fi": "Pyysinkö vahvistusta?"
+            }
+          }
+        },
+        "ex.small-talk.belongings-primary-owner": {
+          "instruction": {
+            "sv": "Vilken ägare hämtar vilken sak?",
+            "fi": "Kuka omistaja hakee minkä tavaran?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Utgå från den angivna ägaren och saken som tillhör personen.",
+              "fi": "Käytä annettua omistajaa ja hänelle kuuluvaa tavaraa."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "b": {
+                "sv": "Mira hämtar en blå kopp.",
+                "fi": "Hakija on Mira, ja oikea tavara on en blå kopp."
+              },
+              "c": {
+                "sv": "Saken stämmer. Mira hämtar den.",
+                "fi": "Tavara on oikein. Hakija on Mira."
+              }
+            }
+          },
+          "choices": {}
+        },
+        "ex.small-talk.belongings-primary-ask": {
+          "instruction": {
+            "sv": "Fråga Mira var saken ska hämtas. Platsen saknas.",
+            "fi": "Kysy henkilöltä Mira, mistä tavara haetaan. Paikka puuttuu."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du frågade efter hämtplatsen.",
+              "fi": "Kysyit puuttuvaa hakupaikkaa."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          }
+        },
+        "ex.small-talk.belongings-primary-handover": {
+          "instruction": {
+            "sv": "Läs ägarens svar. Berätta för en kollega vem som hämtar vilken sak och var.",
+            "fi": "Lue omistajan vastaus. Kerro työtoverille, kuka hakee minkä tavaran ja mistä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Rätt ägare hämtar sin egen sak på den angivna platsen.",
+              "fi": "Oikea omistaja hakee oman tavaransa ilmoitetusta paikasta."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Mira hämtar sin kopp på kontoret.": {
+                "sv": "Ägaren och saken framgår. Kontrollera hämtplatsen.",
+                "fi": "Omistaja ja tavara ovat selvät. Tarkista hakupaikka."
+              },
+              "Mira hämtar sin kopp.": {
+                "sv": "Ägaren och saken framgår. Kontrollera hämtplatsen.",
+                "fi": "Omistaja ja tavara ovat selvät. Tarkista hakupaikka."
+              }
+            }
+          }
+        },
+        "ex.small-talk.belongings-primary-probe": {
+          "instruction": {
+            "sv": "Nya fakta: Dani hämtar nycklar som tillhör Dani själv. Använd ett reflexivt possessivt pronomen.",
+            "fi": "Uudet tiedot: Dani hakee itselleen kuuluvat avaimet (nycklar). Käytä refleksiivistä possessiivipronominia."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Possessivet böjs efter saken och syftar på subjektet.",
+              "fi": "Possessiivin muoto määräytyy tavaran mukaan, ja se viittaa subjektiin."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          }
+        },
+        "ex.small-talk.belongings-parallel-owner": {
+          "instruction": {
+            "sv": "Vilken ägare hämtar vilken sak?",
+            "fi": "Kuka omistaja hakee minkä tavaran?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Utgå från den angivna ägaren och saken som tillhör personen.",
+              "fi": "Käytä annettua omistajaa ja hänelle kuuluvaa tavaraa."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "b": {
+                "sv": "Noor hämtar ett glas.",
+                "fi": "Hakija on Noor, ja oikea tavara on ett glas."
+              },
+              "c": {
+                "sv": "Saken stämmer. Noor hämtar den.",
+                "fi": "Tavara on oikein. Hakija on Noor."
+              }
+            }
+          },
+          "choices": {}
+        },
+        "ex.small-talk.belongings-parallel-ask": {
+          "instruction": {
+            "sv": "Fråga Noor var saken ska hämtas. Platsen saknas.",
+            "fi": "Kysy henkilöltä Noor, mistä tavara haetaan. Paikka puuttuu."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du frågade efter hämtplatsen.",
+              "fi": "Kysyit puuttuvaa hakupaikkaa."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          }
+        },
+        "ex.small-talk.belongings-parallel-handover": {
+          "instruction": {
+            "sv": "Läs ägarens svar. Berätta för en kollega vem som hämtar vilken sak och var.",
+            "fi": "Lue omistajan vastaus. Kerro työtoverille, kuka hakee minkä tavaran ja mistä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Rätt ägare hämtar sin egen sak på den angivna platsen.",
+              "fi": "Oikea omistaja hakee oman tavaransa ilmoitetusta paikasta."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Noor hämtar sitt glas på kontoret.": {
+                "sv": "Ägaren och saken framgår. Kontrollera hämtplatsen.",
+                "fi": "Omistaja ja tavara ovat selvät. Tarkista hakupaikka."
+              },
+              "Noor hämtar sitt glas.": {
+                "sv": "Ägaren och saken framgår. Kontrollera hämtplatsen.",
+                "fi": "Omistaja ja tavara ovat selvät. Tarkista hakupaikka."
+              }
+            }
+          }
+        },
+        "ex.small-talk.belongings-parallel-probe": {
+          "instruction": {
+            "sv": "Nya fakta: Kim hämtar en väska som Kim själv äger. Använd ett reflexivt possessivt pronomen.",
+            "fi": "Uudet tiedot: Kim hakee itselleen kuuluvan laukun (väska). Käytä refleksiivistä possessiivipronominia."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Possessivet böjs efter saken och syftar på subjektet.",
+              "fi": "Possessiivin muoto määräytyy tavaran mukaan, ja se viittaa subjektiin."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          }
+        }
+      },
+      "checkpoints": {
+        "step.small-talk.return-checkpoint": {
+          "heading": {
+            "sv": "Lämna tillbaka saken",
+            "fi": "Palauta tavara"
+          },
+          "instruction": {
+            "sv": "Identifiera ägaren och saken och fråga sedan var den hämtas.",
+            "fi": "Tunnista omistaja ja tavara ja kysy sitten puuttuvaa hakupaikkaa."
+          },
+          "routes": {
+            "belongings-primary": {
+              "sv": "Miras kopp",
+              "fi": "Miran kuppi"
+            },
+            "belongings-parallel": {
+              "sv": "Noors glas",
+              "fi": "Noorin lasi"
+            }
+          },
+          "repairs": {}
+        }
+      },
+      "senses": {}
+    }
+  },
+  "references": {
+    "phrase.small-talk.spelling": {
+      "title": {
+        "sv": "Fråga om stavning",
+        "fi": "Kysy kirjoitusasua"
+      },
+      "meaning": {
+        "sv": "Fråga personen hur hen stavar sitt efternamn.",
+        "fi": "Kysy henkilöltä, miten hänen sukunimensä kirjoitetaan."
+      },
+      "lesson": "lesson.small-talk.open-a-conversation",
+      "step": "step.small-talk.spelling"
+    },
+    "grammar.small-talk.independent-possessive": {
+      "title": {
+        "sv": "Fristående possessiva pronomen",
+        "fi": "Itsenäiset possessiivipronominit"
+      },
+      "meaning": {
+        "sv": "Böj efter det underförstådda substantivet.",
+        "fi": "Valitse muoto pois jätetyn substantiivin mukaan."
+      },
+      "lesson": "lesson.small-talk.say-which-one-is-yours",
+      "step": "step.small-talk.independent-possessive"
+    },
+    "grammar.small-talk.same-owner": {
+      "title": {
+        "sv": "Ägande i samma sats",
+        "fi": "Omistaja samassa lauseessa"
+      },
+      "meaning": {
+        "sv": "Sin syftar på subjektet i den här satsen.",
+        "fi": "Sin viittaa saman lauseen subjektiin."
+      },
+      "lesson": "lesson.small-talk.distinguish-the-two-owners",
+      "step": "step.small-talk.same-owner"
+    },
+    "grammar.small-talk.reflexive-agreement": {
+      "title": {
+        "sv": "Böjning av sin, sitt och sina",
+        "fi": "Sin-, sitt- ja sina-muodot"
+      },
+      "meaning": {
+        "sv": "Subjektet avgör vem som äger saken. Saken avgör formen.",
+        "fi": "Subjekti kertoo omistajan. Omistetun asian suku ja luku määräävät muodon."
+      },
+      "lesson": "lesson.small-talk.match-possession-to-the-object",
+      "step": "step.small-talk.reflexive-agreement"
+    }
+  },
+  "vocabulary": {
+    "sv-uttala-cb352bab": {
+      "fi": {
+        "meaning": "ääntää; lausua"
+      }
+    },
+    "sv-fornamn-556ddc1e": {
+      "fi": {
+        "meaning": "etunimi"
+      }
+    },
+    "sv-efternamn-5da1abc2": {
+      "fi": {
+        "meaning": "sukunimi"
+      }
+    },
+    "sv-trivas-82f738a6": {
+      "fi": {
+        "meaning": "viihtyä"
+      }
+    },
+    "sv-kopp-28a3bcc6": {
+      "fi": {
+        "meaning": "kuppi"
+      }
+    },
+    "sv-flaska-1e1c68b4": {
+      "fi": {
+        "meaning": "pullo"
+      }
+    },
+    "sv-gemensam-8c56a7f6": {
+      "fi": {
+        "meaning": "yhteinen"
+      }
+    },
+    "sv-sin-045b8ecd": {
+      "fi": {
+        "meaning": "tekijän oma"
+      }
+    },
+    "sv-hennes-8b4506ad": {
+      "fi": {
+        "meaning": "hänen, toisesta henkilöstä"
+      }
+    },
+    "sv-tillhora-97922940": {
+      "fi": {
+        "meaning": "kuulua jollekulle"
+      }
+    },
+    "sv-agare-babdb44f": {
+      "fi": {
+        "meaning": "omistaja"
+      }
+    },
+    "sv-vaska-2d8807de": {
+      "fi": {
+        "meaning": "laukku"
+      }
+    },
+    "sv-hitta-0ef53e52": {
+      "fi": {
+        "meaning": "löytää"
+      }
+    }
+  }
+}

@@ -3,6 +3,7 @@ import { router } from 'expo-router';
 import { useSyncExternalStore } from 'react';
 import type { LearningLanguage } from '../domain/languages';
 import { finalFoundationsLesson, resolveLesson } from '../domain/course';
+import { confidenceExit } from '../domain/course/confidence';
 import { extensionExit } from '../domain/course/extension';
 import { useLearning } from '../learning/provider';
 
@@ -19,6 +20,8 @@ export function useLesson(language: LearningLanguage, lessonId?: string) {
         ? t('course.resumeLesson')
         : t('course.startLesson');
   function courseSummaryLabel() {
+    if (unit.lesson.id === confidenceExit.lessonId && store.course.confidenceComplete(language))
+      return t('course.viewConfidenceSummary');
     if (unit.lesson.id === extensionExit.lessonId && store.course.extensionComplete(language))
       return t('course.viewExtensionSummary');
     return unit.lesson.id === finalFoundationsLesson(language).lesson.id && store.course.foundationsComplete(language)

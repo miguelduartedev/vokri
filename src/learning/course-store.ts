@@ -1,4 +1,5 @@
-import { foundationsSamples, summarizeWritingSamples } from '../domain/course/foundations';
+import { confidenceExit, confidenceSamples } from '../domain/course/confidence';
+import { foundationsSamples, summarizeWritingSamples, writingSampleStatus } from '../domain/course/foundations';
 import { extensionExit, extensionSamples } from '../domain/course/extension';
 import type { Encounter } from '../domain/course/references';
 import { openingUnit, resolveLesson, courseLessons, courseUnits, foundationsUnits, finalFoundationsLesson, introductionForms, canResumeLesson } from '../domain/course';
@@ -107,14 +108,15 @@ export class CourseStore {
     return summarizeWritingSamples(foundationsSamples[language], this.completionOutcomes(finalFoundationsLesson(language)));
   }
 
-  private completedExtension(language: LearningLanguage) {
+  private completedStage(language: LearningLanguage, stageId: string,
+    requirements: { units: number; lessons: number; lessonId: string; opener: string; stations: readonly string[] }) {
     if (language !== 'sv') return undefined;
-    const groups = courseUnits(language).filter(({ stageId }) => stageId === 'stage.a1-everyday');
+    const groups = courseUnits(language).filter((unit) => unit.stageId === stageId);
     const lessons = groups.flatMap(({ lessons }) => lessons);
-    if (groups.length !== extensionExit.units || lessons.length !== extensionExit.lessons) return undefined;
+    if (groups.length !== requirements.units || lessons.length !== requirements.lessons) return undefined;
     const done = this.completed(language);
     const exit = lessons.at(-1)!;
-    if (exit.lesson.id !== extensionExit.lessonId || !lessons.every(({ lesson }) => done.has(lesson.id)))
+    if (exit.lesson.id !== requirements.lessonId || !lessons.every(({ lesson }) => done.has(lesson.id)))
       return undefined;
     const record = this.db.getAllSync<{ checkpoint: string }>(
       `SELECT a.checkpoint FROM course_completions c JOIN lesson_attempts a ON a.id=c.attemptId
@@ -123,10 +125,34 @@ export class CourseStore {
     )[0];
     if (!record) return undefined;
     const cursor = checkpointSchema.parse(JSON.parse(record.checkpoint));
-    const required = [extensionExit.opener, ...extensionExit.stations];
+    const required = [requirements.opener, ...requirements.stations];
     return !cursor.practice && required.every((id) =>
       cursor.acknowledged.includes(id) && exit.lesson.steps.some((step) => step.id === id && isCheckpointStation(step)),
     ) ? exit : undefined;
+  }
+
+  private completedExtension(language: LearningLanguage) {
+    return this.completedStage(language, 'stage.a1-everyday', extensionExit);
+  }
+
+  private completedConfidence(language: LearningLanguage) {
+    return this.completedStage(language, confidenceExit.stageId, confidenceExit);
+  }
+
+  confidenceComplete(language: LearningLanguage) {
+    return !!this.completedConfidence(language);
+  }
+
+  confidenceEvidence(language: LearningLanguage) {
+    const exit = this.completedConfidence(language);
+    if (!exit) return [];
+    const originals = exit.lesson.steps.filter(isCheckpointStation)
+      .filter(({ id }) => confidenceExit.stations.some((station) => station === id));
+    const exercises = new Set(originals.flatMap((step) => [...step.children, ...(step.parallel ?? [])]));
+    const outcomes = this.completionOutcomes(exit, exercises);
+    return confidenceSamples.map((sample) => ({
+      id: sample.id, status: writingSampleStatus(sample, outcomes.get(sample.turn)),
+    }));
   }
 
   extensionComplete(language: LearningLanguage) {
@@ -138,12 +164,13 @@ export class CourseStore {
     return exit ? summarizeWritingSamples(extensionSamples, this.completionOutcomes(exit)) : [];
   }
 
-  private completionOutcomes(unit: CourseUnit) {
+  private completionOutcomes(unit: CourseUnit, exercises?: ReadonlySet<string>) {
     const rows = this.db.getAllSync<{ exerciseId: string; outcome: string }>(
       'SELECT s.exerciseId,s.outcome FROM course_submissions s JOIN course_completions c ON c.attemptId=s.attemptId WHERE c.languageId=? AND c.courseId=? AND c.lessonId=? AND s.responseNumber=1',
       unit.language, unit.courseId, unit.lesson.id,
     );
     return new Map(rows.flatMap(({ exerciseId, outcome }) => {
+      if (exercises && !exercises.has(exerciseId)) return [];
       const turn = unit.lesson.exercises.find((exercise) => exercise.id === exerciseId)?.capability;
       return turn ? [[turn, outcomeSchema.parse(JSON.parse(outcome))] as const] : [];
     }));
@@ -323,8 +350,15 @@ export class CourseStore {
         "SELECT checkpoint FROM lesson_attempts WHERE languageId=? AND lessonId=? AND status='completed' AND json_extract(checkpoint,'$.stepId')=? ORDER BY rowid DESC LIMIT 1",
         language, lessonId, station.id,
       )[0] : undefined;
+      const firstConfidenceSitting = station && !previousStation && lessonId === confidenceExit.lessonId
+        ? this.db.getAllSync<{ checkpoint: string }>(
+          `SELECT a.checkpoint FROM course_completions c JOIN lesson_attempts a ON a.id=c.attemptId
+          WHERE c.languageId=? AND c.lessonId=?`, language, lessonId,
+        )[0]
+        : undefined;
+      const previous = previousStation ?? firstConfidenceSitting;
       const priorVariant = station
-        ? previousStation && checkpointSchema.parse(JSON.parse(previousStation.checkpoint)).variant
+        ? previous && checkpointSchema.parse(JSON.parse(previous.checkpoint)).variant
         : current?.checkpoint.variant;
       const route =
         final?.kind === 'checkpoint' && (practice || resumePractice)
@@ -588,7 +622,7 @@ export class CourseStore {
           if (index === lesson.steps.length - 1 || (step.kind === 'checkpoint' && step.station && cp.practice)) {
             status = 'completed';
             cp = { ...cp, pending: false, acknowledged, skipped };
-            if (!cp.practice && !parallelRoute(step, cp.variant))
+            if (!cp.practice && (!parallelRoute(step, cp.variant) || lesson.id === confidenceExit.lessonId))
               this.db.runSync(
                 'INSERT INTO course_completions VALUES(?,?,?,?,?,?)',
                 a.languageId,

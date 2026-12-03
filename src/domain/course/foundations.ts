@@ -25,25 +25,30 @@ export const foundationsSamples: Record<'fi' | 'sv', WritingSample[]> = {
   ],
 };
 
+export function writingSampleStatus(
+  { dimension, suppliedOpening }: Pick<WritingSample, 'dimension' | 'suppliedOpening'>,
+  outcome?: Outcome,
+) {
+  const result = dimension ? outcome?.dimensions?.[dimension] : outcome?.capability?.result;
+  const supported = outcome?.assisted || (dimension
+    ? outcome?.assistedDimensions?.includes(dimension)
+    : outcome?.assistedDimensions?.length);
+  if (outcome?.classification === 'not_sure' || (result === 'demonstrated' && (
+    suppliedOpening || supported || (outcome?.modality !== 'written_recognition' && outcome?.modality !== 'independent_retrieval')
+  ))) return 'With support';
+  if (result === 'demonstrated') return outcome?.modality === 'written_recognition'
+    ? 'Understood in writing' : 'Communicated independently in writing';
+  if (result === 'difficulty' || outcome?.classification === 'near' || outcome?.classification === 'conflict')
+    return 'Worth revisiting';
+  return 'Not yet verified';
+}
+
 export function summarizeWritingSamples(samples: WritingSample[], outcomes: ReadonlyMap<string, Outcome>) {
-  return samples.map(({ turn, task, dimension, suppliedOpening }) => {
-    const outcome = outcomes.get(turn);
-    const result = dimension ? outcome?.dimensions?.[dimension] : outcome?.capability?.result;
-    const supported = outcome?.assisted || (dimension
-      ? outcome?.assistedDimensions?.includes(dimension)
-      : outcome?.assistedDimensions?.length);
-    const label = outcome?.classification === 'not_sure' || (result === 'demonstrated' && (
-      suppliedOpening || supported || (outcome?.modality !== 'written_recognition' && outcome?.modality !== 'independent_retrieval')
-    ))
-      ? 'With support'
-      : result === 'demonstrated'
-        ? outcome?.modality === 'written_recognition' ? 'Understood in writing' : 'Communicated independently in writing'
-        : result === 'difficulty' || outcome?.classification === 'near' || outcome?.classification === 'conflict'
-          ? 'Worth revisiting'
-          : 'Not yet verified';
+  return samples.map((sample) => {
+    const outcome = outcomes.get(sample.turn);
     return {
-      label,
-      detail: outcome?.classification === 'not_sure' ? 'Model opened · ' + task : task,
+      label: writingSampleStatus(sample, outcome),
+      detail: outcome?.classification === 'not_sure' ? 'Model opened · ' + sample.task : sample.task,
     };
   });
 }

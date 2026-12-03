@@ -2230,7 +2230,7 @@ it('restores a revision-14 A2 course and a later self-assessed handover response
   const allTables = [...unrelated, ...courseTables];
   const before = inventory(db, allTables);
   const current = (await pick((await createBackup(prefs())).file.uri))!;
-  expect(current.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 16 } });
+  expect(current.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 17 } });
   await freshTarget(null);
   await restoreBackup(current, prefs());
   ({ db, store } = await learningConnection());
@@ -2246,8 +2246,9 @@ it('restores multilingual invitation work with the reply still withheld', async 
   let { db, store } = await learningConnection();
   bilingualInventory(store);
   const learnerTables = [...cardsTables, ...courseTables, 'contextual_review', 'word_match', 'study_time'];
-  const final = courseLessons('sv').at(-1)!;
-  for (const { lesson } of courseLessons('sv').slice(0, -1)) walkLesson(store.course, store.course.begin('sv', lesson.id));
+  const all = courseLessons('sv');
+  const final = unitLessons('sv', 'unit.invitation-replies').at(-1)!;
+  for (const { lesson } of all.slice(0, all.indexOf(final))) walkLesson(store.course, store.course.begin('sv', lesson.id));
   const { lesson } = final;
   const attempt = walkLesson(store.course, store.course.begin('sv', lesson.id),
     ({ checkpoint }) => checkpoint.variant === 'invite-primary');
@@ -2262,7 +2263,7 @@ it('restores multilingual invitation work with the reply still withheld', async 
     schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'dark', appLocale: 'fi', translationLanguage: 'en',
   }));
   const taken = (await pick((await createBackup(prefs())).file.uri))!;
-  expect(taken.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 16 },
+  expect(taken.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 17 },
     preferences: { appLocale: 'fi', translationLanguage: 'en' } });
   await freshTarget(null);
   await restoreBackup(taken, prefs());
@@ -2274,4 +2275,42 @@ it('restores multilingual invitation work with the reply still withheld', async 
   const { checkpoint } = store.course.current('sv', lesson.id)!;
   expect(exerciseAt(lesson, checkpoint.stepId, checkpoint.child, checkpoint.variant)?.stimulus)
     .toBe('Ja, 17.00 passar. Kan du ta med bröd?');
+}, 30_000);
+
+it('round-trips an A2 exit with a pending inquiry and keeps the original locale-independent route', async () => {
+  let { db, store } = await learningConnection();
+  bilingualInventory(store);
+  const learnerTables = [...cardsTables, ...courseTables, 'contextual_review', 'word_match', 'study_time'];
+  const all = courseLessons('sv');
+  for (const { lesson } of all.slice(0, -1)) walkLesson(store.course, store.course.begin('sv', lesson.id));
+  const { lesson } = all.at(-1)!;
+  const inquiry = walkLesson(store.course, store.course.begin('sv', lesson.id),
+    ({ checkpoint }) => checkpoint.stepId.endsWith('.confidence-inquiry') && checkpoint.child === 1);
+  const raw = 'När ses vi?';
+  store.course.draft(inquiry, raw);
+  store.course.act(store.course.current('sv', lesson.id)!, { type: 'submit', raw });
+  const pending = store.course.current('sv', lesson.id)!;
+  const before = inventory(db, learnerTables);
+  const reports = [store.course.foundationsEvidence('sv'), store.course.extensionEvidence('sv')];
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify({
+    schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'dark', appLocale: 'fi', translationLanguage: 'en',
+  }));
+  const taken = (await pick((await createBackup(prefs())).file.uri))!;
+  expect(taken.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 17 },
+    preferences: { appLocale: 'fi', translationLanguage: 'en' } });
+  await freshTarget(null);
+  await restoreBackup(taken, prefs());
+  ({ db, store } = await learningConnection());
+  expect(inventory(db, learnerTables)).toEqual(before);
+  expect(store.course.current('sv', lesson.id)).toEqual(pending);
+  expect([store.course.foundationsEvidence('sv'), store.course.extensionEvidence('sv')]).toEqual(reports);
+  expect(store.course.confidenceComplete('sv')).toBe(false);
+  store.course.act(pending, { type: 'continue' });
+  const restored = store.course.current('sv', lesson.id)!;
+  const { checkpoint } = restored;
+  expect(checkpoint.variant).toBe('a2-confidence-primary');
+  expect(exerciseAt(lesson, checkpoint.stepId, checkpoint.child, checkpoint.variant)?.stimulus)
+    .toBe('Vi ses i rum 2 klockan 17.10, inte 15.45.');
+  expect(walkLesson(store.course, restored).status).toBe('completed');
+  expect(store.course.confidenceComplete('sv')).toBe(true);
 }, 30_000);
