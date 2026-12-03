@@ -1,0 +1,4079 @@
+{
+  "unitTitle": {
+    "sv": "Mat och mängder",
+    "fi": "Ruoka ja määrät"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Mat och mängder",
+      "fi": "Ruoka ja määrät"
+    },
+    "body": {
+      "sv": "Du övade på att begära en drink, att fråga om ett pris, att känna igen grundbelopp och att be om att få betala med kort. Du kan gå tillbaka till de undervisningsformulär som finns i biblioteket.",
+      "fi": "Harjoittelit drinkin pyytämistä, hinnan kysymistä, perusmäärien tunnistamista ja maksupyynnön tekemistä kortilla. Kirjastossa voit käydä tutustumassa opetettuihin lomakkeisiin."
+    }
+  },
+  "lessons": {
+    "lesson.food-and-quantities.coffee-tea-water": {
+      "title": {
+        "sv": "Kaffe, te och vatten",
+        "fi": "Kahvi, tee ja vesi"
+      },
+      "objective": {
+        "sv": "Känn igen fyra drycker och använd haluan med deras partitivformer.",
+        "fi": "Tunnista neljä juomaa ja käytä niiden partitiivimuotoja rakenteessa haluan."
+      },
+      "completion": {
+        "sv": "Du övade på att namnge kaffe, te, vatten och mjölk, och bad om kaffe med **Haluan kahvia**. Nästa du har ll träffa några vardagliga livsmedel.",
+        "fi": "Harjoittelit kahvin, teen, veden ja maidon nimeämistä ja kahvin pyytämistä **Haluan kahvia** Seuraavana ll tapaa muutama arkiruoka."
+      },
+      "completionHeading": {
+        "sv": "Din första drinkförfrågan.",
+        "fi": "Ensimmäinen juomapyyntösi."
+      },
+      "blocks": {
+        "step.food-and-quantities.coffee-tea-water.opening": {
+          "text-your-first-drink-request-you-already-know-haluan-i-want-and-kiitos-t": {
+            "text": {
+              "sv": "**Din första drinkförfrågan.** Du vet redan Haluan (jag vill) och Kiitos (tack). Lär dig nu fyra vanliga drycker och de formulär som används när du ber om en mängd av dem.",
+              "fi": "**Ensimmäinen drinkkipyyntösi.** Tiedät jo, että Haluan ja Kiitos (kiitos). Opi nyt neljä yleistä juomaa ja lomakkeet, joita käytetään kysyttäessä niiden määrää."
+            }
+          }
+        },
+        "step.food-and-quantities.coffee-tea-water.coffee-tea": {
+          "text-kahvi-coffee-tee-tea-in-a-request-for-an-unspecified-amount-you-will": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**kahvi** — {{0}}; **tee** — {{1}} In a request for an unspecified amount, you will often use **kahvia** (coffee) or **teetä** (tea). They don't change in exactly the same way.",
+                "sv": "**kahvi** — {{0}}; **tee** — {{1}} I en begäran om ett ospecificerat belopp, kommer du ofta att använda **kahvia** (kaffe) eller **teetä** Det gör de. t Förändringar på exakt samma sätt.",
+                "fi": "**kahvi** — {{0}}; **tee** — {{1}} Määrittelemättömän summan hakemisessa käytetään usein **kahvia** (kahvi) tai **teetä** (tee). t muutos aivan samalla tavalla."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "coffee",
+                  "sv": "kaffe"
+                },
+                "1": {
+                  "en": "tea.",
+                  "sv": "Te."
+                }
+              }
+            }
+          }
+        },
+        "step.food-and-quantities.coffee-tea-water.water-milk": {
+          "text-vesi-water-maito-milk-the-taught-request-forms-are-vetta-and-maitoa": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**vesi** — {{0}}; **maito** — {{1}} The taught request forms are **vettä** and **maitoa**. Notice especially **vesi → vettä**: you can't make this form by simply adding a letter to the dictionary word.",
+                "sv": "**vesi** — {{0}}; **maito** — {{1}} De lärda blanketterna är **vettä** och **maitoa**. Observera särskilt **vesi → vettä**: du kan ' t göra detta formulär genom att helt enkelt lägga till ett brev till ordboken ord.",
+                "fi": "**vesi** — {{0}}; **maito** — {{1}} Opetetut hakulomakkeet ovat **vettä** sekä **maitoa**. Huomaa erityisesti **vesi → vettä**: voit\" t tee tämä lomake yksinkertaisesti lisäämällä kirjain sanakirjan sanaan."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "water",
+                  "sv": "vatten"
+                },
+                "1": {
+                  "en": "milk.",
+                  "sv": "mjölk."
+                }
+              }
+            }
+          }
+        },
+        "step.food-and-quantities.coffee-tea-water.partitive": {
+          "text-the-practical-partitive-finnish-often-uses-a-special-noun-form-for-a": {
+            "text": {
+              "sv": "**Partitiv för mängder.** På finska står ord för mat och dryck ofta i partitiv när mängden är obestämd. Lär dig **kahvia, teetä, vettä, maitoa**. Engelska behöver inte alltid ordet ”some” i samma läge. Öva på de här exemplen innan du går vidare till andra sätt att använda partitiv.",
+              "fi": "**Partitiivi määrän ilmauksissa.** Suomessa ruoka- ja juomasana on usein partitiivissa, kun määrää ei ole rajattu. Opettele **kahvia, teetä, vettä, maitoa**. Englannissa ei aina käytetä vastaavassa tilanteessa sanaa ”some”. Tässä harjoitellaan näitä esimerkkejä, muihin käyttötapoihin palataan myöhemmin."
+            }
+          }
+        },
+        "step.food-and-quantities.coffee-tea-water.request-phrase": {
+          "text-haluan-kahvia-i-want-coffee-this-extends-the-familiar-haluan-pattern": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Haluan kahvia.** — {{0}} This extends the familiar **Haluan …** pattern. “To ask for water with the same structure, you can say **Haluan vettä.** Keep the forms kahvia and vettä in these taught requests.”",
+                "sv": "**Haluan kahvia.** — {{0}} Detta utökar den välkända **Haluan …** mönstret. på begäran om vatten med samma struktur, kan du säga ** Haluan vettä.** Behåll blanketterna kahvia och vettä i dessa lärda förfrågningar.",
+                "fi": "**Haluan kahvia.** – {{0}} Tämä laajentaa tuttua **Haluan …** -mallia. Kysyäksesi vettä, jossa on sama rakenne, voit sanoa ** Haluan vettä.** Pidä lomakkeet kahvia ja vettä näissä opetetuissa pyynnöissä."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "I want coffee.",
+                  "sv": "Jag vill ha kaffe."
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.food-and-quantities.coffee-tea-water.recognise-kahvi-tee": {
+          "stimulus": {
+            "sv": "Två kanoniska ordlista substantiv."
+          },
+          "instruction": {
+            "sv": "Para ihop de två finska dryckesorden med deras betydelser.",
+            "fi": "Yhdistä kaksi suomen juomasanaa merkityksiinsä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kahvi är kaffe; tee är te.",
+              "fi": "Kahvi on kahvia, tee on teetä."
+            },
+            "specific": {
+              "kahvi": {
+                "sv": "Kahvi betyder kaffe.",
+                "fi": "Kahvi tarkoittaa kahvia."
+              },
+              "tee": {
+                "sv": "Tee betyder te.",
+                "fi": "Tee tarkoittaa teetä."
+              }
+            }
+          },
+          "pairs": {
+            "kahvi": {
+              "feedback": {
+                "sv": "Kahvi betyder kaffe.",
+                "fi": "Kahvi tarkoittaa kahvia."
+              },
+              "rightText": {
+                "sv": "kaffe"
+              }
+            },
+            "tee": {
+              "feedback": {
+                "sv": "Tee betyder te.",
+                "fi": "Tee tarkoittaa teetä."
+              },
+              "rightText": {
+                "sv": "te"
+              }
+            }
+          },
+          "instructionWithSwedishCounterpart": "Match the two Finnish drink names to their meanings."
+        },
+        "ex.food-and-quantities.coffee-tea-water.recognise-vesi-maito": {
+          "stimulus": {
+            "sv": "Ordboksformer, inte partiver."
+          },
+          "instruction": {
+            "sv": "Matcha dessa två finska substantiv med deras innebörd.",
+            "fi": "Sovita nämä kaksi suomalaista juomasanaa niiden merkityksiin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vesi är vatten, maito är mjölk.",
+              "fi": "Vesi on vettä, maito on maitoa."
+            },
+            "specific": {
+              "vesi": {
+                "sv": "Med Vesi avses vatten.",
+                "fi": "Vesi tarkoittaa vettä."
+              },
+              "maito": {
+                "sv": "Med Maito avses mjölk.",
+                "fi": "Maito tarkoittaa maitoa."
+              }
+            }
+          },
+          "pairs": {
+            "vesi": {
+              "feedback": {
+                "sv": "Med Vesi avses vatten.",
+                "fi": "Vesi tarkoittaa vettä."
+              },
+              "rightText": {
+                "sv": "vatten"
+              }
+            },
+            "maito": {
+              "feedback": {
+                "sv": "Med Maito avses mjölk.",
+                "fi": "Maito tarkoittaa maitoa."
+              },
+              "rightText": {
+                "sv": "mjölk"
+              }
+            }
+          }
+        },
+        "ex.food-and-quantities.coffee-tea-water.choose-kahvia": {
+          "feedback": {
+            "correct": {
+              "sv": "Haluan kahvia använder den lärda partitiva formen.",
+              "fi": "Haluan kahvia käyttää opetettua partitiivista muotoa."
+            },
+            "notSure": {
+              "sv": "Använd kahvia efter Haluan.",
+              "fi": "Käytä kahvia Haluan jälkeen."
+            },
+            "specific": {
+              "a": {
+                "sv": "Kahvi är grundformen; använd kahvia i denna begäran.",
+                "fi": "Kahvi on perusmuoto; käytä kahvia tässä pyynnössä."
+              },
+              "c": {
+                "sv": "Kahvissa är ett lokaliseringsformulär, inte det formulär som används i denna begäran.",
+                "fi": "Kahvissa on sijaintilomake, ei tässä pyynnössä käytetty lomake."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which is the taught form used in ‘I want coffee’?",
+            "swedish": "Vilken är den lärda blanketten som används i \"Jag vill ha kaffe\"?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.food-and-quantities.coffee-tea-water.match-drink-partitives": {
+          "stimulus": {
+            "sv": "Alla fyra former ges; de engelska glossar namn distinkta drycker."
+          },
+          "instruction": {
+            "sv": "Para ihop varje finsk dryckesform med rätt betydelse i en beställning.",
+            "fi": "Yhdistä jokainen juomasanan muoto sen merkitykseen tilaustilanteessa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kahvia är kaffe, teetä te, vettä vatten och maitoa mjölk i dessa önskemål.",
+              "fi": "Kahvia on kahvia, teetä teetä, vettä vettä ja maitoa maitoa näissä pyynnöissä."
+            },
+            "specific": {
+              "kahvia": {
+                "sv": "Kahvia betyder kaffe i denna begäran.",
+                "fi": "Kahvia tarkoittaa tässä pyynnössä kahvia."
+              },
+              "teetä": {
+                "sv": "Teetä betyder te i denna begäran.",
+                "fi": "Teetä tarkoittaa tässä pyynnössä teetä."
+              },
+              "vettä": {
+                "sv": "Med Vettä avses vatten.",
+                "fi": "Vettä tarkoittaa vettä."
+              },
+              "maitoa": {
+                "sv": "Med Maitoa avses mjölk.",
+                "fi": "Maitoa tarkoittaa maitoa."
+              }
+            }
+          },
+          "pairs": {
+            "kahvi": {
+              "feedback": {
+                "sv": "Kahvia betyder kaffe i denna begäran.",
+                "fi": "Kahvia tarkoittaa tässä pyynnössä kahvia."
+              },
+              "confirmation": {
+                "sv": "kahvia – kaffe – ansökningsformulär",
+                "fi": "kahvia – kahvi – pyyntölomake"
+              },
+              "rightText": {
+                "sv": "kaffe – ansökningsformulär"
+              }
+            },
+            "tee": {
+              "feedback": {
+                "sv": "Teetä betyder te i denna begäran.",
+                "fi": "Teetä tarkoittaa tässä pyynnössä teetä."
+              },
+              "confirmation": {
+                "sv": "teetä – te – ansökningsblankett",
+                "fi": "teetä – tee – pyyntölomake"
+              },
+              "rightText": {
+                "sv": "Te – ansökningsformulär"
+              }
+            },
+            "vesi": {
+              "feedback": {
+                "sv": "Med Vettä avses vatten.",
+                "fi": "Vettä tarkoittaa vettä."
+              },
+              "confirmation": {
+                "sv": "vettä – vatten – ansökningsformulär",
+                "fi": "vettä – vesi – pyyntölomake"
+              },
+              "rightText": {
+                "sv": "vatten – ansökningsformulär"
+              }
+            },
+            "maito": {
+              "feedback": {
+                "sv": "Med Maitoa avses mjölk.",
+                "fi": "Maitoa tarkoittaa maitoa."
+              },
+              "confirmation": {
+                "sv": "maitoa — Mjölk — Ansökningsblankett",
+                "fi": "maitoa – maito – pyyntölomake"
+              },
+              "rightText": {
+                "sv": "Mjölk – formulär för ansökan"
+              }
+            }
+          },
+          "instructionWithSwedishCounterpart": "Match each taught drink form to the correct meaning in a drink request."
+        },
+        "ex.food-and-quantities.coffee-tea-water.recall-kahvi": {
+          "stimulus": {
+            "sv": "Kaffe – ordboksform"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kahvi är grundformen; kahvia visas i den lärda begäran.",
+              "fi": "Kahvi on perusmuoto; kahvia esiintyy opetuspyynnössä."
+            },
+            "other": {
+              "sv": "Skriv kahvi. Kahvia är den partiska formen.",
+              "fi": "Kirjoita kahvi. Kahvia on puolueellinen muoto."
+            },
+            "near": {
+              "kahvia": {
+                "sv": "Detta ber om ordboken substantiv kahvi, inte begäran formuläret.",
+                "fi": "Tässä pyydetään sanakirjan substantiivia kahvi eikä hakulomaketta."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary word for coffee, not the request form.",
+            "swedish": "Skriv det finska ordet i grundform för kaffe, inte ansökningsblanketten.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.coffee-tea-water.recall-tee": {
+          "stimulus": {
+            "sv": "Te – ordboksform"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Tee är te; teetä är en begäran formulär.",
+              "fi": "Tee on teetä, teetä on hakulomake."
+            },
+            "other": {
+              "sv": "Skriv tee, inte teetä för grundformen.",
+              "fi": "Kirjoita tee, älä teetä sanakirjalomakkeeseen."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary word for tea.",
+            "swedish": "Skriv det finska ordordet för te.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.coffee-tea-water.recall-vesi": {
+          "stimulus": {
+            "sv": "vatten – ordbok"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vesi betyder vatten, vettä är en annan form av samma substantiv.",
+              "fi": "Vesi tarkoittaa vettä; vettä on eri muoto samasta substantiivista."
+            },
+            "other": {
+              "sv": "Skriv vesi. Begäran är vettä.",
+              "fi": "Kirjoita vesi. Pyyntölomake on vettä."
+            },
+            "near": {
+              "vettä": {
+                "sv": "Vettä är ansökningsblanketten; grundformen är vesi.",
+                "fi": "Vettä on hakulomake, sanakirja on vesi."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary word for water.",
+            "swedish": "Skriv det finska ordet i grundform för vatten.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.coffee-tea-water.recall-maito": {
+          "stimulus": {
+            "sv": "Mjölk – ordboksform"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Med Maito avses mjölk.",
+              "fi": "Maito tarkoittaa maitoa."
+            },
+            "other": {
+              "sv": "Skriv maito, inte maitoa för grundformen.",
+              "fi": "Kirjoita maito, älä maitoa sanakirjalomakkeeseen."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary word for milk.",
+            "swedish": "Skriv det finska ordet i grundform för mjölk.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.coffee-tea-water.build-haluan-kahvia": {
+          "stimulus": {
+            "sv": "Jag vill ha kaffe."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Haluan kahvia. är en fullständig lärarförfrågan.",
+              "fi": "Haluan kahvia on täydellinen opetuspyyntö."
+            },
+            "other": {
+              "sv": "Använd Haluan först, sedan kahvia.",
+              "fi": "Käytä ensin Haluan ja sitten kahvia."
+            }
+          },
+          "cue": {
+            "english": "Use the two supplied tiles to say ‘I want coffee’.",
+            "swedish": "Använd de två brickorna för att säga \"Jag vill ha kaffe\".",
+            "instructionEnglish": "Arrange the words."
+          },
+          "instruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          },
+          "cueInstruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          }
+        },
+        "ex.food-and-quantities.coffee-tea-water.recognise-teeta": {
+          "stimulus": {
+            "sv": "Jag vill ha te."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Haluan teetä använder rätt undervisning partitiv.",
+              "fi": "Haluan teetä käyttää oikeaa opetettua puoluetta."
+            },
+            "notSure": {
+              "sv": "Använd teetä.",
+              "fi": "Käytä teetä."
+            },
+            "specific": {
+              "b": {
+                "sv": "Tee är grundformen; använd teetä här.",
+                "fi": "Tee on perusmuoto; käytä teetä tässä."
+              },
+              "c": {
+                "sv": "Teessä betyder i te, inte dryckesblanketten.",
+                "fi": "Teessä tarkoitetaan teetä, ei juomapyyntölomaketta."
+              }
+            }
+          },
+          "cue": {
+            "english": "What is the correct taught form for tea in the request Haluan ___?",
+            "swedish": "Vad är rätt undervisningsformulär för te i begäran Haluan _____?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.food-and-quantities.coffee-tea-water.build-water": {
+          "stimulus": {
+            "sv": "Jag vill ha vatten."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Haluan vettä. använder den korrekta begäran blanketten vesi.",
+              "fi": "Haluan vettä käyttää oikeaa hakulomaketta vesi."
+            }
+          },
+          "cue": {
+            "english": "Arrange the two taught forms to say ‘I want water’.",
+            "swedish": "Ordna de två undervisningsformulären för att säga \"Jag vill ha vatten\".",
+            "instructionEnglish": "Arrange the words."
+          },
+          "instruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          },
+          "cueInstruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          }
+        },
+        "ex.food-and-quantities.coffee-tea-water.checkpoint-coffee-request": {
+          "stimulus": {
+            "sv": "Jag vill ha kaffe."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Haluan kahvia. är användbar på ett café; senare kommer du att lära dig en mjukare artig version.",
+              "fi": "Haluan kahvia on hyödyllinen kahvilassa. Myöhemmin opit pehmeämmän kohteliaisuuden version."
+            },
+            "other": {
+              "sv": "Skriv Haluan kahvia; kaffeformen är kahvia.",
+              "fi": "Kirjoita Haluan kahvia, kahvin muodossa on kahvia."
+            },
+            "near": {
+              "haluan kahvi": {
+                "sv": "Efter Haluan, använda kahvia för denna begäran, inte kahvi.",
+                "fi": "Kun Haluan on käytetty kahvia:ta, ei kahvi:a."
+              }
+            }
+          },
+          "cue": {
+            "english": "Without tiles, type the complete Finnish sentence ‘I want coffee’.",
+            "swedish": "Skriv hela finska meningen \"Jag vill ha kaffe\".",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.coffee-tea-water.checkpoint-water-form": {
+          "stimulus": {
+            "sv": "Välj ansökningsblanketten för vatten."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vettä är den lärda partitiven av vesi.",
+              "fi": "Vettä on vesi: n opetettu osapuoli."
+            },
+            "notSure": {
+              "sv": "Använd vettä.",
+              "fi": "Käytä vettä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Vesi är grundformen, inte det lärda formuläret för begäran.",
+                "fi": "Vesi on sanakirja, ei opetettu hakulomake."
+              },
+              "c": {
+                "sv": "Vete är inte rätt beställningsformulär; skriv vettä med dubbel t och ä.",
+                "fi": "Vete ei ole oikea hakulomake; kirjoita vettä tuplalla t ja ä."
+              }
+            }
+          },
+          "cue": {
+            "english": "In a request for an unspecified amount of water, which form is correct?",
+            "swedish": "I en begäran om en ospecificerad mängd vatten, vilken form är korrekt?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.food-and-quantities.coffee-tea-water.checkpoint": {
+          "heading": {
+            "sv": "En drink på finska.",
+            "fi": "Suomalainen drinkki."
+          },
+          "instruction": {
+            "sv": "Kom ihåg en komplett kaffeförfrågan, sedan känna igen rätt vattenform.",
+            "fi": "Muista täydellinen kahvipyyntö ja tunnista sitten oikea vesimuoto."
+          }
+        }
+      },
+      "senses": {
+        "step.food-and-quantities.coffee-tea-water.coffee-tea": {
+          "[\"vocab.kahvi\",\"kahvi\",\"coffee\"]": {
+            "sv": "kaffe"
+          },
+          "[\"vocab.kahvi\",\"kahvia\",\"coffee in an unspecified amount\"]": {
+            "sv": "kaffe i en ospecificerad mängd"
+          },
+          "[\"vocab.tee\",\"tee\",\"tea\"]": {
+            "sv": "te"
+          },
+          "[\"vocab.tee\",\"teetä\",\"tea in an unspecified amount\"]": {
+            "sv": "te i en ospecificerad mängd"
+          }
+        },
+        "step.food-and-quantities.coffee-tea-water.water-milk": {
+          "[\"vocab.vesi\",\"vesi\",\"water\"]": {
+            "sv": "vatten"
+          },
+          "[\"vocab.vesi\",\"vettä\",\"water in an unspecified amount\"]": {
+            "sv": "vatten i en ospecificerad mängd"
+          },
+          "[\"vocab.maito\",\"maito\",\"milk\"]": {
+            "sv": "mjölk"
+          },
+          "[\"vocab.maito\",\"maitoa\",\"milk in an unspecified amount\"]": {
+            "sv": "mjölk i en ospecificerad mängd"
+          }
+        },
+        "step.food-and-quantities.coffee-tea-water.partitive": {
+          "[\"grammar.partitive-food-drinks\",\"kahvi → kahvia · vesi → vettä\",\"Requesting an amount of food or drink\"]": {
+            "sv": "Begära en mängd mat eller dryck"
+          }
+        },
+        "step.food-and-quantities.coffee-tea-water.request-phrase": {
+          "[\"phrase.haluan-kahvia\",\"Haluan kahvia.\",\"I want coffee.\"]": {
+            "sv": "Jag vill ha kaffe."
+          }
+        }
+      }
+    },
+    "lesson.food-and-quantities.food-you-use": {
+      "title": {
+        "sv": "Mat i vardagen",
+        "fi": "Arkipäivän ruokasanastoa"
+      },
+      "objective": {
+        "sv": "Namnge fyra vanliga livsmedel och känn igen sex andra ord för mat, hunger och törst.",
+        "fi": "Nimeä neljä arkista ruokasanaa ja tunnista kuusi muuta ruokaan, nälkään ja janoon liittyvää sanaa."
+      },
+      "completion": {
+        "sv": "Du övade på att namnge mat, bröd, lunch och ett äpple. Du träffade också orden för kyckling, fisk, potatis, banan, hunger och törst.",
+        "fi": "Te harjoititte ruoan, leivän, lounaan ja omenan nimeämistä. Te tapasitte myös kanan, kalan, perunan, banaanin, nälän ja janon sanat."
+      },
+      "completionHeading": {
+        "sv": "Varje dag mat.",
+        "fi": "Jokapäiväisiä ruokia."
+      },
+      "blocks": {
+        "step.food-and-quantities.food-you-use.opening": {
+          "text-a-few-foods-worth-knowing-you-have-drinks-now-add-food-bread-lunch-a": {
+            "text": {
+              "sv": "**Ett par matvaror värda att veta.** Du har drinkar. Lägg nu till mat, bröd, lunch och ett äpple, plus några andra saker du kan känna igen på ett café eller butiksmeny.",
+              "fi": "Lisää nyt ruokaa, leipää, lounas ja omena sekä muutama muu asia, jotka voit tunnistaa kahvilan tai myymälän ruokalistalta."
+            }
+          }
+        },
+        "step.food-and-quantities.food-you-use.food-bread": {
+          "text-ruoka-food-in-general-leipa-bread-when-asking-for-an-unspecified-amo": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**ruoka** — {{0}} **leipä** — {{1}} “When asking for an unspecified amount, the useful forms are **ruokaa** and **leipää**. The long vowels and final ä in leipää matter.”",
+                "sv": "**ruoka** — {{0}} **leipä** — {{1}} på begäran om ett ospecificerat belopp, är de användbara formulären ** ruokaa ** och ** leipää **. De långa vokalerna och finalen ä i leipää materia...............................................................................................",
+                "fi": "**ruoka** — {{0}} **leipä** — {{1}} \"Kun pyydetään määrittelemätöntä summaa, hyödylliset lomakkeet ovat ruokaa ** ja ** leipää Pitkät vokaalit ja finaali ä in leipää Asiaa."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "food, in general.",
+                  "sv": "Mat, i allmänhet."
+                },
+                "1": {
+                  "en": "bread.",
+                  "sv": "bröd."
+                }
+              }
+            }
+          }
+        },
+        "step.food-and-quantities.food-you-use.lunch-apple": {
+          "text-lounas-lunch-a-meal-omena-apple-a-fruit-the-taught-partitive-forms-a": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**lounas** — {{0}} **omena** — {{1}} “The taught partitive forms are **lounasta** and **omenaa**. These are supplied forms, not an invitation to invent other noun cases.”",
+                "sv": "**lounas** — {{0}} **omena** — {{1}} och de lärda partitivformerna är ** lounasta ** och ** omenaa **. Dessa är levererade blanketter, inte en inbjudan att uppfinna andra substantiv fall.",
+                "fi": "**lounas** – {{0}} – **omena** – {{1}} Opetetut puolueelliset lomakkeet ovat ** lounasta ** ja ** omenaa **. Nämä ovat toimitettuja lomakkeita, eivät kehotusta keksiä muita substantiivijuttuja."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "lunch (a meal).",
+                  "sv": "Lunch (en måltid)."
+                },
+                "1": {
+                  "en": "apple (a fruit).",
+                  "sv": "äpple (frukt)."
+                }
+              }
+            }
+          }
+        },
+        "step.food-and-quantities.food-you-use.food-form-compare": {
+          "text-haluan-leipaa-i-want-bread-haluan-omenaa-i-want-some-apple-the-secon": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Haluan leipää.** — {{0}} **Haluan omenaa.** — {{1}} The second implies an amount of apple rather than necessarily a whole apple. “When talking about one whole apple as a count, use **yksi omena**; the numeral rule comes in Lesson 5.4.”",
+                "sv": "**Haluan leipää.** — {{0}} **Haluan omenaa.** — {{1}} Den andra innebär en mängd äpple snarare än nödvändigtvis ett helt äpple. på tal om ett helt äpple som en räkning, använda ** yksi omena **; siffran regel finns i Lesson 5.4.",
+                "fi": "**Haluan leipää.** – {{0}} – **Haluan omenaa.** – {{1}} Toinen tarkoittaa omenan määrää eikä välttämättä kokonaista omenaa. Kun puhutaan yhdestä kokonaisesta omenasta laskentana, käytetään ** yksi omena **; numerosääntö tulee oppituntiin 5.4."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "I want bread.",
+                  "sv": "Jag vill ha bröd."
+                },
+                "1": {
+                  "en": "I want some apple.",
+                  "sv": "Jag vill ha lite äpple."
+                }
+              }
+            }
+          }
+        },
+        "step.food-and-quantities.food-you-use.six-recognition": {
+          "text-kana-chicken-kala-fish-peruna-potato-banaani-banana-nalka-hunger-jan": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**kana** — {{0}} **kala** — {{1}} **peruna** — {{2}} **banaani** — {{3}} **nälkä** — {{4}} **jano** — {{5}} “The last two appear in everyday expressions about being hungry or thirsty, but you only need to recognise these nouns for now.”",
+                "sv": "**kana** — {{0}} **kala** — {{1}} **peruna** — {{2}} **banaani** — {{3}} **nälkä** — {{4}} **jano** — {{5}} och de två sista förekommer i vardagliga uttryck om att vara hungrig eller törstig, men man behöver bara känna igen dessa substantiv för tillfället.",
+                "fi": "**kana** — {{0}} **kala** — {{1}} **peruna** — {{2}} **banaani** — {{3}} **nälkä** — {{4}} **jano** — {{5}} Viimeiset kaksi ilmestyvät jokapäiväisiin ilmaisuihin nälkäisyydestä tai janoisuudesta, mutta sinun tarvitsee vain tunnustaa nämä substantiivit toistaiseksi."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "chicken.",
+                  "sv": "kyckling."
+                },
+                "1": {
+                  "en": "fish.",
+                  "sv": "Fisk."
+                },
+                "2": {
+                  "en": "potato.",
+                  "sv": "Potatis."
+                },
+                "3": {
+                  "en": "banana.",
+                  "sv": "banan."
+                },
+                "4": {
+                  "en": "hunger.",
+                  "sv": "Hunger."
+                },
+                "5": {
+                  "en": "thirst.",
+                  "sv": "törst."
+                }
+              }
+            }
+          }
+        },
+        "step.food-and-quantities.food-you-use.hunger-context": {
+          "text-minulla-on-nalka-i-m-hungry-minulla-on-jano-i-m-thirsty-recognise-th": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Minulla on nälkä.** — {{0}} **Minulla on jano.** — {{1}} “Recognise these whole expressions. We are not teaching the construction **minulla on** or asking you to spell it independently.”",
+                "sv": "**Minulla on nälkä.** — {{0}} **Minulla on jano.** — {{1}} och lär inte upp hela dessa uttryck. Vi lär inte ut konstruktionen ** minulla på** eller ber dig stava det självständigt.",
+                "fi": "**Minulla on nälkä.** — {{0}} **Minulla on jano.** — {{1}} Tunnusta nämä ilmaukset. Emme opeta rakentamista minulla On** tai pyytää sinua kirjoittamaan sen itsenäisesti."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "I'm hungry.",
+                  "sv": "Jag är hungrig."
+                },
+                "1": {
+                  "en": "I'm thirsty.",
+                  "sv": "Jag är törstig."
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.food-and-quantities.food-you-use.match-ruoka-leipa": {
+          "stimulus": {
+            "sv": "Mat i allmänhet kontra bröd."
+          },
+          "instruction": {
+            "sv": "Matcha de två finska orden med deras innebörd.",
+            "fi": "Sovita nämä kaksi suomenkielistä sanaa niiden merkityksiin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Med Ruoka avses mat; leipä avses bröd.",
+              "fi": "Ruoka tarkoittaa ruokaa; leipä tarkoittaa leipää."
+            },
+            "specific": {
+              "ruoka": {
+                "sv": "Med Ruoka avses i allmänhet livsmedel.",
+                "fi": "Ruoka tarkoittaa yleisesti ruokaa."
+              },
+              "leipä": {
+                "sv": "Leipä är bröd.",
+                "fi": "Leipä on leipää."
+              }
+            }
+          },
+          "pairs": {
+            "ruoka": {
+              "feedback": {
+                "sv": "Med Ruoka avses i allmänhet livsmedel.",
+                "fi": "Ruoka tarkoittaa yleisesti ruokaa."
+              },
+              "confirmation": {
+                "sv": "ruoka – livsmedel i allmänhet",
+                "fi": "ruoka – ruokaa yleensä"
+              },
+              "rightText": {
+                "sv": "livsmedel i allmänhet"
+              }
+            },
+            "leipa": {
+              "feedback": {
+                "sv": "Leipä är bröd.",
+                "fi": "Leipä on leipää."
+              },
+              "rightText": {
+                "sv": "bröd"
+              }
+            }
+          }
+        },
+        "ex.food-and-quantities.food-you-use.match-lunch-apple": {
+          "stimulus": {
+            "sv": "Den ena är en måltid, den andra en frukt."
+          },
+          "instruction": {
+            "sv": "Matcha de två mat substantiven med deras innebörd.",
+            "fi": "Sopikaa nämä kaksi ruokasanaa niiden merkityksiin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Lounas är lunch; omena är ett äpple.",
+              "fi": "Lounas on lounas, omena on omena."
+            },
+            "specific": {
+              "omena": {
+                "sv": "Omena betyder äpple.",
+                "fi": "Omena tarkoittaa omenaa."
+              }
+            }
+          },
+          "pairs": {
+            "lounas": {
+              "confirmation": {
+                "sv": "lounas – lunch – måltid",
+                "fi": "lounas – lounas – ateria"
+              },
+              "rightText": {
+                "sv": "Lunch – måltid"
+              }
+            },
+            "omena": {
+              "feedback": {
+                "sv": "Omena betyder äpple.",
+                "fi": "Omena tarkoittaa omenaa."
+              },
+              "confirmation": {
+                "sv": "omena – äpple – frukt",
+                "fi": "omena – omena – hedelmät"
+              },
+              "rightText": {
+                "sv": "äpple – frukt"
+              }
+            }
+          }
+        },
+        "ex.food-and-quantities.food-you-use.choose-leipaa": {
+          "stimulus": {
+            "sv": "Jag vill ha bröd."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Haluan leipää använder partiv form.",
+              "fi": "Haluan leipää käyttää partitiivista muotoa."
+            },
+            "notSure": {
+              "sv": "Använd leipää i denna lära.",
+              "fi": "Käytä leipää tässä opetetussa pyynnössä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Leipä är ordboken substantiv, inte den lärda begäran formulär.",
+                "fi": "Leipä on sanakirjan substantiivi, ei opetettu hakulomake."
+              },
+              "c": {
+                "sv": "Leipässä skulle vara en platsblankett, inte en ansökningsblankett.",
+                "fi": "Leipässä olisi paikkakaavake, ei hakulomake."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which is the taught form for bread in ‘Haluan ___’?",
+            "swedish": "Vilken är den lärda formen för bröd i ‘Haluan ___’?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.food-and-quantities.food-you-use.recall-ruoka": {
+          "stimulus": {
+            "sv": "livsmedel – ordbok"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Med Ruoka avses livsmedel.",
+              "fi": "Ruoka tarkoittaa ruokaa."
+            },
+            "other": {
+              "sv": "Skriv ruoka. Ruokaa är en partiv form.",
+              "fi": "Kirjoita ruoka. Ruokaa on puolueellinen muoto."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary noun for food.",
+            "swedish": "Skriv det finska lexikonet substantiv för mat.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.food-you-use.recall-leipa": {
+          "stimulus": {
+            "sv": "bröd — ordbok"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Leipä betyder bröd.",
+              "fi": "Leipä tarkoittaa leipää."
+            },
+            "other": {
+              "sv": "Skriv leipä med ä.",
+              "fi": "Kirjoita leipä ä."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary noun for bread.",
+            "swedish": "Skriv det finska lexikonet substantiv för bröd.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.food-you-use.recall-lounas": {
+          "stimulus": {
+            "sv": "Lunch – måltidsnamn"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Lounas betyder lunch.",
+              "fi": "Lounas tarkoittaa lounasta."
+            },
+            "other": {
+              "sv": "Skriv lounas; lounasta är dess partiv.",
+              "fi": "Kirjoita lounas; lounasta on sen puolue."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary noun for lunch.",
+            "swedish": "Skriv det finska lexikonet substantiv för lunch.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.food-you-use.recall-omena": {
+          "stimulus": {
+            "sv": "Äppel – ordboksform"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Omena betyder äpple.",
+              "fi": "Omena tarkoittaa omenaa."
+            },
+            "other": {
+              "sv": "Skriv omena. Omenaa är en partiv form.",
+              "fi": "Kirjoita omena. Omenaa on puolueellinen muoto."
+            },
+            "near": {
+              "omenaa": {
+                "sv": "Detta ber om ordlistan omena, inte omenaa.",
+                "fi": "Tässä pyydetään sanakirjan sanaa omena eikä omenaa."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary noun for apple.",
+            "swedish": "Skriv det finska lexikonet substantiv för äpple.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.food-you-use.food-context-choice": {
+          "stimulus": {
+            "sv": "Middagsmåltiden, inte en viss frukt eller dryck."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Lounas är lunch.",
+              "fi": "Lounas on lounas."
+            },
+            "notSure": {
+              "sv": "Använd lounas.",
+              "fi": "Käytä lounas."
+            },
+            "specific": {
+              "b": {
+                "sv": "Omena betyder äpple, inte en namngiven måltid.",
+                "fi": "Omena tarkoittaa omenaa, ei nimettyä ateriaa."
+              },
+              "c": {
+                "sv": "Kahvi är kaffe, en drink.",
+                "fi": "Kahvi on kahvia, juoma."
+              }
+            }
+          },
+          "cue": {
+            "english": "You are deciding what to eat at midday. Which Finnish noun means lunch?",
+            "swedish": "Du bestämmer vad du ska äta mitt på dagen. Vilket finskt substantiv betyder lunch?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.food-and-quantities.food-you-use.recognise-four-foods": {
+          "stimulus": {
+            "sv": "Välj unika betydelser; ingen finsk typning krävs."
+          },
+          "instruction": {
+            "sv": "Matcha dessa fyra igenkänningsbara finska mat substantiv med deras betydelser.",
+            "fi": "Vastaa näitä neljää tunnusomaista suomalaista ruokasanaa niiden merkityksiin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kana = kyckling, kala = fisk, peruna = potatis och banaani = banan.",
+              "fi": "Kana = kana, kala = kala, peruna = peruna ja banaani = banaani."
+            },
+            "specific": {
+              "kana": {
+                "sv": "Kana betyder kyckling.",
+                "fi": "Kana tarkoittaa kanaa."
+              },
+              "kala": {
+                "sv": "Med Kala avses fisk.",
+                "fi": "Kala tarkoittaa kalaa."
+              },
+              "peruna": {
+                "sv": "Med Peruna avses potatis.",
+                "fi": "Peruna tarkoittaa perunaa."
+              },
+              "banaani": {
+                "sv": "Banaani betyder banan.",
+                "fi": "Banaani tarkoittaa banaania."
+              }
+            }
+          },
+          "pairs": {
+            "kana": {
+              "feedback": {
+                "sv": "Kana betyder kyckling.",
+                "fi": "Kana tarkoittaa kanaa."
+              },
+              "rightText": {
+                "sv": "kyckling"
+              }
+            },
+            "kala": {
+              "feedback": {
+                "sv": "Med Kala avses fisk.",
+                "fi": "Kala tarkoittaa kalaa."
+              },
+              "rightText": {
+                "sv": "fisk"
+              }
+            },
+            "peruna": {
+              "feedback": {
+                "sv": "Med Peruna avses potatis.",
+                "fi": "Peruna tarkoittaa perunaa."
+              },
+              "rightText": {
+                "sv": "potatis"
+              }
+            },
+            "banaani": {
+              "feedback": {
+                "sv": "Banaani betyder banan.",
+                "fi": "Banaani tarkoittaa banaania."
+              },
+              "rightText": {
+                "sv": "banan"
+              }
+            }
+          }
+        },
+        "ex.food-and-quantities.food-you-use.recognise-hunger-thirst": {
+          "stimulus": {
+            "sv": "Substantiv: hunger och törst, inte verb."
+          },
+          "instruction": {
+            "sv": "Matcha de två igenkännande substantiven som beskriver fysiska behov.",
+            "fi": "Vastaa fyysisiä tarpeita kuvaavia kahta tunnustussanaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nälkä betyder hunger och jano betyder törst.",
+              "fi": "Nälkä tarkoittaa nälkää ja jano janoa."
+            },
+            "specific": {
+              "nälkä": {
+                "sv": "Nälkä betyder hunger.",
+                "fi": "Nälkä tarkoittaa nälkää."
+              },
+              "jano": {
+                "sv": "Jano betyder törst.",
+                "fi": "Jano tarkoittaa janoa."
+              }
+            }
+          },
+          "pairs": {
+            "nalka": {
+              "feedback": {
+                "sv": "Nälkä betyder hunger.",
+                "fi": "Nälkä tarkoittaa nälkää."
+              },
+              "rightText": {
+                "sv": "hunger"
+              }
+            },
+            "jano": {
+              "feedback": {
+                "sv": "Jano betyder törst.",
+                "fi": "Jano tarkoittaa janoa."
+              },
+              "rightText": {
+                "sv": "törst"
+              }
+            }
+          }
+        },
+        "ex.food-and-quantities.food-you-use.recognise-jano-phrase": {
+          "stimulus": {
+            "sv": "Minulla på jano. (Hela frasen; minulla inte undervisas för produktion.)"
+          },
+          "instruction": {
+            "sv": "Vad uttrycker Minulla på jano?",
+            "fi": "Mitä Minulla jano ilmaisee?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Minulla på jano är ett sätt att säga att jag är törstig.",
+              "fi": "Minulla jano on tapa sanoa, että olen janoinen."
+            },
+            "notSure": {
+              "sv": "Det betyder att jag är törstig.",
+              "fi": "Se tarkoittaa, että olen janoinen."
+            },
+            "specific": {
+              "a": {
+                "sv": "Minulla på nälkä betyder att jag är hungrig.",
+                "fi": "Minulla on nälkä tarkoittaa, että olen nälkäinen."
+              },
+              "c": {
+                "sv": "Att be om kaffe använder en kaffeförfrågan, inte det här uttrycket.",
+                "fi": "Kahvin pyytämiseen käytetään kahvipyyntöä, ei tätä ilmaisua."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "Jag är hungrig."
+            },
+            "b": {
+              "sv": "Jag är törstig."
+            },
+            "c": {
+              "sv": "Jag vill ha kaffe."
+            }
+          }
+        },
+        "ex.food-and-quantities.food-you-use.checkpoint-food": {
+          "stimulus": {
+            "sv": "livsmedel – ordbok"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Med Ruoka avses livsmedel.",
+              "fi": "Ruoka tarkoittaa ruokaa."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish word for food.",
+            "swedish": "Skriv det finska ordet för mat.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.food-you-use.checkpoint-apple": {
+          "stimulus": {
+            "sv": "Äppel – ordboksform"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Omena betyder äpple.",
+              "fi": "Omena tarkoittaa omenaa."
+            },
+            "near": {
+              "omenaa": {
+                "sv": "Ordbokens form är omena; omenaa är en partiv form.",
+                "fi": "Sanakirja on omena; omenaa on puolueellinen muoto."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish word for apple.",
+            "swedish": "Skriv det finska ordet för äpple.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.food-you-use.checkpoint-bread": {
+          "stimulus": {
+            "sv": "En ospecificerad mängd bröd."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Haluan leipää. använder rätt brödform.",
+              "fi": "Haluan leipää käyttää oikeaa leipämuotoa."
+            },
+            "specific": {
+              "a": {
+                "sv": "I denna undervisning begäran blanketten är leipää, inte leipä.",
+                "fi": "Tässä opetuksessa lomake on leipää, ei leipä."
+              },
+              "c": {
+                "sv": "Leipässä är inte den önskade partivformen.",
+                "fi": "Leipässä ei ole kyse partitiivisesta muodosta."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which complete sentence means ‘I want bread’ in the taught context?",
+            "swedish": "Vilken fullständig mening betyder \"Jag vill ha bröd i det lärda sammanhanget?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.food-and-quantities.food-you-use.checkpoint": {
+          "heading": {
+            "sv": "Mat du kan använda.",
+            "fi": "Ruokaa voi käyttää."
+          },
+          "instruction": {
+            "sv": "Nämn två välbekanta livsmedel och känn sedan igen den form som används i en brödförfrågan.",
+            "fi": "Nimeä kaksi tuttua ruokaa ja tunnista sitten leipäpyynnössä käytetty lomake."
+          }
+        }
+      },
+      "senses": {
+        "step.food-and-quantities.food-you-use.food-bread": {
+          "[\"vocab.ruoka\",\"ruoka\",\"food\"]": {
+            "sv": "mat"
+          },
+          "[\"vocab.ruoka\",\"ruokaa\",\"food in an unspecified amount\"]": {
+            "sv": "mat i obestämd mängd"
+          },
+          "[\"vocab.leipa\",\"leipä\",\"bread\"]": {
+            "sv": "bröd"
+          },
+          "[\"vocab.leipa\",\"leipää\",\"bread in an unspecified amount\"]": {
+            "sv": "bröd i en ospecificerad mängd"
+          }
+        },
+        "step.food-and-quantities.food-you-use.lunch-apple": {
+          "[\"vocab.lounas\",\"lounas\",\"lunch\"]": {
+            "sv": "Lunch"
+          },
+          "[\"vocab.lounas\",\"lounasta\",\"lunch in an unspecified amount\"]": {
+            "sv": "lunch i en ospecificerad mängd"
+          },
+          "[\"vocab.omena\",\"omena\",\"apple\"]": {
+            "sv": "äpple"
+          },
+          "[\"vocab.omena\",\"omenaa\",\"apple in an amount or after kaksi\"]": {
+            "sv": "äpple i en mängd eller efter kaksi"
+          }
+        },
+        "step.food-and-quantities.food-you-use.six-recognition": {
+          "[\"vocab.kana\",\"kana\",\"chicken\"]": {
+            "sv": "kyckling"
+          },
+          "[\"vocab.kala\",\"kala\",\"fish\"]": {
+            "sv": "fisk"
+          },
+          "[\"vocab.peruna\",\"peruna\",\"potato\"]": {
+            "sv": "potatis"
+          },
+          "[\"vocab.banaani\",\"banaani\",\"banana\"]": {
+            "sv": "banan"
+          },
+          "[\"vocab.nalka\",\"nälkä\",\"hunger\"]": {
+            "sv": "hunger"
+          },
+          "[\"vocab.jano\",\"jano\",\"thirst\"]": {
+            "sv": "törst"
+          }
+        }
+      }
+    },
+    "lesson.food-and-quantities.ask-for-something": {
+      "title": {
+        "sv": "Be om något",
+        "fi": "Pyydä jotakin"
+      },
+      "objective": {
+        "sv": "Beställ artigt på kafé med hela fraser du har övat.",
+        "fi": "Tilaa kahvilassa kohteliaasti tutuilla kokonaisilla ilmauksilla."
+      },
+      "completion": {
+        "sv": "Du övade på att beställa kaffe eller te med **Haluaisin …** och frågade **Voinko saada vettä?**. Nästa du har ll arbeta med belopp.",
+        "fi": "Harjoittelit kahvin tai teen tilaamista **Haluaisin …** ja kysyit **Voinko saada vettä?**. Seuraavaksi ll toimii summilla."
+      },
+      "completionHeading": {
+        "sv": "Lite mer artigt.",
+        "fi": "Hieman kohteliaampi."
+      },
+      "blocks": {
+        "step.food-and-quantities.ask-for-something.intro": {
+          "text-a-softer-way-to-ask-you-can-already-say-haluan-kahvia-at-a-cafe-a-sh": {
+            "text": {
+              "sv": "**Ett mjukare sätt att fråga.**. Du kan redan säga Haluan kahvia. På ett café, en kort artig begäran kan kännas mer naturligt. Du ' ll lära två kompletta, användbara uttryck.",
+              "fi": "**Pehmeämpi tapa kysyä. ** Voit jo sanoa Haluan kahvia Kahvilassa lyhyt kohtelias pyyntö voi tuntua luonnollisemmalta. ll Opi kaksi täydellistä, hyödyllistä ilmaisua."
+            }
+          }
+        },
+        "step.food-and-quantities.ask-for-something.haluaisin": {
+          "text-haluaisin-i-would-like-haluaisin-kahvia-i-d-like-coffee-haluaisin-te": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Haluaisin …** — {{0}}. **Haluaisin kahvia.** — {{1}} **Haluaisin teetä.** — {{2}} “This comes from haluta, but its grammar is not a new conjugation exercise. Learn the whole polite request pattern, using only the taught drinks.”",
+                "sv": "**Haluaisin …** — {{0}}. **Haluaisin kahvia.** — {{1}} **Haluaisin teetä.** — {{2}} Detta kommer från haluta, men dess grammatik är inte en ny konjugering övning. Lär dig hela artig begäran mönster, med hjälp av endast de lärda dryckerna.",
+                "fi": "**Haluaisin …** — {{0}}. **Haluaisin kahvia.** — {{1}} **Haluaisin teetä.** — {{2}} \"Tämä tulee haluta, mutta sen kielioppi ei ole uusi konjugaatioharjoitus. Opi koko kohtelias pyyntötapa käyttämällä vain opetettuja juomia."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "I would like …",
+                  "sv": "Jag skulle vilja..."
+                },
+                "1": {
+                  "en": "I'd like coffee.",
+                  "sv": "Jag är d som kaffe."
+                },
+                "2": {
+                  "en": "I'd like tea.",
+                  "sv": "Jag är d som te."
+                }
+              }
+            }
+          }
+        },
+        "step.food-and-quantities.ask-for-something.haluan-versus": {
+          "text-haluan-kahvia-i-want-coffee-haluaisin-kahvia-i-d-like-coffee-both-ar": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Haluan kahvia.** — {{0}} **Haluaisin kahvia.** — {{1}} “Both are understandable, but haluaisin is softer for a polite request. Adding **kiitos** is natural too.”",
+                "sv": "**Haluan kahvia.** — {{0}} **Haluaisin kahvia.** — {{1}} och båda är förståeliga, men haluaisin är mjukare för en artig begäran. Att lägga till ** kiitos ** är också naturligt.",
+                "fi": "**Haluan kahvia.** - {{0}} - **Haluaisin kahvia.** - {{1}} - molemmat ovat ymmärrettäviä, mutta haluaisin on pehmeämpi kohteliaalle pyynnölle. Lisääminen ** kiitos ** on myös luonnollista."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "I want coffee.",
+                  "sv": "Jag vill ha kaffe."
+                },
+                "1": {
+                  "en": "I'd like coffee.",
+                  "sv": "Jag är d som kaffe."
+                }
+              }
+            }
+          }
+        },
+        "step.food-and-quantities.ask-for-something.spoken-haluan": {
+          "text-you-previously-met-the-casual-haluun-for-standard-haluan-recognise-i": {
+            "text": {
+              "sv": "Du har tidigare träffat den casual **haluun** för standard **haluan**. Känn igen den när du hör den, men skriv in standardformulären **haluan** och **haluaisin** i dessa lektioner.",
+              "fi": "Tapasit aiemmin satunnaisen **haluun** standardille **haluan**. Tunnista se kuullessasi, mutta kirjoita vakiolomakkeet **haluan** ja **haluaisin** näissä tunneissa."
+            }
+          }
+        },
+        "step.food-and-quantities.ask-for-something.saada-request": {
+          "text-voinko-saada-vetta-can-i-have-some-water-you-know-voinko-from-unit-3": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Voinko saada vettä?** — {{0}} “You know **Voinko …?** from Unit 3. **Saada** was introduced there for recognition (get/receive). You can now learn this **fixed whole request** without gaining unrestricted productive command of the saada verb.”",
+                "sv": "**Voinko saada vettä?** — {{0}} och du vet ** Voinko?** från enhet 3. ** Saada ** introducerades där för erkännande (få / ta emot). Du kan nu lära dig detta ** fixad hela begäran** utan att få obegränsad produktiv kommando av saada verb.......",
+                "fi": "**Voinko saada vettä?** – {{0}} – tiedät ** Voinko – –? ** yksiköstä 3. ** Saada ** otettiin käyttöön tunnustamiseksi (saada/saada). Voit nyt oppia tämän **kiinteän koko pyynnön** saamatta rajoittamatonta saada verb «."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "Can I have some water?",
+                  "sv": "Kan jag få lite vatten?"
+                }
+              }
+            }
+          }
+        },
+        "step.food-and-quantities.ask-for-something.cafe-model": {
+          "text-customer-hei-haluaisin-kahvia-kiitos-hello-i-d-like-coffee-please-st": {
+            "text": {
+              "sv": "**Kund:** “Hei! Haluaisin kahvia, kiitos.” — “Hello! I'd like coffee, please.” **Personal:** “Kyllä.” — på Yes. och enkla, fullständiga uttryck räcker här; du lär dig inte en ny café dialog motor.",
+              "fi": "**Asiakas:** “Hei! Haluaisin kahvia, kiitos.” – “Hello! I'd like coffee, please.” **Henkilökunta:** “Kyllä.” –...\"Kyllä."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.food-and-quantities.ask-for-something.recognise-haluaisin": {
+          "instruction": {
+            "sv": "Vad betyder Haluaisin kahvia?",
+            "fi": "Mitä Haluaisin kahvia tarkoittaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Haluaisin kahvia. är en vanlig artig begäran om kaffe.",
+              "fi": "Haluaisin kahvia on yleinen kohtelias kahvipyyntö."
+            },
+            "notSure": {
+              "sv": "Det betyder att jag d gillar kaffe.",
+              "fi": "Se tarkoittaa, että d pitää kahvista."
+            },
+            "specific": {
+              "a": {
+                "sv": "Detta är inte negativt; haluaisin uttrycker en önskan.",
+                "fi": "Tämä ei ole negatiivista; haluaisin ilmaisee toiveen."
+              },
+              "c": {
+                "sv": "Att göra kaffe skulle använda en annan verb, inte haluaisin.",
+                "fi": "Kahvinvalmistuksessa käytetään toista verb, ei haluaisin."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "Jag vet inte. t Vill ha kaffe."
+            },
+            "b": {
+              "sv": "Jag är d som kaffe."
+            },
+            "c": {
+              "sv": "Jag gör kaffe."
+            }
+          }
+        },
+        "ex.food-and-quantities.ask-for-something.compare-haluaisin-haluan": {
+          "stimulus": {
+            "sv": "Kunden talar artigt med cafépersonalen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Haluaisin kahvia. är den mjukare läran begäran.",
+              "fi": "Haluaisin kahvia on pehmeämpi opetettu pyyntö."
+            },
+            "specific": {
+              "a": {
+                "sv": "Haluan kahvia. är förståeligt, men Haluaisin är den specifika artiga form denna fråga begär.",
+                "fi": "Haluan kahvia on ymmärrettävää, mutta Haluaisin on tämän kysymyksen vaatima kohtelias muoto."
+              },
+              "c": {
+                "sv": "En puhu suomea handlar om att tala finska, inte beställa kaffe.",
+                "fi": "En puhu suomea tarkoittaa suomea, ei kahvia tilaamista."
+              }
+            }
+          },
+          "cue": {
+            "english": "You want to sound a little softer when ordering coffee. Which taught sentence fits?",
+            "swedish": "Du vill låta lite mjukare när du beställer kaffe.",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.food-and-quantities.ask-for-something.build-haluaisin-teeta": {
+          "stimulus": {
+            "sv": "Jag skulle vilja ha te."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Haluaisin teetä. är en användbar begäran om te.",
+              "fi": "Haluaisin teetä on hyödyllinen pyyntö teelle."
+            },
+            "other": {
+              "sv": "Använd Haluaisin sedan teetä, den lärda dryck form.",
+              "fi": "Käytä Haluaisin ja teetä eli opetettua juomamuotoa."
+            }
+          },
+          "cue": {
+            "english": "Arrange the supplied words to ask politely for tea.",
+            "swedish": "Ordna de medföljande orden för att be artigt om te.",
+            "instructionEnglish": "Arrange the words."
+          },
+          "instruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          },
+          "cueInstruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          }
+        },
+        "ex.food-and-quantities.ask-for-something.recognise-water-request": {
+          "instruction": {
+            "sv": "Vad är Voinko saada vettä? Fråga?",
+            "fi": "Mitä Voinko saada vettä kysyy?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Voinko saada vettä? är en artig begäran om vatten.",
+              "fi": "Voinko saada vettä on kohtelias pyyntö vedestä."
+            },
+            "notSure": {
+              "sv": "Kan jag få lite vatten?",
+              "fi": "Se tarkoittaa, että saanko vettä?"
+            },
+            "specific": {
+              "b": {
+                "sv": "Fråga om kortbetalning använder maksaa kortilla, som kommer senare.",
+                "fi": "Kortin maksamisesta kysyminen käyttää maksaa kortilla, joka tulee myöhemmin."
+              },
+              "c": {
+                "sv": "Detta är inte en prisfråga, utan den ber om vatten.",
+                "fi": "Tämä ei ole hintakysymys, vaan se pyytää ottamaan vastaan vettä."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "Kan jag få lite vatten?"
+            },
+            "b": {
+              "sv": "Kan jag betala med kort?"
+            },
+            "c": {
+              "sv": "Hur mycket kostar vattnet?"
+            }
+          }
+        },
+        "ex.food-and-quantities.ask-for-something.choose-water-context": {
+          "stimulus": {
+            "sv": "På ett café: be om vatten, inte fråga om priset."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Voinko saada vettä? är vatten begäran.",
+              "fi": "Voinko saada vettä on vesipyyntö."
+            },
+            "specific": {
+              "a": {
+                "sv": "Missä vessa på? frågar var toaletten är.",
+                "fi": "Missä vessa päällä? kysyy, missä WC on."
+              },
+              "c": {
+                "sv": "Menen kotiin säger att du ska åka hem.",
+                "fi": "Menen kotiin kertoo, että olet lähdössä kotiin."
+              }
+            }
+          },
+          "cue": {
+            "english": "You'd like the café staff to bring you water. Which taught question should you ask?",
+            "swedish": "Du \"d\" gillar caféet personal att ge dig vatten. Vilken lärarfråga bör du fråga?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.food-and-quantities.ask-for-something.build-voinko-saada": {
+          "stimulus": {
+            "sv": "Kan jag få lite vatten?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Voinko saada vettä? är en fullständig artig fråga.",
+              "fi": "Voinko saada vettä on täysin kohtelias kysymys."
+            },
+            "other": {
+              "sv": "Använd Voinko, sedan saada, sedan vettä. Konjugera inte saada själv.",
+              "fi": "Käytä Voinko, sitten saada, sitten vettä. Älä itse konjugoitu saada."
+            }
+          },
+          "cue": {
+            "english": "Build the complete taught water request from the supplied words.",
+            "swedish": "Bygg den fullständiga lära vatten begäran från de medföljande orden.",
+            "instructionEnglish": "Arrange the words."
+          },
+          "instruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          },
+          "cueInstruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          }
+        },
+        "ex.food-and-quantities.ask-for-something.recall-haluaisin-coffee": {
+          "stimulus": {
+            "sv": "Jag skulle vilja ha kaffe."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Haluaisin kahvia. är en artig begäran om kaffe.",
+              "fi": "Haluaisin kahvia on kohtelias kahvipyyntö."
+            },
+            "other": {
+              "sv": "Använd Haluaisin kahvia; kaffeformen är kahvia.",
+              "fi": "Käytä Haluaisin kahvia; kahvimuoto on kahvia."
+            },
+            "near": {
+              "haluaisin kahvi": {
+                "sv": "Efter haluaisin i denna begäran, använd kahvia, inte kahvi.",
+                "fi": "Kun haluaisin tässä pyynnössä, käytä kahvia, ei kahvi."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the polite Finnish request ‘I'd like coffee’.",
+            "swedish": "Skriv den artiga finska beställningen för ”Jag skulle vilja ha kaffe”.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.ask-for-something.recall-water-request": {
+          "stimulus": {
+            "sv": "Kan jag få lite vatten?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Voinko saada vettä? är en naturlig artig begäran.",
+              "fi": "Voinko saada vettä on luonnollinen kohtelias pyyntö."
+            },
+            "other": {
+              "sv": "Skriv Voinko saada vettä? Vattenformen är vettä.",
+              "fi": "Kirjoita Voinko saada vettä? Vesimuoto on vettä."
+            },
+            "near": {
+              "voinko saada vesi": {
+                "sv": "Använd vettä efter den lärda begäran fras, inte vesi.",
+                "fi": "Käytä vettä opetetun pyynnön jälkeen, älä vesi."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the taught Finnish question ‘Can I have some water?’",
+            "swedish": "Skriv den finskspråkiga frågan \"Kan jag få lite vatten?",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.ask-for-something.recall-tea-request": {
+          "stimulus": {
+            "sv": "Jag skulle vilja ha te."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Haluaisin teetä. använder rätt te form.",
+              "fi": "Haluaisin teetä käyttää oikeaa teemuotoa."
+            },
+            "other": {
+              "sv": "Använd Haluaisin teetä, inte grundformen tee.",
+              "fi": "Käytä Haluaisin teetä, älä sanakirjalomaketta tee."
+            },
+            "near": {
+              "haluaisin tee": {
+                "sv": "Den undervisade partitiva teform är teetä.",
+                "fi": "Opetettu partitiivinen teemuoto on teetä."
+              }
+            }
+          },
+          "cue": {
+            "english": "Without tiles, type ‘I'd like tea’ in Finnish.",
+            "swedish": "Skriv ”Jag skulle vilja ha te” på finska utan ordbrickor.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.ask-for-something.checkpoint-polite": {
+          "stimulus": {
+            "sv": "Du vill ha te, inte kaffe eller vatten."
+          },
+          "feedback": {},
+          "cue": {
+            "english": "The café worker asks what you would like. Which reply is a polite request for tea?",
+            "swedish": "Kaféarbetaren frågar vad du vill ha. Vilket svar är en artig förfrågan om te?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.food-and-quantities.ask-for-something.checkpoint-water": {
+          "stimulus": {
+            "sv": "Kan jag få lite vatten?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Voinko saada vettä? är en komplett användbar begäran.",
+              "fi": "Voinko saada vettä on täysin hyödyllinen pyyntö."
+            },
+            "other": {
+              "sv": "Skriv Voinko saada vettä? Använd den lärade fasta begäran snarare än uppfinna saada formulär.",
+              "fi": "Kirjoita Voinko saada vettä? Käytä opetettua kiinteää pyyntöä sen sijaan, että keksisit saada lomaketta."
+            },
+            "near": {
+              "voinko saada vesi": {
+                "sv": "Rätt vatten begäran använder vettä.",
+                "fi": "Oikeassa vesipyynnössä käytetään sanaa vettä."
+              }
+            }
+          },
+          "cue": {
+            "english": "At the café, type a complete Finnish question asking for water.",
+            "swedish": "På caféet skriver du en fullständig finsk fråga där du frågar efter vatten.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.food-and-quantities.ask-for-something.checkpoint": {
+          "heading": {
+            "sv": "En användbar begäran.",
+            "fi": "Yksi hyödyllinen pyyntö."
+          },
+          "instruction": {
+            "sv": "Välj lämplig fras för caféet, skriv sedan in vattenförfrågan.",
+            "fi": "Valitse kahvilaan sopiva lause ja kirjoita sitten vesipyyntö."
+          }
+        }
+      },
+      "senses": {
+        "step.food-and-quantities.ask-for-something.haluaisin": {
+          "[\"phrase.haluaisin-slot\",\"Haluaisin kahvia. / Haluaisin teetä.\",\"I would like coffee or tea.\"]": {
+            "sv": "Jag skulle vilja ha kaffe eller te."
+          }
+        },
+        "step.food-and-quantities.ask-for-something.saada-request": {
+          "[\"phrase.voinko-saada-vetta\",\"Voinko saada vettä?\",\"Can I have some water?\"]": {
+            "sv": "Kan jag få lite vatten?"
+          }
+        }
+      }
+    },
+    "lesson.food-and-quantities.a-little-a-lot-two": {
+      "title": {
+        "sv": "Lite, mycket, två",
+        "fi": "Vähän, paljon, kaksi"
+      },
+      "objective": {
+        "sv": "Ange en mängd och känn igen räkneexempel med kaksi och partitiv.",
+        "fi": "Ilmaise määrä ja tunnista rakennetta, jossa sanan kaksi jälkeen käytetään partitiivia."
+      },
+      "completion": {
+        "sv": "Du övade på att fråga efter **Vähän maitoa, kiitos**, beskriva en hel del kaffe och känna igen **kaksi omenaa**. Nästa kommer priser och betalning.",
+        "fi": "Harjoitit kysymistä **Vähän maitoa, kiitos**, kuvasit paljon kahvia ja tunnustit **kaksi omenaa**. Seuraavaksi tulevat hinnat ja maksu."
+      },
+      "completionHeading": {
+        "sv": "Precis hur mycket du menar.",
+        "fi": "Juuri sitä summaa, mitä tarkoitit."
+      },
+      "blocks": {
+        "step.food-and-quantities.a-little-a-lot-two.open": {
+          "text-how-much-a-little-a-lot-or-two-you-can-ask-for-a-drink-now-specify-a": {
+            "text": {
+              "sv": "**Hur mycket? Lite, mycket, eller två.** Du kan be om en drink. Nu ange en liten eller stor mängd, och använda siffrorna ett och två med ett matord.",
+              "fi": "**Kuinka paljon? Hieman, paljon, tai kaksi.** Voit pyytää juomaa. Määrittele nyt pieni tai suuri määrä, ja käytä numeroita yksi ja kaksi ruokasanalla."
+            }
+          }
+        },
+        "step.food-and-quantities.a-little-a-lot-two.quantifiers": {
+          "text-vahan-a-little-a-small-amount-paljon-a-lot-much-in-these-food-drink": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**vähän** — {{0}} **paljon** — {{1}} “In these food/drink examples, each is followed by the appropriate partitive: **vähän maitoa**, **paljon kahvia**. Do not leave the noun in its dictionary form.”",
+                "sv": "**vähän** — {{0}} **paljon** — {{1}} och i dessa exempel på livsmedel/drycker följs var och en av lämplig partiv: ** vähän maitoa **, ** paljon kahvia **. Lämna inte substantivet i sin ordboksform.............................................................................................",
+                "fi": "**vähän** — {{0}} **paljon** — {{1}} Näissä ruoka-/juomaesimerkeissä kutakin seuraa sopiva juhlinta: vähän maitoa **, ** paljon kahvia **. Älä jätä substantiivia sanakirjan muotoon."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "a little, a small amount.",
+                  "sv": "Lite, lite."
+                },
+                "1": {
+                  "en": "a lot, much.",
+                  "sv": "Mycket, mycket."
+                }
+              }
+            }
+          }
+        },
+        "step.food-and-quantities.a-little-a-lot-two.quantity-grammar": {
+          "text-quantity-a-food-or-drink-form-vahan-maitoa-means-a-little-milk-paljo": {
+            "text": {
+              "sv": "**Kvantitet + en mat- eller dryckform.** “**vähän maitoa** means ‘a little milk’; **paljon kahvia** betyder \"mycket kaffe. Du såg redan maitoa och kahvia i 5.1. Det fullständiga partitivsystemet är större; använd dessa välkända uttryck först.",
+              "fi": "** Määrä + ruoka- tai juomamuoto.** “**vähän maitoa** means ‘a little milk’; **paljon kahvia** tarkoittaa \"paljon kahvia. Näit jo maitoa ja kahvia 5.1. Koko puolueellinen järjestelmä on suurempi; käytä ensin näitä tuttuja ilmaisuja."
+            }
+          }
+        },
+        "step.food-and-quantities.a-little-a-lot-two.phrase-milk": {
+          "text-vahan-maitoa-kiitos-a-little-milk-please-this-short-request-is-compl": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Vähän maitoa, kiitos.** — {{0}} “This short request is complete even without a separate verb. Kiitos makes it polite.”",
+                "sv": "**Vähän maitoa, kiitos.** — {{0}} på denna korta begäran är komplett även utan en separat verb. Kiitos gör det artigt.",
+                "fi": "**Vähän maitoa, kiitos.** – {{0}} – \"Tämä lyhyt pyyntö on valmis jopa ilman erillistä verb – Kiitos tekee siitä kohteliaan."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "A little milk, please.",
+                  "sv": "Lite mjölk, tack."
+                }
+              }
+            }
+          }
+        },
+        "step.food-and-quantities.a-little-a-lot-two.spoken-amounts": {
+          "text-in-casual-finnish-paljon-may-be-heard-as-paljo-and-vahan-as-vaha-rec": {
+            "text": {
+              "sv": "På tillfällig finska kan **paljon** höras som **paljo** och **vähän** som **vähä**. Erkänn blanketterna; fortsätt att skriva paljon och vähän på standard finska.",
+              "fi": "Satunnaisella suomen kielellä **paljon** voidaan sanoa **paljo** ja **vähän** **vähä**. Tunnusta lomakkeet, jatka kirjoittamista paljon ja vähän vakiosuomeksi."
+            }
+          }
+        },
+        "step.food-and-quantities.a-little-a-lot-two.one-two": {
+          "text-one-apple-two-apples-yksi-omena-one-apple-kaksi-omenaa-two-apples-in": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**One apple, two apples.** “**yksi omena** — {{0}} **kaksi omenaa** — {{1}} In this small taught counting pattern, numbers from two upwards take the noun in a partitive singular form, **omenaa** here. It is not the ordinary English plural and not *kaksi omenat*.”",
+                "sv": "**Ett äpple, två äpplen.** **yksi omena** — {{0}}. **kaksi omenaa** — {{1}}. I det här mönstret får substantivet partitiv singular efter räkneord från två och uppåt. Här använder vi **omenaa**. Det är en annan konstruktion än engelskans vanliga plural. Formen *kaksi omenat* passar inte.",
+                "fi": "**Yksi omena, kaksi omenaa.** **yksi omena** — {{0}}. **kaksi omenaa** — {{1}}. Tässä rakenteessa luvusta kaksi alkaen substantiivi on yksikön partitiivissa: **omenaa**. Muoto ei ole tavallinen englannin monikko eikä *kaksi omenat*."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "one apple.",
+                  "sv": "Ett äpple."
+                },
+                "1": {
+                  "en": "two apples.",
+                  "sv": "Två äpplen."
+                }
+              }
+            }
+          }
+        },
+        "step.food-and-quantities.a-little-a-lot-two.quantities-in-context": {
+          "text-at-a-cafe-vahan-maitoa-kiitos-talking-about-a-large-amount-paljon-ka": {
+            "text": {
+              "sv": "**På ett kafé:** “Vähän maitoa, kiitos.” **Att tala om en stor mängd:** “Paljon kahvia.” **Räkna frukt:** “Kaksi omenaa.” och dessa är olika typer av belopp, men substantiven levereras eller lärs ut innan du testas.",
+              "fi": "**Kahvilassa:** “Vähän maitoa, kiitos.” ** Suurista summista puhuminen:** “Paljon kahvia.” **Hedelmien laskeminen:** “Kaksi omenaa.” Nämä ovat erilaisia summia, mutta substantiivit toimitetaan tai opetetaan ennen testiä."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.food-and-quantities.a-little-a-lot-two.choose-vahan": {
+          "stimulus": {
+            "sv": "En liten mängd, inte en stor mängd."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vähän betyder lite.",
+              "fi": "Vähän tarkoittaa vähän."
+            },
+            "notSure": {
+              "sv": "Använd vähän för lite.",
+              "fi": "Käytä vähän vähän."
+            },
+            "specific": {
+              "a": {
+                "sv": "Paljon betyder mycket/mycket.",
+                "fi": "Paljon tarkoittaa paljon/paljon."
+              },
+              "c": {
+                "sv": "Paljonko frågar hur mycket eller hur många, infördes med priserna senare.",
+                "fi": "Paljonko kysyy, kuinka paljon tai kuinka monta, otetaan käyttöön hinnoilla myöhemmin."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which word means a little in a food quantity?",
+            "swedish": "Vilket ord betyder lite i en matmängd?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.food-and-quantities.a-little-a-lot-two.match-quantity": {
+          "stimulus": {
+            "sv": "Liten eller stor mängd."
+          },
+          "instruction": {
+            "sv": "Matcha dessa kvantitetsord med deras innebörd.",
+            "fi": "Vastaa näitä määräsanoja niiden merkityksillä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vähän betyder lite, paljon betyder mycket.",
+              "fi": "Vähän tarkoittaa vähän; paljon merkitsee paljon."
+            },
+            "notSure": {
+              "sv": "vähän = lite; paljon = mycket.",
+              "fi": "vähän = vähän; paljon = paljon."
+            },
+            "specific": {
+              "vähän": {
+                "sv": "Vähän betyder lite.",
+                "fi": "Vähän tarkoittaa vähän."
+              },
+              "paljon": {
+                "sv": "Paljon betyder mycket.",
+                "fi": "Paljon merkitsee paljon."
+              }
+            }
+          },
+          "pairs": {
+            "vahan": {
+              "feedback": {
+                "sv": "Vähän betyder lite.",
+                "fi": "Vähän tarkoittaa vähän."
+              },
+              "confirmation": {
+                "sv": "vähän — lite grann",
+                "fi": "vähän – vähän"
+              },
+              "rightText": {
+                "sv": "lite"
+              }
+            },
+            "paljon": {
+              "feedback": {
+                "sv": "Paljon betyder mycket.",
+                "fi": "Paljon merkitsee paljon."
+              },
+              "confirmation": {
+                "sv": "paljon — mycket",
+                "fi": "paljon – paljon"
+              },
+              "rightText": {
+                "sv": "mycket"
+              }
+            }
+          }
+        },
+        "ex.food-and-quantities.a-little-a-lot-two.recognise-maitoa": {
+          "stimulus": {
+            "sv": "lite mjölk"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vähän maitoa använder den undervisade mjölk partitiv.",
+              "fi": "Vähän maitoa käyttää opetettua maitojuhlia."
+            },
+            "notSure": {
+              "sv": "Frasen är vähän maitoa.",
+              "fi": "Ilmaisu on vähän maitoa."
+            },
+            "specific": {
+              "a": {
+                "sv": "Med vähän, den undervisade mjölkformen är maitoa.",
+                "fi": "nt vähän, opetettu maitomuoto maitoa."
+              },
+              "c": {
+                "sv": "Paljon maitoa betyder mycket mjölk, inte lite.",
+                "fi": "Paljon maitoa tarkoittaa paljon maitoa, ei vähän."
+              }
+            }
+          },
+          "cue": {
+            "english": "What is the correct taught expression for ‘a little milk’?",
+            "swedish": "Vad är det korrekta uttrycket för \"lite mjölk\"?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.food-and-quantities.a-little-a-lot-two.build-milk-kiitos": {
+          "stimulus": {
+            "sv": "Använd de tre medföljande bitarna."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vähän maitoa, kiitos. är en fullständig artig begäran.",
+              "fi": "Vähän maitoa, kiitos on täysin kohtelias pyyntö."
+            },
+            "other": {
+              "sv": "Använd Vähän före maitoa, sedan kiitos.",
+              "fi": "Käytä Vähän ennen maitoa, sitten kiitos."
+            }
+          },
+          "cue": {
+            "english": "Build the taught request ‘A little milk, please’.",
+            "swedish": "Bygga den lärda begäran 'Lite mjölk, tack.",
+            "instructionEnglish": "Arrange the words."
+          },
+          "instruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          },
+          "cueInstruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          }
+        },
+        "ex.food-and-quantities.a-little-a-lot-two.recall-vahan": {
+          "stimulus": {
+            "sv": "lite"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vähän betyder lite.",
+              "fi": "Vähän tarkoittaa vähän."
+            },
+            "other": {
+              "sv": "Skriv vähän, med ä.",
+              "fi": "Kirjoita vähän ja ä."
+            },
+            "near": {
+              "vahan": {
+                "sv": "Skriv vähän med ä.",
+                "fi": "Kirjoita vähän ä."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish word for a little, a small amount.",
+            "swedish": "Skriv det finska ordet för lite, en liten mängd.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.a-little-a-lot-two.recall-paljon": {
+          "stimulus": {
+            "sv": "mycket / mycket"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paljon betyder mycket eller mycket.",
+              "fi": "Paljon merkitsee paljon tai paljon."
+            },
+            "other": {
+              "sv": "Skriv paljon. Paljonko är ett separat frågeord.",
+              "fi": "Kirjoita paljon. Paljonko on erillinen kysymyssana."
+            },
+            "near": {
+              "paljonko": {
+                "sv": "Paljonko är frågan \"hur mycket\"; beloppet ordet är paljon.",
+                "fi": "Paljonko on kysymys « kuinka paljon?; määrä on paljon."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish word for a lot or much (not the question word how much).",
+            "swedish": "Skriv det finska ordet för mycket eller mycket (inte frågeordet hur mycket).",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.a-little-a-lot-two.two-apples-choice": {
+          "stimulus": {
+            "sv": "två äpplen"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kaksi omenaa är rätt lärd siffra + partitivt uttryck.",
+              "fi": "Kaksi omenaa on oikea opetettu numero + puolueellinen ilmaisu."
+            },
+            "specific": {
+              "a": {
+                "sv": "Efter kaksi, använd partiv omenaa, inte omena.",
+                "fi": "kaksi jälkeen käytetään partitiivista omenaa eikä omena."
+              },
+              "c": {
+                "sv": "Den plural omenat används inte efter kaksi i detta enkla mönster.",
+                "fi": "plural omenat:a ei käytetä kaksi:n jälkeen tässä yksinkertaisessa kuviossa."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which form correctly means ‘two apples’ in the taught counting pattern?",
+            "swedish": "Vilken form betyder korrekt \"två äpplen\" i det lärda räknemönstret?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.food-and-quantities.a-little-a-lot-two.one-two-match": {
+          "stimulus": {
+            "sv": "Ett och två äpplen, var och en unik."
+          },
+          "instruction": {
+            "sv": "Para ihop de två uttrycken för antal äpplen med deras betydelser.",
+            "fi": "Yhdistä kaksi omenoiden määrää ilmaisevaa ilmausta niiden merkityksiin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Yksi omena är ett äpple; kaksi omenaa är två äpplen.",
+              "fi": "Yksi omena on yksi omena; kaksi omenaa on kaksi omenaa."
+            },
+            "specific": {
+              "yksi": {
+                "sv": "Yksi omena betyder ett äpple.",
+                "fi": "Yksi omena tarkoittaa yhtä omenaa."
+              },
+              "kaksi": {
+                "sv": "Kaksi omenaa betyder två äpplen.",
+                "fi": "Kaksi omenaa tarkoittaa kahta omenaa."
+              }
+            }
+          },
+          "pairs": {
+            "yksi": {
+              "feedback": {
+                "sv": "Yksi omena betyder ett äpple.",
+                "fi": "Yksi omena tarkoittaa yhtä omenaa."
+              },
+              "confirmation": {
+                "sv": "yksi omena – ett äpple",
+                "fi": "yksi omena – yksi omena"
+              },
+              "rightText": {
+                "sv": "ett äpple"
+              }
+            },
+            "numeral-singular-partitive": {
+              "feedback": {
+                "sv": "Kaksi omenaa betyder två äpplen.",
+                "fi": "Kaksi omenaa tarkoittaa kahta omenaa."
+              },
+              "rightText": {
+                "sv": "två äpplen"
+              }
+            }
+          },
+          "instructionWithSwedishCounterpart": "Match the two complete apple quantities to their meanings."
+        },
+        "ex.food-and-quantities.a-little-a-lot-two.build-two-apples": {
+          "stimulus": {
+            "sv": "Två äpplen; använd partitiv singular av omena."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kaksi omenaa är det lärda räkneuttrycket.",
+              "fi": "Kaksi omenaa on opetettu laskentailmaisu."
+            },
+            "other": {
+              "sv": "Använd Kaksi följt av omenaa.",
+              "fi": "Käytä Kaksi ja sen jälkeen omenaa."
+            }
+          },
+          "cue": {
+            "english": "Build ‘two apples’ with the supplied Finnish words.",
+            "swedish": "Bygg \"två äpplen\" med de medföljande finska orden.",
+            "instructionEnglish": "Arrange the words."
+          },
+          "instruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          },
+          "cueInstruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          }
+        },
+        "ex.food-and-quantities.a-little-a-lot-two.much-coffee": {
+          "stimulus": {
+            "sv": "En stor mängd kaffe"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paljon kahvia använder paljon och den undervisade partitiv.",
+              "fi": "Paljon kahvia käyttää paljon ja opetettu partitiivi."
+            },
+            "specific": {
+              "b": {
+                "sv": "Vähän kahvia betyder lite kaffe, inte mycket.",
+                "fi": "Vähän kahvia tarkoittaa vähän kahvia, ei paljon."
+              },
+              "c": {
+                "sv": "Efter paljon i detta sammanhang, använd kahvia, inte grundformen kahvi.",
+                "fi": "paljon jälkeen tässä yhteydessä, käytä kahvia, ei sanakirjan lomaketta kahvi."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which expression means ‘a lot of coffee’?",
+            "swedish": "Vilket uttryck betyder \"mycket kaffe\"?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.food-and-quantities.a-little-a-lot-two.checkpoint-milk": {
+          "stimulus": {
+            "sv": "Lite mjölk, tack."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vähän maitoa, kiitos. är en användbar kort order.",
+              "fi": "Vähän maitoa, kiitos."
+            },
+            "other": {
+              "sv": "Använd vähän, sedan maitoa, sedan kiitos.",
+              "fi": "Käytä vähän, sitten maitoa ja sitten kiitos."
+            },
+            "near": {
+              "vahan maitoa kiitos": {
+                "sv": "Skriv vähän med ä.",
+                "fi": "Kirjoita vähän ä."
+              }
+            }
+          },
+          "cue": {
+            "english": "Without tiles, type ‘A little milk, please’ in Finnish.",
+            "swedish": "Utan kakel, skriv 'Lite mjölk, tack på finska.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.a-little-a-lot-two.checkpoint-apple-partitive": {
+          "stimulus": {
+            "sv": "två äpplen"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kaksi omenaa är korrekt; substantivet är partitiv singular.",
+              "fi": "Kaksi omenaa on oikea; substantiivi on puolueellinen."
+            },
+            "specific": {
+              "a": {
+                "sv": "Omenat är en plural blankett, inte den lärda blanketten efter kaksi.",
+                "fi": "Omenat on plural lomake, ei opetettu lomake kaksi jälkeen."
+              },
+              "c": {
+                "sv": "Ordlistan blankett omena changes till omenaa efter kaksi.",
+                "fi": "Sanakirjan lomake omena changes on omenaa kaksi jälkeen."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which is correct for the number two followed by apple?",
+            "swedish": "Vilket är rätt för nummer två följt av äpple?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.food-and-quantities.a-little-a-lot-two.checkpoint": {
+          "heading": {
+            "sv": "Gör mängden tydlig.",
+            "fi": "Tee määrä selväksi."
+          },
+          "instruction": {
+            "sv": "Kom ihåg en liten mjölk begäran, välj sedan rätt formulär efter kaksi.",
+            "fi": "Muista pieni maitopyyntö ja valitse sitten oikea lomake kaksi jälkeen."
+          }
+        }
+      },
+      "senses": {
+        "step.food-and-quantities.a-little-a-lot-two.quantifiers": {
+          "[\"vocab.vahan\",\"vähän\",\"a little\"]": {
+            "sv": "lite"
+          },
+          "[\"vocab.paljon\",\"paljon\",\"a lot or much\"]": {
+            "sv": "mycket / en stor mängd"
+          }
+        },
+        "step.food-and-quantities.a-little-a-lot-two.quantity-grammar": {
+          "[\"grammar.quantity-plus-partitive\",\"vähän maitoa · paljon kahvia\",\"Combining an amount with a taught partitive\"]": {
+            "sv": "Ange mängd med en partitivform som du har övat."
+          }
+        },
+        "step.food-and-quantities.a-little-a-lot-two.phrase-milk": {
+          "[\"phrase.vahan-maitoa-kiitos\",\"Vähän maitoa, kiitos.\",\"A little milk, please.\"]": {
+            "sv": "Lite mjölk, tack."
+          }
+        },
+        "step.food-and-quantities.a-little-a-lot-two.one-two": {
+          "[\"grammar.numeral-singular-partitive\",\"yksi omena · kaksi omenaa\",\"Counting an item with one or two\"]": {
+            "sv": "Räkna saker med ett eller två"
+          }
+        }
+      }
+    },
+    "lesson.food-and-quantities.how-much": {
+      "title": {
+        "sv": "Vad kostar det?",
+        "fi": "Paljonko se maksaa?"
+      },
+      "objective": {
+        "sv": "Fråga om pris, förstå enkla priser i euro och skilj mellan köpa, betala och kosta. Fråga om du kan betala med kort.",
+        "fi": "Kysy hintaa, tunnista yksinkertaisia eurohintoja ja erota ostaminen, maksaminen ja hinta toisistaan. Kysy, voiko maksaa kortilla."
+      },
+      "completion": {
+        "sv": "Du övade på att fråga **Paljonko tämä maksaa?**, att känna igen **kaksi euroa** och att fråga **Voinko maksaa kortilla?**. Nästa du har ll sätta ihop dessa på ett café.",
+        "fi": "Harjoittelit kysymistä **Paljonko tämä maksaa?**, tunnustit **kaksi euroa** ja kysyit **Voinko maksaa kortilla?**. Seuraavaksi ll kokosi nämä kahvilaan."
+      },
+      "completionHeading": {
+        "sv": "Priser och betalning.",
+        "fi": "Hinnat ja maksu."
+      },
+      "blocks": {
+        "step.food-and-quantities.how-much.open": {
+          "text-from-ordering-to-paying-you-can-ask-for-something-and-express-a-quan": {
+            "text": {
+              "sv": "**Från att beställa till att betala.** Du kan be om något och uttrycka en kvantitet. Nu lära sig en enkel prisfråga, vad saker kostar, och hur man kan fråga om du kan betala med kort.",
+              "fi": "**Tilauksesta maksamiseen.** Voit kysyä jotain ja ilmaista summan. Nyt opit yksinkertaisen hintakysymyksen, mitä asiat maksavat ja miten voit kysyä, voitko maksaa kortilla."
+            }
+          }
+        },
+        "step.food-and-quantities.how-much.price-words": {
+          "text-hinta-price-euro-euro-paljonko-how-much-how-many-a-question-word-pal": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**hinta** — {{0}} **euro** — euro. **paljonko** — {{1}} (a question word). “Paljon and paljonko are separate words: paljon describes a large amount, while paljonko asks for an amount.”",
+                "sv": "**hinta** — {{0}} **euro** — euro. **paljonko** — {{1}} (fråga). “Paljon and paljonko are separate words: paljon describes a large amount, while paljonko asks for an amount.”",
+                "fi": "**hinta** – {{0}} **euro** – euro. **paljonko** – {{1}} (kysymyssana). “Paljon and paljonko are separate words: paljon describes a large amount, while paljonko asks for an amount.”"
+              },
+              "counterparts": {
+                "0": {
+                  "en": "price.",
+                  "sv": "Priset."
+                },
+                "1": {
+                  "en": "how much/how many?",
+                  "sv": "Hur många?"
+                }
+              }
+            }
+          }
+        },
+        "step.food-and-quantities.how-much.one-two-euros": {
+          "text-one-and-two-euros-yksi-euro-one-euro-kaksi-euroa-two-euros-this-foll": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**One and two euros.** “**yksi euro** — {{0}}; **kaksi euroa** — {{1}} This follows the number pattern you saw with **yksi omena / kaksi omenaa**. The form after two is **euroa**, not eurot. We are not learning prices with cents yet.”",
+                "sv": "**En och två euro.** **yksi euro** — {{0}}. **kaksi euroa** — {{1}}. Det är samma mönster som i **yksi omena / kaksi omenaa**. Efter två använder vi **euroa** i stället för eurot. Priser med cent kommer senare.",
+                "fi": "**Yksi ja kaksi euroa.** **yksi euro** — {{0}}. **kaksi euroa** — {{1}}. Sama lukumäärän rakenne on tuttu esimerkeistä **yksi omena / kaksi omenaa**. Luvun kaksi jälkeen käytetään muotoa **euroa**, ei muotoa eurot. Senttejä sisältävät hinnat tulevat myöhemmin."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "one euro",
+                  "sv": "En euro"
+                },
+                "1": {
+                  "en": "two euros.",
+                  "sv": "Två euro."
+                }
+              }
+            }
+          }
+        },
+        "step.food-and-quantities.how-much.price-question": {
+          "text-paljonko-tama-maksaa-how-much-does-this-cost-use-it-when-asking-the": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Paljonko tämä maksaa?** — {{0}} “Use it when asking the price of an item you can point to. The word **maksaa** is the familiar verb form in this fixed question; we'll now look at its two everyday meanings.”",
+                "sv": "**Paljonko tämä maksaa?** — {{0}} på en fråga om priset på en vara som du kan peka på. Ordet ** maksaa ** är den välkända formen verb i denna fasta fråga; vi ' ll nu titta på dess två vardagliga betydelser.",
+                "fi": "**Paljonko tämä maksaa?** – {{0}} – Käytä sitä kysyttäessä hintaa esineestä, johon voit viitata. Sana ** maksaa ** on tässä kiinteässä kysymyksessä tuttu verb lomake; me\" ll tarkastelemme nyt sen kahta päivittäistä merkitystä."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "How much does this cost?",
+                  "sv": "Hur mycket kostar det här?"
+                }
+              }
+            }
+          }
+        },
+        "step.food-and-quantities.how-much.verbs": {
+          "text-maksaa-to-pay-or-to-cost-depending-on-the-sentence-maksan-i-pay-osta": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**maksaa** — {{0}} **maksan** — {{1}} **ostaa** — {{2}} **ostan** — {{3}} “If you buy something, you acquire it; when you pay, you give money. In **Se maksaa kaksi euroa**, maksaa means ‘costs’.”",
+                "sv": "**maksaa** — {{0}} **maksan** — {{1}} **ostaa** — {{2}} **ostan** — {{3}} och om du köper något, får du det; när du betalar ger du pengar. I ** Se maksaa kaksi euroa **, maksaa betyder \"kostnader på\"........................................................................................",
+                "fi": "**maksaa** — {{0}} **maksan** — {{1}} **ostaa** — {{2}} **ostan** — {{3}} Jos ostat jotain, hankit sen; kun maksat, annat rahaa. Se maksaa kaksi euroa **, maksaa \"Kustannukset."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "to pay, or to cost, depending on the sentence.",
+                  "sv": "betala, eller att kosta, beroende på meningen."
+                },
+                "1": {
+                  "en": "I pay.",
+                  "sv": "Jag betalar."
+                },
+                "2": {
+                  "en": "to buy.",
+                  "sv": "att köpa."
+                },
+                "3": {
+                  "en": "I buy.",
+                  "sv": "Jag köper."
+                }
+              }
+            }
+          }
+        },
+        "step.food-and-quantities.how-much.example-price": {
+          "text-se-maksaa-kaksi-euroa-it-costs-two-euros-ostan-maitoa-i-m-buying-mil": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Se maksaa kaksi euroa.** — {{0}} **Ostan maitoa.** — {{1}} **Maksan kortilla.** — {{2}} “The milk form maitoa was taught earlier. The card form kortilla is supplied and will be taught as a fixed payment expression, not a new case paradigm.”",
+                "sv": "**Se maksaa kaksi euroa.** — {{0}} **Ostan maitoa.** — {{1}} **Maksan kortilla.** — {{2}} och mjölkformen maitoa lärdes ut tidigare. Kortblanketten kortilla tillhandahålls och kommer att läras ut som ett fast betalningsuttryck, inte som ett nytt fallparadigm.",
+                "fi": "**Se maksaa kaksi euroa.** — {{0}} **Ostan maitoa.** — {{1}} **Maksan kortilla.** — {{2}} Maitomuoto maitoa Opetettiin aiemmin. Korttilomake kortilla Toimitetaan ja opetetaan kiinteänä maksuilmaisuna, ei uutena tapausmallina."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "It costs two euros.",
+                  "sv": "Det kostar två euro."
+                },
+                "1": {
+                  "en": "I'm buying milk.",
+                  "sv": "Jag köper mjölk."
+                },
+                "2": {
+                  "en": "I'll pay by card.",
+                  "sv": "Jag betalar med kort."
+                }
+              }
+            }
+          }
+        },
+        "step.food-and-quantities.how-much.card": {
+          "text-kortti-card-when-paying-by-card-the-useful-taught-expression-contain": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**kortti** — {{0}} “When paying by card, the useful taught expression contains **kortilla**. That is a fixed form for this context; we are not introducing the general -lla/-llä case system.”",
+                "sv": "**kortti** — {{0}} När du betalar med kort, innehåller det användbara undervisningsuttrycket ** kortilla **. Det är en fast form för detta sammanhang; vi introducerar inte det allmänna -lla/-llä case systemet.",
+                "fi": "**kortti** – {{0}} – Kortilla maksaessa hyödyllinen opetettu ilmaisu sisältää ** kortilla **. Tämä on kiinteä lomake tähän yhteyteen; emme ota käyttöön yleistä lalla/lalla-järjestelmää."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "card.",
+                  "sv": "kort."
+                }
+              }
+            }
+          }
+        },
+        "step.food-and-quantities.how-much.payment-phrase": {
+          "text-voinko-maksaa-kortilla-can-i-pay-by-card-you-already-know-voinko-thi": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Voinko maksaa kortilla?** — {{0}} “You already know Voinko …? This is a complete polite payment question. **Maksan kortilla.** — {{1}} is a useful statement with the same fixed form.”",
+                "sv": "**Voinko maksaa kortilla?** — {{0}}. Du känner redan igen Voinko …? Här används det i en fullständig, artig betalningsfråga. **Maksan kortilla.** — {{1}} använder samma fasta form i ett påstående.",
+                "fi": "**Voinko maksaa kortilla?** — {{0}}. Tunnet jo kysymyksen alun Voinko …? Tässä se on osa kokonaista, kohteliasta kysymystä maksamisesta. **Maksan kortilla.** — {{1}} käyttää samaa tuttua muotoa toteamuksessa."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "Can I pay by card?",
+                  "sv": "Kan jag betala med kort?"
+                },
+                "1": {
+                  "en": "I pay by card",
+                  "sv": "Jag betalar med kort"
+                }
+              }
+            }
+          }
+        },
+        "step.food-and-quantities.how-much.checkout-words": {
+          "text-kassa-checkout-cashier-in-a-shop-context-kuitti-receipt-at-checkout": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**kassa** — {{0}} **kuitti** — {{1}} “At checkout you pay; a receipt is the record you may receive afterwards. Recognise these words, but you don't have to type them yet.”",
+                "sv": "**kassa** — {{0}} **kuitti** — {{1}} på kassan du betalar; ett kvitto är den post du kan få efteråt. Erkänn dessa ord, men du inte 't måste skriva dem ännu.",
+                "fi": "**kassa** - {{0}} - **kuitti** - {{1}} - kassalla maksat; kuitti on levy, jonka voit saada jälkeenpäin. Tunnista nämä sanat, mutta sinun täytyy kirjoittaa ne vielä. t"
+              },
+              "counterparts": {
+                "0": {
+                  "en": "checkout/cashier in a shop context.",
+                  "sv": "kassa / kassör i butikssammanhang."
+                },
+                "1": {
+                  "en": "receipt.",
+                  "sv": "Kvitto."
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.food-and-quantities.how-much.recognise-paljonko": {
+          "stimulus": {
+            "sv": "Be om ett pris eller ett belopp."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paljonko är ett frågeord som betyder hur mycket eller hur många.",
+              "fi": "Paljonko on kysymyssana, joka tarkoittaa kuinka paljon tai kuinka monta."
+            },
+            "notSure": {
+              "sv": "Paljonko frågar hur mycket/hur många.",
+              "fi": "Paljonko kysyy, kuinka paljon/miten monta."
+            },
+            "specific": {
+              "a": {
+                "sv": "Paljon betyder mycket/mycket; det är\" t frågan här.",
+                "fi": "Paljon tarkoittaa paljon/paljon; kysymys on t."
+              },
+              "c": {
+                "sv": "Vähän betyder lite.",
+                "fi": "Vähän tarkoittaa vähän."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which Finnish word asks ‘how much’ rather than describing a lot?",
+            "swedish": "Vilket finskt ord frågar \"hur mycket mer än att beskriva mycket?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.food-and-quantities.how-much.match-price-basics": {
+          "stimulus": {
+            "sv": "Pris, euro, och en fråga ord."
+          },
+          "instruction": {
+            "sv": "Matcha de tre finska orden med deras innebörd.",
+            "fi": "Sovita kolme suomenkielistä sanaa niiden merkityksiin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hinta är priset, euro är euro, paljonko frågar hur mycket.",
+              "fi": "Hinta on hinta, euro on euro, paljonko kysyy kuinka paljon."
+            },
+            "specific": {
+              "hinta": {
+                "sv": "Hinta betyder pris.",
+                "fi": "Hinta tarkoittaa hintaa."
+              },
+              "euro": {
+                "sv": "Euro är en euro.",
+                "fi": "Euro on euro."
+              },
+              "paljonko": {
+                "sv": "Paljonko frågar hur mycket/hur många.",
+                "fi": "Paljonko kysyy, kuinka paljon/miten monta."
+              }
+            }
+          },
+          "pairs": {
+            "hinta": {
+              "feedback": {
+                "sv": "Hinta betyder pris.",
+                "fi": "Hinta tarkoittaa hintaa."
+              },
+              "rightText": {
+                "sv": "pris"
+              }
+            },
+            "euro": {
+              "feedback": {
+                "sv": "Euro är en euro.",
+                "fi": "Euro on euro."
+              }
+            },
+            "paljonko": {
+              "feedback": {
+                "sv": "Paljonko frågar hur mycket/hur många.",
+                "fi": "Paljonko kysyy, kuinka paljon/miten monta."
+              },
+              "confirmation": {
+                "sv": "paljonko — hur mycket? (fråga)",
+                "fi": "paljonko – paljonko? (kysymys)"
+              },
+              "rightText": {
+                "sv": "Hur mycket?"
+              }
+            }
+          }
+        },
+        "ex.food-and-quantities.how-much.two-euros-form": {
+          "stimulus": {
+            "sv": "Ett pris på 2 euro."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kaksi euroa är korrekt; substantivet är partitiv singular efter nummer två.",
+              "fi": "Kaksi euroa on oikea; substantiivi on substantiivinen yksilö kakkosen jälkeen."
+            },
+            "specific": {
+              "a": {
+                "sv": "Den lärda formen är euroa efter kaksi, inte euro.",
+                "fi": "Opetettu lomake on euroa kaksi, ei euro."
+              },
+              "c": {
+                "sv": "Eurot är inte det formulär som används efter kaksi i detta uttryck.",
+                "fi": "Eurot ei ole lomake, jota käytetään tämän ilmauksen kaksi jälkeen."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which phrase correctly means ‘two euros’?",
+            "swedish": "Vilken fras betyder korrekt \"två euro\"?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.food-and-quantities.how-much.recall-hinta": {
+          "stimulus": {
+            "sv": "pris (nominellt)"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hinta betyder pris.",
+              "fi": "Hinta tarkoittaa hintaa."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary word for price.",
+            "swedish": "Skriv det finska ordet i grundform för pris.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.how-much.recall-euro": {
+          "stimulus": {
+            "sv": "en euro – ordbok substantiv"
+          },
+          "feedback": {
+            "other": {
+              "sv": "Skriv euro; euroa är det formulär som används efter kaksi.",
+              "fi": "Kirjoita euro; euroa on lomake, jota käytetään kaksi jälkeen."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary word for euro.",
+            "swedish": "Skriv det finska ordet i grundform för euro.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.how-much.recall-paljonko": {
+          "stimulus": {
+            "sv": "Hur mycket? (fråga ord)"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paljonko frågar hur mycket.",
+              "fi": "Paljonko kysyy kuinka paljon."
+            },
+            "other": {
+              "sv": "Skriv paljonko, inte paljon. Paljon är ett belopp ord.",
+              "fi": "Kirjoita paljonko, älä paljon. Paljon on määräsana."
+            },
+            "near": {
+              "paljon": {
+                "sv": "Paljon betyder mycket. Paljonko frågar hur mycket.",
+                "fi": "Paljon tarkoittaa paljon. Paljonko kysyy kuinka paljon."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish question word ‘how much?’ used in asking a price.",
+            "swedish": "Skriv det finska frågeordet \"hur mycket?\" som användes för att ställa ett pris.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.how-much.recognise-price-question": {
+          "instruction": {
+            "sv": "Vad betyder Paljonko tämä maksaa?",
+            "fi": "Mitä Paljonko tämä maksaa tarkoittaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paljonko tämä maksaa? frågar priset för denna post.",
+              "fi": "Paljonko tämä maksaa kysyy tämän erän hintaa."
+            },
+            "notSure": {
+              "sv": "Det betyder hur mycket kostar det här?",
+              "fi": "Se tarkoittaa, kuinka paljon tämä maksaa?"
+            },
+            "specific": {
+              "b": {
+                "sv": "Kortbetalning är en annan fråga, lärs ut senare.",
+                "fi": "Korttimaksu on eri kysymys, opetetaan myöhemmin."
+              },
+              "c": {
+                "sv": "Var är butiken? frågar efter plats, inte pris.",
+                "fi": "Missä kauppa on? Kysy sijaintia, ei hintaa."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "Hur mycket kostar det här?"
+            },
+            "b": {
+              "sv": "Kan jag betala med kort?"
+            },
+            "c": {
+              "sv": "Var är butiken?"
+            }
+          }
+        },
+        "ex.food-and-quantities.how-much.build-price": {
+          "stimulus": {
+            "sv": "Hur mycket kostar det här?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paljonko tämä maksaa? är en fullständig prisfråga.",
+              "fi": "Paljonko tämä maksaa on täydellinen hintakysymys."
+            },
+            "other": {
+              "sv": "Placera Paljonko först, sedan tämä, sedan maksaa.",
+              "fi": "Aseta ensin Paljonko ja sitten tämä ja sitten maksaa."
+            }
+          },
+          "cue": {
+            "english": "Arrange the words to ask ‘How much does this cost?’",
+            "swedish": "Ordna orden för att fråga \"Hur mycket kostar detta?",
+            "instructionEnglish": "Arrange the words."
+          },
+          "instruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          },
+          "cueInstruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          }
+        },
+        "ex.food-and-quantities.how-much.buy-or-pay": {
+          "stimulus": {
+            "sv": "för att köpa / förvärva en vara"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ostaa betyder att köpa.",
+              "fi": "Ostaa tarkoittaa ostamista."
+            },
+            "notSure": {
+              "sv": "Ostaa betyder att köpa.",
+              "fi": "Ostaa tarkoittaa ostamista."
+            },
+            "specific": {
+              "b": {
+                "sv": "Maksaa innebär att betala eller att kosta, beroende på sammanhang.",
+                "fi": "Maksaa tarkoittaa maksua tai kustannuksia asiayhteydestä riippuen."
+              },
+              "c": {
+                "sv": "Haluta betyder att vilja, inte köpa.",
+                "fi": "Haluta tarkoittaa halua, ei ostaa."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which Finnish verb means to buy rather than pay?",
+            "swedish": "Vilket finskt verb betyder att köpa istället för att betala?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.food-and-quantities.how-much.recall-maksaa": {
+          "stimulus": {
+            "sv": "att betala / till kostnad — ordbok form"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Maksaa kan innebära att betala eller att kosta, beroende på meningen.",
+              "fi": "Maksaa voi tarkoittaa maksua tai kustannuksia, riippuen lauseesta."
+            },
+            "other": {
+              "sv": "Skriv maksaa, med dubbla a i slutet.",
+              "fi": "Kirjoita maksaa, jonka lopussa on kaksinkertainen a."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary verb meaning to pay or to cost.",
+            "swedish": "Skriv det finska lexikonet verb som betyder att betala eller att betala.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.how-much.recall-ostaa": {
+          "stimulus": {
+            "sv": "för köp – grundformen"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ostaa betyder att köpa.",
+              "fi": "Ostaa tarkoittaa ostamista."
+            },
+            "other": {
+              "sv": "Skriv ostaa, med en lång sista aa.",
+              "fi": "Kirjoita ostaa pitkän lopullisen aa."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary verb meaning to buy.",
+            "swedish": "Skriv den finska ordboken verb som betyder att köpa.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.how-much.recognise-cost": {
+          "instruction": {
+            "sv": "Vad betyder Se maksaa kaksi euroa?",
+            "fi": "Mitä Se maksaa kaksi euroa tarkoittaa?"
+          },
+          "feedback": {
+            "notSure": {
+              "sv": "Det kostar två euro.",
+              "fi": "Se maksaa kaksi euroa."
+            },
+            "specific": {
+              "b": {
+                "sv": "Här är ämnet se (det), så maksaa betyder kostnader, talaren säger inte \"Jag betalar\".",
+                "fi": "Tässä aihe on se (se), joten maksaa tarkoittaa kustannuksia; puhuja ei sano \"minä maksan\"."
+              },
+              "c": {
+                "sv": "Kaksi betyder två, inte ett.",
+                "fi": "Kaksi tarkoittaa kahta, ei yhtä."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "Det kostar två euro."
+            },
+            "b": {
+              "sv": "Jag betalar två euro."
+            },
+            "c": {
+              "sv": "Det kostar en euro."
+            }
+          }
+        },
+        "ex.food-and-quantities.how-much.recognise-kortti": {
+          "instruction": {
+            "sv": "Vad innebär kortti?",
+            "fi": "Mitä kortti tarkoittaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kortti är ett kort.",
+              "fi": "Kortti on kortti."
+            },
+            "notSure": {
+              "sv": "Kortti betyder kort.",
+              "fi": "Kortti tarkoittaa korttia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Kvitto är kuitti, undervisas för erkännande senare.",
+                "fi": "Vastaanotto on kuitti, jota opetetaan myöhemmin tunnustamaan."
+              },
+              "c": {
+                "sv": "Checkout är kassa.",
+                "fi": "Uloskirjautuminen on kassa."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "kvitto"
+            },
+            "b": {
+              "sv": "kort"
+            },
+            "c": {
+              "sv": "kassan"
+            }
+          }
+        },
+        "ex.food-and-quantities.how-much.recall-kortti": {
+          "stimulus": {
+            "sv": "kort (ordboksform)"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kortti betyder kort.",
+              "fi": "Kortti tarkoittaa korttia."
+            },
+            "other": {
+              "sv": "Skriv kortti; kortilla är det fasta betalningsformuläret.",
+              "fi": "Kirjoita kortti ja kortilla on kiinteä maksulomake."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary noun for card.",
+            "swedish": "Skriv det finska lexikonet substantiv för kort.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.how-much.recognise-card-question": {
+          "stimulus": {
+            "sv": "En kund frågar kassören om kortbetalning."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Voinko maksaa kortilla? ber att få betala med kort.",
+              "fi": "Voinko maksaa kortilla pyytää maksua kortilla."
+            },
+            "specific": {
+              "c": {
+                "sv": "Ostan maitoa. betyder att jag köper mjölk; det inte 't fråga om betalningsmetod.",
+                "fi": "Ostan maitoa Se tarkoittaa, että ostan maitoa. t kysy maksutavasta."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which phrase asks if you may pay by card?",
+            "swedish": "Vilken fras frågar om du får betala med kort?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.food-and-quantities.how-much.build-card-payment": {
+          "stimulus": {
+            "sv": "Kan jag betala med kort?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Voinko maksaa kortilla? är den fasta kortbetalningsfrågan.",
+              "fi": "Voinko maksaa kortilla on kiinteä korttimaksukysymys."
+            },
+            "other": {
+              "sv": "Använd Voinko → maksaa → kortilla. Ordet kortilla finns redan.",
+              "fi": "Käytä Voinko → maksaa → kortilla. Sana kortilla on jo toimitettu."
+            }
+          },
+          "cue": {
+            "english": "Build the complete question ‘Can I pay by card?’",
+            "swedish": "Bygg hela frågan \"Kan jag betala med kort?",
+            "instructionEnglish": "Arrange the words."
+          },
+          "instruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          },
+          "cueInstruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          }
+        },
+        "ex.food-and-quantities.how-much.recall-price-question": {
+          "stimulus": {
+            "sv": "Hur mycket kostar det här?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paljonko tämä maksaa? är en användbar affär fråga.",
+              "fi": "Paljonko tämä maksaa on hyödyllinen ostoskysymys."
+            },
+            "other": {
+              "sv": "Skriv Paljonko tämä maksaa? Använd inte paljon utan -ko.",
+              "fi": "Kirjoita Paljonko tämä maksaa? Älä käytä paljon ilman -koa."
+            },
+            "near": {
+              "paljon tämä maksaa": {
+                "sv": "Använd paljonko för att fråga hur mycket: Paljonko tämä maksaa?",
+                "fi": "Käytä paljonko kysyäksesi kuinka paljon: Paljonko tämä maksaa?"
+              }
+            }
+          },
+          "cue": {
+            "english": "Without tiles, type ‘How much does this cost?’ in Finnish.",
+            "swedish": "Utan brickor, skriv \"Hur mycket kostar detta? på finska.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.how-much.match-checkout": {
+          "stimulus": {
+            "sv": "Vid kassan kan kassan ge dig ett kvitto."
+          },
+          "instruction": {
+            "sv": "Matcha de två igenkänningsorden med deras butiksbetydelse.",
+            "fi": "Yhdistä nämä kaksi tunnussanaa heidän myymälämerkityksiinsä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kassa är kassan/kassan i sitt sammanhang; kuitti tas emot.",
+              "fi": "Kassa on kassa/kassa yhteydessä, kuitti on kuitti."
+            },
+            "notSure": {
+              "sv": "Kassa = kassan/kassan; kuitti = kvitto.",
+              "fi": "Kassa = kassa/kassa; kuitti = vastaanotto."
+            },
+            "specific": {
+              "kassa": {
+                "sv": "Kassa är kassan / kassör i den lärda situationen.",
+                "fi": "Kassa on kassalla/kassassa opetetussa tilanteessa."
+              },
+              "kuitti": {
+                "sv": "Kuitti är ett kvitto.",
+                "fi": "Kuitti on kuitti."
+              }
+            }
+          },
+          "pairs": {
+            "kassa": {
+              "feedback": {
+                "sv": "Kassa är kassan / kassör i den lärda situationen.",
+                "fi": "Kassa on kassalla/kassassa opetetussa tilanteessa."
+              },
+              "confirmation": {
+                "sv": "kassa — kassan / kassan",
+                "fi": "kassa – kassa/kassa"
+              },
+              "rightText": {
+                "sv": "kassan / kassör"
+              }
+            },
+            "kuitti": {
+              "feedback": {
+                "sv": "Kuitti är ett kvitto.",
+                "fi": "Kuitti on kuitti."
+              },
+              "rightText": {
+                "sv": "kvitto"
+              }
+            }
+          }
+        },
+        "ex.food-and-quantities.how-much.checkpoint-price": {
+          "stimulus": {
+            "sv": "Hur mycket kostar det här?"
+          },
+          "feedback": {
+            "other": {
+              "sv": "Använd Paljonko tämä maksaa? med paljonko som ett ord.",
+              "fi": "Käytä Paljonko tämä maksaa ja paljonko yhtenä sanana."
+            },
+            "near": {
+              "paljon tämä maksaa": {
+                "sv": "Rätt frågeord är paljonko, ett ord.",
+                "fi": "Oikea kysymyssana on paljonko, yksi sana."
+              }
+            }
+          },
+          "cue": {
+            "english": "At the shop, ask the price of the item you point to. Type the complete Finnish question.",
+            "swedish": "Fråga i butiken priset på det objekt du pekar på. Skriv hela den finska frågan.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.how-much.checkpoint-card": {
+          "stimulus": {
+            "sv": "Kan jag betala med kort?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Voinko maksaa kortilla? är lärad kortbetalning begäran.",
+              "fi": "Voinko maksaa kortilla on opetettu korttimaksupyyntö."
+            },
+            "other": {
+              "sv": "Använd Voinko maksaa kortilla?; kortilla är den fasta kortbetalningsblanketten.",
+              "fi": "Käytä Voinko maksaa kortilla?; kortilla on kiinteä korttimaksulomake."
+            },
+            "near": {
+              "voinko maksaa kortti": {
+                "sv": "Den lärda betalningsfrasen använder kortilla, inte grundformen kortti.",
+                "fi": "Opetetussa maksulauseessa käytetään kortilla, ei sanakirjalomaketta kortti."
+              }
+            }
+          },
+          "cue": {
+            "english": "At checkout, type ‘Can I pay by card?’ in Finnish.",
+            "swedish": "Vid kassan, skriv \"Kan jag betala med kort? på finska.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.how-much.checkpoint-euro": {
+          "stimulus": {
+            "sv": "Pris €2, inte € 1."
+          },
+          "feedback": {
+            "specific": {
+              "a": {
+                "sv": "Yksi euro är en euro, men priset här är två.",
+                "fi": "Yksi euro on yksi euro, mutta hinta tässä on kaksi."
+              },
+              "c": {
+                "sv": "Efter kaksi använda euroa, inte eurot.",
+                "fi": "Sen jälkeen kun kaksi on käytetty euroa, ei eurot."
+              }
+            }
+          },
+          "cue": {
+            "english": "The item has a price tag of €2. Which Finnish sentence states that price?",
+            "swedish": "Posten har en prislapp på €2. Vilken finsk mening anger detta pris?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.food-and-quantities.how-much.checkpoint": {
+          "heading": {
+            "sv": "Vid kassan.",
+            "fi": "Kassalla."
+          },
+          "instruction": {
+            "sv": "Kom ihåg prisfrågan, be sedan att betala med kort, och känna igen ett enkelt pris.",
+            "fi": "Palauta mieleen hintakysymys, pyydä sitten maksamaan kortilla ja tunnista yksinkertainen hinta."
+          }
+        }
+      },
+      "senses": {
+        "step.food-and-quantities.how-much.price-words": {
+          "[\"vocab.hinta\",\"hinta\",\"price\"]": {
+            "sv": "pris"
+          },
+          "[\"vocab.euro\",\"euro\",\"euro\"]": {
+            "sv": "euro"
+          },
+          "[\"vocab.paljonko\",\"paljonko\",\"how much or how many\"]": {
+            "sv": "hur mycket eller hur många"
+          }
+        },
+        "step.food-and-quantities.how-much.one-two-euros": {
+          "[\"vocab.euro\",\"euroa\",\"euro after kaksi\"]": {
+            "sv": "euro i formen efter kaksi"
+          }
+        },
+        "step.food-and-quantities.how-much.price-question": {
+          "[\"phrase.paljonko-tama-maksaa\",\"Paljonko tämä maksaa?\",\"How much does this cost?\"]": {
+            "sv": "Hur mycket kostar det här?"
+          }
+        },
+        "step.food-and-quantities.how-much.verbs": {
+          "[\"vocab.maksaa\",\"maksaa\",\"to pay or cost\"]": {
+            "sv": "att betala / kosta"
+          },
+          "[\"vocab.maksaa\",\"maksan\",\"I pay\"]": {
+            "sv": "Jag betalar."
+          },
+          "[\"vocab.maksaa\",\"maksaa\",\"costs in Se maksaa …\"]": {
+            "sv": "kostar i Se maksaa …"
+          },
+          "[\"vocab.ostaa\",\"ostaa\",\"to buy\"]": {
+            "sv": "att köpa"
+          },
+          "[\"vocab.ostaa\",\"ostan\",\"I buy\"]": {
+            "sv": "Jag köper"
+          }
+        },
+        "step.food-and-quantities.how-much.card": {
+          "[\"vocab.kortti\",\"kortti\",\"payment card\"]": {
+            "sv": "betalkort"
+          },
+          "[\"vocab.kortti\",\"kortilla\",\"by card\"]": {
+            "sv": "med kort"
+          }
+        },
+        "step.food-and-quantities.how-much.payment-phrase": {
+          "[\"phrase.voinko-maksaa-kortilla\",\"Voinko maksaa kortilla?\",\"Can I pay by card?\"]": {
+            "sv": "Kan jag betala med kort?"
+          }
+        },
+        "step.food-and-quantities.how-much.checkout-words": {
+          "[\"vocab.kassa\",\"kassa\",\"checkout or cashier\"]": {
+            "sv": "kassan eller kassör"
+          },
+          "[\"vocab.kuitti\",\"kuitti\",\"receipt\"]": {
+            "sv": "kvitto"
+          }
+        }
+      }
+    },
+    "lesson.food-and-quantities.cafe-shop-review": {
+      "title": {
+        "sv": "Repetera kafé- och butiksfraser",
+        "fi": "Kertaa kahvilan ja kaupan ilmauksia"
+      },
+      "objective": {
+        "sv": "Använd det du har övat i enheten i ett enkelt samtal på kafé eller i butik.",
+        "fi": "Käytä yksikön ilmauksia yksinkertaisessa kahvila- tai kauppatilanteessa."
+      },
+      "completion": {
+        "sv": "Du övade på att begära en drink, att fråga om ett pris, att känna igen grundbelopp och att be om att få betala med kort. Du kan gå tillbaka till de undervisningsformulär som finns i biblioteket.",
+        "fi": "Harjoittelit drinkin pyytämistä, hinnan kysymistä, perusmäärien tunnistamista ja maksupyynnön tekemistä kortilla. Kirjastossa voit käydä tutustumassa opetettuihin lomakkeisiin."
+      },
+      "completionHeading": {
+        "sv": "Livsmedel och kvantiteter",
+        "fi": "Elintarvikkeet ja määrät"
+      },
+      "blocks": {
+        "step.food-and-quantities.cafe-shop-review.opening": {
+          "text-a-small-cafe-interaction-you-know-enough-to-greet-someone-request-a": {
+            "text": {
+              "sv": "**Ett litet caféinteraktion.** Du vet tillräckligt för att välkomna någon, begära en drink, förstå ett enkelt pris och fråga hur man betalar. Öva dessa bitar tillsammans, utan att behöva en ny typ av konversation spel.",
+              "fi": "**Pieni kahvilavuorovaikutus.** Tiedät tarpeeksi tervehtiäksesi jotakuta, pyytääksesi juotavaa, ymmärtääksesi yksinkertaisen hinnan ja kysyäksesi, kuinka maksaa. Harjoittele nuo palat yhteen tarvitsematta uudenlaista keskustelupeliä."
+            }
+          }
+        },
+        "step.food-and-quantities.cafe-shop-review.model-dialogue": {
+          "text-customer-hei-haluaisin-kahvia-kiitos-staff-kylla-se-maksaa-kaksi-eur": {
+            "text": {
+              "sv": "**Kund:** “Hei! Haluaisin kahvia, kiitos.” **Personal:** “Kyllä. Se maksaa kaksi euroa.” **Kund:** “Voinko maksaa kortilla?” **Personal:** “Kyllä.” **Kund:** “Kiitos!” på ett enkelt sätt Dialogen använder bara formulär som du redan har träffat. Priserna här är exempel på priser, inte en riktig café prislista.",
+              "fi": "**Asiakas:** “Hei! Haluaisin kahvia, kiitos.” **Henkilökunta:** “Kyllä. Se maksaa kaksi euroa.” **Asiakas:** “Voinko maksaa kortilla?” **Henkilökunta:** “Kyllä.” **Asiakas:** “Kiitos!” ** Vuoropuhelussa käytetään vain sellaisia muotoja, jotka olet jo tavannut. Hinnat ovat esimerkkihintoja, eivät todellista kahvilan hinnastoa."
+            }
+          }
+        },
+        "step.food-and-quantities.cafe-shop-review.grammar-recap": {
+          "text-what-makes-these-short-phrases-work-for-an-amount-of-water-the-taugh": {
+            "text": {
+              "sv": "**Så fungerar uttrycken.** För en mängd vatten använder du formen **vettä**. Efter kaksi använder du **omenaa** eller **euroa** i de här exemplen. **Haluaisin** gör önskemålet artigt. **Kortilla** hör till uttrycket för att betala med kort. Lär dig uttrycken som helheter.",
+              "fi": "**Näin ilmaukset toimivat.** Käytä veden määrästä muotoa **vettä**. Näissä esimerkeissä sanan kaksi jälkeen tulee **omenaa** tai **euroa**. **Haluaisin** tekee pyynnöstä kohteliaan. **Kortilla** on tuttu muoto korttimaksusta puhuttaessa. Opettele ilmaukset kokonaisuuksina."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.food-and-quantities.cafe-shop-review.recognise-water": {
+          "stimulus": {
+            "sv": "Du vill ha vatten."
+          },
+          "feedback": {
+            "specific": {
+              "c": {
+                "sv": "Missä se på? frågar var något är.",
+                "fi": "Missä se on? kysyy, missä jokin on."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which taught question asks for water at a café?",
+            "swedish": "Vilken lära fråga frågar efter vatten på ett café?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.food-and-quantities.cafe-shop-review.recognise-small-milk": {
+          "stimulus": {
+            "sv": "Lite mjölk, tack."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vähän maitoa, kiitos betyder lite mjölk, tack.",
+              "fi": "Vähän maitoa, kiitos tarkoittaa pientä maitoa, kiitos."
+            },
+            "specific": {
+              "a": {
+                "sv": "Paljon maitoa betyder mycket mjölk.",
+                "fi": "Paljon maitoa tarkoittaa paljon maitoa."
+              },
+              "c": {
+                "sv": "Den lärda mjölkformen efter vähän är maitoa.",
+                "fi": "Opetettu maitomuoto vähän jälkeen on maitoa."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which Finnish expression asks for a small amount of milk?",
+            "swedish": "Vilket finskt uttryck begär en liten mängd mjölk?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.food-and-quantities.cafe-shop-review.recognise-price": {
+          "instruction": {
+            "sv": "Vad säger Se maksaa kaksi euroa?",
+            "fi": "Mitä Se maksaa kaksi euroa sanoo?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Se maksaa kaksi euroa anger ett pris på två euro.",
+              "fi": "Se maksaa kaksi euroa. Hinta on kaksi euroa."
+            },
+            "notSure": {
+              "sv": "Det kostar två euro.",
+              "fi": "Se maksaa kaksi euroa."
+            },
+            "specific": {
+              "a": {
+                "sv": "Yksi är ett; kaksi är två.",
+                "fi": "Yksi on yksi, kaksi on kaksi."
+              },
+              "c": {
+                "sv": "Denna mening handlar om en kostnad, inte beställa kaffe.",
+                "fi": "Tässä lauseessa on kyse hinnasta, ei kahvin tilaamisesta."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "Det kostar en euro."
+            },
+            "b": {
+              "sv": "Det kostar två euro."
+            },
+            "c": {
+              "sv": "Jag vill ha två kaffe."
+            }
+          }
+        },
+        "ex.food-and-quantities.cafe-shop-review.shop-action": {
+          "stimulus": {
+            "sv": "att köpa"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ostaa betyder att köpa.",
+              "fi": "Ostaa tarkoittaa ostamista."
+            },
+            "notSure": {
+              "sv": "Ostaa betyder att köpa.",
+              "fi": "Ostaa tarkoittaa ostamista."
+            },
+            "specific": {
+              "a": {
+                "sv": "Maksaa betyder lön eller kostnad, beroende på sammanhang.",
+                "fi": "Maksaa tarkoittaa asiayhteydestä riippuen palkkaa tai kuluja."
+              },
+              "c": {
+                "sv": "Tarvita betyder behov, inte köp.",
+                "fi": "Tarvita tarkoittaa tarvetta, ei osta."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which Finnish verb means to buy an item rather than pay for it?",
+            "swedish": "Vilket finländskt verb betyder att köpa en vara i stället för att betala för den?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.food-and-quantities.cafe-shop-review.final-request-water": {
+          "stimulus": {
+            "sv": "Kan jag få lite vatten?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Voinko saada vettä? är en komplett artig vatten begäran.",
+              "fi": "Voinko saada vettä on täysin kohtelias vesipyyntö."
+            },
+            "other": {
+              "sv": "Använd Voinko saada vettä; vattenformen är vettä.",
+              "fi": "Käytä Voinko saada vettä; vesimuoto on vettä."
+            },
+            "near": {
+              "voinko saada vesi": {
+                "sv": "Den lärda frasen använder vettä, inte vesi.",
+                "fi": "Opetetussa lauseessa käytetään vettä eikä vesi."
+              }
+            }
+          },
+          "cue": {
+            "english": "At the café, type a complete Finnish request for water: ‘Can I have some water?’",
+            "swedish": "Skriv en fullständig finländsk begäran om vatten på kaféet: \"Kan jag få lite vatten?\"",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.cafe-shop-review.final-want-coffee": {
+          "stimulus": {
+            "sv": "Jag vill ha kaffe. (Använd Haluan version, inte Haluaisin.)"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Haluan kahvia. använder rätt kaffeform.",
+              "fi": "Haluan kahvia käyttää oikeaa kahvimuotoa."
+            },
+            "other": {
+              "sv": "Använd kahvia efter haluan; kahvi är grundformen.",
+              "fi": "Käytä kahvia haluan jälkeen; kahvi on perusmuoto."
+            },
+            "near": {
+              "haluan kahvi": {
+                "sv": "I den lärda begäran, använd kahvia.",
+                "fi": "Käytä opetuksessa sanaa kahvia."
+              }
+            }
+          },
+          "cue": {
+            "english": "You want coffee. Type the taught Finnish sentence ‘I want coffee’.",
+            "swedish": "Du vill ha kaffe. Skriv den lärda finska meningen \"Jag vill ha kaffe\".",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.cafe-shop-review.final-quantity": {
+          "stimulus": {
+            "sv": "Lite mjölk, tack."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vähän maitoa, kiitos. ber om lite mjölk.",
+              "fi": "Vähän maitoa, kiitos. pyytää vähän maitoa."
+            },
+            "specific": {
+              "a": {
+                "sv": "Paljon betyder mycket, inte lite.",
+                "fi": "Paljon merkitsee paljon, ei vähän."
+              },
+              "c": {
+                "sv": "Mjölkformen här är maitoa, inte maito.",
+                "fi": "Maitomuoto tässä on maitoa, ei maito."
+              }
+            }
+          },
+          "cue": {
+            "english": "The customer wants only a little milk. Which expression fits?",
+            "swedish": "Kunden vill bara ha lite mjölk. Vilket uttryck passar?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.food-and-quantities.cafe-shop-review.final-two-apples": {
+          "stimulus": {
+            "sv": "Två hela äpplen räknas som objekt; orden levereras."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kaksi omenaa är det två-plus-partitiva mönstret.",
+              "fi": "Kaksi omenaa on opetettu kaksiosainen malli."
+            },
+            "other": {
+              "sv": "Använd Kaksi sedan omenaa, inte omenat.",
+              "fi": "Käytä Kaksi ja omenaa, ei omenat."
+            }
+          },
+          "cue": {
+            "english": "Use the supplied tiles to say ‘two apples’.",
+            "swedish": "Använd de medföljande brickorna för att säga \"två äpplen\".",
+            "instructionEnglish": "Arrange the words."
+          },
+          "instruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          },
+          "cueInstruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          }
+        },
+        "ex.food-and-quantities.cafe-shop-review.final-price-question": {
+          "stimulus": {
+            "sv": "Hur mycket kostar det här?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paljonko tämä maksaa? är den fullständiga prisfrågan.",
+              "fi": "Paljonko tämä maksaa on täydellinen hintakysymys."
+            },
+            "other": {
+              "sv": "Använd Paljonko tämä maksaa? Frågan ordet är paljonko.",
+              "fi": "Käytä Paljonko tämä maksaa? Kysymyssana on paljonko."
+            },
+            "near": {
+              "paljon tämä maksaa": {
+                "sv": "Prisfrågan ordet är paljonko, inte paljon.",
+                "fi": "Hintakysymyssana on paljonko, ei paljon."
+              }
+            }
+          },
+          "cue": {
+            "english": "You point to a product at the shop. Ask ‘How much does this cost?’ in Finnish.",
+            "swedish": "Du pekar på en produkt i butiken. Fråga \"Hur mycket kostar detta? på finska.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.cafe-shop-review.final-price-euros": {
+          "stimulus": {
+            "sv": "Det pris som visas är 2 €."
+          },
+          "feedback": {
+            "specific": {
+              "b": {
+                "sv": "Yksi euro är en euro, inte två.",
+                "fi": "Yksi euro on yksi euro eikä kaksi."
+              },
+              "c": {
+                "sv": "Det lär antalet mönster använder euroa efter kaksi, inte eurot.",
+                "fi": "Opetetussa numeromallissa käytetään euroa kaksi, ei eurot."
+              }
+            }
+          },
+          "cue": {
+            "english": "A café item costs €2. Which complete Finnish sentence gives that price correctly?",
+            "swedish": "En cafépost kostar 2 €. Vilken hel finsk mening ger detta pris rätt?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.food-and-quantities.cafe-shop-review.final-card-payment": {
+          "stimulus": {
+            "sv": "Kan jag betala med kort?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Voinko maksaa kortilla? är den lärda kortbetalningsfrågan.",
+              "fi": "Voinko maksaa kortilla on opetettu korttimaksukysymys."
+            },
+            "other": {
+              "sv": "Använd hela frasen Voinko maksaa kortilla; kortilla är det fasta betalningsformuläret.",
+              "fi": "Käytä koko lausetta Voinko maksaa kortilla; kortilla on kiinteä maksulomake."
+            },
+            "near": {
+              "voinko maksaa kortti": {
+                "sv": "Den fasta blanketten är kortilla när du betalar med kort.",
+                "fi": "Kiinteä lomake on kortilla, kun maksat kortilla."
+              }
+            }
+          },
+          "cue": {
+            "english": "At checkout, ask ‘Can I pay by card?’ in Finnish.",
+            "swedish": "Fråga vid kassan: \"Kan jag betala med kort? på finska.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.cafe-shop-review.final-buy-pay": {
+          "stimulus": {
+            "sv": "Jag köper mjölk; beskriv köpet, inte betalningsmetoden."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ostan maitoa. säger att du köper mjölk; Maksan kortilla. skulle förklara hur du betalar.",
+              "fi": "Ostan maitoa kertoo, että ostat maitoa; Maksan kortilla selittäisi, miten maksat."
+            },
+            "other": {
+              "sv": "Använd Ostan maitoa. Den verb är ostan ( och jag köper) och den lärda mjölkformen är maitoa.",
+              "fi": "Käytä Ostan maitoa. verb on ostan ( ostan) ja opetettu maitomuoto on maitoa."
+            },
+            "near": {
+              "maksan maitoa": {
+                "sv": "Maksaa betyder lön/kostnad, att köpa mjölk säger Ostan maitoa.",
+                "fi": "Maksaa tarkoittaa maksaa / maksaa; ostaa maitoa sanoa Ostan maitoa."
+              }
+            }
+          },
+          "cue": {
+            "english": "At a shop, you are buying some milk. Type the taught Finnish sentence “I'm buying milk.”",
+            "swedish": "I en butik köper du lite mjölk. Skriv den lärade finska meningen Jag köper mjölk.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.food-and-quantities.cafe-shop-review.final-receipt": {
+          "stimulus": {
+            "sv": "kuitti i en butik kassan"
+          },
+          "instruction": {
+            "sv": "När du har betalat erbjuder kassören en kuitti. Vad är det?",
+            "fi": "Maksamisen jälkeen kassa tarjoaa kuitti. Mikä tuo on?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kuitti är ett kvitto.",
+              "fi": "Kuitti on kuitti."
+            },
+            "notSure": {
+              "sv": "Kuitti betyder kvitto.",
+              "fi": "Kuitti tarkoittaa kuittia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Kassa är kassan, inte kvittot.",
+                "fi": "Kassa on kassa/kassa, ei kuitti."
+              },
+              "c": {
+                "sv": "Kortti är ett kort som används för att betala.",
+                "fi": "Kortti on kortti, jolla maksetaan."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "kvitto"
+            },
+            "b": {
+              "sv": "kassan"
+            },
+            "c": {
+              "sv": "kort"
+            }
+          }
+        },
+        "ex.food-and-quantities.cafe-shop-review.final-dialogue": {
+          "stimulus": {
+            "sv": "Fyra kompletta levererade bitar. Använd var och en en gång i den angivna konversationsordningen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du kombinerade enhet 1 artighet med beställning, ett enkelt pris och betalning.",
+              "fi": "Yhdistit yksikön 1 kohteliaisuuden tilaamiseen, yksinkertaiseen hintaan ja maksuun."
+            },
+            "notSure": {
+              "sv": "Hälsning/beställning → pris → betalningsfråga → tack.",
+              "fi": "Tervehdys/tilaus → hinta → maksukysymys → kiitos."
+            }
+          },
+          "cue": {
+            "english": "Build this short café exchange in order: greeting and polite coffee order; price; card-payment question; thanks.",
+            "swedish": "Bygg denna korta café utbyte i ordning: hälsning och artig kaffe ordning; pris; kortbetalning fråga; tack.",
+            "instructionEnglish": "Arrange the words."
+          },
+          "instruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          },
+          "cueInstruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.food-and-quantities.cafe-shop-review.checkpoint": {
+          "heading": {
+            "sv": "Ditt första café och butiks check.",
+            "fi": "Ensimmäinen kahvilan ja kaupan shekkisi."
+          },
+          "instruction": {
+            "sv": "Varje situation har sitt eget sammanhang. Fråga efter vatten, säg att du vill ha kaffe, välj mängder, fråga priset och betala med kort. Inte säker är alltid ett giltigt svar.",
+            "fi": "Jokaisessa tilanteessa on omat asiayhteytensä. Kysy vettä, sano, että haluat kahvia, valitset määriä, kysyt hintaa ja maksat kortilla."
+          }
+        }
+      },
+      "senses": {}
+    }
+  },
+  "references": {
+    "grammar.partitive-food-drinks": {
+      "meaning": {
+        "sv": "Begära en mängd mat eller dryck",
+        "fi": "Ruoan tai juoman määrän pyytäminen"
+      }
+    },
+    "grammar.quantity-plus-partitive": {
+      "meaning": {
+        "sv": "Ange mängd med en partitivform som du har övat.",
+        "fi": "Summan yhdistäminen opetettuun partitiiviin"
+      }
+    },
+    "grammar.numeral-singular-partitive": {
+      "meaning": {
+        "sv": "Räkna saker med ett eller två",
+        "fi": "Yhden tai kahden esineen laskeminen"
+      }
+    },
+    "spoken.paljon-paljo": {
+      "meaning": {
+        "sv": "Känner igen den dagliga talad form.",
+        "fi": "Tunnista päivittäinen puhemuoto."
+      }
+    },
+    "spoken.vahan-vaha": {
+      "meaning": {
+        "sv": "Känner igen den dagliga talad form.",
+        "fi": "Tunnista päivittäinen puhemuoto."
+      }
+    },
+    "phrase.haluan-kahvia": {
+      "meaning": {
+        "sv": "Jag vill ha kaffe.",
+        "fi": "Haluan kahvia."
+      }
+    },
+    "phrase.haluaisin-slot": {
+      "meaning": {
+        "sv": "Jag skulle vilja ha kaffe eller te.",
+        "fi": "Haluaisin kahvia tai teetä."
+      }
+    },
+    "phrase.voinko-saada-vetta": {
+      "meaning": {
+        "sv": "Kan jag få lite vatten?",
+        "fi": "Saisinko vettä?"
+      }
+    },
+    "phrase.vahan-maitoa-kiitos": {
+      "meaning": {
+        "sv": "Lite mjölk, tack.",
+        "fi": "Vähän maitoa, kiitos."
+      }
+    },
+    "phrase.paljonko-tama-maksaa": {
+      "meaning": {
+        "sv": "Hur mycket kostar det här?",
+        "fi": "Paljonko tämä maksaa?"
+      }
+    },
+    "phrase.voinko-maksaa-kortilla": {
+      "meaning": {
+        "sv": "Kan jag betala med kort?",
+        "fi": "Voinko maksaa kortilla?"
+      }
+    },
+    "step.food-and-quantities.ask-for-something.spoken-haluan": {
+      "title": {
+        "sv": "Be om något",
+        "fi": "Pyytää jotain"
+      }
+    },
+    "step.food-and-quantities.a-little-a-lot-two.spoken-amounts": {
+      "title": {
+        "sv": "Lite, mycket, två",
+        "fi": "Vähän, paljon, kaksi"
+      }
+    }
+  }
+}

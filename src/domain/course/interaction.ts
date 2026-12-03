@@ -23,7 +23,7 @@ export const checkpointSchema = z.strictObject({
     })
     .optional(),
   variant: checkpointVariant.optional(),
-  foundationsCounterpart: z.enum(['fi-v1', 'extension-fi-v1', 'confidence-fi-v1', 'confidence-en-v1']).optional(),
+  foundationsCounterpart: z.enum(['fi-v1', 'extension-fi-v1', 'confidence-fi-v1', 'confidence-en-v1', 'finnish-a1-sv-v1']).optional(),
   practice: z.literal(true).optional(),
   priceLookup: z.literal(true).optional(),
   disclosed: shortIds.optional(),

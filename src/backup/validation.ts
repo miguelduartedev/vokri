@@ -1,6 +1,7 @@
 import { flashcardSnapshotSchema } from '../domain/learning/flashcard-content';
 import { inspectWordMatch } from '../learning/word-match-store';
 import { inspectContextualReview } from './contextual-review-validation';
+import { scopedContextualCue } from '../domain/learning/contextual-review';
 import { inspectTime } from './time-validation';
 import { inspectCourse } from './course-validation';
 import { currentLearningDatabaseVersion, type LearningDatabaseVersion, type LearningDatabase } from '../learning/database';
@@ -138,7 +139,7 @@ export function inspectDatabase(
     reject(`SELECT 1 FROM flashcard_snapshots f JOIN session_cards c USING(sessionId,pass,position)
       LEFT JOIN contextual_review x ON x.sessionId=f.sessionId AND x.position=f.position
       WHERE json_type(f.content,'$.contextual') IS NOT NULL AND
-        (f.pass != 'first' OR c.wordId != 'sv-har-29eb189e' OR x.snapshot IS NULL OR
+        (f.pass != 'first' OR x.snapshot IS NULL OR
          json_extract(x.snapshot, '$.exercise.id') != json_extract(f.content, '$.contextual.exerciseId'))`);
     for (const { content, languageId } of db.getEachSync<{ content: string; languageId: string }>(
       'SELECT f.content,c.languageId FROM flashcard_snapshots f JOIN session_cards c USING(sessionId,pass,position)',
@@ -147,8 +148,10 @@ export function inspectDatabase(
         const card = flashcardSnapshotSchema.parse(JSON.parse(content));
         if (card.locale === languageId || card.example?.locale === languageId ||
             (card.locale === 'en' && card.example && card.example.locale !== 'en') ||
-            (card.contextual && (languageId !== 'sv' || card.locale !== 'fi' ||
-              card.contextual.exerciseId !== 'ex.belongings.offer-at-the-door' || card.contextual.text !== 'tässä'))) throw Error('Invalid cue locale');
+            (card.contextual && (card.contextual.locale !== card.locale ||
+              scopedContextualCue(card.contextual.exerciseId, languageId, card.locale)?.text !== card.contextual.text))) {
+          throw Error('Invalid cue locale');
+        }
       } catch {
         throw new BackupError('The backup contains an invalid flashcard snapshot.');
       }

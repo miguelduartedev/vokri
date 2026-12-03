@@ -1,5 +1,3 @@
-import { authoredPresentation } from '../i18n/authored-course';
-import { resolveLesson } from '../domain/course';
 import { copyRevisitSnapshot, readFlashcardSnapshot, saveFlashcardSnapshot } from './flashcard-snapshots';
 import { freezeFlashcard } from '../domain/learning/flashcard-content';
 import type { AppLocale } from '../i18n/locale';
@@ -38,7 +36,7 @@ import {
   type SessionMode,
 } from '../domain/learning/model';
 import { selectReview, type ReviewCard } from '../domain/learning/review';
-import { contextualReceipt, gradeContextual } from '../domain/learning/contextual-review';
+import { contextualReceipt, gradeContextual, scopedContextualCue } from '../domain/learning/contextual-review';
 import { contextualRows, decodeContextual, freezeContextual, reviewStateValue } from './contextual-review';
 import { getReviewState, recordExposure, recordFirstPass } from './review-state';
 import type { LearningDatabase } from './database';
@@ -613,11 +611,8 @@ export class LearningStore {
         const item = this.flashcardSnapshotsEnabled && getVocabularyItem(ref);
         if (item) {
           const snapshot = freezeFlashcard(item, counterpart);
-          if (prompt?.languageId === 'sv' && snapshot.locale === 'fi') {
-            const unit = resolveLesson('sv', prompt.exercise.lessonId);
-            const cue = authoredPresentation(unit, 'en', 'en')?.exercise(prompt.exercise.id, 'fi')?.cue;
-            if (cue?.locale === 'fi') snapshot.contextual = { exerciseId: prompt.exercise.id, locale: cue.locale, text: cue.text };
-          }
+          const cue = prompt && scopedContextualCue(prompt.exercise.id, language, snapshot.locale);
+          if (cue) snapshot.contextual = cue;
           saveFlashcardSnapshot(this.db, id, { pass: 'first', position }, snapshot);
         }
       });

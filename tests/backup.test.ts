@@ -2349,3 +2349,23 @@ it('loads a v8 envelope with historical English Cards and round-trips a v9 froze
   expect(card.wordId).toBe(word);
   expect(store.flashcardSnapshot(session.id, card)).toBeUndefined();
 }, 30_000);
+
+it('round-trips an active Finnish attempt using the frozen Swedish counterpart', async () => {
+  let { db, store } = await learningConnection();
+  bilingualInventory(store);
+  const [opening, next] = courseLessons('fi');
+  walkLesson(store.course, store.course.begin('fi', opening.lesson.id));
+  const attempt = walkLesson(store.course, store.course.begin('fi', next.lesson.id, { counterpart: 'sv' }),
+    ({ checkpoint }) => exerciseAt(next.lesson, checkpoint.stepId, checkpoint.child)?.id === 'ex.hello.i-am-you-are.introduce-aino');
+  store.course.draft(attempt, 'Olen');
+  const before = inventory(db, [...cardsTables, ...courseTables, 'contextual_review', 'word_match', 'study_time']);
+  const backup = await createBackup(prefs());
+  expect(backup.header).toMatchObject({ version: 5, databaseVersion: 9 });
+  const selected = (await pick(backup.file.uri))!;
+  await freshTarget(null);
+  await restoreBackup(selected, prefs());
+  ({ db, store } = await learningConnection());
+  expect(inventory(db, [...cardsTables, ...courseTables, 'contextual_review', 'word_match', 'study_time'])).toEqual(before);
+  const resumed = store.course.begin('fi', next.lesson.id, { counterpart: 'en' });
+  expect(resumed.checkpoint).toMatchObject({ draft: 'Olen', foundationsCounterpart: 'finnish-a1-sv-v1' });
+}, 30_000);

@@ -73,11 +73,13 @@ export function inspectCourse(db: Reader) {
     if (cp.foundationsCounterpart) {
       const cueStage = {
         'fi-v1': 'stage.a1-foundations',
+        'finnish-a1-sv-v1': 'stage.a1-foundations',
         'extension-fi-v1': 'stage.a1-everyday',
         'confidence-fi-v1': 'stage.a2-confidence',
         'confidence-en-v1': 'stage.a2-confidence',
       }[cp.foundationsCounterpart];
-      check(a.languageId === 'sv' && unit.stageId === cueStage);
+      const cueLanguage = cp.foundationsCounterpart === 'finnish-a1-sv-v1' ? 'fi' : 'sv';
+      check(a.languageId === cueLanguage && unit.stageId === cueStage);
     }
     check(lesson.prerequisites.every((id) => previousCompletions.has(a.courseId + '/' + id)));
     const completionKey = a.courseId + '/' + a.lessonId;

@@ -54,7 +54,9 @@ function stepLabel(
   if (step.kind === 'exercise' && ex)
     return {
       multiple_choice: t('course.chooseAnAnswer'),
-      text_input: t('language.learningPrompt', { language: languageName(language) }),
+      text_input: language === 'fi'
+        ? t('language.writeFinnish')
+        : t('language.learningPrompt', { language: languageName(language) }),
       token_build: t('course.buildTheSentence'),
       transform: t('course.changeTheSentence'),
       matching: t('course.matchThePairs'),
@@ -174,7 +176,8 @@ function Interaction({
   const presentation = coursePresentation(unit, i18n.locale, i18n.counterpart);
   const visibleExercise = ex && presentation.exercise(ex.id);
   const cueSet = cp.foundationsCounterpart;
-  const cueLocale = cueSet && cueSet !== 'confidence-en-v1' ? 'fi' : 'en';
+  const cueLocale = cueSet === 'finnish-a1-sv-v1' ? 'sv'
+    : cueSet && cueSet !== 'confidence-en-v1' ? 'fi' : 'en';
   // Older A2 attempts displayed a small set of non-Swedish choice labels in the UI language.
   const legacyA2Choices = unit.stageId === 'stage.a2-confidence' && !cueSet;
   const authoredExercise = ex && presentation.authored?.exercise(ex.id, cueLocale, legacyA2Choices);
@@ -270,7 +273,7 @@ function Interaction({
   const stageEvidence = extensionDone
     ? course.extensionReport(unit.language).map((row) => extensionReportLabel(i18n.locale, row))
     : foundationsDone ? course.foundationsReport(unit.language).map((row) =>
-      unit.language === 'sv' ? foundationsReportLabel(i18n.locale, row) : { ...row, revisit: false }) : [];
+      foundationsReportLabel(i18n.locale, row, unit.language)) : [];
   const stageLabel = confidenceDone ? t('course.a2FoundationsComplete') : extensionDone ? t('course.a1ExtensionComplete') : t('course.a1FoundationsComplete');
   const copy = unitCompletionCopy(unit.language, unit.unitId);
   const authoredCompletion = presentation.authored?.unitCompletion;
@@ -590,7 +593,7 @@ function Interaction({
         <>
           <Type variant="eyebrow" color={colors.secondary}>
             {selfCheck ? t('course.independentWritingPractice') :
-              presentation.authored && step.kind === 'exercise' && ex?.kind === 'text_input'
+              unit.language === 'sv' && presentation.authored && step.kind === 'exercise' && ex?.kind === 'text_input'
                 ? t('language.writeSwedish').toUpperCase()
                 : stepLabel(i18n, step, ex, cp.child, unit.language).toUpperCase()}
           </Type>
@@ -669,14 +672,14 @@ function Interaction({
               )}
               {cue && (
                 <View style={{ gap: 4 }}>
-                  <Type variant="caption">{t(cue.locale === 'fi' ? 'language.finnishCue' : 'language.englishCue')}</Type>
+                  <Type variant="caption">{t(cue.locale === 'sv' ? 'language.swedishCue' : cue.locale === 'fi' ? 'language.finnishCue' : 'language.englishCue')}</Type>
                   <Type accessibilityLanguage={cue.locale}>{cue.text}</Type>
                 </View>
               )}
               {(authoredExercise?.hint ?? (authoredExercise && ex.hint) ?? visibleExercise?.hint) && !cp.pending && (
                 <Type variant="caption">{authoredExercise?.hint ?? visibleExercise?.hint}</Type>
               )}
-              {ex.stimulus && <Type variant={presentation.authored ? "body" : "section"} accessibilityLanguage={authoredExercise?.stimulusLocale ?? (unit.stageId === 'stage.a2-confidence' ? unit.language : undefined)}>{emphasis(authoredExercise?.stimulus ?? ex.stimulus)}</Type>}
+              {ex.stimulus && <Type variant={presentation.authored ? "body" : "section"} accessibilityLanguage={authoredExercise?.stimulusLocale ?? (unit.stageId === 'stage.a2-confidence' || unit.language === 'fi' ? unit.language : undefined)}>{emphasis(authoredExercise?.stimulus ?? ex.stimulus)}</Type>}
               {priceLookup && !cp.pending && (
                 <View style={{ gap: 6 }}>
                   <Button

@@ -1,0 +1,4449 @@
+{
+  "unitTitle": {
+    "sv": "Människor och beskrivningar",
+    "fi": "Ihmisiä ja kuvauksia"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Berätta om människor och platser på enkel finska",
+      "fi": "Osaat kertoa ihmisistä ja paikoista yksinkertaisella suomella"
+    },
+    "body": {
+      "sv": "Du övade på att säga vem som har ett syskon, beskriva människor och objekt, och att känna igen vems släkting som diskuteras. Du kan återberätta ord och fraser i biblioteket.",
+      "fi": "Harjoittelit sen kertomista, kenellä on sisarus, ihmisten ja esineiden kuvaamista sekä sen tunnistamista, kenen sukulaisista keskustellaan. Kirjastossa voit käydä uudelleen opetettuja sanoja ja lauseita."
+    }
+  },
+  "lessons": {
+    "lesson.people-and-descriptions.your-family": {
+      "title": {
+        "sv": "Din familj",
+        "fi": "Perheesi"
+      },
+      "objective": {
+        "sv": "Känn igen släktord och namnge fem grundläggande familjerelationer.",
+        "fi": "Tunnista sukulaissanoja ja nimeä itsenäisesti viisi tavallista perhesuhdetta."
+      },
+      "completion": {
+        "sv": "Du övade på att namnge grundläggande familjerelationer och att känna igen några fler ord. ll lära sig att säga att någon har – eller gör det.\" t har – en särskild person i sitt liv.",
+        "fi": "Harjoittelit perheen perussuhteiden nimeämistä ja muutamien muiden ihmisten sanojen tunnustamista. Seuraavaksi ll oppii sanomaan, että jollakulla on – tai on t – tietty ihminen elämässään."
+      },
+      "completionHeading": {
+        "sv": "Familjeord, på finska.",
+        "fi": "Perheen sanoja suomeksi."
+      },
+      "blocks": {
+        "step.people-and-descriptions.your-family.opening": {
+          "text-family-words-without-assumptions-you-ll-learn-names-for-relatives-an": {
+            "text": {
+              "sv": "** Familjliga ord utan antaganden.** Du' ll lär dig namn för släktingar och en familj som grupp. Vi använder påhittade människor; du behöver aldrig avslöja din egen familjesituation. Senare du 'll lära sig att säga att du har eller inte 't' har särskilda släktingar.",
+              "fi": "**Perheen sanat ilman olettamuksia. ll Opi sukulaisten ja perheen nimiä ryhmänä. Käytämme fiktiivisiä ihmisiä, sinun ei tarvitse koskaan paljastaa omaa perhetilannettasi. ll Opettele sanomaan, että sinulla on tai ei ole t joilla on tiettyjä sukulaisia."
+            }
+          }
+        },
+        "step.people-and-descriptions.your-family.mother-father": {
+          "text-aiti-mother-isa-father-these-are-common-finnish-family-nouns-practis": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**äiti — {{0}}; isä — {{1}}** These are common Finnish family nouns. Practise their exact spelling, including ä.",
+                "sv": "**äiti — {{0}}; isä — {{1}}** Dessa är vanliga finska substantiv. Öva deras exakta stavning, inklusive ä.",
+                "fi": "**äiti — {{0}}; isä — {{1}}** Nämä ovat yleisiä suomalaisia suomenkielisiä substantteja. Harjoittele niiden tarkkaa kirjoitustapaa, mukaan lukien ä."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "mother",
+                  "sv": "moder"
+                },
+                "1": {
+                  "en": "father.",
+                  "sv": "- Pappa. - Vad är det?"
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.your-family.brother-sister": {
+          "text-veli-brother-sisko-sister-these-are-singular-dictionary-forms-we-are": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**veli — {{0}}; sisko — {{1}}** These are singular dictionary forms. We are not yet teaching the negative-possession forms veljeä and siskoa.",
+                "sv": "**veli — {{0}}; sisko — {{1}}** Orden står i grundform och singular. De nekande formerna veljeä och siskoa kommer senare.",
+                "fi": "**veli — {{0}}; sisko — {{1}}** Sanat ovat yksikön perusmuotoja. Muodot veljeä ja siskoa opitaan myöhemmin kielteisissä lauseissa."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "brother",
+                  "sv": "broder"
+                },
+                "1": {
+                  "en": "sister.",
+                  "sv": "Syster."
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.your-family.family-group": {
+          "text-perhe-family-it-names-the-group-rather-than-one-individual-not-every": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**perhe — {{0}}** It names the group rather than one individual. Not everyone has the same family relationships, so the examples are fictional and optional personal practice can use the learner's own wording.",
+                "sv": "**perhe — {{0}}** Det namnger gruppen snarare än en individ. Inte alla har samma familjerelationer, så exemplen är fiktiva och valfri personlig praktik kan använda elevens egen formulering.",
+                "fi": "**perhe — {{0}}** Siinä nimetään ryhmä yhden yksilön sijaan. Kaikilla ei ole samoja perhesuhteita, joten esimerkit ovat kuvitteellisia ja valinnainen henkilökohtainen käytäntö voi käyttää oppijan omaa muotoilua."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "family.",
+                  "sv": "Familjen."
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.your-family.son-daughter": {
+          "text-poika-boy-son-tytto-girl-daughter-meaning-depends-on-context-recogni": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**poika — {{0}}; tyttö — {{1}}** Meaning depends on context. Recognition only: you won't be asked to type either noun in Finnish.",
+                "sv": "**poika — {{0}}; tyttö — {{1}}** Betydelsen beror på sammanhanget. Endast erkännande: du kommer att t bli ombedd att skriva antingen substantiv på finska.",
+                "fi": "**poika — {{0}}; tyttö — {{1}}** Merkitys riippuu asiayhteydestä. Tunnustus vain: t pyydetään kirjoittamaan joko substantiivi suomeksi."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "boy / son",
+                  "sv": "pojke / son"
+                },
+                "1": {
+                  "en": "girl / daughter.",
+                  "sv": "flicka/dotter."
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.your-family.reference-person": {
+          "text-han-on-aiti-that-person-is-a-mother-han-on-isa-that-person-is-a-fath": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Hän on äiti.** — {{0}} **Hän on isä.** — {{1}} **Hän** is the familiar standard-language pronoun for a person and does not tell us their gender by itself.",
+                "sv": "**Hän on äiti.** — {{0}} **Hän on isä.** — {{1}} **Hän** är det välkända standardspråket pronoun för en person och talar inte om sitt kön för sig själv.",
+                "fi": "**Hän on äiti.** – {{0}} **Hän on isä.** – {{1}} **Hän** on ihmiselle tuttu vakiokieli pronoun eikä kerro omaa sukupuoltaan."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "That person is a mother.",
+                  "sv": "Den personen är en mor."
+                },
+                "1": {
+                  "en": "That person is a father.",
+                  "sv": "Den personen är en far."
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.your-family.sibling-recap": {
+          "text-imagine-two-fictional-siblings-one-is-introduced-as-a-veli-and-anoth": {
+            "text": {
+              "sv": "Föreställ dig två fiktiva syskon. En introduceras som en **veli** och en annan som en **sisko**. Detta är ord för att identifiera relationer; nästa lektion kommer vi att lära oss hur man uttrycker att ha en syster, bror eller partner.",
+              "fi": "Kuvittele kaksi kuvitteellista sisarusta, joista toinen on **veli** ja toinen **sisko**. Nämä ovat sanoja parisuhteen tunnistamiseksi, ja seuraavaksi opimme ilmaisemaan, miten sisko, veli tai kumppani voivat ilmaista."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.people-and-descriptions.your-family.parents-match": {
+          "stimulus": {
+            "sv": "Använd det finska lexikonet substantiv, inte innehavsstraff."
+          },
+          "instruction": {
+            "sv": "Matcha de två föräldratermerna med deras innebörd.",
+            "fi": "Sopivat molemmat vanhemmat merkityksiinsä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Äiti betyder mor och isä betyder far.",
+              "fi": "Äiti tarkoittaa äitiä ja isä isää."
+            },
+            "other": {
+              "sv": "Isä namnger en far; äiti namnger en mor.",
+              "fi": "Isä nimeää isän, äiti nimeää äidin."
+            }
+          },
+          "pairs": {
+            "pair-1": {
+              "feedback": {
+                "sv": "Isä namnger en far; äiti namnger en mor.",
+                "fi": "Isä nimeää isän, äiti nimeää äidin."
+              },
+              "rightText": {
+                "sv": "moder"
+              }
+            },
+            "pair-2": {
+              "feedback": {
+                "sv": "Isä namnger en far; äiti namnger en mor.",
+                "fi": "Isä nimeää isän, äiti nimeää äidin."
+              },
+              "rightText": {
+                "sv": "far till"
+              }
+            }
+          }
+        },
+        "ex.people-and-descriptions.your-family.siblings-match": {
+          "stimulus": {
+            "sv": "Två finsk ordbok substantiv."
+          },
+          "instruction": {
+            "sv": "Matcha de två syskonbegreppen med deras innebörd.",
+            "fi": "Sopikaa sisarusehdot niiden merkityksiin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Veli är broder; sisko är syster.",
+              "fi": "Veli on veli; sisko on sisar."
+            },
+            "other": {
+              "sv": "Kontrollera vilken familjerelation varje substantiv namn: veli bror, sisko syster.",
+              "fi": "Tarkista, mikä perhesuhde kullakin substantiivilla on: veli veli, sisko sisar."
+            }
+          },
+          "pairs": {
+            "pair-1": {
+              "feedback": {
+                "sv": "Kontrollera vilken familjerelation varje substantiv namn: veli bror, sisko syster.",
+                "fi": "Tarkista, mikä perhesuhde kullakin substantiivilla on: veli veli, sisko sisar."
+              },
+              "rightText": {
+                "sv": "broder"
+              }
+            },
+            "pair-2": {
+              "feedback": {
+                "sv": "Kontrollera vilken familjerelation varje substantiv namn: veli bror, sisko syster.",
+                "fi": "Tarkista, mikä perhesuhde kullakin substantiivilla on: veli veli, sisko sisar."
+              },
+              "rightText": {
+                "sv": "syster"
+              }
+            }
+          }
+        },
+        "ex.people-and-descriptions.your-family.family-meaning": {
+          "stimulus": {
+            "sv": "familj (inte en viss släkting)"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Perhe avser en familj; den identifierar 't' en enda person.",
+              "fi": "Perhe viittaa perheeseen; siinä t tunnistaa yhden henkilön."
+            },
+            "notSure": {
+              "sv": "Perhe betyder familj.",
+              "fi": "Perhe tarkoittaa perhettä."
+            },
+            "specific": {
+              "b": {
+                "sv": "Äiti är mor, en familjemedlem.",
+                "fi": "Äiti on äiti, yksi perheenjäsen."
+              },
+              "c": {
+                "sv": "Veli är broder, en familjemedlem.",
+                "fi": "Veli on veli, yksi perheenjäsen."
+              }
+            },
+            "other": {
+              "sv": "Gruppen substantiv är perhe.",
+              "fi": "Ryhmän substantiivi on perhe."
+            }
+          },
+          "cue": {
+            "english": "Which Finnish word means family as a group?",
+            "swedish": "Vilket finskt ord betyder familj som grupp?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.people-and-descriptions.your-family.poika-recognition": {
+          "stimulus": {
+            "sv": "Berättelsen säger att ett barn är någons poika."
+          },
+          "instruction": {
+            "sv": "I ett familjesammanhang, vad kan poika betyda?",
+            "fi": "Mitä poika voi tarkoittaa perhekontekstissa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Poika betyder pojke och kan betyda son i ett familjesammanhang.",
+              "fi": "Poika tarkoittaa poikaa ja voi tarkoittaa poikaa perhepiirissä."
+            },
+            "notSure": {
+              "sv": "Poika betyder pojke/son; endast erkännande.",
+              "fi": "Poika tarkoittaa poikaa/poikaa; vain tunnustus."
+            },
+            "specific": {
+              "b": {
+                "sv": "Tyttö kan betyda flicka/dotter; poika kan betyda pojke/son.",
+                "fi": "Tyttö voi tarkoittaa tyttöä/tytärtä, poika voi tarkoittaa poikaa/poikaa."
+              },
+              "c": {
+                "sv": "Isä betyder far, inte son.",
+                "fi": "Isä tarkoittaa isää eikä poikaa."
+              }
+            },
+            "other": {
+              "sv": "Poika är en pojke eller son, beroende på sammanhang.",
+              "fi": "Poika on asiayhteydestä riippuen poika tai poika."
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "son till"
+            },
+            "b": {
+              "sv": "dotter"
+            },
+            "c": {
+              "sv": "far till"
+            }
+          }
+        },
+        "ex.people-and-descriptions.your-family.tytto-recognition": {
+          "stimulus": {
+            "sv": "Ett barn beskrivs som någons tyttö."
+          },
+          "instruction": {
+            "sv": "I ett familjesammanhang, vad kan tyttö betyda?",
+            "fi": "Mitä tyttö voi tarkoittaa perhekontekstissa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Tyttö kan betyda flicka eller dotter beroende på sammanhang.",
+              "fi": "Tyttö voi tarkoittaa tyttöä tai tytärtä asiayhteydestä riippuen."
+            },
+            "notSure": {
+              "sv": "Tyttö är flicka eller dotter, endast erkännande.",
+              "fi": "Tyttö on tyttö tai tytär, vain tunnustus."
+            },
+            "specific": {
+              "a": {
+                "sv": "Äiti betyder mor, inte flicka.",
+                "fi": "Äiti tarkoittaa äitiä, ei tyttöä."
+              },
+              "c": {
+                "sv": "Veli betyder bror, inte flicka.",
+                "fi": "Veli tarkoittaa veljeä, ei tyttöä."
+              }
+            },
+            "other": {
+              "sv": "Tyttö avser flicka/dotter, inte bror eller förälder.",
+              "fi": "Tyttö tarkoittaa tyttöä/tytärtä, ei veljeä tai vanhempaa."
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "moder"
+            },
+            "b": {
+              "sv": "flicka / dotter"
+            },
+            "c": {
+              "sv": "broder"
+            }
+          }
+        },
+        "ex.people-and-descriptions.your-family.retrieve-aeiti": {
+          "stimulus": {
+            "sv": "moder"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Äiti betyder mor.",
+              "fi": "Äiti tarkoittaa äitiä."
+            },
+            "other": {
+              "sv": "Använd äiti, ett annat bokstav changes den finska stavningen.",
+              "fi": "Käytä äiti; eri kirjain changes suomenkielisellä kirjoitusasulla."
+            },
+            "near": {
+              "aiti": {
+                "sv": "Ordet börjar med ä, inte en: äiti.",
+                "fi": "Sana alkaa sanoilla ä, ei a: äiti."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary word for mother.",
+            "swedish": "Skriv det finska ordordet för mor.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.your-family.retrieve-isa": {
+          "stimulus": {
+            "sv": "far till"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Isä är far.",
+              "fi": "Isä on isä."
+            },
+            "other": {
+              "sv": "Ordet är isä med ä.",
+              "fi": "Sana on isä, jossa on ä."
+            },
+            "near": {
+              "isa": {
+                "sv": "Skriv den sista ä: isä.",
+                "fi": "Kirjoita lopullinen ä: isä."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary word for father.",
+            "swedish": "Skriv det finska ordordet för far.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.your-family.retrieve-perhe": {
+          "stimulus": {
+            "sv": "familj (som grupp)"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Perhe är familj.",
+              "fi": "Perhe on perhettä."
+            },
+            "other": {
+              "sv": "Skriv perhe; det namnger familjen snarare än en medlem.",
+              "fi": "Kirjoita perhe; siinä nimetään perhe yhden jäsenen sijaan."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary word for family.",
+            "swedish": "Skriv det finska ordet i grundform för familjen.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.your-family.retrieve-veli": {
+          "stimulus": {
+            "sv": "broder (singulär)"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Veli är broder. Ordet kommer att ändras i senare genitiva exempel.",
+              "fi": "Veli on veli. Sana muuttuu myöhemmissä geneettisissä esimerkeissä."
+            },
+            "other": {
+              "sv": "Skriv veli. Systerordet är sisko.",
+              "fi": "Kirjoita veli. Sisaren sana on sisko."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish word for brother.",
+            "swedish": "Skriv det finska ordet för broder.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.your-family.retrieve-sisko": {
+          "stimulus": {
+            "sv": "syster (singulär)"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Sisko är syster.",
+              "fi": "Sisko on sisar."
+            },
+            "other": {
+              "sv": "Skriv sisko; veli betyder broder.",
+              "fi": "Kirjoita sisko; veli tarkoittaa veljeä."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish word for sister.",
+            "swedish": "Skriv det finska ordet för syster.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.your-family.family-identification": {
+          "instruction": {
+            "sv": "En fiktiv person introduceras: \" Hän på äiti. \"Vad betyder uttalandet?",
+            "fi": "Esitetään kuvitteellinen henkilö: Hän äiti."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hän på äiti betyder att personen är en mor. Hän anger inte t kön i sig.",
+              "fi": "Hän Aiheesta äiti Se tarkoittaa, että hän on äiti. Hän joka on tehty t erittele sukupuoli itse."
+            },
+            "notSure": {
+              "sv": "Den personen är en mor.",
+              "fi": "Tuo henkilö on äiti."
+            },
+            "specific": {
+              "b": {
+                "sv": "Syster skulle vara sisko, inte äiti.",
+                "fi": "Sisar olisi sisko eikä äiti."
+              },
+              "c": {
+                "sv": "Far skulle vara isä, inte äiti.",
+                "fi": "Isä olisi isä eikä äiti."
+              }
+            },
+            "other": {
+              "sv": "Äiti identifierar en mor. Hän är inte begränsad till honom eller henne genom grammatik.",
+              "fi": "Äiti tunnistaa äidin. Hän ei rajoitu kielioppiin."
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "Den personen är en mor."
+            },
+            "b": {
+              "sv": "Den personen är en syster."
+            },
+            "c": {
+              "sv": "Den personen är en far."
+            }
+          }
+        },
+        "ex.people-and-descriptions.your-family.two-parents": {
+          "stimulus": {
+            "sv": "Det här är familjeord, inte ett nytt meningsmönster."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Äiti ja isä heter mor och far. Båda ordning är rimligt.",
+              "fi": "Äiti ja isä nimeää äidin ja isän. Kumpikin tilaus on kohtuullinen."
+            },
+            "other": {
+              "sv": "Join äiti och isä med det tidigare ordet ja, betydelse och.",
+              "fi": "Join äiti ja isä aiemmalla sanalla ja, merkitys ja."
+            }
+          },
+          "cue": {
+            "english": "Arrange these three word tiles to write 'mother and father' in Finnish.",
+            "swedish": "Ordna dessa tre ord brickor för att skriva \"mor och far\" på finska.",
+            "instructionEnglish": "Arrange the words."
+          },
+          "instruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          },
+          "cueInstruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          }
+        },
+        "ex.people-and-descriptions.your-family.sibling-story": {
+          "stimulus": {
+            "sv": "Aino s syskon i berättelsen är hennes bror. Endast identifiera substantivet, utan en besittningsform."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Veli betyder broder; innehav grammatik kommer i en senare lektion.",
+              "fi": "Veli tarkoittaa veljestä; hallussapitooppi tulee myöhemmällä oppitunnilla."
+            },
+            "notSure": {
+              "sv": "Veli betyder broder.",
+              "fi": "Veli tarkoittaa veljeä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Sisko betyder syster, inte bror.",
+                "fi": "Sisko tarkoittaa sisarta, ei veljeä."
+              },
+              "c": {
+                "sv": "Perhe namnger familjen, inte en bror.",
+                "fi": "Perhe nimeää perheen, ei veljen."
+              }
+            },
+            "other": {
+              "sv": "Välj veli för broder.",
+              "fi": "Valitse veljelle veli."
+            }
+          },
+          "cue": {
+            "english": "The English story identifies a fictional person as 'a brother'. Which Finnish noun matches that role?",
+            "swedish": "Den svenska historien identifierar en påhittad person som \"en bror\". Vilken finsk substantiv matchar den rollen?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.people-and-descriptions.your-family.final-family-recall": {
+          "stimulus": {
+            "sv": "familj (inte en enskild familjemedlem)"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Perhe är familjen som helhet.",
+              "fi": "Perhe on koko perhe."
+            },
+            "other": {
+              "sv": "Använd perhe, snarare än äiti, isä, veli eller sisko.",
+              "fi": "Käytä perhe eikä äiti, isä, veli tai sisko."
+            }
+          },
+          "cue": {
+            "english": "A fictional person says 'family'. Type the Finnish noun for that group.",
+            "swedish": "En påhittad person säger 'familj'. Skriv det finska substantivet för den gruppen.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.people-and-descriptions.your-family.checkpoint": {
+          "heading": {
+            "sv": "Lektionspunkt A12–A14",
+            "fi": "Oppituntitarkastuspiste A12–A14"
+          },
+          "instruction": {
+            "sv": "**Lesson checkpoint A12–A14:** Använd medföljande substantiv i sammanhanget och hämta rätt ord i ordboken. Inga innehavsformulär har bedömts ännu.",
+            "fi": "**Lessonin tarkastuspiste A12–A14:** Käytä asiayhteyteen toimitettuja perheen substantiivia ja hae oikeat sanakirjasanat. Ei vielä arvioituja hallussapitolomakkeita."
+          }
+        }
+      },
+      "senses": {
+        "step.people-and-descriptions.your-family.mother-father": {
+          "[\"vocab.aiti\",\"äiti\",\"mother\"]": {
+            "sv": "en mamma / mor"
+          },
+          "[\"vocab.isa\",\"isä\",\"father\"]": {
+            "sv": "pappa / far"
+          }
+        },
+        "step.people-and-descriptions.your-family.brother-sister": {
+          "[\"vocab.veli\",\"veli\",\"brother\"]": {
+            "sv": "en bror"
+          },
+          "[\"vocab.sisko\",\"sisko\",\"sister\"]": {
+            "sv": "syster"
+          }
+        },
+        "step.people-and-descriptions.your-family.family-group": {
+          "[\"vocab.perhe\",\"perhe\",\"family\"]": {
+            "sv": "familj"
+          }
+        },
+        "step.people-and-descriptions.your-family.son-daughter": {
+          "[\"vocab.poika\",\"poika\",\"boy / son, context dependent\"]": {
+            "sv": "pojke / son, sammanhangsberoende"
+          },
+          "[\"vocab.tytto\",\"tyttö\",\"girl / daughter, context dependent\"]": {
+            "sv": "flicka / dotter, kontextberoende"
+          }
+        }
+      }
+    },
+    "lesson.people-and-descriptions.people-close-to-you": {
+      "title": {
+        "sv": "Människor nära dig",
+        "fi": "Läheisesi"
+      },
+      "objective": {
+        "sv": "Berätta vem som har någon i sitt liv. Öva jag- och du-former och gör en bekant ägandemening nekande.",
+        "fi": "Kerro, kenellä on läheinen ihminen. Harjoittele minä- ja sinä-muotoja ja muodosta tutusta omistuslauseesta kielteinen lause."
+      },
+      "completion": {
+        "sv": "Du övade på att säga att någon har ett syskon eller en partner och gör lärardomar negativa.",
+        "fi": "Harjoittelit sanomista, että jollakulla on sisarus tai kumppani ja että opetetaan hallussapitotuomiot negatiivisiksi."
+      },
+      "completionHeading": {
+        "sv": "Ett bra sätt att säga \"ha\".",
+        "fi": "Hyödyllinen tapa sanoa \"ovat\"."
+      },
+      "blocks": {
+        "step.people-and-descriptions.people-close-to-you.opening": {
+          "text-people-close-to-you-you-ll-learn-a-neutral-word-for-partner-and-two": {
+            "text": {
+              "sv": "** Människor nära dig.** Du\" ll lär dig ett neutralt ord för partner och två vardagliga vänskapsord, och lär dig sedan hur finska säger 'Jag har' och 'Jag har' t har. Vi använder fiktiva talare så att du inte 't måste beskriva dina egna relationer.",
+              "fi": "Läheiset ihmiset. ll Opi neutraali sana kumppanille ja kaksi arkista ystävyyssanaa, opettele sitten, kuinka suomen kieli sanoo \"minulla on\" ja \"minulla on\" t Käytämme kuvitteellisia kaiuttimia, joten sinä et t on kuvattava omia suhteita."
+            }
+          }
+        },
+        "step.people-and-descriptions.people-close-to-you.relationships": {
+          "text-kumppani-partner-a-neutral-word-in-a-relationship-context-kaveri-fri": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**kumppani — {{0}}** (a neutral word, in a relationship context). **kaveri — {{1}}**, often informal. **ystävä — {{2}}** is the same word you recognised in Unit 2: now practise producing it independently. There is overlap between ystävä and kaveri; their English meanings are not strict opposites.",
+                "sv": "**kumppani — {{0}}** (ett neutralt ord, i ett relationssammanhang). **kaveri — {{1}}**, ofta informellt. **ystävä — {{2}}** är samma ord som du erkände i enhet 2: övar nu att producera det självständigt. Det finns överlappning mellan ystävä och kaveri; deras engelska betydelser är inte strikta motsatser.",
+                "fi": "**kumppani — {{0}}** (neutraali sana suhteessa). **kaveri — {{1}}**, usein epävirallinen. **ystävä — {{2}}** on sama sana, jonka tunnustit yksikössä 2: nyt, kun harjoittelet sen tuottamista itsenäisesti. ystävä ja kaveri välillä on päällekkäisyyttä; niiden englanninkieliset merkitykset eivät ole tiukkoja vastakohtia."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "partner",
+                  "sv": "partner"
+                },
+                "1": {
+                  "en": "friend/buddy",
+                  "sv": "vän/buddy"
+                },
+                "2": {
+                  "en": "friend",
+                  "sv": "vän"
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.people-close-to-you.positive-grammar": {
+          "text-minulla-on-sisko-i-have-a-sister-sinulla-on-veli-you-have-a-brother": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Minulla on sisko.** — {{0}} **Sinulla on veli.** — {{1}} In these special possession sentences Finnish uses *on* with minulla/sinulla, not *olen/olet*. You've seen Minulla on nälkä as a fixed recognition chunk in Unit 5; now learn the reusable positive possession frame.",
+                "sv": "**Minulla on sisko.** — {{0}} **Sinulla on veli.** — {{1}} I dessa särskilda innehavs meningar finländskt bruk *på* med minulla / sinulla, inte * olen / olet *. Du har sett Minulla på nälkä som en fast erkännande del i enhet 5; nu lära sig den återanvändbara positiva innehav ram.",
+                "fi": "**Minulla on sisko.** - {{0}} - **Sinulla on veli.** - {{1}} Näissä erityisissä hallussapitotuomioissa suomi käyttää *on* on minulla / sinulla, ei * olen / olet *. Olet nähnyt Minulla kiinteänä tunnuslukuna nälkä yksikössä 5. Opi nyt uudelleenkäytettävä positiivinen hallussapitokehys."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "I have a sister.",
+                  "sv": "Jag har en syster."
+                },
+                "1": {
+                  "en": "You have a brother.",
+                  "sv": "Du har en bror."
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.people-close-to-you.positive-examples": {
+          "text-minulla-on-kumppani-i-have-a-partner-sinulla-on-ystava-you-have-a-fr": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Minulla on kumppani.** — {{0}} **Sinulla on ystävä.** — {{1}} These are examples about fictional people. There is no separate Finnish verb in our vocabulary list meaning English 'have'.",
+                "sv": "**Minulla on kumppani.** — {{0}} **Sinulla on ystävä.** — {{1}} Detta är exempel på påhittade människor. Det finns ingen separat finska verb i vår ordförrådslista som betyder engelska \"har\".",
+                "fi": "**Minulla on kumppani.** – {{0}} **Sinulla on ystävä.** – {{1}} Nämä ovat esimerkkejä fiktiivisistä ihmisistä. Sanastossamme ei ole erillistä suomea verb, joka tarkoittaa englantilaista \"havea\"."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "I have a partner.",
+                  "sv": "Jag har en partner."
+                },
+                "1": {
+                  "en": "You have a friend.",
+                  "sv": "Du har en vän."
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.people-close-to-you.negative-grammar": {
+          "text-minulla-ei-ole-siskoa-i-don-t-have-a-sister-compare-minulla-on-sisko": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Minulla ei ole siskoa.** — {{0}} Compare **Minulla on sisko**. In taught negative possession, the noun takes a special partitive form. Learn **siskoa**, **veljeä** and **kumppania** as complete forms. The stem changes in veli → veljeä; there is no universal 'add-a' shortcut.",
+                "sv": "**Minulla ei ole siskoa.** — {{0}} Jämför med **Minulla on sisko**. I den nekande ägandekonstruktionen står substantivet i partitiv. Lär dig hela formerna **siskoa**, **veljeä** och **kumppania**. Stammen ändras i veli → veljeä, så det räcker inte att lägga till ett a.",
+                "fi": "**Minulla ei ole siskoa.** — {{0}} Vertaa lauseeseen **Minulla on sisko**. Kielteisessä omistuslauseessa substantiivi on partitiivissa. Opettele kokonaiset muodot **siskoa**, **veljeä** ja **kumppania**. Sanassa veli vartalo muuttuu: veli → veljeä."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "I don't have a sister.",
+                  "sv": "Jag har ingen syster."
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.people-close-to-you.negative-examples": {
+          "text-minulla-ei-ole-veljea-i-don-t-have-a-brother-minulla-ei-ole-kumppani": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Minulla ei ole veljeä.** — {{0}} **Minulla ei ole kumppania.** — {{1}} **Minulla ei ole ystävää.** — {{2}} The negative phrase remains ei ole, not en ole.",
+                "sv": "**Minulla ei ole veljeä.** — {{0}} **Minulla ei ole kumppania.** — {{1}} **Minulla ei ole ystävää.** — {{2}} Den negativa frasen förblir ei ole, inte en ole.",
+                "fi": "**Minulla ei ole veljeä.** – {{0}} **Minulla ei ole kumppania.** – {{1}} **Minulla ei ole ystävää.** – {{2}} ei ole, ei en ole."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "I don't have a brother.",
+                  "sv": "Jag har ingen bror."
+                },
+                "1": {
+                  "en": "I don't have a partner.",
+                  "sv": "Jag har ingen partner."
+                },
+                "2": {
+                  "en": "I don't have a friend (recognition only for this last noun form).",
+                  "sv": "Jag har ingen vän (den sista substantivformen övas bara för igenkänning)."
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.people-close-to-you.spoken-possess": {
+          "text-optional-spoken-recognition-standard-minulla-on-is-often-mulla-on-an": {
+            "text": {
+              "sv": "Valfri taligenkänning: standard **minulla on** är ofta **mulla på**, och **sinulla on** blir **sulla vidare** i vardagstal. Fortsätt att producera standard finska i bedömda svar; varianterna varierar beroende på region och registrera dig.",
+              "fi": "Valinnainen puhetunnustus: standardi **minulla on** on usein **mulla päällä**, ja **sinulla on** muuttuu **sulla päälle** arkipuheessa. Jatka suomea arvioiduissa vastauksissa; versiot vaihtelevat alueittain ja rekisteröityvät."
+            }
+          }
+        },
+        "step.people-and-descriptions.people-close-to-you.checkpoint-explainer": {
+          "text-before-your-checkpoint-i-have-a-sister-minulla-on-sisko-i-don-t-have": {
+            "text": {
+              "sv": "**Inför avstämningen.** Jämför **Minulla on sisko.** och **Minulla ei ole veljeä.** Du ska minnas de två mönstren själv. Ord som du ännu inte har lärt dig behöver du inte böja.",
+              "fi": "**Ennen kertausta.** Vertaa lauseita **Minulla on sisko.** ja **Minulla ei ole veljeä.** Palauta mieleen molemmat mallit. Uusia substantiiveja ei tarvitse taivuttaa."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.people-and-descriptions.people-close-to-you.partner-meaning": {
+          "stimulus": {
+            "sv": "kumppani i ett personligt förhållande sammanhang."
+          },
+          "instruction": {
+            "sv": "En person nämner sin kumppani. Vilket förhållande beskriver ordet mest direkt här?",
+            "fi": "Henkilö mainitsee kumppani. Mitä suhdetta sana kuvaa tässä kaikkein suorimmin?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kumppani är ett könsneutralt ord för partner i detta sammanhang.",
+              "fi": "Kumppani on tässä yhteydessä sukupuolineutraali sana kumppanille."
+            },
+            "notSure": {
+              "sv": "Kumppani betyder partner.",
+              "fi": "Kumppani tarkoittaa kumppania."
+            },
+            "specific": {
+              "b": {
+                "sv": "Sisko är syster.",
+                "fi": "Sisko on sisar."
+              },
+              "c": {
+                "sv": "Isä är far.",
+                "fi": "Isä on isä."
+              }
+            },
+            "other": {
+              "sv": "Kumppani kan beskriva en partner; sisko och isä är familje substantiv.",
+              "fi": "Kumppani voi kuvata kumppania; sisko ja isä ovat perheen substantiivit."
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "partner"
+            },
+            "b": {
+              "sv": "syster"
+            },
+            "c": {
+              "sv": "far till"
+            }
+          }
+        },
+        "ex.people-and-descriptions.people-close-to-you.friend-promotion": {
+          "stimulus": {
+            "sv": "ystävä – samma befintliga finska ordförrådsartikel, som nu förbereder sig för ett aktivt återkallande."
+          },
+          "instruction": {
+            "sv": "Du kände igen ystävä i enhet 2. Vilken betydelse tillhör den?",
+            "fi": "Tunnistit ystävä yksikössä 2. Mikä merkitys sillä on?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ystävä betyder vän. Detta är samma ord du träffade tidigare, nu blir ett produktionsobjekt.",
+              "fi": "Ystävä tarkoittaa ystävää. Tämä on sama sana, jonka tapasit aiemmin ja josta on nyt tullut tuotantokohde."
+            },
+            "notSure": {
+              "sv": "Ystävä betyder vän.",
+              "fi": "Ystävä tarkoittaa ystävää."
+            },
+            "specific": {
+              "b": {
+                "sv": "Far är isä.",
+                "fi": "Isä on isä."
+              },
+              "c": {
+                "sv": "Huset är talo.",
+                "fi": "Talo on talo."
+              }
+            },
+            "other": {
+              "sv": "Ystävä är vän; ingen ny dubblett ordförrådsartikel behövs.",
+              "fi": "Ystävä on ystävä, uutta sanastoa ei tarvita."
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "vän"
+            },
+            "b": {
+              "sv": "far till"
+            },
+            "c": {
+              "sv": "hus"
+            }
+          }
+        },
+        "ex.people-and-descriptions.people-close-to-you.buddy-context": {
+          "stimulus": {
+            "sv": "En tillfällig vän eller kompis, snarare än nödvändigtvis en romantisk partner."
+          },
+          "instruction": {
+            "sv": "I ett informellt samtal, vad kan kaveri betyda?",
+            "fi": "Mitä epävirallisessa keskustelussa kaveri voi tarkoittaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kaveri är vanligen en vän eller vän; ystävä betyder också vän, med överlappande betydelser.",
+              "fi": "Kaveri on yleensä ystävä tai kaveri; ystävä tarkoittaa myös ystävää, jolla on päällekkäisiä merkityksiä."
+            },
+            "notSure": {
+              "sv": "Kaveri betyder vän/kompis.",
+              "fi": "Kaveri tarkoittaa ystävää / kaveria."
+            },
+            "specific": {
+              "a": {
+                "sv": "En faster är en annan familjerelation, inte kaveri.",
+                "fi": "Täti on erilainen perhesuhde, ei kaveri."
+              },
+              "c": {
+                "sv": "Klockan är kello från enhet 6.",
+                "fi": "Kello on kello yksiköstä 6."
+              }
+            },
+            "other": {
+              "sv": "Kaveri är en daglig vän/buddy ord; don' t antar att det alltid skiljer sig kraftigt från ystävä.",
+              "fi": "Kaveri on arkinen ystävä/kamu-sana; t oleta, että se eroaa aina jyrkästi ystävä sanasta."
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "en faster"
+            },
+            "b": {
+              "sv": "en vän / kompis"
+            },
+            "c": {
+              "sv": "en klocka"
+            }
+          }
+        },
+        "ex.people-and-descriptions.people-close-to-you.write-kumppani": {
+          "stimulus": {
+            "sv": "partner (sambandssammanhang)"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kumppani är ett användbart neutralt ord för partner.",
+              "fi": "Kumppani on hyödyllinen neutraali sana kumppanille."
+            },
+            "other": {
+              "sv": "Skriv kumppani. Det identifierar inte personens kön.",
+              "fi": "Kirjoita kumppani. Siinä ei tunnisteta henkilön sukupuolta."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish word for a partner, without specifying gender.",
+            "swedish": "Skriv det finska ordet för en partner, utan att ange kön.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.people-close-to-you.write-ystava": {
+          "stimulus": {
+            "sv": "vän – ordet du tidigare kände igen i enhet 2, inte vardagsordet för kompis."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du kom ihåg ordet ystävä på egen hand. Ditt resultat från igenkänningen i enhet 2 finns kvar.",
+              "fi": "Muistit sanan ystävä itse. Yksikön 2 tunnistamistehtävän tulos säilyy."
+            },
+            "other": {
+              "sv": "Ordet är ystävä, med ä i både den andra och den sista stavelsen.",
+              "fi": "Sana on ystävä. Toisessa ja viimeisessä tavussa on ä."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish word for 'friend' that you previously recognised in Unit 2; use the established, non-buddy friend term.",
+            "swedish": "Skriv det finska ordet för ”vän” som du kände igen i enhet 2. Välj det neutrala ordet för en vän.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.people-close-to-you.write-kaveri": {
+          "stimulus": {
+            "sv": "kompis / vän (vanligt vardagsuttryck)"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kaveri betyder kompis eller vän.",
+              "fi": "Kaveri tarkoittaa kaveria tai ystävää."
+            },
+            "other": {
+              "sv": "Använd kaveri. Ystävä betyder också vän, men prompten frågar efter kompistermen.",
+              "fi": "Käytä kaveri. Ystävä tarkoittaa myös ystävää, mutta pikaviesti kysyy kaverin termiä."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish word for a buddy or casual friend.",
+            "swedish": "Skriv det finska ordet för en kompis eller tillfällig vän.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.people-close-to-you.have-vs-am": {
+          "stimulus": {
+            "sv": "Ficional scenario; Välj innehav, inte personlig identitet."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Minulla på sisko uttrycker innehav. verb är på, inte olen.",
+              "fi": "Minulla on sisko tarkoittaa hallussapitoa. verb on päällä, ei olen."
+            },
+            "specific": {
+              "a": {
+                "sv": "Minä olen sisko säger \"Jag är en syster\", inte \"Jag har en syster\".",
+                "fi": "Minä olen sisko sanoo \"olen sisko\", ei \"Minulla on sisko\"."
+              },
+              "c": {
+                "sv": "Sinulla på sisko säger \"Du har en syster\", inte \"Jag har\".",
+                "fi": "Sinulla on sisko, jossa lukee \"Sinulla on sisko\", ei \"Minulla on\"."
+              }
+            },
+            "other": {
+              "sv": "Använd Minulla på för jag har; Minä olen betyder att jag är.",
+              "fi": "Käytä Minulla, sillä minulla on; Minä olen tarkoittaa, että olen."
+            }
+          },
+          "cue": {
+            "english": "Which sentence expresses 'I have a sister'?",
+            "swedish": "Vilken mening uttrycker \"jag har en syster\"?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.people-and-descriptions.people-close-to-you.have-you-vs-i": {
+          "stimulus": {
+            "sv": "Den person som är tilltalad är \"du\", inte talaren."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Sinulla på veli uttrycker att du har en bror. verb är fortfarande på.",
+              "fi": "Sinulla on veli tarkoittaa, että sinulla on veli. verb on yhä päällä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Minulla på veli betyder att jag har en bror.",
+                "fi": "Minulla Aiheesta veli Eli minulla on veli."
+              },
+              "c": {
+                "sv": "Sinä olet veli betyder att du är en bror, inte att du har en.",
+                "fi": "Sinä olet veli tarkoittaa, että olet veli, eikä sinulla ole sellaista."
+              }
+            },
+            "other": {
+              "sv": "Sinulla på är lära andra person innehav konstruktion.",
+              "fi": "Sinulla on opetettu toisen henkilön hallussapito."
+            }
+          },
+          "cue": {
+            "english": "Choose the sentence meaning 'You have a brother'.",
+            "swedish": "Välj den mening som betyder \"Du har en bror\".",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.people-and-descriptions.people-close-to-you.type-have-sister": {
+          "stimulus": {
+            "sv": "Jag har en syster."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Minulla på sisko. används vidare med en nominativ substantiv i den enkla jakande meningen.",
+              "fi": "Minulla on sisko. käyttää yksinkertaisessa myöntävässä lauseessa nimellistä substantiivia."
+            },
+            "other": {
+              "sv": "Skriv Minulla på sisko; använd inte Minä olen sisko eller ett negativt partitivt substantiv.",
+              "fi": "Kirjoita Minulla kohtaan sisko; älä käytä Minä olen sisko tai negatiivista partitiivista substantiivia."
+            }
+          },
+          "cue": {
+            "english": "A fictional person says 'I have a sister.' Type the full taught Finnish sentence.",
+            "swedish": "En påhittad person säger: \"Jag har en syster.\" Skriv den fullständiga läran om finskt straff.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.people-close-to-you.type-you-partner": {
+          "stimulus": {
+            "sv": "Du har en partner."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Sinulla på kumppani. använder samma på för den andra personen ägare.",
+              "fi": "Sinulla on kumppani. käyttää samaa toista omistajaa."
+            },
+            "other": {
+              "sv": "Skriv Sinulla på kumppani. Ämnet är \" du\", så inte minulla.",
+              "fi": "Kirjoita Sinulla kohtaan kumppani. Aiheena on \" sinä\" eli ei minulla."
+            }
+          },
+          "cue": {
+            "english": "In a fictional scene, type 'You have a partner.'",
+            "swedish": "I en fiktiv scen, skriv \"Du har en partner\".",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.people-close-to-you.negative-meaning": {
+          "stimulus": {
+            "sv": "En påhittad talare förnekar att han har en syster."
+          },
+          "instruction": {
+            "sv": "Vad betyder Minulla ei ole siskoa?",
+            "fi": "Mitä Minulla ei ole siskoa tarkoittaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Minulla ei ole siskoa är negativt innehav, och substantivet är i den undervisade partitiv form.",
+              "fi": "Minulla ei ole siskoa on negatiivinen hallussapito, ja substantiivi on opetetussa puolueellisessa muodossa."
+            },
+            "notSure": {
+              "sv": "Jag har inte t har en syster.",
+              "fi": "Minulla on t sisko."
+            },
+            "specific": {
+              "a": {
+                "sv": "I uttalandet står det att talaren inte har någon syster; detta är inte \"jag är\".",
+                "fi": "Lausunnossa sanotaan, ettei puhujalla ole sisarta; tämä ei ole \"minä olen\"."
+              },
+              "b": {
+                "sv": "Ett jakande version skulle använda Minulla på sisko.",
+                "fi": "Myönteinen version käyttäisi Minulla sisko."
+              }
+            },
+            "other": {
+              "sv": "De negativa användningarna ei ole plus den lärda formen siskoa.",
+              "fi": "Negatiivissa käytetään ei ole plus opetettu lomake siskoa."
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "Jag är en syster."
+            },
+            "b": {
+              "sv": "Jag har en syster."
+            },
+            "c": {
+              "sv": "Jag har inte t har en syster."
+            }
+          }
+        },
+        "ex.people-and-descriptions.people-close-to-you.partitive-negative-pair": {
+          "stimulus": {
+            "sv": "Dessa är två **taught** former, inte en allmän suffix övning."
+          },
+          "instruction": {
+            "sv": "Matcha varje enskild familj substantiv till den exakta form som visas i en negativ innehav mening.",
+            "fi": "Soveltuu kunkin yksittäisen perheen substantiivin tarkaksi kaavakkeeksi, joka esitetään negatiivisessa hallussapitotuomiossa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Sisko → siskoa; veli → veljeä. Veli changes dess stjälk i partiv.",
+              "fi": "Sisko → siskoa; veli → veljeä. Veli changes sen kantaosa puoluekokouksessa."
+            },
+            "other": {
+              "sv": "Negativ innehav använder siskoa eller veljeä. Don' t skriva ordboken substantiv oförändrat.",
+              "fi": "Negatiivinen hallussapito käyttää siskoa tai veljeä. Don' t kirjoittaa sanakirjan substantiivi muuttumattomana."
+            }
+          },
+          "pairs": {
+            "pair-1": {
+              "feedback": {
+                "sv": "Negativ innehav använder siskoa eller veljeä. Don' t skriva ordboken substantiv oförändrat.",
+                "fi": "Negatiivinen hallussapito käyttää siskoa tai veljeä. Don' t kirjoittaa sanakirjan substantiivi muuttumattomana."
+              }
+            },
+            "pair-2": {
+              "feedback": {
+                "sv": "Negativ innehav använder siskoa eller veljeä. Don' t skriva ordboken substantiv oförändrat.",
+                "fi": "Negatiivinen hallussapito käyttää siskoa tai veljeä. Don' t kirjoittaa sanakirjan substantiivi muuttumattomana."
+              }
+            }
+          }
+        },
+        "ex.people-and-descriptions.people-close-to-you.negative-sister": {
+          "preserve": {
+            "sv": "Gör denna lärade innehavsdom negativ samtidigt som den håller sin innebörd om en syster.",
+            "fi": "Tee tästä opetettu hallussapitotuomio kielteiseksi samalla, kun pidät mielessä sen merkityksen sisaresta."
+          },
+          "stimulus": {
+            "sv": "Minulla on sisko. → Jag har ingen syster."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Minulla ei ole siskoa. använder den specifika lärda partitiva formen.",
+              "fi": "Minulla ei ole siskoa käyttää erityistä opetettua puolueellisuutta."
+            },
+            "other": {
+              "sv": "Ersätt den med ei ole, och använd siskoa istället för substantivet sisko.",
+              "fi": "Korvaa ei ole ja käytä siskoa sijasta substantiivia sisko."
+            },
+            "near": {
+              "Minulla ei ole sisko.": {
+                "sv": "De negativa behoven den undervisade substantiv form siskoa.",
+                "fi": "Negatiivinen tarvitsee opetetun substantiivin lomakkeen siskoa."
+              }
+            }
+          },
+          "cue": {
+            "english": "Make this taught possession sentence negative while keeping its meaning about a sister.",
+            "swedish": "Gör denna lärade innehavsdom negativ samtidigt som den håller sin innebörd om en syster.",
+            "instructionEnglish": "Rewrite the sentence as directed."
+          },
+          "instruction": {
+            "sv": "Skriv om meningen enligt uppgiften.",
+            "fi": "Muokkaa lausetta ohjeen mukaan."
+          },
+          "cueInstruction": {
+            "sv": "Skriv om meningen enligt uppgiften.",
+            "fi": "Muokkaa lausetta ohjeen mukaan."
+          }
+        },
+        "ex.people-and-descriptions.people-close-to-you.negative-brother": {
+          "preserve": {
+            "sv": "Gör denna läran negativ: \"Jag har en bror.\"",
+            "fi": "\"Minulla on veli.\""
+          },
+          "stimulus": {
+            "sv": "Minulla on veli. → Jag har ingen bror."
+          },
+          "feedback": {
+            "other": {
+              "sv": "Använd ei ole och den lärda formen veljeä, inte veli eller velia.",
+              "fi": "Käytä ei ole ja opetettua lomaketta veljeä, ei veli tai velia."
+            },
+            "near": {
+              "Minulla ei ole veli.": {
+                "sv": "Negativ innehav kräver veljeä, inte den nakna substantiv veli.",
+                "fi": "Kielteinen hallussapito edellyttää veljeä, ei pelkkää substantiivia veli."
+              },
+              "Minulla ei ole velia.": {
+                "sv": "Den undervisade partitiv är veljeä, med ändrad stam.",
+                "fi": "Opetettu partitiivi on veljeä, jonka kanta on muuttunut."
+              }
+            }
+          },
+          "cue": {
+            "english": "Make this taught sentence negative: 'I have a brother.'",
+            "swedish": "Gör denna läran negativ: \"Jag har en bror.\"",
+            "instructionEnglish": "Rewrite the sentence as directed."
+          },
+          "instruction": {
+            "sv": "Skriv om meningen enligt uppgiften.",
+            "fi": "Muokkaa lausetta ohjeen mukaan."
+          },
+          "cueInstruction": {
+            "sv": "Skriv om meningen enligt uppgiften.",
+            "fi": "Muokkaa lausetta ohjeen mukaan."
+          }
+        },
+        "ex.people-and-descriptions.people-close-to-you.negative-partner": {
+          "stimulus": {
+            "sv": "En påhittad person, inte en fråga om elevens privatliv."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Minulla ei ole kumppania är normalt negativt innehav.",
+              "fi": "Minulla ei ole kumppania on normaali negatiivinen hallussapito."
+            },
+            "specific": {
+              "a": {
+                "sv": "Negativ innehav behov kumppania, inte grundläggande substantiv kumppani.",
+                "fi": "Negatiivisen hallussapidon tarve on kumppania eikä perussana kumppani."
+              },
+              "c": {
+                "sv": "Konstruktionen behöver ei ole, inte olen, och korrekt substantiv form.",
+                "fi": "Rakentaminen tarvitsee ei ole, ei olen, ja oikean substantiivin."
+              }
+            },
+            "other": {
+              "sv": "Använd ei ole kumppania; don' t lämna substantivet i sin ordbok form.",
+              "fi": "Käytä ei ole kumppania; älä' t jätä substantiivi sanakirjan muotoon."
+            }
+          },
+          "cue": {
+            "english": "Choose the correct taught negative sentence for 'I don't have a partner'.",
+            "swedish": "Välj den nekande finska meningen som betyder ”Jag har ingen partner”.",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.people-and-descriptions.people-close-to-you.identify-possessor": {
+          "instruction": {
+            "sv": "I ' Sinulla på ystävä, vem beskrivs som att ha en vän?",
+            "fi": "Sinulla-kirjassa ystävä, kenellä sanotaan olevan ystävä?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Sinulla identifierar den person som behandlas. Ystävä är det tidigare ordet som främjas till produktionen.",
+              "fi": "Sinulla tunnistaa puhuteltavan henkilön. Ystävä on aiempi sana, jota mainostetaan tuotantoon."
+            },
+            "notSure": {
+              "sv": "Den adresserade personen (du).",
+              "fi": "Henkilön osoite (sinä)."
+            },
+            "specific": {
+              "a": {
+                "sv": "Talaren skulle använda Minulla på.",
+                "fi": "Puheenvuorossa on Minulla."
+              },
+              "c": {
+                "sv": "Sinulla riktar sig till \"du\", inte till en tredje person.",
+                "fi": "Sinulla on suunnattu \"sinulle\", ei kolmannelle henkilölle."
+              }
+            },
+            "other": {
+              "sv": "Sinulla betyder \"du har\" i denna konstruktion.",
+              "fi": "Sinulla tarkoittaa \"sinulla on\" tässä rakennuksessa."
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "talaren (I)"
+            },
+            "b": {
+              "sv": "adresserad person (du)"
+            },
+            "c": {
+              "sv": "En tredje person (han/hon)"
+            }
+          }
+        },
+        "ex.people-and-descriptions.people-close-to-you.checkpoint-have-friend": {
+          "stimulus": {
+            "sv": "En fiktiv talare har en vän."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Minulla på ystävä. kombinerar innehav ram med ett ord nu flyttat från erkännande till produktion.",
+              "fi": "Minulla on ystävä. Yhdistää hallussapitokehyksen sanaan, joka on nyt siirtynyt tunnustuksesta tuotantoon."
+            }
+          },
+          "cue": {
+            "english": "Type 'I have a friend' using the newly practised production word ystävä.",
+            "swedish": "Typ \"Jag har en vän\" med hjälp av det nyutövade produktionsordet ystävä.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.people-close-to-you.checkpoint-negative-sibling": {
+          "stimulus": {
+            "sv": "En påhittad talare har ingen broder; använd den exakta negativa formen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Minulla ei ole veljeä. tillämpar den tidigare lärd negativa innehav mönster självständigt.",
+              "fi": "Minulla ei ole veljeä. Sovelletaan aiemmin opetettua negatiivista haltuunottoa itsenäisesti."
+            },
+            "other": {
+              "sv": "Behåll exakt den lärda substantivform veljeä efter ei ole.",
+              "fi": "Pidä tarkka opetettu substantiivi lomake veljeä ei ole."
+            },
+            "near": {
+              "Minulla ei ole veli": {
+                "sv": "Använd veljeä, inte ordboken substantiv.",
+                "fi": "Käytä veljeä, älä sanakirjan substantiivia."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type 'I don't have a brother' without supplied Finnish choices.",
+            "swedish": "Skriv ”Jag har ingen bror” på finska utan svarsalternativ.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.people-and-descriptions.people-close-to-you.checkpoint": {
+          "heading": {
+            "sv": "Lektionspunkt B16–B18",
+            "fi": "Oppituntien tarkastuspiste B16–B18"
+          },
+          "instruction": {
+            "sv": "**Lesson checkpoint B16–B18:** avgöra vem innehavaren är, hämta en vän/partner innehav uttalande och självständigt producera ett undervisat negativt mönster. Ditt svar är \"t en personlig fordran.",
+            "fi": "**Lessonin tarkastuspiste B16–B18:** päättää, kuka omistaja on, hakea ystävän/kumppanin hallussapitoilmoitus ja tuottaa itsenäisesti opetetun negatiivisen kaavan. Vastauksesi on t henkilökohtainen väite."
+          }
+        }
+      },
+      "senses": {
+        "step.people-and-descriptions.people-close-to-you.relationships": {
+          "[\"vocab.kumppani\",\"kumppani\",\"partner\"]": {
+            "sv": "partner"
+          },
+          "[\"vocab.kaveri\",\"kaveri\",\"friend / buddy, generally more informal\"]": {
+            "sv": "kompis / vän (vardagligt)"
+          },
+          "[\"vocab.ystava\",\"ystävä\",\"a friend\"]": {
+            "sv": "en vän"
+          }
+        },
+        "step.people-and-descriptions.people-close-to-you.positive-grammar": {
+          "[\"grammar.people.possession-positive\",\"minulla on / sinulla on\",\"I have / you have\"]": {
+            "sv": "Jag har / du har"
+          },
+          "[\"phrase.people.minulla-on\",\"Minulla on …\",\"I have …\"]": {
+            "sv": "Jag har …"
+          },
+          "[\"phrase.people.sinulla-on\",\"Sinulla on …\",\"You have …\"]": {
+            "sv": "Du har …"
+          }
+        },
+        "step.people-and-descriptions.people-close-to-you.negative-grammar": {
+          "[\"grammar.people.possession-negative\",\"minulla ei ole + siskoa / veljeä / kumppania\",\"I don’t have a sister / brother / partner\"]": {
+            "sv": "jag har ingen syster, bror eller partner"
+          },
+          "[\"phrase.people.minulla-ei-ole\",\"Minulla ei ole …\",\"I don’t have …\"]": {
+            "sv": "Jag har ingen …"
+          },
+          "[\"vocab.sisko\",\"siskoa\",\"sister in negative possession\"]": {
+            "sv": "syster (formen i nekad ägandekonstruktion)"
+          },
+          "[\"vocab.veli\",\"veljeä\",\"brother in negative possession\"]": {
+            "sv": "bror (formen i nekad ägandekonstruktion)"
+          },
+          "[\"vocab.kumppani\",\"kumppania\",\"partner in negative possession\"]": {
+            "sv": "partner (formen i nekad ägandekonstruktion)"
+          }
+        },
+        "step.people-and-descriptions.people-close-to-you.negative-examples": {
+          "[\"vocab.ystava\",\"ystävää\",\"friend in negative possession\"]": {
+            "sv": "vän (formen i nekad ägandekonstruktion)"
+          }
+        }
+      }
+    },
+    "lesson.people-and-descriptions.whose-and-with-whom": {
+      "title": {
+        "sv": "Vems? Med vem?",
+        "fi": "Kenen? Kenen kanssa?"
+      },
+      "objective": {
+        "sv": "Känn igen några genitivformer och skriv att någon bor med en vän eller partner.",
+        "fi": "Tunnista muutama genetiivimuoto ja kerro itse, että joku asuu ystävän tai kumppanin kanssa."
+      },
+      "completion": {
+        "sv": "Du övade på att känna igen några possessiva former och säga att du bor med en vän eller partner.",
+        "fi": "Harjoittelit muutaman omistusmuodon tunnustamista ja sanoit asuvasi ystävän tai kumppanin kanssa."
+      },
+      "completionHeading": {
+        "sv": "Vem, och med vem.",
+        "fi": "Kenen kanssa ja kenen kanssa."
+      },
+      "blocks": {
+        "step.people-and-descriptions.whose-and-with-whom.opening": {
+          "text-whose-and-with-whom-you-can-already-name-relatives-and-use-minulla-o": {
+            "text": {
+              "sv": "**Vems? Med vem?** Du kan redan namn på släktingar och mönstret Minulla on. Nu lär du dig några genitivformer för att säga vems något är och använder kanssa för att berätta vem du bor med. Stammen kan ändras före -n. Öva på konkreta exempel.",
+              "fi": "**Kenen? Kenen kanssa?** Tunnet jo sukulaissanoja ja rakenteen Minulla on. Opettele nyt muutama genetiivimuoto ja käytä sanaa kanssa kertoaksesi, kenen kanssa asut. Vartalo voi muuttua ennen -n-päätettä. Harjoittele valmiilla esimerkeillä."
+            }
+          }
+        },
+        "step.people-and-descriptions.whose-and-with-whom.nouns-genitives": {
+          "text-whose-finnish-often-shows-a-possessor-with-a-noun-form-ending-in-n-a": {
+            "text": {
+              "sv": "** Vems?** Finska visar ofta en innehavare med en substantivform som slutar i - n: **äiti → äidin**, **veli → veljen**, **sisko → siskon**. Dessa är tre fullständiga former att lära sig; äiti och veli ändra sin stam. **Äidin nimi** betyder moderns namn; **veljen nimi** betyder broderns namn.",
+              "fi": "**Kenen? ** Suomessa näytetään usein omistajaa, jolla on substantiivi, joka päättyy - n: **äiti → äidin**, **veli → veljen**, **sisko → siskon**. Nämä ovat kolme täydellistä lomaketta opittavana; äiti ja veli muuttavat varttaan. **Äidin nimi** tarkoittaa äidin nimeä; **veljen nimi** tarkoittaa veljen nimeä."
+            }
+          }
+        },
+        "step.people-and-descriptions.whose-and-with-whom.proper-names": {
+          "text-aino-ainon-emma-emman-two-deliberately-taught-example-names-ainon-si": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Aino → Ainon**, **Emma → Emman** (two deliberately taught example names). **Ainon sisko** — {{0}} **Emman veli** — {{1}} Proper names are context tokens, not new canonical vocabulary lemmas; not all names follow one universal pattern.",
+                "sv": "**Aino → Ainon**, **Emma → Emman** (två medvetet undervisade exempel namn). **Ainon sisko** — {{0}} **Emman veli** — {{1}} Korrekta namn är sammanhangssymboler, inte nya kanoniska ordförråd lemmas; inte alla namn följer ett universellt mönster.",
+                "fi": "**Aino → Ainon**, **Emma → Emman** (kaksi tarkoituksella opetettua esimerkkinimeä). **Ainon sisko** – {{0}} **Emman veli** – {{1}} Oikeat nimet ovat kontekstin kuponkeja, eivät uusia kanonisia sanastolemmauksia; kaikki nimet eivät noudata yhtä universaalia kaavaa."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "Aino's sister.",
+                  "sv": "Aino är syster."
+                },
+                "1": {
+                  "en": "Emma's brother.",
+                  "sv": "Emma är bror."
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.whose-and-with-whom.friends-genitives": {
+          "text-useful-further-authored-forms-ystava-ystavan-kaveri-kaverin-kumppani": {
+            "text": {
+              "sv": "Lägg märke till formerna **ystävä → ystävän**, **kaveri → kaverin**, **kumppani → kumppanin** och **isä → isän**. Ibland ändras också stammen. Du möter formerna i korta uttryck och med kanssa. Öva på just de former som visas här.",
+              "fi": "Katso muotoja **ystävä → ystävän**, **kaveri → kaverin**, **kumppani → kumppanin** ja **isä → isän**. Joskus myös vartalo muuttuu. Muodot esiintyvät lyhyissä ilmauksissa ja sanan kanssa edellä. Harjoittele tässä esitettyjä muotoja."
+            }
+          }
+        },
+        "step.people-and-descriptions.whose-and-with-whom.minulla-minun": {
+          "text-different-jobs-minulla-belongs-to-the-construction-minulla-on-i-have": {
+            "text": {
+              "sv": "** Olika jobb:** **minulla** tillhör konstruktionen Minulla på... ('Jag har'). **minun** är ett genitivt pronoun som betyder 'min/mig'. Du behöver bara känna igen denna skillnad här; produktiva besittande suffix och uttryck som minun + suffix-märkta substantiv skjuts upp.",
+              "fi": "** Erilaiset työpaikat:** **minulla** kuuluu rakentamiseen Minulla on... ('Minulla on'). **minun**' on genetiivi pronoun' tarkoittaa 'minua'. Sinun tarvitsee vain tunnustaa tämä ero tässä; tuottavan omistusoikeuden loppupäätteitä ja ilmaisuja, kuten minun + loppumerkittyä substantiivia lykätään."
+            }
+          }
+        },
+        "step.people-and-descriptions.whose-and-with-whom.introduce-kanssa": {
+          "text-kanssa-with-standard-finnish-places-this-after-a-noun-in-an-appropri": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**kanssa — {{0}}** Standard Finnish places this after a noun in an appropriate genitive: **kumppanin kanssa** (with my/a partner), **ystävän kanssa** (with a friend). **kumppani kanssa** is not the taught standard construction.",
+                "sv": "**kanssa — {{0}}** Standard finska placerar detta efter ett substantiv i en lämplig genitiv: **kumppanin kanssa** (med min / en partner), **ystävän kanssa** (med en vän). **kumppani kanssa** är inte den undervisade standardkonstruktion.",
+                "fi": "**kanssa — {{0}}** Standardisuomalainen laittaa tämän substantiivin jälkeen sopivaan genetiittiin: **kumppanin kanssa** (kumppanini kanssa), **ystävän kanssa** (ystävän kanssa). **kumppani kanssa** ei ole opetettu perusrakenne."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "with.",
+                  "sv": "med."
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.whose-and-with-whom.with-model": {
+          "text-asun-kumppanin-kanssa-i-live-with-my-partner-you-already-learned-asu": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Asun kumppanin kanssa.** — {{0}} You already learned asun in Unit 2. The important new part is **kumppanin kanssa**. Practise the exact phrase without trying to inflect arbitrary nouns.",
+                "sv": "**Asun kumppanin kanssa.** — {{0}} Du har redan lärt dig asun i enhet 2. Den viktiga nya delen är **kumppanin kanssa**. Utöva den exakta frasen utan att försöka böja godtyckliga substantiv.",
+                "fi": "**Asun kumppanin kanssa.** – {{0}} Opit jo asun yksikössä 2. Tärkeä uusi osa on **kumppanin kanssa**. Harjoittele tarkkaa lausetta yrittämättä taivuttaa mielivaltaisia substansseja."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "I live with my partner.",
+                  "sv": "Jag bor med min partner."
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.whose-and-with-whom.spoken-kanssa": {
+          "text-optional-recognition-only-in-casual-speech-kanssa-can-be-shortened-t": {
+            "text": {
+              "sv": "I vardagligt tal kan kanssa förkortas till **kaa**, som i kumppanin kaa. Du kan också höra **minun → mun**. Känn igen formerna om du vill. Skriv kanssa i övningarna.",
+              "fi": "Puheessa kanssa voi lyhentyä muotoon **kaa**, kuten ilmauksessa kumppanin kaa. Saatat myös kuulla muodon **minun → mun**. Voit harjoitella tunnistamaan muodot. Käytä kirjoitustehtävissä muotoa kanssa."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.people-and-descriptions.whose-and-with-whom.recognise-aeidin": {
+          "stimulus": {
+            "sv": "äidin (mors / mor)"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Äiti → äidin. Stam changes före genitiv - n.",
+              "fi": "Äiti → äidin. Kansi changes ennen genetiiviä - n."
+            },
+            "specific": {
+              "b": {
+                "sv": "Isän är den lärda blanketten för faderns.",
+                "fi": "Isän on isän opetettu lomake."
+              },
+              "c": {
+                "sv": "Siskon är den lärda blanketten för systers.",
+                "fi": "Siskon on siskon lomake."
+              }
+            },
+            "other": {
+              "sv": "Äidin kommer från äiti, inte genom att bifoga - n till äiti oförändrad.",
+              "fi": "Äidin tulee äiti, ei liittämällä n äiti: een muuttumattomana."
+            }
+          },
+          "cue": {
+            "english": "Which dictionary noun has the taught genitive form äidin?",
+            "swedish": "Vilken ordbok substantivet har lära genitiv form äidin?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.people-and-descriptions.whose-and-with-whom.recognise-veljen": {
+          "stimulus": {
+            "sv": "veljen, som används i ett uttryck som 'broders namn'."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Veli → veljen; ordet stam changes.",
+              "fi": "Veli → veljen, sana changes."
+            },
+            "specific": {
+              "c": {
+                "sv": "Perhe skulle vara perheen; det är inte källan till veljen.",
+                "fi": "Perhe olisi perheen; se ei ole veljen: n lähde."
+              }
+            },
+            "other": {
+              "sv": "Genitivet av veli är veljen, inte velin.",
+              "fi": "veli on veljen eikä velin."
+            }
+          },
+          "cue": {
+            "english": "Which word has the taught genitive form veljen?",
+            "swedish": "Vilket ord har den undervisade genitiva formen veljen?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.people-and-descriptions.whose-and-with-whom.genitive-pair-board": {
+          "stimulus": {
+            "sv": "Detta är ändlig form-erkännande praxis, inte en allmän substantiell generator."
+          },
+          "instruction": {
+            "sv": "Matcha tre ordbok substantiv med deras uttryckligen undervisade genitiva former.",
+            "fi": "Vastaa kolmea sanakirjan substantiivia niiden nimenomaisesti opetetuilla geneettisillä lomakkeilla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Äidin, siskon och veljen är de lärda formerna äiti, sisko och veli.",
+              "fi": "Äidin, siskon ja veljen ovat opetettuja muotoja äiti, sisko ja veli."
+            },
+            "other": {
+              "sv": "Kom ihåg de ändrade stjälkarna: äiti → äidin och veli → veljen.",
+              "fi": "Muista muuttuneet varret: äiti → äidin ja veli → veljen."
+            }
+          },
+          "pairs": {
+            "pair-1": {
+              "feedback": {
+                "sv": "Kom ihåg de ändrade stjälkarna: äiti → äidin och veli → veljen.",
+                "fi": "Muista muuttuneet varret: äiti → äidin ja veli → veljen."
+              }
+            },
+            "pair-2": {
+              "feedback": {
+                "sv": "Kom ihåg de ändrade stjälkarna: äiti → äidin och veli → veljen.",
+                "fi": "Muista muuttuneet varret: äiti → äidin ja veli → veljen."
+              }
+            },
+            "pair-3": {
+              "feedback": {
+                "sv": "Kom ihåg de ändrade stjälkarna: äiti → äidin och veli → veljen.",
+                "fi": "Muista muuttuneet varret: äiti → äidin ja veli → veljen."
+              }
+            }
+          }
+        },
+        "ex.people-and-descriptions.whose-and-with-whom.name-aino": {
+          "stimulus": {
+            "sv": "Aino s syster (fiktionellt namn)."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ainon sisko betyder Aino syster.",
+              "fi": "Ainon sisko tarkoittaa Aino siskoa."
+            },
+            "specific": {
+              "a": {
+                "sv": "Ägaren behöver genitiva Ainon.",
+                "fi": "Omistaja tarvitsee genetiivin Ainon."
+              },
+              "c": {
+                "sv": "Ainoon har ett annat slut; den lärde genitiva är Ainon.",
+                "fi": "Ainoonilla on erilainen loppu, opetettu genetiivi on Ainon."
+              }
+            },
+            "other": {
+              "sv": "För det medföljande namnet Aino, lär genitiv är Ainon.",
+              "fi": "Toimitetun nimen Aino osalta opetetaan genetiivi Ainon."
+            }
+          },
+          "cue": {
+            "english": "You mean Aino's sister. Which two-word expression uses the taught proper-name genitive?",
+            "swedish": "Du menar Aino s syster. Vilket tvåordsuttryck använder det lärda riktiga namnet genitiv?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.people-and-descriptions.whose-and-with-whom.name-emma": {
+          "feedback": {
+            "correct": {
+              "sv": "Emma → Emman i detta exempel.",
+              "fi": "Emma → Emman tässä opetetussa esimerkissä."
+            },
+            "other": {
+              "sv": "Använd Emman, inte Emma ensam. Detta är en författad korrekt namn form, inte en regel för alla namn.",
+              "fi": "Käytä Emman, ei Emma yksin. Tämä on oikea nimimuoto, ei sääntö kaikille nimille."
+            }
+          },
+          "cue": {
+            "english": "Type the taught genitive of the example name Emma, meaning Emma's.",
+            "swedish": "Skriv den undervisade genitiv av exemplet namn Emma, vilket betyder Emma s.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.whose-and-with-whom.friend-genitive": {
+          "stimulus": {
+            "sv": "ystävä →? (en väns namn)"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ystävä → ystävän är den lärda genitiva formen.",
+              "fi": "Ystävä → ystävän on opetettu genetiivimuoto."
+            },
+            "specific": {
+              "a": {
+                "sv": "Ystävä är ordboken substantiv, inte den lärda besittningsformen.",
+                "fi": "Ystävä on sanakirjan substantiivi, ei opetettu omistusmuoto."
+              },
+              "c": {
+                "sv": "Ystädänä är en annan form, inte den genitiva vi behöver.",
+                "fi": "Ystävänä on eri muoto, ei se genitiivi, jota tarvitsemme."
+              }
+            },
+            "other": {
+              "sv": "Använd ystävän i den lärda besittningsfrasen.",
+              "fi": "Käytä ystävän opetettuun hallussapitolauseeseen."
+            }
+          },
+          "cue": {
+            "english": "Which complete form is 'friend's' in the taught standard Finnish example?",
+            "swedish": "Vilken fullständig form är \"vän\" i det lärda finska exemplet?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.people-and-descriptions.whose-and-with-whom.type-veljen": {
+          "stimulus": {
+            "sv": "veli → brorsa"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Veljen är korrekt; stjälken changes från veli.",
+              "fi": "Veljen on oikea, veli: n kanta changes."
+            },
+            "other": {
+              "sv": "Skriv veljen, inte veli + n eller velin.",
+              "fi": "Kirjoita veljen, älä veli + n tai velin."
+            },
+            "near": {
+              "velin": {
+                "sv": "Den lärda stjälken är velje-: veljen.",
+                "fi": "Opetettu kanta on velje-: veljen."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the taught genitive of veli, 'brother's'.",
+            "swedish": "Skriv den undervisade genitiva av veli, \"broder's\".",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.whose-and-with-whom.understand-aino-sisko": {
+          "instruction": {
+            "sv": "Vad betyder Ainon sisko på Emma?",
+            "fi": "Mitä Ainon sisko tarkoittaa Emma?"
+          },
+          "feedback": {
+            "notSure": {
+              "sv": "Emma är Aino syster.",
+              "fi": "Emma on Aino sisko."
+            },
+            "specific": {
+              "b": {
+                "sv": "Ainon betyder Aino s, så meningen identifierar Aino syster som Emma.",
+                "fi": "Ainon tarkoittaa Aino, joten lauseessa Aino siskon nimeksi Emma."
+              },
+              "c": {
+                "sv": "Kumppani skulle namnge en partner; sisko betyder syster.",
+                "fi": "Kumppani nimeäisi kumppanin; sisko tarkoittaa sisarta."
+              }
+            },
+            "other": {
+              "sv": "Den genitiva Ainon identifierar vems syster som beskrivs.",
+              "fi": "Geenitive Ainon tunnistaa, kenen siskoa kuvataan."
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "Emma är Aino syster."
+            },
+            "b": {
+              "sv": "Aino är Emma syster."
+            },
+            "c": {
+              "sv": "Emma är Aino s partner."
+            }
+          }
+        },
+        "ex.people-and-descriptions.whose-and-with-whom.write-aino-sister": {
+          "stimulus": {
+            "sv": "Aino s syster"
+          },
+          "feedback": {
+            "other": {
+              "sv": "Skriv Ainon sisko, hålla syster substantiv oförändrad i denna enkla substantiv fras.",
+              "fi": "Kirjoita Ainon sisko ja pidä sisaren substantiivi ennallaan tässä yksinkertaisessa substantiivissa."
+            }
+          },
+          "cue": {
+            "english": "Type 'Aino's sister' as the exact taught Finnish two-word expression.",
+            "swedish": "Typ ' Aino 's syster' som exakt undervisade finska tvåordsuttryck.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.whose-and-with-whom.minulla-minun": {
+          "stimulus": {
+            "sv": "Jämför minulla (med innehav) med minun (genitiv pronoun )."
+          },
+          "instruction": {
+            "sv": "I vilket uttryck betyder minulla \"jag har\" snarare än \"min\"?",
+            "fi": "Missä ilmaisussa minulla tarkoittaa \"minua\" eikä \"minua\"?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Minulla på uttryck jag har; minun tillhör 'min / mig' former. Don' t conflate dem.",
+              "fi": "Minulla on ilmaus, joka minulla on; minun kuuluu \"minun/minun\" lomakkeisiin. Don' t sekoittaa ne."
+            },
+            "notSure": {
+              "sv": "Minulla på sisko betyder att jag har en syster.",
+              "fi": "Minulla Aiheesta sisko Se tarkoittaa, että minulla on sisko."
+            },
+            "specific": {
+              "b": {
+                "sv": "Minun är en annan genitiv pronoun vilket betyder min; det gör inte \"Jag har\" konstruktion ensam.",
+                "fi": "Minun on erilainen genetiivi pronoun tarkoittaa minun; se ei tee \"Minulla on\" rakennus yksin."
+              },
+              "c": {
+                "sv": "Äidin är genitivet av äiti, inte possessive-person form minulla.",
+                "fi": "Äidin on äiti, ei omistusmuoto minulla."
+              }
+            },
+            "other": {
+              "sv": "Minulla och minun har olika grammatiska arbeten; vi lär inte ut possitiva suffix nu.",
+              "fi": "Minulla ja minun ovat eri kielioppia; emme opeta omistushaluisia loppusanoja nyt."
+            }
+          },
+          "choices": {
+            "b": {
+              "sv": "Minun — min (som genitiv form)."
+            },
+            "c": {
+              "sv": "Äidin nimi – moderns namn."
+            }
+          }
+        },
+        "ex.people-and-descriptions.whose-and-with-whom.kanssa-meaning": {
+          "instruction": {
+            "sv": "Vad uttrycker kanssa i frasen kumppanin kanssa?",
+            "fi": "Mitä kanssa tarkoittaa lauseessa kumppanin kanssa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kumppanin kanssa betyder med en partner.",
+              "fi": "Kumppanin kanssa tarkoittaa kumppania."
+            },
+            "notSure": {
+              "sv": "Kumppanin kanssa — med en partner.",
+              "fi": "Kumppanin kanssa – kumppanin kanssa."
+            },
+            "specific": {
+              "a": {
+                "sv": "Kanssa betyder med; utan skulle vara en annan konstruktion.",
+                "fi": "Kanssa tarkoittaa kanssa; ilman olisi erilainen rakenne."
+              },
+              "c": {
+                "sv": "Kanssa berättar kamratskap, inte ålder eller beskrivning.",
+                "fi": "Kanssa kertoo seurasta, ei iästä tai kuvauksesta."
+              }
+            },
+            "other": {
+              "sv": "Kanssa betyder med och följer den författade formen kumppanin.",
+              "fi": "Kanssa tarkoittaa kirjoitettua lomaketta kumppanin ja seuraa sitä."
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "utan partner"
+            },
+            "b": {
+              "sv": "med en partner"
+            },
+            "c": {
+              "sv": "om en partners ålder"
+            }
+          }
+        },
+        "ex.people-and-descriptions.whose-and-with-whom.choose-kumppanin-kanssa": {
+          "stimulus": {
+            "sv": "Det preposition-liknande ordet är kanssa, och substantivet behöver sin författade genitiva."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kumppanin kanssa är rätt standardformulär.",
+              "fi": "Kumppanin kanssa on oikea vakiomuoto."
+            },
+            "specific": {
+              "a": {
+                "sv": "Substantivet måste vara kumppanin före kanssa, inte grundformen.",
+                "fi": "Substantiivin on oltava kumppanin ennen kanssa eikä perusmuoto."
+              },
+              "c": {
+                "sv": "Kumppania är den partiv som lärs ut för negativ innehav, inte den gentiv som behövs här.",
+                "fi": "Kumppania on puolue, jota opetetaan negatiiviseen hallussapitoon, ei täällä tarvittavaa geneettistä."
+              }
+            },
+            "other": {
+              "sv": "Använd kumppanin, inte kumppani eller kumppania, före kanssa.",
+              "fi": "Käytä kumppanin, älä kumppani tai kumppania ennen kanssa."
+            }
+          },
+          "cue": {
+            "english": "Which phrase correctly expresses 'with a partner' in the taught standard construction?",
+            "swedish": "Vilken fras uttrycker korrekt \"med en partner\" i den lärda standardkonstruktionen?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.people-and-descriptions.whose-and-with-whom.type-kanssa": {
+          "stimulus": {
+            "sv": "med – efter ett lämpligt format substantiv"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kanssa följer dess substantiv fras, ofta i genitiv.",
+              "fi": "Kanssa noudattaa substantiivisanaansa, usein genetiivissä."
+            },
+            "other": {
+              "sv": "Skriv kanssa; det är inte en engelsk stil preposition placeras före en bar substantiv.",
+              "fi": "Kirjoita kanssa; se ei ole englantilaistyylinen prepositio, joka on sijoitettu paljaalle substantiiville."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish word meaning 'with' in the taught postposition construction.",
+            "swedish": "Skriv det finska ord som betyder \"med\" i den lärda postpositionskonstruktionen.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.whose-and-with-whom.build-live-partner": {
+          "stimulus": {
+            "sv": "Formulären substantiv och verb är helt levererade. Detta är styrd konstruktion."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Asun kumppanin kanssa. använder genitivt substantiv före kanssa.",
+              "fi": "Asun kumppanin kanssa käyttää genetiivistä substantiivia ennen kanssa."
+            },
+            "other": {
+              "sv": "Använd asun för att leva och kumppanin kanssa för med en partner.",
+              "fi": "Käytä asun asuakseni ja kumppanin kanssa kumppanin kanssa."
+            }
+          },
+          "cue": {
+            "english": "Arrange the three supplied lexical tiles to say 'I live with my partner.'",
+            "swedish": "Ordna de tre levererade lexiska plattorna för att säga \"Jag bor med min partner.\"",
+            "instructionEnglish": "Arrange the words."
+          },
+          "instruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          },
+          "cueInstruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          }
+        },
+        "ex.people-and-descriptions.whose-and-with-whom.independent-live-partner": {
+          "stimulus": {
+            "sv": "Fictionell högtalare. Använd standard finska, inte talade kaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Asun kumppanin kanssa. återanvändning enhet 2 asun och den nya genitiva + kanssa.",
+              "fi": "Asun kumppanin kanssa. uudelleenkäyttöyksikkö 2 asun ja uusi genetiitti + kanssa."
+            },
+            "other": {
+              "sv": "Den korrekta konstruktionen är Asun kumppanin kanssa. Ordboken substantiv kumppani changes till kumppanin.",
+              "fi": "Oikea rakenne on Asun kumppanin kanssa. Sanakirjassa substantiivi kumppani changes on kumppanin."
+            },
+            "near": {
+              "Asun kumppani kanssa": {
+                "sv": "Före kanssa, Använd den undervisade genitiva kumppanin.",
+                "fi": "Ennen kanssa, käytä opetettua genetiiviä kumppanin."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the complete taught Finnish sentence 'I live with my partner.'",
+            "swedish": "Skriv hela den finska meningen \"Jag bor med min partner\".",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.whose-and-with-whom.independent-live-friend": {
+          "stimulus": {
+            "sv": "Fiktiva kompis / avslappnad vän; kom ihåg kaveri → kaverin. Använd inte den generiska ystävä formulering i denna specifikt kaveri -fokuserad övning."
+          },
+          "feedback": {
+            "other": {
+              "sv": "Använd kaverin, inte kaveri, före kanssa.",
+              "fi": "Käytä kaverin, älä kaveri, ennen kanssa."
+            },
+            "near": {
+              "Asun kaveri kanssa": {
+                "sv": "Buddy substantivet tar den undervisade genitiva kaverin.",
+                "fi": "Buddy substantiivi ottaa opetetun genetiivin kaverin."
+              }
+            }
+          },
+          "cue": {
+            "english": "Write 'I live with a buddy' in standard Finnish, using the taught noun kaveri and its genitive form.",
+            "swedish": "Skriv \"Jag bor med en kompis\" på standard finska med hjälp av det lärda substantivet kaveri och dess genitiva form.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.whose-and-with-whom.final-name-and-person": {
+          "stimulus": {
+            "sv": "Ficional Aino och Olli. Alla namn tillhandahålls som sammanhang."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ainon veli på Olli. använder Ainon för att identifiera vems bror Olli är.",
+              "fi": "Ainon veli on Olli. käyttää Ainon tunnistaakseen, kenen veli Olli on."
+            },
+            "other": {
+              "sv": "Använd Ainon, följt av ordboken substantiv veli och bekanta på; detta är inte en negativ innehav mening.",
+              "fi": "Käytä Ainon, jota seuraa sanakirja substantiivi veli ja tuttu; tämä ei ole negatiivinen hallussapitotuomio."
+            }
+          },
+          "cue": {
+            "english": "Type 'Aino's brother is Olli' using the taught simple genitive form and familiar on.",
+            "swedish": "Typ ' Aino s bror är Olli ' med hjälp av den lärda enkla genitiva form och bekant på.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.people-and-descriptions.whose-and-with-whom.checkpoint": {
+          "heading": {
+            "sv": "Lektionspunkt C15–C17",
+            "fi": "Oppituntien tarkastuspiste C15–C17"
+          },
+          "instruction": {
+            "sv": "**Lesson checkpoint C15–C17:** självständigt skriva en mening med kanssa och en genitiv, sedan uttrycka vems bror någon är. Don' t generera former bortom den författade uppsättningen.",
+            "fi": "**Lessonin tarkastuspiste C15–C17:** kirjoittaa itsenäisesti lauseen, jossa on kanssa ja genetiivi, ja sitten ilmaista, kenen veli joku on. Don' t luo lomakkeita, jotka ulottuvat kirjoitetun sarjan ulkopuolelle."
+          }
+        }
+      },
+      "senses": {
+        "step.people-and-descriptions.whose-and-with-whom.nouns-genitives": {
+          "[\"grammar.people.genitive-restricted\",\"Ainon sisko / äidin nimi\",\"Aino’s sister / mother’s name\"]": {
+            "sv": "Ainos syster / mammans namn"
+          },
+          "[\"vocab.sisko\",\"siskon\",\"sister’s\"]": {
+            "sv": "systerns"
+          },
+          "[\"vocab.veli\",\"veljen\",\"brother’s\"]": {
+            "sv": "broderns"
+          },
+          "[\"vocab.aiti\",\"äidin\",\"mother’s\"]": {
+            "sv": "mammans"
+          }
+        },
+        "step.people-and-descriptions.whose-and-with-whom.friends-genitives": {
+          "[\"vocab.kumppani\",\"kumppanin\",\"partner’s\"]": {
+            "sv": "partnerns"
+          },
+          "[\"vocab.ystava\",\"ystävän\",\"friend’s\"]": {
+            "sv": "vännens"
+          },
+          "[\"vocab.kaveri\",\"kaverin\",\"buddy’s / friend’s\"]": {
+            "sv": "kompisens / vännens"
+          },
+          "[\"vocab.isa\",\"isän\",\"father’s\"]": {
+            "sv": "pappans"
+          }
+        },
+        "step.people-and-descriptions.whose-and-with-whom.introduce-kanssa": {
+          "[\"vocab.kanssa\",\"kanssa\",\"with, used after an appropriately formed noun\"]": {
+            "sv": "med; står efter ett substantiv i rätt form"
+          },
+          "[\"grammar.people.kanssa-genitive\",\"kumppanin kanssa / ystävän kanssa\",\"with a partner / with a friend\"]": {
+            "sv": "med en partner / med en vän"
+          }
+        },
+        "step.people-and-descriptions.whose-and-with-whom.with-model": {
+          "[\"phrase.people.asun-kumppanin-kanssa\",\"Asun kumppanin kanssa.\",\"I live with my partner.\"]": {
+            "sv": "Jag bor med min partner."
+          }
+        }
+      }
+    },
+    "lesson.people-and-descriptions.describing-someone": {
+      "title": {
+        "sv": "Beskriv en person",
+        "fi": "Kuvaile henkilöä"
+      },
+      "objective": {
+        "sv": "Beskriv en påhittad person eller en bekant sak med enkla meningar i singular.",
+        "fi": "Kuvaile kuvitteellista henkilöä tai tuttua esinettä yksinkertaisilla yksikkömuodoilla."
+      },
+      "completion": {
+        "sv": "Du tränade med hjälp av välkända på-entenser och grundläggande adjektiv för att beskriva en person eller objekt.",
+        "fi": "Harjoittelit henkilön tai esineen kuvaamista tutuilla sanoilla ja perusadjektiivilla."
+      },
+      "completionHeading": {
+        "sv": "Beskriv någon eller något.",
+        "fi": "Kuvaile joku tai jotain."
+      },
+      "blocks": {
+        "step.people-and-descriptions.describing-someone.opening": {
+          "text-describe-someone-simply-finnish-can-use-a-familiar-pattern-han-on-ad": {
+            "text": {
+              "sv": "**Beskriv någon enkelt.** Finska kan använda ett bekant mönster, Hän på + adjektiv, utan en fullständig adjektiv grammatik bord. Vi kommer att träna storlek, ålder och höjd med hjälp av fiktiva människor eller bekanta objekt. En persons värde är aldrig en del av bedömningen.",
+              "fi": "**Kuvaile joku yksinkertaisesti.** Suomalaiset voivat käyttää tuttua kaavaa Hän + adjektiivissa ilman adjektiivista kielioppitaulukkoa. Harjoittelemme kokoa, ikää ja pituutta fiktiivisten ihmisten tai tuttujen esineiden avulla. Ihmisen arvo ei koskaan kuulu arviointiin."
+            }
+          }
+        },
+        "step.people-and-descriptions.describing-someone.size-words": {
+          "text-iso-big-pieni-small-use-these-for-familiar-concrete-things-such-as-a": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**iso — {{0}}; pieni — {{1}}** Use these for familiar concrete things such as a talo (house) or huone (room). A sentence like Talo on iso uses the already known verb on.",
+                "sv": "• **iso — {{0}}; pieni — {{1}}** Använd dessa för bekanta konkreta saker såsom en talo (hus) eller huone (rum). En mening som Talo på iso använder redan kända verb på.",
+                "fi": "**iso — {{0}}; pieni — {{1}}** Käytä näitä tuttuihin konkreettisiin asioihin, kuten talo (talo) tai huone (huone). Lause, kuten Talo on iso, käyttää jo tunnettua verb."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "big",
+                  "sv": "stora"
+                },
+                "1": {
+                  "en": "small.",
+                  "sv": "Liten."
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.describing-someone.age-words": {
+          "text-vanha-old-nuori-young-these-are-neutral-age-words-in-our-fictional-e": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**vanha — {{0}}; nuori — {{1}}** These are neutral age words in our fictional examples; do not infer someone's age from appearance or require self-descriptions.",
+                "sv": "**vanha — {{0}}; nuori — {{1}}** Detta är neutrala åldersord i våra fiktiva exempel; härleda inte någons ålder från utseendet eller kräva självbeskrivningar.",
+                "fi": "**vanha — {{0}}; nuori — {{1}}** Nämä ovat puolueettomia ikäsanoja kuvitteellisissa esimerkeissämme; älä päättele jonkun ikää ulkonäöstä tai vaadi itsekuvauksia."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "old",
+                  "sv": "gamla"
+                },
+                "1": {
+                  "en": "young.",
+                  "sv": "Unga."
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.describing-someone.height-words": {
+          "text-pitka-tall-in-a-person-s-height-description-it-can-also-mean-long-fo": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**pitkä — {{0}}** in a person's height description; it can also mean **long** for a suitable object or time span. **lyhyt — {{1}}** in height or length contexts. The English gloss must match the scenario.",
+                "sv": "**pitkä — {{0}}** i en persons höjdbeskrivning; det kan också betyda **long** för ett lämpligt objekt eller tidsrymd. **lyhyt — {{1}}** i höjd- eller längdsammanhang. Den engelska glansen måste matcha scenariot.",
+                "fi": "**pitkä — {{0}}** henkilön pituuskuvauksessa; se voi tarkoittaa myös **pituutta** sopivalle esineelle tai aikajänteelle. **lyhyt — {{1}}** korkeus- tai pituuskohdissa. Englannin kiilto vastaa skenaariota."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "tall",
+                  "sv": "lång"
+                },
+                "1": {
+                  "en": "short",
+                  "sv": "kort"
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.describing-someone.recognise-extra-adjectives": {
+          "text-recognition-only-kaunis-beautiful-mukava-nice-pleasant-you-may-recog": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "Recognition only: **kaunis — {{0}}**, **mukava — {{1}}**. You may recognise them in examples but are not required to type them as productive new adjectives.",
+                "sv": "Endast erkännande: **kaunis — {{0}}**, **mukava — {{1}}**. Du kan känna igen dem i exempel men är inte skyldiga att skriva dem som produktiva nya adjektiv.",
+                "fi": "Tunnustus vain: **kaunis — {{0}}**, **mukava — {{1}}**. Voit tunnistaa ne esimerkeissä, mutta sinun ei tarvitse kirjoittaa niitä tuottaviksi uusiksi adjektiiviksi."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "beautiful",
+                  "sv": "vacker"
+                },
+                "1": {
+                  "en": "nice/pleasant",
+                  "sv": "trevlig/trevlig"
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.describing-someone.predicate-explanation": {
+          "text-han-on-pitka-that-person-is-tall-han-on-nuori-that-person-is-young-i": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Hän on pitkä.** — {{0}} **Hän on nuori.** — {{1}} In these **singular** simple descriptions, the adjective after on keeps its taught basic form. This is not a full table of adjective agreement.",
+                "sv": "**Hän on pitkä.** — {{0}} **Hän on nuori.** — {{1}} I dessa ** singular** enkla beskrivningar behåller adjektivet efter undervisningen sin grundläggande form. Detta är inte en fullständig tabell med adjektivöverenskommelse.",
+                "fi": "**Hän on pitkä.** – {{0}} **Hän on nuori.** – {{1}} Näissä **kielisissä** yksinkertaisissa kuvauksissa adjektiivi pitää opetetun perusmuotonsa. Tämä ei ole täydellinen adjektiivisen sopimuksen taulukko."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "That person is tall.",
+                  "sv": "Den personen är lång."
+                },
+                "1": {
+                  "en": "That person is young.",
+                  "sv": "Den personen är ung."
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.describing-someone.object-examples": {
+          "text-talo-on-iso-the-house-is-big-huone-on-pieni-the-room-is-small-both-n": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Talo on iso.** — {{0}} **Huone on pieni.** — {{1}} Both nouns were taught in Unit 4. No new case forms of the nouns or adjectives are required here.",
+                "sv": "•**Talo on iso.** — {{0}} **Huone on pieni.** — {{1}} Båda substantiven undervisades i enhet 4. Inga nya fallformer av substantiv eller adjektiv krävs här.",
+                "fi": "**Talo on iso.** – {{0}} **Huone on pieni.** – {{1}} Molemmat substantiivit opetettiin yksikössä 4. Täällä ei tarvita uusia substantiivien tai adjektiivien tapausmuotoja."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "The house is big.",
+                  "sv": "Huset är stort."
+                },
+                "1": {
+                  "en": "The room is small.",
+                  "sv": "Rummet är litet."
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.people-and-descriptions.describing-someone.size-match": {
+          "stimulus": {
+            "sv": "Använd den finska ordboken."
+          },
+          "instruction": {
+            "sv": "Matcha de två storlek adjektiven med deras betydelser.",
+            "fi": "Sopivat kahden kokoluokan adjektiivit niiden merkityksiin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Iso betyder stort, pieni betyder litet.",
+              "fi": "Iso tarkoittaa suurta, pieni tarkoittaa pientä."
+            },
+            "other": {
+              "sv": "Stor är iso; liten är pieni.",
+              "fi": "Iso on iso, pieni on pieni."
+            }
+          },
+          "pairs": {
+            "pair-1": {
+              "feedback": {
+                "sv": "Stor är iso; liten är pieni.",
+                "fi": "Iso on iso, pieni on pieni."
+              },
+              "rightText": {
+                "sv": "stora"
+              }
+            },
+            "pair-2": {
+              "feedback": {
+                "sv": "Stor är iso; liten är pieni.",
+                "fi": "Iso on iso, pieni on pieni."
+              },
+              "rightText": {
+                "sv": "liten"
+              }
+            }
+          }
+        },
+        "ex.people-and-descriptions.describing-someone.age-match": {
+          "stimulus": {
+            "sv": "Detta är adjektiv, inte påståenden om din personliga ålder."
+          },
+          "instruction": {
+            "sv": "Matcha de två åldersbeskrivningarna med deras innebörd.",
+            "fi": "Vastaa kahta ikäkuvausta niiden merkityksillä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nuori betyder ung, vanha betyder gammal.",
+              "fi": "Nuori tarkoittaa nuorta; vanha tarkoittaa vanhaa."
+            },
+            "other": {
+              "sv": "Vanha och nuori beskriver kontrasterande åldrar, inte storlek.",
+              "fi": "Vanha ja nuori kuvaavat vastakkaisia ikäjä, eivät kokoja."
+            }
+          },
+          "pairs": {
+            "pair-1": {
+              "feedback": {
+                "sv": "Vanha och nuori beskriver kontrasterande åldrar, inte storlek.",
+                "fi": "Vanha ja nuori kuvaavat vastakkaisia ikäjä, eivät kokoja."
+              },
+              "rightText": {
+                "sv": "unga"
+              }
+            },
+            "pair-2": {
+              "feedback": {
+                "sv": "Vanha och nuori beskriver kontrasterande åldrar, inte storlek.",
+                "fi": "Vanha ja nuori kuvaavat vastakkaisia ikäjä, eivät kokoja."
+              },
+              "rightText": {
+                "sv": "gamla"
+              }
+            }
+          }
+        },
+        "ex.people-and-descriptions.describing-someone.height-match": {
+          "stimulus": {
+            "sv": "I detta forum är sammanhanget en persons längd."
+          },
+          "instruction": {
+            "sv": "Matcha adjektiven för långa och korta.",
+            "fi": "Sopivat adjektiivit pitkiin ja lyhyisiin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Pitkä betyder lång här, lyhyt betyder kort.",
+              "fi": "Pitkä tarkoittaa tässä pitkää, lyhyt tarkoittaa lyhyttä."
+            },
+            "notSure": {
+              "sv": "pitkä → lång; lyhyt → kort (höjd sammanhang).",
+              "fi": "pitkä → pitkä; lyhyt → lyhyt (korkeuskonteksti)."
+            },
+            "other": {
+              "sv": "I en höjdbeskrivning är pitkä lång och lyhyt kort. Pitkä kan också betyda lång i ett annat sammanhang.",
+              "fi": "Korkeuskuvauksessa pitkä on pitkä ja lyhyt lyhyt. Pitkä voi tarkoittaa myös pitkää toisessa yhteydessä."
+            }
+          },
+          "pairs": {
+            "pair-1": {
+              "feedback": {
+                "sv": "I en höjdbeskrivning är pitkä lång och lyhyt kort. Pitkä kan också betyda lång i ett annat sammanhang.",
+                "fi": "Korkeuskuvauksessa pitkä on pitkä ja lyhyt lyhyt. Pitkä voi tarkoittaa myös pitkää toisessa yhteydessä."
+              },
+              "rightText": {
+                "sv": "lång"
+              }
+            },
+            "pair-2": {
+              "feedback": {
+                "sv": "I en höjdbeskrivning är pitkä lång och lyhyt kort. Pitkä kan också betyda lång i ett annat sammanhang.",
+                "fi": "Korkeuskuvauksessa pitkä on pitkä ja lyhyt lyhyt. Pitkä voi tarkoittaa myös pitkää toisessa yhteydessä."
+              },
+              "rightText": {
+                "sv": "kort"
+              }
+            }
+          }
+        },
+        "ex.people-and-descriptions.describing-someone.kaunis-recognition": {
+          "stimulus": {
+            "sv": "Ett fiktivt sammanhang: Hän på kaunis."
+          },
+          "instruction": {
+            "sv": "Vad betyder kaunis i en enkel beskrivning?",
+            "fi": "Mitä kaunis tarkoittaa yksinkertaisessa kuvauksessa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kaunis betyder vackert, bara ett ord för tillfället.",
+              "fi": "Kaunis tarkoittaa kaunista, vain tunnustussanaa."
+            },
+            "notSure": {
+              "sv": "Kaunis betyder vackert.",
+              "fi": "Kaunis tarkoittaa kaunista."
+            },
+            "specific": {
+              "b": {
+                "sv": "Lång skulle vara pitkä.",
+                "fi": "Pitkä olisi pitkä."
+              },
+              "c": {
+                "sv": "Liten skulle vara pieni.",
+                "fi": "Pieni olisi pieni."
+              }
+            },
+            "other": {
+              "sv": "Kaunis är vackert; det är inte ett annat ord för lång eller liten.",
+              "fi": "Kaunis on kaunis; se ei ole toinen sana pitkälle tai pienelle."
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "vacker"
+            },
+            "b": {
+              "sv": "lång"
+            },
+            "c": {
+              "sv": "liten"
+            }
+          }
+        },
+        "ex.people-and-descriptions.describing-someone.mukava-recognition": {
+          "stimulus": {
+            "sv": "En fiktiv person beskrivs som mukava."
+          },
+          "instruction": {
+            "sv": "Hur kan man i en daglig beskrivning förstå mukava?",
+            "fi": "Miten jokapäiväisessä kuvauksessa mukava voidaan ymmärtää?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Mukava betyder ofta trevlig eller trevlig, i sitt sammanhang.",
+              "fi": "Mukava tarkoittaa usein mukavaa tai miellyttävää, asiayhteydessä."
+            },
+            "notSure": {
+              "sv": "Mukava är trevligt.",
+              "fi": "Mukava on mukava ja miellyttävä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Vanha betyder gammalt.",
+                "fi": "Vanha tarkoittaa vanhaa."
+              },
+              "c": {
+                "sv": "Lyhyt betyder kort.",
+                "fi": "Lyhyt tarkoittaa lyhyttä."
+              }
+            },
+            "other": {
+              "sv": "Mukava betyder trevlig/trevlig; det är\" t ett av de sex adjektiven.",
+              "fi": "Mukava tarkoittaa mukavaa/mielenkiintoista; se on t yksi kuudesta tuotannon adjektiivista."
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "gamla"
+            },
+            "b": {
+              "sv": "trevlig / trevlig"
+            },
+            "c": {
+              "sv": "kort"
+            }
+          }
+        },
+        "ex.people-and-descriptions.describing-someone.retrieve-iso": {
+          "stimulus": {
+            "sv": "stora"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Iso är stort.",
+              "fi": "Iso on iso juttu."
+            },
+            "other": {
+              "sv": "Skriv iso; pieni är litet.",
+              "fi": "Kirjoita iso; pieni on pieni."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish adjective for 'big'.",
+            "swedish": "Skriv det finska adjektivet för 'stor'.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.describing-someone.retrieve-pieni": {
+          "stimulus": {
+            "sv": "liten"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Pieni betyder litet.",
+              "fi": "Pieni tarkoittaa pientä."
+            },
+            "other": {
+              "sv": "Skriv pieni, inte iso.",
+              "fi": "Kirjoita pieni eikä iso."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish adjective for 'small'.",
+            "swedish": "Skriv det finska adjektivet för \"liten\".",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.describing-someone.retrieve-vanha": {
+          "stimulus": {
+            "sv": "gammalt (ålderssammanhang)"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vanha är gammalt.",
+              "fi": "Vanha on vanha."
+            },
+            "other": {
+              "sv": "Skriv vanha; nuori är ung.",
+              "fi": "Kirjoita vanha; nuori on nuori."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish adjective for 'old'.",
+            "swedish": "Skriv det finska adjektivet för 'gamla'.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.describing-someone.retrieve-nuori": {
+          "stimulus": {
+            "sv": "unga"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nuori betyder ung.",
+              "fi": "Nuori tarkoittaa nuorta."
+            },
+            "other": {
+              "sv": "Skriv nuori, inte vanha.",
+              "fi": "Kirjoita nuori eikä vanha."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish adjective for 'young'.",
+            "swedish": "Skriv det finska adjektivet för 'ung'.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.describing-someone.retrieve-pitka": {
+          "stimulus": {
+            "sv": "en lång person"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Pitkä beskriver hög höjd; det kan också betyda lång i andra sammanhang.",
+              "fi": "Pitkä kuvaa pitkää korkeutta; se voi tarkoittaa pitkää myös muissa yhteyksissä."
+            },
+            "other": {
+              "sv": "Skriv pitkä med ä. Lyhyt är kort.",
+              "fi": "Kirjoita pitkä ja ä. Lyhyt on lyhyt."
+            },
+            "near": {
+              "pitka": {
+                "sv": "Den sista vokalen är ä, så skriv pitkä.",
+                "fi": "Viimeinen vokaali on ä, joten kirjoita pitkä."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish adjective for 'tall' in a height description.",
+            "swedish": "Skriv det finska adjektivet för 'tall' i en höjdbeskrivning.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.describing-someone.retrieve-lyhyt": {
+          "stimulus": {
+            "sv": "en kort person"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Lyhyt betyder kort i detta sammanhang.",
+              "fi": "Lyhyt tarkoittaa tässä yhteydessä lyhyttä."
+            },
+            "other": {
+              "sv": "Skriv lyhyt. Pitkä betyder lång här.",
+              "fi": "Kirjoita lyhyt. Pitkä tarkoittaa tässä pitkää."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish adjective for 'short' in a height description.",
+            "swedish": "Skriv det finska adjektivet för \"kort\" i en höjdbeskrivning.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.describing-someone.predicate-tall": {
+          "stimulus": {
+            "sv": "En påhittad persons längd, i en enda predikativ mening."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hän på pitkä. använder singular adjektiv i sin grundläggande form.",
+              "fi": "Hän on pitkä. käyttää yksittäistä adjektiivia perusmuodossaan."
+            },
+            "specific": {
+              "b": {
+                "sv": "Pitkän är inte den lärda predikatformen i denna mening.",
+                "fi": "Pitkän ei ole tässä lauseessa opetettu predikaattimuoto."
+              },
+              "c": {
+                "sv": "Pitkässä är en annan form och används inte i denna grundläggande beskrivning.",
+                "fi": "Pitkäskä on eri muotoinen, eikä sitä käytetä tässä peruskuvauksessa."
+              }
+            },
+            "other": {
+              "sv": "Med en singular person och på, den undervisade predikat är pitkä, inte genitiv eller inessive.",
+              "fi": "Yksittäisen henkilön kanssa ja edelleen opetettu predikaatti on pitkä, ei genetiivinen tai pakonomainen."
+            }
+          },
+          "cue": {
+            "english": "Which complete sentence says 'That person is tall'?",
+            "swedish": "Vilken fullständig mening står det \"den personen är lång\"?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.people-and-descriptions.describing-someone.type-young-person": {
+          "stimulus": {
+            "sv": "En singular person; kom ihåg hän anger inte kön."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hän på nuori. är en enkel singular beskrivning.",
+              "fi": "Hän Aiheesta nuori. on yksinkertainen yksittäinen kuvaus."
+            },
+            "other": {
+              "sv": "Använd Hän på följt av adjektivet nuori, inte en plural blankett.",
+              "fi": "Käytä Hän ja sen jälkeen adjektiivia nuori, ei plural lomaketta."
+            }
+          },
+          "cue": {
+            "english": "Describe a fictional person as young: type 'He/she is young' in standard Finnish.",
+            "swedish": "Beskriv en fiktiv person som ung: typ \"Han/hon är ung\" på standard finska.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.describing-someone.house-is-big": {
+          "stimulus": {
+            "sv": "Substantivet talo undervisades i enhet 4."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Talo på iso. beskriver ett stort hus med en enkel singular predikat.",
+              "fi": "Talo on iso. Kuvaa isoa taloa, jossa on yksinkertainen yksittäinen predikaatti."
+            },
+            "specific": {
+              "b": {
+                "sv": "Talo på pieni betyder att huset är litet.",
+                "fi": "Talo on pieni tarkoittaa, että talo on pieni."
+              },
+              "c": {
+                "sv": "Talo på vanha betyder att huset är gammalt.",
+                "fi": "Talo on vanha tarkoittaa, että talo on vanha."
+              }
+            },
+            "other": {
+              "sv": "Använd iso för stora. Don' t ändra redan kända substantiv talo.",
+              "fi": "Käytä iso isoa. Don' t muuttaa jo tunnettua substantiivia talo."
+            }
+          },
+          "cue": {
+            "english": "Which sentence describes a house as big?",
+            "swedish": "Vilken mening beskriver ett hus som stort?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.people-and-descriptions.describing-someone.room-is-small": {
+          "stimulus": {
+            "sv": "Beskriv det påhittade rummet."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Huone på pieni. är en naturlig enkel beskrivning av ett rum.",
+              "fi": "Huone Aiheesta pieni. on luonnollinen yksinkertainen kuvaus huoneesta."
+            },
+            "other": {
+              "sv": "Använd Huone på pieni; adjektivet är i sin grundläggande form.",
+              "fi": "Käytä Huone pieni; adjektiivi on perusmuodossaan."
+            }
+          },
+          "cue": {
+            "english": "Type 'The room is small' using the taught noun huone and adjective pieni.",
+            "swedish": "Typ \" Rummet är litet\" med hjälp av det lärda substantivet huone och adjektivet pieni.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.describing-someone.final-short-person": {
+          "stimulus": {
+            "sv": "En påhittad person, höjdkontext."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hän på lyhyt. är en komplett och neutral höjdbeskrivning.",
+              "fi": "Hän Aiheesta lyhyt. on täydellinen ja neutraali korkeuskuvaus."
+            },
+            "other": {
+              "sv": "Använd lyhyt i korthet, inte pitkä.",
+              "fi": "Käytä lyhennettä lyhyt eikä pitkä."
+            }
+          },
+          "cue": {
+            "english": "Independently type 'That person is short' using hän and the taught adjective.",
+            "swedish": "Självständigt skriv \"Den personen är kort\" med hjälp av hän och det lärda adjektivet.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.people-and-descriptions.describing-someone.checkpoint": {
+          "heading": {
+            "sv": "Lektionspunkt D13–D16",
+            "fi": "Oppituntitarkastuspiste D13–D16"
+          },
+          "instruction": {
+            "sv": "**Lesson checkpoint D13–D16:** hämta en undervisad adjektiv i en äkta singular mening och skilja höjd från storlek; ingen plural överenskommelse.",
+            "fi": "**Lessonin tarkastuspiste D13–D16:** hakee opetetun adjektiivin aidosta yksittäisestä lauseesta ja erottaa pituuden koosta; ei plural sopimusta."
+          }
+        }
+      },
+      "senses": {
+        "step.people-and-descriptions.describing-someone.size-words": {
+          "[\"vocab.iso\",\"iso\",\"big\"]": {
+            "sv": "stor"
+          },
+          "[\"vocab.pieni\",\"pieni\",\"small\"]": {
+            "sv": "liten"
+          }
+        },
+        "step.people-and-descriptions.describing-someone.age-words": {
+          "[\"vocab.vanha\",\"vanha\",\"old\"]": {
+            "sv": "gammal"
+          },
+          "[\"vocab.nuori\",\"nuori\",\"young\"]": {
+            "sv": "ung"
+          }
+        },
+        "step.people-and-descriptions.describing-someone.height-words": {
+          "[\"vocab.pitka\",\"pitkä\",\"tall / long, context dependent\"]": {
+            "sv": "lång (om en person eller något som har längd)"
+          },
+          "[\"vocab.lyhyt\",\"lyhyt\",\"short, context dependent\"]": {
+            "sv": "kort, sammanhangsberoende"
+          }
+        },
+        "step.people-and-descriptions.describing-someone.recognise-extra-adjectives": {
+          "[\"vocab.kaunis\",\"kaunis\",\"beautiful\"]": {
+            "sv": "vacker"
+          },
+          "[\"vocab.mukava\",\"mukava\",\"nice / pleasant\"]": {
+            "sv": "trevlig"
+          }
+        },
+        "step.people-and-descriptions.describing-someone.predicate-explanation": {
+          "[\"grammar.people.predicative-singular\",\"Hän on pitkä.\",\"They are tall.\"]": {
+            "sv": "Han eller hon är lång."
+          }
+        }
+      }
+    },
+    "lesson.people-and-descriptions.basic-colours": {
+      "title": {
+        "sv": "Grundläggande färger",
+        "fi": "Perusvärit"
+      },
+      "objective": {
+        "sv": "Namnge vanliga färger och säg vilken färg en bekant sak har.",
+        "fi": "Nimeä perusvärejä ja kuvaile tutun esineen väriä."
+      },
+      "completion": {
+        "sv": "Du övade på att namnge fyra färger och beskriva färgen på välkända enskilda föremål.",
+        "fi": "Harjoittelit neljän värin nimeämistä ja tuttujen yksittäisten esineiden kuvaamista."
+      },
+      "completionHeading": {
+        "sv": "Färger i vardagliga meningar.",
+        "fi": "Värit arjen lauseissa."
+      },
+      "blocks": {
+        "step.people-and-descriptions.basic-colours.opening": {
+          "text-the-colour-of-familiar-things-you-already-know-talo-and-huone-learn": {
+            "text": {
+              "sv": "** Färgen på bekanta saker.** Du vet redan talo och huone. Lär dig fyra färger och ett allmänt substantiv för färg, sedan beskriva ett fiktivt hus eller rum med samma enkla on-sentence från Lesson 7.4. Inga bilder krävs.",
+              "fi": "**Tuntevien asioiden väri.** Tiedät jo talo ja huone. Opi neljä väriä ja yleinen substantiivi värille, sitten kuvaile kuvitteellinen talo tai huone käyttäen samaa yksinkertaista kirjettä oppitunnin 7.4 kappaleesta. Kuvia ei tarvita."
+            }
+          }
+        },
+        "step.people-and-descriptions.basic-colours.colour-words": {
+          "text-vari-colour-noun-musta-black-valkoinen-white-the-noun-vari-names-the": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**väri — {{0}}**; **musta — {{1}}; valkoinen — {{2}}**. The noun väri names the category, while musta and valkoinen describe specific colours.",
+                "sv": "**väri — {{0}}**; **musta — {{1}}; valkoinen — {{2}}**. I substantivet väri anges kategorin, medan musta och valkoinen beskriver specifika färger.",
+                "fi": "**väri — {{0}}**; **musta — {{1}}; valkoinen — {{2}}**. Nimessä väri on luokka, kun taas musta ja valkoinen kuvataan tiettyjä värejä."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "colour (noun)",
+                  "sv": "färg (substantiv)"
+                },
+                "1": {
+                  "en": "black",
+                  "sv": "svart"
+                },
+                "2": {
+                  "en": "white",
+                  "sv": "vitt"
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.basic-colours.red-blue": {
+          "text-punainen-red-sininen-blue-both-are-adjective-dictionary-forms-we-wil": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**punainen — {{0}}; sininen — {{1}}** Both are adjective dictionary forms. We will use them after on in a familiar singular sentence.",
+                "sv": "**punainen — {{0}}; sininen — {{1}}** Båda är adjektiv ordbok former. Vi kommer att använda dem efter i en bekant singular mening.",
+                "fi": "**punainen — {{0}}; sininen — {{1}}** Molemmat ovat adjektiivisia sanakirjan lomakkeita. Käytämme niitä sen jälkeen tutussa yksittäisessä lauseessa."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "red",
+                  "sv": "röd"
+                },
+                "1": {
+                  "en": "blue.",
+                  "sv": "Blå."
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.basic-colours.body-recognition": {
+          "text-recognition-only-silma-eye-and-hius-an-individual-hair-strand-finnis": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "Recognition only: **silmä — {{0}}** and **hius — {{1}}**. Finnish often uses different plural or partitive forms to describe people's eyes and hair, but those constructions are deferred; never require them as production.",
+                "sv": "Endast erkännande: **silmä — {{0}}** och **hius — {{1}}**. Finländarna använder ofta olika plural eller partitiva former för att beskriva människors ögon och hår, men dessa konstruktioner skjuts upp, aldrig kräver dem som produktion.",
+                "fi": "Tunnustus vain: **silmä — {{0}}** ja **hius — {{1}}**. Suomalaiset käyttävät usein erilaisia plural tai partitiivisia muotoja kuvaillessaan ihmisten silmiä ja hiuksia, mutta nämä rakenteet lykkääntyvät; koskaan ne eivät vaadi tuotantoa."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "eye",
+                  "sv": "öga"
+                },
+                "1": {
+                  "en": "an individual hair/strand",
+                  "sv": "ett enskilt hår/sträng"
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.basic-colours.predicative-colours": {
+          "text-talo-on-punainen-the-house-is-red-huone-on-valkoinen-the-room-is-whi": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Talo on punainen.** — {{0}} **Huone on valkoinen.** — {{1}} The noun is familiar and singular, so use the taught basic colour adjective after on. Don't transfer this unchanged to mass-noun descriptions like coffee; those have different grammar.",
+                "sv": "**Talo on punainen.** — {{0}} **Huone on valkoinen.** — {{1}} Här står ett bekant substantiv i singular. Använd färgadjektivets grundform efter on. Ämnesord som kahvi följer ett annat mönster.",
+                "fi": "**Talo on punainen.** — {{0}} **Huone on valkoinen.** — {{1}} Näissä lauseissa on tuttu yksiköllinen substantiivi. Käytä sanan on jälkeen väriadjektiivin perusmuotoa. Ainesanat, kuten kahvi, noudattavat eri mallia."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "The house is red.",
+                  "sv": "Huset är rött."
+                },
+                "1": {
+                  "en": "The room is white.",
+                  "sv": "Rummet är vitt."
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.basic-colours.colours-context": {
+          "text-a-fictional-description-says-talo-on-sininen-and-huone-on-valkoinen": {
+            "text": {
+              "sv": "En fiktiv beskrivning säger **Talo on sininen** och **Huone on valkoinen**. Båda meningarna handlar om konkreta singular saker, inte en bild som genereras av appen. Du kan läsa och skriva dem med vanliga textkontroller.",
+              "fi": "Fiktiivisessä kuvauksessa sanotaan **Talo on sininen** ja **Huone on valkoinen**. Molemmissa lauseissa on kyse konkreettisista yksittäisistä asioista, ei sovelluksen tuottamasta kuvasta. Niitä voi lukea ja kirjoittaa tavallisilla tekstiohjaimilla."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.people-and-descriptions.basic-colours.black-white-match": {
+          "stimulus": {
+            "sv": "Färgnamn som fristående adjektiv."
+          },
+          "instruction": {
+            "sv": "Matcha de två färgorden med svart och vitt.",
+            "fi": "Vastaa kahta värisanaa mustavalkoiseen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Musta är svart; valkoinen är vitt.",
+              "fi": "Musta on musta, valkoinen on valkoinen."
+            },
+            "other": {
+              "sv": "Musta och valkoinen är kontrasterande färgord, inte adjektiva avtalsformer.",
+              "fi": "Musta ja valkoinen ovat vastakkaisia värisanoja, eivät adjektiivisia sopimusmuotoja."
+            }
+          },
+          "pairs": {
+            "pair-1": {
+              "feedback": {
+                "sv": "Musta och valkoinen är kontrasterande färgord, inte adjektiva avtalsformer.",
+                "fi": "Musta ja valkoinen ovat vastakkaisia värisanoja, eivät adjektiivisia sopimusmuotoja."
+              },
+              "rightText": {
+                "sv": "svart"
+              }
+            },
+            "pair-2": {
+              "feedback": {
+                "sv": "Musta och valkoinen är kontrasterande färgord, inte adjektiva avtalsformer.",
+                "fi": "Musta ja valkoinen ovat vastakkaisia värisanoja, eivät adjektiivisia sopimusmuotoja."
+              },
+              "rightText": {
+                "sv": "vitt"
+              }
+            }
+          }
+        },
+        "ex.people-and-descriptions.basic-colours.red-blue-match": {
+          "stimulus": {
+            "sv": "Två nya färgadjektiv."
+          },
+          "instruction": {
+            "sv": "Matcha färgerna röda och blå med sina finska ord.",
+            "fi": "Vastaa värien punaista ja sinistä suomenkielisillä sanoilla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Punainen är röd; sininen är blå.",
+              "fi": "Punainen on punainen, sininen on sininen."
+            },
+            "other": {
+              "sv": "Don' t byta de två färgorden: röd punainen, blå sininen.",
+              "fi": "Don' t vaihtaa kaksi väriä: punainen punainen, sininen sininen."
+            }
+          },
+          "pairs": {
+            "pair-1": {
+              "feedback": {
+                "sv": "Don' t byta de två färgorden: röd punainen, blå sininen.",
+                "fi": "Don' t vaihtaa kaksi väriä: punainen punainen, sininen sininen."
+              },
+              "rightText": {
+                "sv": "röd"
+              }
+            },
+            "pair-2": {
+              "feedback": {
+                "sv": "Don' t byta de två färgorden: röd punainen, blå sininen.",
+                "fi": "Don' t vaihtaa kaksi väriä: punainen punainen, sininen sininen."
+              },
+              "rightText": {
+                "sv": "blå"
+              }
+            }
+          }
+        },
+        "ex.people-and-descriptions.basic-colours.colour-noun": {
+          "stimulus": {
+            "sv": "Den allmänna substantivfärgen, inte ett särskilt färgadjektiv."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Väri betyder färg som substantiv.",
+              "fi": "Väri tarkoittaa väriä substantiivina."
+            },
+            "specific": {
+              "a": {
+                "sv": "Musta är färgen svart, inte det allmänna substantivet.",
+                "fi": "Musta on väri musta, ei yleinen substantiivi."
+              },
+              "c": {
+                "sv": "Punainen är rött, inte det allmänna ordet för färg.",
+                "fi": "Punainen on punainen, ei yleinen sana värille."
+              }
+            },
+            "other": {
+              "sv": "Väri är kategorin substantiv, de övriga är färgadjektiv.",
+              "fi": "Väri on kategorian substantiivi; muut ovat väriadjektiiveja."
+            }
+          },
+          "cue": {
+            "english": "Which Finnish word is the noun 'colour'?",
+            "swedish": "Vilket finskt ord är substantivets \"färg\"?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.people-and-descriptions.basic-colours.silma-recognition": {
+          "stimulus": {
+            "sv": "silmä (endast erkännande, singular)"
+          },
+          "instruction": {
+            "sv": "Vad innebär silmä?",
+            "fi": "Mitä silmä tarkoittaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Silmä betyder ett öga. Plural beskrivningar krävs inte.",
+              "fi": "Silmä tarkoittaa silmää. Plural kuvausta ei tarvita."
+            },
+            "notSure": {
+              "sv": "Silmä betyder öga.",
+              "fi": "Silmä tarkoittaa silmää."
+            },
+            "specific": {
+              "b": {
+                "sv": "Ett enda hårstrå är hius, inte silmä.",
+                "fi": "Yksi hiuskerta on hius, ei silmä."
+              },
+              "c": {
+                "sv": "Handen är ett annat finskt substantiv, inte silmä.",
+                "fi": "Hand on erilainen suomalainen substantiivi, ei silmä."
+              }
+            },
+            "other": {
+              "sv": "Silmä är öga, inte hår eller hand.",
+              "fi": "Silmä on silmä, ei hius tai käsi."
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "öga"
+            },
+            "b": {
+              "sv": "hårrem"
+            },
+            "c": {
+              "sv": "hand"
+            }
+          }
+        },
+        "ex.people-and-descriptions.basic-colours.hius-recognition": {
+          "stimulus": {
+            "sv": "hius, ett hår / hårstrå"
+          },
+          "instruction": {
+            "sv": "I denna singular form, vad betyder hius?",
+            "fi": "Tässä yksittäisessä muodossa, mitä hius tarkoittaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hius är ett individuellt hår/strand; ingen plural hårbeskrivning former testas.",
+              "fi": "Hius on yksittäinen hius/ranneke; ei plural:n hiuskuvauslomakkeita testataan."
+            },
+            "notSure": {
+              "sv": "Hius – ett hårstrå.",
+              "fi": "Hius – hiusnauha."
+            },
+            "specific": {
+              "b": {
+                "sv": "En sko är ett annat ord, inte hius.",
+                "fi": "Kenkä on eri sana kuin hius."
+              },
+              "c": {
+                "sv": "Öga är silmä, inte hius.",
+                "fi": "Silmä on silmä, ei hius."
+              }
+            },
+            "other": {
+              "sv": "Hius är en enda hårstrå, inte den allmänna plural frisyr.",
+              "fi": "Hius on yksi hiusnauha, ei yleinen plural kampaus."
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "ett enda hårstrå"
+            },
+            "b": {
+              "sv": "en sko"
+            },
+            "c": {
+              "sv": "ett öga"
+            }
+          }
+        },
+        "ex.people-and-descriptions.basic-colours.retrieve-vari": {
+          "stimulus": {
+            "sv": "Färg (som ett allmänt substantiv)"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Väri är substantivet för färg.",
+              "fi": "Väri on värin substantiivi."
+            },
+            "other": {
+              "sv": "Skriv väri, inte en specifik färg som punainen.",
+              "fi": "Kirjoita väri, ei tiettyä väriä, kuten punainen."
+            },
+            "near": {
+              "vari": {
+                "sv": "Använd ä i väri.",
+                "fi": "Käytä ä kohdassa väri."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish noun meaning 'colour'.",
+            "swedish": "Skriv det finska substantivet som betyder 'färg'.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.basic-colours.retrieve-musta": {
+          "stimulus": {
+            "sv": "svart"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Musta betyder svart.",
+              "fi": "Musta tarkoittaa mustaa."
+            },
+            "other": {
+              "sv": "Skriv musta, inte valkoinen (vit).",
+              "fi": "Kirjoita musta eikä valkoinen (valkoinen)."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish adjective for black.",
+            "swedish": "Skriv det finska adjektivet för svart.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.basic-colours.retrieve-valkoinen": {
+          "stimulus": {
+            "sv": "vitt"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Valkoinen betyder vitt.",
+              "fi": "Valkoinen tarkoittaa valkoista."
+            },
+            "other": {
+              "sv": "Skriv valkoinen, inte musta.",
+              "fi": "Kirjoita valkoinen eikä musta."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish adjective for white.",
+            "swedish": "Skriv det finska adjektivet för vitt.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.basic-colours.retrieve-punainen": {
+          "stimulus": {
+            "sv": "röd"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Punainen är rött.",
+              "fi": "Punainen on punainen."
+            },
+            "other": {
+              "sv": "Skriv punainen, inte sininen (blå).",
+              "fi": "Kirjoita punainen eikä sininen (sininen)."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish adjective for red.",
+            "swedish": "Skriv det finska adjektivet för rött.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.basic-colours.retrieve-sininen": {
+          "stimulus": {
+            "sv": "blå"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Sininen betyder blått.",
+              "fi": "Sininen tarkoittaa sinistä."
+            },
+            "other": {
+              "sv": "Skriv sininen, inte punainen.",
+              "fi": "Kirjoita sininen eikä punainen."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish adjective for blue.",
+            "swedish": "Skriv det finska adjektivet för blått.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.basic-colours.red-house": {
+          "stimulus": {
+            "sv": "Ett fiktivt hus som visas i en skriven egendomsbeskrivning."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Talo på punainen. är den lärs singular färg uttalande.",
+              "fi": "Talo on punainen. Se on opetettu yksittäinen väritys."
+            },
+            "specific": {
+              "b": {
+                "sv": "Sininen är blått, inte rött.",
+                "fi": "Sininen on sininen, ei punainen."
+              },
+              "c": {
+                "sv": "Punaisessa är en annan fallform, inte den lärde singular predikat.",
+                "fi": "Punaisessa on eri tapaus, ei opetettu yksittäinen predikaatti."
+              }
+            },
+            "other": {
+              "sv": "Använd basfärg adjektivet punainen efter detta betongsignaturhus.",
+              "fi": "Käytä perusväriä adjektiivina punainen tämän betonisen erillistalon jälkeen."
+            }
+          },
+          "cue": {
+            "english": "Which complete Finnish sentence says 'The house is red'?",
+            "swedish": "Vilken fullständig finsk mening står det \"Huset är rött\"?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.people-and-descriptions.basic-colours.blue-house": {
+          "stimulus": {
+            "sv": "Huset är blått. Talo undervisades i enhet 4."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Talo på sininen. beskriver ett blått hus.",
+              "fi": "Talo on sininen. kuvaa sinistä taloa."
+            },
+            "other": {
+              "sv": "Använd Talo på följt av sininen; don' t uppfinna böjda färgslut.",
+              "fi": "Käytä Talo ja sen jälkeen sininen; älä' t keksi väripäätteitä."
+            }
+          },
+          "cue": {
+            "english": "Independently type the Finnish sentence 'The house is blue'.",
+            "swedish": "Skriv självständigt den finska meningen \"Huset är blått\".",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.basic-colours.white-room": {
+          "stimulus": {
+            "sv": "Tre gav ord; kapitalisera det första samlade ordet."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Huone på valkoinen. är en enkel singular färgbeskrivning.",
+              "fi": "Huone Aiheesta valkoinen. on yksinkertainen yksittäinen värikuvaus."
+            },
+            "other": {
+              "sv": "Sätt det välkända ämnet huone först, följt av och valkoinen.",
+              "fi": "Laita ensin tuttu aihe huone ja sen jälkeen valkoinen."
+            }
+          },
+          "cue": {
+            "english": "Build 'The room is white' from the supplied lexical tiles.",
+            "swedish": "Bygg 'Rummen är vita' från de medföljande lexiska plattorna.",
+            "instructionEnglish": "Arrange the words."
+          },
+          "instruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          },
+          "cueInstruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          }
+        },
+        "ex.people-and-descriptions.basic-colours.black-house": {
+          "stimulus": {
+            "sv": "Ett fiktivt hus: svart yttre."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Talo på musta. använder det grundläggande färg adjektivet.",
+              "fi": "Talo on musta. käyttää perusväriä adjektiivina."
+            },
+            "other": {
+              "sv": "Använd musta för svart efter Talo på.",
+              "fi": "Käytä musta mustaan Talo jälkeen."
+            }
+          },
+          "cue": {
+            "english": "Type 'The house is black' in Finnish without choices.",
+            "swedish": "Typ \"Huset är svart\" på finska utan val.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.basic-colours.red-room-final": {
+          "stimulus": {
+            "sv": "Ett fiktivt rum: rött inrett."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Huone på punainen. tillämpar den lärde singular färg uttalande.",
+              "fi": "Huone on punainen. Siinä käytetään opetettua yksittäistä värimerkintää."
+            },
+            "other": {
+              "sv": "Använd huone från enhet 4 och punainen från denna lektion.",
+              "fi": "Käytä tästä oppitunnista huone yksiköstä 4 ja punainen."
+            }
+          },
+          "cue": {
+            "english": "Type 'The room is red' in Finnish without word tiles.",
+            "swedish": "Typ 'Rummet är rött' på finska utan ordet kakel.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.people-and-descriptions.basic-colours.checkpoint": {
+          "heading": {
+            "sv": "Lektionspunkt E13–E15",
+            "fi": "Oppituntien tarkastuspiste E13–E15"
+          },
+          "instruction": {
+            "sv": "**Lessons kontrollpunkt E13–E15:** beskriver självständigt ett fiktivt svart hus och rött rum och applicerar färgutdraget bortom ordigenkänning.",
+            "fi": "**Lessonin tarkastuspiste E13–E15:** kuvaa itsenäisesti kuvitteellista mustaa taloa ja punaista huonetta, jolloin värimerkintä on muutakin kuin pelkkä sanantunnistus."
+          }
+        }
+      },
+      "senses": {
+        "step.people-and-descriptions.basic-colours.colour-words": {
+          "[\"vocab.vari\",\"väri\",\"colour\"]": {
+            "sv": "färg"
+          },
+          "[\"vocab.musta\",\"musta\",\"black\"]": {
+            "sv": "svart"
+          },
+          "[\"vocab.valkoinen\",\"valkoinen\",\"white\"]": {
+            "sv": "vit"
+          }
+        },
+        "step.people-and-descriptions.basic-colours.red-blue": {
+          "[\"vocab.punainen\",\"punainen\",\"red\"]": {
+            "sv": "röd"
+          },
+          "[\"vocab.sininen\",\"sininen\",\"blue\"]": {
+            "sv": "blå"
+          }
+        },
+        "step.people-and-descriptions.basic-colours.body-recognition": {
+          "[\"vocab.silma\",\"silmä\",\"an eye\"]": {
+            "sv": "ett öga"
+          },
+          "[\"vocab.hius\",\"hius\",\"a hair / hair strand\"]": {
+            "sv": "ett hårstrå"
+          }
+        },
+        "step.people-and-descriptions.basic-colours.predicative-colours": {
+          "[\"grammar.people.colour-statement\",\"Talo on punainen.\",\"The house is red.\"]": {
+            "sv": "Huset är rött."
+          }
+        }
+      }
+    },
+    "lesson.people-and-descriptions.people-review": {
+      "title": {
+        "sv": "Repetera hur du pratar om människor",
+        "fi": "Kertaa ihmisistä kertomista"
+      },
+      "objective": {
+        "sv": "Skriv en kort beskrivning av en påhittad person. Använd jakande och nekande ägandekonstruktioner, adjektiv, genitiv och färgord.",
+        "fi": "Kirjoita lyhyt kuvitteellinen henkilökuva. Käytä myönteisiä ja kielteisiä omistuslauseita, adjektiiveja, genetiiviä ja värisanoja."
+      },
+      "completion": {
+        "sv": "Du övade på att säga vem som har ett syskon, beskriva människor och objekt, och att känna igen vems släkting som diskuteras. Du kan återberätta ord och fraser i biblioteket.",
+        "fi": "Harjoittelit sen kertomista, kenellä on sisarus, ihmisten ja esineiden kuvaamista sekä sen tunnistamista, kenen sukulaisista keskustellaan. Kirjastossa voit käydä uudelleen opetettuja sanoja ja lauseita."
+      },
+      "completionHeading": {
+        "sv": "Människor och platser, på enkla finska.",
+        "fi": "Ihmiset ja paikat, yksinkertaisella suomen kielellä."
+      },
+      "blocks": {
+        "step.people-and-descriptions.people-review.opening": {
+          "text-people-review-you-have-learned-family-words-simple-possession-limite": {
+            "text": {
+              "sv": "**Repetera hur du pratar om människor.** Du har övat släktord, ägande, ett fåtal genitivformer, kanssa samt enkla adjektiv och färger. Använd dem i korta beskrivningar av påhittade personer. Din egen familj behöver du inte berätta om.",
+              "fi": "**Kertaa ihmisistä kertomista.** Olet oppinut sukulaissanoja, omistuslauseita, muutaman genetiivimuodon, sanan kanssa sekä adjektiiveja ja värejä. Käytä niitä lyhyissä kuvitteellisissa kuvauksissa. Omasta perheestäsi ei tarvitse kertoa."
+            }
+          }
+        },
+        "step.people-and-descriptions.people-review.possession-recap": {
+          "text-minulla-on-sisko-i-have-a-sister-minulla-ei-ole-veljea-i-don-t-have": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Minulla on sisko.** — {{0}} **Minulla ei ole veljeä.** — {{1}} The taught negative forms siskoa and veljeä are not arbitrary -a endings. The verb remains on or ei ole.",
+                "sv": "**Minulla on sisko.** — {{0}} **Minulla ei ole veljeä.** — {{1}} Substantivformerna siskoa och veljeä är böjda former som du har lärt dig för nekande ägandekonstruktioner. Verbdelarna är on i det jakande uttrycket och ei ole i det nekande.",
+                "fi": "**Minulla on sisko.** — {{0}} **Minulla ei ole veljeä.** — {{1}} Muodot siskoa ja veljeä ovat kielteisen omistuslauseen taivutusmuotoja. Myönteisessä lauseessa käytetään muotoa on ja kielteisessä muotoa ei ole."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "I have a sister.",
+                  "sv": "Jag har en syster."
+                },
+                "1": {
+                  "en": "I don't have a brother.",
+                  "sv": "Jag har ingen bror."
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.people-review.genitive-recap": {
+          "text-ainon-sisko-aino-s-sister-asun-kumppanin-kanssa-i-live-with-my-partn": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Ainon sisko** — {{0}} **Asun kumppanin kanssa.** — {{1}} The genitive forms Ainon and kumppanin serve different examples but follow the same limited authored pattern.",
+                "sv": "**Ainon sisko** — {{0}} **Asun kumppanin kanssa.** — {{1}} Genitivformerna Ainon och kumppanin har olika roller i exemplen. Båda använder samma begränsade genitivmönster.",
+                "fi": "**Ainon sisko** — {{0}} **Asun kumppanin kanssa.** — {{1}} Genetiivimuodot Ainon ja kumppanin ovat esimerkeissä eri tehtävissä. Molemmissa käytetään tuttua genetiivimallia."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "Aino's sister.",
+                  "sv": "Aino är syster."
+                },
+                "1": {
+                  "en": "I live with my partner.",
+                  "sv": "Jag bor med min partner."
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.people-review.adjective-recap": {
+          "text-han-on-pitka-that-person-is-tall-han-on-nuori-that-person-is-young-t": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Hän on pitkä.** — {{0}} **Hän on nuori.** — {{1}} **Talo on punainen.** — {{2}} No plural adjective agreement, personal appearance judgment or new case production is required.",
+                "sv": "**Hän on pitkä.** — {{0}} **Hän on nuori.** — {{1}} **Talo on punainen.** — {{2}} nr plural adjektivavtal, personligt utseende eller ny produktion av mål krävs.",
+                "fi": "**Hän on pitkä.** – {{0}} **Hän on nuori.** – {{1}} **Talo on punainen.** – {{2}} n:o plural adjektiivista sopimusta, henkilökohtaista ulkonäköä koskevaa tuomiota tai uuden tapauksen käsittelyä."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "That person is tall.",
+                  "sv": "Den personen är lång."
+                },
+                "1": {
+                  "en": "That person is young.",
+                  "sv": "Den personen är ung."
+                },
+                "2": {
+                  "en": "The house is red.",
+                  "sv": "Huset är rött."
+                }
+              }
+            }
+          }
+        },
+        "step.people-and-descriptions.people-review.assessment-transition": {
+          "text-your-first-short-people-profile-the-remaining-exercises-include-an-a": {
+            "text": {
+              "sv": "** Din första kortpersoner profil.** De återstående övningarna inkluderar en författare tre-sentence fiktiv profil med exakt kända ord. Att skriva levererade fakta är en A1-lärande uppgift, inte en begäran om att avslöja personliga detaljer. Multi-line acceptans kommer att genomföras med tre scoped indata om det behövs.",
+              "fi": "**Ensimmäinen lyhyt henkilöprofiilisi.** Jäljellä oleviin harjoituksiin kuuluu kolmisanainen fiktioprofiili, jossa käytetään täsmälleen tunnettuja sanoja. Toimitettujen faktojen kirjoittaminen on A1-oppimistehtävä, ei pyyntö paljastaa henkilökohtaisia tietoja. Moniviivainen hyväksyminen toteutetaan kolmella laajennetulla syötteellä tarvittaessa."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.people-and-descriptions.people-review.possession-choice": {
+          "stimulus": {
+            "sv": "En påhittad talare, närvarande spänd."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Minulla på veli uttrycker bekräftande innehav.",
+              "fi": "Minulla on veli, joka ilmaisee, että hallussapito on myöntävää."
+            },
+            "specific": {
+              "b": {
+                "sv": "Minä olen veli säger att jag är en bror, inte att jag har en.",
+                "fi": "Minä olen veli sanoo, että olen veli, ei sillä, että minulla olisi sellainen."
+              },
+              "c": {
+                "sv": "Minulla ei ole veljeä säger jag inte t Har en bror.",
+                "fi": "Minulla ei ole veljeä sanoo, että minulla on veli t."
+              }
+            },
+            "other": {
+              "sv": "Använd Minulla på + substantivet för jag har, snarare än minä olen.",
+              "fi": "Käytä Minulla + substantiivia minä olen."
+            }
+          },
+          "cue": {
+            "english": "Which sentence correctly says 'I have a brother'?",
+            "swedish": "Vilken mening säger \"jag har en bror\"?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.people-and-descriptions.people-review.independent-sister": {
+          "stimulus": {
+            "sv": "En fiktiv talare; inget familjeutlämnande begärs."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Minulla på sisko. är en korrekt enkel positiv innehav mening.",
+              "fi": "Minulla Aiheesta sisko. on oikea yksinkertainen positiivinen hallussapitotuomio."
+            }
+          },
+          "cue": {
+            "english": "Type 'I have a sister' in the taught Finnish form.",
+            "swedish": "Skriv 'Jag har en syster' i den finska läran.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.people-review.negative-meaning": {
+          "instruction": {
+            "sv": "Vad betyder Minulla ei ole veljeä?",
+            "fi": "Mitä Minulla ei ole veljeä tarkoittaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Minulla ei ole veljeä förnekar att ha en bror; substantivet är partiskt.",
+              "fi": "Minulla ei ole veljeä kieltää, että hänellä on veli; substantiivi on puolueellinen."
+            },
+            "notSure": {
+              "sv": "Jag vet inte. t Har en bror.",
+              "fi": "Minulla on t veli."
+            },
+            "specific": {
+              "a": {
+                "sv": "Detta är negativt; ja, det skulle vara Minulla på veli.",
+                "fi": "Tämä on negatiivista. Myönteinen olisi Minulla veli."
+              },
+              "c": {
+                "sv": "Jag är en bror skulle använda en olla mening, inte negativ innehav.",
+                "fi": "Olen veli, joka käyttäisi olla lausetta, ei negatiivista hallussapitoa."
+              }
+            },
+            "other": {
+              "sv": "Det lär negativa är ei ole veljeä, inte det nakna ordet veli.",
+              "fi": "Opetettu negatiivinen on ei ole veljeä, ei pelkkä sana veli."
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "Jag har en bror."
+            },
+            "b": {
+              "sv": "Jag vet inte. t Har en bror."
+            },
+            "c": {
+              "sv": "Jag är en bror."
+            }
+          }
+        },
+        "ex.people-and-descriptions.people-review.transform-sister": {
+          "preserve": {
+            "sv": "Ändra den positiva meningen till den undervisade negativa version, hålla systern mening.",
+            "fi": "Muuta positiivinen lause negatiiviseksi opetukseksi version ja pidä sisko mielessäsi."
+          },
+          "stimulus": {
+            "sv": "Minulla on sisko. → Jag har ingen syster."
+          },
+          "feedback": {
+            "other": {
+              "sv": "Använd ei ole siskoa; don' t lämna substantivet oförändrat.",
+              "fi": "Käyttö ei ole siskoa; älä t jätä substantiivi ennalleen."
+            },
+            "near": {
+              "Minulla ei ole sisko": {
+                "sv": "Negativ innehav kräver siskoa, inte grundläggande substantiv.",
+                "fi": "Negatiivinen hallussapito edellyttää siskoa, ei perussanaa."
+              }
+            }
+          },
+          "cue": {
+            "english": "Change the positive sentence to the taught negative version, keeping the sister meaning.",
+            "swedish": "Ändra den positiva meningen till den undervisade negativa version, hålla systern mening.",
+            "instructionEnglish": "Rewrite the sentence as directed."
+          },
+          "instruction": {
+            "sv": "Skriv om meningen enligt uppgiften.",
+            "fi": "Muokkaa lausetta ohjeen mukaan."
+          },
+          "cueInstruction": {
+            "sv": "Skriv om meningen enligt uppgiften.",
+            "fi": "Muokkaa lausetta ohjeen mukaan."
+          }
+        },
+        "ex.people-and-descriptions.people-review.transform-brother": {
+          "preserve": {
+            "sv": "Ändra denna mening till \"Jag har inte\" t har en bror\".",
+            "fi": "Muuta tämä lause muotoon \"Minulla\" t on veli."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Veljeä är den partiska formen av veli efter ei ole.",
+              "fi": "Veljeä on veli ei ole jälkeen."
+            },
+            "other": {
+              "sv": "Använd Minulla ei ole veljeä, inte velia eller veli.",
+              "fi": "Käytä Minulla ei ole veljeä, ei veli tai veli."
+            },
+            "near": {
+              "Minulla ei ole velia": {
+                "sv": "Rätt ändrad stam är veljeä.",
+                "fi": "Oikea vaihdettu varsi on veljeä."
+              }
+            }
+          },
+          "cue": {
+            "english": "Change this sentence to 'I don't have a brother'.",
+            "swedish": "Ändra den finska meningen så att den betyder ”Jag har ingen bror”.",
+            "instructionEnglish": "Rewrite the sentence as directed."
+          },
+          "instruction": {
+            "sv": "Skriv om meningen enligt uppgiften.",
+            "fi": "Muokkaa lausetta ohjeen mukaan."
+          },
+          "cueInstruction": {
+            "sv": "Skriv om meningen enligt uppgiften.",
+            "fi": "Muokkaa lausetta ohjeen mukaan."
+          }
+        },
+        "ex.people-and-descriptions.people-review.genitive-aino": {
+          "instruction": {
+            "sv": "Vad betyder Ainon sisko?",
+            "fi": "Mitä Ainon sisko tarkoittaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ainon sisko betyder Aino syster; Ainon är en genitiv form.",
+              "fi": "Ainon sisko tarkoittaa Aino siskoa; Ainon on yleinen muoto."
+            },
+            "notSure": {
+              "sv": "Aino är syster.",
+              "fi": "Aino sisko."
+            },
+            "specific": {
+              "b": {
+                "sv": "Detta är en substantiv fras med en innehavare, inte en fullständig \" Aino är \" mening.",
+                "fi": "Tämä on substantiivisana, jossa on omistaja, ei täydellinen lause Aino on."
+              },
+              "c": {
+                "sv": "Partnern skulle vara kumppani snarare än sisko.",
+                "fi": "Kumppani olisi kumppani eikä sisko."
+              }
+            },
+            "other": {
+              "sv": "Ainon anger vems syster som avses.",
+              "fi": "Ainon täsmentää, kenen siskoa tarkoitetaan."
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "Aino s syster"
+            },
+            "b": {
+              "sv": "Aino är en syster"
+            },
+            "c": {
+              "sv": "Aino s partner"
+            }
+          },
+          "instructionWithSwedishCounterpart": "Which meaning fits Ainon sisko?"
+        },
+        "ex.people-and-descriptions.people-review.recall-veljen": {
+          "stimulus": {
+            "sv": "broder (genitiv singular)"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Veli → veljen är en undervisad stam-förändrande genitiv.",
+              "fi": "Veli → veljen on opetettu rungonvaihdoksinen genetiitti."
+            },
+            "other": {
+              "sv": "Skriv veljen, inte velin.",
+              "fi": "Kirjoita veljen eikä \"velin\"."
+            },
+            "near": {
+              "velin": {
+                "sv": "Den lärda formen har den ändrade stjälken velje-: veljen.",
+                "fi": "Opetetussa lomakkeessa on vaihdettu kantaviiva-: veljen."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the taught genitive of veli, meaning 'brother's'.",
+            "swedish": "Skriv den undervisade genitiva av veli, som betyder 'broder'.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.people-review.with-partner-choice": {
+          "stimulus": {
+            "sv": "Använd den lärda genitiva + kanssa konstruktionen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kumppanin kanssa är den korrekta undervisningsformen.",
+              "fi": "Kumppanin kanssa on oikea opetettu muoto."
+            },
+            "specific": {
+              "a": {
+                "sv": "Kumppani är grundformen; innan kanssa använda kumppanin.",
+                "fi": "Kumppani on perusmuoto, ennen kanssa käyttöä kumppanin."
+              },
+              "c": {
+                "sv": "Kumppania var den negativa-position partitiv, inte genitiv här.",
+                "fi": "Kumppania oli negatiivista ottajaa, ei geneettistä."
+              }
+            },
+            "other": {
+              "sv": "Kanssa följer genitiva kumppanin.",
+              "fi": "Kanssa seuraa genetiiviä kumppanin."
+            }
+          },
+          "cue": {
+            "english": "Which expression correctly says 'with a partner' in standard Finnish?",
+            "swedish": "Vilket uttryck säger korrekt \"med en partner\" på standard finska?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.people-and-descriptions.people-review.live-partner": {
+          "stimulus": {
+            "sv": "En påhittad talare; ingen riktig relationsstatus."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Asun kumppanin kanssa. är en korrekt inlärd mening.",
+              "fi": "Asun kumppanin kanssa on oikein opittu lause."
+            },
+            "other": {
+              "sv": "Använd asun och kumppanin kanssa med substantivet i sin genitiva form.",
+              "fi": "Käytä asun ja kumppanin kanssa substantiivia yleisessä muodossaan."
+            },
+            "near": {
+              "Asun kumppani kanssa": {
+                "sv": "Använd genitiva kumppanin före kanssa.",
+                "fi": "Käytä genetiiviä kumppanin ennen kanssa."
+              }
+            }
+          },
+          "cue": {
+            "english": "Write 'I live with my partner' as a complete sentence.",
+            "swedish": "Skriv \"Jag bor med min partner\" som en fullständig mening.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.people-review.tall-person": {
+          "stimulus": {
+            "sv": "En påhittad person, höjdkontext."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hän på pitkä. beskriver en lång person med hjälp av singular adjektivet.",
+              "fi": "Hän on pitkä. Kuvaa pitkää henkilöä, joka käyttää yksittäistä adjektiivia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Lyhyt betyder kort, den motsatta höjden.",
+                "fi": "Lyhyt tarkoittaa lyhyttä, vastakkaista korkeuskuvausta."
+              },
+              "c": {
+                "sv": "Iso betyder stort; det är t det specifika ordet lång.",
+                "fi": "Iso tarkoittaa isoa; se on \" t sana pitkä."
+              }
+            },
+            "other": {
+              "sv": "Den exakta höjden adjektivet är pitkä.",
+              "fi": "Tarkka korkeusmainos on pitkä."
+            }
+          },
+          "cue": {
+            "english": "Which sentence means 'That person is tall'?",
+            "swedish": "Vilken mening betyder \"den personen är lång\"?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.people-and-descriptions.people-review.independent-young": {
+          "stimulus": {
+            "sv": "Den fiktiva personen är ung; hän är könsneutral."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hän på nuori. är en naturlig singular beskrivning.",
+              "fi": "Hän Aiheesta nuori. on luonnollinen yksittäinen kuvaus."
+            },
+            "other": {
+              "sv": "Använd Hän på plus nuori, inte en plural formulär.",
+              "fi": "Käytä Hän plus nuori - lomaketta, ei plural - lomaketta."
+            }
+          },
+          "cue": {
+            "english": "Independently type 'That person is young' in standard Finnish.",
+            "swedish": "Självständigt skriv \"Den personen är ung\" på standard finska.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.people-review.red-house-independent": {
+          "stimulus": {
+            "sv": "Ett fiktivt hus, rött exteriör; talo introducerades i enhet 4."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Talo på punainen. använder den lärda singular färg adjektiv.",
+              "fi": "Talo on punainen. käyttää opetettua yksittäistä väriadjektiivia."
+            },
+            "other": {
+              "sv": "Använd talo + på + punainen; inga extra fallslut.",
+              "fi": "Käytä talo + päällä + punainen; ei ylimääräisiä tapauksia."
+            }
+          },
+          "cue": {
+            "english": "Write 'The house is red' without any Finnish answer choices.",
+            "swedish": "Skriv \"Huset är rött\" utan något finskt svar.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.people-review.integrated-name-tiles": {
+          "stimulus": {
+            "sv": "Ficional namn; den genitiva formen av Aino lärs ut."
+          },
+          "feedback": {
+            "other": {
+              "sv": "Börja med innehavaren Ainon, sedan kumppani på Emma.",
+              "fi": "Aloita omistajasta Ainon, sitten kumppani Emma."
+            }
+          },
+          "cue": {
+            "english": "Arrange four supplied words to say 'Aino's partner is Emma'.",
+            "swedish": "Ordna fyra angivna ord för att säga ' Aino s partner är Emma.",
+            "instructionEnglish": "Arrange the words."
+          },
+          "instruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          },
+          "cueInstruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          }
+        },
+        "ex.people-and-descriptions.people-review.another-genitive-sentence": {
+          "stimulus": {
+            "sv": "Ficional Emma och Olli, båda riktiga namn sammanhang."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Emman veli på Olli. använder rätt namn genitiv med ett förhållande substantiv.",
+              "fi": "Emman veli on Olli. käyttää oikea-nimellä genitive kanssa suhde substantiivi."
+            },
+            "other": {
+              "sv": "Använd Emman ( Emma s) + veli (broder) + på Olli.",
+              "fi": "Käytä Emman ( Emma s) + veli ( veli) + Olli."
+            }
+          },
+          "cue": {
+            "english": "Write 'Emma's brother is Olli' using the taught Emman genitive and familiar on.",
+            "swedish": "Skriv \" Emma s bror är Olli \"med hjälp av den lärda Emman genitiv och bekant på.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.people-review.integrated-three-line-profile": {
+          "stimulus": {
+            "sv": "Använd de exakta modellerna för de tre uttalandena. Lägg inte till nya ord eller fallregler."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "De tre meningarna beskriver samma fiktiva människor och ett välbekant objekt, som kombinerar genitiva relationer, en singular beskrivning och en färg.",
+              "fi": "Kolme lausetta kuvaavat samoja fiktiivisiä ihmisiä ja yhtä tuttua esinettä, joissa yhdistyvät geneettiset suhteet, yksittäinen kuvaus ja väri."
+            },
+            "other": {
+              "sv": "Använd modellen: Emman kumppani på Aino. / Aino på nuori. / Ainon talo på sininen. Håll tre skilda meningar.",
+              "fi": "Käytä mallia: Emman kumppani Aino. / Aino nuori. / Ainon talo sininen. Pidä kolme erillistä lausetta."
+            }
+          },
+          "cue": {
+            "english": "Write exactly THREE short Finnish sentences on separate lines about these fictional facts: (1) Emma's partner is Aino. (2) Aino is young. (3) Aino's house is blue.",
+            "swedish": "Skriv exakt tre korta finska meningar på separata rader om dessa fiktiva fakta: (1) Emma s partner är Aino. (2) Aino är ung. (3) Aino s hus är blått.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.people-and-descriptions.people-review.negative-partner-capstone": {
+          "stimulus": {
+            "sv": "Ingen partner; kom ihåg den uttryckligen undervisade negativa substantiv form."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Minulla ei ole kumppania. korrekt uttrycker en negativ relation uttalande.",
+              "fi": "Minulla ei ole kumppania ilmaisee oikein negatiivisen suhdelaskelman."
+            },
+            "specific": {
+              "a": {
+                "sv": "Efter negativ innehav använda den undervisade partitiv kumppania, inte bar kumppani.",
+                "fi": "Negatiivisen hallussapidon jälkeen käytetään opetettua osapuolta kumppania, ei paljastettuna kumppani."
+              },
+              "c": {
+                "sv": "Den negativa ramen är ei ole, aldrig minulla olen.",
+                "fi": "Negatiivinen kehys on ei ole, ei koskaan minulla olen."
+              }
+            },
+            "other": {
+              "sv": "Använd minulla ei ole med kumppania, inte ordboken substantiv.",
+              "fi": "Käytä minulla ei ole kumppania, ei sanakirjan substantiivia."
+            }
+          },
+          "cue": {
+            "english": "A fictional speaker has no partner. Which complete sentence accurately says that?",
+            "swedish": "En påhittad talare har ingen partner.",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.people-and-descriptions.people-review.unit-capability-check": {
+          "heading": {
+            "sv": "enhet 7 kontrollpunkt F11–F16",
+            "fi": "Yksikkö 7 tarkastuspiste F11–F16"
+          },
+          "instruction": {
+            "sv": "**Unit 7 checkpoint F11–F16:** självständigt beskriva en person och ett färgat hus, känna igen ett genitivt förhållande, bygga en fiktiv mini-profil och tillämpa läran negativa innehav av kumppani. Varje uppgift håller exakt feedback och poäng.",
+            "fi": "**Unit 7 -tarkastuspiste F11–F16:** kuvaa itsenäisesti ihmistä ja värillistä taloa, tunnistaa geneettisen suhteen, rakentaa fiktiivisen miniprofiilin ja soveltaa opetettua negatiivista hallussapitoa kumppani. Jokainen tehtävä pitää tarkasti paikkansa palautteesta ja pisteytyksestä."
+          }
+        }
+      },
+      "senses": {}
+    }
+  },
+  "references": {
+    "grammar.people.possession-positive": {
+      "meaning": {
+        "sv": "Jag har / du har",
+        "fi": "Minulla on / sinulla on"
+      }
+    },
+    "grammar.people.possession-negative": {
+      "meaning": {
+        "sv": "jag har ingen syster, bror eller partner",
+        "fi": "t on sisar / veli / kumppani"
+      }
+    },
+    "grammar.people.genitive-restricted": {
+      "meaning": {
+        "sv": "Ainos syster / mammans namn",
+        "fi": "Aino siskon / äidin nimi"
+      }
+    },
+    "grammar.people.kanssa-genitive": {
+      "meaning": {
+        "sv": "med en partner / med en vän",
+        "fi": "kumppanin kanssa / ystävän kanssa"
+      }
+    },
+    "grammar.people.predicative-singular": {
+      "meaning": {
+        "sv": "Han eller hon är lång.",
+        "fi": "Ne ovat pitkiä."
+      }
+    },
+    "grammar.people.colour-statement": {
+      "meaning": {
+        "sv": "Huset är rött.",
+        "fi": "Talo on punainen."
+      }
+    },
+    "phrase.people.minulla-on": {
+      "meaning": {
+        "sv": "Jag har …",
+        "fi": "Minulla on..."
+      }
+    },
+    "phrase.people.sinulla-on": {
+      "meaning": {
+        "sv": "Du har …",
+        "fi": "Sinulla on..."
+      }
+    },
+    "phrase.people.minulla-ei-ole": {
+      "meaning": {
+        "sv": "Jag har ingen …",
+        "fi": "t on..."
+      }
+    },
+    "phrase.people.asun-kumppanin-kanssa": {
+      "meaning": {
+        "sv": "Jag bor med min partner.",
+        "fi": "Asun parini kanssa."
+      }
+    },
+    "phrase.people.han-on-pitka": {
+      "meaning": {
+        "sv": "De är långa.",
+        "fi": "Ne ovat pitkiä."
+      }
+    },
+    "step.people-and-descriptions.people-close-to-you.spoken-possess": {
+      "title": {
+        "sv": "Människor nära dig",
+        "fi": "Läheisesi"
+      }
+    },
+    "step.people-and-descriptions.whose-and-with-whom.spoken-kanssa": {
+      "title": {
+        "sv": "Och med vem?",
+        "fi": "Kenen ja kenen kanssa?"
+      }
+    }
+  }
+}

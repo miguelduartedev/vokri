@@ -6,18 +6,23 @@ const stageInventory = {
   foundations: { units: 9, lessons: 46 },
   extension: { units: 7, lessons: 34 },
   confidence: { units: 8, lessons: 44 },
+  finnish: { units: 8, lessons: 46 },
 };
 
-function checkSwedishLocalisation(stage, root = path.resolve(__dirname, '../..'), units = []) {
+function checkStageLocalisation(stage, root = path.resolve(__dirname, '../..'), units = []) {
   const read = (file) => JSON.parse(fs.readFileSync(path.join(root, file), 'utf8'));
   const directory = 'src/i18n/course/' + stage;
   const confidence = stage === 'confidence';
-  const coverage = read('docs/curriculum/swedish/swedish_' +
-    (confidence ? 'a2_foundations' : 'a1_' + stage) + '_localisation_coverage.json');
+  const finnish = stage === 'finnish';
+  const coverage = read(finnish ? 'docs/curriculum/finnish_a1_foundations_localisation_coverage.json'
+    : 'docs/curriculum/swedish/swedish_' + (confidence ? 'a2_foundations' : 'a1_' + stage) + '_localisation_coverage.json');
   const errors = [];
   const check = (condition, label) => { if (!condition) errors.push(label); };
   const pair = (copy) => copy && Object.keys(copy).sort().join() === 'fi,sv' &&
     ['fi', 'sv'].every((locale) => typeof copy[locale] === 'string' && copy[locale].trim().length > 0);
+  const counterpartCopy = (copy) => finnish
+    ? copy && Object.keys(copy).join() === 'sv' && typeof copy.sv === 'string' && copy.sv.trim().length > 0
+    : pair(copy);
   const keysMatch = (record, ids) => Object.keys(record ?? {}).sort().join() === [...ids].sort().join();
   const expected = stageInventory[stage];
   check(Object.keys(coverage.units).length === expected.units, stage + ' unit count drifted.');
@@ -31,6 +36,11 @@ function checkSwedishLocalisation(stage, root = path.resolve(__dirname, '../..')
     check(pair(overlay.unitTitle) && pair(overlay.completion?.body) && pair(overlay.completion?.heading), unit + ' requires unit labels.');
     check(words === summary.scopedSenses, unit + ' scoped-sense total drifted.');
     let cues = 0;
+    let sourceProse = 0;
+    let protectedBlocks = 0;
+    let blockCount = 0;
+    let hints = 0;
+    let checkpointCount = 0;
     let glosses = 0;
     let translations = 0;
     let stimuli = 0;
@@ -46,7 +56,7 @@ function checkSwedishLocalisation(stage, root = path.resolve(__dirname, '../..')
     let sourceBlocks = 0;
     let legacyChoiceSets = 0;
     const retainedCues = [];
-    const scope = stage !== 'foundations';
+    const scope = !finnish && stage !== 'foundations';
     const clocks = (value) => [...value.matchAll(/\b\d{1,2}\.\d{2}\b/gu)].map(([clock]) => clock).join();
     const references = new Set();
     const expectedLessons = [];
@@ -63,7 +73,8 @@ function checkSwedishLocalisation(stage, root = path.resolve(__dirname, '../..')
         check(keysMatch(copy.exercises, lesson.exercises.map(({ id }) => id)), lesson.id + ' exercise IDs drifted.');
         check(keysMatch(copy.checkpoints, lesson.steps.filter((step) => step.kind === 'checkpoint').map(({ id }) => id)), lesson.id + ' checkpoint IDs drifted.');
         for (const step of lesson.steps) {
-          if (scope && step.kind === 'checkpoint') {
+          if ((scope || finnish) && step.kind === 'checkpoint') {
+            checkpointCount++;
             const checkpoint = copy.checkpoints[step.id] ?? {};
             check(pair(checkpoint.heading) && pair(checkpoint.instruction), step.id + ' requires checkpoint labels.');
             check(keysMatch(checkpoint.routes, Object.values(step.routes ?? {}).flatMap((route) => route.id ? [route.id] : [])), step.id + ' route labels drifted.');
@@ -89,14 +100,29 @@ function checkSwedishLocalisation(stage, root = path.resolve(__dirname, '../..')
             const presentation = copy.blocks[step.id]?.[block.id];
             const swedishSource = confidence && summary.canonicalSourceBlocks?.[step.id]?.includes(block.id);
             if (swedishSource) sourceBlocks++;
-            const translated = block.kind === 'example'
+            const protectedBlock = finnish && summary.protectedTeachingIds.includes(step.id + '/' + block.id);
+            if (finnish) {
+              blockCount++;
+              protectedBlocks += Number(protectedBlock);
+              sourceProse += Number(!!presentation?.text) + Number(!!presentation?.context);
+            }
+            const translated = finnish
+              ? (protectedBlock || !!block.translation || pair(presentation?.text) || !!presentation?.exampleGlosses) &&
+                (!block.translation || pair(presentation?.translation)) && (!block.context || pair(presentation?.context))
+              : block.kind === 'example'
               ? !presentation?.text && (!block.translation || pair(presentation?.translation))
               : swedishSource ? !presentation?.text && pair(presentation?.context) : pair(presentation?.text);
-            if (block.kind === 'example' && block.translation) translations++;
+            if ((finnish || block.kind === 'example') && block.translation) translations++;
             check(typeof block.id === 'string' && translated, step.id + ' requires localised prose for ' + block.id);
             const examples = presentation?.exampleGlosses;
             if (examples) {
               glosses += Object.keys(examples.counterparts).length;
+              if (finnish) {
+                for (const copy of Object.values(examples.counterparts)) {
+                  check(typeof copy.sv === 'string' && copy.sv.trim().length > 0 && copy.fi === undefined,
+                    step.id + ' requires Swedish example counterparts.');
+                }
+              }
               for (const locale of ['en', 'sv', 'fi']) {
                 const slots = [...examples.templates[locale].matchAll(/\{\{(\d+)\}\}/gu)].map((match) => match[1]);
                 check(keysMatch(examples.counterparts, slots), step.id + ' has unresolved or repeated example slots.');
@@ -110,18 +136,27 @@ function checkSwedishLocalisation(stage, root = path.resolve(__dirname, '../..')
           if (!item) continue;
           check(pair(item.instruction), exercise.id + ' requires translated instructions.');
           instructions++;
+          if (finnish && exercise.hint) {
+            hints++;
+            check(pair(item.hint), exercise.id + ' requires a hint translation.');
+          }
           if (item.retainedEnglishCue) retainedCues.push(exercise.id);
           if (item.stimulus) {
             stimuli++;
-            check(typeof exercise.stimulus === 'string' && pair(item.stimulus) &&
-              Object.values(item.stimulus).every((text) => clocks(text) === clocks(exercise.stimulus)),
+            check(typeof exercise.stimulus === 'string' && counterpartCopy(item.stimulus) &&
+              (finnish || Object.values(item.stimulus).every((text) => clocks(text) === clocks(exercise.stimulus))),
               exercise.id + ' has an invalid stimulus translation or changed a clock time.');
           } else if (exercise.stimulus) protectedStimuli++;
           protectedChoices += (exercise.choices?.length ?? 0) - Object.keys(item.choices ?? {}).length;
           choices += Object.keys(item.choices ?? {}).length;
           if (item.cue) {
             cues++;
-            check((exercise.prompt.includes('“' + item.cue.english + '”') ||
+            if (finnish) {
+              check((exercise.prompt === item.cue.english || exercise.prompt.includes(item.cue.english)) &&
+                !!item.cue.swedish?.trim() && item.cue.finnish === undefined && pair(item.cueInstruction) &&
+                !(exercise.accepted ?? []).some((answer) => answer.toLowerCase() === item.cue.swedish.toLowerCase()),
+              exercise.id + ' has an invalid Swedish cue.');
+            } else check((exercise.prompt.includes('“' + item.cue.english + '”') ||
               (scope && exercise.prompt === item.cue.english) ||
               (confidence && exercise.cue?.language === 'en' && exercise.cue.text === item.cue.english)) &&
               (!confidence || (clocks(item.cue.finnish) === clocks(item.cue.english) && item.cue.finnish.trim().length > 0)) &&
@@ -146,11 +181,12 @@ function checkSwedishLocalisation(stage, root = path.resolve(__dirname, '../..')
             }
           }
           for (const [id, label] of Object.entries(item.choices ?? {})) {
-            check(exercise.choices?.some((choice) => choice.id === id) && pair(label), exercise.id + ' has an invalid option translation.');
+            check(exercise.choices?.some((choice) => choice.id === id) && counterpartCopy(label), exercise.id + ' has an invalid option translation.');
           }
           for (const [id, text] of Object.entries(item.pairs ?? {})) {
             matchingFields += Object.keys(text).length;
-            check(exercise.pairs?.some((pair) => pair.id === id) && Object.values(text).every(pair), exercise.id + ' has an invalid pair translation.');
+            check(exercise.pairs?.some((pair) => pair.id === id) && Object.entries(text).every(([field, value]) =>
+              field === 'leftText' || field === 'rightText' ? counterpartCopy(value) : pair(value)), exercise.id + ' has an invalid pair translation.');
           }
           for (const [kind, field] of Object.entries(item.feedback ?? {})) {
             feedback += typeof exercise.feedback[kind] === 'string' ? 1 : Object.keys(field).length;
@@ -164,8 +200,19 @@ function checkSwedishLocalisation(stage, root = path.resolve(__dirname, '../..')
       check(crypto.createHash('sha256').update(JSON.stringify(canonical)).digest('hex') === hash, file + ' changed outside presentation metadata.');
     }
     check(keysMatch(overlay.lessons, expectedLessons) && expectedLessons.length === summary.lessons, unit + ' lesson IDs drifted.');
-    check(cues === summary.translationCues, unit + ' Finnish cue total drifted.');
-    check(glosses === summary.separatedExampleGlosses, unit + ' example gloss total drifted.');
+    if (finnish) {
+      for (const [label, count] of Object.entries({
+        exercises: instructions, counterpartCues: cues, hints, feedback, choiceTranslations: choices,
+        matchingFields, stimulusTranslations: stimuli, checkpoints: checkpointCount, teachingBlocks: blockCount,
+        teachingProse: sourceProse, exampleTranslations: translations, inlineExampleTranslations: glosses,
+        protectedTeachingBlocks: protectedBlocks, libraryReferences: references.size,
+      })) check(count === summary[label], unit + ' ' + label + ' total drifted.');
+      check(keysMatch(overlay.references, [...references]) && Object.values(overlay.references).every((copy) =>
+        (copy.meaning || copy.title) && Object.values(copy).every(pair)), unit + ' Library references drifted.');
+    } else {
+      check(cues === summary.translationCues, unit + ' Finnish cue total drifted.');
+      check(glosses === summary.separatedExampleGlosses, unit + ' example gloss total drifted.');
+    }
     if (scope) {
       for (const [label, count] of Object.entries({
         translatedExampleGlosses: translations, localisedStimuli: stimuli, localisedChoiceLabels: choices,
@@ -187,21 +234,26 @@ function checkSwedishLocalisation(stage, root = path.resolve(__dirname, '../..')
 }
 
 function checkFoundationsLocalisation(root, units) {
-  return checkSwedishLocalisation('foundations', root, units);
+  return checkStageLocalisation('foundations', root, units);
 }
 
 function checkExtensionLocalisation(root, units) {
-  return checkSwedishLocalisation('extension', root, units);
+  return checkStageLocalisation('extension', root, units);
 }
 
 function checkConfidenceLocalisation(root, units) {
-  return checkSwedishLocalisation('confidence', root, units);
+  return checkStageLocalisation('confidence', root, units);
 }
 
-module.exports = { checkFoundationsLocalisation, checkExtensionLocalisation, checkConfidenceLocalisation };
+function checkFinnishLocalisation(root, units) {
+  return checkStageLocalisation('finnish', root, units);
+}
+
+module.exports = { checkFoundationsLocalisation, checkExtensionLocalisation, checkConfidenceLocalisation, checkFinnishLocalisation };
 if (require.main === module) {
   const args = process.argv.slice(2);
-  const check = args[0] === '--confidence' ? checkConfidenceLocalisation
+  const check = args[0] === '--finnish' ? checkFinnishLocalisation
+    : args[0] === '--confidence' ? checkConfidenceLocalisation
     : args[0] === '--extension' ? checkExtensionLocalisation : checkFoundationsLocalisation;
   const errors = check(undefined, args.filter((arg) => !arg.startsWith('--')));
   for (const error of errors) process.stderr.write(error + '\n');

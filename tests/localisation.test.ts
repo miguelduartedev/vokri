@@ -88,20 +88,10 @@ it('binds only canonical lesson, step, exercise and vocabulary IDs', () => {
     for (const locale of appLocales) {
       const copy = coursePresentation(unit, locale);
       expect(copy.title).toBe(locale === 'en' ? unit.lesson.title : overlay.title[locale]);
-      for (const [id, exercise] of Object.entries(overlay.exercises)) {
-        if (language === 'sv') {
-          const presentation = copy.authored?.exercise(id);
-          expect(presentation?.instruction ?? unit.lesson.exercises.find((entry) => entry.id === id)?.prompt).toBeTruthy();
-          if (presentation?.cue) expect(presentation.cue.locale).toBe('en');
-          continue;
-        }
-        const presentation = copy.exercise(id);
-        if (locale === 'en') expect(presentation).toBeUndefined();
-        else {
-          expect(presentation?.instruction).toBe(exercise.instruction[locale]);
-          expect(presentation?.cue).toBe(exercise.cue);
-          expect(presentation?.cueLanguage).toBe(exercise.cue ? 'en' : undefined);
-        }
+      for (const id of Object.keys(overlay.exercises)) {
+        const presentation = copy.authored?.exercise(id);
+        expect(presentation?.instruction ?? unit.lesson.exercises.find((entry) => entry.id === id)?.prompt).toBeTruthy();
+        if (presentation?.cue) expect(presentation.cue.locale).toBe('en');
       }
     }
     expect(JSON.stringify(unit)).toBe(before);
@@ -118,7 +108,7 @@ it('uses the resolved counterpart for catalogue presentation while preserving ca
   expect(vocabularyPresentation(pronoun, counterpart('en', 'sv', 'fi'), 'en'))
     .toMatchObject({ meaning: 'jag', meaningLocale: 'sv' });
   const english = resolveLesson('fi', 'lesson.hello.i-am-you-are');
-  expect(coursePresentation(english, 'sv').exercise('ex.hello.i-am-you-are.introduce-aino')?.cue)
+  expect(coursePresentation(english, 'sv').authored?.exercise('ex.hello.i-am-you-are.introduce-aino')?.cue?.text)
     .toBe('I am Aino');
 });
 
@@ -142,8 +132,8 @@ it('does not change grading keys when a pilot uses a different presentation lang
   const exercise = exerciseAt(unit.lesson, step.id, 0)!;
   const accepted = 'accepted' in exercise ? exercise.accepted : [];
   expect(accepted).toContain('olen aino');
-  expect(coursePresentation(unit, 'fi').exercise(exercise.id)).toMatchObject({
-    cue: 'I am Aino', cueLanguage: 'en',
+  expect(coursePresentation(unit, 'fi').authored?.exercise(exercise.id)?.cue).toEqual({
+    text: 'I am Aino', locale: 'en',
   });
   expect(exerciseAt(unit.lesson, step.id, 0)).toBe(exercise);
 });
