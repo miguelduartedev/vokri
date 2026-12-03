@@ -1,0 +1,1870 @@
+{
+  "editorialStatus": "needs_review",
+  "lessons": {
+    "lesson.sharing-experiences.read-an-experience": {
+      "title": {
+        "sv": "Känn igen en fråga om en erfarenhet",
+        "fi": "Tunnista kokemusta koskeva kysymys"
+      },
+      "objective": {
+        "sv": "Skilj en allmän fråga om en erfarenhet från en händelse vid en bestämd tidpunkt.",
+        "fi": "Erota yleinen kokemuskysymys tiettyyn ajankohtaan sijoittuvasta tapahtumasta."
+      },
+      "completion": {
+        "sv": "Du övade på att skilja frågor om erfarenheter från uppgifter om avslutade händelser.",
+        "fi": "Harjoittelit erottamaan kokemuskysymykset tiedoista, jotka koskevat jo tapahtuneita asioita."
+      },
+      "blocks": {
+        "step.sharing-experiences.travel-actions": {
+          "explanation": {
+            "text": {
+              "sv": "Använd **resa** om att färdas och **besöka** före platsen du besöker. Biljetten visar vad någon bokade. Ett meddelande kan berätta vad som faktiskt hände.",
+              "fi": "Käytä matkustamisesta verbiä **resa**. Verbin **besöka** jälkeen voit nimetä vierailukohteen. Lippu kertoo, mitä joku varasi. Viestistä voi selvitä, mitä todella tapahtui."
+            }
+          },
+          "example-vi-reser-i-kvall": {
+            "translation": {
+              "sv": "Vi reser i kväll.",
+              "fi": "Matkustamme tänä iltana."
+            }
+          },
+          "example-noor-besoker-liv": {
+            "translation": {
+              "sv": "Noor är på besök hos Liv.",
+              "fi": "Noor vierailee Livin luona."
+            }
+          },
+          "example-vi-vill-resa": {
+            "translation": {
+              "sv": "Vi vill resa.",
+              "fi": "Haluamme matkustaa."
+            }
+          },
+          "example-jag-ska-besoka-liv": {
+            "translation": {
+              "sv": "Jag ska besöka Liv.",
+              "fi": "Menen Livin luo."
+            }
+          }
+        },
+        "step.sharing-experiences.experience-or-date": {
+          "explanation": {
+            "text": {
+              "sv": "Den ena personen frågar om någon har haft en viss erfarenhet fram till nu. Den andra nämner ett visst tillfälle i det förflutna. I det första exemplet hör **har** och **varit** ihop. Formen **varit** kallas supinum. Läs dem tillsammans som en verbgrupp.",
+              "fi": "Ensin kysytään, onko jotakin koettu tähän mennessä. Toisessa tapauksessa puhutaan tietystä menneestä ajankohdasta. Ensimmäisessä esimerkissä **har** ja **varit** kuuluvat yhteen. Muotoa **varit** kutsutaan supiiniksi. Lue sanat yhtenä verbiryhmänä."
+            }
+          },
+          "example-har-du-nagonsin-varit-i-umea": {
+            "translation": {
+              "sv": "Har du varit i Umeå någon gång?",
+              "fi": "Oletko koskaan käynyt Uumajassa?"
+            }
+          },
+          "example-jag-har-aldrig-varit-dar": {
+            "translation": {
+              "sv": "Jag har aldrig varit där.",
+              "fi": "En ole koskaan käynyt siellä."
+            }
+          },
+          "example-jag-besokte-umea-i-maj": {
+            "translation": {
+              "sv": "Jag besökte Umeå i maj.",
+              "fi": "Kävin Uumajassa toukokuussa."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.sharing-experiences.timeline-sort": {
+          "instruction": {
+            "sv": "Matcha meddelandet med vad det säger oss.",
+            "fi": "Sovita viesti siihen, mitä se kertoo meille."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paren är lösta.",
+              "fi": "Parit on ratkaistu."
+            },
+            "notSure": {
+              "sv": "Matcha varje svenskt uttryck med dess innebörd.",
+              "fi": "Sopikaa yhteen jokaisen ruotsalaisen ilmaisun merkityksen kanssa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "pairs": {
+            "p0": {
+              "rightText": {
+                "sv": "En erfarenhetsfråga",
+                "fi": "Kokemuskysymys"
+              },
+              "feedback": {
+                "sv": "Har du någonsin varit i Umeå? — En upplevelsefråga",
+                "fi": "Har du någonsin varit i Uumaja? — Kokemuskysymys"
+              },
+              "confirmation": {
+                "sv": "Har du någonsin varit i Umeå? — En upplevelsefråga",
+                "fi": "Har du någonsin varit i Uumaja? — Kokemuskysymys"
+              }
+            },
+            "p1": {
+              "rightText": {
+                "sv": "Inget besök hittills",
+                "fi": "Ei vierailuja tähän mennessä"
+              },
+              "feedback": {
+                "sv": "Jag har aldrig vart där. — Inget besök hittills",
+                "fi": "Jag har aldrig varit där. – Ei käyntiä tähän mennessä"
+              },
+              "confirmation": {
+                "sv": "Jag har aldrig vart där. — Inget besök hittills",
+                "fi": "Jag har aldrig varit där. – Ei käyntiä tähän mennessä"
+              }
+            },
+            "p2": {
+              "rightText": {
+                "sv": "Ett daterat besök",
+                "fi": "Yksi päivätty vierailu"
+              },
+              "feedback": {
+                "sv": "Jag sökte Umeå i maj. — Ett daterat besök",
+                "fi": "Jag besökte Uumaja i maj. – Yksi päivätty vierailu"
+              },
+              "confirmation": {
+                "sv": "Jag sökte Umeå i maj. — Ett daterat besök",
+                "fi": "Jag besökte Uumaja i maj. – Yksi päivätty vierailu"
+              }
+            }
+          }
+        },
+        "ex.sharing-experiences.ticket-and-message": {
+          "instruction": {
+            "sv": "Vad visar att Liv gick på visningen?",
+            "fi": "Mikä todistaa, että Liv kävi näytöksessä?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Bara biljetten",
+              "fi": "Pelkkä lippu"
+            },
+            "b": {
+              "sv": "En lapp som säger att hon vill gå",
+              "fi": "Viesti, jossa hän sanoo haluavansa mennä."
+            },
+            "c": {
+              "sv": "Meddelandet hon skrev efteråt",
+              "fi": "Viesti, jonka hän kirjoitti jälkeenpäin"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Jag skulle filmen i går rapporterar faktiskt visning.",
+              "fi": "Jag såg filmen i går kertoo varsinaisesta katselusta."
+            },
+            "notSure": {
+              "sv": "Jag skulle filmen i går rapporterar faktiskt visning.",
+              "fi": "Jag såg filmen i går kertoo varsinaisesta katselusta."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "En biljett visar en bokning. Den kan inte berätta om Liv deltog.",
+                "fi": "Lippu näyttää varauksen, eikä se kerro, osallistuiko Liv."
+              },
+              "b": {
+                "sv": "En önskan är inte en händelserapport.",
+                "fi": "Toivomus ei ole tapahtumaraportti."
+              }
+            }
+          }
+        },
+        "ex.sharing-experiences.find-experience-group": {
+          "instruction": {
+            "sv": "Vilka ord arbetar tillsammans i frågan **Har du varit där?**?",
+            "fi": "Mitkä sanat sopivat yhteen kysymyksessä **Har du varit där?**?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Har och varit gör den perfekta gruppen.",
+              "fi": "Har ja Varit muodostavat täydellisen ryhmän."
+            },
+            "notSure": {
+              "sv": "Har och varit gör den perfekta gruppen.",
+              "fi": "Har ja Varit muodostavat täydellisen ryhmän."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Du namnger adressaten och där ger platsen.",
+                "fi": "Du nimeää vastaanottajan ja där antaa paikan."
+              },
+              "c": {
+                "sv": "Har är den första delen av verbgruppen.",
+                "fi": "Har on verbiryhmän ensimmäinen osa."
+              }
+            }
+          }
+        },
+        "ex.sharing-experiences.current-visit-build": {
+          "instruction": {
+            "sv": "Bygg nutid uttalande “Liv is visiting Noor”.",
+            "fi": "Rakenna nykyinen ote “Liv is visiting Noor”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "cue": {
+            "english": "Liv is visiting Noor",
+            "finnish": "Liv vierailee Noorin luona.",
+            "instructionEnglish": "Build the present-tense statement the cue."
+          },
+          "cueInstruction": {
+            "sv": "Bygg meningen i presens.",
+            "fi": "Muodosta lause preesensissä."
+          }
+        },
+        "ex.sharing-experiences.travel-present": {
+          "instruction": {
+            "sv": "Skriv det aktuella ordet för “travel” i **Vi ___ i dag**.",
+            "fi": "Kirjoita **Vi ___ i dag**: een nykyinen sana “travel”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Reser uttrycker vad vi gör nu.",
+              "fi": "Reser kertoo, mitä teemme nyt."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "travel",
+            "finnish": "matkustaa",
+            "instructionEnglish": "Write the present-tense word for the cue in **Vi ___ i dag**."
+          },
+          "cueInstruction": {
+            "sv": "Fyll i verbets presensform i **Vi ___ i dag**.",
+            "fi": "Täydennä **Vi ___ i dag** vihjeen verbin preesensmuodolla."
+          }
+        },
+        "ex.sharing-experiences.visit-present": {
+          "instruction": {
+            "sv": "Skriv det aktuella ordet för “visit” i **Jag ___ Mira i dag**.",
+            "fi": "Kirjoita **Jag ___ Mira i dag**: een nykyinen sana “visit”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Besöker följs direkt av den besökta.",
+              "fi": "Besökeriä seuraa suoraan vierailija."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "visit",
+            "finnish": "vierailla jonkun luona",
+            "instructionEnglish": "Write the present-tense word for the cue in **Jag ___ Mira i dag**."
+          },
+          "cueInstruction": {
+            "sv": "Fyll i verbets presensform i **Jag ___ Mira i dag**.",
+            "fi": "Täydennä **Jag ___ Mira i dag** vihjeen verbin preesensmuodolla."
+          }
+        },
+        "ex.sharing-experiences.diary-work": {
+          "instruction": {
+            "sv": "Den engelska dagboken säger “I worked yesterday.” Skriv hela svenska noten.",
+            "fi": "Englanninkielisessä päiväkirjassa lukee “I worked yesterday.” Kirjoita koko ruotsinkielinen viesti."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Jobbade beskriver det färdiga skiftet.",
+              "fi": "Jobbade kuvaa tehtyä vuoroa."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Jag jobbar i går.": {
+                "sv": "Skiftet är redan avslutat. Använd jobbade.",
+                "fi": "Vuoro on jo päättynyt. Käytä jobbade."
+              }
+            }
+          },
+          "cue": {
+            "english": "I worked yesterday.",
+            "finnish": "Olin eilen töissä.",
+            "instructionEnglish": "The English diary says the cue Write the complete Swedish note."
+          },
+          "cueInstruction": {
+            "sv": "Skriv den fullständiga dagboksraden på svenska.",
+            "fi": "Kirjoita koko päiväkirjarivi ruotsiksi."
+          }
+        }
+      },
+      "senses": {
+        "step.sharing-experiences.travel-actions": {
+          "[\"sv-resa-964d6699\",\"resa\",\"travel as a verb\"]": {
+            "sv": "resa",
+            "fi": "matkustaa"
+          },
+          "[\"sv-resa-964d6699\",\"reser\",\"travel as a verb\"]": {
+            "sv": "resa",
+            "fi": "matkustaa"
+          },
+          "[\"sv-besoka-e53297aa\",\"besöka\",\"visit a place\"]": {
+            "sv": "besöka en plats",
+            "fi": "käydä jossakin"
+          },
+          "[\"sv-besoka-e53297aa\",\"besöker\",\"visit a place\"]": {
+            "sv": "besöka en plats",
+            "fi": "käydä jossakin"
+          }
+        },
+        "step.sharing-experiences.experience-or-date": {
+          "[\"sv-nagonsin-898619e9\",\"någonsin\",\"ever\"]": {
+            "sv": "någonsin",
+            "fi": "koskaan"
+          },
+          "[\"sv-aldrig-cea934bf\",\"aldrig\",\"never\"]": {
+            "sv": "aldrig",
+            "fi": "ei koskaan"
+          },
+          "[\"sv-vara-a02d9458\",\"varit\",\"be or have been at a place\"]": {
+            "sv": "varit, supinum av vara i betydelsen att ha besökt en plats",
+            "fi": "ollut tai käynyt jossakin"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.sharing-experiences.ask-about-experience": {
+      "title": {
+        "sv": "Fråga vad någon har provat",
+        "fi": "Kysy, mitä toinen on kokeillut"
+      },
+      "objective": {
+        "sv": "Fråga om en erfarenhet utan att ange en viss tidpunkt.",
+        "fi": "Kysy kokemuksesta mainitsematta tiettyä ajankohtaa."
+      },
+      "completion": {
+        "sv": "Du övade på att fråga om erfarenheter med hjälpverbet har och några supinumformer.",
+        "fi": "Harjoittelit kokemuksista kysymistä har-apuverbin ja muutaman supiinimuodon avulla."
+      },
+      "blocks": {
+        "step.sharing-experiences.auxiliary-har": {
+          "explanation": {
+            "text": {
+              "sv": "I **Har du en bok?** handlar **har** om att någon har någonting. I **Har du läst …?** är **har** ett hjälpverb till ett supinum. I den här ja- eller nej-frågan står **har** före **du**. **Någonsin** passar när du frågar om någon har gjort något vid något tillfälle, men det kan ofta utelämnas.",
+              "fi": "Kysymyksessä **Har du en bok?** verbi **har** ilmaisee hallussapitoa. Kysymyksessä **Har du läst …?** se on apuverbi, jota seuraa supiini. Tässä kyllä–ei-kysymyksessä **har** on ennen sanaa **du**. **Någonsin** tarkoittaa tässä ”koskaan”. Monessa tavallisessa kokemuskysymyksessä sen voi jättää pois."
+            }
+          },
+          "example-har-du-en-bok": {
+            "translation": {
+              "sv": "Har du en bok?",
+              "fi": "Onko sinulla kirjaa?"
+            }
+          },
+          "example-har-du-last-boken": {
+            "translation": {
+              "sv": "Har du läst boken?",
+              "fi": "Oletko lukenut kirjan?"
+            }
+          }
+        },
+        "step.sharing-experiences.four-supines": {
+          "explanation": {
+            "text": {
+              "sv": "Lär dig de fyra supinumformerna tillsammans med hjälpverbet: **har sett**, **har varit**, **har läst**, **har provat**.",
+              "fi": "Opettele neljä supiinimuotoa yhdessä apuverbin kanssa: **har sett**, **har varit**, **har läst**, **har provat**."
+            }
+          },
+          "example-har-du-sett-filmen": {
+            "translation": {
+              "sv": "Har du sett filmen?",
+              "fi": "Oletko nähnyt elokuvan?"
+            }
+          },
+          "example-har-du-varit-dar": {
+            "translation": {
+              "sv": "Har du varit där?",
+              "fi": "Oletko käynyt siellä?"
+            }
+          },
+          "example-har-du-provat-spelet": {
+            "translation": {
+              "sv": "Har du provat matchen?",
+              "fi": "Oletko kokeillut peliä?"
+            }
+          },
+          "example-inte-annu": {
+            "translation": {
+              "sv": "Inte än.",
+              "fi": "Ei vielä."
+            }
+          }
+        },
+        "step.sharing-experiences.write-now": {
+          "explanation": {
+            "text": {
+              "sv": "**Skriva** är verbets grundform. **Skriver** berättar vad någon skriver eller håller på att skriva.",
+              "fi": "**Skriva** tarkoittaa kirjoittamista. **Skriver** kertoo, mitä joku kirjoittaa tavallisesti tai juuri nyt."
+            }
+          },
+          "example-jag-vill-skriva": {
+            "translation": {
+              "sv": "Jag vill skriva.",
+              "fi": "Haluan kirjoittaa."
+            }
+          },
+          "example-liv-skriver-nu": {
+            "translation": {
+              "sv": "Liv skriver nu.",
+              "fi": "Liv kirjoittaa nyt."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.sharing-experiences.auxiliary-contrast": {
+          "instruction": {
+            "sv": "Vilken fråga ställer dig om något du har gjort?",
+            "fi": "Mikä kysymys on siitä, mitä olet tehnyt?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Har plus läsfråga om att läsa boken.",
+              "fi": "Har Plus Läst kysyy kirjan lukemisesta."
+            },
+            "notSure": {
+              "sv": "Har plus läsfråga om att läsa boken.",
+              "fi": "Har Plus Läst kysyy kirjan lukemisesta."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Har betyder innehav här.",
+                "fi": "Har tarkoittaa hallussapitoa täällä."
+              },
+              "c": {
+                "sv": "Detta frågar var boken är.",
+                "fi": "Tämä kysyy, missä kirja on."
+              }
+            }
+          }
+        },
+        "ex.sharing-experiences.supine-groups": {
+          "instruction": {
+            "sv": "Matcha varje verbgrupp med dess innebörd.",
+            "fi": "Kunkin verbiryhmän merkitys täsmää sen merkitykseen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paren är lösta.",
+              "fi": "Parit on ratkaistu."
+            },
+            "notSure": {
+              "sv": "Matcha varje svenskt uttryck med dess innebörd.",
+              "fi": "Sopikaa yhteen jokaisen ruotsalaisen ilmaisun merkityksen kanssa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "pairs": {
+            "p0": {
+              "rightText": {
+                "sv": "har sett",
+                "fi": "on nähty"
+              },
+              "feedback": {
+                "sv": "har satt — har sett",
+                "fi": "ha sett – on nähty"
+              },
+              "confirmation": {
+                "sv": "har satt — har sett",
+                "fi": "ha sett – on nähty"
+              }
+            },
+            "p1": {
+              "rightText": {
+                "sv": "har försökt",
+                "fi": "is yritti"
+              },
+              "feedback": {
+                "sv": "har provat — har försökt",
+                "fi": "har provat – on yrittänyt"
+              },
+              "confirmation": {
+                "sv": "har provat — har försökt",
+                "fi": "har provat – on yrittänyt"
+              }
+            },
+            "p2": {
+              "rightText": {
+                "sv": "har läst",
+                "fi": "on lukenut"
+              },
+              "feedback": {
+                "sv": "har läst — har läst",
+                "fi": "har läst — on lukenut"
+              },
+              "confirmation": {
+                "sv": "har läst — har läst",
+                "fi": "har läst — on lukenut"
+              }
+            },
+            "p3": {
+              "rightText": {
+                "sv": "tf än",
+                "fi": "on ollut"
+              },
+              "feedback": {
+                "sv": "Har varit — har varit",
+                "fi": "har varit – on ollut"
+              },
+              "confirmation": {
+                "sv": "Har varit — har varit",
+                "fi": "har varit – on ollut"
+              }
+            }
+          }
+        },
+        "ex.sharing-experiences.perfect-question-build": {
+          "instruction": {
+            "sv": "Bygga en fråga om att prova spelet.",
+            "fi": "Koosta kysymys pelin yrittämisestä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          }
+        },
+        "ex.sharing-experiences.perfect-question-change": {
+          "instruction": {
+            "sv": "Behåll **Har du …?** men fråga om att ha sett filmen istället för att ha läst boken.",
+            "fi": "Pidä **Har du …?**, mutta kysy elokuvan näkemisestä kirjan lukemisen sijaan."
+          },
+          "preserve": {
+            "sv": "Har du...? Jag vet inte.",
+            "fi": "Har du...?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Använd uppsättning för att se.",
+              "fi": "Käytä settiä näkemiseen."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "Har du såg filmen?": {
+                "sv": "Använd setet efter har.",
+                "fi": "Käytä settiä harin jälkeen."
+              }
+            }
+          }
+        },
+        "ex.sharing-experiences.write-present": {
+          "instruction": {
+            "sv": "Ett nytt meddelande säger “I am writing now.” Skriv det på svenska.",
+            "fi": "Uuden viestin mukaan “I am writing now.” Kirjoita se ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Skriver ger den aktuella åtgärden.",
+              "fi": "Skriver antaa nykyhetken."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "I am writing now.",
+            "finnish": "Kirjoitan nyt.",
+            "instructionEnglish": "A new message says the cue Write it in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv det nya meddelandet på svenska.",
+            "fi": "Kirjoita uusi viesti ruotsiksi."
+          }
+        },
+        "ex.sharing-experiences.experience-ask-read": {
+          "instruction": {
+            "sv": "Skriv frågan till din vän på svenska.",
+            "fi": "Kirjoita kysymys ystävälle ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En fullständig fråga visar hjälpmedlet och liggandet.",
+              "fi": "Tämä kysyy aiotusta kokemuksesta. Täydellinen kysymys osoittaa apuvoimia ja selustaa."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Har du läser boken?": {
+                "sv": "Din fråga är förståelig. Använd läs efter har.",
+                "fi": "Kysymyksesi on ymmärrettävä."
+              }
+            }
+          },
+          "cue": {
+            "english": "Ask a friend whether they have read the book.",
+            "finnish": "Kysy ystävältä, onko hän lukenut kirjan.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv frågan till din vän på svenska.",
+            "fi": "Kirjoita kysymys ystävälle ruotsiksi."
+          }
+        },
+        "ex.sharing-experiences.experience-ask-visit": {
+          "instruction": {
+            "sv": "Skriv frågan till din vän på svenska.",
+            "fi": "Kirjoita kysymys ystävälle ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En fullständig fråga visar hjälpmedlet och liggandet.",
+              "fi": "Tämä kysyy aiotusta kokemuksesta. Täydellinen kysymys osoittaa apuvoimia ja selustaa."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Har du var i Lund?": {
+                "sv": "Din fråga är förståelig. Använd varietet efter har.",
+                "fi": "Kysyt ymmärrettävästi, käytä venettä harin jälkeen."
+              }
+            }
+          },
+          "cue": {
+            "english": "Ask if a friend has been to Lund.",
+            "finnish": "Kysy ystävältä, onko hän käynyt Lundissa.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv frågan till din vän på svenska.",
+            "fi": "Kirjoita kysymys ystävälle ruotsiksi."
+          }
+        },
+        "ex.sharing-experiences.experience-ask-try": {
+          "instruction": {
+            "sv": "Skriv frågan till din vän på svenska.",
+            "fi": "Kirjoita kysymys ystävälle ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En fullständig fråga visar hjälpmedlet och liggandet.",
+              "fi": "Tämä kysyy aiotusta kokemuksesta. Täydellinen kysymys osoittaa apuvoimia ja selustaa."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Har du prova spelet?": {
+                "sv": "Din fråga är förståelig. Använd provat efter har.",
+                "fi": "Kysyt ymmärrettävästi: käytä suojattia harin jälkeen."
+              }
+            }
+          },
+          "cue": {
+            "english": "Ask if a friend has tried the game.",
+            "finnish": "Kysy ystävältä, onko hän kokeillut peliä.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv frågan till din vän på svenska.",
+            "fi": "Kirjoita kysymys ystävälle ruotsiksi."
+          }
+        },
+        "ex.sharing-experiences.experience-ask-see": {
+          "instruction": {
+            "sv": "Skriv frågan till din vän på svenska.",
+            "fi": "Kirjoita kysymys ystävälle ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En fullständig fråga visar hjälpmedlet och liggandet.",
+              "fi": "Tämä kysyy aiotusta kokemuksesta. Täydellinen kysymys osoittaa apuvoimia ja selustaa."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Har du såg filmen?": {
+                "sv": "Din fråga är förståelig. Använd setet efter har.",
+                "fi": "Kysymyksesi on ymmärrettävä."
+              }
+            }
+          },
+          "cue": {
+            "english": "Ask if a friend has seen the film.",
+            "finnish": "Kysy ystävältä, onko hän nähnyt elokuvan.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv frågan till din vän på svenska.",
+            "fi": "Kirjoita kysymys ystävälle ruotsiksi."
+          }
+        }
+      },
+      "senses": {
+        "step.sharing-experiences.auxiliary-har": {
+          "[\"sv-ha-bc2d586d\",\"har\",\"perfect auxiliary with a supine\"]": {
+            "sv": "hjälpverbet har i perfekt, före supinum",
+            "fi": "perfektin apuverbi har. Sen jälkeen käytetään supiinia."
+          },
+          "[\"grammar.sharing-experiences.perfect\",\"har + supine\",\"Talk about experience or report a completed action that matters now.\"]": {
+            "sv": "Använd har och supinum för att fråga om en erfarenhet eller berätta om något som redan är gjort och är relevant nu.",
+            "fi": "Käytä har-apuverbiä ja supiinia, kun kysyt kokemuksesta tai kerrot tehdystä asiasta, jolla on merkitystä nyt."
+          }
+        },
+        "step.sharing-experiences.four-supines": {
+          "[\"sv-se-1741e600\",\"sett\",\"see or watch a film\"]": {
+            "sv": "sett en film, supinum av se",
+            "fi": "nähnyt tai katsonut elokuvan"
+          },
+          "[\"sv-vara-a02d9458\",\"varit\",\"be or have been at a place\"]": {
+            "sv": "varit, supinum av vara i betydelsen att ha besökt en plats",
+            "fi": "ollut tai käynyt jossakin"
+          },
+          "[\"sv-lasa-a5bf0e46\",\"läst\",\"to read for leisure\"]": {
+            "sv": "läst, supinum av läsa",
+            "fi": "lukenut omaksi ilokseen"
+          },
+          "[\"sv-prova-b6a0e43c\",\"prova\",\"try an activity\"]": {
+            "sv": "prova något",
+            "fi": "kokeilla jotakin tekemistä"
+          },
+          "[\"sv-prova-b6a0e43c\",\"provat\",\"try an activity\"]": {
+            "sv": "provat, supinum av prova",
+            "fi": "kokeillut"
+          },
+          "[\"sv-annu-ccd54288\",\"ännu\",\"yet in a status update\"]": {
+            "sv": "ännu om något som inte har hänt",
+            "fi": "vielä, kun jokin on tekemättä"
+          }
+        },
+        "step.sharing-experiences.write-now": {
+          "[\"sv-skriva-89844e17\",\"skriva\",\"write a message\"]": {
+            "sv": "skriva ett meddelande",
+            "fi": "kirjoittaa viesti"
+          },
+          "[\"sv-skriva-89844e17\",\"skriver\",\"write a message\"]": {
+            "sv": "skriva ett meddelande",
+            "fi": "kirjoittaa viesti"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.sharing-experiences.send-a-status-update": {
+      "title": {
+        "sv": "Berätta vad som är klart",
+        "fi": "Kerro, mikä on valmista"
+      },
+      "objective": {
+        "sv": "Berätta vad som är klart i en uppgift ni gör tillsammans.",
+        "fi": "Kerro, mikä yhteisessä tehtävässä on jo tehty."
+      },
+      "completion": {
+        "sv": "Du övade på att berätta vad som är klart och vad som återstår.",
+        "fi": "Harjoittelit kertomaan, mikä on valmista ja mikä on vielä tekemättä."
+      },
+      "blocks": {
+        "step.sharing-experiences.status-forms": {
+          "explanation": {
+            "text": {
+              "sv": "Här handlar det om läget just nu. Exakt när arbetet blev klart är mindre viktigt. Använd **har** med supinum. Med **redan** säger du att något är gjort tidigare än väntat eller redan är avklarat.",
+              "fi": "Tässä kerrotaan, mikä tilanne on nyt. Tarkka valmistumisaika ei ole olennainen. Käytä apuverbiä **har** yhdessä supiinin kanssa. **Redan** tarkoittaa ”jo”."
+            }
+          },
+          "example-jag-har-redan-skrivit": {
+            "translation": {
+              "sv": "Jag har redan skrivit.",
+              "fi": "Olen jo kirjoittanut."
+            }
+          },
+          "example-jag-har-gjort-det": {
+            "translation": {
+              "sv": "Jag har gjort det.",
+              "fi": "Olen tehnyt sen."
+            }
+          },
+          "example-liv-har-redan-rest": {
+            "translation": {
+              "sv": "Liv har redan rest.",
+              "fi": "Liv on jo matkustanut."
+            }
+          }
+        },
+        "step.sharing-experiences.status-position": {
+          "explanation": {
+            "text": {
+              "sv": "I de här meningarna står subjektet först. Sätt **redan** eller **inte** efter **har** och före supinum. **Inte ännu** är ett kort svar när uppgiften fortfarande är ogjord.",
+              "fi": "Näissä lauseissa subjekti on ensimmäisenä. Sijoita **redan** tai **inte** apuverbin **har** jälkeen ja ennen supiinia. Kun tehtävä on vielä kesken, voit vastata lyhyesti **Inte ännu**."
+            }
+          },
+          "example-jag-har-redan-skrivit": {
+            "translation": {
+              "sv": "Jag har redan skrivit.",
+              "fi": "Olen jo kirjoittanut."
+            }
+          },
+          "example-jag-har-inte-gjort-det": {
+            "translation": {
+              "sv": "Jag har inte gjort det.",
+              "fi": "En ole tehnyt sitä."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.sharing-experiences.status-reader": {
+          "instruction": {
+            "sv": "Vem har avslutat uppgiften?",
+            "fi": "Kuka on hoitanut tehtävän loppuun?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "- Livs uppdateringsrapporter är klara.",
+              "fi": "Livésin päivitykset valmistuvat."
+            },
+            "notSure": {
+              "sv": "- Livs uppdateringsrapporter är klara.",
+              "fi": "Livésin päivitykset valmistuvat."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Noor säger att uppgiften fortfarande inte är klar.",
+                "fi": "Noorin mukaan tehtävä on edelleen tekemättä."
+              },
+              "c": {
+                "sv": "Det är bara Liv som rapporterar det.",
+                "fi": "Vain Liv raportoi siitä."
+              }
+            }
+          },
+          "choices": {
+            "c": {
+              "sv": "Båda",
+              "fi": "Molemmat"
+            }
+          }
+        },
+        "ex.sharing-experiences.status-order-build": {
+          "instruction": {
+            "sv": "Bygg “I have not written”.",
+            "fi": "Rakentaa “I have not written”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "cue": {
+            "english": "I have not written",
+            "finnish": "En ole kirjoittanut.",
+            "instructionEnglish": "Build the cue."
+          },
+          "cueInstruction": {
+            "sv": "Bygg meningen i ledtråden.",
+            "fi": "Muodosta vihjeen mukainen lause."
+          }
+        },
+        "ex.sharing-experiences.status-already-build": {
+          "instruction": {
+            "sv": "Bygg “Liv has already travelled”.",
+            "fi": "Rakentaa “Liv has already travelled”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "cue": {
+            "english": "Liv has already travelled",
+            "finnish": "Liv on jo matkustanut.",
+            "instructionEnglish": "Build the cue."
+          },
+          "cueInstruction": {
+            "sv": "Bygg meningen i ledtråden.",
+            "fi": "Muodosta vihjeen mukainen lause."
+          }
+        },
+        "ex.sharing-experiences.status-new-message": {
+          "instruction": {
+            "sv": "Skriv en statusuppdatering på svenska.",
+            "fi": "Kirjoita tilannepäivitys ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Detta ger den avsedda statusen. Den perfekta förtjänar bara beröm när din formulering visar det.",
+              "fi": "Tämä antaa halutun statuksen. Täydellinen ansaitsee kunniaa vain siinä, missä muotoilusi sen osoittaa."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Jag har inte skrivit.": {
+                "sv": "Det står att skriften fortfarande är enastående.",
+                "fi": "Kirjoitus on siis edelleen erinomainen."
+              }
+            },
+            "near": {
+              "Jag har redan skriver.": {
+                "sv": "Använd skrift efter har.",
+                "fi": "Käytä skrivitiä harin jälkeen."
+              }
+            }
+          },
+          "cue": {
+            "english": "Your partner asks whether the message is ready. You have already written it. Send a Swedish status update. The message is the established topic.",
+            "finnish": "Ystäväsi kysyy, onko viesti valmis. Olet jo kirjoittanut sen ja tiedätte molemmat, mistä viestistä on kyse.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv en statusuppdatering på svenska.",
+            "fi": "Kirjoita tilannepäivitys ruotsiksi."
+          }
+        },
+        "ex.sharing-experiences.status-verb-made": {
+          "instruction": {
+            "sv": "Skriv “I have done it”.",
+            "fi": "Kirjoita “I have done it”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Gjort är liggande efter Har.",
+              "fi": "Gjort on harin jälkeen selällään."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "I have done it",
+            "finnish": "Olen tehnyt sen.",
+            "instructionEnglish": "Write the cue."
+          },
+          "cueInstruction": {
+            "sv": "Skriv meningen på svenska.",
+            "fi": "Kirjoita lause ruotsiksi."
+          }
+        },
+        "ex.sharing-experiences.status-verb-trip": {
+          "instruction": {
+            "sv": "Skriv “I have travelled”.",
+            "fi": "Kirjoita “I have travelled”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vila är viloläge efter har.",
+              "fi": "Lepo on lepoa har'an jälkeen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "I have travelled",
+            "finnish": "Olen matkustanut.",
+            "instructionEnglish": "Write the cue."
+          },
+          "cueInstruction": {
+            "sv": "Skriv meningen på svenska.",
+            "fi": "Kirjoita lause ruotsiksi."
+          }
+        },
+        "ex.sharing-experiences.status-adverb-probe": {
+          "instruction": {
+            "sv": "Ge hela uttalandet “I have not done it” på svenska. Denna tur kontrollerar vart det negativa ordet går.",
+            "fi": "Anna koko lausunto “I have not done it” ruotsiksi. Tämä käännös tarkistaa, mihin negatiivinen sana menee."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Inte går efter har och innan gjort här.",
+              "fi": "Inte lähtee Harin perään ja ennen Gjort'ta."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Jag inte har gjort det.": {
+                "sv": "Den avsedda negativa betydelsen är tydlig. I denna huvudklausul läggs inte efter har.",
+                "fi": "Tarkoitus on selkeä. Tässä päälausekkeessa lukee \"har\" perään."
+              }
+            }
+          },
+          "cue": {
+            "english": "I have not done it",
+            "finnish": "En ole tehnyt sitä.",
+            "instructionEnglish": "Give the full statement the cue in Swedish. This turn checks where the negative word goes."
+          },
+          "cueInstruction": {
+            "sv": "Skriv hela meningen på svenska. Lägg märke till var negationen ska stå.",
+            "fi": "Kirjoita koko lause ruotsiksi. Kiinnitä huomiota kieltosanan paikkaan."
+          }
+        }
+      },
+      "senses": {
+        "step.sharing-experiences.status-forms": {
+          "[\"sv-redan-076ab5d5\",\"redan\",\"already in a status update\"]": {
+            "sv": "redan, om något som är gjort",
+            "fi": "jo, kun jokin on tehty"
+          },
+          "[\"sv-skriva-89844e17\",\"skrivit\",\"write a message\"]": {
+            "sv": "skrivit, supinum av skriva",
+            "fi": "kirjoittanut"
+          },
+          "[\"sv-gora-e132b6a9\",\"gjort\",\"do an action\"]": {
+            "sv": "gjort, supinum av göra",
+            "fi": "tehnyt"
+          },
+          "[\"sv-resa-964d6699\",\"rest\",\"travel as a verb\"]": {
+            "sv": "rest, supinum av resa",
+            "fi": "matkustanut"
+          }
+        },
+        "step.sharing-experiences.status-position": {
+          "[\"grammar.sharing-experiences.status-word-order\",\"Jag har inte gjort det.\",\"Place inte or redan between har and the supine in the statements taught here.\"]": {
+            "sv": "Sätt inte eller redan mellan har och supinum i de här påståendena.",
+            "fi": "Sijoita näissä väitelauseissa inte tai redan har-apuverbin ja supiinin väliin."
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.sharing-experiences.follow-up-with-a-date": {
+      "title": {
+        "sv": "Fråga när det hände",
+        "fi": "Kysy, milloin se tapahtui"
+      },
+      "objective": {
+        "sv": "Fråga när något hände och berätta när det var.",
+        "fi": "Kysy, milloin jokin tapahtui, ja kerro ajankohta."
+      },
+      "completion": {
+        "sv": "Du övade på att skilja en händelse vid en angiven tid från en allmän erfarenhet.",
+        "fi": "Harjoittelit erottamaan tiettyyn ajankohtaan sijoittuvan tapahtuman yleisestä kokemuksesta."
+      },
+      "blocks": {
+        "step.sharing-experiences.past-pairs": {
+          "explanation": {
+            "text": {
+              "sv": "Använd preteritum för de avslutade händelserna i de här rapporterna. Supinum behöver hjälpverbet **har** i det här mönstret. Om **I går** kommer först hör orden ihop som ett enda tidsuttryck.",
+              "fi": "Käytä näissä viesteissä preteritiä päättyneestä tapahtumasta. Tässä rakenteessa supiini tarvitsee apuverbin **har**. Kun **I går** on alussa, sen kaksi sanaa muodostavat yhdessä ajan ilmauksen."
+            }
+          },
+          "example-jag-skrev-i-gar-jag-har-skrivit": {
+            "translation": {
+              "sv": "Jag skrev igår.",
+              "fi": "Kirjoitin eilen. / Olen kirjoittanut."
+            }
+          },
+          "example-jag-reste-dit-i-gar-jag-har-rest": {
+            "translation": {
+              "sv": "Jag reste dit igår.",
+              "fi": "Matkustin sinne eilen. / Olen matkustanut."
+            }
+          },
+          "example-liv-besokte-lund-i-gar": {
+            "translation": {
+              "sv": "Liv besökte Lund igår.",
+              "fi": "Liv vieraili eilen Lundin luona."
+            }
+          },
+          "example-har-du-sett-filmen-jag-sag-den-i-gar": {
+            "translation": {
+              "sv": "- Har du sett filmen?",
+              "fi": "Oletko nähnyt elokuvan?"
+            }
+          },
+          "example-nar-var-du-dar-vad-gjorde-du-dar": {
+            "translation": {
+              "sv": "- När var du där?",
+              "fi": "Milloin olit siellä?"
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.sharing-experiences.past-pairs-match": {
+          "instruction": {
+            "sv": "Matcha varje tidigare rapport med den relaterade perfekta gruppen.",
+            "fi": "Vertaa jokainen aiempi raportti siihen liittyvään täydelliseen ryhmään."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paren är lösta.",
+              "fi": "Parit on ratkaistu."
+            },
+            "notSure": {
+              "sv": "Matcha varje svenskt uttryck med dess innebörd.",
+              "fi": "Sopikaa yhteen jokaisen ruotsalaisen ilmaisun merkityksen kanssa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "pairs": {
+            "p0": {
+              "feedback": {
+                "sv": "SKRIVNING – HAR SKRIVIT",
+                "fi": "skrev – har skrivit"
+              },
+              "confirmation": {
+                "sv": "SKRIVNING – HAR SKRIVIT",
+                "fi": "skrev – har skrivit"
+              }
+            },
+            "p1": {
+              "feedback": {
+                "sv": "vila – har vila",
+                "fi": "reste – har-lepo"
+              },
+              "confirmation": {
+                "sv": "vila – har vila",
+                "fi": "reste – har-lepo"
+              }
+            },
+            "p2": {
+              "feedback": {
+                "sv": "såg – har satt",
+                "fi": "såg – har sett"
+              },
+              "confirmation": {
+                "sv": "såg – har satt",
+                "fi": "såg – har sett"
+              }
+            },
+            "p3": {
+              "feedback": {
+                "sv": "Gjorde – har gett",
+                "fi": "gjorde – har gjort"
+              },
+              "confirmation": {
+                "sv": "Gjorde – har gett",
+                "fi": "gjorde – har gjort"
+              }
+            }
+          }
+        },
+        "ex.sharing-experiences.past-which-turn": {
+          "instruction": {
+            "sv": "Vilken fråga följer på ett svar som bekräftar att personen har varit där?",
+            "fi": "Mikä kysymys seuraa vastausta, jossa vahvistetaan, että henkilö on ollut paikalla?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "När var du där? frågar om det specifika förflutna.",
+              "fi": "När var du där? kysyy erikoistilaisuudesta."
+            },
+            "notSure": {
+              "sv": "När var du där? frågar om det specifika förflutna.",
+              "fi": "När var du där? kysyy erikoistilaisuudesta."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Detta frågar bara om erfarenhet igen.",
+                "fi": "Tämä kysyy vain kokemuksesta uudelleen."
+              },
+              "c": {
+                "sv": "Detta frågar om den nuvarande platsen.",
+                "fi": "Tämä kysyy nykyisestä sijainnista."
+              }
+            }
+          }
+        },
+        "ex.sharing-experiences.past-time-first-build": {
+          "instruction": {
+            "sv": "Bygg rapporten med början i hela tidsgruppen “yesterday”.",
+            "fi": "Rakenna raportti alkaen koko aikaryhmästä “yesterday”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "cue": {
+            "english": "yesterday",
+            "finnish": "eilen",
+            "instructionEnglish": "Build the report starting with the entire time group the cue."
+          },
+          "cueInstruction": {
+            "sv": "Bygg rapporten. Börja med hela tidsuttrycket från ledtråden.",
+            "fi": "Muodosta viesti. Aloita vihjeen koko ajan ilmauksella."
+          }
+        },
+        "ex.sharing-experiences.past-time-change": {
+          "instruction": {
+            "sv": "Den nuvarande-status meningen är **Jag har rest**. Rapportera den specifika resan igår istället. Börja med **I går**.",
+            "fi": "Tämänhetkinen tuomio on **Jag har rest**. Ilmoita matkasta sen sijaan eilen. Aloita **I går**."
+          },
+          "preserve": {
+            "sv": "Jag går...",
+            "fi": "I går..."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Reste är det finita förflutna.",
+              "fi": "Reste on rajallinen menneisyys."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "I går rest jag.": {
+                "sv": "Använd vila utan hjälp i denna daterade rapport.",
+                "fi": "Käytä lepoa ilman tässä päivätyssä raportissa olevia apuvälineitä."
+              }
+            }
+          }
+        },
+        "ex.sharing-experiences.past-ask-when": {
+          "instruction": {
+            "sv": "Din vän bekräftar ett tidigare besök i Lund. Fråga när de var där. Besöket är det etablerade ämnet.",
+            "fi": "Ystäväsi vahvistaa aiemman vierailun Lundin luona. Kysy milloin he olivat paikalla. Vierailu on vakiintunut aihe."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Frågan är när besöket skedde.",
+              "fi": "Kysymys kysyy, milloin vierailu tapahtui."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Var har du varit?": {
+                "sv": "Du frågar var, informationen är när.",
+                "fi": "Kysyt, missä puuttuvat tiedot ovat."
+              }
+            }
+          }
+        },
+        "ex.sharing-experiences.dated-wrote": {
+          "instruction": {
+            "sv": "Återge uppgiften på svenska. Båda ordföljderna fungerar.",
+            "fi": "Kerro asia ruotsiksi. Kumpikin sanajärjestys käy."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Verb och datum placerar händelsen i en färdig gång.",
+              "fi": "Verbi ja päivämäärä asettavat tapahtuman valmiiksi menneeseen aikaan."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Mira har skrivit i går.": {
+                "sv": "Dagboken ger en färdig tid. Använd skrev för att rapportera händelsen.",
+                "fi": "Päiväkirja antaa valmiin ajan. Käytä skreviä tapahtuman ilmoittamiseen."
+              }
+            }
+          },
+          "cue": {
+            "english": "From a separate English diary: Mira wrote yesterday. Write a Swedish report. Either statement order works.",
+            "finnish": "Päiväkirjasta: Mira kirjoitti eilen.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Återge uppgiften på svenska. Båda ordföljderna fungerar.",
+            "fi": "Kerro asia ruotsiksi. Kumpikin sanajärjestys käy."
+          }
+        },
+        "ex.sharing-experiences.dated-travelled": {
+          "instruction": {
+            "sv": "Återge uppgiften på svenska. Båda ordföljderna fungerar.",
+            "fi": "Kerro asia ruotsiksi. Kumpikin sanajärjestys käy."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Verb och datum placerar händelsen i en färdig gång.",
+              "fi": "Verbi ja päivämäärä asettavat tapahtuman valmiiksi menneeseen aikaan."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Lo har rest i går.": {
+                "sv": "Dagboken ger en färdig tid. Använd vila för att rapportera händelsen.",
+                "fi": "Päiväkirja antaa valmiin ajan. Käytä Resteä tapahtuman ilmoittamiseen."
+              }
+            }
+          },
+          "cue": {
+            "english": "From a separate English diary: Lo travelled yesterday. Write a Swedish report. Either statement order works.",
+            "finnish": "Päiväkirjasta: Lo matkusti eilen.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Återge uppgiften på svenska. Båda ordföljderna fungerar.",
+            "fi": "Kerro asia ruotsiksi. Kumpikin sanajärjestys käy."
+          }
+        },
+        "ex.sharing-experiences.dated-visited": {
+          "instruction": {
+            "sv": "Återge uppgiften på svenska. Båda ordföljderna fungerar.",
+            "fi": "Kerro asia ruotsiksi. Kumpikin sanajärjestys käy."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Verb och datum placerar händelsen i en färdig gång.",
+              "fi": "Verbi ja päivämäärä asettavat tapahtuman valmiiksi menneeseen aikaan."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Liv har besökt Lund i går.": {
+                "sv": "Dagboken ger en färdig tid. Använd besökte för att rapportera denna händelse.",
+                "fi": "Päiväkirja antaa valmiin ajan. Käytä besökteä tapahtuman ilmoittamiseen."
+              }
+            }
+          },
+          "cue": {
+            "english": "From a separate English diary: Liv visited Lund yesterday. Write a Swedish report. Either statement order works.",
+            "finnish": "Päiväkirjasta: Liv kävi Lundissa eilen.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Återge uppgiften på svenska. Båda ordföljderna fungerar.",
+            "fi": "Kerro asia ruotsiksi. Kumpikin sanajärjestys käy."
+          }
+        },
+        "ex.sharing-experiences.past-familiar-question": {
+          "instruction": {
+            "sv": "Fråga “What did you do yesterday?”",
+            "fi": "Kysy “What did you do yesterday?”"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Gjorde frågar om en färdig handling.",
+              "fi": "Gjorde kysyy valmiista toiminnasta."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "What did you do yesterday?",
+            "finnish": "Mitä teit eilen?",
+            "instructionEnglish": "Ask the cue"
+          },
+          "cueInstruction": {
+            "sv": "Ställ frågan på svenska.",
+            "fi": "Kirjoita kysymys ruotsiksi."
+          }
+        }
+      },
+      "senses": {
+        "step.sharing-experiences.past-pairs": {
+          "[\"sv-skriva-89844e17\",\"skrev\",\"write a message\"]": {
+            "sv": "skrev, preteritum av skriva",
+            "fi": "kirjoitti"
+          },
+          "[\"sv-resa-964d6699\",\"reste\",\"travel as a verb\"]": {
+            "sv": "reste, preteritum av resa",
+            "fi": "matkusti"
+          },
+          "[\"sv-besoka-e53297aa\",\"besökte\",\"visit a place\"]": {
+            "sv": "besökte, preteritum av besöka",
+            "fi": "kävi jossakin"
+          },
+          "[\"grammar.sharing-experiences.dated-event\",\"I går skrev jag.\",\"Report a finished event at a stated past time.\"]": {
+            "sv": "Berätta om en avslutad händelse vid en angiven tidpunkt i det förflutna.",
+            "fi": "Kerro päättyneestä tapahtumasta, joka sattui tiettynä ajankohtana."
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.sharing-experiences.exchange-a-memory": {
+      "title": {
+        "sv": "Berätta om ett minne",
+        "fi": "Kerro lyhyt muisto"
+      },
+      "objective": {
+        "sv": "Fråga om en erfarenhet och berätta när en annan händelse ägde rum.",
+        "fi": "Kysy kokemuksesta ja kerro, milloin jokin toinen tapahtuma sattui."
+      },
+      "completion": {
+        "sv": "Du övade på att fråga om en erfarenhet och berätta om en händelse vid en angiven tidpunkt.",
+        "fi": "Harjoittelit kokemuksesta kysymistä ja tiettyyn ajankohtaan sijoittuvasta tapahtumasta kertomista."
+      },
+      "exercises": {
+        "ex.sharing-experiences.memory-current": {
+          "instruction": {
+            "sv": "Vilken person bor fortfarande på samma plats?",
+            "fi": "Kuka asuu yhä samassa paikassa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Fortfarande betyder att hon fortfarande bor där.",
+              "fi": "Fortfarande tarkoittaa, että hän asuu yhä siellä."
+            },
+            "notSure": {
+              "sv": "Fortfarande betyder att hon fortfarande bor där.",
+              "fi": "Fortfarande tarkoittaa, että hän asuu yhä siellä."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Noor rapporterar ett drag.",
+                "fi": "Noor raportoi liikkeestä."
+              },
+              "c": {
+                "sv": "Liv bor fortfarande i Lund.",
+                "fi": "Liv asuu yhä Lundissa."
+              }
+            }
+          },
+          "choices": {
+            "c": {
+              "sv": "Ingetdera",
+              "fi": "Ei kumpikaan"
+            }
+          }
+        },
+        "ex.sharing-experiences.memory-actor-practice": {
+          "instruction": {
+            "sv": "Anteckningarna visar att Sam besökte Mora i maj. En vän säger att det var Lo. Vilken korrigering håller skådespelaren och tiden?",
+            "fi": "Muistiinpanojen mukaan Sam kävi Moran luona toukokuussa. Ystävä sanoo, että se oli Lo. Mikä korjaus pitää näyttelijän ja ajan?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Sam besökte Mora i maj.",
+              "fi": "Sam kävi Morassa toukokuussa."
+            },
+            "b": {
+              "sv": "Lo besökte Mora i maj.",
+              "fi": "Lo vieraili Morassa toukokuussa."
+            },
+            "c": {
+              "sv": "Sam planerar att åka dit i maj.",
+              "fi": "Sam aikoo käydä siellä toukokuussa."
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "I brevet fastställs vad Sam gjorde.",
+              "fi": "Viesti vahvistaa, mitä Sam teki."
+            },
+            "notSure": {
+              "sv": "I brevet fastställs vad Sam gjorde.",
+              "fi": "Viesti vahvistaa, mitä Sam teki."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Sam är personen i lappen.",
+                "fi": "Sam on se henkilö viestissä."
+              },
+              "c": {
+                "sv": "Noten rapporterar om ett avslutat besök.",
+                "fi": "Viestissä kerrotaan, että vierailu on päättynyt."
+              }
+            }
+          }
+        },
+        "ex.sharing-experiences.memory-primary-ask": {
+          "instruction": {
+            "sv": "Fråga Liv på svenska om en erfarenhet.",
+            "fi": "Kysy Liviltä kokemuksesta ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Frågan handlar om den avsedda upplevelsen. En fullständig fråga visar den perfekta gruppen.",
+              "fi": "Kysymys liittyy suunniteltuun kokemukseen. Täydellinen kysymys osoittaa täydellisen ryhmän."
+            },
+            "notSure": {
+              "sv": "Fråga Liv: Har du sett filmen?",
+              "fi": "Kysy Liviltä: Har du sett filmen?"
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Såg du filmen i går?": {
+                "sv": "Fråga om det någonsin har hänt.",
+                "fi": "Kysy, onko sellaista koskaan tapahtunut."
+              },
+              "Har du sett spelet?": {
+                "sv": "Verbgruppen har rätt. Behåll den avsedda filmen.",
+                "fi": "Verbiryhmä on oikeassa."
+              }
+            },
+            "near": {
+              "Har du såg filmen?": {
+                "sv": "Syftet är klart. Använd set efter har.",
+                "fi": "Käytä settiä harin jälkeen."
+              }
+            }
+          },
+          "cue": {
+            "english": "Ask Liv if she has seen the film Kvällsljus. You want to know whether she has ever seen it.",
+            "finnish": "Kysy Liviltä, onko hän joskus nähnyt elokuvan Kvällsljus.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Fråga Liv på svenska om en erfarenhet.",
+            "fi": "Kysy Liviltä kokemuksesta ruotsiksi."
+          }
+        },
+        "ex.sharing-experiences.memory-primary-reply": {
+          "instruction": {
+            "sv": "Vilken händelse bekräftar Liv?",
+            "fi": "Minkä tapahtuman Liv vahvistaa?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Såg filmen i går",
+              "fi": "Katsoi elokuvan eilen"
+            },
+            "b": {
+              "sv": "Planerar att se filmen i morgon",
+              "fi": "Aikoo katsoa elokuvan huomenna"
+            },
+            "c": {
+              "sv": "Har inte sett filmen",
+              "fi": "Ei ole nähnyt elokuvaa"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Liv rapporterar att hon faktiskt såg det igår.",
+              "fi": "Liv kertoi nähneensä sen eilen."
+            },
+            "notSure": {
+              "sv": "Liv rapporterar att hon faktiskt såg det igår.",
+              "fi": "Liv kertoi nähneensä sen eilen."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Såg rapporterar tidigare visning.",
+                "fi": "Såg kertoo aiemmasta katselusta."
+              },
+              "c": {
+                "sv": "Ja bekräftar visningen.",
+                "fi": "Ja vahvistaa katselun."
+              }
+            }
+          }
+        },
+        "ex.sharing-experiences.memory-primary-report": {
+          "instruction": {
+            "sv": "Stäng svaret. Berätta för en tredje person som gjorde vad och när, med hjälp av den separata engelska skivan.",
+            "fi": "Sulje vastaus ja kerro kolmas henkilö, joka teki mitä ja milloin, käyttämällä erillistä englanninkielistä levyä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Använd den namngivna skådespelaren, händelsen och datumet. Var och en registreras separat.",
+              "fi": "Käytä nimettyä näyttelijää, tapahtumaa ja ajankohtaa. Jokainen nauhoitetaan erikseen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Liv skrev i går.": {
+                "sv": "Evenemanget och datumet är rätt. Den engelska skivan handlar om Mira.",
+                "fi": "Tapahtuma ja päivämäärä ovat oikeassa. Englannin levy kertoo Mirasta."
+              },
+              "Mira skrev förra veckan.": {
+                "sv": "Det står i protokollet igår.",
+                "fi": "Levyn mukaan eilen."
+              }
+            },
+            "near": {
+              "Mira har skrivit i går.": {
+                "sv": "Detaljerna är tydliga. För denna stängda gång använda skrev.",
+                "fi": "Yksityiskohdat ovat selvät. Tähän suljettuun aikaan käytä skreviä."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Dagbok · i går · Mira skrev.",
+            "fi": "Päiväkirja · eilen · Mira kirjoitti."
+          }
+        },
+        "ex.sharing-experiences.memory-parallel-ask": {
+          "instruction": {
+            "sv": "Fråga Noor på svenska utan att ange en viss tidpunkt.",
+            "fi": "Kysy Noorilta ruotsiksi mainitsematta tiettyä ajankohtaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Frågan handlar om den avsedda upplevelsen. En fullständig fråga visar den perfekta gruppen.",
+              "fi": "Kysymys liittyy suunniteltuun kokemukseen. Täydellinen kysymys osoittaa täydellisen ryhmän."
+            },
+            "notSure": {
+              "sv": "Fråga Noor: Har du varit i Gävle?",
+              "fi": "Kysy Noorilta: Har du varit i Gävle?"
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Var du i Gävle i går?": {
+                "sv": "Fråga om det någonsin har hänt.",
+                "fi": "Kysy, onko sellaista koskaan tapahtunut."
+              },
+              "Har du varit i Lund?": {
+                "sv": "verbgruppen har rätt. Behåll den tilltänkta staden.",
+                "fi": "Verbiryhmä on oikeassa."
+              }
+            },
+            "near": {
+              "Har du var i Gävle?": {
+                "sv": "Ändamålet är klart. Använd varietet efter har.",
+                "fi": "Käytä varit'ta har'an jälkeen."
+              }
+            }
+          },
+          "cue": {
+            "english": "Ask Noor if they have been to Gävle. Ask about experience, without giving a date.",
+            "finnish": "Kysy Noorilta, onko hän käynyt Gävlessä. Haluat tietää, onko hän koskaan käynyt siellä.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Fråga Noor på svenska utan att ange en viss tidpunkt.",
+            "fi": "Kysy Noorilta ruotsiksi mainitsematta tiettyä ajankohtaa."
+          }
+        },
+        "ex.sharing-experiences.memory-parallel-reply": {
+          "instruction": {
+            "sv": "Vilken händelse bekräftar Noor?",
+            "fi": "Minkä tapahtuman Noor vahvistaa?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Planerar att åka dit i juni",
+              "fi": "Aikoo mennä sinne kesäkuussa"
+            },
+            "b": {
+              "sv": "Var i Gävle den 3 juni",
+              "fi": "Oli Gävlessä 3. kesäkuuta"
+            },
+            "c": {
+              "sv": "Var i Lund den 3 juni",
+              "fi": "Oli Lundissa 3. kesäkuuta"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Noor bekräftar besöket i Gävle den 3 juni. Datumglansen levereras.",
+              "fi": "Noor vahvistaa vierailun Gävleen 3. kesäkuuta. Päiväkiilto toimitetaan."
+            },
+            "notSure": {
+              "sv": "Noor bekräftar besöket i Gävle den 3 juni. Datumglansen levereras.",
+              "fi": "Noor vahvistaa vierailun Gävleen 3. kesäkuuta. Päiväkiilto toimitetaan."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Var rapporterar ett avslutat besök.",
+                "fi": "Var raportoi päättyneestä vierailusta."
+              },
+              "c": {
+                "sv": "Där hänvisar till Gävle i Noors svar.",
+                "fi": "Där viittaa Gävleen Noorésin vastauksessa."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Noor: Ja, jag var där den tredje juni.\nVi talar om Gävle.\n**den tredje juni** = 3 juni",
+            "fi": "Noor: Ja, jag var där den tredje juni.\nVi talar om Gävle.\n**den tredje juni** = 3. kesäkuuta"
+          }
+        },
+        "ex.sharing-experiences.memory-parallel-report": {
+          "instruction": {
+            "sv": "Stäng svaret. Berätta för en tredje person som gjorde vad och när, med hjälp av den separata engelska skivan.",
+            "fi": "Sulje vastaus ja kerro kolmas henkilö, joka teki mitä ja milloin, käyttämällä erillistä englanninkielistä levyä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Använd den namngivna skådespelaren, händelsen och datumet. Var och en registreras separat.",
+              "fi": "Käytä nimettyä näyttelijää, tapahtumaa ja ajankohtaa. Jokainen nauhoitetaan erikseen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Liv reste till Lund i går.": {
+                "sv": "Evenemanget och datumet är rätt. Den engelska skivan handlar om Bo.",
+                "fi": "Tapahtuma ja päivämäärä ovat oikeassa. Englannin levy kertoo Bosta."
+              },
+              "Bo reste till Lund förra veckan.": {
+                "sv": "Det står i protokollet igår.",
+                "fi": "Levyn mukaan eilen."
+              }
+            },
+            "near": {
+              "Bo har rest till Lund i går.": {
+                "sv": "Detaljerna är tydliga. För denna stängda gång använda reste.",
+                "fi": "Yksityiskohdat ovat selvät, sillä tähän suljettuun aikaan käytä lepoa."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Dagbok · i går · Bo reste till Lund.",
+            "fi": "Päiväkirja · eilen · Bo matkusti Lundiin."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.sharing-experiences.experience-checkpoint": {
+          "heading": {
+            "sv": "Fråga om en erfarenhet",
+            "fi": "Kysy kokemuksesta"
+          },
+          "instruction": {
+            "sv": "Ställ frågan först. Gå igenom ditt svar eller exemplet innan du läser svaret på frågan. I den sista uppgiften är personen och händelsen andra.",
+            "fi": "Esitä ensin kysymys. Käy läpi vastauksesi tai mallivastaus ennen kuin luet vastauksen kysymykseen. Viimeisessä tehtävässä henkilö ja tapahtuma vaihtuvat."
+          },
+          "routes": {
+            "experience-primary": {
+              "sv": "Filmen och Liv",
+              "fi": "Elokuva ja Liv"
+            },
+            "experience-parallel": {
+              "sv": "Noors besök",
+              "fi": "Noorin käynti"
+            }
+          }
+        }
+      },
+      "blocks": {}
+    }
+  },
+  "references": {
+    "grammar.sharing-experiences.perfect": {
+      "meaning": {
+        "sv": "Använd har och supinum för att fråga om en erfarenhet eller berätta om något som redan är gjort och är relevant nu.",
+        "fi": "Käytä har-apuverbiä ja supiinia, kun kysyt kokemuksesta tai kerrot tehdystä asiasta, jolla on merkitystä nyt."
+      }
+    },
+    "grammar.sharing-experiences.status-word-order": {
+      "meaning": {
+        "sv": "Sätt inte eller redan mellan har och supinum i de här påståendena.",
+        "fi": "Sijoita näissä väitelauseissa inte tai redan har-apuverbin ja supiinin väliin."
+      }
+    },
+    "grammar.sharing-experiences.dated-event": {
+      "meaning": {
+        "sv": "Berätta om en avslutad händelse vid en angiven tidpunkt i det förflutna.",
+        "fi": "Kerro päättyneestä tapahtumasta, joka sattui tiettynä ajankohtana."
+      }
+    }
+  },
+  "unitTitle": {
+    "sv": "Erfarenheter och minnen",
+    "fi": "Kokemukset ja muistot"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Erfarenheter och minnen",
+      "fi": "Kokemukset ja muistot"
+    },
+    "body": {
+      "sv": "Du övade på att fråga om erfarenheter, berätta vad som är klart och ange när något hände.",
+      "fi": "Harjoittelit kokemuksista kysymistä sekä valmiista tehtävistä ja tapahtumien ajankohdista kertomista."
+    },
+    "fresh": {
+      "sv": "Du frågade om en upplevelse och förde vidare en daterad händelse på egen hand.",
+      "fi": "Kysyit kokemuksesta ja välitit päivätyn tapahtuman eteenpäin itsenäisesti."
+    },
+    "independentTurns": {
+      "experience-reply": {
+        "sv": "Du tolkade erfarenhetssvaret självständigt.",
+        "fi": "Tulkitsit kokemuksen vastauksen itsenäisesti."
+      }
+    }
+  }
+}

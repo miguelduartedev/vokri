@@ -2,17 +2,24 @@ const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
 
-function checkFoundationsLocalisation(root = path.resolve(__dirname, '../..'), units = []) {
+const stageInventory = {
+  foundations: { units: 9, lessons: 46 },
+  extension: { units: 7, lessons: 34 },
+};
+
+function checkSwedishA1Localisation(stage, root = path.resolve(__dirname, '../..'), units = []) {
   const read = (file) => JSON.parse(fs.readFileSync(path.join(root, file), 'utf8'));
-  const directory = 'src/i18n/course/foundations';
-  const coverage = read('docs/curriculum/swedish/swedish_a1_foundations_localisation_coverage.json');
+  const directory = 'src/i18n/course/' + stage;
+  const coverage = read('docs/curriculum/swedish/swedish_a1_' + stage + '_localisation_coverage.json');
   const errors = [];
   const check = (condition, label) => { if (!condition) errors.push(label); };
   const pair = (copy) => copy && Object.keys(copy).sort().join() === 'fi,sv' &&
     ['fi', 'sv'].every((locale) => typeof copy[locale] === 'string' && copy[locale].trim().length > 0);
   const keysMatch = (record, ids) => Object.keys(record ?? {}).sort().join() === [...ids].sort().join();
-  check(Object.keys(coverage.units).length === 9, 'Foundations must have nine units.');
-  check(Object.values(coverage.units).reduce((sum, unit) => sum + unit.lessons, 0) === 46, 'Foundations must have 46 lessons.');
+  const expected = stageInventory[stage];
+  check(Object.keys(coverage.units).length === expected.units, stage + ' unit count drifted.');
+  check(Object.values(coverage.units).reduce((sum, unit) => sum + unit.lessons, 0) === expected.lessons, stage + ' lesson count drifted.');
+  for (const id of units) check(Object.hasOwn(coverage.units, id), 'Unknown ' + stage + ' unit ' + id);
   for (const [unit, summary] of Object.entries(coverage.units)) {
     if (units.length && !units.includes(unit)) continue;
     const overlay = read(directory + '/' + unit.slice(5) + '.json');
@@ -22,24 +29,64 @@ function checkFoundationsLocalisation(root = path.resolve(__dirname, '../..'), u
     check(words === summary.scopedSenses, unit + ' scoped-sense total drifted.');
     let cues = 0;
     let glosses = 0;
+    let translations = 0;
+    let stimuli = 0;
+    let choices = 0;
+    let repairs = 0;
+    let replies = 0;
+    let protectedChoices = 0;
+    let protectedStimuli = 0;
+    let instructions = 0;
+    let feedback = 0;
+    let matchingFields = 0;
+    const retainedCues = [];
+    const scope = stage === 'extension';
+    const clocks = (value) => [...value.matchAll(/\b\d{1,2}\.\d{2}\b/gu)].map(([clock]) => clock).join();
+    const references = new Set();
     const expectedLessons = [];
     for (const [file, hash] of Object.entries(summary.canonical)) {
       const canonical = read('src/content/course/' + file);
       const lessons = canonical.lessons ?? [canonical.lesson];
+      for (const reference of [...canonical.concepts ?? [], ...canonical.phrases ?? []]) references.add(reference.id);
       for (const lesson of lessons) {
         expectedLessons.push(lesson.id);
         const copy = overlay.lessons[lesson.id];
-        check(copy, 'Missing Foundations lesson ' + lesson.id);
+        check(copy, 'Missing ' + stage + ' lesson ' + lesson.id);
         if (!copy) continue;
         check(pair(copy.title) && pair(copy.objective) && pair(copy.completion), lesson.id + ' requires presentation.');
         check(keysMatch(copy.exercises, lesson.exercises.map(({ id }) => id)), lesson.id + ' exercise IDs drifted.');
         check(keysMatch(copy.checkpoints, lesson.steps.filter((step) => step.kind === 'checkpoint').map(({ id }) => id)), lesson.id + ' checkpoint IDs drifted.');
         for (const step of lesson.steps) {
+          if (scope && step.kind === 'checkpoint') {
+            const checkpoint = copy.checkpoints[step.id] ?? {};
+            check(pair(checkpoint.heading) && pair(checkpoint.instruction), step.id + ' requires checkpoint labels.');
+            check(keysMatch(checkpoint.routes, Object.values(step.routes ?? {}).flatMap((route) => route.id ? [route.id] : [])), step.id + ' route labels drifted.');
+            check(keysMatch(checkpoint.repairs, Object.keys(step.visitorRepairs ?? {})) &&
+              keysMatch(checkpoint.repairLabels, Object.keys(step.visitorRepairs ?? {})), step.id + ' repair references drifted.');
+            check(keysMatch(checkpoint.facts, Object.keys(step.facts ?? {})), step.id + ' disclosed reply references drifted.');
+            for (const [id, source] of Object.entries(step.facts ?? {})) {
+              const reply = source.slice(source.indexOf(': ') + 2);
+              const label = checkpoint.facts?.[id];
+              check(pair(label) && Object.values(label).every((text) => text.endsWith(': ' + reply)),
+                id + ' changed the fare, place or wording of an original Swedish reply.');
+              replies++;
+            }
+            for (const id of Object.keys(step.visitorRepairs ?? {})) {
+              check(pair(checkpoint.repairs?.[id]) && pair(checkpoint.repairLabels?.[id]), id + ' requires repair text.');
+              repairs++;
+            }
+          }
+          if (step.kind === 'spoken_note') references.add(step.id);
           if (!step.blocks) continue;
           check(keysMatch(copy.blocks[step.id], step.blocks.map(({ id }) => id)), step.id + ' block IDs drifted.');
           for (const block of step.blocks) {
-            check(typeof block.id === 'string' && pair(copy.blocks[step.id]?.[block.id]?.text), step.id + ' requires localised prose for ' + block.id);
-            const examples = copy.blocks[step.id]?.[block.id]?.exampleGlosses;
+            const presentation = copy.blocks[step.id]?.[block.id];
+            const translated = block.kind === 'example'
+              ? !presentation?.text && (!block.translation || pair(presentation?.translation))
+              : pair(presentation?.text);
+            if (block.kind === 'example' && block.translation) translations++;
+            check(typeof block.id === 'string' && translated, step.id + ' requires localised prose for ' + block.id);
+            const examples = presentation?.exampleGlosses;
             if (examples) {
               glosses += Object.keys(examples.counterparts).length;
               for (const locale of ['en', 'sv', 'fi']) {
@@ -54,20 +101,33 @@ function checkFoundationsLocalisation(root = path.resolve(__dirname, '../..'), u
           const item = copy.exercises[exercise.id];
           if (!item) continue;
           check(pair(item.instruction), exercise.id + ' requires translated instructions.');
+          instructions++;
+          if (item.retainedEnglishCue) retainedCues.push(exercise.id);
+          if (item.stimulus) {
+            stimuli++;
+            check(typeof exercise.stimulus === 'string' && pair(item.stimulus) &&
+              Object.values(item.stimulus).every((text) => clocks(text) === clocks(exercise.stimulus)),
+              exercise.id + ' has an invalid stimulus translation or changed a clock time.');
+          } else if (exercise.stimulus) protectedStimuli++;
+          protectedChoices += (exercise.choices?.length ?? 0) - Object.keys(item.choices ?? {}).length;
+          choices += Object.keys(item.choices ?? {}).length;
           if (item.cue) {
             cues++;
-            check(exercise.prompt.includes('“' + item.cue.english + '”') &&
+            check((exercise.prompt.includes('“' + item.cue.english + '”') ||
+              (scope && exercise.prompt === item.cue.english)) &&
               item.cue.english !== item.cue.finnish && pair(item.cueInstruction) &&
-              !exercise.accepted.some((answer) => answer.toLowerCase() === item.cue.finnish.toLowerCase()),
+              !(exercise.accepted ?? []).some((answer) => answer.toLowerCase() === item.cue.finnish.toLowerCase()),
             exercise.id + ' has an invalid Finnish cue.');
           }
           for (const [id, label] of Object.entries(item.choices ?? {})) {
             check(exercise.choices?.some((choice) => choice.id === id) && pair(label), exercise.id + ' has an invalid option translation.');
           }
           for (const [id, text] of Object.entries(item.pairs ?? {})) {
+            matchingFields += Object.keys(text).length;
             check(exercise.pairs?.some((pair) => pair.id === id) && Object.values(text).every(pair), exercise.id + ' has an invalid pair translation.');
           }
           for (const [kind, field] of Object.entries(item.feedback ?? {})) {
+            feedback += typeof exercise.feedback[kind] === 'string' ? 1 : Object.keys(field).length;
             check(exercise.feedback[kind] !== undefined, exercise.id + ' has an invalid feedback field.');
             if (typeof exercise.feedback[kind] === 'string') check(pair(field), exercise.id + ' has invalid feedback copy.');
             else for (const [key, value] of Object.entries(field))
@@ -80,13 +140,38 @@ function checkFoundationsLocalisation(root = path.resolve(__dirname, '../..'), u
     check(keysMatch(overlay.lessons, expectedLessons) && expectedLessons.length === summary.lessons, unit + ' lesson IDs drifted.');
     check(cues === summary.translationCues, unit + ' Finnish cue total drifted.');
     check(glosses === summary.separatedExampleGlosses, unit + ' example gloss total drifted.');
+    if (scope) {
+      for (const [label, count] of Object.entries({
+        translatedExampleGlosses: translations, localisedStimuli: stimuli, localisedChoiceLabels: choices,
+        localisedRepairs: repairs, captionedSwedishReplies: replies, canonicalChoiceLabels: protectedChoices,
+        canonicalStimuli: protectedStimuli, exercises: instructions, translatedFeedbackFields: feedback,
+        translatedMatchingFields: matchingFields,
+      })) check(count === summary[label], unit + ' ' + label + ' total drifted.');
+      check(Object.entries(overlay.references).every(([id, reference]) => id.startsWith('grammar.') ? pair(reference.meaning) : pair(reference.title)),
+        unit + ' requires bilingual Library reference presentation.');
+      check(keysMatch(overlay.references, [...references]), unit + ' Library references drifted.');
+      const reportCount = Object.values(overlay.report ?? {});
+      check(reportCount.length === summary.reportCapabilities && reportCount.every(pair), unit + ' report coverage drifted.');
+      check(retainedCues.every((id) => typeof coverage.intentionallyRetainedEnglishCues[id] === 'string') &&
+        retainedCues.length === summary.retainedEnglishCues, unit + ' requires a justification for each retained English cue.');
+    }
   }
   return errors;
 }
 
-module.exports = { checkFoundationsLocalisation };
+function checkFoundationsLocalisation(root, units) {
+  return checkSwedishA1Localisation('foundations', root, units);
+}
+
+function checkExtensionLocalisation(root, units) {
+  return checkSwedishA1Localisation('extension', root, units);
+}
+
+module.exports = { checkFoundationsLocalisation, checkExtensionLocalisation };
 if (require.main === module) {
-  const errors = checkFoundationsLocalisation(undefined, process.argv.slice(2));
+  const args = process.argv.slice(2);
+  const check = args[0] === '--extension' ? checkExtensionLocalisation : checkFoundationsLocalisation;
+  const errors = check(undefined, args.filter((arg) => arg !== '--extension'));
   for (const error of errors) process.stderr.write(error + '\n');
   if (errors.length) process.exitCode = 1;
 }

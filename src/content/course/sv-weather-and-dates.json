@@ -379,17 +379,20 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "Forecasts often use short labels. Read regn for rain and sol for sunshine. Väder and vädret both refer to weather."
+              "text": "Forecasts often use short labels. Read regn for rain and sol for sunshine. Väder and vädret both refer to weather.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "Väder · fredag: regn. Lördag: sol.",
-              "translation": "Weather · Friday: rain. Saturday: sunshine."
+              "translation": "Weather · Friday: rain. Saturday: sunshine.",
+              "id": "example-vader-fredag-regn-lordag-sol"
             },
             {
               "kind": "example",
               "text": "Vädret på fredag.",
-              "translation": "The weather on Friday."
+              "translation": "The weather on Friday.",
+              "id": "example-vadret-pa-fredag"
             }
           ],
           "linked": [
@@ -410,22 +413,26 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "In these weather statements, det is the subject. Use varmt or kallt in the pattern Det är … . Blir means “will be” in the supplied example."
+              "text": "In these weather statements, det is the subject. Use varmt or kallt in the pattern Det är … . Blir means “will be” in the supplied example.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "Det är kallt på fredag.",
-              "translation": "It’s cold on Friday."
+              "translation": "It’s cold on Friday.",
+              "id": "example-det-ar-kallt-pa-fredag"
             },
             {
               "kind": "example",
               "text": "På lördag blir det varmt.",
-              "translation": "It will be warm on Saturday."
+              "translation": "It will be warm on Saturday.",
+              "id": "example-pa-lordag-blir-det-varmt"
             },
             {
               "kind": "example",
               "text": "Det är varmt på lördag.",
-              "translation": "It’s warm on Saturday."
+              "translation": "It’s warm on Saturday.",
+              "id": "example-det-ar-varmt-pa-lordag"
             }
           ],
           "linked": [
@@ -870,27 +877,32 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "Name the day of a month using the appropriate ordinal. The calendar today uses day 1, 2 or 3. Nästa appears in a label meaning next."
+              "text": "Name the day of a month using the appropriate ordinal. The calendar today uses day 1, 2 or 3. Nästa appears in a label meaning next.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "den första",
-              "translation": "the first"
+              "translation": "the first",
+              "id": "example-den-forsta"
             },
             {
               "kind": "example",
               "text": "den andra",
-              "translation": "the second"
+              "translation": "the second",
+              "id": "example-den-andra"
             },
             {
               "kind": "example",
               "text": "den tredje",
-              "translation": "the third"
+              "translation": "the third",
+              "id": "example-den-tredje"
             },
             {
               "kind": "example",
               "text": "Nästa tid",
-              "translation": "Next time slot"
+              "translation": "Next time slot",
+              "id": "example-nasta-tid"
             }
           ],
           "linked": [
@@ -920,22 +932,26 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "Now add the month. Den plus an ordinal and a month specifies the day. I plus the month can give a broader period. Months are normally written with a lower-case initial in these dates."
+              "text": "Now add the month. Den plus an ordinal and a month specifies the day. I plus the month can give a broader period. Months are normally written with a lower-case initial in these dates.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "Vi ses den tredje juni.",
-              "translation": "We’re meeting on the third of June."
+              "translation": "We’re meeting on the third of June.",
+              "id": "example-vi-ses-den-tredje-juni"
             },
             {
               "kind": "example",
               "text": "Jag var där i maj.",
-              "translation": "I was there in May."
+              "translation": "I was there in May.",
+              "id": "example-jag-var-dar-i-maj"
             },
             {
               "kind": "example",
               "text": "Nästa tid: den andra maj.",
-              "translation": "Next time slot: the second of May."
+              "translation": "Next time slot: the second of May.",
+              "id": "example-nasta-tid-den-andra-maj"
             }
           ],
           "linked": [
@@ -1447,22 +1463,26 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "Start from forms you already know. Här is here for the person speaking, där is there, and hemma is at home. Inne is inside and ute is outside. In the present, väntar says someone is waiting."
+              "text": "Start from forms you already know. Här is here for the person speaking, där is there, and hemma is at home. Inne is inside and ute is outside. In the present, väntar says someone is waiting.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "Jag är inne.",
-              "translation": "I’m inside."
+              "translation": "I’m inside.",
+              "id": "example-jag-ar-inne"
             },
             {
               "kind": "example",
               "text": "Jag är ute.",
-              "translation": "I’m outside."
+              "translation": "I’m outside.",
+              "id": "example-jag-ar-ute"
             },
             {
               "kind": "example",
               "text": "Lo väntar där.",
-              "translation": "Lo is waiting there."
+              "translation": "Lo is waiting there.",
+              "id": "example-lo-vantar-dar"
             }
           ],
           "linked": [
@@ -1781,22 +1801,26 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "Read the positions first. Choose här, där or hemma for a location. Use hit towards the speaker’s place, dit towards another place, and hem towards home."
+              "text": "Read the positions first. Choose här, där or hemma for a location. Use hit towards the speaker’s place, dit towards another place, and hem towards home.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "You are at the community room. Noor is at the station. Kan du komma hit?",
-              "translation": "Can you come here, to the community room?"
+              "translation": "Can you come here, to the community room?",
+              "id": "example-you-are-at-the-community-room-noor-is-at-the-station-kan-du-komm"
             },
             {
               "kind": "example",
               "text": "You are at the station. Noor is at the community room. Jag kommer dit.",
-              "translation": "I’m coming there, to the community room."
+              "translation": "I’m coming there, to the community room.",
+              "id": "example-you-are-at-the-station-noor-is-at-the-community-room-jag-kommer"
             },
             {
               "kind": "example",
               "text": "Jag är hemma. Vi går hem nu.",
-              "translation": "I’m at home. We’re going home now."
+              "translation": "I’m at home. We’re going home now.",
+              "id": "example-jag-ar-hemma-vi-gar-hem-nu"
             }
           ],
           "linked": [
@@ -1822,17 +1846,20 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "Recognise these movement instructions in writing. You can compare them with the static ute and inne."
+              "text": "Recognise these movement instructions in writing. You can compare them with the static ute and inne.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "Gå in!",
-              "translation": "Go inside!"
+              "translation": "Go inside!",
+              "id": "example-ga-in"
             },
             {
               "kind": "example",
               "text": "Gå ut!",
-              "translation": "Go outside!"
+              "translation": "Go outside!",
+              "id": "example-ga-ut"
             }
           ],
           "linked": [
@@ -2174,12 +2201,14 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "Send the factual weather reason first if useful. Give the new date and place in a second sentence."
+              "text": "Send the factual weather reason first if useful. Give the new date and place in a second sentence.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "Det är kallt i maj. Vi ses inne den tredje juni.",
-              "translation": "It’s cold in May. We’ll meet inside on the third of June."
+              "translation": "It’s cold in May. We’ll meet inside on the third of June.",
+              "id": "example-det-ar-kallt-i-maj-vi-ses-inne-den-tredje-juni"
             }
           ],
           "linked": [

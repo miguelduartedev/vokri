@@ -424,22 +424,26 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "The road and the park are the two landmarks. Use nära for near and utanför for outside. Read bakom as behind and framför as in front of."
+              "text": "The road and the park are the two landmarks. Use nära for near and utanför for outside. Read bakom as behind and framför as in front of.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "En park → parken. En väg → vägen.",
-              "translation": "A park → the park. A road → the road."
+              "translation": "A park → the park. A road → the road.",
+              "id": "example-en-park-parken-en-vag-vagen"
             },
             {
               "kind": "example",
               "text": "Rummet ligger nära parken.",
-              "translation": "The room is near the park."
+              "translation": "The room is near the park.",
+              "id": "example-rummet-ligger-nara-parken"
             },
             {
               "kind": "example",
               "text": "Cykeln står bakom stationen. Bussen står framför stationen.",
-              "translation": "The bicycle is behind the station. The bus is in front of the station."
+              "translation": "The bicycle is behind the station. The bus is in front of the station.",
+              "id": "example-cykeln-star-bakom-stationen-bussen-star-framfor-stationen"
             }
           ],
           "linked": [
@@ -467,17 +471,20 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "You already know what happens when you put the time first. A whole location group can also occupy the first position. Put the finite verb next, then the subject in these place-first statements."
+              "text": "You already know what happens when you put the time first. A whole location group can also occupy the first position. Put the finite verb next, then the subject in these place-first statements.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "Liv väntar utanför stationen.",
-              "translation": "Liv is waiting outside the station."
+              "translation": "Liv is waiting outside the station.",
+              "id": "example-liv-vantar-utanfor-stationen"
             },
             {
               "kind": "example",
               "text": "Utanför stationen väntar Liv.",
-              "translation": "Outside the station, Liv is waiting."
+              "translation": "Outside the station, Liv is waiting.",
+              "id": "example-utanfor-stationen-vantar-liv"
             }
           ],
           "linked": [
@@ -858,32 +865,38 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "Use Var ligger …? to ask where a place is. Use Hur kommer jag till …? to ask how to get there. Till points towards the destination. Use till höger and till vänster for turns. Förbi means past a landmark in the written reply."
+              "text": "Use Var ligger …? to ask where a place is. Use Hur kommer jag till …? to ask how to get there. Till points towards the destination. Use till höger and till vänster for turns. Förbi means past a landmark in the written reply.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "Var ligger stationen?",
-              "translation": "Where is the station?"
+              "translation": "Where is the station?",
+              "id": "example-var-ligger-stationen"
             },
             {
               "kind": "example",
               "text": "Hur kommer jag till parken?",
-              "translation": "How do I get to the park?"
+              "translation": "How do I get to the park?",
+              "id": "example-hur-kommer-jag-till-parken"
             },
             {
               "kind": "example",
               "text": "Var ska vi vänta?",
-              "translation": "Where should we wait?"
+              "translation": "Where should we wait?",
+              "id": "example-var-ska-vi-vanta"
             },
             {
               "kind": "example",
               "text": "Gå förbi parken. Gå till vänster.",
-              "translation": "Go past the park. Go left."
+              "translation": "Go past the park. Go left.",
+              "id": "example-ga-forbi-parken-ga-till-vanster"
             },
             {
               "kind": "example",
               "text": "Till höger.",
-              "translation": "To the right."
+              "translation": "To the right.",
+              "id": "example-till-hoger"
             }
           ],
           "linked": [
@@ -1236,22 +1249,26 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "Rakt fram means straight ahead. Gatan is the street you already have in mind. Read över for across or over and mellan for between."
+              "text": "Rakt fram means straight ahead. Gatan is the street you already have in mind. Read över for across or over and mellan for between.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "Gå rakt fram. Gå sedan till vänster vid parken.",
-              "translation": "Go straight ahead. Then go left at the park."
+              "translation": "Go straight ahead. Then go left at the park.",
+              "id": "example-ga-rakt-fram-ga-sedan-till-vanster-vid-parken"
             },
             {
               "kind": "example",
               "text": "Gå över gatan.",
-              "translation": "Cross the street."
+              "translation": "Cross the street.",
+              "id": "example-ga-over-gatan"
             },
             {
               "kind": "example",
               "text": "Hållplatsen ligger mellan stationen och parken.",
-              "translation": "The stop is between the station and the park."
+              "translation": "The stop is between the station and the park.",
+              "id": "example-hallplatsen-ligger-mellan-stationen-och-parken"
             }
           ],
           "linked": [
@@ -1283,7 +1300,8 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "In everyday conversation, you may hear sen where a written instruction uses sedan (then). That is a different use from sen meaning late."
+              "text": "In everyday conversation, you may hear sen where a written instruction uses sedan (then). That is a different use from sen meaning late.",
+              "id": "explanation"
             }
           ],
           "linked": [],
@@ -1638,17 +1656,20 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "En minut is one minute. Use minuter for more than one. En försening means a delay. Sen here describes someone who is late. Read en timme as one hour."
+              "text": "En minut is one minute. Use minuter for more than one. En försening means a delay. Sen here describes someone who is late. Read en timme as one hour.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "En minut. Tio minuter. En timme.",
-              "translation": "One minute. Ten minutes. One hour."
+              "translation": "One minute. Ten minutes. One hour.",
+              "id": "example-en-minut-tio-minuter-en-timme"
             },
             {
               "kind": "example",
               "text": "En försening. Jag är sen.",
-              "translation": "A delay. I am late."
+              "translation": "A delay. I am late.",
+              "id": "example-en-forsening-jag-ar-sen"
             }
           ],
           "linked": [
@@ -1671,17 +1692,20 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "In these messages om tells how long until a future moment. I tells how long the activity lasts. These short phrases have different purposes."
+              "text": "In these messages om tells how long until a future moment. I tells how long the activity lasts. These short phrases have different purposes.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "Jag kommer om tio minuter.",
-              "translation": "I’ll arrive in ten minutes."
+              "translation": "I’ll arrive in ten minutes.",
+              "id": "example-jag-kommer-om-tio-minuter"
             },
             {
               "kind": "example",
               "text": "Jag väntar här i tio minuter.",
-              "translation": "I’m waiting here for ten minutes."
+              "translation": "I’m waiting here for ten minutes.",
+              "id": "example-jag-vantar-har-i-tio-minuter"
             }
           ],
           "linked": [
@@ -1700,17 +1724,20 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "After måste use the base verb. Say what you need to do before you can arrive."
+              "text": "After måste use the base verb. Say what you need to do before you can arrive.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "Jag måste byta buss.",
-              "translation": "I have to change buses."
+              "translation": "I have to change buses.",
+              "id": "example-jag-maste-byta-buss"
             },
             {
               "kind": "example",
               "text": "Jag är sen, men jag kommer.",
-              "translation": "I’m late, but I’m coming."
+              "translation": "I’m late, but I’m coming.",
+              "id": "example-jag-ar-sen-men-jag-kommer"
             }
           ],
           "linked": [

@@ -90,3 +90,9 @@ export function walkLesson(
   }
   throw Error('Unfinished authored route');
 }
+
+// Localised packages may assign block identifiers without changing their manuscript content.
+export function learningStepWithoutPresentationIds(step: { blocks?: { id?: string }[] }) {
+  if (!step.blocks) return step;
+  return { ...step, blocks: step.blocks.map(({ id: _presentationId, ...block }) => block) };
+}

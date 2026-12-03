@@ -1,4 +1,4 @@
-import { authoredFeedbackFor, foundationsReportLabel } from "@/i18n/authored-course";
+import { authoredFeedbackFor, extensionReportLabel, foundationsReportLabel } from "@/i18n/authored-course";
 import { coursePresentation } from '@/i18n/education';
 import type { Translator } from '@/i18n/messages';
 import { useLocale } from '@/i18n/context';
@@ -173,8 +173,8 @@ function Interaction({
   const ex = exerciseAt(lesson, cp.stepId, cp.child, cp.variant);
   const presentation = coursePresentation(unit, i18n.locale, i18n.counterpart);
   const visibleExercise = ex && presentation.exercise(ex.id);
-  const foundation = presentation.authored?.foundations;
-  const cueLocale = cp.foundationsCounterpart === 'fi-v1' ? 'fi' : 'en';
+  const scopedSwedishA1 = presentation.authored?.scopedSwedishA1;
+  const cueLocale = cp.foundationsCounterpart ? 'fi' : 'en';
   const authoredExercise = ex && presentation.authored?.exercise(ex.id, cueLocale);
   const cue = authoredExercise?.cue ?? ((ex?.cue?.text ?? visibleExercise?.cue)
     ? { text: ex?.cue?.text ?? visibleExercise?.cue, locale: 'en' as const } : undefined);
@@ -187,7 +187,7 @@ function Interaction({
   const response = ex && cp.pending ? course.latest(a, ex.id) : undefined;
   const outcome = response?.outcome;
   const authoredFeedback = ex && response && authoredFeedbackFor(unit, ex, response, i18n.locale);
-  const modelPair = foundation && ex?.kind === 'matching' && outcome?.pair
+  const modelPair = scopedSwedishA1 && ex?.kind === 'matching' && outcome?.pair
     ? ex.pairs.find(({ id }) => id === outcome.pair?.id) : undefined;
   const displayedModel = modelPair
     ? (authoredExercise?.pair(modelPair.id, 'leftText') ?? modelPair.leftText) + ' — ' +
@@ -199,11 +199,13 @@ function Interaction({
   const nextBasket = Object.values(purchaseBaskets ?? {}).find((b) => b.orderExerciseId === ex?.id);
   const currentBasket = ex && purchaseBaskets?.[ex.id];
   const visitorRepairs = step.kind === 'checkpoint' ? step.visitorRepairs : undefined;
-  const nextVisitor = Object.values(visitorRepairs ?? {}).find((repair) => repair.selectionId === ex?.id);
+  const nextVisitorId = Object.keys(visitorRepairs ?? {}).find((id) => visitorRepairs?.[id].selectionId === ex?.id);
+  const nextVisitor = nextVisitorId ? visitorRepairs?.[nextVisitorId] : undefined;
+  const repairedTarget = nextVisitorId && authoredCheckpoint?.repairLabel(nextVisitorId);
   const currentVisitor = ex && visitorRepairs?.[ex.id];
   const replyId = step.kind === 'checkpoint' && ex ? step.repeatableReply?.[ex.id] : undefined;
   const earlierReply = replyId && lesson.exercises.find((e) => e.id === replyId);
-  const repeatedReply = earlierReply && (presentation.authored && !foundation ? earlierReply.stimulus : presentation.authored?.exercise(earlierReply.id, cueLocale)?.instruction ?? earlierReply.prompt);
+  const repeatedReply = earlierReply && (presentation.authored && !scopedSwedishA1 ? earlierReply.stimulus : presentation.authored?.exercise(earlierReply.id, cueLocale)?.instruction ?? earlierReply.prompt);
   const correctedVisitor = currentVisitor && course.latest(a, currentVisitor.selectionId)?.outcome.classification !== 'accepted'
     ? authoredCheckpoint?.repair(ex!.id) ?? currentVisitor.correction : undefined;
   const correctedBasket =
@@ -261,7 +263,7 @@ function Interaction({
   const confidenceDone = unitDone && lesson.id === confidenceExit.lessonId && course.confidenceComplete(unit.language);
   const stageDone = foundationsDone || extensionDone || confidenceDone;
   const stageEvidence = extensionDone
-    ? course.extensionEvidence(unit.language).map((row) => ({ ...row, revisit: false }))
+    ? course.extensionReport(unit.language).map((row) => extensionReportLabel(i18n.locale, row))
     : foundationsDone ? course.foundationsReport(unit.language).map((row) =>
       unit.language === 'sv' ? foundationsReportLabel(i18n.locale, row) : { ...row, revisit: false }) : [];
   const stageLabel = confidenceDone ? t('course.a2FoundationsComplete') : extensionDone ? t('course.a1ExtensionComplete') : t('course.a1FoundationsComplete');
@@ -371,7 +373,7 @@ function Interaction({
               ? (t('common.continueWith') + " ") + nextBasket.basket
               : nextVisitor && outcome?.classification !== 'accepted'
                 ? presentation.authored
-                  ? t('course.continueWithHost', { host: nextVisitor.person })
+                  ? t('course.continueWithHost', { host: repairedTarget ?? nextVisitor.person })
                   : (t('common.continueWith') + " ") + nextVisitor.person
                 : t('action.continue')
         }
@@ -503,7 +505,7 @@ function Interaction({
             <Type>{emphasis(presentation.completion)}</Type>
           )}
           {extensionDone && <Type>{t('course.youCompletedTheSwedishA1ExtensionWritten')}</Type>}
-          {unitDone && <Type>{authoredCompletion?.body ?? copy.body}</Type>}
+          {unitDone && !extensionDone && <Type>{authoredCompletion?.body ?? copy.body}</Type>}
           {confidenceDone && (
             <>
               <Type>{t('course.a2WrittenPathComplete')}</Type>
@@ -612,7 +614,7 @@ function Interaction({
                 ?.filter((id) => step.facts?.[id])
                 .map((id) => (
                   <Type variant="caption" key={id}>
-                    {emphasis(authoredCheckpoint?.fact(id, cueLocale) ?? step.facts![id])}
+                    {emphasis(authoredCheckpoint?.fact(id, unit.stageId === 'stage.a1-everyday' ? i18n.locale : cueLocale) ?? step.facts![id])}
                   </Type>
                 ))}
             </View>
@@ -669,7 +671,7 @@ function Interaction({
               {(authoredExercise?.hint ?? (authoredExercise && ex.hint) ?? visibleExercise?.hint) && !cp.pending && (
                 <Type variant="caption">{authoredExercise?.hint ?? visibleExercise?.hint}</Type>
               )}
-              {ex.stimulus && <Type variant={presentation.authored ? "body" : "section"} accessibilityLanguage={authoredExercise?.stimulus ? foundation ? cueLocale : i18n.locale : presentation.authored && !foundation ? unit.language : undefined}>{emphasis(authoredExercise?.stimulus ?? ex.stimulus)}</Type>}
+              {ex.stimulus && <Type variant={presentation.authored ? "body" : "section"} accessibilityLanguage={authoredExercise?.stimulus ? scopedSwedishA1 ? cueLocale : i18n.locale : presentation.authored && !scopedSwedishA1 ? unit.language : undefined}>{emphasis(authoredExercise?.stimulus ?? ex.stimulus)}</Type>}
               {priceLookup && !cp.pending && (
                 <View style={{ gap: 6 }}>
                   <Button
@@ -714,7 +716,7 @@ function Interaction({
                   cp={cp}
                   act={act}
                   pendingPair={outcome?.pair?.id}
-                  pairLabel={foundation ? authoredExercise?.pair : undefined}
+                  pairLabel={scopedSwedishA1 ? authoredExercise?.pair : undefined}
                   incorrect={
                     outcome?.classification === 'conflict' && response?.raw
                       ? pairAnswer.parse(JSON.parse(response.raw))

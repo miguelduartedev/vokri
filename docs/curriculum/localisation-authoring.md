@@ -18,3 +18,9 @@ For new authored content, group overlays by content identity and preserve the or
 Units 21–22 encode canonical exercises and the corresponding presentation records from their complete manuscripts. Give each teaching block and self-assessment item an ID. Bind prompt, feedback, options, source captions and checklist copy to the semantic exercise or block ID. For an explicit response correction, use the same answer key the existing evaluator uses. Preserve target-language choices and source material as authored. Attach any assessment fact card as a separate canonical cue with its language.
 
 The exercise evaluator sees the same canonical task in every locale. Match feedback against its response key for display and retain the saved outcome. Unit and Library labels use their unit, concept or phrase IDs. Catalogue overlays still use canonical word IDs. Tests compare package and presentation parity with the manuscripts and check that all translated IDs resolve.
+
+## L04.2 pattern
+
+For a mixed source, localise only the facts or labels authored in English. Leave every Swedish source line that the learner must interpret as authored. Attach the presentation to the existing exercise ID and keep it behind its original checkpoint boundary. Verify both routes using the source facts and keyed answer before reviewing the wording.
+
+An English prompt that contains a production cue can be presented as a short localised instruction and a separate English or Finnish cue. This applies to quoted cues and to whole English prompts that would reveal the answer if translated into Swedish. The original prompt remains the assessment source. A production cue uses the counterpart recorded when the attempt starts. Record the cue set and any justified English-only cues in the existing coverage check. For scoped senses, include the taught form and original sense with the word ID. Use the existing stage evidence and receipts for translated reports.
