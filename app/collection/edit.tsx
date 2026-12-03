@@ -1,8 +1,9 @@
+import { useLocale } from '@/i18n/context';
 import { cardsRoutes } from '@/navigation/destinations';
 import { useActionAlert } from '@/ui/alert';
 import { Redirect, router, useLocalSearchParams, usePreventRemove } from 'expo-router';
 import { useState, useRef } from 'react';
-import { languages, type LearningLanguage } from '@/domain/languages';
+import { type LearningLanguage } from '@/domain/languages';
 import type { Collection } from '@/learning/store';
 import { useLanguage } from '@/cards/discover-controls';
 import { collectionRoute, useCollectionStore } from '@/cards/collection-controls';
@@ -34,6 +35,7 @@ function Form({
   collection?: Collection;
   picker: boolean;
 }) {
+  const { t, languageName } = useLocale();
   const store = useCollectionStore(),
     [original] = useState(collection),
     [name, setName] = useState(original?.name ?? ''),
@@ -45,8 +47,8 @@ function Form({
   const unguard = usePreventRemove(
     !saved && (name !== (original?.name ?? '') || description !== (original?.description ?? '')),
     ({ repeat }) =>
-      alert('Discard changes?', 'Your unsaved collection details will be lost.', [
-        { text: 'Keep editing', style: 'cancel' },
+      alert(t('collection.discardChanges'), t('collection.yourUnsavedCollectionDetailsWillBeLost'), [
+        { text: t('collection.keepEditing'), style: 'cancel' },
         {
           text: 'Discard',
           style: 'destructive',
@@ -71,32 +73,32 @@ function Form({
       setError(
         e instanceof Error && /^(Enter a collection|A collection|This collection)/.test(e.message)
           ? e.message
-          : 'Could not save. Your text is still here.',
+          : t('collection.couldNotSaveYourTextIsStill'),
       );
     }
   }
   return (
     <PersonalPage
-      title={original ? 'Edit collection' : 'New collection'}
-      language={languages[language].name}
+      title={original ? t('myWords.editCollection') : t('collection.newCollection')}
+      language={languageName(language)}
     >
-      <Type variant="eyebrow">PERSONAL COLLECTION</Type>
-      <Type variant="display">{original ? 'Edit collection.' : 'Give these words a place.'}</Type>
-      <Field label="Collection name" value={name} onChangeText={setName} />
+      <Type variant="eyebrow">{t('collection.personalCollection')}</Type>
+      <Type variant="display">{original ? t('collection.editCollection') : t('collection.giveTheseWordsAPlace')}</Type>
+      <Field label={t('collection.collectionName')} value={name} onChangeText={setName} />
       <Field
         multiline
-        label="Description (optional)"
+        label={t('collection.descriptionOptional')}
         value={description}
         onChangeText={setDescription}
       />
       <Surface>
-        <Type variant="caption">Organizing words keeps your study progress and review dates.</Type>
+        <Type variant="caption">{t('collection.organizingWordsKeepsYourStudyProgressAnd')}</Type>
       </Surface>
       {!!error && <Type accessibilityRole="alert">{error}</Type>}
-      <Button label={original ? 'Save changes' : 'Create collection'} onPress={save} />
+      <Button label={original ? t('collection.saveChanges') : 'Create collection'} onPress={save} />
       <Button
         variant="secondary"
-        label="Cancel"
+        label={t('myWords.cancel')}
         onPress={() =>
           router.canGoBack() ? router.back() : router.replace(cardsRoutes.collections)
         }

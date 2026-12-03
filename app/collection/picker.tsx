@@ -1,10 +1,11 @@
+import { useLocale } from '@/i18n/context';
 import { cardsRoutes } from '@/navigation/destinations';
 import { useActionAlert } from '@/ui/alert';
 import { Redirect, router, useLocalSearchParams, usePreventRemove } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { FlatList, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { languages, type LearningLanguage } from '@/domain/languages';
+import { type LearningLanguage } from '@/domain/languages';
 import { browseVocabulary } from '@/domain/vocabulary/catalogue';
 import { searchEntries, searchKey } from '@/domain/learning/personal';
 import { useLanguage } from '@/cards/discover-controls';
@@ -45,6 +46,7 @@ function Picker({
   wordId?: string;
   subject: string;
 }) {
+  const { t, languageName } = useLocale();
   const store = useCollectionStore(),
     { colors } = useTheme(),
     { run, error } = useLearningAction();
@@ -52,8 +54,8 @@ function Picker({
   const [query, setQuery] = useState(''),
     [changes, setChanges] = useState(new Map<string, boolean>());
   const unguard = usePreventRemove(changes.size > 0, ({ repeat }) =>
-    alert('Discard membership changes?', 'Your previous selection will be kept.', [
-      { text: 'Keep choosing', style: 'cancel' },
+    alert(t('collection.discardMembershipChanges'), t('collection.yourPreviousSelectionWillBeKept'), [
+      { text: t('collection.keepChoosing'), style: 'cancel' },
       {
         text: 'Discard',
         style: 'destructive',
@@ -82,7 +84,7 @@ function Picker({
             .map((c) => ({
               id: c.id,
               name: c.name,
-              detail: c.count + (c.count === 1 ? ' item' : ' items'),
+              detail: c.count + (c.count === 1 ? (" " + t('collection.item')) : (" " + t('collection.items'))),
             })),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [query, collectionId, language, store, revision],
@@ -110,7 +112,7 @@ function Picker({
       style={{ flex: 1, backgroundColor: colors.background, paddingHorizontal: 24, gap: 10 }}
     >
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
-        <Control accessibilityLabel="Back" onPress={back}>
+        <Control accessibilityLabel={t('action.back')} onPress={back}>
           <Icon name="back" tint={colors.ink} />
         </Control>
         <Type variant="label" style={{ flex: 1 }}>
@@ -125,19 +127,18 @@ function Picker({
         ListHeaderComponent={
           <View style={{ gap: 12 }}>
             <Type variant="eyebrow">
-              {languages[language].name.toUpperCase()} / COLLECTION MEMBERSHIP
-            </Type>
-            <Type variant="display">{collectionId ? 'Add items.' : 'Choose collections.'}</Type>
-            <Type variant="caption">Select or clear memberships. Study enrolment is separate.</Type>
+              {languageName(language).toUpperCase()}{" " + t('collection.collectionMembership')}</Type>
+            <Type variant="display">{collectionId ? t('collection.addItems') : t('collection.chooseCollections')}</Type>
+            <Type variant="caption">{t('collection.editMembership')}</Type>
             <Field
-              label={collectionId ? 'Find vocabulary' : 'Find collections'}
+              label={collectionId ? t('collection.findVocabulary') : t('collection.findCollections')}
               value={query}
               onChangeText={setQuery}
             />
             {!collectionId && (
               <Button
                 variant="secondary"
-                label="Create a collection"
+                label={t('collection.createCollection')}
                 onPress={() =>
                   router.push({ pathname: '/collection/edit', params: { language, picker: '1' } })
                 }
@@ -146,7 +147,7 @@ function Picker({
           </View>
         }
         ListEmptyComponent={
-          <Type>{query ? 'No matches.' : 'Create a collection to organize this entry.'}</Type>
+          <Type>{query ? t('collection.noMatches') : 'Create a collection to organize this entry.'}</Type>
         }
         renderItem={({ item }) => (
           <CheckRow
@@ -160,10 +161,9 @@ function Picker({
       {!!error && <Type accessibilityRole="alert">{error}</Type>}
       <View style={{ paddingBottom: 8, gap: 6 }}>
         <Type variant="caption" accessibilityLiveRegion="polite">
-          {selectedIds.size} selected
-        </Type>
+          {selectedIds.size}{" " + t('collection.selected')}</Type>
         <Button
-          label="Save membership"
+          label={t('collection.saveMembership')}
           onPress={() =>
             run(() => {
               if (changes.size)

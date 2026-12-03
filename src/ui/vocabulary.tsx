@@ -1,9 +1,16 @@
+import { topicLabel, tierLabel } from '@/i18n/taxonomy';
+import { vocabularyPresentation } from '@/i18n/education';
+import { translator, type Translator } from '@/i18n/messages';
+import { useLocale } from '@/i18n/context';
 import { memo, useState } from 'react';
 import { View } from 'react-native';
-import { languages } from '../domain/languages';
 import type { VocabularyItem } from '../domain/vocabulary/schema';
 import { Control, Icon, Surface, Type } from './primitives';
 import { useTheme } from './theme';
+
+function partOfSpeechLabel(pos: VocabularyItem['partOfSpeech'], t: Translator['t']) {
+  return t(`pos.${pos}`);
+}
 
 export const VocabularyRow = memo(function VocabularyRow({
   item,
@@ -14,16 +21,18 @@ export const VocabularyRow = memo(function VocabularyRow({
   onOpen: (item: VocabularyItem) => void;
   inStudy?: boolean;
 }) {
+  const { t, counterpart, locale } = useLocale();
   const { colors } = useTheme();
+  const { meaning, meaningLocale } = vocabularyPresentation(item, counterpart, locale);
   return (
     <Control
       accessibilityLabel={
         item.displayForm +
         ', ' +
-        item.english +
+        meaning +
         ', ' +
-        item.partOfSpeech +
-        (inStudy ? ', In study' : '')
+        partOfSpeechLabel(item.partOfSpeech, t) +
+        (inStudy ? t('vocabulary.inStudy') : '')
       }
       onPress={() => onOpen(item)}
       style={{
@@ -40,8 +49,9 @@ export const VocabularyRow = memo(function VocabularyRow({
       <View style={{ flex: 1, gap: 4 }}>
         <Type variant="section">{item.displayForm}</Type>
         <Type variant="caption" color={colors.secondary}>
-          {item.english} · {item.partOfSpeech}
-          {inStudy && ' · In study'}
+          {meaning} · {partOfSpeechLabel(item.partOfSpeech, t)}
+          {counterpart !== meaningLocale && (' · ' + t('language.fallback'))}
+          {inStudy && (' '+ t('vocabulary.inStudy2'))}
         </Type>
       </View>
       <Icon name="right" tint={colors.secondary} />
@@ -68,45 +78,45 @@ function definedForms(rows: [label: string, value: string | undefined][]): FormR
   return rows.filter((row): row is FormRow => row[1] !== undefined);
 }
 
-function finnishForms(item: FinnishItem): FormRow[] {
+function finnishForms(item: FinnishItem, t = translator('en').t): FormRow[] {
   const forms = item.morphology;
   if (!forms) return [];
   switch (forms.kind) {
     case 'nominal':
       return definedForms([
-        ['Genitive', forms.genitive],
-        ['Partitive', forms.partitive],
-        ['Plural', forms.plural],
-        ['Plural genitive', forms.pluralGenitive],
-        ['Plural partitive', forms.pluralPartitive],
-        ['In', forms.inessive],
-        ['Into', forms.illative],
-        ['Out of', forms.elative],
-        ['At / on', forms.adessive],
-        ['To / onto', forms.allative],
-        ['From', forms.ablative],
-        ['Comparative', forms.comparative],
-        ['Superlative', forms.superlative],
-        ['Consonant gradation', forms.gradation],
+        [t('vocabulary.genitive'), forms.genitive],
+        [t('vocabulary.partitive'), forms.partitive],
+        [t('vocabulary.plural'), forms.plural],
+        [t('vocabulary.pluralGenitive'), forms.pluralGenitive],
+        [t('vocabulary.pluralPartitive'), forms.pluralPartitive],
+        [t('vocabulary.inessive'), forms.inessive],
+        [t('vocabulary.illative'), forms.illative],
+        [t('vocabulary.outOf'), forms.elative],
+        [t('vocabulary.atOn'), forms.adessive],
+        [t('vocabulary.toOnto'), forms.allative],
+        [t('vocabulary.ablative'), forms.ablative],
+        [t('vocabulary.comparative'), forms.comparative],
+        [t('vocabulary.superlative'), forms.superlative],
+        [t('vocabulary.consonantGradation'), forms.gradation],
       ]);
     case 'verb':
       return definedForms([
-        ['Present (minä)', forms.present1],
-        ['Present (third person)', forms.present3],
-        ['Past (minä)', forms.past1],
-        ['Past (third person)', forms.past3],
-        ['Present negative', forms.negative],
-        ['Past participle', forms.pastParticiple],
-        ['Verb type', forms.verbType?.toString()],
-        ['Consonant gradation', forms.gradation],
+        [t('vocabulary.presentFirst'), forms.present1],
+        [t('vocabulary.presentThirdPerson'), forms.present3],
+        [t('vocabulary.pastFirst'), forms.past1],
+        [t('vocabulary.pastThirdPerson'), forms.past3],
+        [t('vocabulary.presentNegative'), forms.negative],
+        [t('vocabulary.pastParticiple'), forms.pastParticiple],
+        [t('vocabulary.verbType'), forms.verbType?.toString()],
+        [t('vocabulary.consonantGradation'), forms.gradation],
       ]);
     case 'pronoun':
       return definedForms([
-        ['Genitive', forms.genitive],
-        ['Partitive', forms.partitive],
-        ['Total object', forms.object],
-        ['At / on', forms.adessive],
-        ['To', forms.allative],
+        [t('vocabulary.genitive'), forms.genitive],
+        [t('vocabulary.partitive'), forms.partitive],
+        [t('vocabulary.totalObject'), forms.object],
+        [t('vocabulary.atOn'), forms.adessive],
+        [t('vocabulary.allative'), forms.allative],
       ]);
     case 'negativeVerb':
       return [
@@ -121,9 +131,10 @@ function finnishForms(item: FinnishItem): FormRow[] {
 }
 
 export function FinnishCatalogueForms({ item }: { item: FinnishItem }) {
+  const { t } = useLocale();
   const [expanded, setExpanded] = useState(false);
   const { colors } = useTheme();
-  const forms = finnishForms(item);
+  const forms = finnishForms(item, t);
   const hasMore = forms.length > 3 || !!item.notes || !!item.spokenForms;
   if (!forms.length && !hasMore) return null;
   return (
@@ -140,7 +151,7 @@ export function FinnishCatalogueForms({ item }: { item: FinnishItem }) {
           style={{ alignSelf: 'flex-start' }}
         >
           <Type variant="label" color={colors.action}>
-            {expanded ? 'Hide forms and usage' : 'More forms and usage'}
+            {expanded ? t('vocabulary.hideFormsAndUsage') : t('vocabulary.moreFormsAndUsage')}
           </Type>
         </Control>
       )}
@@ -152,12 +163,12 @@ export function FinnishCatalogueForms({ item }: { item: FinnishItem }) {
             </Type>
           ))}
           {item.spokenForms && (
-            <Section title="SPOKEN FINNISH">
+            <Section title={t('vocabulary.spokenFinnish')}>
               <Type variant="caption">{item.spokenForms}</Type>
             </Section>
           )}
           {item.notes && (
-            <Section title="USAGE NOTE">
+            <Section title={t('vocabulary.usageNote')}>
               <Type variant="caption">{item.notes}</Type>
             </Section>
           )}
@@ -167,36 +178,39 @@ export function FinnishCatalogueForms({ item }: { item: FinnishItem }) {
   );
 }
 
-export function suppliedForms(item: VocabularyItem) {
+export function suppliedForms(item: VocabularyItem, t = translator('en').t) {
   const swedish = item.languageId === 'sv' ? item : undefined;
   return [
-    ['Gender', swedish?.noun?.gender],
-    ['Definite singular', swedish?.noun?.definiteSingular],
-    ['Indefinite plural', swedish?.noun?.indefinitePlural],
-    ['Definite plural', swedish?.noun?.definitePlural],
-    ['Present', swedish?.verb?.present],
-    ['Preterite', swedish?.verb?.past],
-    ['Supine', swedish?.verb?.supine],
-    ['Neuter', swedish?.adjective?.neuter],
-    ['Plural', swedish?.adjective?.plural],
+    [t('vocabulary.gender'), swedish?.noun?.gender],
+    [t('vocabulary.definiteSingular'), swedish?.noun?.definiteSingular],
+    [t('vocabulary.indefinitePlural'), swedish?.noun?.indefinitePlural],
+    [t('vocabulary.definitePlural'), swedish?.noun?.definitePlural],
+    [t('vocabulary.present'), swedish?.verb?.present],
+    [t('vocabulary.preterite'), swedish?.verb?.past],
+    [t('vocabulary.supine'), swedish?.verb?.supine],
+    [t('vocabulary.neuter'), swedish?.adjective?.neuter],
+    [t('vocabulary.plural'), swedish?.adjective?.plural],
   ].filter(([, value]) => value);
 }
 
 export function VocabularyDetail({ item }: { item: VocabularyItem }) {
+  const { t, locale, counterpart, languageName } = useLocale();
   const { colors } = useTheme();
-  const forms = item.languageId === 'fi' ? finnishForms(item) : suppliedForms(item);
+  const presentation = vocabularyPresentation(item, counterpart, locale);
+  const forms = item.languageId === 'fi' ? finnishForms(item, t) : suppliedForms(item, t);
   return (
     <Surface style={{ padding: 20, gap: 18 }}>
       <Type variant="eyebrow" color={colors.secondary}>
-        {languages[item.languageId].name.toUpperCase()} / {item.partOfSpeech.toUpperCase()}
+        {languageName(item.languageId).toUpperCase()} / {partOfSpeechLabel(item.partOfSpeech, t).toUpperCase()}
       </Type>
       <Type accessibilityRole="header" variant="display" style={{ fontSize: 42, lineHeight: 47 }}>
         {item.displayForm}
       </Type>
-      <Type variant="section">{item.english}</Type>
+      <Type variant="section" accessibilityLanguage={presentation.meaningLocale}>{presentation.meaning}</Type>
+      {presentation.meaningLocale !== counterpart && <Type variant="caption">{t('language.fallback')}</Type>}
       <View style={{ height: 1, backgroundColor: colors.border }} />
       {forms.length > 0 && (
-        <Section title="FORMS">
+        <Section title={t('vocabulary.forms')}>
           {forms.map(([label, value]) => (
             <Type key={label}>
               {label} · {value}
@@ -205,24 +219,24 @@ export function VocabularyDetail({ item }: { item: VocabularyItem }) {
         </Section>
       )}
       {item.example && (
-        <Section title="IN CONTEXT">
+        <Section title={t('vocabulary.inContext')}>
           <Type>{item.example.learning}</Type>
-          <Type color={colors.secondary}>{item.example.english}</Type>
+          <Type color={colors.secondary}>{presentation.example}{presentation.exampleLocale !== counterpart && (' · ' + t('language.fallback'))}</Type>
         </Section>
       )}
       {item.spokenForms && (
-        <Section title={item.languageId === 'fi' ? 'SPOKEN FINNISH' : 'SPOKEN FORMS'}>
+        <Section title={item.languageId === 'fi' ? t('vocabulary.spokenFinnish') : t('vocabulary.spokenForms')}>
           <Type>{item.spokenForms}</Type>
         </Section>
       )}
-      {item.notes && (
-        <Section title="USAGE NOTE">
-          <Type>{item.notes}</Type>
+      {presentation.notes && (
+        <Section title={t('vocabulary.usageNote')}>
+          <Type>{presentation.notes}</Type>
         </Section>
       )}
       <Type variant="caption" color={colors.secondary}>
-        {item.lemma !== item.displayForm ? 'Dictionary lemma · ' + item.lemma + '\n' : ''}
-        {item.topic} · {item.tier}
+        {item.lemma !== item.displayForm ? (t('vocabulary.dictionaryLemma') + " ") + item.lemma + '\n' : ''}
+        {topicLabel(item.topic, t)} · {tierLabel(item.tier, t)}
       </Type>
     </Surface>
   );

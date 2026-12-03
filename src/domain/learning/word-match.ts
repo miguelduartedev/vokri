@@ -24,6 +24,7 @@ const pairSchema = z.strictObject({
   english: label,
   target: label,
   personalRevision: z.int().positive().optional(),
+  translation: z.strictObject({ locale: z.enum(['sv', 'fi']), text: label }).optional(),
 });
 export const matchDeckSchema = z.strictObject({
   version: z.literal(1),
@@ -92,10 +93,12 @@ const glossKeys = (text: string) => {
   );
 };
 
+export const matchGloss = (pair: MatchPair) => pair.translation?.text ?? pair.english;
+
 const keysFor = (pair: MatchPair) => ({
   id: pair.wordId,
   target: normalize(pair.target),
-  glosses: glossKeys(pair.english),
+  glosses: glossKeys(matchGloss(pair)),
 });
 function compatibleKeys(a: ReturnType<typeof keysFor>, b: ReturnType<typeof keysFor>) {
   return (
@@ -119,7 +122,10 @@ export function matchLabels(pair: MatchPair): MatchPair | undefined {
   const sentence = /[.!?]$/u.test(target) && target.split(' ').length > 2;
   if (/[\r\n]/u.test(pair.english + pair.target) || sentence || !fits(english) || !fits(target))
     return;
-  return { ...pair, english, target };
+  if (!pair.translation) return { ...pair, english, target };
+  const text = clean(pair.translation.text);
+  if (!fits(text) || /[\r\n]/u.test(pair.translation.text)) return;
+  return { ...pair, english, target, translation: { ...pair.translation, text } };
 }
 
 export function deduplicatePairs(candidates: MatchPair[]) {
@@ -128,7 +134,7 @@ export function deduplicatePairs(candidates: MatchPair[]) {
   return candidates.filter((pair) => {
     const equivalent = JSON.stringify([
       normalize(pair.target),
-      [...new Set(terms(pair.english))].sort(),
+      [...new Set(terms(matchGloss(pair)))].sort(),
     ]);
     if (ids.has(pair.wordId) || equivalents.has(equivalent)) return false;
     ids.add(pair.wordId);

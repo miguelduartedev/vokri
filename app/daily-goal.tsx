@@ -1,3 +1,4 @@
+import { useLocale } from '@/i18n/context';
 import { router, useFocusEffect } from 'expo-router';
 import { useCallback, useRef, useState } from 'react';
 import {
@@ -11,7 +12,7 @@ import {
   View,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { languageIds, languages } from '@/domain/languages';
+import { languageIds } from '@/domain/languages';
 import { useLearning } from '@/learning/provider';
 import { localDay, parseGoal } from '@/learning/time/calendar';
 import { useDailyGoal } from '@/learning/time/Today';
@@ -20,6 +21,7 @@ import { useTheme } from '@/ui/theme';
 
 const presets = [5, 10, 15, 20, 30, 45, 60] as const;
 export default function DailyGoal() {
+  const { t, languageName } = useLocale();
   const store = useLearning(),
     saved = useDailyGoal();
   const [minutes, setMinutes] = useState(saved ?? 20);
@@ -54,12 +56,12 @@ export default function DailyGoal() {
       store.time.setGoal(localDay(new Date(store.now())), value);
       exit();
     } catch {
-      setError('Your goal could not be saved. Try again.');
+      setError(t('time.yourGoalCouldNotBeSavedTry'));
     }
   }
   function acceptCustom() {
     if (valid === null) {
-      setError('Enter a whole number from 1 to 180.');
+      setError(t('time.enterAWholeNumberFrom1To'));
       input.current?.focus();
       return;
     }
@@ -82,7 +84,7 @@ export default function DailyGoal() {
         >
           <Control
             onPress={cancel}
-            accessibilityLabel={custom ? 'Back to daily learning goal' : 'Cancel'}
+            accessibilityLabel={custom ? t('time.backToDailyLearningGoal') : t('myWords.cancel')}
             style={{
               alignSelf: 'flex-start',
               flexDirection: 'row',
@@ -93,22 +95,22 @@ export default function DailyGoal() {
             }}
           >
             <Icon name="back" tint={colors.ink} />
-            <Type>{custom ? 'Daily learning goal' : 'Cancel'}</Type>
+            <Type>{custom ? t('time.dailyLearningGoal') : t('myWords.cancel')}</Type>
           </Control>
           <View style={{ gap: 12 }}>
             <Type variant="display" accessibilityRole="header">
-              {custom ? 'Custom duration.' : 'Daily learning goal.'}
+              {custom ? t('time.customDuration') : t('time.dailyLearningGoal2')}
             </Type>
             <Type color={colors.secondary}>
               {custom
-                ? 'Enter the time you want to spend on each language every day.'
-                : 'Choose a daily study time for each language.'}
+                ? t('time.enterTheTimeYouWantToSpend')
+                : t('time.chooseADailyStudyTimeForEach')}
             </Type>
           </View>
           {custom ? (
             <>
               <View style={{ gap: 8 }}>
-                <Type variant="label">Minutes per language</Type>
+                <Type variant="label">{t('time.minutesPerLanguage')}</Type>
                 <View
                   style={{
                     flexDirection: 'row',
@@ -129,8 +131,8 @@ export default function DailyGoal() {
                     keyboardType="number-pad"
                     returnKeyType="done"
                     onSubmitEditing={acceptCustom}
-                    accessibilityLabel="Minutes per language"
-                    accessibilityHint={error || '1 to 180 whole minutes per language'}
+                    accessibilityLabel={t('time.minutesPerLanguage')}
+                    accessibilityHint={error || t('time.1180WholeMinutesPerLanguage')}
                     value={raw}
                     onChangeText={(value) => {
                       setRaw(value);
@@ -144,11 +146,9 @@ export default function DailyGoal() {
                       fontFamily: fonts ? 'Inter' : undefined,
                     }}
                   />
-                  <Type color={colors.secondary}>min</Type>
+                  <Type color={colors.secondary}>{t('time.min')}</Type>
                 </View>
-                <Type variant="caption" color={colors.secondary}>
-                  1–180 whole minutes per language
-                </Type>
+                <Type variant="caption" color={colors.secondary}>{t('time.1180WholeMinutesPerLanguage')}</Type>
                 {!!error && (
                   <Type accessibilityRole="alert" accessibilityLiveRegion="polite">
                     {error}
@@ -157,16 +157,15 @@ export default function DailyGoal() {
               </View>
               {valid !== null && (
                 <Type color={colors.secondary}>
-                  {valid} {valid === 1 ? 'minute' : 'minutes'} of Finnish and {valid}{' '}
-                  {valid === 1 ? 'minute' : 'minutes'} of Swedish each day.
-                </Type>
+                  {valid} {valid === 1 ? 'minute' : 'minutes'}{" " + t('time.ofFinnishAnd') + " "}{valid}{' '}
+                  {valid === 1 ? 'minute' : 'minutes'}{" " + t('time.ofSwedishEachDay')}</Type>
               )}
-              <Button label="Use duration" onPress={acceptCustom} />
+              <Button label={t('time.useDuration')} onPress={acceptCustom} />
             </>
           ) : (
             <>
               <View style={{ gap: 10 }}>
-                <Type variant="label">Minutes per language</Type>
+                <Type variant="label">{t('time.minutesPerLanguage')}</Type>
                 <View accessibilityRole="radiogroup" style={{ gap: 8 }}>
                   {Array.from({ length: 8 / columns }, (_, row) => (
                     <View key={row} style={{ flexDirection: 'row', gap: 8 }}>
@@ -183,7 +182,7 @@ export default function DailyGoal() {
                               accessibilityRole="radio"
                               accessibilityState={{ checked: selected }}
                               accessibilityLabel={
-                                value === 'Custom' ? 'Custom duration' : value + ' minutes'
+                                value === 'Custom' ? t('time.customDuration2') : t('time.minutesSpoken', { count: value })
                               }
                               onPress={() => {
                                 setError('');
@@ -228,20 +227,18 @@ export default function DailyGoal() {
                         gap: 8,
                       }}
                     >
-                      <Type>{languages[id].name}</Type>
-                      <Type>{minutes} min</Type>
+                      <Type>{languageName(id)}</Type>
+                      <Type>{minutes}{" " + t('time.min')}</Type>
                     </View>
                   ))}
                 </View>
-                <Type variant="caption" color={colors.secondary}>
-                  Time is estimated while you’re actively learning.
-                </Type>
+                <Type variant="caption" color={colors.secondary}>{t('time.timeIsEstimatedWhileYouReActively')}</Type>
               </View>
               {!!error && <Type accessibilityRole="alert">{error}</Type>}
-              <Button label="Save goal" onPress={() => save(minutes)} />
+              <Button label={t('time.saveGoal')} onPress={() => save(minutes)} />
               {saved !== null && (
                 <Control onPress={() => save(null)} style={{ alignItems: 'center' }}>
-                  <Type variant="label">Turn off daily goal</Type>
+                  <Type variant="label">{t('time.turnOffDailyGoal')}</Type>
                 </Control>
               )}
             </>

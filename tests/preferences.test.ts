@@ -173,3 +173,19 @@ it('preserves independent global study switches across language and appearance w
     preferences: { activeLearningLanguage: 'sv', appearance: 'dark', soundEffects: false, hapticFeedback: true },
   });
 });
+
+it('acknowledges locale changes before publishing and retains prior independent preferences', async () => {
+  const legacy = { ...defaults, activeLearningLanguage: 'sv', appearance: 'dark', soundEffects: false };
+  const { store, storage } = memory(JSON.stringify(legacy));
+  await store.hydrate();
+  expect(store.getSnapshot()).toMatchObject({ preferences: legacy });
+  storage.setItem.mockRejectedValueOnce(new Error('storage is full'));
+  await expect(store.setAppLocale('sv')).rejects.toThrow('storage is full');
+  expect(store.getSnapshot()).toMatchObject({ preferences: legacy });
+  await Promise.all([store.setAppLocale('sv'), store.setTranslationLanguage('automatic'), store.setAppLocale('fi')]);
+  const reopened = new PreferenceStore(storage);
+  await reopened.hydrate();
+  expect(reopened.getSnapshot()).toMatchObject({
+    preferences: { ...legacy, appLocale: 'fi', translationLanguage: 'automatic' },
+  });
+});

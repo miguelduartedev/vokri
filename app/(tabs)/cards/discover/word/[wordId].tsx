@@ -1,13 +1,14 @@
+import { useLocale } from '@/i18n/context';
 import { cardsRoutes } from '@/navigation/destinations';
 import { WordEnrolment } from '@/cards/Enrolment';
 import { Redirect, useLocalSearchParams } from 'expo-router';
 import { ScrollView, View } from 'react-native';
 import { getVocabularyItem } from '@/domain/vocabulary/registry';
 import { BackLink, DiscoverPage, MissingContent, useLanguage } from '@/cards/discover-controls';
-import { languages } from '@/domain/languages';
 import { VocabularyDetail } from '@/ui/vocabulary';
 import { Type } from '@/ui/primitives';
 export default function WordPage() {
+  const { t, languageName } = useLocale();
   const { wordId, language } = useLocalSearchParams();
   const active = useLanguage();
   if (active !== language) return <Redirect href={cardsRoutes.discover} />;
@@ -16,10 +17,8 @@ export default function WordPage() {
   return (
     <DiscoverPage>
       <ScrollView contentContainerStyle={{ paddingHorizontal: 24, paddingBottom: 32, gap: 22 }}>
-        <BackLink label="Back" />
-        <Type variant="eyebrow">
-          BUILT-IN {languages[item.languageId].name.toUpperCase()} VOCABULARY
-        </Type>
+        <BackLink label={t('action.back')} />
+        <Type variant="eyebrow">{t('cards.builtIn') + " "}{languageName(item.languageId).toUpperCase()}{" " + t('cards.vocabulary')}</Type>
         <VocabularyDetail item={item} />
       </ScrollView>
       <View style={{ paddingHorizontal: 24, paddingVertical: 10 }}>

@@ -1,3 +1,4 @@
+import { useLocale } from '@/i18n/context';
 import { cardsRoutes } from '@/navigation/destinations';
 import { router, useSegments } from 'expo-router';
 import { useCallback, type ReactNode } from 'react';
@@ -32,26 +33,28 @@ export function DiscoverPage({ children }: { children: ReactNode }) {
     </SafeAreaView>
   );
 }
-export function BackLink({ label = 'Discover' }: { label?: string }) {
+export function BackLink({ label }: { label?: string }) {
+  const { t } = useLocale();
   const { colors } = useTheme();
   return (
     <Control
-      accessibilityLabel="Back"
+      accessibilityLabel={t('action.back')}
       onPress={() => (router.canGoBack() ? router.back() : router.replace(cardsRoutes.discover))}
       style={{ alignSelf: 'flex-start', flexDirection: 'row', alignItems: 'center', gap: 6 }}
     >
       <Icon name="back" tint={colors.secondary} />
-      <Type variant="label">{label}</Type>
+      <Type variant="label">{label ?? t('cards.discover')}</Type>
     </Control>
   );
 }
 export function MissingContent() {
+  const { t } = useLocale();
   return (
     <DiscoverPage>
       <View style={{ padding: 24, gap: 16 }}>
-        <Type variant="title">This item is unavailable.</Type>
+        <Type variant="title">{t('cards.thisItemIsUnavailable')}</Type>
         <Control onPress={() => router.replace(cardsRoutes.discover)}>
-          <Type variant="label">Back to Discover</Type>
+          <Type variant="label">{t('course.backToDiscover')}</Type>
         </Control>
       </View>
     </DiscoverPage>

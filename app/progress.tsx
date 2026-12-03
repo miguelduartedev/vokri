@@ -1,10 +1,12 @@
+import { stageName } from '@/i18n/education';
+import { useLocale } from '@/i18n/context';
 import { router } from 'expo-router';
 import { useState, useSyncExternalStore } from 'react';
 import { View } from 'react-native';
 import { useLanguage } from '@/cards/discover-controls';
 import { unitLessons } from '@/domain/course';
 import { practicalProgress } from '@/domain/course/progress';
-import { languages, type LearningLanguage } from '@/domain/languages';
+import { type LearningLanguage } from '@/domain/languages';
 import { useLearning } from '@/learning/provider';
 import { ActionRow } from '@/ui/CoursePage';
 import { ReadingPage } from '@/ui/ReadingPage';
@@ -22,6 +24,7 @@ function EvidenceSection({
   rows: ReturnType<typeof practicalProgress>['recent'];
   empty: string;
 }) {
+  const { t } = useLocale();
   const { colors } = useTheme(),
     [count, setCount] = useState(initialCount);
   return (
@@ -45,13 +48,14 @@ function EvidenceSection({
       {!rows.length && <Type color={colors.secondary}>{empty}</Type>}
       {rows.length > count && (
         <Control onPress={() => setCount(count + 5)}>
-          <Type variant="label">Show more {heading.toLowerCase()}</Type>
+          <Type variant="label">{t('common.showMore') + " "}{heading.toLowerCase()}</Type>
         </Control>
       )}
     </View>
   );
 }
 function Progress({ language }: { language: LearningLanguage }) {
+  const { t, languageName } = useLocale();
   const store = useLearning();
   useSyncExternalStore(store.subscribe, store.getRevision);
   const unit = store.course.recommended(language),
@@ -60,38 +64,34 @@ function Progress({ language }: { language: LearningLanguage }) {
     met = store.course.encounters(language),
     { recent, revisit } = practicalProgress(language, store.course.responses(language));
   return (
-    <ReadingPage back="Course" fallback="/course" onBack={() => router.dismissTo('/course')}>
+    <ReadingPage back={t('nav.course')} fallback="/course" onBack={() => router.dismissTo('/course')}>
       <View style={{ gap: 6 }}>
         <Type variant="eyebrow">
-          {languages[language].name.toUpperCase()} · {unit.stageTitle.toUpperCase()}
+          {languageName(language).toUpperCase()} · {stageName(unit, t).toUpperCase()}
         </Type>
-        <Type variant="display" accessibilityRole="header">
-          Your progress.
-        </Type>
+        <Type variant="display" accessibilityRole="header">{t('common.yourProgress')}</Type>
         <Type>
-          {unit.unitTitle} · {units.filter((u) => done.has(u.lesson.id)).length} of {units.length}{' '}
-          lessons complete
-        </Type>
+          {unit.unitTitle} · {t('course.lessonsCompleted', { count: units.filter((u) => done.has(u.lesson.id)).length, total: units.length })}</Type>
       </View>
       <EvidenceSection
-        heading="Recently practised"
+        heading={t('common.recentlyPractised')}
         initialCount={2}
         rows={recent}
         empty={
           met.length
-            ? 'You have met ' + met[0].form + ' in a lesson. Your responses will appear here.'
-            : 'Your first lesson responses will appear here.'
+            ? t('course.progressWordMet', { form: met[0].form })
+            : t('common.yourFirstLessonResponsesWillAppearHere')
         }
       />
       <EvidenceSection
-        heading="Worth revisiting"
+        heading={t('common.worthRevisiting')}
         initialCount={1}
         rows={revisit}
-        empty="No practice to revisit here yet."
+        empty={t('common.noPracticeToRevisitHereYet')}
       />
       <ActionRow
-        title="Learning time"
-        detail="Your study history across both languages"
+        title={t('common.learningTime')}
+        detail={t('common.yourStudyHistoryAcrossBothLanguages')}
         onPress={() => router.push('/learning-time')}
       />
     </ReadingPage>

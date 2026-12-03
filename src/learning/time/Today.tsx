@@ -1,11 +1,12 @@
+import { useLocale } from '@/i18n/context';
 import { router } from 'expo-router';
 import { useSyncExternalStore } from 'react';
 import { View, useWindowDimensions } from 'react-native';
-import { languages, languageIds, type LearningLanguage } from '../../domain/languages';
+import { languageIds, type LearningLanguage } from '../../domain/languages';
 import { Control, Type } from '../../ui/primitives';
 import { useTheme } from '../../ui/theme';
 import { useLearning } from '../provider';
-import { elapsedLabel, goalProgress, localDay, spokenDuration } from './calendar';
+import { localElapsed, goalProgress, localDay, spokenDuration } from './calendar';
 
 export function useDailyGoal() {
   const store = useLearning();
@@ -13,6 +14,7 @@ export function useDailyGoal() {
   return store.time.state()?.target ?? null;
 }
 export function TodaysLearning() {
+  const { t } = useLocale();
   const store = useLearning(),
     target = useDailyGoal();
   const day = localDay(new Date(store.now()));
@@ -28,11 +30,9 @@ export function TodaysLearning() {
           gap: 4,
         }}
       >
-        <Type variant="title" accessibilityRole="header">
-          Today’s learning
-        </Type>
+        <Type variant="title" accessibilityRole="header">{t('time.todaySLearning')}</Type>
         <Control onPress={() => router.push('/daily-goal')}>
-          <Type variant="label">{target ? 'Edit goal' : 'Set goal'}</Type>
+          <Type variant="label">{target ? t('time.editGoal') : t('time.setGoal')}</Type>
         </Control>
       </View>
       <DailyRows totals={totals} target={target} />
@@ -48,6 +48,7 @@ export function DailyRows({
   target: number | null;
   ids?: readonly LearningLanguage[];
 }) {
+  const { t, languageName, locale } = useLocale();
   const { colors, dark } = useTheme();
   const { width, fontScale } = useWindowDimensions();
   const stack = width / fontScale <= 360;
@@ -55,28 +56,19 @@ export function DailyRows({
     <View style={{ gap: 12 }}>
       {ids.map((id) => {
         const ms = totals[id],
-          name = languages[id].name;
-        const elapsed = elapsedLabel(ms);
+          name = languageName(id);
+        const elapsed = localElapsed(ms, locale);
         const p = target ? goalProgress(ms, target) : null;
-        const status = p && (p.reached ? 'Goal reached' : p.remaining + ' min left');
+        const status = p && (p.reached ? t('time.goalReachedNow') : t('time.minutesLeft', { count: p.remaining }));
         const amount = target
-          ? (ms < 3600000 ? elapsed.replace(' min', '') : elapsed) + ' / ' + target + ' min'
+          ? t('time.goalAmount', { elapsed: ms < 3600000 ? elapsed.replace(' min', '') : elapsed, target })
           : elapsed;
-        const spoken = spokenDuration(ms);
+        const spoken = spokenDuration(ms, locale);
         const numerator =
           ms === 0 || (ms >= 60000 && ms < 3600000) ? String(Math.floor(ms / 60000)) : spoken;
-        const label =
-          target && p
-            ? name +
-              ', ' +
-              numerator +
-              ' of ' +
-              target +
-              (target === 1 ? ' minute, ' : ' minutes, ') +
-              (p.reached
-                ? 'goal reached'
-                : p.remaining + (p.remaining === 1 ? ' minute remaining' : ' minutes remaining'))
-            : name + ', ' + spoken;
+        const label = target && p
+          ? t('time.progressLabel', { language: name, elapsed: numerator, target, status: status! })
+          : name + ', ' + spoken;
         return (
           <View
             key={id}

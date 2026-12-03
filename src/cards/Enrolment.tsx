@@ -1,3 +1,4 @@
+import { useLocale } from '@/i18n/context';
 import { useSaveConfirmation } from '@/feedback/haptics';
 import { OrganizeButton } from './collection-controls';
 import { useState } from 'react';
@@ -12,6 +13,7 @@ import { useTheme } from '../ui/theme';
 import { StudyStart, useLearningAction } from './study-controls';
 
 export function WordEnrolment({ language, id }: { language: LearningLanguage; id: string }) {
+  const { t } = useLocale();
   const store = useLearning();
   const confirmSave = useSaveConfirmation();
   const { enrolled, eligible } = useInventory(language);
@@ -20,13 +22,13 @@ export function WordEnrolment({ language, id }: { language: LearningLanguage; id
     <View style={{ gap: 10 }}>
       {enrolled.has(id) ? (
         <>
-          <Type variant="label">In your study words</Type>
+          <Type variant="label">{t('course.inYourStudyWords')}</Type>
           {eligible.includes(id) && (
             <StudyStart language={language} origin={{ kind: 'word', id }} />
           )}
         </>
       ) : (
-        <Button haptic="action" label="Add to study" onPress={() => run(() => confirmSave(store.enrol(language, [id])))} />
+        <Button haptic="action" label={t('myWords.addToStudy')} onPress={() => run(() => confirmSave(store.enrol(language, [id])))} />
       )}
       <OrganizeButton language={language} wordId={id} />
       {!!error && <Type accessibilityRole="alert">{error}</Type>}
@@ -34,6 +36,7 @@ export function WordEnrolment({ language, id }: { language: LearningLanguage; id
   );
 }
 export function DeckEnrolment({ deck }: { deck: CuratedDeck }) {
+  const { t } = useLocale();
   const store = useLearning();
   const confirmSave = useSaveConfirmation();
   const { colors } = useTheme();
@@ -57,11 +60,11 @@ export function DeckEnrolment({ deck }: { deck: CuratedDeck }) {
           }}
         >
           <ScrollView contentContainerStyle={{ gap: 10, paddingBottom: 16 }}>
-            <Type variant="eyebrow">SELECT VOCABULARY</Type>
-            <Type variant="title">Choose your words.</Type>
+            <Type variant="eyebrow">{t('cards.selectVocabulary').toUpperCase()}</Type>
+            <Type variant="title">{t('cards.chooseYourWords')}</Type>
             <Button
               variant="secondary"
-              label="Select all remaining"
+              label={t('cards.selectRemaining')}
               onPress={() => setSelection(remaining)}
             />
             {remaining.map((id) => {
@@ -98,7 +101,7 @@ export function DeckEnrolment({ deck }: { deck: CuratedDeck }) {
           </ScrollView>
           <Button
             haptic="action"
-            label={'Add ' + selection.length + ' to study'}
+            label={(t('course.add') + " ") + selection.length + (" " + t('myWords.toStudy'))}
             disabled={!selection.length}
             onPress={() =>
               run(() => {
@@ -109,21 +112,19 @@ export function DeckEnrolment({ deck }: { deck: CuratedDeck }) {
               })
             }
           />
-          <Button variant="secondary" label="Cancel" onPress={() => setSelection(null)} />
+          <Button variant="secondary" label={t('myWords.cancel')} onPress={() => setSelection(null)} />
           {!!error && <Type accessibilityRole="alert">{error}</Type>}
         </SafeAreaView>
       </Modal>
     );
   return (
     <Surface>
-      <Type variant="title">{deck.wordRefs.length} words</Type>
+      <Type variant="title">{t('count.words', { count: deck.wordRefs.length })}</Type>
       <Type variant="caption">
-        {studyCount} in study · {remaining.length} available to add
-      </Type>
+        {studyCount}{" " + t('myWords.inStudy') + " "}{remaining.length}{" " + t('cards.availableToAdd')}</Type>
       {added && (
         <Type accessibilityLiveRegion="polite">
-          {added.length} {added.length === 1 ? 'word' : 'words'} added to study.
-        </Type>
+          {added.length} {added.length === 1 ? 'word' : 'words'}{" " + t('cards.addedToStudy')}</Type>
       )}
       {deck.wordRefs.some((r) => eligible.includes(r.wordId)) && (
         <StudyStart
@@ -135,10 +136,10 @@ export function DeckEnrolment({ deck }: { deck: CuratedDeck }) {
       {remaining.length > 0 && (
         <>
           <Button
-            label={'Start with ' + Math.min(5, remaining.length) + ' words'}
+            label={(t('cards.startWith') + " ") + Math.min(5, remaining.length) + ' words'}
             onPress={() => setSelection(remaining.slice(0, 5))}
           />
-          <Button variant="secondary" label="Choose words" onPress={() => setSelection([])} />
+          <Button variant="secondary" label={t('cards.chooseWords')} onPress={() => setSelection([])} />
         </>
       )}
     </Surface>

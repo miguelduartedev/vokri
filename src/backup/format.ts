@@ -1,3 +1,4 @@
+import { appLocales, translationLanguages } from '../i18n/locale';
 import { z } from 'zod';
 import { languageIds } from '../domain/languages';
 import { directions } from '../domain/learning/model';
@@ -18,8 +19,12 @@ const legacyPreferences = z.strictObject({
     .strictObject({ fi: z.enum(directions).optional(), sv: z.enum(directions).optional() })
     .optional(),
 });
-export const strictPreferences = legacyPreferences.extend({
+const coursePreferences = legacyPreferences.extend({
   cardsDestinations: cardsPreferenceSchema.optional(),
+});
+export const strictPreferences = coursePreferences.extend({
+  appLocale: z.enum(appLocales).optional(),
+  translationLanguage: z.enum(translationLanguages).optional(),
 });
 const legacyHeader = z.strictObject({
   format: z.literal('vokri-cards-backup'),
@@ -35,7 +40,7 @@ const legacyHeader = z.strictObject({
 const courseHeader = legacyHeader.extend({
   version: z.literal(2),
   databaseVersion: z.literal(5),
-  preferences: strictPreferences.nullable(),
+  preferences: coursePreferences.nullable(),
   courseRevisions: z.strictObject({ fi: z.int().positive(), sv: z.int().positive() }),
 });
 export const headerSchema = z.discriminatedUnion('version', [
@@ -43,7 +48,7 @@ export const headerSchema = z.discriminatedUnion('version', [
   courseHeader,
   courseHeader.extend({ version: z.literal(3), databaseVersion: z.literal(6) }),
   courseHeader.extend({ version: z.literal(4), databaseVersion: z.literal(7) }),
-  courseHeader.extend({ version: z.literal(5), databaseVersion: z.literal(8) }),
+  courseHeader.extend({ version: z.literal(5), databaseVersion: z.literal(8), preferences: strictPreferences.nullable() }),
 ]);
 export type BackupHeader = z.infer<typeof headerSchema>;
 export class BackupError extends Error {}

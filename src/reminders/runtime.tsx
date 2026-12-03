@@ -1,3 +1,4 @@
+import { useLocale } from '../i18n/context';
 import { router, usePathname, useRootNavigationState, useSegments } from 'expo-router';
 import { useEffect } from 'react';
 import { AppState } from 'react-native';
@@ -5,6 +6,7 @@ import type { DailyReminder } from '../preferences/store';
 import { installForegroundPolicy, listenForReminder, reminders } from './service';
 
 export function ReminderRuntime({ desired, hasLanguage }: { desired: DailyReminder; hasLanguage: boolean }) {
+  const { locale } = useLocale();
   const navigation = useRootNavigationState();
   const path = usePathname();
   const segments = useSegments();
@@ -14,11 +16,11 @@ export function ReminderRuntime({ desired, hasLanguage }: { desired: DailyRemind
     path !== '/language-selection' && path !== '/cards' && segments[0] !== '(legacy)';
   useEffect(() => { installForegroundPolicy(); }, []);
   useEffect(() => {
-    const refresh = () => { void reminders.refresh(desired); };
+    const refresh = () => { void reminders.refresh(desired, false, locale); };
     refresh();
     const listener = AppState.addEventListener('change', state => { if (state === 'active') refresh(); });
     return () => listener.remove();
-  }, [desired]);
+  }, [desired, locale]);
   useEffect(() => {
     if (destinationReady) return listenForReminder(() => router.replace('/today'));
   }, [destinationReady]);

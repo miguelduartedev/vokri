@@ -1,3 +1,5 @@
+import type { AppLocale } from '../../i18n/locale';
+import { translator } from '../../i18n/messages';
 import type { LearningLanguage } from '../../domain/languages';
 
 export const activities = ['course', 'cards', 'review', 'library'] as const;
@@ -40,11 +42,15 @@ export function parseGoal(input: string) {
   return value >= 1 && value <= 180 ? value : null;
 }
 export function elapsedLabel(ms: number) {
-  if (!ms) return '0 min';
-  if (ms < 60000) return '<1 min';
+  return localElapsed(ms, 'en');
+}
+export function localElapsed(ms: number, locale: AppLocale) {
+  const { t } = translator(locale);
+  if (ms > 0 && ms < 60000) return t('time.lessThanMinute');
   const minutes = Math.floor(ms / 60000);
-  if (minutes < 60) return minutes + ' min';
-  return Math.floor(minutes / 60) + ' h' + (minutes % 60 ? ' ' + (minutes % 60) + ' min' : '');
+  if (minutes < 60) return t('time.minutesShort', { count: minutes });
+  const hours = Math.floor(minutes / 60);
+  return minutes % 60 ? t('time.duration', { hours, minutes: minutes % 60 }) : t('time.hours', { count: hours });
 }
 export function goalProgress(ms: number, minutes: number) {
   const target = minutes * 60000;
@@ -55,9 +61,15 @@ export function goalProgress(ms: number, minutes: number) {
   };
 }
 
-export function spokenDuration(ms: number) {
-  return elapsedLabel(ms)
-    .replace('<1 min', 'less than one minute')
-    .replace(/(\d+) min\b/g, (_, n) => n + (n === '1' ? ' minute' : ' minutes'))
-    .replace(/(\d+) h\b/g, (_, n) => n + (n === '1' ? ' hour' : ' hours'));
+export function spokenDuration(ms: number, locale: AppLocale = 'en') {
+  const { t } = translator(locale);
+  if (ms > 0 && ms < 60000) return t('time.lessThanMinuteSpoken');
+  const minutes = Math.floor(ms / 60000);
+  if (minutes < 60) return t('time.minutesSpoken', { count: minutes });
+  const hours = t('time.hoursSpoken', { count: Math.floor(minutes / 60) });
+  return minutes % 60 && locale === 'en'
+    ? hours + ' ' + t('time.minutesSpoken', { count: minutes % 60 })
+    : minutes % 60
+    ? t('time.hoursAndMinutesSpoken', { hours, minutes: t('time.minutesSpoken', { count: minutes % 60 }) })
+    : hours;
 }

@@ -1,3 +1,4 @@
+import { useLocale } from '@/i18n/context';
 import { cardsRoutes } from '@/navigation/destinations';
 import { router } from 'expo-router';
 import { useSyncExternalStore } from 'react';
@@ -16,10 +17,11 @@ export function collectionRoute(language: LearningLanguage, id: string) {
   return { pathname: '/cards/my-words/[id]', params: { language, id } } as const;
 }
 export function MyWordsSections({ collections = false }: { collections?: boolean }) {
+  const { t } = useLocale();
   const { colors } = useTheme();
   return (
     <View style={{ flexDirection: 'row', gap: 8 }}>
-      {['Collections', 'All entries'].map((label, i) => {
+      {[t('collection.collections2'), t('collection.allEntries')].map((label, i) => {
         const active = i === 0 ? collections : !collections;
         return (
           <Control
@@ -88,10 +90,11 @@ export function OrganizeButton({
   language: LearningLanguage;
   wordId: string;
 }) {
+  const { t } = useLocale();
   return (
     <Button
       variant="secondary"
-      label="Manage collections"
+      label={t('collection.manageCollections')}
       onPress={() => router.push({ pathname: '/collection/picker', params: { language, wordId } })}
     />
   );

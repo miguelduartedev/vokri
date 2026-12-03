@@ -1,3 +1,5 @@
+import { deckPresentation, topicLabel, tierLabel } from '@/i18n/taxonomy';
+import { useLocale } from '@/i18n/context';
 import { useHapticFeedback } from '@/feedback/haptics';
 import { courseWordsRoute } from '../navigation/destinations';
 import { courseUnits } from '../domain/course';
@@ -13,7 +15,7 @@ import {
   View,
   useWindowDimensions,
 } from 'react-native';
-import { languages, type LearningLanguage } from '../domain/languages';
+import { type LearningLanguage } from '../domain/languages';
 import { getDecks, type CuratedDeck } from '../domain/vocabulary/decks';
 import { browseVocabulary, vocabularyTopics } from '../domain/vocabulary/catalogue';
 import { getVocabularyCount } from '../domain/vocabulary/registry';
@@ -61,6 +63,7 @@ function Chip({
 }
 
 function DeckCard({ deck, featured = false }: { deck: CuratedDeck; featured?: boolean }) {
+  const { t } = useLocale();
   const { colors } = useTheme();
   const open = () =>
     router.push({
@@ -70,20 +73,18 @@ function DeckCard({ deck, featured = false }: { deck: CuratedDeck; featured?: bo
   if (featured)
     return (
       <Control
-        accessibilityLabel={'Explore ' + deck.title}
+        accessibilityLabel={(t('cards.explore') + " ") + deckPresentation(deck, t).title}
         onPress={open}
         style={{ padding: 18, borderRadius: 22, gap: 14, backgroundColor: colors.action }}
       >
-        <Type variant="eyebrow" color={colors.onAction}>
-          A GOOD PLACE TO BEGIN
-        </Type>
+        <Type variant="eyebrow" color={colors.onAction}>{t('cards.aGoodPlaceToBegin')}</Type>
         <Type variant="title" color={colors.onAction} style={{ fontSize: 28, lineHeight: 32 }}>
-          {deck.title}
+          {deckPresentation(deck, t).title}
         </Type>
         <Type color={colors.onAction}>
           {deck.languageId === 'fi'
-            ? 'Useful words for getting started.'
-            : 'Build your everyday Swedish vocabulary.'}
+            ? t('cards.usefulWordsForGettingStarted')
+            : t('cards.buildYourEverydaySwedishVocabulary')}
         </Type>
         <View
           style={{
@@ -95,15 +96,13 @@ function DeckCard({ deck, featured = false }: { deck: CuratedDeck; featured?: bo
             backgroundColor: colors.onAction,
           }}
         >
-          <Type variant="label" color={colors.action}>
-            Explore collection
-          </Type>
+          <Type variant="label" color={colors.action}>{t('cards.exploreCollection')}</Type>
         </View>
       </Control>
     );
   return (
     <Control
-      accessibilityLabel={deck.title}
+      accessibilityLabel={deckPresentation(deck, t).title}
       onPress={open}
       style={{
         flexDirection: 'row',
@@ -117,9 +116,9 @@ function DeckCard({ deck, featured = false }: { deck: CuratedDeck; featured?: bo
       }}
     >
       <View style={{ flex: 1, gap: 5 }}>
-        <Type variant="label">{deck.title}</Type>
+        <Type variant="label">{deckPresentation(deck, t).title}</Type>
         <Type variant="caption" color={colors.secondary}>
-          {deck.description}
+          {deckPresentation(deck, t).description}
         </Type>
       </View>
       <Icon name="collectionArrow" tint={colors.secondary} />
@@ -136,6 +135,7 @@ export function Discover({
   all?: boolean;
   initialTopic?: string;
 }) {
+  const { t, languageName } = useLocale();
   const { colors, fonts } = useTheme();
   const { height } = useWindowDimensions();
   const tap = useHapticFeedback();
@@ -152,7 +152,7 @@ export function Discover({
   }, []);
   const store = useLearning(),
     units = courseUnits(language);
-  const name = languages[language].name;
+  const name = languageName(language);
   const [query, setQuery] = useState('');
   const [focused, setFocused] = useState(false);
   const compactSearch = focused && height - keyboardHeight < 550;
@@ -199,22 +199,22 @@ export function Discover({
   }
   const heading = topic
     ? topic === 'Transport'
-      ? 'Words for the road.'
+      ? t('cards.wordsForTheRoad')
       : topic
     : all
       ? 'All ' + name + ' words.'
       : resultsMode
-        ? 'Find a ' + name + ' word.'
-        : 'Words worth\nremembering.';
+        ? (t('cards.findA') + " ") + name + ' word.'
+        : t('cards.wordsWorthRemembering');
   const header = (
     <View style={{ gap: 16, paddingBottom: 12 }}>
       {all && !focused && <BackLink />}
       {!compactSearch && <View style={{ gap: 8 }}>
         <Type variant="eyebrow" color={colors.secondary}>
           {(topic
-            ? 'DISCOVER / ' + topic
+            ? t('cards.discoverTopic', { topic: topicLabel(topic, t) }).toUpperCase()
             : resultsMode && !all
-              ? 'SEARCH / ' + name + ' OR ENGLISH'
+              ? 'SEARCH / ' + name + (" " + t('cards.orEnglish'))
               : 'DISCOVER / ' + name
           ).toUpperCase()}
         </Type>
@@ -224,8 +224,8 @@ export function Discover({
         {!focused && (
           <Type color={colors.secondary}>
             {all
-              ? 'Browse our curated ' + name + ' vocabulary.'
-              : 'Explore ' + name + ' at your own pace.'}
+              ? (t('cards.browseOurCurated') + " ") + name + ' vocabulary.'
+              : 'Explore ' + name + (" " + t('cards.atYourOwnPace'))}
           </Type>
         )}
       </View>}
@@ -246,8 +246,8 @@ export function Discover({
         <TextInput
           ref={input}
           onPress={() => tap()}
-          accessibilityLabel={'Search ' + name + ' or English'}
-          placeholder={'Search ' + name + ' or English'}
+          accessibilityLabel={(t('cards.search') + " ") + name + (" " + t('cards.orEnglish2'))}
+          placeholder={(t('cards.search') + " ") + name + (" " + t('cards.orEnglish2'))}
           placeholderTextColor={colors.secondary}
           autoCapitalize="none"
           autoCorrect={false}
@@ -269,7 +269,7 @@ export function Discover({
         />
         {(!!query || focused) && (
           <Control
-            accessibilityLabel={query ? 'Clear search' : 'Close search'}
+            accessibilityLabel={query ? t('cards.clearSearch') : t('cards.closeSearch')}
             onPress={() => {
               if (query) {
                 setQuery('');
@@ -292,13 +292,13 @@ export function Discover({
           <View style={{ flexDirection: 'row', gap: 8, flexWrap: 'wrap' }}>
             <Chip
               trigger={topicTrigger}
-              label={topic ?? 'All topics'}
+              label={topic ? topicLabel(topic, t) : t('cards.allTopics')}
               selected={!!topic}
               onPress={() => choosePanel('Topic')}
             />
             <Control
               ref={tierTrigger}
-              accessibilityLabel={'Filter by tier, ' + (tier ?? 'All tiers')}
+              accessibilityLabel={(t('cards.filterByTier') + " ") + (tier ? tierLabel(tier, t) : t('cards.allTiers'))}
               onPress={() => choosePanel('Tier')}
               style={{
                 flexDirection: 'row',
@@ -312,11 +312,11 @@ export function Discover({
               }}
             >
               <Icon name="filter" tint={colors.secondary} />
-              <Type variant="caption">{tier ?? 'All tiers'}</Type>
+              <Type variant="caption">{tier ? tierLabel(tier, t) : t('cards.allTiers')}</Type>
             </Control>
             {(topic || tier) && (
               <Chip
-                label="Clear filters"
+                label={t('cards.clearFilters')}
                 onPress={() => {
                   setTopic(undefined);
                   setTier(undefined);
@@ -326,7 +326,7 @@ export function Discover({
             )}
           </View>
           <Type variant="eyebrow" color={colors.secondary} accessibilityLiveRegion="polite">
-            {results.length.toLocaleString('en-US')} {results.length === 1 ? 'WORD' : 'WORDS'}
+            {results.length.toLocaleString('en-US')} {results.length === 1 ? t('cards.word') : t('cards.words')}
           </Type>
         </>
       )}
@@ -336,26 +336,24 @@ export function Discover({
           {units.map((unit) => (
             <ActionRow
               key={unit.unitId}
-              title="Course vocabulary"
+              title={t('cards.courseVocabulary')}
               detail={
                 unit.unitTitle +
                 ' · ' +
                 reachedWords(language, unit.unitId, store.course.encounters(language)).length +
-                ' reached'
+                (" " + t('cards.reached'))
               }
               onPress={() => router.push(courseWordsRoute(language, unit.unitId, 'discover'))}
             />
           ))}
           <View style={{ gap: 8, marginTop: 4 }}>
-            <Type variant="eyebrow" color={colors.secondary}>
-              HANDPICKED COLLECTIONS
-            </Type>
+            <Type variant="eyebrow" color={colors.secondary}>{t('cards.handpickedCollections')}</Type>
             {decks.slice(1).map((deck) => (
               <DeckCard deck={deck} key={deck.deckId} />
             ))}
           </View>
           <Control
-            accessibilityLabel={'All ' + name + ' words'}
+            accessibilityLabel={t('cards.allLanguageWords', { language: name })}
             onPress={() => openCatalogue()}
             style={{
               flexDirection: 'row',
@@ -364,15 +362,13 @@ export function Discover({
               gap: 8,
             }}
           >
-            <Type variant="section">All {name} words</Type>
-            <Type variant="caption">{count} words</Type>
+            <Type variant="section">{t('cards.allLanguageWords', { language: name })}</Type>
+            <Type variant="caption">{t('count.words', { count })}</Type>
           </Control>
-          <Type variant="eyebrow" color={colors.secondary}>
-            BROWSE BY TOPIC
-          </Type>
+          <Type variant="eyebrow" color={colors.secondary}>{t('cards.browseByTopic')}</Type>
           <View style={{ flexDirection: 'row', gap: 8, flexWrap: 'wrap' }}>
-            {topics.map(([t, n]) => (
-              <Chip key={t} label={t + ' · ' + n} onPress={() => openCatalogue(t)} />
+            {topics.map(([topic, count]) => (
+              <Chip key={topic} label={t('cards.topicCount', { topic: topicLabel(topic, t), count })} onPress={() => openCatalogue(topic)} />
             ))}
           </View>
         </>
@@ -395,8 +391,8 @@ export function Discover({
         ListEmptyComponent={
           resultsMode ? (
             <View style={{ gap: 8, paddingVertical: 16 }}>
-              <Type variant="title">No words found.</Type>
-              <Type color={colors.secondary}>Try another word or clear your filters.</Type>
+              <Type variant="title">{t('cards.noWordsFound')}</Type>
+              <Type color={colors.secondary}>{t('cards.tryAnotherWordOrClearYourFilters')}</Type>
             </View>
           ) : undefined
         }
@@ -405,13 +401,13 @@ export function Discover({
         <Sheet
           title={panel}
           description={
-            panel === 'Topic' ? 'Browse a topic in ' + name + '.' : 'Choose a vocabulary tier.'
+            panel === 'Topic' ? (t('cards.browseATopicIn') + " ") + name + '.' : t('cards.chooseAVocabularyTier')
           }
           onClose={closePanel}
         >
           {(panel === 'Topic'
-            ? [[undefined, 'All topics'], ...topics.map(([t, n]) => [t, t + ' · ' + n])]
-            : [[undefined, 'All tiers'], ...possibleTiers.map((t) => [t, t])]
+            ? [[undefined, t('cards.allTopics')], ...topics.map(([topic, count]) => [topic, t('cards.topicCount', { topic: topicLabel(topic, t), count })])]
+            : [[undefined, t('cards.allTiers')], ...possibleTiers.map((t) => [t, t])]
           ).map(([value, label]) => (
             <Chip
               key={label}

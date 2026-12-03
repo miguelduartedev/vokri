@@ -1,3 +1,4 @@
+import { useLocale } from '@/i18n/context';
 import { useHapticFeedback } from '@/feedback/haptics';
 import { layout } from '@/ui/layout';
 import { Image } from 'expo-image';
@@ -205,6 +206,7 @@ export function Surface({
 }
 
 export function Wordmark({ unified = false }: { unified?: boolean }) {
+  const { t } = useLocale();
   const { colors } = useTheme();
   return (
     <View
@@ -215,9 +217,7 @@ export function Wordmark({ unified = false }: { unified?: boolean }) {
       <Type variant="title" style={{ fontSize: 28, lineHeight: 34 }}>
         vokri
       </Type>
-      {!unified && <Type variant="eyebrow" color={colors.secondary} style={{ fontSize: 10 }}>
-        CARDS
-      </Type>}
+      {!unified && <Type variant="eyebrow" color={colors.secondary} style={{ fontSize: 10 }}>{t('common.cards')}</Type>}
     </View>
   );
 }

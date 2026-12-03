@@ -1,8 +1,10 @@
+import { vocabularyPresentation } from '@/i18n/education';
+import { useLocale } from '@/i18n/context';
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
 import { useMemo, useState, useSyncExternalStore } from 'react';
 import { Keyboard, View } from 'react-native';
 import { useLanguage } from '../cards/discover-controls';
-import { languages, type LearningLanguage } from '../domain/languages';
+import { type LearningLanguage } from '../domain/languages';
 import {
   categories,
   isCategory,
@@ -21,6 +23,8 @@ import { ReadingPage } from '../ui/ReadingPage';
 import { Control, Icon, Type } from '../ui/primitives';
 import { useTheme } from '../ui/theme';
 import { FinnishCatalogueForms, suppliedForms } from '../ui/vocabulary';
+
+const categoryKeys = { vocabulary: 'library.categoryVocabulary', grammar: 'library.categoryGrammar', expressions: 'library.categoryExpressions', spoken: 'library.categorySpoken' } as const satisfies Record<Category, string>;
 
 function useIndex(language: LearningLanguage) {
   const store = useLearning(),
@@ -44,6 +48,7 @@ export function LibraryCategory() {
   return <Listing key={active + category} language={active} category={category} />;
 }
 function Listing({ language, category }: { language: LearningLanguage; category?: Category }) {
+  const { t, languageName, locale } = useLocale();
   const [query, change] = useState('');
   const refs = useIndex(language),
     { colors } = useTheme(),
@@ -58,34 +63,34 @@ function Listing({ language, category }: { language: LearningLanguage; category?
       header={
         category && (
           <Control
-            accessibilityLabel="Back to Library"
+            accessibilityLabel={t('course.backToLibrary')}
             onPress={() => router.navigate('/library')}
             style={{ alignSelf: 'flex-start', flexDirection: 'row', alignItems: 'center' }}
           >
             <Icon name="back" />
-            <Type variant="label">Library</Type>
+            <Type variant="label">{t('nav.library')}</Type>
           </Control>
         )
       }
     >
       <View style={{ gap: 6 }}>
-        <Type variant="eyebrow">{languages[language].name.toUpperCase()} · REFERENCE</Type>
+        <Type variant="eyebrow">{languageName(language).toUpperCase()}{" " + t('course.reference')}</Type>
         <Type variant="display" accessibilityRole="header">
-          {category ? categories[category] + '.' : 'Library.'}
+          {category ? t(categoryKeys[category]) + '.' : t('nav.library') + '.'}
         </Type>
       </View>
       <SearchField
         query={query}
         change={change}
-        label={category ? 'Search ' + categories[category].toLowerCase() : 'Search the Library'}
+        label={category ? t('library.searchCategory', { category: t(categoryKeys[category]).toLocaleLowerCase(locale) }) : t('course.searchTheLibrary')}
       />
       {!category && !query.trim() ? (
         <View>
           {(Object.keys(categories) as Category[]).map((c) => (
             <ActionRow
               key={c}
-              title={categories[c]}
-              detail={refs.filter((r) => r.category === c).length + ' available'}
+              title={t(categoryKeys[c])}
+              detail={t('library.availableCount', { count: refs.filter((r) => r.category === c).length })}
               onPress={() => router.push(categoryRoute(language, c))}
             />
           ))}
@@ -97,7 +102,7 @@ function Listing({ language, category }: { language: LearningLanguage; category?
             group.length > 0 && (
               <View key={String(met)}>
                 <Type variant="eyebrow" color={colors.secondary}>
-                  {met ? 'MET IN YOUR COURSE' : 'LATER IN YOUR COURSE'}
+                  {met ? t('course.metInYourCourse') : t('course.laterInYourCourse')}
                 </Type>
                 {group.map((r) => (
                   <View key={r.id}>
@@ -107,9 +112,7 @@ function Listing({ language, category }: { language: LearningLanguage; category?
                       onPress={() => open(r)}
                     />
                     {category === 'vocabulary' && (
-                      <Type variant="caption" color={colors.secondary}>
-                        Met in your lesson
-                      </Type>
+                      <Type variant="caption" color={colors.secondary}>{t('course.metInYourLesson')}</Type>
                     )}
                   </View>
                 ))}
@@ -120,10 +123,10 @@ function Listing({ language, category }: { language: LearningLanguage; category?
       ) : (
         <Type color={colors.secondary}>
           {query.trim()
-            ? 'No matching references. Try another word or clear your search.'
+            ? t('course.noMatchingReferencesTryAnotherWordOr')
             : category === 'vocabulary'
-              ? 'Words appear here as you meet them in a lesson.'
-              : 'There are no authored entries in this category yet.'}
+              ? t('course.wordsAppearHereAsYouMeetThem')
+              : t('course.thereAreNoAuthoredEntriesInThis')}
         </Type>
       )}
     </ShellPage>
@@ -169,6 +172,7 @@ function ScopedDetail({
   id: unknown;
   fromSearch: boolean;
 }) {
+  const { t, languageName, locale, counterpart } = useLocale();
   const ref = useIndex(language).find((r) => r.category === category && r.id === id);
   const interact = useStudyActivity(
     language,
@@ -179,22 +183,26 @@ function ScopedDetail({
     listing = categoryRoute(language, category);
   if (!ref) return <Redirect href={listing} />;
   const item = ref.wordId && getVocabularyItem({ languageId: language, wordId: ref.wordId });
-  const catalogueForms = item && item.languageId === 'sv' ? suppliedForms(item) : [];
+  const local = item ? vocabularyPresentation(item, counterpart, locale) : undefined;
+  const catalogueMeaning = local && local.meaningLocale !== 'en' ? local.meaning : undefined;
+  const catalogueForms = item && item.languageId === 'sv' ? suppliedForms(item, t) : [];
   return (
     <ReadingPage
-      back={fromSearch ? 'Library' : categories[category]}
+      back={fromSearch ? t('nav.library') : t(categoryKeys[category])}
       fallback={fromSearch ? '/library' : listing}
       onRead={interact}
     >
       <View style={{ gap: 6 }}>
         <Type variant="eyebrow">
-          {languages[language].name.toUpperCase()} · {categories[category].toUpperCase()}
+          {languageName(language).toUpperCase()} · {t(categoryKeys[category]).toUpperCase()}
         </Type>
         <Type variant="display" accessibilityRole="header">
           {ref.title}
         </Type>
         {!!ref.meaning && <Type color={colors.secondary}>{ref.meaning}</Type>}
-        {ref.role === 'recognition' && <Type variant="caption">Introduced for recognition</Type>}
+        {catalogueMeaning && <Type>{t('library.catalogueMeaning', { meaning: catalogueMeaning })}</Type>}
+        {item && counterpart !== 'en' && !catalogueMeaning && <Type variant="caption">{t('language.fallback')}</Type>}
+        {ref.role === 'recognition' && <Type variant="caption">{t('course.introducedForRecognition')}</Type>}
       </View>
       {ref.blocks.map((b, i) => (
         <View
@@ -211,7 +219,7 @@ function ScopedDetail({
         </View>
       ))}
       <Type variant="caption" color={colors.secondary}>
-        {ref.met ? 'Met in your course' : 'Later in your course'} ·{' '}
+        {ref.met ? t('course.metInYourCourse2') : t('course.laterInYourCourse2')} ·{' '}
         {ref.sources
           .map(
             (s, i) =>
@@ -221,17 +229,13 @@ function ScopedDetail({
       </Type>
       {item && item.languageId === 'fi' && (item.morphology || item.notes || item.spokenForms) && (
         <View style={{ gap: 4 }}>
-          <Type variant="eyebrow" color={colors.secondary}>
-            CATALOGUE FORMS AND USAGE
-          </Type>
+          <Type variant="eyebrow" color={colors.secondary}>{t('course.catalogueFormsAndUsage')}</Type>
           <FinnishCatalogueForms key={item.wordId} item={item} />
         </View>
       )}
       {catalogueForms.length > 0 && (
         <View style={{ gap: 4 }}>
-          <Type variant="eyebrow" color={colors.secondary}>
-            CATALOGUE FORMS
-          </Type>
+          <Type variant="eyebrow" color={colors.secondary}>{t('course.catalogueForms')}</Type>
           {catalogueForms.map(([label, form]) => (
             <Type key={label} variant="caption">
               {label} · {form}
@@ -241,7 +245,7 @@ function ScopedDetail({
       )}
       {item && (
         <ActionRow
-          title={'View ' + item.displayForm + ' in Cards'}
+          title={(t('course.view') + " ") + item.displayForm + (" " + t('course.inCards'))}
           detail={item.english}
           onPress={() =>
             router.push({

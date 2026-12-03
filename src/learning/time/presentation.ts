@@ -1,4 +1,6 @@
-import { languageIds, languages } from '../../domain/languages';
+import type { AppLocale } from '../../i18n/locale';
+import { translator } from '../../i18n/messages';
+import { languageIds } from '../../domain/languages';
 import type { HistoryScope } from '../../navigation/destinations';
 import { periodBounds, spokenDuration } from './calendar';
 import type { StudyTimeStore } from './store';
@@ -7,29 +9,29 @@ export type Day = History['days'][number];
 export type Grouping = 'days' | 'weeks' | 'months' | 'quarters' | 'years';
 export type Bucket = { start: string; end: string; ms: Day['ms']; day?: Day };
 export const inScope = (scope: HistoryScope) => (scope === 'both' ? languageIds : [scope]);
-export const scopeName = (scope: HistoryScope) =>
-  scope === 'both' ? 'Both' : languages[scope].name;
+export const scopeName = (scope: HistoryScope, locale: AppLocale = 'en') =>
+  scope === 'both' ? translator(locale).t('time.studyBoth') : translator(locale).languageName(scope);
 export function civilDate(value: unknown): value is string {
   if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
   const date = new Date(value + 'T12:00:00Z');
   return Number.isFinite(date.getTime()) && date.toISOString().slice(0, 10) === value;
 }
-export function dateLabel(day: string, options: Intl.DateTimeFormatOptions) {
-  return new Date(day + 'T12:00:00Z').toLocaleDateString('en-GB', { ...options, timeZone: 'UTC' });
+export function dateLabel(day: string, options: Intl.DateTimeFormatOptions, locale: AppLocale = 'en') {
+  return new Date(day + 'T12:00:00Z').toLocaleDateString(locale === 'en' ? 'en-GB' : locale, { ...options, timeZone: 'UTC' });
 }
-export const fullDate = (d: string) =>
-  dateLabel(d, { day: 'numeric', month: 'long', year: 'numeric' });
-export function rangeLabel(start: string, end: string) {
-  if (start === end) return fullDate(start);
-  if (start.slice(0, 7) === end.slice(0, 7)) return Number(start.slice(-2)) + '–' + fullDate(end);
+export const fullDate = (d: string, locale: AppLocale = 'en') =>
+  dateLabel(d, { day: 'numeric', month: 'long', year: 'numeric' }, locale);
+export function rangeLabel(start: string, end: string, locale: AppLocale = 'en') {
+  if (start === end) return fullDate(start, locale);
+  if (start.slice(0, 7) === end.slice(0, 7)) return Number(start.slice(-2)) + '–' + fullDate(end, locale);
   return (
     dateLabel(start, {
       day: 'numeric',
       month: 'short',
       ...(start.slice(0, 4) !== end.slice(0, 4) ? { year: 'numeric' } : {}),
-    }) +
+    }, locale) +
     ' – ' +
-    fullDate(end)
+    fullDate(end, locale)
   );
 }
 export function lifetimeGrouping(start: string, end: string): Grouping {
@@ -72,39 +74,41 @@ export function buckets(days: Day[], grouping: Grouping) {
 export function scaleMaximum(rows: Bucket[], scope: HistoryScope) {
   return rows.reduce((max, r) => Math.max(max, ...inScope(scope).map((id) => r.ms[id])), 0);
 }
-export function goalLabel(d: Day, scope: HistoryScope) {
-  if (d.status === 'future') return 'Upcoming';
-  if (d.status === 'untracked') return 'Before tracking';
+export function goalLabel(d: Day, scope: HistoryScope, locale: AppLocale = 'en') {
+  const { t } = translator(locale);
+  if (d.status === 'future') return t('time.statusUpcoming');
+  if (d.status === 'untracked') return t('time.beforeTracking');
   if (
     d.status === 'today' &&
     d.reached &&
     !(scope === 'both' ? d.reached.fi || d.reached.sv : d.reached[scope])
   )
-    return 'Today in progress';
+    return t('time.statusToday');
   const status = !d.reached
-    ? 'Goal off'
+    ? t('time.statusOff')
     : scope !== 'both'
       ? d.reached[scope]
-        ? 'Daily goal reached'
-        : 'Daily goal not reached'
+        ? t('time.goalReached')
+        : t('time.statusNotReached')
       : d.reached.fi && d.reached.sv
-        ? 'Both daily goals reached'
+        ? t('time.statusBothReached')
         : d.reached.fi
-          ? 'Finnish goal reached'
+          ? t('time.statusFinnishReached')
           : d.reached.sv
-            ? 'Swedish goal reached'
-            : 'Neither daily goal reached';
-  return d.status === 'today' ? 'Today in progress · ' + status : status;
+            ? t('time.statusSwedishReached')
+            : t('time.statusNeitherReached');
+  return d.status === 'today' ? t('time.statusToday') + ' · ' + status : status;
 }
-export function accessibleBucket(row: Bucket, scope: HistoryScope) {
+export function accessibleBucket(row: Bucket, scope: HistoryScope, locale: AppLocale = 'en') {
+  const { languageName } = translator(locale);
   const date = row.day
-    ? dateLabel(row.start, { weekday: 'long', month: 'long', day: 'numeric' })
-    : rangeLabel(row.start, row.end);
-  const state = row.day && goalLabel(row.day, scope);
+    ? dateLabel(row.start, { weekday: 'long', month: 'long', day: 'numeric' }, locale)
+    : rangeLabel(row.start, row.end, locale);
+  const state = row.day && goalLabel(row.day, scope, locale);
   if (row.day?.status === 'future' || row.day?.status === 'untracked') return date + '. ' + state;
   return [
     date,
-    ...inScope(scope).map((id) => languages[id].name + ', ' + spokenDuration(row.ms[id])),
+    ...inScope(scope).map((id) => languageName(id) + ', ' + spokenDuration(row.ms[id], locale)),
     state,
   ]
     .filter(Boolean)

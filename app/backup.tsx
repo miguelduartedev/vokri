@@ -1,3 +1,5 @@
+import { directionLabel } from '@/ui/preferences';
+import { useLocale } from '@/i18n/context';
 import { useActionAlert } from '@/ui/alert';
 import { useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, Platform } from 'react-native';
@@ -9,10 +11,11 @@ import { useRestore } from '@/backup/boundary';
 import { BackupError } from '@/backup/format';
 import { chooseBackup, createBackup, discardCandidate, type Candidate } from '@/backup/native';
 import { saveBackup, shareBackup } from '@/backup/files';
-import { languages } from '@/domain/languages';
 import { Type, Button } from '@/ui/primitives';
 
 export default function BackupPage() {
+  const i18n = useLocale();
+  const { t, date, languageName } = i18n;
   const alert = useActionAlert();
   const picking = useLocalSearchParams<{ mode?: string }>().mode === 'restore';
   const { store } = usePreferences(),
@@ -45,7 +48,7 @@ export default function BackupPage() {
         setMessage(
           error instanceof BackupError
             ? error.message
-            : 'This operation could not finish. Check the file and available storage, then try again.',
+            : t('backup.thisOperationCouldNotFinishCheckThe'),
         );
     } finally {
       lock.current = false;
@@ -68,12 +71,12 @@ export default function BackupPage() {
   function confirm() {
     if (!candidate || lock.current) return;
     alert(
-      'Replace your current data?',
-      'Your current vocabulary, learning progress, review schedules and app settings will be replaced with this backup.',
+      t('backup.replaceYourCurrentData'),
+      t('backup.yourCurrentVocabularyLearningProgressReviewSchedules'),
       [
-        { text: 'Cancel', style: 'cancel' },
+        { text: t('myWords.cancel'), style: 'cancel' },
         {
-          text: 'Replace and restore',
+          text: t('backup.replaceAndRestore'),
           style: 'destructive',
           onPress: () => {
             if (owned.current !== candidate) return;
@@ -87,67 +90,54 @@ export default function BackupPage() {
   }
   return (
     <PersonalPage
-      title="Backup & Restore"
+      title={t('backup.backupRestore')}
       language=""
       onBack={() => (router.canGoBack() ? router.back() : router.replace('/settings'))}
     >
       <Type variant="display" accessibilityRole="header">
-        {picking ? (candidate ? 'Restore preview' : 'Restore from backup') : 'Full local backup'}
+        {picking ? (candidate ? t('backup.restorePreview') : t('backup.restoreFromBackup')) : t('backup.fullLocalBackup')}
       </Type>
       <Type>
         {picking
           ? candidate
-            ? 'Review the saved contents for both languages.'
-            : 'Choose a .vokribackup file to preview your saved data.'
-          : 'Keep both languages, collections, learning history, review schedules, unfinished sessions and app preferences together.'}
+            ? t('backup.reviewTheSavedContentsForBothLanguages')
+            : t('backup.chooseAVokribackupFileToPreviewYour')
+          : t('backup.keepBothLanguagesCollectionsLearningHistoryReview')}
       </Type>
       {!picking && (
-        <Type>
-          Backup files are unencrypted. Anyone with the file can read your vocabulary and personal
-          notes.
-        </Type>
+        <Type>{t('backup.backupFilesAreUnencryptedAnyoneWithThe')}</Type>
       )}
       {summary && header && (
         <>
           <FilePanel>
-            <Type variant="eyebrow">CREATED</Type>
-            <Type variant="section">{new Date(header.createdAt).toLocaleString()}</Type>
+            <Type variant="eyebrow">{t('backup.created')}</Type>
+            <Type variant="section">{date(new Date(header.createdAt), { dateStyle: 'medium', timeStyle: 'short' })}</Type>
             <Type>
               {header.preferences?.activeLearningLanguage
-                ? languages[header.preferences.activeLearningLanguage].name
-                : 'No language selected'}{' '}
-              · {header.preferences?.appearance ?? 'system'} appearance
+                ? languageName(header.preferences.activeLearningLanguage)
+                : t('backup.noLanguageSelected')}{' '}
+              · {t('backup.appearance', { appearance: t(header.preferences?.appearance === 'light' ? 'settings.light' : header.preferences?.appearance === 'dark' ? 'settings.dark' : 'settings.system') })}
             </Type>
           </FilePanel>
           {summary.languages.map((l) => (
             <FilePanel key={l.language}>
-              <Type variant="section">{languages[l.language].name}</Type>
-              <Type>
-                Lessons in progress {l.activeLessons ?? 0} · Completed {l.completedLessons ?? 0}
+              <Type variant="section">{languageName(l.language)}</Type>
+              <Type>{t('backup.lessonsInProgress') + " "}{l.activeLessons ?? 0}{" " + t('backup.completed') + " "}{l.completedLessons ?? 0}
               </Type>
-              <Type>
-                Personal entries {l.personal} · Archived {l.archived} · Collections {l.collections}
+              <Type>{t('backup.personalEntries') + " "}{l.personal}{" " + t('backup.archived') + " "}{l.archived}{" " + t('backup.collections') + " "}{l.collections}
               </Type>
-              <Type>
-                Enrolled {l.enrolled} · Ratings {l.ratings} · Directional schedules {l.schedules}
+              <Type>{t('backup.enrolled') + " "}{l.enrolled}{" " + t('backup.ratings') + " "}{l.ratings}{" " + t('backup.directionalSchedules') + " "}{l.schedules}
               </Type>
-              <Type>
-                Open sessions {l.open} ·{' '}
-                {header.preferences?.directions?.[l.language] ?? 'recognition'} direction
+              <Type>{t('backup.openSessions') + " "}{l.open} ·{' '}
+                {t('backup.direction', { direction: directionLabel(l.language, header.preferences?.directions?.[l.language] ?? 'recognition', i18n) })}
               </Type>
             </FilePanel>
           ))}
           {candidate?.courseRevisionChanged && (
-            <Type>
-              The course content has changed since this backup. Earlier responses are preserved. An
-              unfinished lesson may need to be restarted.
-            </Type>
+            <Type>{t('backup.theCourseContentHasChangedSinceThis')}</Type>
           )}
           {(candidate?.catalogueChanged || !!summary.missing) && (
-            <Type>
-              The bundled catalogue differs. Unavailable vocabulary references ({summary.missing})
-              retain their history.
-            </Type>
+            <Type>{t('backup.theBundledCatalogueDiffersUnavailableVocabularyReferences')}{summary.missing}{t('backup.retainTheirHistory')}</Type>
           )}
         </>
       )}
@@ -162,25 +152,25 @@ export default function BackupPage() {
         <>
           {candidate && (
             <>
-              <Type>Restoring replaces your current data for both languages.</Type>
-              <Button disabled={!!busy} label="Restore this backup" onPress={confirm} />
+              <Type>{t('backup.restoringReplacesYourCurrentDataForBoth')}</Type>
+              <Button disabled={!!busy} label={t('backup.restoreThisBackup')} onPress={confirm} />
             </>
           )}
           <Button
             variant={candidate ? 'secondary' : 'primary'}
             disabled={!!busy}
-            label={candidate ? 'Choose a different file' : 'Choose backup file'}
-            onPress={() => void run('Checking backup…', pick)}
+            label={candidate ? t('backup.chooseADifferentFile') : t('backup.chooseBackupFile')}
+            onPress={() => void run(t('backup.checkingBackup'), pick)}
           />
         </>
       ) : output ? (
         <>
           {Platform.OS === 'android' && (
             <Button
-              label="Save to folder"
+              label={t('backup.saveToFolder')}
               disabled={!!busy}
               onPress={() =>
-                void run('Saving backup…', async () => {
+                void run(t('backup.savingBackup'), async () => {
                   const name = await saveBackup(output.file);
                   if (name) setMessage('Saved ' + name);
                 })
@@ -190,16 +180,16 @@ export default function BackupPage() {
           <Button
             variant={Platform.OS === 'android' ? 'secondary' : 'primary'}
             disabled={!!busy}
-            label="Share backup"
-            onPress={() => void run('Opening sharing…', () => shareBackup(output.file))}
+            label={t('backup.shareBackup')}
+            onPress={() => void run(t('backup.openingSharing'), () => shareBackup(output.file))}
           />
         </>
       ) : (
         <Button
           disabled={!!busy}
-          label="Create backup"
+          label={t('backup.createBackup')}
           onPress={() =>
-            void run('Creating backup…', async () => {
+            void run(t('backup.creatingBackup'), async () => {
               const result = await createBackup(store);
               if (mounted.current) setOutput(result);
             })

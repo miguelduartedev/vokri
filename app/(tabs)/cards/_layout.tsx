@@ -1,3 +1,4 @@
+import { useLocale } from '@/i18n/context';
 import { router, Tabs, useFocusEffect, useSegments } from 'expo-router';
 import { useCallback, useRef, useState } from 'react';
 import { usePreferences } from '@/preferences/context';
@@ -10,11 +11,12 @@ import { Control, Type } from '@/ui/primitives';
 import { useTheme } from '@/ui/theme';
 
 const destinations = [
-  ['today', 'Today'],
-  ['discover', 'Discover'],
-  ['my-words', 'My Words'],
+  ['today', 'cards.today'],
+  ['discover', 'cards.discover'],
+  ['my-words', 'cards.myWords'],
 ] as const;
 export default function CardsWorkspace() {
+  const { t } = useLocale();
   const language = useLanguage();
   const { colors } = useTheme();
   const { state, store } = usePreferences();
@@ -49,10 +51,10 @@ export default function CardsWorkspace() {
       if (changed || (saved ?? 'today') !== area) {
         void store.setCardsDestination(language, area).then(
           () => setError(''),
-          () => setError('Could not remember this Cards destination.'),
+          () => setError(t('cards.couldNotRememberThisCardsDestination')),
         );
       }
-    }, [area, language, store]),
+    }, [area, language, store, t]),
   );
   return (
     <SafeAreaView
@@ -82,7 +84,7 @@ export default function CardsWorkspace() {
                   <Control
                     key={id}
                     accessibilityRole="tab"
-                    accessibilityLabel={label}
+                    accessibilityLabel={t(label)}
                     accessibilityState={{ selected }}
                     style={{
                       flex: 1,
@@ -93,7 +95,7 @@ export default function CardsWorkspace() {
                     onPress={() => navigateToTab(route.key)}
                   >
                     <Type variant="label" color={selected ? colors.ink : colors.secondary}>
-                      {label}
+                      {t(label)}
                     </Type>
                   </Control>
                 );

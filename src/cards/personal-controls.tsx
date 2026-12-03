@@ -1,3 +1,4 @@
+import { useLocale } from '@/i18n/context';
 import { cardsRoutes } from '@/navigation/destinations';
 import { useHapticFeedback } from '@/feedback/haptics';
 import { router } from 'expo-router';
@@ -31,12 +32,13 @@ export function PersonalPage({
   title: string;
   language: string;
 }) {
+  const { t } = useLocale();
   const { colors } = useTheme();
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: colors.background }}>
       <View style={{ flexDirection: 'row', paddingHorizontal: 20, alignItems: 'center', gap: 8 }}>
         <Control
-          accessibilityLabel="Back"
+          accessibilityLabel={t('action.back')}
           onPress={
             onBack ?? (() => (router.canGoBack() ? router.back() : router.replace(cardsRoutes.myWords)))
           }
@@ -100,10 +102,12 @@ export function Chips<T extends string>({
   values,
   value,
   onSelect,
+  label = (option) => option,
 }: {
   values: readonly T[];
   value: T;
   onSelect: (value: T) => void;
+  label?: (option: T) => string;
 }) {
   const { colors } = useTheme();
   return (
@@ -122,7 +126,7 @@ export function Chips<T extends string>({
             backgroundColor: value === option ? colors.selected : colors.surface,
           }}
         >
-          <Type variant="label">{option}</Type>
+          <Type variant="label">{label(option)}</Type>
         </Control>
       ))}
     </View>

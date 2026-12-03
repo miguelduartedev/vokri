@@ -18,6 +18,8 @@ import {
 } from '../domain/learning/word-match';
 import { personalPrefix, searchKey, type PersonalEntry } from '../domain/learning/personal';
 import type { LearningLanguage } from '../domain/languages';
+import type { AppLocale } from '../i18n/locale';
+import { vocabularyOverlays } from '../i18n/education';
 import { getVocabularyItem } from '../domain/vocabulary/registry';
 import type { LearningDatabase } from './database';
 
@@ -60,6 +62,7 @@ export function inspectWordMatch(db: Pick<LearningDatabase, 'getAllSync'>) {
       const personal = pair.wordId.startsWith(personalPrefix);
       if (
         personal !== (pair.personalRevision !== undefined) ||
+        (pair.translation && (personal || pair.translation.locale === languageId)) ||
         (config.source === 'personal' && !personal) ||
         (config.source === 'unit' && personal)
       )
@@ -165,7 +168,7 @@ export class WordMatchStore {
     private available: (language: LearningLanguage, wordId: string) => boolean,
   ) {}
 
-  pool(languageId: LearningLanguage, config: Pick<MatchConfig, 'source' | 'unitId'>) {
+  pool(languageId: LearningLanguage, config: Pick<MatchConfig, 'source' | 'unitId'>, counterpart: AppLocale = 'en') {
     const candidates: MatchPair[] = [];
     const add = (pair: MatchPair) => {
       const valid = matchLabels(pair);
@@ -229,12 +232,14 @@ export class WordMatchStore {
               });
           } else {
             const item = getVocabularyItem({ languageId, wordId });
-            if (item && this.available(languageId, wordId))
-              add({
-                wordId,
-                target: item.displayForm,
-                english: item.english,
-              });
+            if (item && this.available(languageId, wordId)) {
+              const pair = { wordId, target: item.displayForm, english: item.english };
+              const locale = counterpart !== 'en' && counterpart !== languageId ? counterpart : undefined;
+              const meaning = locale && vocabularyOverlays[wordId]?.[locale]?.meaning;
+              const translated = locale && meaning &&
+                matchLabels({ ...pair, translation: { locale, text: meaning } });
+              add(translated || pair);
+            }
           }
         }
       }
@@ -288,6 +293,7 @@ export class WordMatchStore {
     config: MatchConfig,
     expected?: MatchRound,
     random = Math.random,
+    counterpart: AppLocale = 'en',
   ) {
     return this.commit(() => {
       const current = this.current(languageId);
@@ -300,7 +306,7 @@ export class WordMatchStore {
       )
         return;
       const next = beginMatch(
-        this.pool(languageId, matchConfigSchema.parse(config)),
+        this.pool(languageId, matchConfigSchema.parse(config), counterpart),
         config,
         random,
       );

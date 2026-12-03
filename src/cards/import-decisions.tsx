@@ -1,7 +1,7 @@
+import { useLocale } from '@/i18n/context';
 import { useActionAlert } from '@/ui/alert';
 import { View } from 'react-native';
 import { PersonalPage } from './personal-controls';
-import { languages } from '../domain/languages';
 import { FilePanel } from './portability-panel';
 import { useState } from 'react';
 import { Button, Type } from '../ui/primitives';
@@ -26,6 +26,7 @@ export function unresolved(preview: ImportPreview, choices: Choices) {
   );
 }
 function EntryText({ entry }: { entry: Candidate & { type?: string } }) {
+  const { t } = useLocale();
   return (
     <>
       <Type variant="section">{entry.displayForm}</Type>
@@ -33,10 +34,10 @@ function EntryText({ entry }: { entry: Candidate & { type?: string } }) {
       {(
         [
           ['Type', entry.type],
-          ['Dictionary form', entry.lemma],
-          ['Forms', entry.forms],
-          ['Context', entry.context],
-          ['Note', entry.note],
+          [t('myWords.dictionaryForm'), entry.lemma],
+          [t('myWords.forms'), entry.forms],
+          [t('myWords.context'), entry.context],
+          [t('portability.note'), entry.note],
         ] as const
       ).map(([label, value]) =>
         value ? (
@@ -59,6 +60,7 @@ export function ImportDecisions({
   update: (choices: Choices) => void;
   done: () => void;
 }) {
+  const { t, languageName } = useLocale();
   const alert = useActionAlert();
   const rows = preview.entries.filter((e) => e.status === 'similar' || e.status === 'conflict');
   const groups = preview.collections.filter((e) => e.status === 'conflict');
@@ -98,25 +100,22 @@ export function ImportDecisions({
   return (
     <PersonalPage
       key={index}
-      title="Review matches"
-      language={languages[preview.doc.learningLanguage].name}
+      title={t('portability.reviewMatches2')}
+      language={languageName(preview.doc.learningLanguage)}
       onBack={done}
     >
-      <Type variant="eyebrow">
-        MATCH {index + 1} OF {count}
+      <Type variant="eyebrow">{t('portability.match') + " "}{index + 1}{" " + t('portability.of') + " "}{count}
       </Type>
-      <Type variant="display" accessibilityRole="header">
-        Review possible matches.
-      </Type>
+      <Type variant="display" accessibilityRole="header">{t('portability.reviewPossibleMatches')}</Type>
       <Type>
         {word
           ? word.status === 'conflict'
-            ? 'An entry already uses this identity.'
-            : 'This expression resembles another entry.'
-          : 'The collection identity or name is already in use.'}
+            ? t('portability.anEntryAlreadyUsesThisIdentity')
+            : t('portability.thisExpressionResemblesAnotherEntry')
+          : t('portability.theCollectionIdentityOrNameIsAlready')}
       </Type>
       <FilePanel>
-        <Type variant="eyebrow">IN YOUR FILE</Type>
+        <Type variant="eyebrow">{t('portability.inYourFile')}</Type>
         {word ? (
           <EntryText entry={word.item} />
         ) : (
@@ -129,16 +128,16 @@ export function ImportDecisions({
       {candidates.slice(0, limit).map((item) => (
         <FilePanel key={item.wordId} match>
           <Type variant="eyebrow">
-            {item.wordId.startsWith('personal:') ? 'MY WORDS' : 'CURATED VOCABULARY'}
+            {item.wordId.startsWith('personal:') ? t('portability.myWords') : t('cards.curatedVocabulary')}
           </Type>
           <EntryText entry={item} />
           <Button
             label={
               current?.action === 'reuse' && current.id === item.wordId
-                ? 'Selected entry'
-                : 'Use this existing entry'
+                ? t('portability.selectedEntry')
+                : t('portability.useThisExistingEntry')
             }
-            accessibilityLabel={'Use ' + item.displayForm + ' · ' + item.english}
+            accessibilityLabel={(t('portability.use') + " ") + item.displayForm + ' · ' + item.english}
             accessibilityState={{ selected: current?.action === 'reuse' && current.id === item.wordId }}
             variant="secondary"
             onPress={() => choose({ action: 'reuse', id: item.wordId })}
@@ -146,20 +145,20 @@ export function ImportDecisions({
         </FilePanel>
       ))}
       {candidates.length > limit && (
-        <Button label="Show more matches" variant="secondary" onPress={() => show((n) => n + 5)} />
+        <Button label={t('portability.showMoreMatches')} variant="secondary" onPress={() => show((n) => n + 5)} />
       )}
       {group?.candidates.map((g) => (
         <FilePanel key={g.collectionId} match>
-          <Type variant="eyebrow">ON THIS DEVICE</Type>
+          <Type variant="eyebrow">{t('portability.onThisDevice')}</Type>
           <Type variant="section">{g.name}</Type>
           <Type>{g.description}</Type>
           <Button
             label={
               current?.action === 'reuse' && current.id === g.collectionId
-                ? 'Selected collection'
-                : 'Use this collection'
+                ? t('portability.selectedCollection')
+                : t('portability.useThisCollection')
             }
-            accessibilityLabel={'Use collection ' + g.name}
+            accessibilityLabel={(t('portability.useCollection') + " ") + g.name}
             accessibilityState={{ selected: current?.action === 'reuse' && current.id === g.collectionId }}
             variant="secondary"
             onPress={() => choose({ action: 'reuse', id: g.collectionId })}
@@ -168,41 +167,40 @@ export function ImportDecisions({
       ))}
       <Type>
         {collection
-          ? 'Reusing a collection adds accepted memberships to it.'
-          : 'Reusing a match links memberships to its existing wording and notes. Keeping both saves the incoming wording separately.'}
+          ? t('portability.reusingACollectionAddsAcceptedMembershipsTo')
+          : t('portability.reusingAMatchLinksMembershipsToIts')}
       </Type>
       {!!current && (
-        <Type variant="label">
-          Current choice ·{' '}
+        <Type variant="label">{t('portability.currentChoice')}{' '}
           {current.action === 'reuse'
-            ? 'Use existing'
+            ? t('portability.useExisting')
             : current.action === 'create'
-              ? 'Keep separately'
+              ? t('portability.keepSeparately')
               : 'Skip'}
         </Type>
       )}
       <Button
-        label={collection ? 'Create ' + name : 'Keep both'}
+        label={collection ? (t('portability.create') + " ") + name : t('portability.keepBoth')}
         onPress={() => choose(collection ? { action: 'create', name } : { action: 'create' })}
       />
       <Button
-        label={collection ? 'Skip collection' : 'Skip entry'}
+        label={collection ? t('portability.skipCollection') : t('portability.skipEntry')}
         variant="secondary"
         onPress={() => choose({ action: 'skip' })}
       />
       {remaining > 0 && (
         <Button
-          label={'Keep all separately (' + remaining + ')'}
+          label={t('portability.keepAllSeparately') + remaining + ')'}
           variant="secondary"
           onPress={() =>
             alert(
-              'Keep remaining matches separately?',
+              t('portability.keepRemainingMatchesSeparately'),
               remaining +
-                ' unresolved similar entries will be saved independently. Your individual choices are preserved.',
+                (" " + t('portability.unresolvedSimilarEntriesWillBeSavedIndependently')),
               [
-                { text: 'Cancel', style: 'cancel' },
+                { text: t('myWords.cancel'), style: 'cancel' },
                 {
-                  text: 'Keep all separately',
+                  text: t('portability.keepAllSeparately2'),
                   onPress: () => {
                     update(keepRemainingSeparate(preview, choices));
                     done();
@@ -215,12 +213,12 @@ export function ImportDecisions({
       )}
       <View style={{ gap: 8 }}>
         {index > 0 && (
-          <Button label="Previous match" variant="secondary" onPress={() => go(index - 1)} />
+          <Button label={t('portability.previousMatch')} variant="secondary" onPress={() => go(index - 1)} />
         )}
         {index + 1 < count && (
-          <Button label="Next match" variant="secondary" onPress={() => go(index + 1)} />
+          <Button label={t('portability.nextMatch')} variant="secondary" onPress={() => go(index + 1)} />
         )}
-        <Button label="Return to preview" variant="secondary" onPress={done} />
+        <Button label={t('portability.returnToPreview')} variant="secondary" onPress={done} />
       </View>
     </PersonalPage>
   );

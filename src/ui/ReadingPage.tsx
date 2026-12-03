@@ -1,3 +1,4 @@
+import { useLocale } from '@/i18n/context';
 import { router, type Href } from 'expo-router';
 import type { PropsWithChildren } from 'react';
 import { ScrollView, View } from 'react-native';
@@ -12,12 +13,13 @@ export function ReadingPage({
   onRead,
   onBack,
 }: PropsWithChildren<{ back: string; fallback: Href; onRead?: () => void; onBack?: () => void }>) {
+  const { t } = useLocale();
   const { colors } = useTheme();
   return (
     <SafeAreaView style={{ flex: 1, backgroundColor: colors.background }}>
       <View style={{ paddingHorizontal: 20, borderBottomWidth: 1, borderColor: colors.border }}>
         <Control
-          accessibilityLabel={'Back to ' + back}
+          accessibilityLabel={(t('common.backTo') + " ") + back}
           onPress={
             onBack ?? (() => (router.canGoBack() ? router.back() : router.replace(fallback)))
           }

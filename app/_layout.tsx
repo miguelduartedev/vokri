@@ -1,3 +1,4 @@
+import { LocaleProvider, useLocale } from '@/i18n/context';
 import { StudyClockRuntime } from '@/learning/time/runtime';
 import { RecoveryBoundary } from '@/backup/boundary';
 import { LearningProvider } from '@/learning/provider';
@@ -25,23 +26,22 @@ const families = {
 };
 
 function Navigation({ fontsReady }: { fontsReady: boolean }) {
+  const { t } = useLocale();
   const { state, store } = usePreferences();
   const { colors, dark } = useTheme();
   let content;
   if (state.status === 'loading' || !fontsReady) {
-    content = <ActivityIndicator accessibilityLabel="Opening Vokri Cards" color={colors.ink} />;
+    content = <ActivityIndicator accessibilityLabel={t('common.openingVokriCards')} color={colors.ink} />;
   } else if (state.status !== 'ready') {
     content = (
       <View style={{ gap: 16, padding: 24 }}>
-        <Type variant="title" accessibilityRole="header">
-          Preferences unavailable
-        </Type>
+        <Type variant="title" accessibilityRole="header">{t('common.preferencesUnavailable')}</Type>
         <Type>
           {state.status === 'unsupportedVersion'
-            ? 'This device has preferences from a different version. Open the latest app to continue.'
-            : 'Your preferences could not be read. Your saved choices are still on this device.'}
+            ? t('common.thisDeviceHasPreferencesFromADifferent')
+            : t('common.yourPreferencesCouldNotBeReadYour')}
         </Type>
-        <Button label="Try again" onPress={() => void store.hydrate()} />
+        <Button label={t('action.retry')} onPress={() => void store.hydrate()} />
       </View>
     );
   } else {
@@ -119,7 +119,7 @@ function Application() {
   const [preferences] = useState(() => new PreferenceStore(AsyncStorage));
   return (
     <PreferencesProvider store={preferences}>
-      <Startup />
+      <LocaleProvider><Startup /></LocaleProvider>
     </PreferencesProvider>
   );
 }
@@ -130,13 +130,20 @@ async function refreshRecoveredReminder() {
   const store = new PreferenceStore(AsyncStorage);
   await store.hydrate();
   const snapshot = store.getSnapshot();
-  if (snapshot.status === 'ready') await reminders.refresh(snapshot.preferences.dailyReminder ?? defaultReminder);
+  if (snapshot.status === 'ready') await reminders.refresh(snapshot.preferences.dailyReminder ?? defaultReminder, false, snapshot.preferences.appLocale);
+}
+
+async function readRecoveryLocale() {
+  const store = new PreferenceStore(AsyncStorage);
+  await store.hydrate();
+  const state = store.getSnapshot();
+  return state.status === 'ready' ? state.preferences.appLocale ?? 'en' : 'en';
 }
 
 export default function RootLayout() {
   return (
     <SafeAreaProvider>
-      <RecoveryBoundary onRecovered={refreshRecoveredReminder}>
+      <RecoveryBoundary onRecovered={refreshRecoveredReminder} readLocale={readRecoveryLocale}>
         <Application />
       </RecoveryBoundary>
     </SafeAreaProvider>

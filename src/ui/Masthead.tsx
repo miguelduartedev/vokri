@@ -1,3 +1,4 @@
+import { useLocale } from '@/i18n/context';
 import { View } from 'react-native';
 import { router } from 'expo-router';
 import type { LearningLanguage } from '../domain/languages';
@@ -7,6 +8,7 @@ import { LanguageChip, LanguageSheet, useSheetTrigger } from '../ui/preferences'
 import { useTheme } from '../ui/theme';
 
 export function Masthead({ language }: { language: LearningLanguage }) {
+  const { t } = useLocale();
   const { colors } = useTheme();
   const { store } = usePreferences();
   const sheet = useSheetTrigger();
@@ -25,7 +27,7 @@ export function Masthead({ language }: { language: LearningLanguage }) {
       <View style={{ flexDirection: 'row', gap: 8, flexWrap: 'wrap' }}>
         <LanguageChip language={language} trigger={sheet.trigger} onPress={sheet.show} />
         <Control
-          accessibilityLabel="Settings"
+          accessibilityLabel={t('nav.settings')}
           onPress={() => router.push('/settings')}
           style={{ borderRadius: 22, alignItems: 'center', backgroundColor: colors.selected }}
         >

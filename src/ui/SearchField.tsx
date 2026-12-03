@@ -1,3 +1,4 @@
+import { useLocale } from '@/i18n/context';
 import { TextInput, View } from 'react-native';
 import { Control, Icon } from './primitives';
 import { useTheme } from './theme';
@@ -11,6 +12,7 @@ export function SearchField({
   change: (q: string) => void;
   label: string;
 }) {
+  const { t } = useLocale();
   const { colors, fonts } = useTheme();
   return (
     <View
@@ -44,7 +46,7 @@ export function SearchField({
         }}
       />
       {!!query && (
-        <Control accessibilityLabel="Clear search" onPress={() => change('')}>
+        <Control accessibilityLabel={t('cards.clearSearch')} onPress={() => change('')}>
           <Icon name="close" tint={colors.secondary} />
         </Control>
       )}
