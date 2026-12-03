@@ -147,6 +147,11 @@ function describe(row: EvidenceRow, ex: Exercise) {
   const o = row.outcome,
     model = '“' + o.model.replace(/\*\*/g, '') + '”',
     written = '“' + row.raw + '”';
+  if (ex.kind === 'text_input' && ex.selfCheck) {
+    return row.raw === null
+      ? 'You opened a model for self-assessment.'
+      : 'You wrote ' + written + '. A model was shown for comparison.';
+  }
   if (o.classification === 'not_sure') return 'You revealed the example ' + model + '.';
   if (o.classification === 'alternative')
     return 'You wrote ' + written + '. ' + o.feedback.replace(/\*\*/g, '');
@@ -264,7 +269,8 @@ export function practicalProgress(language: LearningLanguage, rows: EvidenceRow[
     recent.push(item);
     if (!settled.has(strand)) {
       settled.add(strand);
-      if (o.classification !== 'accepted' || o.assisted) revisit.push(item);
+      if ((ex.kind !== 'text_input' || !ex.selfCheck) && (o.classification !== 'accepted' || o.assisted))
+        revisit.push(item);
     }
   }
   return { recent, revisit };

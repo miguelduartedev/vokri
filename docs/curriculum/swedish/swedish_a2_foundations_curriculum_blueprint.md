@@ -29,6 +29,14 @@ A typical teaching lesson begins with 1–3 minutes of retrieval, one short sour
 The vocabulary codes P/R/M/F/G/N/U indicate the occurrence roles in the ledger. U lists known material available for the source, short retrieval or follow-through. A checkpoint independently samples only the items or forms called for by its assessment. Course-only constructions and supplied labels have no canonical lexical identity. When a lesson includes both a declaration and a prerequisite review, verify the review before teaching the new contrast.
 
 
+### Difficulty from Unit 19 onward
+
+Use coherent Swedish profiles, notes, notices or exchanges with a reason to compare them. Aim for roughly 50–100 words per substantive reading, with room for a useful text around 120 words from Unit 20 onward. Keep the task instructions brief and in English. Gloss unfamiliar words selectively. Let the learner identify what happened, who did it and what remains uncertain from the Swedish sources. A later source should add a constraint or new information.
+
+Give the learner two to four connected sentences to write in each unit. Keep necessary times, names and constraints when closing the source. Use some tasks where the learner chooses tense, order and connectors, alongside fresh constrained probes for specific forms. Reuse earlier grammar across units, including questions, V2, past and perfect, plans, reasons, negation, quantities and place. Treat incidental words as reading support. Formal encounters and lexical evidence continue to follow the occurrence ledger.
+
+Use a bounded natural key where a practical choice or form can be checked reliably. For an open writing task, show a model and a short self-assessment checklist after composing. Use other facts in subsequent assessed turns. A self-assessed response records participation and preserves the writing. It carries no correctness or knowledge score. Budget a few additional minutes for reading and comparison where needed and record what the implemented lesson actually asks the learner to do.
+
 ## 17. Food and preferences
 
 `unit.food-preferences` · Rivstart 12 · p. 134

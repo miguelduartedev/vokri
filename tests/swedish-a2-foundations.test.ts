@@ -3,6 +3,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { parse } from 'csv-parse/sync';
 import { courseLessons, courseUnits, introductionForms, resolveLesson, unitLessons } from '@/domain/course';
+import { practicalProgress } from '@/domain/course/progress';
 import { evaluate, exerciseAt } from '@/domain/course/interaction';
 import { validateUnit } from '@/domain/course/schema';
 import { inspectDatabase, schemaObjects } from '@/backup/validation';
@@ -18,6 +19,8 @@ const first = 'lesson.food-preferences.read-the-meal-plan';
 const packageNames = {
   'food-preferences': 'food-and-preferences',
   'restaurant-requests': 'at-the-restaurant',
+  'working-day': 'work-and-professions',
+  'work-history': 'talking-about-the-past-at-work',
 } as const;
 type UnitKey = keyof typeof packageNames;
 const docs = 'docs/curriculum/swedish/';
@@ -28,6 +31,8 @@ const occurrence = parse(readFileSync(docs + 'vocabulary/a2_foundations_vocabula
 it.each([
   ['food-preferences', 75, { P: 11, R: 3, N: 1 }],
   ['restaurant-requests', 76, { P: 9, R: 4, M: 2 }],
+  ['working-day', 92, { P: 11, R: 4, M: 1, F: 2 }],
+  ['work-history', 77, { P: 7, R: 2, M: 3, F: 2 }],
 ] as const)('reconciles all %s records and taught form/sense roles', (key, minutes, counts) => {
   const pkg = JSON.parse(readFileSync('src/content/course/sv-' + packageNames[key] + '.json', 'utf8'));
   const authored = Array.from(readFileSync(pkg.source.manuscript, 'utf8').matchAll(/^~~~json\n(.*)\n~~~$/gm), ([, row]) => JSON.parse(row));
@@ -51,7 +56,7 @@ it.each([
   const productive = new Set<string>();
   const reached = new Map<string, 'production' | 'recognition' | 'support'>();
   const candidate = all.filter((u) => u.unitId === 'unit.' + key);
-  expect(candidate).toHaveLength(5);
+  expect(candidate).toHaveLength(key === 'working-day' ? 6 : 5);
   expect(candidate.reduce((total, { lesson }) => total + lesson.minutes[0], 0)).toBe(minutes);
   for (const unit of all.slice(0, all.indexOf(candidate.at(-1)!) + 1)) {
     const inside = candidate.includes(unit);
@@ -76,6 +81,11 @@ it.each([
         expect(ex.reviewCandidate).toBe(false);
       }
     }
+  }
+  if (key === 'work-history') {
+    expect(reached.size).toBe(339);
+    expect([...reached.values()].filter((role) => role === 'production')).toHaveLength(233);
+    expect([...reached.values()].filter((role) => role === 'recognition')).toHaveLength(106);
   }
   if (key === 'restaurant-requests') {
     expect(reached.size).toBe(315);
@@ -254,7 +264,7 @@ it('restores a pending ingredient question, scopes later correction, and preserv
     expect(replay.completed('sv').size).toBe(90);
     expect(replay.completed('fi').size).toBe(0);
     expect(replay.extensionComplete('sv')).toBe(true);
-    expect(replay.recommended('sv').lesson.id).toBe(lesson.id);
+    expect(replay.recommended('sv').lesson.id).toBe('lesson.working-day.describe-a-job-task');
 
     const completed = inventory(restore, ['course_completions']);
     a = replay.begin('sv', lesson.id, { practice: true });
@@ -282,5 +292,164 @@ it('restores a pending ingredient question, scopes later correction, and preserv
     restore?.closeSync();
     db.closeSync();
     rmSync(directory, { recursive: true, force: true });
+  }
+});
+
+it('separates origin, purpose and infinitive-marker evidence in work messages', () => {
+  const unit = 'working-day';
+  expect(grade(unit, 'trip-origin-here', 'härifrån').classification).toBe('accepted');
+  expect(grade(unit, 'trip-origin-there', 'därifrån').classification).toBe('accepted');
+  expect(grade(unit, 'trip-origin-home', 'hem').classification).toBe('conflict');
+  expect(grade(unit, 'shift-primary-origin', 'Jag åker hem klockan ett.').dimensions)
+    .toMatchObject({ Source: 'difficulty', 'Origin form': 'difficulty', 'Departure time': 'demonstrated' });
+  expect(grade(unit, 'shift-parallel-origin', 'Jag åker från kontoret klockan två.').dimensions)
+    .toMatchObject({ Source: 'demonstrated', 'Origin form': 'unverified', 'Departure time': 'demonstrated' });
+  for (const raw of ['Jag försöker byta pass.', 'Jag försöker att byta pass.'])
+    expect(grade(unit, 'shift-marker-optional', raw).classification).toBe('accepted');
+  expect(grade(unit, 'shift-marker-bare', 'Jag kan att hjälpa dig.').classification).toBe('conflict');
+  expect(grade(unit, 'shift-marker-required', 'Jag har tid hjälpa dig.').classification).toBe('conflict');
+  expect(grade(unit, 'purpose-fresh-form', 'Jag åker hem eftersom jag måste meddela chefen.').dimensions)
+    .toMatchObject({ Destination: 'demonstrated', Purpose: 'demonstrated', Infinitive: 'unverified' });
+  expect(grade(unit, 'shift-parallel-request', 'Kan vi byta pass till 15.00? Jag åker till butiken för att hämta nyckeln.').dimensions)
+    .toMatchObject({ Request: 'demonstrated', Time: 'demonstrated', Purpose: 'difficulty', 'Purpose form': 'demonstrated' });
+  expect(grade(unit, 'shift-primary-reply', 'a').classification).toBe('accepted');
+  expect(grade(unit, 'shift-parallel-reply', 'a').classification).toBe('conflict');
+  expect(grade(unit, 'shift-parallel-reply', 'b').classification).toBe('accepted');
+});
+
+it('keeps self-assessed work writing ungraded, restores its draft and gates the shift reply', () => {
+  const db = testDatabase();
+  try {
+    migrateLearning(db);
+    const store = new LearningStore(db, () => true);
+    const { course } = store;
+    const all = courseLessons('sv');
+    const unit = unitLessons('sv', 'unit.working-day');
+    for (const { lesson } of all.slice(0, all.indexOf(unit[4])))
+      walkLesson(course, course.begin('sv', lesson.id));
+    const lesson = unit[4].lesson;
+    const at = (a: ReturnType<typeof course.begin>) => {
+      const c = a.checkpoint;
+      return exerciseAt(lesson, c.stepId, c.child, c.variant);
+    };
+    let a = walkLesson(course, course.begin('sv', lesson.id), (s) => at(s)?.id.endsWith('own-message') === true);
+    const ex = at(a)!;
+    expect(ex.stimulus).not.toContain(ex.accepted[0]);
+    const raw = 'Jag kan inte komma klockan tio.\nKan vi ses vid kontoret halv två?';
+    course.draft(a, raw);
+    const restored = new LearningStore(db, () => true).course;
+    a = restored.current('sv', lesson.id)!;
+    expect(a.checkpoint).toMatchObject({ draft: raw, pending: false });
+    expect(restored.latest(a, ex.id)).toBeUndefined();
+    for (const answer of [raw, ex.accepted[0]]) {
+      const result = grade('working-day', 'shift-own-message', answer);
+      expect(result).toMatchObject({ classification: 'unresolved', observations: [], canRetry: false });
+      expect(result.capability).toBeUndefined();
+      expect(result.dimensions).toBeUndefined();
+    }
+    expect(restored.act(a, { type: 'submit', raw })).toMatchObject({ classification: 'unresolved', canRetry: false });
+    a = new LearningStore(db, () => true).course.current('sv', lesson.id)!;
+    expect(a.checkpoint.pending).toBe(true);
+    expect(restored.latest(a, ex.id)).toMatchObject({ raw, outcome: { model: ex.accepted[0] } });
+    const practice = practicalProgress('sv', restored.responses('sv').filter((row) => row.exerciseId === ex.id));
+    expect(practice.recent).toMatchObject([{ description: expect.stringContaining('A model was shown for comparison.') }]);
+    expect(practice.revisit).toEqual([]);
+    walkLesson(restored, a);
+
+    const shift = unit.at(-1)!.lesson;
+    const current = () => restored.current('sv', shift.id)!;
+    a = walkLesson(restored, restored.begin('sv', shift.id),
+      (s) => s.checkpoint.variant === 'shift-primary' && s.checkpoint.child === 1);
+    restored.act(a, { type: 'submit', raw: null });
+    a = new LearningStore(db, () => true).course.current('sv', shift.id)!;
+    expect(a.checkpoint).toMatchObject({ child: 1, pending: true });
+    restored.act(a, { type: 'continue' });
+    a = current();
+    expect(exerciseAt(shift, a.checkpoint.stepId, a.checkpoint.child, a.checkpoint.variant)?.stimulus).toBe('Ja, 14.00 passar.');
+    expect(restored.act(a, { type: 'submit', raw: 'a' })).toMatchObject({ classification: 'accepted', assisted: false });
+    walkLesson(restored, current());
+    const original = inventory(db, ['course_completions']);
+    a = restored.begin('sv', shift.id, { practice: true });
+    expect(a.checkpoint.variant).toBe('shift-parallel');
+    const alternate = walkLesson(restored, a);
+    expect(alternate.status).toBe('completed');
+    expect(restored.latest(alternate, 'ex.working-day.shift-parallel-reply')?.outcome.classification).toBe('accepted');
+    expect(inventory(db, ['course_completions'])).toEqual(original);
+    expect(store.wordMatch.pool('sv', { source: 'unit', unitId: 'unit.working-day' }).length).toBeGreaterThan(3);
+    inspectDatabase(db, schemaObjects(db));
+  } finally {
+    db.closeSync();
+  }
+});
+
+it('separates past event, relative date, current status and requested tense', () => {
+  const unit = 'work-history';
+  expect(grade(unit, 'worklog-plan', 'c').classification).toBe('accepted');
+  expect(grade(unit, 'status-unknown', 'c').classification).toBe('accepted');
+  expect(grade(unit, 'status-unknown', 'a').classification).toBe('conflict');
+  expect(grade(unit, 'dated-fresh-detail', 'Noor jobbade hemma i går.').dimensions)
+    .toMatchObject({ Event: 'demonstrated', 'Actual date': 'difficulty', Reporter: 'demonstrated' });
+  expect(grade(unit, 'dated-fresh-detail', 'Den 10 juni jobbade Noor hemma.').classification).toBe('accepted');
+  expect(grade(unit, 'status-yet-form', 'Rapporten är inte klar ännu.').dimensions)
+    .toMatchObject({ 'Report open': 'demonstrated', Perfect: 'unverified' });
+  expect(grade(unit, 'experience-followup', 'Har du jobbat på kontor?').classification).toBe('accepted');
+  expect(grade(unit, 'experience-followup', 'Jobbar du på ett kontor?').dimensions)
+    .toMatchObject({ 'Work site': 'demonstrated', 'Experience question': 'difficulty' });
+  expect(grade(unit, 'handover-primary-write',
+    'I tisdags kontrollerade Mira rapporten på kontoret.\nEn annan uppgift är inte klar ännu.').dimensions)
+    .toMatchObject({ Date: 'difficulty', Action: 'demonstrated', 'Current status': 'demonstrated' });
+  expect(grade(unit, 'handover-parallel-write',
+    'I tisdags lämnade Noor nyckeln i butiken.\nRapporten är klar.').dimensions)
+    .toMatchObject({ Date: 'demonstrated', Actor: 'demonstrated', 'Current status': 'difficulty' });
+  expect(grade(unit, 'handover-primary-tense', 'I tisdags jobbade Lo hemma.').classification).toBe('accepted');
+  expect(grade(unit, 'handover-parallel-tense', 'Den här veckan jobbade Kim på kontoret.').dimensions)
+    .toMatchObject({ 'Work fact': 'demonstrated', 'Tense form': 'difficulty' });
+  expect(grade(unit, 'handover-parallel-tense', 'Den här veckan har Kim jobbat hemma.').dimensions)
+    .toMatchObject({ 'Work fact': 'difficulty', 'Tense form': 'demonstrated' });
+});
+
+it('keeps both handover routes separate and opens Unit 20 directly from the shift checkpoint', () => {
+  const db = testDatabase();
+  try {
+    migrateLearning(db);
+    const store = new LearningStore(db, () => true);
+    const { course } = store;
+    const all = courseLessons('sv');
+    const unit = unitLessons('sv', 'unit.work-history');
+    const last = unit.at(-1)!;
+    for (const { lesson } of all.slice(0, all.indexOf(last))) {
+      expect(course.recommended('sv').lesson.id).toBe(lesson.id);
+      if (lesson.id === unit[0].lesson.id) expect(course.completed('sv').size).toBe(96);
+      walkLesson(course, course.begin('sv', lesson.id));
+    }
+    const originalA1 = course.extensionEvidence('sv');
+    const { lesson } = last;
+    let a = walkLesson(course, course.begin('sv', lesson.id), (s) => s.checkpoint.variant === 'handover-primary');
+    expect(a.checkpoint.child).toBe(0);
+    course.act(a, { type: 'submit', raw: 'b' });
+    course.act(course.current('sv', lesson.id)!, { type: 'continue' });
+    a = course.current('sv', lesson.id)!;
+    const raw = 'I måndags kontrollerade Mira rapporten.\nEn annan uppgift är inte klar ännu.';
+    course.draft(a, raw);
+    a = new LearningStore(db, () => true).course.current('sv', lesson.id)!;
+    expect(a.checkpoint).toMatchObject({ draft: raw, child: 1, variant: 'handover-primary' });
+    expect(course.act(a, { type: 'submit', raw })).toMatchObject({
+      classification: 'accepted', assistedDimensions: ['Action', 'Actor', 'Date'],
+      dimensions: { 'Current status': 'demonstrated' },
+    });
+    const main = walkLesson(course, course.current('sv', lesson.id)!);
+    expect(main.status).toBe('completed');
+    expect(course.completed('sv').size).toBe(101);
+    expect(course.recommended('sv').lesson.id).toBe(lesson.id);
+    const original = inventory(db, ['course_completions']);
+    a = course.begin('sv', lesson.id, { practice: true });
+    expect(a.checkpoint.variant).toBe('handover-parallel');
+    const alt = walkLesson(course, a);
+    expect(course.freshCheckpoint(alt)).toBe(true);
+    expect(inventory(db, ['course_completions'])).toEqual(original);
+    expect(course.extensionEvidence('sv')).toEqual(originalA1);
+    expect(store.wordMatch.pool('sv', { source: 'unit', unitId: 'unit.work-history' }).length).toBeGreaterThan(3);
+  } finally {
+    db.closeSync();
   }
 });

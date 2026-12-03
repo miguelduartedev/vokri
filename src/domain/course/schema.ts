@@ -39,6 +39,10 @@ export const checkpointVariant = z.enum([
   'meal-plan-parallel',
   'restaurant-primary',
   'restaurant-parallel',
+  'shift-primary',
+  'shift-parallel',
+  'handover-primary',
+  'handover-parallel',
 ]);
 const namedRoute = z.object({ id: checkpointVariant, label: text });
 const block = z.object({
@@ -153,6 +157,7 @@ export const exerciseSchema = z.discriminatedUnion('kind', [
   }),
   exercise.extend({
     kind: z.literal('text_input'),
+    selfCheck: ids.min(2).max(5).optional(),
     answerParts: z.object({
       separator: z.enum(['word', 'sentence']),
       slots: z.array(z.object({
@@ -540,6 +545,12 @@ export function validateUnit(unit: CourseUnit) {
       if (e.guidedInput && e.scored.length)
         throw Error('Guided multiline answers cannot score lexical targets ' + e.id);
     }
+    if (e.kind === 'text_input' && e.selfCheck &&
+      (e.accepted.length !== 1 || e.intent !== 'recall' || e.scored.length || e.capability ||
+        e.dimensionsByAnswer || e.answerParts || e.lineCount || e.lineKeys || e.lineEvidence ||
+        e.labelSlots || e.planSuggestion || e.profileReply || e.meetingReply ||
+        e.reviewCandidate || e.guidedInput || e.suppliedCue || e.hint))
+      throw Error('Invalid model-based writing practice ' + e.id);
     if (e.awareness && e.scored.length) throw Error('Awareness cannot award knowledge evidence');
     if (e.kind === 'token_build') {
       const bank = unique(

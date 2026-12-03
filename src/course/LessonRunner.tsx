@@ -249,6 +249,7 @@ function Interaction({
   const following = next && lessonNumber(next);
   const typed = ex?.kind === 'text_input' || ex?.kind === 'transform';
   const scopedLines = ex?.kind === 'text_input' ? ex.lineKeys : undefined;
+  const selfCheck = ex?.kind === 'text_input' ? ex.selfCheck : undefined;
   const drafts = draft.split('\n');
   const answerFields = scopedLines
     ? scopedLines.map((_, index) => ({ label: 'Sentence ' + (index + 1), value: drafts[index] ?? '' }))
@@ -275,7 +276,7 @@ function Interaction({
   const reveal = ex && !cp.pending && (
     <Button
       variant="secondary"
-      label={lesson.participation.notSureLabel}
+      label={selfCheck ? 'Skip writing and view model' : lesson.participation.notSureLabel}
       onPress={() => act({ type: 'submit', raw: null })}
     />
   );
@@ -308,7 +309,7 @@ function Interaction({
   } else if ((typed || ex?.kind === 'token_build') && !cp.pending) {
     primary = (
       <Button
-        label="Check answer"
+        label={selfCheck ? 'Compare with model' : 'Check answer'}
         disabled={
           ex?.kind === 'token_build'
             ? !ex.sequences.some((seq) => cp.tokens!.length >= seq.length)
@@ -528,7 +529,7 @@ function Interaction({
       ) : (
         <>
           <Type variant="eyebrow" color={colors.secondary}>
-            {stepLabel(step, ex, cp.child, unit.language).toUpperCase()}
+            {selfCheck ? 'INDEPENDENT WRITING PRACTICE' : stepLabel(step, ex, cp.child, unit.language).toUpperCase()}
           </Type>
           {step.kind === 'checkpoint' && (
             <View style={{ gap: 4 }}>
@@ -657,9 +658,9 @@ function Interaction({
                     language={unit.language}
                     editable={!cp.pending}
                     multiline={
-                      !scopedLines && ex.kind === 'text_input' && !!(ex.labelSlots || ex.lineCount)
+                      !scopedLines && ex.kind === 'text_input' && !!(ex.labelSlots || ex.lineCount || selfCheck)
                     }
-                    lineCount={!scopedLines && ex.kind === 'text_input' ? ex.lineCount : undefined}
+                    lineCount={selfCheck ? 3 : !scopedLines && ex.kind === 'text_input' ? ex.lineCount : undefined}
                     maxLength={scopedLines ? 400 : 2000}
                     onChange={(text) => {
                       const next = scopedLines
@@ -711,7 +712,16 @@ function Interaction({
               accessibilityLiveRegion="polite"
               onLayout={(e) => feedbackTop(e.nativeEvent.layout.y)}
             >
-              <Surface>
+              {selfCheck ? (
+                <Surface>
+                  <Type variant="section" accessibilityRole="header">Compare your writing</Type>
+                  <Type>This practice is self-assessed.</Type>
+                  <Type variant="label">One possible message</Type>
+                  <Type>{emphasis(outcome.model)}</Type>
+                  <Type variant="label">Check your message</Type>
+                  {selfCheck.map((item) => <Type key={item}>{'• ' + item}</Type>)}
+                </Surface>
+              ) : <Surface>
                 <Type variant="section" accessibilityRole="header">
                   {feedbackTitle(outcome.classification, lesson.participation)}
                 </Type>
@@ -732,7 +742,7 @@ function Interaction({
                       'You used the model to complete this turn.'}
                   </Type>
                 )}
-              </Surface>
+              </Surface>}
             </View>
           )}
         </>
