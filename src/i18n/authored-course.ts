@@ -44,9 +44,12 @@ export const authoredUnits: Readonly<Record<string, UnitCopy | undefined>> = {
   'unit.study-and-work-plans': studyPlans,
 };
 
-export const authoredVocabulary = Object.assign({}, ...Object.values(authoredUnits).map((unit) => unit?.vocabulary)) as UnitCopy['vocabulary'];
-
 const pick = (locale: AppLocale, copy?: Copy) => locale === 'en' ? undefined : copy?.[locale];
+
+export function authoredEncounterSense(unitId: string, lessonId: string, stepId: string, wordId: string, locale: AppLocale) {
+  return pick(locale, authoredUnits[unitId]?.lessons[lessonId]?.senses[stepId]?.[wordId]);
+}
+
 type TeachingBlock = Extract<CourseUnit['lesson']['steps'][number], { blocks: unknown }>['blocks'][number];
 
 function blockPresentation(block: TeachingBlock, copies: Record<string, BlockCopy> | undefined, locale: AppLocale, counterpart: AppLocale) {
@@ -119,7 +122,7 @@ export function authoredReference(ref: Reference, locale: AppLocale, counterpart
   const copy = unit.references[ref.id];
   const meaning = copy
     ? pick(locale, copy.meaning)
-    : ref.wordId ? pick(counterpart, lesson.senses[origin.stepId]?.[ref.wordId]) : undefined;
+    : ref.wordId ? authoredEncounterSense(origin.unitId, origin.lessonId, origin.stepId, ref.wordId, counterpart) : undefined;
   return {
     ...ref,
     title: pick(locale, copy?.title) ?? ref.title,

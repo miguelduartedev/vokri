@@ -57,7 +57,7 @@ function dashboardCopy(t: Translator['t'], locale: string, name: string, enrolle
 }
 
 function DailyDashboard({ language }: { language: LearningLanguage }) {
-  const { t, locale, languageName } = useLocale();
+  const { t, locale, languageName, counterpart } = useLocale();
   const { colors, dark } = useTheme();
   const { session, enrolled, introduced, due, dueWords, newWords, nextDueAt, familiarWords } =
     useDailyLearning(language);
@@ -73,7 +73,7 @@ function DailyDashboard({ language }: { language: LearningLanguage }) {
       const origin = { kind: 'today' } as const;
       let started: string | undefined;
       if (mode === 'review_due' && !store.current(language)) {
-        store.startReview(language);
+        store.startReview(language, undefined, counterpart);
         started = store.current(language)?.id;
       }
       openStudy(language, origin, { mode, started });

@@ -85,7 +85,7 @@ export default function Settings() {
           <SettingRow
             title={t('settings.defaultCardDirection')}
             detail={t('settings.usedInNewFlashcardSessions')}
-            value={directionLabel(language, direction, i18n)}
+            value={directionLabel(language, direction, i18n, i18n.counterpart)}
             trigger={directionSheet.trigger}
             onPress={directionSheet.show}
           />

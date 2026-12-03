@@ -1,3 +1,4 @@
+import { counterpartLanguage, getCounterpart, vocabularyPresentation } from '@/domain/vocabulary/localisation';
 import { useLocale } from '@/i18n/context';
 import { cardsRoutes } from '@/navigation/destinations';
 import { useActionAlert } from '@/ui/alert';
@@ -23,7 +24,7 @@ export default function DetailRoute() {
   );
 }
 function Detail({ language, id }: { language: LearningLanguage; id: string }) {
-  const { t } = useLocale();
+  const { t, locale, counterpart } = useLocale();
   const alert = useActionAlert();
   const confirmSave = useSaveConfirmation();
   const store = useCollectionStore(),
@@ -57,7 +58,7 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
   const matches = members.filter(
     ({ source, content }) =>
       (type === 'All' || (source === 'curated' ? 'Word' : content.type) === type) &&
-      [content.displayForm, content.english].some((s) => searchKey(s).includes(searchKey(query))),
+      [content.displayForm, content.english, source === 'curated' ? getCounterpart(language, content.wordId, counterpartLanguage[language])?.[0] ?? '' : ''].some((s) => searchKey(s).includes(searchKey(query))),
   );
   const remove = () =>
     alert(
@@ -142,26 +143,26 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
             </Type>
           </Surface>
         }
-        renderItem={({ item: { content } }) => (
+        renderItem={({ item }) => (
           <Control
-            accessibilityLabel={content.displayForm}
+            accessibilityLabel={item.content.displayForm}
             onPress={() =>
-              content.wordId.startsWith(personalPrefix)
-                ? openEntry(language, content.wordId)
+              item.content.wordId.startsWith(personalPrefix)
+                ? openEntry(language, item.content.wordId)
                 : router.push({
                     pathname: '/cards/discover/word/[wordId]',
-                    params: { language, wordId: content.wordId },
+                    params: { language, wordId: item.content.wordId },
                   })
             }
           >
             <Surface>
-              <Type variant="section">{content.displayForm}</Type>
-              <Type>{content.english}</Type>
+              <Type variant="section">{item.content.displayForm}</Type>
+              <Type>{item.source === 'curated' ? vocabularyPresentation(item.content, counterpart, locale).meaning : item.content.english}</Type>
               <Type variant="caption">
-                {content.wordId.startsWith(personalPrefix) ? 'Personal' : 'Curated'} ·{' '}
-                {due.has(content.wordId)
+                {item.content.wordId.startsWith(personalPrefix) ? 'Personal' : 'Curated'} ·{' '}
+                {due.has(item.content.wordId)
                   ? t('myWords.reviewDue')
-                  : inventory.enrolled.has(content.wordId)
+                  : inventory.enrolled.has(item.content.wordId)
                     ? t('myWords.inStudy2')
                     : t('myWords.inCollection')}
               </Type>

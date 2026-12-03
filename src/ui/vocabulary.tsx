@@ -1,4 +1,5 @@
 import { topicLabel, tierLabel } from '@/i18n/taxonomy';
+import { translatedNote } from '../domain/vocabulary/localisation';
 import { vocabularyPresentation } from '@/i18n/education';
 import { translator, type Translator } from '@/i18n/messages';
 import { useLocale } from '@/i18n/context';
@@ -131,11 +132,12 @@ function finnishForms(item: FinnishItem, t = translator('en').t): FormRow[] {
 }
 
 export function FinnishCatalogueForms({ item }: { item: FinnishItem }) {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   const [expanded, setExpanded] = useState(false);
   const { colors } = useTheme();
   const forms = finnishForms(item, t);
-  const hasMore = forms.length > 3 || !!item.notes || !!item.spokenForms;
+  const note = translatedNote(item, locale);
+  const hasMore = forms.length > 3 || !!note || !!item.spokenForms;
   if (!forms.length && !hasMore) return null;
   return (
     <View style={{ gap: 6 }}>
@@ -167,9 +169,9 @@ export function FinnishCatalogueForms({ item }: { item: FinnishItem }) {
               <Type variant="caption">{item.spokenForms}</Type>
             </Section>
           )}
-          {item.notes && (
+          {note && (
             <Section title={t('vocabulary.usageNote')}>
-              <Type variant="caption">{item.notes}</Type>
+              <Type variant="caption">{note}</Type>
             </Section>
           )}
         </View>
@@ -220,8 +222,8 @@ export function VocabularyDetail({ item }: { item: VocabularyItem }) {
       )}
       {item.example && (
         <Section title={t('vocabulary.inContext')}>
-          <Type>{item.example.learning}</Type>
-          <Type color={colors.secondary}>{presentation.example}{presentation.exampleLocale !== counterpart && (' · ' + t('language.fallback'))}</Type>
+          <Type accessibilityLanguage={item.languageId}>{item.example.learning}</Type>
+          <Type color={colors.secondary} accessibilityLanguage={presentation.exampleLocale}>{presentation.example}{presentation.exampleLocale !== counterpart && (' · ' + t('language.fallback'))}</Type>
         </Section>
       )}
       {item.spokenForms && (

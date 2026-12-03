@@ -1,5 +1,6 @@
 import { languageIds, type LearningLanguage, type VocabularyRef } from '../languages';
 import manifest from '../../content/vocabulary/generated/manifest.json';
+import { counterpartLanguage, getCounterpart } from './localisation';
 import { vocabularyRefSchema, type VocabularyItem, type VocabularyTier } from './schema';
 
 export const vocabularyLanguages = Object.freeze([...languageIds]);
@@ -19,6 +20,15 @@ function freezeTree(value: object) {
 
 const normalize = (value: string) => value.trim().normalize('NFC').toLowerCase();
 
+function searchMeaning(value: string) {
+  const meaning = normalize(value);
+  return {
+    meaning,
+    glosses: meaning.split(';').map((part) => part.trim()),
+    words: meaning.split(/[^\p{L}\p{N}]+/u).filter(Boolean),
+  };
+}
+
 function makeIndex(language: LearningLanguage) {
   const items = load[language]();
   freezeTree(items);
@@ -26,15 +36,21 @@ function makeIndex(language: LearningLanguage) {
   const searchable = items.map(({ wordId, lemma, displayForm, english }) => ({
     ref: Object.freeze({ languageId: language, wordId }),
     lexical: [normalize(lemma), normalize(displayForm)],
-    meaning: normalize(english),
-    glosses: normalize(english)
-      .split(';')
-      .map((s) => s.trim()),
-    words: normalize(english)
-      .split(/[^\p{L}\p{N}]+/u)
-      .filter(Boolean),
+    english: searchMeaning(english),
   }));
   return { items: Object.freeze(items), byId, searchable };
+}
+
+const counterparts = new Map<LearningLanguage, (ReturnType<typeof searchMeaning> | undefined)[]>();
+function searchCounterparts(language: LearningLanguage) {
+  const cached = counterparts.get(language);
+  if (cached) return cached;
+  const built = getVocabulary(language).map(({ wordId }) => {
+    const local = getCounterpart(language, wordId, counterpartLanguage[language]);
+    return local && searchMeaning(local[0]);
+  });
+  counterparts.set(language, built);
+  return built;
 }
 
 const indexes = new Map<LearningLanguage, ReturnType<typeof makeIndex>>();
@@ -77,12 +93,14 @@ export function searchVocabulary(
   if (!needle) return Object.freeze([]);
   // Stable insertion into relevance bands preserves pedagogical rank within each band.
   const bands: Readonly<VocabularyRef>[][] = [[], [], [], [], []];
-  for (const entry of index(language).searchable) {
+  const localised = searchCounterparts(language);
+  for (const [i, entry] of index(language).searchable.entries()) {
+    const meanings = [entry.english, localised[i]];
     if (entry.lexical.includes(needle)) bands[0].push(entry.ref);
-    else if (entry.meaning === needle || entry.glosses.includes(needle)) bands[1].push(entry.ref);
+    else if (meanings.some((m) => m && (m.meaning === needle || m.glosses.includes(needle)))) bands[1].push(entry.ref);
     else if (entry.lexical.some((form) => form.startsWith(needle))) bands[2].push(entry.ref);
-    else if (entry.words.some((word) => word.startsWith(needle))) bands[3].push(entry.ref);
-    else if (entry.meaning.includes(needle) || entry.lexical.some((form) => form.includes(needle)))
+    else if (meanings.some((m) => m?.words.some((word) => word.startsWith(needle)))) bands[3].push(entry.ref);
+    else if (meanings.some((m) => m?.meaning.includes(needle)) || entry.lexical.some((form) => form.includes(needle)))
       bands[4].push(entry.ref);
   }
   return Object.freeze(bands.flat());

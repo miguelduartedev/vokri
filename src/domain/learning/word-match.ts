@@ -14,11 +14,15 @@ const sides = ['left', 'right'] as const;
 const tile = z.strictObject({ side: z.enum(sides), slot: z.int().min(0).max(3), pair: index });
 export const matchConfigSchema = z
   .strictObject({
-    source: z.enum(['learned', 'unit', 'personal', 'combined']),
+    source: z.enum(['learned', 'unit', 'personal', 'collection', 'combined']),
     unitId: key.optional(),
+    collectionId: key.optional(),
     size: z.union([z.literal(10), z.literal(20), z.literal('all')]),
   })
-  .refine((value) => (value.source === 'unit') === !!value.unitId);
+  .refine((value) =>
+    (value.source === 'unit') === !!value.unitId &&
+    (value.source === 'collection') === !!value.collectionId,
+  );
 const pairSchema = z.strictObject({
   wordId: key,
   english: label,
@@ -27,7 +31,7 @@ const pairSchema = z.strictObject({
   translation: z.strictObject({ locale: z.enum(['sv', 'fi']), text: label }).optional(),
 });
 export const matchDeckSchema = z.strictObject({
-  version: z.literal(1),
+  version: z.union([z.literal(1), z.literal(2)]),
   config: matchConfigSchema,
   pairs: z.array(pairSchema).min(4).max(matchLimit),
   opening: z.array(index).length(4),
@@ -95,19 +99,29 @@ const glossKeys = (text: string) => {
 
 export const matchGloss = (pair: MatchPair) => pair.translation?.text ?? pair.english;
 
-const keysFor = (pair: MatchPair) => ({
-  id: pair.wordId,
-  target: normalize(pair.target),
-  glosses: glossKeys(matchGloss(pair)),
-});
+function keysFor(pair: MatchPair, version: MatchDeck['version']) {
+  const gloss = matchGloss(pair);
+  const target = normalize(pair.target);
+  const glosses = glossKeys(gloss);
+  if (version === 2) {
+    for (const component of gloss.split(/\s+(?:eller|tai|vai)\s+/iu)) {
+      for (const key of glossKeys(component)) {
+        glosses.add(key);
+        glosses.add(key.replace(/^(?:en|ett|att)\s+/u, ''));
+      }
+    }
+    glosses.delete('');
+  }
+  return { id: pair.wordId, target, glosses };
+}
 function compatibleKeys(a: ReturnType<typeof keysFor>, b: ReturnType<typeof keysFor>) {
   return (
     a.id !== b.id && a.target !== b.target && ![...b.glosses].some((key) => a.glosses.has(key))
   );
 }
 
-export function compatiblePair(a: MatchPair, b: MatchPair) {
-  return compatibleKeys(keysFor(a), keysFor(b));
+export function compatiblePair(a: MatchPair, b: MatchPair, version: MatchDeck['version'] = 2) {
+  return compatibleKeys(keysFor(a, version), keysFor(b, version));
 }
 
 export function matchLabels(pair: MatchPair): MatchPair | undefined {
@@ -145,7 +159,7 @@ export function deduplicatePairs(candidates: MatchPair[]) {
 
 export function matchOpening(pairs: readonly MatchPair[]) {
   // At most four levels. The common path stops as soon as four compatible entries are found.
-  const keys = pairs.map(keysFor);
+  const keys = pairs.map((pair) => keysFor(pair, 2));
   if (new Set(keys.map(({ target }) => target)).size < 4) return;
 
   // Identical gloss sets can contribute only one tile. Four distinct target
@@ -195,7 +209,7 @@ export function beginMatch(pool: MatchPair[], config: MatchConfig, random: () =>
     ...shuffled.filter((_, i) => !start.includes(i)),
   ].slice(0, config.size === 'all' ? matchLimit : config.size);
   const opening = [0, 1, 2, 3];
-  const deck: MatchDeck = { version: 1, pairs, config, opening };
+  const deck: MatchDeck = { version: 2, pairs, config, opening };
   const checkpoint: MatchCheckpoint = {
     phase: 'first',
     dismissed: false,
@@ -227,7 +241,7 @@ function refill(deck: MatchDeck, cp: MatchCheckpoint): MatchCheckpoint {
     if (active.length === 4) break;
     if (
       active.includes(id) ||
-      active.some((other) => !compatiblePair(deck.pairs[id], deck.pairs[other]))
+      active.some((other) => !compatiblePair(deck.pairs[id], deck.pairs[other], deck.version))
     )
       continue;
     left[left.indexOf(null)] = id;
@@ -251,7 +265,7 @@ export function settleMatch(round: MatchRound): MatchCheckpoint | undefined {
   const next = queue(round).find(
     (id) =>
       !left.includes(id) &&
-      present(left).every((other) => compatiblePair(deck.pairs[id], deck.pairs[other])),
+      present(left).every((other) => compatiblePair(deck.pairs[id], deck.pairs[other], deck.version)),
   );
   if (next !== undefined) {
     left[position.left] = next;

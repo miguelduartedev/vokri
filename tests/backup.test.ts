@@ -539,7 +539,7 @@ it.each([false, true])(
     expect(inventory(db, [...cardsTables, ...courseTables])).toEqual(live);
     const next = (await pick(original.file.uri))!;
     const staged = testDatabase(fileURLToPath(next.db.uri));
-    expect(staged.getAllSync('PRAGMA user_version')).toEqual([{ user_version: 8 }]);
+    expect(staged.getAllSync('PRAGMA user_version')).toEqual([{ user_version: 9 }]);
     expect(inventory(staged, cardsTables)).toEqual(original.expected);
     expect(Object.values(inventory(staged, courseTables)).every((r) => !r.length)).toBe(true);
     staged.closeSync();
@@ -604,7 +604,7 @@ it.each(['prepared', 'committed', 'rolledBack'])(
     expect(await AsyncStorage.getItem(preferencesKey)).toBe(storedDefault);
     const normal = await learningConnection();
     expect(inventory(normal.db, cardsTables)).toEqual(expected);
-    expect(normal.db.getAllSync('PRAGMA user_version')).toEqual([{ user_version: 8 }]);
+    expect(normal.db.getAllSync('PRAGMA user_version')).toEqual([{ user_version: 9 }]);
     expect(await AsyncStorage.getItem(journal)).toBeNull();
   },
 );
@@ -630,7 +630,7 @@ it.each([false, true])(
     const output = await createBackup(prefs());
     expect(output.header).toMatchObject({
       version: 5,
-      databaseVersion: 8,
+      databaseVersion: 9,
       courseRevisions: { fi: 9, sv: packageRevision('sv') },
     });
     const current = (await pick(output.file.uri))!;
@@ -638,7 +638,7 @@ it.each([false, true])(
     if (output.header.version !== 5) throw Error('Expected current snapshot');
     const legacy = testDatabase(fileURLToPath(current.db.uri));
     legacy.execSync(
-      'DROP TABLE word_match; DROP TABLE contextual_review; DROP TABLE study_time; DROP TABLE study_goal_history; DROP TABLE study_clock; PRAGMA user_version=5',
+      'DROP TABLE flashcard_snapshots; DROP TABLE word_match; DROP TABLE contextual_review; DROP TABLE study_time; DROP TABLE study_goal_history; DROP TABLE study_clock; PRAGMA user_version=5',
     );
     legacy.closeSync();
     const revision = done ? 3 : 2;
@@ -709,7 +709,7 @@ it('keeps normal startup gated until a finalized v4 journal can be cleared', asy
   db.closeSync();
   expect(await recoverStartup(true)).toBe('committed');
   expect((await learningConnection()).db.getAllSync('PRAGMA user_version')).toEqual([
-    { user_version: 8 },
+    { user_version: 9 },
   ]);
 });
 
@@ -836,7 +836,7 @@ it('restores all sixteen tables and the open day target, with no write from a re
   store.tracker.setForeground(true);
   store.tracker.enter({ owner, language: 'sv', activity: 'review' });
   const output = await createBackup(prefs());
-  expect(output.header).toMatchObject({ version: 5, databaseVersion: 8, preferenceVersion: 1 });
+  expect(output.header).toMatchObject({ version: 5, databaseVersion: 9, preferenceVersion: 1 });
   const tables = [
     ...cardsTables,
     ...courseTables,
@@ -1083,7 +1083,7 @@ it.each([
     const output = await createBackup(prefs());
     expect(output.header).toMatchObject({
       version: 5,
-      databaseVersion: 8,
+      databaseVersion: 9,
       courseRevisions: { sv: packageRevision('sv'), fi: 9 },
     });
     let candidate = (await pick(output.file.uri))!;
@@ -1542,7 +1542,7 @@ it('round-trips completed Foundations, historical scoring and assisted individua
   const assistedQuote = resumed.current('sv', lesson.id)!;
   expect(assistedQuote.checkpoint.priceLookup).toBe(true);
   const output = await createBackup(prefs());
-  expect(output.header).toMatchObject({ version: 5, databaseVersion: 8 });
+  expect(output.header).toMatchObject({ version: 5, databaseVersion: 9 });
   const forRestore = (await pick(output.file.uri))!;
   const beforeLookupRestore = inventory(restored.db, tables);
   await freshTarget(null);
@@ -1608,7 +1608,7 @@ it('migrates a v3 Foundations backup forward without manufacturing Review histor
   if (current.header.version !== 5) throw Error('Expected contextual Review envelope.');
   const staged = (await pick(current.file.uri))!;
   const legacyDb = testDatabase(fileURLToPath(staged.db.uri));
-  legacyDb.execSync('DROP TABLE word_match; DROP TABLE contextual_review; PRAGMA user_version=6');
+  legacyDb.execSync('DROP TABLE flashcard_snapshots; DROP TABLE word_match; DROP TABLE contextual_review; PRAGMA user_version=6');
   legacyDb.closeSync();
   const legacy = await packageSnapshot(staged.db, { ...current.header, version: 3, databaseVersion: 6 });
   const candidate = (await pick(legacy.file.uri))!;
@@ -1618,7 +1618,7 @@ it('migrates a v3 Foundations backup forward without manufacturing Review histor
   const restored = await learningConnection();
   expect(inventory(restored.db, tables)).toEqual(original);
   expect(restored.db.getAllSync('SELECT * FROM contextual_review')).toEqual([]);
-  expect(restored.db.getAllSync('PRAGMA user_version')).toEqual([{ user_version: 8 }]);
+  expect(restored.db.getAllSync('PRAGMA user_version')).toEqual([{ user_version: 9 }]);
 });
 
 it('round-trips an acknowledged due context, pending objective feedback and optional retry across all tables', async () => {
@@ -1659,7 +1659,7 @@ it('round-trips an acknowledged due context, pending objective feedback and opti
   expect(matchPending.checkpoint.feedback?.kind).toBe('correct');
 
   const pending = await createBackup(prefs());
-  expect(pending.header).toMatchObject({ version: 5, databaseVersion: 8 });
+  expect(pending.header).toMatchObject({ version: 5, databaseVersion: 9 });
   const candidate = (await pick(pending.file.uri))!;
   const tables = [...cardsTables, ...courseTables, 'study_time', 'study_clock', 'study_goal_history', 'contextual_review'];
   const before = inventory(db, tables);
@@ -1681,7 +1681,7 @@ it('round-trips an acknowledged due context, pending objective feedback and opti
   }
   const historical = (await pick(pending.file.uri))!;
   const v7 = testDatabase(fileURLToPath(historical.db.uri));
-  v7.execSync('DROP TABLE word_match; PRAGMA user_version=7');
+  v7.execSync('DROP TABLE flashcard_snapshots; DROP TABLE word_match; PRAGMA user_version=7');
   v7.closeSync();
   const old = await packageSnapshot(historical.db, { ...pending.header, version: 4, databaseVersion: 7 });
   const historicalCandidate = (await pick(old.file.uri))!;
@@ -1742,7 +1742,7 @@ it('resolves a committed v3 restore journal before upgrading its v6 database', a
   const hydrated = await learningConnection();
   expect(inventory(hydrated.db, tables)).toEqual(original);
   expect(hydrated.db.getAllSync('SELECT * FROM contextual_review')).toEqual([]);
-  expect(hydrated.db.getAllSync('PRAGMA user_version')).toEqual([{ user_version: 8 }]);
+  expect(hydrated.db.getAllSync('PRAGMA user_version')).toEqual([{ user_version: 9 }]);
 });
 
 it('restores a revision-9 Foundations snapshot and a pending Unit 10 seller inquiry', async () => {
@@ -1780,7 +1780,7 @@ it('restores a revision-9 Foundations snapshot and a pending Unit 10 seller inqu
   const tables = [...cardsTables, ...courseTables, 'contextual_review', 'word_match', 'study_time'];
   const before = inventory(restored.db, tables);
   const candidate = (await pick((await createBackup(prefs())).file.uri))!;
-  expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: packageRevision('sv') } });
+  expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 9, courseRevisions: { sv: packageRevision('sv') } });
   await freshTarget(null);
   await restoreBackup(candidate, prefs());
   const final = await learningConnection();
@@ -1857,7 +1857,7 @@ it('restores a Unit 10 revision-10 draft and both new routed checkpoints without
     expect(exercise(pending).id).toBe(question.id);
     const snapshot = inventory(db, serializable);
     const candidate = (await pick((await createBackup(prefs())).file.uri))!;
-    expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: packageRevision('sv') } });
+    expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 9, courseRevisions: { sv: packageRevision('sv') } });
     await freshTarget(null);
     await restoreBackup(candidate, prefs());
     connection = await learningConnection();
@@ -1928,7 +1928,7 @@ it('restores a revision-11 weather draft and transport and directions checkpoint
     const before = inventory(db, serializable);
     const attempt = store.course.current('sv')!;
     const candidate = (await pick((await createBackup(prefs())).file.uri))!;
-    expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: packageRevision('sv') } });
+    expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 9, courseRevisions: { sv: packageRevision('sv') } });
     await freshTarget(null);
     await restoreBackup(candidate, prefs());
     connection = await learningConnection();
@@ -2019,7 +2019,7 @@ it('restores the Extension exit with pinned stations, separate written evidence 
     const before = inventory(db, tables);
     const backup = await createBackup(prefs());
     if (backup.header.version !== 5) throw Error('Expected backup envelope v5');
-    expect(backup.header).toMatchObject({ databaseVersion: 8, courseRevisions: { sv: packageRevision('sv') } });
+    expect(backup.header).toMatchObject({ databaseVersion: 9, courseRevisions: { sv: packageRevision('sv') } });
     let candidate = (await pick(backup.file.uri))!;
     if (revision !== undefined) {
       const wrapped = await packageSnapshot(candidate.db, {
@@ -2179,7 +2179,7 @@ it('restores a pre-A2 backup into Unit 17 and a pending restaurant checkpoint', 
   expect(pending.checkpoint).toMatchObject({ child: 0, pending: true, disclosed: [] });
   const beforePending = inventory(db, tableNames);
   const newer = (await pick((await createBackup(prefs())).file.uri))!;
-  expect(newer.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: packageRevision('sv') } });
+  expect(newer.header).toMatchObject({ version: 5, databaseVersion: 9, courseRevisions: { sv: packageRevision('sv') } });
   await freshTarget(null);
   await restoreBackup(newer, prefs());
   ({ db, store } = await learningConnection());
@@ -2230,7 +2230,7 @@ it('restores a revision-14 A2 course and a later self-assessed handover response
   const allTables = [...unrelated, ...courseTables];
   const before = inventory(db, allTables);
   const current = (await pick((await createBackup(prefs())).file.uri))!;
-  expect(current.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 17 } });
+  expect(current.header).toMatchObject({ version: 5, databaseVersion: 9, courseRevisions: { sv: 17 } });
   await freshTarget(null);
   await restoreBackup(current, prefs());
   ({ db, store } = await learningConnection());
@@ -2263,7 +2263,7 @@ it('restores multilingual invitation work with the reply still withheld', async 
     schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'dark', appLocale: 'fi', translationLanguage: 'en',
   }));
   const taken = (await pick((await createBackup(prefs())).file.uri))!;
-  expect(taken.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 17 },
+  expect(taken.header).toMatchObject({ version: 5, databaseVersion: 9, courseRevisions: { sv: 17 },
     preferences: { appLocale: 'fi', translationLanguage: 'en' } });
   await freshTarget(null);
   await restoreBackup(taken, prefs());
@@ -2296,7 +2296,7 @@ it('round-trips an A2 exit with a pending inquiry and keeps the original locale-
     schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'dark', appLocale: 'fi', translationLanguage: 'en',
   }));
   const taken = (await pick((await createBackup(prefs())).file.uri))!;
-  expect(taken.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 17 },
+  expect(taken.header).toMatchObject({ version: 5, databaseVersion: 9, courseRevisions: { sv: 17 },
     preferences: { appLocale: 'fi', translationLanguage: 'en' } });
   await freshTarget(null);
   await restoreBackup(taken, prefs());
@@ -2313,4 +2313,39 @@ it('round-trips an A2 exit with a pending inquiry and keeps the original locale-
     .toBe('Vi ses i rum 2 klockan 17.10, inte 15.45.');
   expect(walkLesson(store.course, restored).status).toBe('completed');
   expect(store.course.confidenceComplete('sv')).toBe(true);
+}, 30_000);
+
+it('loads a v8 envelope with historical English Cards and round-trips a v9 frozen counterpart', async () => {
+  const language = 'fi';
+  const word = 'vocab.olla';
+  let { db, store } = await learningConnection();
+  store.enrol(language, [word]);
+  store.start(language, { kind: 'word', id: word }, 'production', [word], undefined, 'sv');
+  let session = store.current(language)!;
+  let card = store.cards(session.id)[0];
+  const snapshot = store.flashcardSnapshot(session.id, card);
+  expect(snapshot?.locale).toBe('sv');
+  const current = await createBackup(prefs());
+  expect(current.header).toMatchObject({ version: 5, databaseVersion: 9 });
+  const selected = (await pick(current.file.uri))!;
+  await freshTarget(null);
+  await restoreBackup(selected, prefs());
+  ({ db, store } = await learningConnection());
+  expect(store.flashcardSnapshot(session.id, card)).toEqual(snapshot);
+  const old = (await pick(current.file.uri))!;
+  const historical = testDatabase(fileURLToPath(old.db.uri));
+  historical.execSync('DROP TABLE flashcard_snapshots; PRAGMA user_version=8');
+  historical.closeSync();
+  if (current.header.version !== 5) throw Error('Expected backup envelope 5');
+  const repacked = await packageSnapshot(old.db, { ...current.header, databaseVersion: 8 });
+  const selectedOld = (await pick(repacked.file.uri))!;
+  expect(selectedOld.header.databaseVersion).toBe(8);
+  await freshTarget(null);
+  await restoreBackup(selectedOld, prefs());
+  ({ db, store } = await learningConnection());
+  expect(db.getAllSync('PRAGMA user_version')).toEqual([{ user_version: 9 }]);
+  session = store.current(language)!;
+  card = store.cards(session.id)[0];
+  expect(card.wordId).toBe(word);
+  expect(store.flashcardSnapshot(session.id, card)).toBeUndefined();
 }, 30_000);

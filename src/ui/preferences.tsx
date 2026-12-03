@@ -1,4 +1,5 @@
 import { translator, type Translator } from '@/i18n/messages';
+import type { AppLocale } from '@/i18n/locale';
 import { useLocale } from '@/i18n/context';
 import { useHapticFeedback } from '@/feedback/haptics';
 import { directions, type DirectionChoice } from '../domain/learning/model';
@@ -317,11 +318,16 @@ export function LanguageSheet({
   );
 }
 
-export function directionLabel(language: LearningLanguage, choice: DirectionChoice, { t, languageName }: Translator = translator('en')) {
+export function directionLabel(
+  language: LearningLanguage,
+  choice: DirectionChoice,
+  { t, languageName }: Translator = translator('en'),
+  counterpart: AppLocale = 'en',
+) {
   if (choice === 'mixed') return t('settings.mixed');
   const name = languageName(language);
-  const english = t('language.english');
-  return choice === 'recognition' ? name + ' → ' + english : english + ' → ' + name;
+  const meaning = counterpart === 'en' ? t('language.english') : languageName(counterpart);
+  return choice === 'recognition' ? name + ' → ' + meaning : meaning + ' → ' + name;
 }
 export function DirectionChoices({
   language,
@@ -340,7 +346,7 @@ export function DirectionChoices({
         <Control
           key={choice}
           accessibilityRole="radio"
-          accessibilityLabel={directionLabel(language, choice, i18n)}
+          accessibilityLabel={directionLabel(language, choice, i18n, i18n.counterpart)}
           accessibilityState={{ checked: value === choice }}
           onPress={() => onSelect(choice)}
           style={{
@@ -352,7 +358,7 @@ export function DirectionChoices({
             backgroundColor: value === choice ? colors.selected : colors.surface,
           }}
         >
-          <Type variant="label">{directionLabel(language, choice, i18n)}</Type>
+          <Type variant="label">{directionLabel(language, choice, i18n, i18n.counterpart)}</Type>
           <Icon name={value === choice ? 'selected' : 'unselected'} />
         </Control>
       ))}

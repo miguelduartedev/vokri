@@ -42,6 +42,7 @@ function tileHeight(labels: readonly string[], width: number, scale: number) {
 function LiveTile({
   value,
   label,
+  showLabel,
   height,
   selected,
   missed,
@@ -52,6 +53,7 @@ function LiveTile({
 }: {
   value: string;
   label: string;
+  showLabel: boolean;
   height: number;
   selected: boolean;
   missed: boolean;
@@ -90,6 +92,7 @@ function LiveTile({
         style={{ height, borderRadius: 12, padding: 8 }}
       >
         {value}
+        {showLabel && <Type variant="caption">{'\n' + label}</Type>}
       </MatchTileControl>
     </Animated.View>
   );
@@ -107,6 +110,8 @@ export function WordMatchBoard({
   const { t, languageName } = useLocale();
   const { width, fontScale } = useWindowDimensions();
   const { deck, checkpoint: cp } = round;
+  const labels = new Set(deck.pairs.map((pair) => pair.personalRevision ? 'personal' : pair.translation?.locale ?? 'en'));
+  const mixed = labels.size > 1;
   const height = useMemo(
     () =>
       tileHeight(
@@ -119,9 +124,10 @@ export function WordMatchBoard({
   return (
     <View style={{ flexDirection: 'row', gap: 10 }}>
       {(['left', 'right'] as const).map((side) => {
-        const language = side === 'left'
-          ? deck.pairs.some((pair) => pair.translation) ? t('match.meanings') : t('cards.english')
-          : languageName(round.languageId);
+        const only = labels.size === 1 ? [...labels][0] : undefined;
+        const language = side !== 'left' ? languageName(round.languageId)
+          : only === 'fi' || only === 'sv' ? languageName(only)
+            : only === 'en' ? t('cards.english') : t('match.meanings');
         return (
           <View key={side} style={{ flex: 1, gap: 8 }}>
             <Type variant="eyebrow" style={{ textAlign: 'center' }}>
@@ -130,7 +136,8 @@ export function WordMatchBoard({
             {cp[side].map((pair, slot) => {
               if (pair === null) return <View key={slot} style={{ height }} />;
               const record = deck.pairs[pair];
-              const meaningLanguage = record.translation ? languageName(record.translation.locale) : t('cards.english');
+              const meaningLanguage = record.personalRevision ? t('cards.authoredMeaning')
+                : record.translation ? languageName(record.translation.locale) : t('cards.english');
               const first = cp.feedback?.first;
               const second = cp.feedback?.second;
               const correct =
@@ -144,7 +151,8 @@ export function WordMatchBoard({
                   key={slot + '/' + pair}
                   label={side === 'left' ? meaningLanguage : language}
                   value={side === 'left' ? matchGloss(record) : record.target}
-                  height={height}
+                  height={height + (mixed ? Math.ceil(fontScale * 18) : 0)}
+                  showLabel={mixed && side === 'left'}
                   selected={cp.selected?.side === side && cp.selected.slot === slot}
                   correct={correct}
                   missed={missed}

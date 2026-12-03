@@ -1,3 +1,6 @@
+import { copyRevisitSnapshot, readFlashcardSnapshot, saveFlashcardSnapshot } from './flashcard-snapshots';
+import { freezeFlashcard } from '../domain/learning/flashcard-content';
+import type { AppLocale } from '../i18n/locale';
 import { WordMatchStore } from './word-match-store';
 import { StudyTracker, sampleClock } from './time/tracker';
 import { StudyTimeStore } from './time/store';
@@ -59,7 +62,9 @@ export class LearningStore {
     private curatedAvailable: (language: LearningLanguage, id: string) => boolean,
     readonly now: () => number = () => Date.now(),
   ) {
-    this.contextualEnabled = (db.getAllSync<{ user_version: number }>('PRAGMA user_version')[0]?.user_version ?? 0) >= 7;
+    const version = db.getAllSync<{ user_version: number }>('PRAGMA user_version')[0]?.user_version ?? 0;
+    this.contextualEnabled = version >= 7;
+    this.flashcardSnapshotsEnabled = version >= 9;
     this.time = new StudyTimeStore(db, (operation) => this.commit(operation));
     this.tracker = new StudyTracker(
       sampleClock,
@@ -70,6 +75,7 @@ export class LearningStore {
     this.wordMatch = new WordMatchStore(db, (operation) => this.commit(operation), curatedAvailable);
   }
   private readonly contextualEnabled: boolean;
+  private readonly flashcardSnapshotsEnabled: boolean;
   readonly time: StudyTimeStore;
   readonly tracker: StudyTracker;
   readonly course: CourseStore;
@@ -505,20 +511,21 @@ export class LearningStore {
     choice: DirectionChoice,
     context?: readonly string[],
     replaceId?: string,
+    counterpart: AppLocale = 'en',
   ) {
-    this.createSession(language, { mode: 'learn_new', origin, choice, context }, replaceId);
+    this.createSession(language, { mode: 'learn_new', origin, choice, context, counterpart }, replaceId);
   }
-  startReview(language: LearningLanguage, replaceId?: string) {
+  startReview(language: LearningLanguage, replaceId?: string, counterpart: AppLocale = 'en') {
     this.createSession(
       language,
-      { mode: 'review_due', origin: { kind: 'today' }, choice: 'mixed' },
+      { mode: 'review_due', origin: { kind: 'today' }, choice: 'mixed', counterpart },
       replaceId,
     );
   }
-  continueReview(language: LearningLanguage, completedId: string) {
+  continueReview(language: LearningLanguage, completedId: string, counterpart: AppLocale = 'en') {
     this.createSession(
       language,
-      { mode: 'review_due', origin: { kind: 'today' }, choice: 'mixed' },
+      { mode: 'review_due', origin: { kind: 'today' }, choice: 'mixed', counterpart },
       undefined,
       completedId,
     );
@@ -530,11 +537,12 @@ export class LearningStore {
       origin: Origin;
       choice: DirectionChoice;
       context?: readonly string[];
+      counterpart: AppLocale;
     },
     replaceId?: string,
     completedId?: string,
   ) {
-    const { mode, origin, choice, context } = request;
+    const { mode, origin, choice, context, counterpart } = request;
     this.commit(() => {
       if (origin.kind === 'collection' && !this.collection(language, origin.id)) return;
       const prior = this.current(language);
@@ -596,6 +604,10 @@ export class LearningStore {
           position,
           direction,
         );
+        if (this.flashcardSnapshotsEnabled) {
+          const item = getVocabularyItem({ languageId: language, wordId });
+          if (item) saveFlashcardSnapshot(this.db, id, { pass: 'first', position }, freezeFlashcard(item, counterpart));
+        }
         if (this.contextualEnabled && mode === 'review_due') {
           const ref = { languageId: language, wordId, direction };
           const baseline = getReviewState(this.db, ref);
@@ -603,6 +615,9 @@ export class LearningStore {
         }
       });
     });
+  }
+  flashcardSnapshot(id: string, card: Occurrence) {
+    return this.flashcardSnapshotsEnabled ? readFlashcardSnapshot(this.db, id, card) : undefined;
   }
   contextualReview(id: string) {
     return this.contextualEnabled ? contextualRows(this.db, id).map(decodeContextual) : [];
@@ -723,6 +738,7 @@ export class LearningStore {
           card.direction,
           id,
         );
+        if (this.flashcardSnapshotsEnabled) copyRevisitSnapshot(this.db, id, card);
       }
       return true;
     });

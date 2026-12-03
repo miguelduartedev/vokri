@@ -2,6 +2,8 @@ import type { Translator } from '@/i18n/messages';
 import { useLocale } from '@/i18n/context';
 import type { ReactNode } from 'react';
 import { Keyboard } from 'react-native';
+import { contextualDisplayCue } from '../domain/learning/contextual-review';
+import type { FlashcardSnapshot } from '../domain/learning/flashcard-content';
 import { normalizeResponse } from '../domain/course/interaction';
 import { emphasis } from '../course/CourseManipulatives';
 import type { ContextualOccurrence } from '../learning/contextual-review';
@@ -16,6 +18,7 @@ type ContextualCardProps = {
   onSubmit: (value: string | null) => void;
   onPractise: () => void;
   onNext: () => void;
+  snapshot?: FlashcardSnapshot;
 };
 
 export function contextualControls({
@@ -72,17 +75,29 @@ export function ContextualCard({
   occurrence,
   shown,
   onDraft,
-}: Pick<ContextualCardProps, 'occurrence' | 'shown' | 'onDraft'>) {
-  const { t, locale } = useLocale();
+  snapshot,
+}: Pick<ContextualCardProps, 'occurrence' | 'shown' | 'onDraft' | 'snapshot'>) {
+  const { t, locale, languageName } = useLocale();
   const { prompt, draft, receipt, practising, practice } = occurrence;
   const writing = !receipt || (practising && !practice);
   const result = practice?.outcome ?? receipt?.outcome;
+  const cue = contextualDisplayCue(prompt, snapshot);
   return (
     <>
       <Type variant="title" accessibilityRole="header">
-        {emphasis(prompt.exercise.prompt)}
+        {cue ? t('cards.writeDictionaryForm') : emphasis(prompt.exercise.prompt)}
       </Type>
-      {prompt.exercise.stimulus && <Type>{emphasis(prompt.exercise.stimulus)}</Type>}
+      {cue ? (
+        <>
+          <Type variant="caption">{languageName(cue.locale)}</Type>
+          <Type accessibilityLanguage={cue.locale}>{cue.text}</Type>
+        </>
+      ) : (
+        <>
+          <Type variant="caption">{t('language.englishCue')}</Type>
+          {prompt.exercise.stimulus && <Type accessibilityLanguage="en">{emphasis(prompt.exercise.stimulus)}</Type>}
+        </>
+      )}
       {result && (
         <Surface>
           <Type variant="label" accessibilityLiveRegion="polite">

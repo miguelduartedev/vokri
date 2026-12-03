@@ -211,7 +211,7 @@ test('search matches canonical, display and English fields once each in relevanc
   }
   expect(searchVocabulary('fi', '  ')).toEqual([]);
   expect(searchVocabulary('sv', 'absent-word-000')).toEqual([]);
-  expect(searchVocabulary('fi', 'en bok')).toEqual([]);
+  expect(searchVocabulary('fi', 'en bok')).toContainEqual({ languageId: 'fi', wordId: 'vocab.kirja' });
 });
 
 test('Unicode normalization preserves real lexical distinctions', () => {

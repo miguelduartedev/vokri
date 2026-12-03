@@ -229,6 +229,6 @@ it('completes both routes and preserves drafts, checkpoints, receipts, and unrel
     expect(store.course.recommended('sv').lesson.id).toBe('lesson.small-talk.open-a-conversation');
     expect(store.course.extensionEvidence('sv')).toEqual(a1);
     expect(inventory(db, unrelated)).toEqual(baseline);
-    expect(() => inspectDatabase(db, schemaObjects(db), 8)).not.toThrow();
+    expect(() => inspectDatabase(db, schemaObjects(db))).not.toThrow();
   } finally { db.closeSync(); rmSync(directory, { recursive: true, force: true }); }
 }, 30_000);

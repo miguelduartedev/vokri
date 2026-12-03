@@ -35,6 +35,7 @@ const sources = {
   learned: 'match.learnedWords',
   unit: 'match.courseUnit',
   personal: 'cards.myWords',
+  collection: 'match.collection',
   combined: 'match.combined',
 } as const;
 const sizes = [10, 20, 'all'] as const;
@@ -89,7 +90,8 @@ function Setup({
   const { t, languageName, counterpart, locale } = useLocale();
   const learning = useLearning();
   const revision = useSyncExternalStore(learning.subscribe, learning.getRevision);
-  const { source, unitId, size } = config;
+  const { source, unitId, size, collectionId } = config;
+  const collections = source === 'collection' ? learning.collections(language) : [];
   const units = useMemo(() => {
     const seen = new Set(learning.course.encounters(language).map(({ lessonId }) => lessonId));
     return courseUnits(language).filter(({ lessons }) =>
@@ -99,10 +101,10 @@ function Setup({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [learning, language, revision]);
   const pool = useMemo(
-    () => learning.wordMatch.pool(language, { source, unitId }, counterpart),
+    () => learning.wordMatch.pool(language, { source, unitId, collectionId }, counterpart),
     // The same store instance publishes committed changes through revision.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [learning, language, source, unitId, counterpart, revision],
+    [learning, language, source, unitId, collectionId, counterpart, revision],
   );
   const available = !!matchOpening(pool);
   const count = Math.min(pool.length, size === 'all' ? matchLimit : size);
@@ -131,7 +133,11 @@ function Setup({
             label={t(sources[id])}
             checked={source === id}
             onPress={() =>
-              setConfig({ size, source: id, ...(id === 'unit' && { unitId: units[0]?.unitId }) })
+              setConfig({
+                size, source: id,
+                ...(id === 'unit' && { unitId: units[0]?.unitId }),
+                ...(id === 'collection' && { collectionId: learning.collections(language)[0]?.id }),
+              })
             }
           />
         ))}
@@ -152,6 +158,14 @@ function Setup({
           )}
         </View>
       )}
+      {source === 'collection' && (
+        <View accessibilityRole="radiogroup" accessibilityLabel={t('match.collection')} style={{ gap: 8 }}>
+          {collections.length ? collections.map((collection) => (
+            <Choice key={collection.id} label={collection.name} checked={collectionId === collection.id}
+              onPress={() => setConfig({ ...config, collectionId: collection.id })} />
+          )) : <Type>{t('match.noCollections')}</Type>}
+        </View>
+      )}
       <Surface>
         <Type variant="section">
           {t('match.availablePairs', { count: pool.length })}
@@ -163,7 +177,9 @@ function Setup({
           <Type>{t('match.pairLimit', { count: matchLimit })}</Type>
         )}
       </Surface>
-      {counterpart !== 'en' && <Type variant="caption">{t('match.translationAvailability')}</Type>}
+      {counterpart !== 'en' && pool.some((pair) => !pair.translation && !pair.personalRevision) && (
+        <Type variant="caption">{t('match.translationAvailability')}</Type>
+      )}
       <Type variant="label">{t('match.sessionSize')}</Type>
       <View
         accessibilityRole="radiogroup"

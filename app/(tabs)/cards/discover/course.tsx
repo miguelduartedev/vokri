@@ -1,4 +1,5 @@
-import { unitTitle } from '@/i18n/authored-course';
+import { counterpartLanguage, getCounterpart, vocabularyPresentation } from '@/domain/vocabulary/localisation';
+import { authoredReference, unitTitle } from '@/i18n/authored-course';
 import { useLocale } from '@/i18n/context';
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
@@ -38,7 +39,7 @@ function Words({
   unitId: string;
   fromCourse: boolean;
 }) {
-  const { t, locale } = useLocale();
+  const { t, locale, counterpart } = useLocale();
   const store = useLearning(),
     { enrolled } = useInventory(language),
     { run, error } = useLearningAction(),
@@ -48,7 +49,7 @@ function Words({
   const rows = reachedWords(language, unitId, store.course.encounters(language)),
     unit = unitLessons(language, unitId)[0];
   const filtered = rows.filter(({ item, forms }) =>
-    [item.displayForm, item.english, ...forms.flatMap((r) => [r.title, r.meaning])].some((t) =>
+    [item.displayForm, item.english, getCounterpart(language, item.wordId, counterpartLanguage[language])?.[0] ?? '', ...forms.flatMap((r) => [r.title, r.meaning, authoredReference(r, locale, counterpart).meaning])].some((t) =>
       normalizeSearch(t).includes(normalizeSearch(query)),
     ),
   );
@@ -81,12 +82,13 @@ function Words({
           <View key={item.wordId} style={{ gap: 8, paddingBottom: 12 }}>
             <ActionRow
               title={forms.length === 1 ? forms[0].title : item.displayForm}
-              detail={(t('course.cards') + " ") + item.english}
+              detail={t('library.catalogueMeaning', { meaning: vocabularyPresentation(item, counterpart, locale).meaning })}
               onPress={() => open(item)}
             />
             {forms.map((ref) => (
               <Type key={ref.id} color={colors.secondary}>
-                {ref.title} · {ref.meaning}
+                {ref.title} · {authoredReference(ref, locale, counterpart).meaning}
+                {counterpart !== 'en' && authoredReference(ref, locale, counterpart).meaning === ref.meaning && (' · ' + t('language.fallback'))}
                 {ref.role === 'recognition' ? ' · recognition' : ''}
               </Type>
             ))}

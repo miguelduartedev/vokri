@@ -1,4 +1,5 @@
 import { authoredReference } from '@/i18n/authored-course';
+import { counterpartLanguage, getCounterpart } from '@/domain/vocabulary/localisation';
 import { vocabularyPresentation } from '@/i18n/education';
 import { useLocale } from '@/i18n/context';
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
@@ -51,9 +52,12 @@ export function LibraryCategory() {
 function Listing({ language, category }: { language: LearningLanguage; category?: Category }) {
   const { t, languageName, locale, counterpart } = useLocale();
   const [query, change] = useState('');
-  const refs = useIndex(language),
-    { colors } = useTheme(),
-    results = searchReferences(refs.map((ref) => authoredReference(ref, locale, counterpart)), query, category);
+  const refs = useIndex(language);
+  const { colors } = useTheme();
+  const results = useMemo(() => searchReferences(refs, query, category, (ref) => [
+    authoredReference(ref, locale, counterpart).meaning,
+    ref.wordId ? getCounterpart(language, ref.wordId, counterpartLanguage[language])?.[0] ?? '' : '',
+  ]).map((ref) => authoredReference(ref, locale, counterpart)), [refs, query, category, language, locale, counterpart]);
   const open = (r: Reference) => {
     Keyboard.dismiss();
     router.push(referenceRoute(language, r.category, r.id, category ? 'category' : 'search'));
@@ -184,7 +188,7 @@ function ScopedDetail({
   const { colors } = useTheme(),
     listing = categoryRoute(language, category);
   if (!ref) return <Redirect href={listing} />;
-  const item = ref.wordId && getVocabularyItem({ languageId: language, wordId: ref.wordId });
+  const item = ref.wordId ? getVocabularyItem({ languageId: language, wordId: ref.wordId }) : undefined;
   const local = item ? vocabularyPresentation(item, counterpart, locale) : undefined;
   const catalogueMeaning = local && local.meaningLocale !== 'en' ? local.meaning : undefined;
   const catalogueForms = item && item.languageId === 'sv' ? suppliedForms(item, t) : [];
@@ -202,6 +206,7 @@ function ScopedDetail({
           {ref.title}
         </Type>
         {!!ref.meaning && <Type color={colors.secondary}>{ref.meaning}</Type>}
+        {item && counterpart !== 'en' && ref.meaning === canonical?.meaning && <Type variant="caption">{t('language.fallback')}</Type>}
         {catalogueMeaning && <Type>{t('library.catalogueMeaning', { meaning: catalogueMeaning })}</Type>}
         {item && counterpart !== 'en' && !catalogueMeaning && <Type variant="caption">{t('language.fallback')}</Type>}
         {ref.role === 'recognition' && <Type variant="caption">{t('course.introducedForRecognition')}</Type>}
@@ -243,6 +248,12 @@ function ScopedDetail({
               {label} · {form}
             </Type>
           ))}
+        </View>
+      )}
+      {local?.notes && item?.languageId === 'sv' && (
+        <View style={{ gap: 4 }}>
+          <Type variant="eyebrow" color={colors.secondary}>{t('vocabulary.usageNote')}</Type>
+          <Type variant="caption">{local.notes}</Type>
         </View>
       )}
       {item && (

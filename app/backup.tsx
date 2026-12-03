@@ -1,4 +1,5 @@
 import { directionLabel } from '@/ui/preferences';
+import { counterpart } from '@/i18n/locale';
 import { useLocale } from '@/i18n/context';
 import { useActionAlert } from '@/ui/alert';
 import { useEffect, useRef, useState } from 'react';
@@ -36,6 +37,7 @@ export default function BackupPage() {
   }, []);
   const summary = candidate?.summary ?? output?.summary,
     header = candidate?.header ?? output?.header;
+  const localePreferences = header?.version === 5 ? header.preferences : undefined;
   async function run(label: string, action: () => Promise<void>) {
     if (lock.current) return;
     lock.current = true;
@@ -129,7 +131,12 @@ export default function BackupPage() {
               <Type>{t('backup.enrolled') + " "}{l.enrolled}{" " + t('backup.ratings') + " "}{l.ratings}{" " + t('backup.directionalSchedules') + " "}{l.schedules}
               </Type>
               <Type>{t('backup.openSessions') + " "}{l.open} ·{' '}
-                {t('backup.direction', { direction: directionLabel(l.language, header.preferences?.directions?.[l.language] ?? 'recognition', i18n) })}
+                {t('backup.direction', { direction: directionLabel(
+                  l.language,
+                  header.preferences?.directions?.[l.language] ?? 'recognition',
+                  i18n,
+                  counterpart(localePreferences?.appLocale ?? 'en', localePreferences?.translationLanguage ?? 'automatic', l.language),
+                ) })}
               </Type>
             </FilePanel>
           ))}

@@ -95,3 +95,23 @@ export function contextualReceipt(
   }
   return { raw, time, outcome, action, next: action && scheduleRating(prior, action, time), ratingsThrough };
 }
+
+// These authored admissions ask for one dictionary word and carry no scenario
+// facts. Use the independent Cards snapshot for their display cue only.
+const standaloneDictionaryCues = new Set([
+  'ex.food-and-quantities.coffee-tea-water.recall-vesi',
+  'ex.food-and-quantities.coffee-tea-water.recall-maito',
+  'ex.food-and-quantities.food-you-use.recall-leipa',
+  'ex.food-and-quantities.food-you-use.recall-omena',
+]);
+
+export function contextualDisplayCue(
+  prompt: ContextualPrompt,
+  snapshot?: import('./flashcard-content').FlashcardSnapshot,
+) {
+  return standaloneDictionaryCues.has(prompt.exercise.id) &&
+    prompt.english === prompt.sense && snapshot?.target === prompt.form &&
+    snapshot.locale !== 'en' && snapshot.locale !== prompt.languageId
+    ? { text: snapshot.meaning, locale: snapshot.locale }
+    : undefined;
+}

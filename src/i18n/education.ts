@@ -1,6 +1,5 @@
-import { authoredPresentation, authoredVocabulary } from './authored-course';
+import { authoredPresentation } from './authored-course';
 import type { CourseUnit } from '../domain/course/schema';
-import type { VocabularyItem } from '../domain/vocabulary/schema';
 import type { AppLocale } from './locale';
 
 export type Localised = Readonly<{ sv: string; fi: string }>;
@@ -188,30 +187,7 @@ export function coursePresentation(unit: CourseUnit, locale: AppLocale, counterp
   };
 }
 
-type VocabularyOverlay = Readonly<{ meaning: string; example?: string; notes?: string }>;
-export const vocabularyOverlays: Readonly<Record<string, Readonly<Partial<Record<'sv' | 'fi', VocabularyOverlay>>>>> = {
-  ...authoredVocabulary,
-  'vocab.mina': { sv: { meaning: 'jag', example: 'Jag bor i Finland.' } },
-  'vocab.sina': { sv: { meaning: 'du (en person)' } },
-  'vocab.olla': { sv: { meaning: 'vara' } },
-  'sv-bok-9992bfa7': { fi: { meaning: 'kirja', notes: 'Yleissukuinen substantiivi, jonka artikkeli on en.' } },
-  'sv-rum-2d8d4976': { fi: { meaning: 'huone' } },
-  'sv-kvitto-701ed8f2': { fi: { meaning: 'kuitti' } },
-  'sv-mobiltelefon-194fa773': { fi: { meaning: 'matkapuhelin' } },
-  'sv-ha-bc2d586d': { fi: { meaning: 'olla (omistaa, olla hallussa)' } },
-};
-
-export function vocabularyPresentation(item: VocabularyItem, counterpart: AppLocale, appLocale: AppLocale) {
-  const translation = counterpart === 'en' ? undefined : vocabularyOverlays[item.wordId]?.[counterpart];
-  const explanation = appLocale === 'en' ? undefined : vocabularyOverlays[item.wordId]?.[appLocale];
-  return {
-    meaning: translation?.meaning ?? item.english,
-    meaningLocale: translation ? counterpart : 'en' as const,
-    example: translation?.example ?? item.example?.english,
-    exampleLocale: translation?.example ? counterpart : 'en' as const,
-    notes: explanation?.notes ?? item.notes,
-  };
-}
+export { vocabularyPresentation } from '../domain/vocabulary/localisation';
 
 export function stageName(unit: Pick<CourseUnit, 'stageId' | 'stageTitle'>, t: import('./messages').Translator['t']) {
   if (unit.stageId === 'stage.a1-foundations') return t('course.foundationName');
