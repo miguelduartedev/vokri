@@ -254,6 +254,21 @@ export function evaluate(
       (choice && !exercise.choices.some((c) => c.id === raw)))
   )
     throw new Error('Enter or choose an answer.');
+  if (exercise.kind === 'text_input' && exercise.selfCheck) {
+    const assisted = raw === null || previousFeedback;
+    return {
+      classification: raw === null ? 'not_sure' : 'unresolved',
+      feedback: 'Compare your message with one possible model using the checklist.',
+      model: exercise.accepted[0],
+      modality: assisted ? 'supported_production' : 'independent_retrieval',
+      assisted,
+      revision,
+      scorer,
+      observations: [],
+      canRetry: false,
+      canContinue: true,
+    };
+  }
   const answer = raw === null ? '' : normalize(raw);
   const meeting =
     raw !== null && exercise.kind === 'text_input' && exercise.meetingReply

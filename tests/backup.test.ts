@@ -42,7 +42,7 @@ import {
 } from '@/backup/native';
 import { maxBackupBytes, signature } from '@/backup/format';
 import { decodeVocabulary } from '@/cards/portability-files';
-import { courseLessons, foundationsUnits, unitLessons } from '@/domain/course';
+import { courseLessons, foundationsUnits, packageRevision, unitLessons } from '@/domain/course';
 import {evaluate, exerciseAt, boardPage} from '@/domain/course/interaction';
 import { extensionExit } from '@/domain/course/extension';
 import { bilingualInventory } from './backup-inventory';
@@ -631,7 +631,7 @@ it.each([false, true])(
     expect(output.header).toMatchObject({
       version: 5,
       databaseVersion: 8,
-      courseRevisions: { fi: 9, sv: 14 },
+      courseRevisions: { fi: 9, sv: packageRevision('sv') },
     });
     const current = (await pick(output.file.uri))!;
     // Opening-only V03 snapshots carry a revision-2 envelope and original v1 cursors.
@@ -1084,7 +1084,7 @@ it.each([
     expect(output.header).toMatchObject({
       version: 5,
       databaseVersion: 8,
-      courseRevisions: { sv: 14, fi: 9 },
+      courseRevisions: { sv: packageRevision('sv'), fi: 9 },
     });
     let candidate = (await pick(output.file.uri))!;
     if (output.header.version !== 5) throw Error('Expected current envelope');
@@ -1780,7 +1780,7 @@ it('restores a revision-9 Foundations snapshot and a pending Unit 10 seller inqu
   const tables = [...cardsTables, ...courseTables, 'contextual_review', 'word_match', 'study_time'];
   const before = inventory(restored.db, tables);
   const candidate = (await pick((await createBackup(prefs())).file.uri))!;
-  expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 14 } });
+  expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: packageRevision('sv') } });
   await freshTarget(null);
   await restoreBackup(candidate, prefs());
   const final = await learningConnection();
@@ -1857,7 +1857,7 @@ it('restores a Unit 10 revision-10 draft and both new routed checkpoints without
     expect(exercise(pending).id).toBe(question.id);
     const snapshot = inventory(db, serializable);
     const candidate = (await pick((await createBackup(prefs())).file.uri))!;
-    expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 14 } });
+    expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: packageRevision('sv') } });
     await freshTarget(null);
     await restoreBackup(candidate, prefs());
     connection = await learningConnection();
@@ -1928,7 +1928,7 @@ it('restores a revision-11 weather draft and transport and directions checkpoint
     const before = inventory(db, serializable);
     const attempt = store.course.current('sv')!;
     const candidate = (await pick((await createBackup(prefs())).file.uri))!;
-    expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 14 } });
+    expect(candidate.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: packageRevision('sv') } });
     await freshTarget(null);
     await restoreBackup(candidate, prefs());
     connection = await learningConnection();
@@ -2019,7 +2019,7 @@ it('restores the Extension exit with pinned stations, separate written evidence 
     const before = inventory(db, tables);
     const backup = await createBackup(prefs());
     if (backup.header.version !== 5) throw Error('Expected backup envelope v5');
-    expect(backup.header).toMatchObject({ databaseVersion: 8, courseRevisions: { sv: 14 } });
+    expect(backup.header).toMatchObject({ databaseVersion: 8, courseRevisions: { sv: packageRevision('sv') } });
     let candidate = (await pick(backup.file.uri))!;
     if (revision !== undefined) {
       const wrapped = await packageSnapshot(candidate.db, {
@@ -2141,7 +2141,7 @@ it('restores the Extension exit with pinned stations, separate written evidence 
   expect(store.course.encountered('sv')).toContain('sv-lank-51711983');
 }, 45_000);
 
-it('restores a pre-A2 backup into Unit 17 and a revision-14 pending restaurant checkpoint', async () => {
+it('restores a pre-A2 backup into Unit 17 and a pending restaurant checkpoint', async () => {
   let { db, store } = await learningConnection();
   bilingualInventory(store);
   const all = courseLessons('sv');
@@ -2179,7 +2179,7 @@ it('restores a pre-A2 backup into Unit 17 and a revision-14 pending restaurant c
   expect(pending.checkpoint).toMatchObject({ child: 0, pending: true, disclosed: [] });
   const beforePending = inventory(db, tableNames);
   const newer = (await pick((await createBackup(prefs())).file.uri))!;
-  expect(newer.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 14 } });
+  expect(newer.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: packageRevision('sv') } });
   await freshTarget(null);
   await restoreBackup(newer, prefs());
   ({ db, store } = await learningConnection());
@@ -2189,4 +2189,55 @@ it('restores a pre-A2 backup into Unit 17 and a revision-14 pending restaurant c
   const { stepId, child, variant } = store.course.current('sv', lesson.id)!.checkpoint;
   expect(exerciseAt(lesson, stepId, child, variant)?.stimulus).toBe('Soppan innehåller fisk. Riset är utan fisk.');
   expect(inventory(db, unrelatedTables)).toEqual(unrelated);
+}, 20_000);
+
+it('restores a revision-14 A2 course and a later self-assessed handover response', async () => {
+  let { db, store } = await learningConnection();
+  bilingualInventory(store);
+  const all = courseLessons('sv');
+  const firstWork = unitLessons('sv', 'unit.working-day')[0];
+  const handover = unitLessons('sv', 'unit.work-history').at(-1)!;
+  for (const { lesson } of all.slice(0, all.indexOf(firstWork)))
+    walkLesson(store.course, store.course.begin('sv', lesson.id));
+  store.wordMatch.start('sv', { source: 'learned', size: 10 });
+  const unrelated = [...cardsTables, 'contextual_review', 'word_match', 'study_time'];
+  const expected = inventory(db, unrelated);
+  const historicalA1 = store.course.extensionEvidence('sv');
+  const historical = await createBackup(prefs());
+  if (historical.header.version !== 5) throw Error('Expected backup envelope v5');
+  const snapshot = (await pick(historical.file.uri))!;
+  const old = await packageSnapshot(snapshot.db, {
+    ...historical.header, courseRevisions: { fi: 9, sv: 14 },
+  });
+  const candidate = (await pick(old.file.uri))!;
+  expect(candidate.courseRevisionChanged).toBe(true);
+  await freshTarget(null);
+  await restoreBackup(candidate, prefs());
+  ({ db, store } = await learningConnection());
+  expect(store.course.recommended('sv').lesson.id).toBe(firstWork.lesson.id);
+  for (const { lesson } of all.slice(all.indexOf(firstWork), all.indexOf(handover)))
+    walkLesson(store.course, store.course.begin('sv', lesson.id));
+
+  const { lesson } = handover;
+  const draft = 'Ada lämnade två nycklar på onsdagen. Vi har inte skickat rapporten ännu.\nJag ska åka till butiken i morgon.';
+  let a = walkLesson(store.course, store.course.begin('sv', lesson.id),
+    ({ checkpoint }) => checkpoint.stepId.endsWith('handover-own-message'));
+  store.course.draft(a, draft);
+  a = store.course.current('sv', lesson.id)!;
+  expect(store.course.act(a, { type: 'submit', raw: draft }))
+    .toMatchObject({ classification: 'unresolved', observations: [], canRetry: false });
+  a = store.course.current('sv', lesson.id)!;
+  const allTables = [...unrelated, ...courseTables];
+  const before = inventory(db, allTables);
+  const current = (await pick((await createBackup(prefs())).file.uri))!;
+  expect(current.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 15 } });
+  await freshTarget(null);
+  await restoreBackup(current, prefs());
+  ({ db, store } = await learningConnection());
+  expect(inventory(db, allTables)).toEqual(before);
+  expect(store.course.current('sv', lesson.id)).toEqual(a);
+  expect(store.course.latest(a, 'ex.work-history.handover-own-message')).toMatchObject({ raw: draft });
+  expect(walkLesson(store.course, a).status).toBe('completed');
+  expect(inventory(db, unrelated)).toEqual(expected);
+  expect(store.course.extensionEvidence('sv')).toEqual(historicalA1);
 }, 20_000);
