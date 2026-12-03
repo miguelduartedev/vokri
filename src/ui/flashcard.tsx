@@ -1,3 +1,5 @@
+import type { FlashcardSnapshot } from '../domain/learning/flashcard-content';
+import { translatedNote } from '../domain/vocabulary/localisation';
 import { useLocale } from '@/i18n/context';
 import { View, useWindowDimensions } from 'react-native';
 import type { Translator } from '../i18n/messages';
@@ -12,18 +14,34 @@ export function Flashcard({
   direction,
   revealed,
   reveal,
+  snapshot,
 }: {
   item: LearningItem;
   direction: Direction;
   revealed: boolean;
   reveal: () => void;
+  snapshot?: FlashcardSnapshot;
 }) {
-  const { t, languageName, counterpart } = useLocale();
+  const { t, languageName, counterpart, locale } = useLocale();
   const { colors } = useTheme();
   const language = languageName(item.content.languageId);
   const forward = direction === 'recognition';
-  const prompt = forward ? item.content.displayForm : item.content.english;
-  const answer = forward ? item.content.english : item.content.displayForm;
+  const learningLanguage = item.content.languageId;
+  const meaningLocale = item.source === 'personal' ? undefined : snapshot?.locale ?? 'en';
+  const meaningName = !meaningLocale ? t('cards.authoredMeaning')
+    : meaningLocale === 'en' ? t('language.english') : languageName(meaningLocale);
+  const target = snapshot?.target ?? item.content.displayForm;
+  const meaning = snapshot?.meaning ?? item.content.english;
+  const fallbackExample = item.source === 'curated' && item.content.example;
+  const example = snapshot ? snapshot.example : fallbackExample
+    ? { target: fallbackExample.learning, meaning: fallbackExample.english, locale: 'en' as const }
+    : undefined;
+  const prompt = forward ? target : meaning;
+  const answer = forward ? meaning : target;
+  const note = item.source === 'curated' && item.content.languageId === 'sv' ? translatedNote(item.content, locale) : undefined;
+  const frozenHint = meaningLocale && meaningLocale !== counterpart
+    ? t('cards.savedCounterpart', { language: meaningName })
+    : undefined;
   const { height } = useWindowDimensions();
   const details = (
     item.source === 'curated'
@@ -40,9 +58,9 @@ export function Flashcard({
   const front = (
     <>
       <Type variant="eyebrow" color={colors.secondary}>
-        {(forward ? language : t('cards.english')).toUpperCase()} / {t(revealed ? 'cards.revealed' : 'cards.recall').toUpperCase()}
+        {(forward ? language : meaningName).toUpperCase()} / {t(revealed ? 'cards.revealed' : 'cards.recall').toUpperCase()}
       </Type>
-      <Type variant="display" accessibilityRole="header" style={{ fontSize: 42, lineHeight: 47 }}>
+      <Type variant="display" accessibilityRole="header" accessibilityLanguage={forward ? learningLanguage : meaningLocale} style={{ fontSize: 42, lineHeight: 47 }}>
         {prompt}
       </Type>
     </>
@@ -67,9 +85,7 @@ export function Flashcard({
         }}
       >
         {front}
-        {counterpart !== 'en' && item.source === 'curated' && (
-          <Type variant="caption" color={colors.secondary}>{t('language.fallback')}</Type>
-        )}
+        {frozenHint && <Type variant="caption" color={colors.secondary}>{frozenHint}</Type>}
         <View style={{ flex: 1, minHeight: 36 }} />
         <Type color={colors.secondary}>{t(forward ? 'cards.tryMeaning' : 'cards.tryExpression')}</Type>
         <Type
@@ -84,18 +100,16 @@ export function Flashcard({
       style={{ borderRadius: 22, padding: 24, gap: 16, minHeight: Math.min(418, height * 0.5) }}
     >
       {front}
-      {counterpart !== 'en' && item.source === 'curated' && (
-        <Type variant="caption" color={colors.secondary}>{t('language.fallback')}</Type>
-      )}
+      {frozenHint && <Type variant="caption" color={colors.secondary}>{frozenHint}</Type>}
       <View style={{ borderTopWidth: 1, borderColor: colors.border, paddingTop: 14, gap: 6 }}>
-        <Type variant="eyebrow">{(forward ? t('cards.english') : language).toUpperCase()}{" " + t('cards.answer')}</Type>
-        <Type variant="title">{answer}</Type>
+        <Type variant="eyebrow">{(forward ? meaningName : language).toUpperCase()}{" " + t('cards.answer')}</Type>
+        <Type variant="title" accessibilityLanguage={forward ? meaningLocale : learningLanguage}>{answer}</Type>
       </View>
-      {item.source === 'curated' && item.content.example && (
+      {example && (
         <View style={{ padding: 12, borderRadius: 12, backgroundColor: colors.muted, gap: 4 }}>
-          <Type variant="caption">{item.content.example.learning}</Type>
-          <Type variant="caption" color={colors.secondary}>
-            {item.content.example.english}
+          <Type variant="caption" accessibilityLanguage={learningLanguage}>{example.target}</Type>
+          <Type variant="caption" color={colors.secondary} accessibilityLanguage={example.locale}>
+            {example.meaning}{meaningLocale !== example.locale && (' · ' + (example.locale === 'en' ? t('language.english') : languageName(example.locale)))}
           </Type>
         </View>
       )}
@@ -106,9 +120,9 @@ export function Flashcard({
       {item.source === 'curated' && item.content.languageId === 'sv' && !!item.content.spokenForms && (
         <Type variant="caption">{t('cards.spoken') + " "}{item.content.spokenForms}</Type>
       )}
-      {item.source === 'curated' && item.content.languageId === 'sv' && item.content.notes && (
+      {note && (
         <Type variant="caption" color={colors.secondary}>
-          {item.content.notes}
+          {note}
         </Type>
       )}
     </Surface>

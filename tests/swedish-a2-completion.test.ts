@@ -253,7 +253,7 @@ it.each(['primary', 'parallel'] as const)('runs the %s exit route through disclo
     store = new LearningStore(db, () => true);
     expect(current()).toEqual(pending);
     expect(store.course.latest(pending, turn().id)?.raw).toBe('När ses vi?');
-    expect(() => inspectDatabase(db, schemaObjects(db), 8)).not.toThrow();
+    expect(() => inspectDatabase(db, schemaObjects(db))).not.toThrow();
     db.execSync('PRAGMA query_only=OFF');
     advance();
     expect(turn().stimulus).toBe(route === 'primary'
@@ -278,7 +278,7 @@ it.each(['primary', 'parallel'] as const)('runs the %s exit route through disclo
     expect(turn().accepted[0]).toBe(route === 'primary' ? 'Vet du när mötet börjar?' : 'Vet du när filmen börjar?');
     expect(act(null)).toMatchObject({ classification: 'not_sure' });
     expect(store.course.confidenceComplete('sv')).toBe(false);
-    expect(() => inspectDatabase(db, schemaObjects(db), 8)).not.toThrow();
+    expect(() => inspectDatabase(db, schemaObjects(db))).not.toThrow();
     db.execSync('PRAGMA query_only=OFF');
     advance();
     expect(current().checkpoint.acknowledged).toEqual(lesson.steps.map(({ id }) => id));
@@ -304,6 +304,6 @@ it.each(['primary', 'parallel'] as const)('runs the %s exit route through disclo
     expect(store.course.confidenceEvidence('sv')).toEqual(report);
     expect([store.course.foundationsEvidence('sv'), store.course.extensionEvidence('sv')]).toEqual(a1);
     expect(inventory(db, unrelated)).toEqual(untouched);
-    expect(() => inspectDatabase(db, schemaObjects(db), 8)).not.toThrow();
+    expect(() => inspectDatabase(db, schemaObjects(db))).not.toThrow();
   } finally { db.closeSync(); rmSync(dir, { recursive: true, force: true }); }
 }, 30_000);

@@ -611,7 +611,11 @@ function Interaction({
               return (
                 <View key={JSON.stringify([target, form, sense])} style={{ gap: 4 }}>
                   <Type variant="page">{form}</Type>
-                  <Type color={colors.secondary}>{presentation.authored?.sense(step.id, target) ?? sense}</Type>
+                  <Type color={colors.secondary}>
+                    {presentation.authored?.sense(step.id, target) ?? sense}
+                    {i18n.counterpart !== 'en' && !presentation.authored?.sense(step.id, target) &&
+                      (' · ' + t('language.fallback'))}
+                  </Type>
                 </View>
               );
             })}

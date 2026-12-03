@@ -22,7 +22,7 @@ import { useTheme } from '../ui/theme';
 import { useLesson } from './use-lesson';
 
 function DailyPage({ language, area }: { language: LearningLanguage; area: 'home' | 'review' }) {
-  const { t, locale, languageName } = useLocale();
+  const { t, locale, languageName, counterpart } = useLocale();
   const words = (count: number) => t('count.words', { count });
   const { colors } = useTheme();
   const navigation = useNavigation<{ navigate(name: 'cards'): void }>();
@@ -37,7 +37,7 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
   const openSession = () =>
     run(() => {
       const current = store.current(language);
-      if (!current) store.startReview(language);
+      if (!current) store.startReview(language, undefined, counterpart);
       const active = store.current(language);
       if (active)
         openStudy(

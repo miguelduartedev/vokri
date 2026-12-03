@@ -8,7 +8,7 @@ import { BackLink, DiscoverPage, MissingContent, useLanguage } from '@/cards/dis
 import { VocabularyDetail } from '@/ui/vocabulary';
 import { Type } from '@/ui/primitives';
 export default function WordPage() {
-  const { t, languageName } = useLocale();
+  const { t } = useLocale();
   const { wordId, language } = useLocalSearchParams();
   const active = useLanguage();
   if (active !== language) return <Redirect href={cardsRoutes.discover} />;
@@ -18,7 +18,7 @@ export default function WordPage() {
     <DiscoverPage>
       <ScrollView contentContainerStyle={{ paddingHorizontal: 24, paddingBottom: 32, gap: 22 }}>
         <BackLink label={t('action.back')} />
-        <Type variant="eyebrow">{t('cards.builtIn') + " "}{languageName(item.languageId).toUpperCase()}{" " + t('cards.vocabulary')}</Type>
+        <Type variant="eyebrow">{t('cards.curatedVocabulary')}</Type>
         <VocabularyDetail item={item} />
       </ScrollView>
       <View style={{ paddingHorizontal: 24, paddingVertical: 10 }}>

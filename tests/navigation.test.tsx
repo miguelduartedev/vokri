@@ -134,10 +134,10 @@ it('opens a real curated deck, returns to its list, and preserves a catalogue qu
   expect(await screen.findByText('24 words')).toBeOnTheScreen();
   await fireEvent.press(screen.getByLabelText('Back'));
   await fireEvent.press(await screen.findByLabelText('All Swedish words'));
-  await fireEvent.changeText(screen.getByLabelText('Search Swedish or English'), 'en bok');
+  await fireEvent.changeText(screen.getByLabelText('Search vocabulary'), 'kirja');
   await fireEvent.press(await screen.findByLabelText('en bok, book, noun'));
   await fireEvent.press(await screen.findByLabelText('Back'));
-  expect(await screen.findByDisplayValue('en bok')).toBeOnTheScreen();
+  expect(await screen.findByDisplayValue('kirja')).toBeOnTheScreen();
   expect(await AsyncStorage.getAllKeys()).toEqual([preferencesKey]);
   for (const table of ['enrolments', 'session_cards', 'ratings']) {
     expect(mockDatabase.getAllSync('SELECT count(*) AS total FROM ' + table)).toEqual([
@@ -154,18 +154,18 @@ it('intersects catalogue filters, clears an empty result and resets browsing whe
   await renderRouter(routes, { initialUrl: '/discover/all?language=fi&topic=Transport' });
   await fireEvent.press(await screen.findByLabelText('Filter by tier, All tiers'));
   await fireEvent.press(await screen.findByText('Core'));
-  await fireEvent.changeText(screen.getByLabelText('Search Finnish or English'), 'unmatchedzz');
+  await fireEvent.changeText(screen.getByLabelText('Search vocabulary'), 'unmatchedzz');
   expect(await screen.findByText('No words found.')).toBeOnTheScreen();
   await fireEvent.press(screen.getByLabelText('Clear search'));
-  await fireEvent.changeText(screen.getByLabelText('Search Finnish or English'), 'juna');
+  await fireEvent.changeText(screen.getByLabelText('Search vocabulary'), 'tåg');
   await fireEvent.press(await screen.findByLabelText('juna, train, noun'));
   expect(await screen.findByText('Transport · Core')).toBeOnTheScreen();
   await fireEvent.press(screen.getByLabelText('Back'));
-  expect(await screen.findByDisplayValue('juna')).toBeOnTheScreen();
+  expect(await screen.findByDisplayValue('tåg')).toBeOnTheScreen();
   await fireEvent.press(screen.getByLabelText('Learning language, Finnish'));
   await fireEvent.press(await screen.findByRole('radio', { name: 'Swedish, Svenska' }));
   expect(await screen.findByText('Swedish Essentials')).toBeOnTheScreen();
-  expect(screen.queryByDisplayValue('juna')).toBeNull();
+  expect(screen.queryByDisplayValue('tåg')).toBeNull();
 });
 it('recovers from an unknown vocabulary reference without creating learner records', async () => {
   await AsyncStorage.setItem(
@@ -691,7 +691,7 @@ it('pulses once for an ordinary control, tab and input tap and applies the globa
   }));
   await renderRouter(routes, { initialUrl: '/today' });
   await fireEvent.press(await screen.findByLabelText('Discover'));
-  await fireEvent.press(await screen.findByLabelText('Search Finnish or English'));
+  await fireEvent.press(await screen.findByLabelText('Search vocabulary'));
   expect(Haptics.selectionAsync).toHaveBeenCalledTimes(2);
   await fireEvent.press(screen.getByLabelText('Settings'));
   expect(Haptics.selectionAsync).toHaveBeenCalledTimes(3);
@@ -878,7 +878,7 @@ it.each([
 it('keeps the nested search when visiting another Cards destination or the global Library', async () => {
   await AsyncStorage.setItem(preferencesKey, JSON.stringify({ schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'system' }));
   await renderRouter(routes, { initialUrl: '/discover/all?language=sv' });
-  await fireEvent.changeText(await screen.findByLabelText('Search Swedish or English'), 'en bok');
+  await fireEvent.changeText(await screen.findByLabelText('Search vocabulary'), 'en bok');
   await fireEvent.press(screen.getByLabelText('My Words'));
   await fireEvent.press(screen.getByLabelText('Library'));
   await fireEvent.press(screen.getByLabelText('Cards'));

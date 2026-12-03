@@ -1,3 +1,4 @@
+import { flashcardSnapshotSchema } from '../domain/learning/flashcard-content';
 import { inspectWordMatch } from '../learning/word-match-store';
 import { inspectContextualReview } from './contextual-review-validation';
 import { inspectTime } from './time-validation';
@@ -126,6 +127,26 @@ export function inspectDatabase(
   if (version >= 6) inspectTime(reject);
   if (version >= 7) inspectContextualReview(db);
   if (version >= 8) inspectWordMatch(db);
+  if (version >= 9) {
+    reject(`SELECT 1 FROM flashcard_snapshots f JOIN session_cards c USING(sessionId,pass,position)
+      WHERE c.contentRevision IS NOT NULL OR c.wordId GLOB 'personal:*' OR length(f.content)>16000`);
+    reject(`SELECT 1 FROM session_cards r
+      LEFT JOIN flashcard_snapshots saved ON saved.sessionId=r.sessionId AND saved.pass=r.pass AND saved.position=r.position
+      JOIN session_cards c ON c.sessionId=r.sessionId AND c.pass='first' AND c.wordId=r.wordId AND c.direction=r.direction
+      LEFT JOIN flashcard_snapshots first ON first.sessionId=c.sessionId AND first.pass=c.pass AND first.position=c.position
+      WHERE r.pass='revisit' AND saved.content IS NOT first.content`);
+    for (const { content, languageId } of db.getEachSync<{ content: string; languageId: string }>(
+      'SELECT f.content,c.languageId FROM flashcard_snapshots f JOIN session_cards c USING(sessionId,pass,position)',
+    )) {
+      try {
+        const card = flashcardSnapshotSchema.parse(JSON.parse(content));
+        if (card.locale === languageId || card.example?.locale === languageId ||
+            (card.locale === 'en' && card.example && card.example.locale !== 'en')) throw Error('Invalid cue locale');
+      } catch {
+        throw new BackupError('The backup contains an invalid flashcard snapshot.');
+      }
+    }
+  }
   const languages = languageIds.map((language) => {
     const count = (table: string, extra = '') =>
       db.getAllSync<{ n: number }>(

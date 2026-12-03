@@ -68,7 +68,7 @@ export function Study({
   startedSessionId?: string;
   caller?: StudyCaller;
 }) {
-  const { t, locale , languageName } = useLocale();
+  const { t, locale, languageName, counterpart } = useLocale();
   const store = useLearning();
   const { session, eligible } = useInventory(language);
   const daily = useDailyLearning(language);
@@ -78,8 +78,8 @@ export function Study({
   const { run, error } = useLearningAction();
   const [choice, setChoice] = useState(initialChoice);
   function startSession(replaceId?: string) {
-    if (mode === 'review_due') store.startReview(language, replaceId);
-    else store.start(language, origin, choice, context, replaceId);
+    if (mode === 'review_due') store.startReview(language, replaceId, counterpart);
+    else store.start(language, origin, choice, context, replaceId, counterpart);
   }
   const [view, setView] = useState<'study' | 'resume' | 'leave' | 'replace'>(() =>
     session && session.id !== startedSessionId && session.phase !== 'completed'
@@ -364,7 +364,7 @@ export function Study({
                   attempts
                     .map(
                       (c) =>
-                        c.targetSnapshot ?? store.resolve(language, c.wordId)?.content.displayForm,
+                        store.flashcardSnapshot(session.id, c)?.target ?? c.targetSnapshot ?? store.resolve(language, c.wordId)?.content.displayForm,
                     )
                     .filter(Boolean),
                 ),
@@ -412,7 +412,7 @@ export function Study({
     actions = moreDue ? (
       <Button
         label={t('cards.continueReviewing')}
-        onPress={() => run(() => store.continueReview(language, session.id))}
+        onPress={() => run(() => store.continueReview(language, session.id, counterpart))}
       />
     ) : (
       returnButton
@@ -458,6 +458,7 @@ export function Study({
     progress = (index + Number(!!contextCard.receipt)) / first.length;
     const contextualProps = {
       occurrence: contextCard,
+      snapshot: store.flashcardSnapshot(session.id, card),
       shown: !!card.shownAt,
       onDraft: (value: string) =>
         run(() => {
@@ -524,6 +525,7 @@ export function Study({
           </Type>
         )}
         <Flashcard
+          snapshot={store.flashcardSnapshot(session.id, card)}
           item={item}
           direction={card.direction}
           revealed={!!card.revealedAt}

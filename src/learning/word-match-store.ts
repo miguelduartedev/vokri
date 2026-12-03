@@ -1,4 +1,4 @@
-import { courseUnits, openingUnit } from '../domain/course';
+import { courseUnits, openingUnit, resolveLesson, introductionForms } from '../domain/course';
 import {
   beginMatch,
   beginMatchRevisit,
@@ -19,7 +19,8 @@ import {
 import { personalPrefix, searchKey, type PersonalEntry } from '../domain/learning/personal';
 import type { LearningLanguage } from '../domain/languages';
 import type { AppLocale } from '../i18n/locale';
-import { vocabularyOverlays } from '../i18n/education';
+import { authoredEncounterSense } from '../i18n/authored-course';
+import { getCounterpart } from '../domain/vocabulary/localisation';
 import { getVocabularyItem } from '../domain/vocabulary/registry';
 import type { LearningDatabase } from './database';
 
@@ -55,7 +56,7 @@ export function inspectWordMatch(db: Pick<LearningDatabase, 'getAllSync'>) {
     if (!/^[a-f0-9]{32}$/u.test(row.id) || !Number.isSafeInteger(row.revision)) fail();
     if (config.unitId && !courseUnits(languageId).some(({ unitId }) => unitId === config.unitId))
       fail();
-    if (config.size !== 'all' && pairs.length > config.size) fail();
+    if ((deck.version === 1 && config.collectionId) || (config.size !== 'all' && pairs.length > config.size)) fail();
     if (deduplicatePairs(pairs).length !== pairs.length || pairs.some((p) => !matchLabels(p)))
       fail();
     for (const pair of pairs) {
@@ -92,7 +93,7 @@ export function inspectWordMatch(db: Pick<LearningDatabase, 'getAllSync'>) {
     const validBoard = (values: number[]) =>
       ids(values) &&
       values.every((id, i) =>
-        values.slice(0, i).every((other) => compatiblePair(pairs[id], pairs[other])),
+        values.slice(0, i).every((other) => compatiblePair(pairs[id], pairs[other], deck.version)),
       );
     if (
       !validBoard(opening) ||
@@ -168,12 +169,36 @@ export class WordMatchStore {
     private available: (language: LearningLanguage, wordId: string) => boolean,
   ) {}
 
-  pool(languageId: LearningLanguage, config: Pick<MatchConfig, 'source' | 'unitId'>, counterpart: AppLocale = 'en') {
+  pool(languageId: LearningLanguage, config: Pick<MatchConfig, 'source' | 'unitId' | 'collectionId'>, counterpart: AppLocale = 'en') {
     const candidates: MatchPair[] = [];
-    const add = (pair: MatchPair) => {
-      const valid = matchLabels(pair);
+    const locale = counterpart !== 'en' && counterpart !== languageId ? counterpart : undefined;
+    const add = (pair: MatchPair, meaning?: string) => {
+      const translated = locale && meaning && matchLabels({ ...pair, translation: { locale, text: meaning } });
+      const valid = translated || matchLabels(pair);
       if (valid) candidates.push(valid);
     };
+    const catalogue = (wordId: string) => {
+      const item = getVocabularyItem({ languageId, wordId });
+      if (!item || !this.available(languageId, wordId)) return;
+      add({ wordId, target: item.displayForm, english: item.english },
+        locale && getCounterpart(languageId, wordId, locale)?.[0]);
+    };
+    const personal = (entry?: PersonalEntry) => {
+      if (entry && entry.type !== 'Sentence') add({
+        wordId: entry.wordId, target: entry.displayForm, english: entry.english, personalRevision: entry.revision,
+      });
+    };
+    if (config.source === 'collection') {
+      const members = this.db.getAllSync<{ wordId: string }>(
+        'SELECT wordId FROM collection_members WHERE languageId=? AND collectionId=? ORDER BY rowid',
+        languageId, config.collectionId ?? null,
+      );
+      for (const { wordId } of members) {
+        if (wordId.startsWith(personalPrefix)) personal(this.personals(languageId, wordId)[0]);
+        else catalogue(wordId);
+      }
+      return deduplicatePairs(candidates);
+    }
     if (config.source !== 'personal') {
       const lessons =
         config.source === 'unit'
@@ -185,24 +210,34 @@ export class WordMatchStore {
           : undefined;
       const introduced = this.db.getAllSync<{
         lessonId: string;
+        stepId: string;
         target: string;
         form: string;
         sense: string;
       }>(
-        'SELECT lessonId,target,form,sense FROM course_encounters WHERE languageId=? AND courseId=? ORDER BY rowid',
+        'SELECT lessonId,stepId,target,form,sense FROM course_encounters WHERE languageId=? AND courseId=? ORDER BY rowid',
         languageId,
         openingUnit(languageId).courseId,
       );
-      const base: MatchPair[] = [],
-        variants: MatchPair[] = [];
+      const base: typeof introduced = [], variants: typeof introduced = [];
       for (const row of introduced) {
         if (lessons && !lessons.has(row.lessonId)) continue;
         const item = getVocabularyItem({ languageId, wordId: row.target });
         if (!item || !this.available(languageId, item.wordId)) continue;
-        const pair = { wordId: item.wordId, target: row.form, english: row.sense };
-        (searchKey(row.form) === searchKey(item.displayForm) ? base : variants).push(pair);
+        (searchKey(row.form) === searchKey(item.displayForm) ? base : variants).push(row);
       }
-      for (const pair of [...base, ...variants]) add(pair);
+      for (const row of [...base, ...variants]) {
+        const pair = { wordId: row.target, target: row.form, english: row.sense };
+        if (!locale) { add(pair); continue; }
+        const unit = resolveLesson(languageId, row.lessonId);
+        const step = unit.lesson.steps.find(({ id }) => id === row.stepId);
+        const forms = step ? introductionForms(unit, step).filter(({ target }) => target === row.target) : [];
+        const exact = forms.some((entry) => entry.form === row.form && entry.sense === row.sense) &&
+          forms.every((entry) => entry.sense === row.sense);
+        const authored = exact && authoredEncounterSense(unit.unitId, row.lessonId, row.stepId, row.target, locale);
+        // Even a word with the same spelling can have a narrower Course sense.
+        add(pair, authored || undefined);
+      }
       if (config.source !== 'unit') {
         const learned = this.db.getAllSync<{ wordId: string }>(
           `
@@ -221,38 +256,13 @@ export class WordMatchStore {
           languageId,
         );
         for (const { wordId } of learned) {
-          if (wordId.startsWith(personalPrefix)) {
-            const entry = this.personals(languageId, wordId)[0];
-            if (entry && entry.type !== 'Sentence')
-              add({
-                wordId,
-                target: entry.displayForm,
-                english: entry.english,
-                personalRevision: entry.revision,
-              });
-          } else {
-            const item = getVocabularyItem({ languageId, wordId });
-            if (item && this.available(languageId, wordId)) {
-              const pair = { wordId, target: item.displayForm, english: item.english };
-              const locale = counterpart !== 'en' && counterpart !== languageId ? counterpart : undefined;
-              const meaning = locale && vocabularyOverlays[wordId]?.[locale]?.meaning;
-              const translated = locale && meaning &&
-                matchLabels({ ...pair, translation: { locale, text: meaning } });
-              add(translated || pair);
-            }
-          }
+          if (wordId.startsWith(personalPrefix)) personal(this.personals(languageId, wordId)[0]);
+          else catalogue(wordId);
         }
       }
     }
     if (config.source === 'personal' || config.source === 'combined') {
-      for (const entry of this.personals(languageId))
-        if (entry.type !== 'Sentence')
-          add({
-            wordId: entry.wordId,
-            target: entry.displayForm,
-            english: entry.english,
-            personalRevision: entry.revision,
-          });
+      for (const entry of this.personals(languageId)) personal(entry);
     }
     return deduplicatePairs(candidates);
   }

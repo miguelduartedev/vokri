@@ -1,3 +1,4 @@
+import { vocabularyPresentation } from '@/domain/vocabulary/localisation';
 import { useLocale } from '@/i18n/context';
 import { cardsRoutes } from '@/navigation/destinations';
 import { useActionAlert } from '@/ui/alert';
@@ -46,7 +47,7 @@ function Picker({
   wordId?: string;
   subject: string;
 }) {
-  const { t, languageName } = useLocale();
+  const { t, languageName, locale, counterpart } = useLocale();
   const store = useCollectionStore(),
     { colors } = useTheme(),
     { run, error } = useLearningAction();
@@ -75,9 +76,13 @@ function Picker({
     () =>
       collectionId
         ? [
-            ...searchEntries(store.entries(language), query),
-            ...browseVocabulary(language, query),
-          ].map((i) => ({ id: i.wordId, name: i.displayForm, detail: i.english }))
+            ...searchEntries(store.entries(language), query)
+              .map((item) => ({ id: item.wordId, name: item.displayForm, detail: item.english })),
+            ...browseVocabulary(language, query).map((item) => ({
+              id: item.wordId, name: item.displayForm,
+              detail: vocabularyPresentation(item, counterpart, locale).meaning,
+            })),
+          ]
         : store
             .collections(language)
             .filter((c) => searchKey(c.name).includes(searchKey(query)))
@@ -87,7 +92,7 @@ function Picker({
               detail: c.count + (c.count === 1 ? (" " + t('collection.item')) : (" " + t('collection.items'))),
             })),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [query, collectionId, language, store, revision],
+    [query, collectionId, language, store, revision, locale, counterpart, t],
   );
   const selectedIds = new Set(original);
   for (const [id, selected] of changes) {

@@ -1,3 +1,4 @@
+import { upgradeToNine } from './flashcard-snapshots';
 import { upgradeToEight } from './word-match-store';
 import { upgradeToSeven } from './contextual-schema';
 import { upgradeToSix } from './time/schema';
@@ -165,8 +166,8 @@ function upgradeToFour(db: LearningDatabase) {
   `);
 }
 
-export type LearningDatabaseVersion = 4 | 5 | 6 | 7 | 8;
-export const currentLearningDatabaseVersion = 8;
+export type LearningDatabaseVersion = 4 | 5 | 6 | 7 | 8 | 9;
+export const currentLearningDatabaseVersion = 9;
 
 export function migrateLearning(db: LearningDatabase, target: LearningDatabaseVersion = currentLearningDatabaseVersion) {
   db.execSync('PRAGMA foreign_keys=ON');
@@ -187,6 +188,7 @@ export function migrateLearning(db: LearningDatabase, target: LearningDatabaseVe
       if (previous < 6 && target >= 6) upgradeToSix(db);
       if (previous < 7 && target >= 7) upgradeToSeven(db);
       if (previous < 8 && target >= 8) upgradeToEight(db);
+      if (previous < 9 && target >= 9) upgradeToNine(db);
       if (db.getAllSync('PRAGMA foreign_key_check').length)
         throw new Error('Invalid learning references.');
     });

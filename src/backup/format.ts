@@ -48,7 +48,7 @@ export const headerSchema = z.discriminatedUnion('version', [
   courseHeader,
   courseHeader.extend({ version: z.literal(3), databaseVersion: z.literal(6) }),
   courseHeader.extend({ version: z.literal(4), databaseVersion: z.literal(7) }),
-  courseHeader.extend({ version: z.literal(5), databaseVersion: z.literal(8), preferences: strictPreferences.nullable() }),
+  courseHeader.extend({ version: z.literal(5), databaseVersion: z.union([z.literal(8), z.literal(9)]), preferences: strictPreferences.nullable() }),
 ]);
 export type BackupHeader = z.infer<typeof headerSchema>;
 export class BackupError extends Error {}

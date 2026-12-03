@@ -201,11 +201,11 @@ export function Discover({
   const heading = topic
     ? topic === 'Transport'
       ? t('cards.wordsForTheRoad')
-      : topic
+      : topicLabel(topic, t)
     : all
-      ? 'All ' + name + ' words.'
+      ? t('cards.catalogueTitle')
       : resultsMode
-        ? (t('cards.findA') + " ") + name + ' word.'
+        ? t('cards.searchCatalogue')
         : t('cards.wordsWorthRemembering');
   const header = (
     <View style={{ gap: 16, paddingBottom: 12 }}>
@@ -215,8 +215,8 @@ export function Discover({
           {(topic
             ? t('cards.discoverTopic', { topic: topicLabel(topic, t) }).toUpperCase()
             : resultsMode && !all
-              ? 'SEARCH / ' + name + (" " + t('cards.orEnglish'))
-              : 'DISCOVER / ' + name
+              ? t('cards.searchCatalogue')
+              : t('cards.discoverIn', { language: name })
           ).toUpperCase()}
         </Type>
         <Type accessibilityRole="header" variant={resultsMode ? 'page' : 'display'}>
@@ -224,9 +224,7 @@ export function Discover({
         </Type>
         {!focused && (
           <Type color={colors.secondary}>
-            {all
-              ? (t('cards.browseOurCurated') + " ") + name + ' vocabulary.'
-              : 'Explore ' + name + (" " + t('cards.atYourOwnPace'))}
+            {t('cards.catalogueBrowseHelp')}
           </Type>
         )}
       </View>}
@@ -247,8 +245,9 @@ export function Discover({
         <TextInput
           ref={input}
           onPress={() => tap()}
-          accessibilityLabel={(t('cards.search') + " ") + name + (" " + t('cards.orEnglish2'))}
-          placeholder={(t('cards.search') + " ") + name + (" " + t('cards.orEnglish2'))}
+          accessibilityLabel={t('cards.searchCatalogue')}
+          accessibilityHint={t('cards.searchCatalogueLanguages')}
+          placeholder={t('cards.searchCatalogue')}
           placeholderTextColor={colors.secondary}
           autoCapitalize="none"
           autoCorrect={false}

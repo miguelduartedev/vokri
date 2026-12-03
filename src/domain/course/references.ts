@@ -188,7 +188,10 @@ export function referenceIndex(
 }
 export const normalizeSearch = (value: string) =>
   value.replace(/\*\*/g, '').normalize('NFC').trim().toLowerCase();
-export function searchReferences(refs: Reference[], query: string, category?: Category) {
+export function searchReferences(
+  refs: Reference[], query: string, category?: Category,
+  aliases?: (reference: Reference) => string[],
+) {
   const needle = normalizeSearch(query);
   return refs.filter(
     (r) =>
@@ -196,6 +199,7 @@ export function searchReferences(refs: Reference[], query: string, category?: Ca
       [
         r.title,
         r.meaning,
+        ...aliases?.(r) ?? [],
         ...r.blocks.flatMap((b) => [b.text, b.translation ?? '', b.context ?? '']),
       ].some((t) => normalizeSearch(t).includes(needle)),
   );

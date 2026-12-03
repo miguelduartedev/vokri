@@ -2,7 +2,7 @@ import { courseLessons, resolveLesson } from '@/domain/course';
 import { exerciseAt } from '@/domain/course/interaction';
 import { getVocabulary, getVocabularyItem } from '@/domain/vocabulary/registry';
 import { counterpart, appLocales, translationLanguages } from '@/i18n/locale';
-import { courseOverlays, coursePresentation, vocabularyOverlays, vocabularyPresentation } from '@/i18n/education';
+import { courseOverlays, coursePresentation, vocabularyPresentation } from '@/i18n/education';
 import { messages, translator, type Message } from '@/i18n/messages';
 import { headerSchema } from '@/backup/format';
 import { topicLabel } from '@/i18n/taxonomy';
@@ -100,29 +100,17 @@ it('binds only canonical lesson, step, exercise and vocabulary IDs', () => {
     }
     expect(JSON.stringify(unit)).toBe(before);
   }
-  for (const [wordId, translations] of Object.entries(vocabularyOverlays)) {
-    const [word] = languages.map((languageId) => getVocabularyItem({ languageId, wordId })).filter(Boolean);
-    expect(word).toBeDefined();
-    for (const [locale, translation] of Object.entries(translations)) {
-      expect(locale).not.toBe(word!.languageId);
-      expect(translation.meaning.trim()).not.toBe('');
-    }
-  }
 });
 
-it('labels exact-language pilot meanings and honest English fallback for the remaining catalogue', () => {
+it('uses the resolved counterpart for catalogue presentation while preserving canonical Course cues', () => {
   const book = getVocabularyItem({ languageId: 'sv', wordId: 'sv-bok-9992bfa7' })!;
   const pronoun = getVocabularyItem({ languageId: 'fi', wordId: 'vocab.mina' })!;
   expect(vocabularyPresentation(book, counterpart('fi', 'automatic', 'sv'), 'fi'))
-    .toMatchObject({ meaning: 'kirja', meaningLocale: 'fi', exampleLocale: 'en' });
+    .toMatchObject({ meaning: 'kirja', meaningLocale: 'fi', exampleLocale: 'fi' });
   expect(vocabularyPresentation(book, counterpart('sv', 'automatic', 'sv'), 'sv').meaning)
     .toBe(book.english);
   expect(vocabularyPresentation(pronoun, counterpart('en', 'sv', 'fi'), 'en'))
     .toMatchObject({ meaning: 'jag', meaningLocale: 'sv' });
-  const unrelated = getVocabulary('fi').find(({ wordId }) => !vocabularyOverlays[wordId])!;
-  expect(vocabularyPresentation(unrelated, 'sv', 'sv')).toMatchObject({
-    meaning: unrelated.english, meaningLocale: 'en',
-  });
   const english = resolveLesson('fi', 'lesson.hello.i-am-you-are');
   expect(coursePresentation(english, 'sv').exercise('ex.hello.i-am-you-are.introduce-aino')?.cue)
     .toBe('I am Aino');
