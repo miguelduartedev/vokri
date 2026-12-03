@@ -77,6 +77,8 @@ test('preserves the Foundation report identity and scoped Course vocabulary', ()
       expect(authoredEncounterSense(unit.unitId, unit.lesson.id, step.id, target, 'fi', form, sense)).toBeTruthy();
     }
   }
+  expect(authoredEncounterSense(unit.unitId, unit.lesson.id, 'step.belongings.declare-possession',
+    'sv-ha-bc2d586d', 'fi', 'har', 'to have an item')).toBe('jollakulla on jotakin');
   expect(foundationsReportLabel('sv', { turn: 'visitor-question', label: 'Worth revisiting', detail: 'Ask for the visitor’s missing detail', modelOpened: false }))
     .toMatchObject({ label: 'Värt att öva igen', revisit: true });
 });

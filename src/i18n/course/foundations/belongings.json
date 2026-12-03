@@ -447,27 +447,27 @@
         "step.belongings.desk-and-room": {
           "desk-and-room": {
             "text": {
-              "sv": "Bibliotekets skrivbord märker en bok **en bok** och ett rum **ett rum**. **Ett kvitto** är kvittot du får för ett köp. **En mobiltelefon** är en mobiltelefon. Ett rumsetikett hör hemma på en golvguide. Boken kan gå i någons händer. Lär båda par för användning. För kvitto och telefon, hitta rätt objekt när du läser etiketten.",
-              "fi": "Kirjaston pöydällä on kirja **en bok** ja huone **ett rum**. **Ett kvitto** on kuitti, jonka saat ostoa varten. **En mobiltelefon** on matkapuhelin. Huoneeton etiketti kuuluu lattiaoppaaseen. Kirja voi mennä jonkun käsiin. Opi molemmat parit käytettäväksi. Kuitti ja puhelin, löydä oikea kohde, kun luet etiketin."
+              "sv": "På biblioteket står det **en bok** på boketiketten och **ett rum** på planritningen. **Ett kvitto** får du när du handlar. **En mobiltelefon** är en telefon du bär med dig. Öva på att säga **en bok** och **ett rum** med rätt artikel. För **ett kvitto** och **en mobiltelefon** räcker det att du känner igen orden när du läser.",
+              "fi": "Kirjastossa kirjan nimilapussa lukee **en bok** ja pohjapiirroksessa **ett rum**. **Ett kvitto** tarkoittaa ostokuittia ja **en mobiltelefon** matkapuhelinta. Opettele käyttämään ilmauksia **en bok** ja **ett rum** artikkeleineen. Kuitin ja matkapuhelimen nimien kohdalla riittää, että tunnistat ne lukiessasi."
             }
           }
         },
         "step.belongings.declare-possession": {
           "declare-possession": {
             "text": {
-              "sv": "Du har läst **Jag har en bok.** Berätta nu för skrivbordet vad som finns i dina händer. **Jag har ett kort. Jag har en bok.** Använd **har** för have. Detta talar om för personalen vem som har föremålet. Det säger ingenting om hur du fick det.",
-              "fi": "Olet lukenut **Jag har en bok.** Nyt kertoa työpöytään mitä olet käsissäsi. **Jag har ett kort. Jag har en bok.** Käytä **har** for have. Tämä kertoo henkilökunnalle, jolla on kohde. Se ei kerro mitään siitä, miten sait sen."
+              "sv": "Du har läst **Jag har en bok.** Berätta nu för personalen vad du har i handen. **Jag har ett kort. Jag har en bok.** Med **har** berättar du vem som har saken. Meningarna säger inget om hur personen fick saken.",
+              "fi": "Olet lukenut lauseen **Jag har en bok.** Kerro nyt henkilökunnalle, mitä sinulla on kädessäsi. **Jag har ett kort. Jag har en bok.** Verbi **har** kertoo, kenellä esine on. Lauseet eivät kerro, miten henkilö sai esineen."
             },
             "exampleGlosses": {
               "templates": {
                 "en": "You’ve read **Jag har en bok.** Now tell the desk what’s in your hands. **Jag har ett kort. Jag har en bok.** Use **har** for {{901}} . This tells staff who has the item. It says nothing about how you got it.",
-                "sv": "Du har läst **Jag har en bok.** Berätta nu för skrivbordet vad du har i händerna. **Jag har ett kort. Jag har en bok.** Använd **har** för {{901}} . Detta talar om för personalen vem som har föremålet. Det säger ingenting om hur du fick det.",
-                "fi": "Olet lukenut **Jag har en bok.** Nyt kerrot työpöydälle, mitä sinulla on käsissäsi. **Jag har ett kort. Jag har en bok.** Käytä **har** varten {{901}} . Tämä kertoo henkilökunnalle, jolla on tuote. Se ei kerro mitään siitä, miten sait sen."
+                "sv": "Du har läst **Jag har en bok.** Berätta nu för personalen vad du har i handen. **Jag har ett kort. Jag har en bok.** **Har** motsvarar {{901}}. Det visar vem som har saken. Meningarna säger inget om hur personen fick saken.",
+                "fi": "Olet lukenut lauseen **Jag har en bok.** Kerro nyt henkilökunnalle, mitä sinulla on kädessäsi. **Jag har ett kort. Jag har en bok.** Verbi **har** vastaa ilmausta {{901}}. Se kertoo, kenellä esine on. Lauseet eivät kerro, miten henkilö sai esineen."
               },
               "counterparts": {
                 "901": {
                   "en": "have",
-                  "fi": "on"
+                  "fi": "jollakulla on jotakin"
                 }
               }
             }
@@ -476,23 +476,23 @@
         "step.belongings.ask-the-holder": {
           "ask-the-holder": {
             "text": {
-              "sv": "**Du har ett kort. → Har du ett kort?** Ändra uttalande på att du har ett kort till frågan och du har ett kort?. **Har** kommer före **du**, precis som **talar** gjorde i språkfrågan.",
-              "fi": "**Du har ett kort. → Har du ett kort?** Vaihda lausunto \"Sinulla on kortti\" kysymykseen \"Onko sinulla kortti? **Har** tulee ennen **du**, aivan kuten **talar** kielikysymyksessä."
+              "sv": "**Du har ett kort. → Har du ett kort?** Gör om påståendet till en ja- eller nej-fråga. Sätt **har** före **du**, precis som när du satte **talar** först i språkfrågan.",
+              "fi": "**Du har ett kort. → Har du ett kort?** Muuta väitelause kyllä–ei-kysymykseksi. Aseta **har** ennen sanaa **du**, kuten asetit verbin **talar** kielikysymyksen alkuun."
             },
             "exampleGlosses": {
               "templates": {
                 "en": "**Du har ett kort. → Har du ett kort?** Change the statement {{901}} into the question {{902}} **Har** comes before **du**, just as **talar** did in the language question.",
-                "sv": "**Du har ett kort. → Har du ett kort?** Ändra uttalandet {{901}} till frågan {{902}} **Har** kommer före **du**, precis som **talar** gjorde i språkfrågan.",
-                "fi": "**Du har ett kort. → Har du ett kort?** Muutetaan lausunto {{901}} kysymykseksi {{902}} **Har** ennen **du**, kuten **talar** kielikysymyksessä."
+                "sv": "**Du har ett kort. → Har du ett kort?** Gör om påståendet {{901}} till frågan {{902}}. Sätt **har** före **du**, precis som när du satte **talar** först i språkfrågan.",
+                "fi": "**Du har ett kort. → Har du ett kort?** Muuta väite {{901}} kysymykseksi {{902}}. Aseta **har** ennen sanaa **du**, kuten asetit verbin **talar** kielikysymyksen alkuun."
               },
               "counterparts": {
                 "901": {
                   "en": "You have a card",
-                  "fi": "Sinulla on kortti"
+                  "fi": "Sinulla on kortti."
                 },
                 "902": {
                   "en": "Do you have a card?",
-                  "fi": "Onko sinulla korttia?"
+                  "fi": "Onko sinulla kortti?"
                 }
               }
             }
@@ -705,8 +705,8 @@
             "fi": "Minulla on kirja."
           },
           "[\"sv-ha-bc2d586d\",\"har\",\"to have an item\"]": {
-            "sv": "för att ha en vara",
-            "fi": "Kohteen saaminen"
+            "sv": "ha något",
+            "fi": "jollakulla on jotakin"
           }
         }
       },

@@ -35,7 +35,7 @@ Drafts used the pinned, offline English–Swedish and English–Finnish OPUS mod
 
 Disposable iOS checks covered English reading, Finnish grammar at increased accessibility text size, Swedish instructions with a Finnish cue, explicit English counterpart, a matched bilingual pair, sentence construction, a Library grammar search, answer feedback, and both language changes during an active attempt. The Finnish cue survived termination. A withheld visitor reply stayed hidden across checkpoint recovery. The Swedish Foundations report opened and continued into Unit 10 with completed Foundations progress. No physical iPhone was used.
 
-Both production Hermes exports retained all 170 lesson IDs, 4,000 vocabulary IDs, L03 counterpart resources, prior A2 presentation and the Foundations overlays. Compared with the L03 exports, iOS bytecode grew by 984,219 bytes and Android by 982,536 bytes. Local verification included vocabulary base-integrity checks, TypeScript, Expo lint, localisation validation, 943 Jest tests, 14 vocabulary pipeline tests and 21 Python tests. The delivery PR tracks the hosted check.
+Both production Hermes exports retained all 170 lesson IDs, 4,000 vocabulary IDs, L03 counterpart resources, prior A2 presentation and the Foundations overlays. Compared with the L03 exports, iOS bytecode grew by 983,703 bytes and Android by 982,055 bytes. Local verification included vocabulary base-integrity checks, TypeScript, Expo lint, localisation validation, 943 Jest tests, 14 vocabulary pipeline tests and 21 Python tests. The delivery PR tracks the hosted check.
 
 ## For L04.2
 
