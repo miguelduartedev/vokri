@@ -1,9 +1,12 @@
+import { deckPresentation } from '@/i18n/taxonomy';
+import type { Translator } from '@/i18n/messages';
+import { useLocale } from '@/i18n/context';
 import { cardsRoutes } from '@/navigation/destinations';
 import { router } from 'expo-router';
 import { ScrollView, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { reviewBatchSize } from '../domain/learning/review';
-import { languages, type LearningLanguage } from '../domain/languages';
+import { type LearningLanguage } from '../domain/languages';
 import { getDeck, getDecks } from '../domain/vocabulary/decks';
 import { usePreferences } from '../preferences/context';
 import { layout } from '../ui/layout';
@@ -19,45 +22,46 @@ export function Today() {
   return <DailyDashboard language={state.preferences.activeLearningLanguage} />;
 }
 
-function dashboardCopy(name: string, enrolled: number, due: number, nextDueAt?: number) {
+function dashboardCopy(t: Translator['t'], locale: string, name: string, enrolled: number, due: number, nextDueAt?: number) {
   if (due)
     return {
-      heading: 'A little ' + name + ',\nevery day.',
-      caption: 'Your vocabulary is ready when you are.',
-      eyebrow: 'READY FOR REVIEW',
+      heading: (t('cards.aLittle') + " ") + name + t('cards.everyDay'),
+      caption: t('cards.yourVocabularyIsReadyWhenYouAre'),
+      eyebrow: t('cards.readyForReview'),
       headline: '',
-      detail: 'A little repetition goes a long way.',
+      detail: t('cards.aLittleRepetitionGoesALongWay'),
     };
   if (!enrolled)
     return {
-      heading: name + ' begins\nwith one word.',
-      caption: 'Start with a few useful words.',
-      eyebrow: 'A FRESH START',
-      headline: 'Start with the essentials.',
-      detail: 'Choose words you want to remember.',
+      heading: name + (" " + t('cards.beginsWithOneWord')),
+      caption: t('cards.startWithAFewUsefulWords'),
+      eyebrow: t('cards.aFreshStart'),
+      headline: t('cards.startWithTheEssentials'),
+      detail: t('cards.chooseWordsYouWantToRemember'),
     };
   if (nextDueAt !== undefined)
     return {
-      heading: 'A little space\nto remember.',
-      caption: 'Nothing needs reviewing right now.',
-      eyebrow: 'ALL CAUGHT UP',
-      headline: 'All caught up.',
-      detail: 'Next review · ' + localDueTime(nextDueAt),
+      heading: t('cards.aLittleSpaceToRemember'),
+      caption: t('cards.nothingNeedsReviewingRightNow'),
+      eyebrow: t('cards.allCaughtUp2'),
+      headline: t('cards.allCaughtUp'),
+      detail: t('cards.nextReviewAt', { date: localDueTime(nextDueAt, locale) }),
     };
   return {
-    heading: 'Every word has\na beginning.',
-    caption: 'Your first reviews begin with a new word.',
-    eyebrow: 'LEARNING HAS BEGUN',
-    headline: 'No reviews yet.',
-    detail: 'Study a new word to schedule your first review.',
+    heading: t('cards.everyWordHasABeginning'),
+    caption: t('cards.yourFirstReviewsBeginWithANew'),
+    eyebrow: t('cards.learningHasBegun'),
+    headline: t('cards.noReviewsYet'),
+    detail: t('cards.studyANewWordToScheduleYour'),
   };
 }
 
 function DailyDashboard({ language }: { language: LearningLanguage }) {
+  const { t, locale, languageName } = useLocale();
   const { colors, dark } = useTheme();
   const { session, enrolled, introduced, due, dueWords, newWords, nextDueAt, familiarWords } =
     useDailyLearning(language);
-  const name = languages[language].name;
+  const name = languageName(language);
   const deck = getDecks(language)[0];
   const explore = () => router.navigate(cardsRoutes.discover);
   const store = useLearning();
@@ -84,26 +88,26 @@ function DailyDashboard({ language }: { language: LearningLanguage }) {
   const frozen = session
     ? store.cards(session.id).filter((card) => card.pass === pass && !card.skipped)
     : [];
-  const copy = dashboardCopy(name, enrolled, dueWords, nextDueAt);
+  const copy = dashboardCopy(t, locale, name, enrolled, dueWords, nextDueAt);
   const heading = session
     ? session.phase === 'completed'
-      ? 'Your session is complete.'
-      : 'Pick up where\nyou left off.'
+      ? t('cards.yourSessionIsComplete')
+      : t('cards.pickUpWhereYouLeftOff')
     : copy.heading;
   const caption = session
     ? session.phase === 'completed'
       ? frozen.some((card) => card.rating)
-        ? 'Your ratings are saved on this device.'
-        : 'Your session summary is ready.'
-      : 'Your session is here when you’re ready.'
+        ? t('cards.yourRatingsAreSavedOnThisDevice')
+        : t('cards.yourSessionSummaryIsReady')
+      : t('cards.yourSessionIsHereWhenYouRe')
     : copy.caption;
   const primaryLearn = !!newWords.length && !active && !session;
   const action = active
     ? due.length > reviewBatchSize
-      ? 'Start review'
-      : 'Review ' + dueWords + (dueWords === 1 ? ' word' : ' words')
+      ? t('cards.startReview')
+      : (t('nav.review') + " ") + dueWords + (dueWords === 1 ? ' word' : ' words')
     : primaryLearn
-      ? 'Learn New'
+      ? t('cards.learnNew')
       : 'Explore ' + name + ' words';
   const onPress = active
     ? () => start('review_due')
@@ -119,7 +123,7 @@ function DailyDashboard({ language }: { language: LearningLanguage }) {
 
         <View style={{ marginTop: 12, gap: 8 }}>
           <Type variant="eyebrow" color={colors.secondary}>
-            {session ? 'CONTINUE' : enrolled ? 'TODAY' : 'WELCOME'} / {name.toUpperCase()}
+            {session ? t('cards.continue') : enrolled ? t('cards.today2') : 'WELCOME'} / {name.toUpperCase()}
           </Type>
           <Type variant="display" accessibilityRole="header">
             {heading}
@@ -132,27 +136,26 @@ function DailyDashboard({ language }: { language: LearningLanguage }) {
           {session && (
             <Surface>
               <Type variant="eyebrow" color={colors.secondary}>
-                {session.phase === 'completed' ? 'SESSION FINISHED' : 'PAUSED SESSION'}
+                {session.phase === 'completed' ? t('cards.sessionFinished2') : t('cards.pausedSession')}
               </Type>
               <Type variant="title">
                 {originTitle ||
                   (session.mode === 'review_due' ? name + ' review' : name + ' flashcards')}
               </Type>
               <Type variant="caption">
-                {frozen.filter((card) => card.rating).length} of {frozen.length}{' '}
-                {pass === 'revisit' ? 'revisit cards' : 'cards'} rated
-              </Type>
+                {t(pass === 'revisit' ? 'cards.revisitRatingCount' : 'cards.ratingCount',
+                  { count: frozen.filter((card) => card.rating).length, total: frozen.length })}</Type>
               <Button
-                label={session.phase === 'completed' ? 'View session summary' : 'Resume session'}
+                label={session.phase === 'completed' ? t('myWords.viewSessionSummary') : t('myWords.resumeSession')}
                 onPress={() => start(session.mode)}
               />
             </Surface>
           )}
           <Surface>
-            <Type variant="title">Word Match</Type>
-            <Type>Pair words with their meanings for as many rounds as you like.</Type>
+            <Type variant="title">{t('cards.wordMatch')}</Type>
+            <Type>{t('cards.pairWordsWithTheirMeaningsForAs')}</Type>
             <Button
-              label={resumeMatch ? 'Resume Word Match' : 'Open Word Match'}
+              label={resumeMatch ? t('cards.resumeWordMatch') : t('cards.openWordMatch')}
               onPress={() => router.push({ pathname: '/word-match', params: { language } })}
             />
           </Surface>
@@ -187,7 +190,7 @@ function DailyDashboard({ language }: { language: LearningLanguage }) {
             <View style={{ flex: 1, minHeight: 4 }} />
             <Type variant="caption" color={ink}>
               {due.length > reviewBatchSize
-                ? reviewBatchSize + ' cards in your next session.'
+                ? reviewBatchSize + (" " + t('cards.cardsInYourNextSession'))
                 : copy.detail}
             </Type>
             {!!error && (
@@ -206,33 +209,27 @@ function DailyDashboard({ language }: { language: LearningLanguage }) {
             <>
               {(active || newWords.length > 0) && (
                 <Surface>
-                  <Type variant="eyebrow" color={colors.secondary}>
-                    SOMETHING NEW
-                  </Type>
+                  <Type variant="eyebrow" color={colors.secondary}>{t('cards.somethingNew')}</Type>
                   <Type variant="title">
                     {newWords.length
                       ? newWords.length + (newWords.length === 1 ? ' new word' : ' new words')
-                      : 'Find your next words.'}
+                      : t('cards.findYourNextWords')}
                   </Type>
                   {!primaryLearn && (
                     <Control onPress={newWords.length ? () => start('learn_new') : explore}>
                       <Type variant="label">
-                        {newWords.length ? 'Learn New' : 'Explore words'} →
+                        {newWords.length ? t('cards.learnNew') : t('cards.exploreWords')} →
                       </Type>
                     </Control>
                   )}
                 </Surface>
               )}
-              <Type variant="eyebrow" color={colors.secondary}>
-                YOUR VOCABULARY
-              </Type>
+              <Type variant="eyebrow" color={colors.secondary}>{t('myWords.yourVocabulary')}</Type>
               <Type variant="caption">
-                {enrolled} in study · {introduced} introduced · {familiarWords} familiar in both
-                directions
-              </Type>
+                {enrolled}{" " + t('myWords.inStudy') + " "}{introduced}{" " + t('cards.introduced') + " "}{familiarWords}{" " + t('cards.familiarInBothDirections')}</Type>
               {deck && (
                 <Control
-                  accessibilityLabel={'Explore ' + deck.title}
+                  accessibilityLabel={(t('cards.explore') + " ") + deckPresentation(deck, t).title}
                   onPress={() =>
                     router.push({
                       pathname: '/cards/discover/deck/[deckId]',
@@ -242,9 +239,9 @@ function DailyDashboard({ language }: { language: LearningLanguage }) {
                 >
                   <Surface style={{ flexDirection: 'row', alignItems: 'center' }}>
                     <View style={{ flex: 1 }}>
-                      <Type variant="label">{deck.title}</Type>
+                      <Type variant="label">{deckPresentation(deck, t).title}</Type>
                       <Type variant="caption" color={colors.secondary}>
-                        {deck.wordRefs.length} words
+                        {t('count.words', { count: deck.wordRefs.length })}
                       </Type>
                     </View>
                     <Icon name="right" tint={colors.ink} />

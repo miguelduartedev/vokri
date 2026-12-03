@@ -1,8 +1,9 @@
+import { useLocale } from '@/i18n/context';
 import { cardsRoutes } from '@/navigation/destinations';
 import { router } from 'expo-router';
 import { useMemo, useState, useSyncExternalStore } from 'react';
 import { FlatList, View } from 'react-native';
-import { languages, type LearningLanguage } from '../domain/languages';
+import { type LearningLanguage } from '../domain/languages';
 import { searchEntries, type EntryType } from '../domain/learning/personal';
 import { Button, Control, Surface, Type } from '../ui/primitives';
 import { useTheme } from '../ui/theme';
@@ -16,8 +17,10 @@ export function MyWords() {
   const language = useLanguage();
   return language && <List key={language} language={language} />;
 }
-const filters = ['All', 'Words', 'Phrases', 'Sentences'] as const;
+const filterKeys = { All: 'myWords.filterAll', Words: 'myWords.filterWords', Phrases: 'myWords.filterPhrases', Sentences: 'myWords.filterSentences' } as const;
+const filters = Object.keys(filterKeys) as (keyof typeof filterKeys)[];
 function List({ language }: { language: LearningLanguage }) {
+  const { t, languageName } = useLocale();
   const { colors } = useTheme();
   const store = useLearning();
   const revision = useSyncExternalStore(store.subscribe, store.getRevision);
@@ -31,7 +34,7 @@ function List({ language }: { language: LearningLanguage }) {
     query,
     filter === 'All' ? undefined : (filter.slice(0, -1) as EntryType),
   );
-  const name = languages[language].name;
+  const name = languageName(language);
   const add = () => router.push({ pathname: '/personal/edit', params: { language } });
   return (
     <DiscoverPage>
@@ -43,11 +46,9 @@ function List({ language }: { language: LearningLanguage }) {
         ListHeaderComponent={
           <View style={{ gap: 14 }}>
 
-            <Type variant="eyebrow">YOUR VOCABULARY</Type>
-            <Type variant="display" accessibilityRole="header">
-              My Words.
-            </Type>
-            <Type>The {name} expressions you want to remember.</Type>
+            <Type variant="eyebrow">{t('myWords.yourVocabulary')}</Type>
+            <Type variant="display" accessibilityRole="header">{t('myWords.myWords2')}</Type>
+            <Type>{t('myWords.savedLanguage', { language: name })}</Type>
             <MyWordsSections />
             <View
               style={{
@@ -59,10 +60,10 @@ function List({ language }: { language: LearningLanguage }) {
                 flexWrap: 'wrap',
               }}
             >
-              <Type variant="title">Saved entries</Type>
+              <Type variant="title">{t('myWords.savedEntries')}</Type>
               {all.length > 0 && (
                 <Control
-                  accessibilityLabel="Add entry"
+                  accessibilityLabel={t('myWords.addEntry')}
                   onPress={add}
                   style={{
                     backgroundColor: colors.selected,
@@ -70,23 +71,21 @@ function List({ language }: { language: LearningLanguage }) {
                     borderRadius: 12,
                   }}
                 >
-                  <Type variant="label" color={colors.onSelected}>
-                    ＋ Add
-                  </Type>
+                  <Type variant="label" color={colors.onSelected}>{t('myWords.add')}</Type>
                 </Control>
               )}
             </View>
             {all.length ? (
               <>
                 <Field
-                  label="Search My Words"
-                  placeholder={'Search ' + name + ' or English'}
+                  label={t('myWords.searchMyWords')}
+                  placeholder={(t('cards.search') + " ") + name + (" " + t('cards.orEnglish2'))}
                   value={query}
                   onChangeText={setQuery}
                 />
-                <Chips values={filters} value={filter} onSelect={setFilter} />
+                <Chips values={filters} value={filter} onSelect={setFilter} label={(option) => t(filterKeys[option])} />
                 <Type variant="caption">
-                  {rows.length} {rows.length === 1 ? 'entry' : 'entries'}
+                  {t('myWords.entryCount', { count: rows.length })}
                 </Type>
               </>
             ) : (
@@ -100,24 +99,20 @@ function List({ language }: { language: LearningLanguage }) {
                   >
                     Aa ✦
                   </Type>
-                  <Type variant="title" color={colors.onSelected}>
-                    Your {name} words will live here.
-                  </Type>
-                  <Type color={colors.onSelected}>
-                    Save a word, phrase or sentence from your day.
-                  </Type>
+                  <Type variant="title" color={colors.onSelected}>{t('myWords.your') + " "}{name}{" " + t('myWords.wordsWillLiveHere')}</Type>
+                  <Type color={colors.onSelected}>{t('myWords.saveAWordPhraseOrSentenceFrom')}</Type>
                 </Surface>
-                <Button label="Add your first word" onPress={add} />
+                <Button label={t('myWords.addYourFirstWord')} onPress={add} />
                 <Button
                   variant="secondary"
-                  label={'Explore ' + name + ' words'}
+                  label={(t('cards.explore') + " ") + name + ' words'}
                   onPress={() => router.navigate(cardsRoutes.discover)}
                 />
               </>
             )}
           </View>
         }
-        ListEmptyComponent={all.length > 0 ? <Type>No matching entries.</Type> : undefined}
+        ListEmptyComponent={all.length > 0 ? <Type>{t('myWords.noMatchingEntries')}</Type> : undefined}
         renderItem={({ item }) => (
           <Control
             accessibilityLabel={item.displayForm + ', ' + item.english}

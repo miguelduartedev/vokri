@@ -1,6 +1,6 @@
+import { useLocale } from '@/i18n/context';
 import { TextInput, View } from 'react-native';
 import type { LearningLanguage } from '../domain/languages';
-import { languages } from '../domain/languages';
 import { Type } from './primitives';
 import { useTheme } from './theme';
 
@@ -23,13 +23,14 @@ export function AnswerField({
   lineCount?: number;
   maxLength?: number;
 }) {
+  const { t, languageName } = useLocale();
   const { colors, fonts } = useTheme();
   return (
     <View style={{ gap: 6 }}>
       <Type accessible={false} variant="label">{label}</Type>
       <TextInput
         accessibilityLabel={label}
-        placeholder={'Type in ' + languages[language].name}
+        placeholder={(t('common.typeIn') + " ") + languageName(language)}
         placeholderTextColor={colors.secondary}
         editable={editable}
         value={value}

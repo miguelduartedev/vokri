@@ -1367,3 +1367,32 @@ it.each(['sv', 'fi'])(
     expect((await openLearningStore()).course.current('sv')).toBeUndefined();
   },
 );
+
+it('switches app and counterpart languages in Settings without changing the route or learning language', async () => {
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify({
+    schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'light',
+  }));
+  await renderRouter(routes, { initialUrl: '/settings' });
+  await screen.findByLabelText('App Language, English');
+  const { course } = await openLearningStore();
+  await act(() => {
+    const draft = walkLesson(course, course.start('sv'), (attempt) =>
+      attempt.checkpoint.stepId === 'step.first-meetings.welcome-a-latecomer');
+    course.draft(draft, 'Välkommen');
+  });
+  const lesson = course.current('sv');
+  expect(lesson?.checkpoint.draft).toBe('Välkommen');
+  await fireEvent.press(screen.getByLabelText('App Language, English'));
+  await fireEvent.press(await screen.findByRole('radio', { name: 'Suomi' }));
+  await screen.findByLabelText('Sovelluksen kieli, Suomi');
+  expect(screen).toHavePathname('/settings');
+  expect(screen.getByText('Tällä kurssilla automaattinen valinta on Suomi.')).toBeOnTheScreen();
+  await fireEvent.press(await screen.findByLabelText('Käännöskieli, Automaattinen'));
+  await fireEvent.press(await screen.findByRole('radio', { name: 'Svenska' }));
+  await screen.findByText('Kurssin käännöskieli: English.');
+  expect(course.current('sv')).toEqual(lesson);
+  const saved = JSON.parse((await AsyncStorage.getItem(preferencesKey))!);
+  expect(saved).toMatchObject({
+    activeLearningLanguage: 'sv', appearance: 'light', appLocale: 'fi', translationLanguage: 'sv',
+  });
+});

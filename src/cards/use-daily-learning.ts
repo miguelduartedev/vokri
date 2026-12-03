@@ -46,8 +46,8 @@ export function useDailyLearning(language: LearningLanguage) {
   return daily;
 }
 
-export function localDueTime(timestamp: number) {
-  return new Date(timestamp).toLocaleString(undefined, {
+export function localDueTime(timestamp: number, locale = 'en') {
+  return new Date(timestamp).toLocaleString(locale, {
     month: 'short',
     day: 'numeric',
     hour: 'numeric',

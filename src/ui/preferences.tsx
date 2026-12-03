@@ -1,3 +1,5 @@
+import { translator, type Translator } from '@/i18n/messages';
+import { useLocale } from '@/i18n/context';
 import { useHapticFeedback } from '@/feedback/haptics';
 import { directions, type DirectionChoice } from '../domain/learning/model';
 import { layout } from '@/ui/layout';
@@ -24,6 +26,7 @@ export function LanguageCards({
   onSelect: (language: LearningLanguage) => void;
   disabled?: boolean;
 }) {
+  const { languageName } = useLocale();
   const { colors } = useTheme();
   return (
     <View accessibilityRole="radiogroup" style={{ gap: layout.cardGap }}>
@@ -35,7 +38,7 @@ export function LanguageCards({
             key={id}
             disabled={disabled}
             accessibilityRole="radio"
-            accessibilityLabel={language.name + ', ' + language.nativeName}
+            accessibilityLabel={languageName(id) + ', ' + language.nativeName}
             accessibilityState={{ checked: active, disabled: !!disabled }}
             onPress={() => onSelect(id)}
             style={{
@@ -64,7 +67,7 @@ export function LanguageCards({
               <Type variant="eyebrow">{id.toUpperCase()}</Type>
             </View>
             <View style={{ flex: 1, gap: 2 }}>
-              <Type variant="label">{language.name}</Type>
+              <Type variant="label">{languageName(id)}</Type>
               <Type variant="caption" color={colors.secondary}>
                 {language.nativeName}
               </Type>
@@ -132,6 +135,7 @@ export function Sheet({
   onClose: () => void;
   children: ReactNode;
 }) {
+  const { t } = useLocale();
   const { colors } = useTheme();
   const { height } = useWindowDimensions();
   const insets = useSafeAreaInsets();
@@ -197,12 +201,10 @@ export function Sheet({
               </View>
               <Control
                 onPress={onClose}
-                accessibilityLabel={'Close ' + title.toLowerCase()}
+                accessibilityLabel={(t('action.close') + " ") + title.toLowerCase()}
                 style={{ alignItems: 'center' }}
               >
-                <Type variant="caption" color={colors.secondary}>
-                  Close
-                </Type>
+                <Type variant="caption" color={colors.secondary}>{t('action.close')}</Type>
               </Control>
             </View>
             <Type variant="caption" color={colors.secondary}>
@@ -217,6 +219,7 @@ export function Sheet({
 }
 
 export function usePreferenceAction() {
+  const { t } = useLocale();
   const [error, setError] = useState('');
   const [saving, setSaving] = useState(false);
   const busy = useRef(false);
@@ -229,7 +232,7 @@ export function usePreferenceAction() {
       await action();
       done?.();
     } catch {
-      setError('Your choice could not be saved. Please try again.');
+      setError(t('settings.yourChoiceCouldNotBeSavedPlease'));
     } finally {
       busy.current = false;
       setSaving(false);
@@ -247,12 +250,13 @@ export function LanguageChip({
   onPress: () => void;
   trigger: RefObject<React.ComponentRef<typeof View> | null>;
 }) {
+  const { t, languageName } = useLocale();
   const { colors } = useTheme();
   return (
     <Control
       ref={trigger}
       onPress={onPress}
-      accessibilityLabel={'Learning language, ' + languages[language].name}
+      accessibilityLabel={t('settings.learningLanguageLabel', { language: languageName(language) })}
       style={{
         flexDirection: 'row',
         gap: 6,
@@ -267,7 +271,7 @@ export function LanguageChip({
       <Type variant="eyebrow" color={colors.secondary}>
         {language.toUpperCase()}
       </Type>
-      <Type variant="caption">{languages[language].name}</Type>
+      <Type variant="caption">{languageName(language)}</Type>
       <Icon name="down" tint={colors.secondary} />
     </Control>
   );
@@ -293,12 +297,13 @@ export function LanguageSheet({
   onSelect: (id: LearningLanguage) => Promise<void>;
   close: () => void;
 }) {
+  const { t } = useLocale();
   const { error, saving, save } = usePreferenceAction();
   const { colors } = useTheme();
   return (
     <Sheet
-      title="Learning language"
-      description="Switch anytime. Your progress stays here."
+      title={t('settings.learningLanguage')}
+      description={t('settings.switchAnytimeYourProgressStaysHere')}
       onClose={close}
     >
       <LanguageCards
@@ -307,17 +312,16 @@ export function LanguageSheet({
         onSelect={(id) => (id === language ? close() : void save(() => onSelect(id), close))}
       />
       {error && <Type accessibilityRole="alert">{error}</Type>}
-      <Type variant="caption" color={colors.secondary}>
-        Review schedules stay separate for each language.
-      </Type>
+      <Type variant="caption" color={colors.secondary}>{t('settings.reviewSchedulesStaySeparateForEachLanguage')}</Type>
     </Sheet>
   );
 }
 
-export function directionLabel(language: LearningLanguage, choice: DirectionChoice) {
-  if (choice === 'mixed') return 'Mixed';
-  const name = languages[language].name;
-  return choice === 'recognition' ? name + ' → English' : 'English → ' + name;
+export function directionLabel(language: LearningLanguage, choice: DirectionChoice, { t, languageName }: Translator = translator('en')) {
+  if (choice === 'mixed') return t('settings.mixed');
+  const name = languageName(language);
+  const english = t('language.english');
+  return choice === 'recognition' ? name + ' → ' + english : english + ' → ' + name;
 }
 export function DirectionChoices({
   language,
@@ -328,6 +332,7 @@ export function DirectionChoices({
   value: DirectionChoice;
   onSelect: (choice: DirectionChoice) => void;
 }) {
+  const i18n = useLocale();
   const { colors } = useTheme();
   return (
     <View accessibilityRole="radiogroup" style={{ gap: 6 }}>
@@ -335,7 +340,7 @@ export function DirectionChoices({
         <Control
           key={choice}
           accessibilityRole="radio"
-          accessibilityLabel={directionLabel(language, choice)}
+          accessibilityLabel={directionLabel(language, choice, i18n)}
           accessibilityState={{ checked: value === choice }}
           onPress={() => onSelect(choice)}
           style={{
@@ -347,7 +352,7 @@ export function DirectionChoices({
             backgroundColor: value === choice ? colors.selected : colors.surface,
           }}
         >
-          <Type variant="label">{directionLabel(language, choice)}</Type>
+          <Type variant="label">{directionLabel(language, choice, i18n)}</Type>
           <Icon name={value === choice ? 'selected' : 'unselected'} />
         </Control>
       ))}

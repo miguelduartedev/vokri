@@ -1,3 +1,4 @@
+import { useLocale } from '@/i18n/context';
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
 import { ScrollView, View } from 'react-native';
@@ -36,6 +37,7 @@ function Words({
   unitId: string;
   fromCourse: boolean;
 }) {
+  const { t } = useLocale();
   const store = useLearning(),
     { enrolled } = useInventory(language),
     { run, error } = useLearningAction(),
@@ -65,22 +67,20 @@ function Words({
                 : router.replace(cardsRoutes.discover)
           }
         >
-          <Type variant="label">{fromCourse ? 'Back to Course' : 'Back to Discover'}</Type>
+          <Type variant="label">{fromCourse ? t('course.backToCourse') : t('course.backToDiscover')}</Type>
         </Control>
-        <Type variant="eyebrow">COURSE VOCABULARY · {unit.unitTitle.toUpperCase()}</Type>
-        <Type variant="page" accessibilityRole="header">
-          Words from your course.
-        </Type>
+        <Type variant="eyebrow">{t('course.courseVocabulary') + " "}{unit.unitTitle.toUpperCase()}</Type>
+        <Type variant="page" accessibilityRole="header">{t('course.wordsFromYourCourse')}</Type>
         <Type>
-          {rows.length} {rows.length === 1 ? 'word' : 'words'} reached in {unit.unitTitle}
+          {rows.length} {rows.length === 1 ? 'word' : 'words'}{" " + t('course.reachedIn') + " "}{unit.unitTitle}
           {/[.!?]$/.test(unit.unitTitle) ? '' : '.'}
         </Type>
-        <SearchField query={query} change={change} label="Search course words" />
+        <SearchField query={query} change={change} label={t('course.searchCourseWords')} />
         {filtered.map(({ item, forms }) => (
           <View key={item.wordId} style={{ gap: 8, paddingBottom: 12 }}>
             <ActionRow
               title={forms.length === 1 ? forms[0].title : item.displayForm}
-              detail={'Cards · ' + item.english}
+              detail={(t('course.cards') + " ") + item.english}
               onPress={() => open(item)}
             />
             {forms.map((ref) => (
@@ -90,13 +90,13 @@ function Words({
               </Type>
             ))}
             {enrolled.has(item.wordId) ? (
-              <Type variant="label">In your study words</Type>
+              <Type variant="label">{t('course.inYourStudyWords')}</Type>
             ) : (
               <Button
                 variant="secondary"
-                label="Add to Cards"
+                label={t('course.addToCards')}
                 accessibilityLabel={
-                  'Add ' + (forms.length === 1 ? forms[0].title : item.displayForm) + ' to Cards'
+                  (t('course.add') + " ") + (forms.length === 1 ? forms[0].title : item.displayForm) + (" " + t('course.toCards'))
                 }
                 onPress={() =>
                   run(() => {
@@ -110,8 +110,8 @@ function Words({
         {!filtered.length && (
           <Type>
             {rows.length
-              ? 'No matching course words.'
-              : 'Words will appear here after a lesson introduces them.'}
+              ? t('course.noMatchingCourseWords')
+              : t('course.wordsWillAppearHereAfterALesson')}
           </Type>
         )}
         {!!error && <Type accessibilityRole="alert">{error}</Type>}

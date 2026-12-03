@@ -1,3 +1,4 @@
+import { useLocale } from '@/i18n/context';
 import { router, useFocusEffect, useIsFocused } from 'expo-router';
 import {
   useCallback,
@@ -19,7 +20,7 @@ import {
   type MatchConfig,
   type MatchTile,
 } from '../domain/learning/word-match';
-import { languages, type LearningLanguage } from '../domain/languages';
+import { type LearningLanguage } from '../domain/languages';
 import { LearningFrame } from '../ui/LearningFrame';
 import { Button, Control, Icon, Surface, Type } from '../ui/primitives';
 import { Sheet } from '../ui/preferences';
@@ -30,10 +31,10 @@ import { WordMatchBoard } from './WordMatchBoard';
 const returnToCards = () => router.dismissTo(cardsRoutes.today);
 
 const sources = {
-  learned: 'Learned words',
-  unit: 'Course unit',
-  personal: 'My Words',
-  combined: 'Combined',
+  learned: 'match.learnedWords',
+  unit: 'match.courseUnit',
+  personal: 'cards.myWords',
+  combined: 'match.combined',
 } as const;
 const sizes = [10, 20, 'all'] as const;
 
@@ -84,6 +85,7 @@ function Setup({
   setConfig: (config: MatchConfig) => void;
   error: string;
 }) {
+  const { t, languageName, counterpart } = useLocale();
   const learning = useLearning();
   const revision = useSyncExternalStore(learning.subscribe, learning.getRevision);
   const { source, unitId, size } = config;
@@ -96,10 +98,10 @@ function Setup({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [learning, language, revision]);
   const pool = useMemo(
-    () => learning.wordMatch.pool(language, { source, unitId }),
+    () => learning.wordMatch.pool(language, { source, unitId }, counterpart),
     // The same store instance publishes committed changes through revision.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [learning, language, source, unitId, revision],
+    [learning, language, source, unitId, counterpart, revision],
   );
   const available = !!matchOpening(pool);
   const count = Math.min(pool.length, size === 'all' ? matchLimit : size);
@@ -108,16 +110,16 @@ function Setup({
       header={<MatchHeader close={() => router.dismissTo(cardsRoutes.today)} />}
       primary={
         <Button
-          label={available ? 'Start Word Match · ' + count : 'Start Word Match'}
+          label={available ? t('match.startCount', { count }) : t('match.startWordMatch2')}
           disabled={!available}
           onPress={start}
         />
       }
     >
       <Type variant="page" accessibilityRole="header">
-        {languages[language].name} practice
+        {t('match.practiceHeading', { language: languageName(language).toLocaleLowerCase() })}
       </Type>
-      <Type variant="label">Words to practise</Type>
+      <Type variant="label">{t('match.wordsToPractise')}</Type>
       <View
         accessibilityRole="radiogroup"
         style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}
@@ -125,7 +127,7 @@ function Setup({
         {(Object.keys(sources) as (keyof typeof sources)[]).map((id) => (
           <Choice
             key={id}
-            label={sources[id]}
+            label={t(sources[id])}
             checked={source === id}
             onPress={() =>
               setConfig({ size, source: id, ...(id === 'unit' && { unitId: units[0]?.unitId }) })
@@ -134,7 +136,7 @@ function Setup({
         ))}
       </View>
       {source === 'unit' && (
-        <View accessibilityRole="radiogroup" accessibilityLabel="Course unit" style={{ gap: 8 }}>
+        <View accessibilityRole="radiogroup" accessibilityLabel={t('match.courseUnit')} style={{ gap: 8 }}>
           {units.length ? (
             units.map((unit) => (
               <Choice
@@ -145,24 +147,23 @@ function Setup({
               />
             ))
           ) : (
-            <Type>Course units appear here after you encounter vocabulary in a lesson.</Type>
+            <Type>{t('match.courseUnitsAppearHereAfterYouEncounter')}</Type>
           )}
         </View>
       )}
       <Surface>
         <Type variant="section">
-          {pool.length} available {pool.length === 1 ? 'pair' : 'pairs'}
+          {t('match.availablePairs', { count: pool.length })}
         </Type>
         {!available && (
-          <Type>Choose a source with at least four distinct pairs that can appear together.</Type>
+          <Type>{t('match.chooseASourceWithAtLeastFour')}</Type>
         )}
         {pool.length > matchLimit && (
-          <Type>
-            All eligible includes up to {matchLimit.toLocaleString('en-GB')} pairs in each round.
-          </Type>
+          <Type>{t('match.pairLimit', { count: matchLimit })}</Type>
         )}
       </Surface>
-      <Type variant="label">Session size</Type>
+      {counterpart !== 'en' && <Type variant="caption">{t('match.translationAvailability')}</Type>}
+      <Type variant="label">{t('match.sessionSize')}</Type>
       <View
         accessibilityRole="radiogroup"
         style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}
@@ -171,7 +172,7 @@ function Setup({
           <Choice
             key={option}
             checked={size === option}
-            label={option === 'all' ? 'All eligible' : option + ' words'}
+            label={option === 'all' ? t('match.allEligible') : t('count.words', { count: option })}
             onPress={() => setConfig({ ...config, size: option })}
           />
         ))}
@@ -188,6 +189,7 @@ function MatchHeader({
   close: () => void;
   progress?: { count: number; total: number; label: string };
 }) {
+  const { t } = useLocale();
   const { colors } = useTheme();
   const percent =
     progress && progress.total ? Math.round((progress.count / progress.total) * 100) : 0;
@@ -195,13 +197,13 @@ function MatchHeader({
     <View style={{ paddingHorizontal: 24, gap: 8 }}>
       <View style={{ flexDirection: 'row', gap: 10, alignItems: 'center', minHeight: 55 }}>
         <Control
-          accessibilityLabel="Close Word Match"
+          accessibilityLabel={t('match.closeWordMatch')}
           onPress={close}
           style={{ alignItems: 'center' }}
         >
           <Icon name="close" tint={colors.ink} />
         </Control>
-        <Type variant="label">Word Match</Type>
+        <Type variant="label">{t('cards.wordMatch')}</Type>
       </View>
       {progress && (
         <>
@@ -215,12 +217,11 @@ function MatchHeader({
           >
             <Type variant="eyebrow">{progress.label}</Type>
             <Type variant="caption">
-              {progress.count} of {progress.total} pairs
-            </Type>
+              {t('match.progress', { count: progress.count, total: progress.total })}</Type>
           </View>
           <View
             accessibilityRole="progressbar"
-            accessibilityLabel="Pairs matched"
+            accessibilityLabel={t('match.pairsMatched')}
             accessibilityValue={{ min: 0, max: progress.total, now: progress.count }}
             style={{ backgroundColor: colors.border, height: 4, borderRadius: 2 }}
           >
@@ -240,6 +241,7 @@ function MatchHeader({
 }
 
 export function WordMatch({ language }: { language: LearningLanguage }) {
+  const { t, counterpart } = useLocale();
   const store = useLearning();
   const match = store.wordMatch;
   useSyncExternalStore(store.subscribe, store.getRevision);
@@ -321,7 +323,7 @@ export function WordMatch({ language }: { language: LearningLanguage }) {
 
   const restart = (nextConfig: MatchConfig) =>
     run(() => {
-      if (!match.start(language, nextConfig, round)) throw Error('Round unavailable');
+      if (!match.start(language, nextConfig, round, Math.random, counterpart)) throw Error('Round unavailable');
       setResumed(false);
     });
   if (!round || !checkpoint || checkpoint.dismissed)
@@ -342,34 +344,34 @@ export function WordMatch({ language }: { language: LearningLanguage }) {
       const result = match.act(round, { type: 'tap', tile });
       if (result?.checkpoint.feedback?.kind === 'correct') {
         feedback('Knew It', 'saved');
-        AccessibilityInfo.announceForAccessibility('Correct pair');
+        AccessibilityInfo.announceForAccessibility(t('match.correctPair'));
       } else if (result?.checkpoint.feedback?.kind === 'incorrect') {
         feedback('Again');
-        AccessibilityInfo.announceForAccessibility('Try another pair');
+        AccessibilityInfo.announceForAccessibility(t('match.tryAnotherPair'));
       }
     });
   }
 
   const revisit = checkpoint.revisit;
   const summary = checkpoint.phase === 'summary';
-  const canRepeat = summary && matchOpening(match.pool(language, round.deck.config));
+  const canRepeat = summary && matchOpening(match.pool(language, round.deck.config, counterpart));
   const total = revisit?.queue.length ?? round.deck.pairs.length - checkpoint.skipped.length;
   const count = revisit?.matched.length ?? checkpoint.matched.length;
   const difficult = summary ? match.revisitCount(round) : 0;
   const nextStatus =
     pendingKind === 'incorrect'
-      ? 'Try another pair'
+      ? t('match.tryAnotherPair')
       : pendingKind === 'correct'
-        ? 'Correct pair'
+        ? t('match.correctPair')
         : checkpoint.selected
-          ? 'Choose its match'
-          : 'Choose a tile';
+          ? t('match.chooseItsMatch')
+          : t('match.chooseATile');
   let primary: ReactNode = <Type variant="label">{nextStatus}</Type>;
   let secondary: ReactNode;
   if (summary) {
     primary = (
       <Button
-        label="Practise again"
+        label={t('match.practiseAgain')}
         disabled={!canRepeat}
         onPress={() => restart(round.deck.config)}
       />
@@ -379,7 +381,7 @@ export function WordMatch({ language }: { language: LearningLanguage }) {
         {!!difficult && (
           <Button
             variant="secondary"
-            label="Practise difficult words"
+            label={t('match.practiseDifficultWords')}
             onPress={() =>
               run(() => {
                 if (match.act(round, { type: 'revisit' })) setResumed(false);
@@ -389,7 +391,7 @@ export function WordMatch({ language }: { language: LearningLanguage }) {
         )}
         <Button
           variant="secondary"
-          label="Done"
+          label={t('match.done')}
           onPress={() =>
             run(() => {
               if (match.act(round, { type: 'done' })) returnToCards();
@@ -399,7 +401,7 @@ export function WordMatch({ language }: { language: LearningLanguage }) {
       </>
     );
   } else if (settleError) {
-    primary = <Button label="Retry saving" onPress={settle} />;
+    primary = <Button label={t('match.retrySaving')} onPress={settle} />;
   }
   return (
     <LearningFrame
@@ -409,7 +411,7 @@ export function WordMatch({ language }: { language: LearningLanguage }) {
           progress={{
             count,
             total,
-            label: summary ? 'ROUND COMPLETE' : revisit ? 'DIFFICULT WORDS' : 'FIRST PASS',
+            label: summary ? t('match.roundComplete') : revisit ? t('match.difficultWords') : t('match.firstPass'),
           }}
         />
       }
@@ -419,41 +421,36 @@ export function WordMatch({ language }: { language: LearningLanguage }) {
       overlay={
         pause && (
           <Sheet
-            title="Pause Word Match?"
-            description="Your board is saved. You can pick up where you left off."
+            title={t('match.pauseWordMatch')}
+            description={t('match.yourBoardIsSavedYouCanPick')}
             onClose={() => setPause(false)}
           >
-            <Button label="Keep matching" onPress={() => setPause(false)} />
-            <Button variant="secondary" label="Save and leave" onPress={returnToCards} />
+            <Button label={t('match.keepMatching')} onPress={() => setPause(false)} />
+            <Button variant="secondary" label={t('course.saveAndLeave')} onPress={returnToCards} />
           </Sheet>
         )
       }
     >
       {summary ? (
         <>
-          <Type variant="page" accessibilityRole="header">
-            Practice complete
-          </Type>
+          <Type variant="page" accessibilityRole="header">{t('match.practiceComplete')}</Type>
           <Surface>
-            <Type>Distinct pairs matched · {checkpoint.matched.length}</Type>
-            {revisit && <Type>Pairs matched in the revisit · {revisit.matched.length}</Type>}
+            <Type>{t('match.distinctPairsMatched') + " "}{checkpoint.matched.length}</Type>
+            {revisit && <Type>{t('match.pairsMatchedInTheRevisit') + " "}{revisit.matched.length}</Type>}
           </Surface>
-          <Type>
-            Word Match is optional recognition practice. Your next scheduled Review follows its
-            usual schedule.
-          </Type>
+          <Type>{t('match.wordMatchIsOptionalRecognitionPracticeYour')}</Type>
           {!canRepeat && (
-            <Type>Choose another source from Cards to start with four compatible pairs.</Type>
+            <Type>{t('match.chooseAnotherSourceFromCardsToStart')}</Type>
           )}
         </>
       ) : (
         <>
-          {resumed && <Type variant="caption">Resumed round</Type>}
+          {resumed && <Type variant="caption">{t('match.resumedRound')}</Type>}
           <WordMatchBoard round={round} select={select} reduceMotion={reduceMotion ?? true} />
         </>
       )}
       {!!checkpoint.skipped.length && (
-        <Type variant="caption">Some personal words changed and were skipped.</Type>
+        <Type variant="caption">{t('match.somePersonalWordsChangedAndWereSkipped')}</Type>
       )}
       {!!error && <Type accessibilityRole="alert">{error}</Type>}
     </LearningFrame>

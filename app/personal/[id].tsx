@@ -1,3 +1,4 @@
+import { useLocale } from '@/i18n/context';
 import { cardsRoutes } from '@/navigation/destinations';
 import { useActionAlert } from '@/ui/alert';
 import { useSaveConfirmation } from '@/feedback/haptics';
@@ -7,7 +8,7 @@ import { useLanguage } from '@/cards/discover-controls';
 import { PersonalPage } from '@/cards/personal-controls';
 import { useLearning, useInventory } from '@/learning/provider';
 import { Button, Surface, Type } from '@/ui/primitives';
-import { languages, type LearningLanguage } from '@/domain/languages';
+import { type LearningLanguage } from '@/domain/languages';
 import { StudyStart, useLearningAction } from '@/cards/study-controls';
 export default function DetailRoute() {
   const active = useLanguage(),
@@ -19,6 +20,7 @@ export default function DetailRoute() {
   );
 }
 function Detail({ language, id }: { language: LearningLanguage; id: string }) {
+  const { t, languageName } = useLocale();
   const alert = useActionAlert();
   const confirmSave = useSaveConfirmation();
   const store = useLearning(),
@@ -28,17 +30,17 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
   if (!entry) return <Redirect href={cardsRoutes.myWords} />;
   const learning = enrolled.has(id);
   return (
-    <PersonalPage title="Personal entry" language={languages[language].name}>
-      <Type variant="eyebrow">MY WORDS / {entry.type.toUpperCase()}</Type>
+    <PersonalPage title={t('myWords.personalEntry')} language={languageName(language)}>
+      <Type variant="eyebrow">{t('myWords.myWords') + " "}{entry.type.toUpperCase()}</Type>
       <Type variant="display" accessibilityRole="header">
         {entry.displayForm}
       </Type>
       <Type variant="title">{entry.english}</Type>
       {[
-        ['Dictionary form', entry.lemma],
-        ['Context', entry.context],
-        ['Forms', entry.forms],
-        ['Personal note', entry.note],
+        [t('myWords.dictionaryForm'), entry.lemma],
+        [t('myWords.context'), entry.context],
+        [t('myWords.forms'), entry.forms],
+        [t('myWords.personalNote'), entry.note],
       ]
         .filter(([, v]) => v)
         .map(([k, v]) => (
@@ -48,39 +50,39 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
           </Surface>
         ))}
       <Surface>
-        <Type variant="eyebrow">STUDY STATUS</Type>
+        <Type variant="eyebrow">{t('myWords.studyStatus')}</Type>
         <Type variant="section">
           {learning
             ? eligible.includes(id)
-              ? 'In study · New'
-              : 'In study · Introduced'
-            : 'Saved · Not in study'}
+              ? t('myWords.inStudyNew')
+              : t('myWords.inStudyIntroduced')
+            : t('myWords.savedNotInStudy')}
         </Type>
         {!learning ? (
-          <Button haptic="action" label="Add to study" onPress={() => run(() => confirmSave(store.enrol(language, [id])))} />
+          <Button haptic="action" label={t('myWords.addToStudy')} onPress={() => run(() => confirmSave(store.enrol(language, [id])))} />
         ) : eligible.includes(id) ? (
           <StudyStart language={language} origin={{ kind: 'word', id }} />
         ) : (
-          <Button label="Go to Today" onPress={() => router.navigate(cardsRoutes.today)} />
+          <Button label={t('myWords.goToToday')} onPress={() => router.navigate(cardsRoutes.today)} />
         )}
       </Surface>
       <OrganizeButton language={language} wordId={id} />
       <Button
         variant="secondary"
-        label="Edit entry"
+        label={t('myWords.editEntry')}
         onPress={() => router.push({ pathname: '/personal/edit', params: { language, id } })}
       />
       <Button
         variant="secondary"
-        label="Delete entry"
+        label={t('myWords.deleteEntry')}
         onPress={() =>
           alert(
-            'Delete this entry?',
-            'This removes it from My Words and scheduled study. Previously recorded ratings stay in your history.',
+            t('myWords.deleteThisEntry'),
+            t('myWords.thisRemovesItFromMyWordsAnd'),
             [
-              { text: 'Cancel', style: 'cancel' },
+              { text: t('myWords.cancel'), style: 'cancel' },
               {
-                text: 'Delete',
+                text: t('myWords.delete'),
                 style: 'destructive',
                 onPress: () =>
                   run(() => {

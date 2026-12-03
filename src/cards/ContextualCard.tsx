@@ -1,3 +1,5 @@
+import type { Translator } from '@/i18n/messages';
+import { useLocale } from '@/i18n/context';
 import type { ReactNode } from 'react';
 import { Keyboard } from 'react-native';
 import { normalizeResponse } from '../domain/course/interaction';
@@ -22,7 +24,7 @@ export function contextualControls({
   onSubmit,
   onPractise,
   onNext,
-}: ContextualCardProps) {
+}: ContextualCardProps, t: Translator['t']) {
   const { prompt, draft, receipt, practising, practice } = occurrence;
   const writing = !receipt || (practising && !practice);
   const submit = (value: string | null) => {
@@ -31,7 +33,7 @@ export function contextualControls({
   };
   const next = (variant: 'primary' | 'secondary') => (
     <Button
-      label="Next card"
+      label={t('cards.nextCard')}
       variant={variant}
       onPress={() => {
         Keyboard.dismiss();
@@ -41,7 +43,7 @@ export function contextualControls({
   );
   const primary = writing ? (
     <Button
-      label={practising ? 'Check practice answer' : 'Check answer'}
+      label={practising ? t('cards.checkPracticeAnswer') : t('cards.checkAnswer')}
       disabled={!shown || !normalizeResponse(draft, prompt.normalization)}
       onPress={() => submit(draft)}
     />
@@ -52,7 +54,7 @@ export function contextualControls({
   if (!receipt) {
     secondary = (
       <Button
-        label="I’m not sure yet"
+        label={t('cards.iMNotSureYet')}
         variant="secondary"
         disabled={!shown}
         onPress={() => submit(null)}
@@ -61,7 +63,7 @@ export function contextualControls({
   } else if (writing) {
     secondary = next('secondary');
   } else if (!practising && receipt.outcome.classification !== 'accepted') {
-    secondary = <Button label="Try with feedback" variant="secondary" onPress={onPractise} />;
+    secondary = <Button label={t('cards.tryWithFeedback')} variant="secondary" onPress={onPractise} />;
   }
   return { primary, secondary };
 }
@@ -71,6 +73,7 @@ export function ContextualCard({
   shown,
   onDraft,
 }: Pick<ContextualCardProps, 'occurrence' | 'shown' | 'onDraft'>) {
+  const { t, locale } = useLocale();
   const { prompt, draft, receipt, practising, practice } = occurrence;
   const writing = !receipt || (practising && !practice);
   const result = practice?.outcome ?? receipt?.outcome;
@@ -83,24 +86,21 @@ export function ContextualCard({
       {result && (
         <Surface>
           <Type variant="label" accessibilityLiveRegion="polite">
-            {practice ? 'Supported practice' : 'Objective feedback'}
+            {practice ? t('cards.supportedPractice') : t('cards.objectiveFeedback')}
           </Type>
           <Type>{emphasis(result.feedback)}</Type>
           {result.classification !== 'accepted' && <Type>{emphasis(result.model)}</Type>}
           {receipt?.next ? (
-            <Type variant="caption">
-              Next production review · {localDueTime(receipt.next.dueAt)}
+            <Type variant="caption">{t('cards.nextProductionReview') + " "}{localDueTime(receipt.next.dueAt, locale)}
             </Type>
           ) : (
-            <Type variant="caption">
-              This word is still due. Your next batch will offer a flashcard for this direction.
-            </Type>
+            <Type variant="caption">{t('cards.thisWordIsStillDueYourNext')}</Type>
           )}
         </Surface>
       )}
       {!!writing && (
         <AnswerField
-          label="Your answer"
+          label={t('cards.yourAnswer')}
           value={draft}
           language={prompt.languageId}
           editable={shown}

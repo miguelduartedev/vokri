@@ -334,3 +334,35 @@ it.each([10, 20, 'all'] as const)('freezes the chosen %s round size', (size) => 
   expect(round.deck.pairs).toHaveLength(size === 'all' ? 23 : size);
   expect(new Set(round.deck.pairs.map(({ wordId }) => wordId)).size).toBe(round.deck.pairs.length);
 });
+
+it('freezes available translated meanings for a newly started round and preserves personal text', () => {
+  const language = 'sv';
+  const wordId = 'sv-bok-9992bfa7';
+  const config = { source: 'combined', size: 10 } as const;
+  store.enrol(language, [wordId]);
+  store.start(language, { kind: 'word', id: wordId }, 'recognition', [wordId]);
+  const session = store.current(language)!;
+  const [card] = store.cards(session.id);
+  store.present(language, session.id, card);
+  store.reveal(language, session.id, card);
+  store.rate(language, session.id, card, 'Knew It');
+  store.next(language, session.id, card);
+  store.dismiss(language, session.id);
+  ([['vind', 'wind'], ['tak', 'roof'], ['dörr', 'door']] as const)
+    .forEach(([target, meaning], i) => add(i, [target, meaning], language));
+
+  expect(store.wordMatch.pool(language, config, 'en').find((pair) => pair.wordId === wordId))
+    .not.toHaveProperty('translation');
+  const round = store.wordMatch.start(language, config, undefined, () => 0.1, 'fi')!;
+  expect(round.deck.pairs.find((pair) => pair.wordId === wordId))
+    .toMatchObject({ english: 'book', translation: { locale: 'fi', text: 'kirja' } });
+  expect(round.deck.pairs.filter((pair) => pair.personalRevision).every((pair) => !pair.translation))
+    .toBe(true);
+  db.closeSync();
+  open();
+  expect(store.wordMatch.current(language)).toEqual(round);
+  expect(store.wordMatch.pool(language, config, 'en').find((pair) => pair.wordId === wordId))
+    .not.toHaveProperty('translation');
+  expect(store.wordMatch.current(language)).toEqual(round);
+  expect(() => inspectWordMatch(db)).not.toThrow();
+});

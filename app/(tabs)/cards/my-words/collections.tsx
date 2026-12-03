@@ -1,7 +1,8 @@
+import { useLocale } from '@/i18n/context';
 import { router } from 'expo-router';
 import { useState } from 'react';
 import { FlatList, View } from 'react-native';
-import { languages, type LearningLanguage } from '@/domain/languages';
+import { type LearningLanguage } from '@/domain/languages';
 import { searchKey } from '@/domain/learning/personal';
 import { DiscoverPage, useLanguage } from '@/cards/discover-controls';
 import {
@@ -18,6 +19,7 @@ export default function Collections() {
   return language && <Overview key={language} language={language} />;
 }
 function Overview({ language }: { language: LearningLanguage }) {
+  const { t, languageName } = useLocale();
   const store = useCollectionStore(),
     all = store.collections(language);
   const [query, setQuery] = useState('');
@@ -31,24 +33,22 @@ function Overview({ language }: { language: LearningLanguage }) {
         ListHeaderComponent={
           <View style={{ gap: 12 }}>
 
-            <Type variant="eyebrow">YOUR COLLECTIONS</Type>
-            <Type variant="display" accessibilityRole="header">
-              Collections.
-            </Type>
-            <Type>Little collections of useful {languages[language].name}.</Type>
+            <Type variant="eyebrow">{t('myWords.yourCollections')}</Type>
+            <Type variant="display" accessibilityRole="header">{t('collection.collections')}</Type>
+            <Type>{t('collection.littleCollectionsOfUseful') + " "}{languageName(language)}.</Type>
             <MyWordsSections collections />
             <SectionAction
-              title="Your collections"
-              shortLabel="New"
-              label="Create a collection"
+              title={t('collection.yourCollections')}
+              shortLabel={t('collection.new')}
+              label={t('collection.createCollection')}
               onPress={() => router.push({ pathname: '/collection/edit', params: { language } })}
             />
             {!!all.length && (
               <Field
-                label="Search collections"
+                label={t('collection.searchCollections')}
                 value={query}
                 onChangeText={setQuery}
-                placeholder="Search collection names"
+                placeholder={t('collection.searchCollectionNames')}
               />
             )}
           </View>
@@ -56,10 +56,10 @@ function Overview({ language }: { language: LearningLanguage }) {
         ListEmptyComponent={
           <Surface>
             <Type variant="title">
-              {all.length ? 'No matching collections.' : 'A place for your words.'}
+              {all.length ? t('collection.noMatchingCollections') : t('collection.aPlaceForYourWords')}
             </Type>
             {!all.length && (
-              <Type>Group words, phrases and sentences for a course or everyday life.</Type>
+              <Type>{t('collection.groupWordsPhrasesAndSentencesForA')}</Type>
             )}
           </Surface>
         }
@@ -71,9 +71,8 @@ function Overview({ language }: { language: LearningLanguage }) {
             <Surface>
               <Type variant="section">{item.name}</Type>
               <Type variant="caption">
-                {item.count} {item.count === 1 ? 'item' : 'items'} · {item.enrolled} in study
-              </Type>
-              <Type variant="eyebrow">PERSONAL COLLECTION</Type>
+                {item.count} {item.count === 1 ? 'item' : 'items'} · {item.enrolled}{" " + t('collection.inStudy')}</Type>
+              <Type variant="eyebrow">{t('collection.personalCollection')}</Type>
             </Surface>
           </Control>
         )}

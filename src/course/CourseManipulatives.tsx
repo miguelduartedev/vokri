@@ -1,3 +1,4 @@
+import { useLocale } from '@/i18n/context';
 import { useRef, useState } from 'react';
 import {
   Animated,
@@ -51,6 +52,7 @@ function SelectedTile({
   onDragChange: (dragging: boolean) => void;
   onLayout: (layout: LayoutRectangle) => void;
 }) {
+  const { t } = useLocale();
   const { colors } = useTheme();
   const [offset] = useState(() => new Animated.ValueXY());
   const [dragging, setDragging] = useState(false);
@@ -84,11 +86,11 @@ function SelectedTile({
       }}
     >
       <Control
-        accessibilityLabel={'Remove ' + text}
+        accessibilityLabel={(t('course.remove') + " ") + text}
         accessibilityValue={{ text: index + 1 + ' of ' + count }}
         accessibilityActions={[
-          ...(!disabled && index > 0 ? [{ name: 'earlier', label: 'Move earlier' }] : []),
-          ...(!disabled && index < count - 1 ? [{ name: 'later', label: 'Move later' }] : []),
+          ...(!disabled && index > 0 ? [{ name: 'earlier', label: t('course.moveEarlier') }] : []),
+          ...(!disabled && index < count - 1 ? [{ name: 'later', label: t('course.moveLater') }] : []),
         ]}
         onAccessibilityAction={({ nativeEvent }) => {
           if (disabled) return;
@@ -145,6 +147,7 @@ export function Construction({
   ex: Extract<Exercise, { kind: 'token_build' }>;
   onDragChange: (dragging: boolean) => void;
 }) {
+  const { t } = useLocale();
   const selected = cp.tokens!;
   const layouts = useRef(new Map<string, LayoutRectangle>());
   const { colors } = useTheme();
@@ -175,7 +178,7 @@ export function Construction({
   }
   return (
     <View style={{ gap: 12 }}>
-      <Type variant="label">Your construction</Type>
+      <Type variant="label">{t('course.yourConstruction')}</Type>
       <View
         style={{
           flexDirection: 'row',
@@ -187,7 +190,7 @@ export function Construction({
           borderRadius: 10,
         }}
       >
-        {!selected.length && <Type color={colors.secondary}>Choose words from the bank.</Type>}
+        {!selected.length && <Type color={colors.secondary}>{t('course.chooseWordsFromTheBank')}</Type>}
         {selected.map((id, i) => (
           <SelectedTile
             key={id}
@@ -209,7 +212,7 @@ export function Construction({
           />
         ))}
       </View>
-      <Type variant="label">Word bank</Type>
+      <Type variant="label">{t('course.wordBank')}</Type>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
         {cp.order
           .filter((id) => !selected.includes(id))
@@ -217,7 +220,7 @@ export function Construction({
             <View key={id} style={{ maxWidth: '100%' }}>
               <Button
                 label={label(id)}
-                accessibilityLabel={'Add ' + label(id)}
+                accessibilityLabel={(t('course.add') + " ") + label(id)}
                 variant="secondary"
                 disabled={cp.pending}
                 onPress={() => act({ type: 'tokens', tokens: [...selected, id] })}
@@ -239,14 +242,14 @@ export function MatchBoard({
   pendingPair?: string;
   incorrect?: { first: { side: 'left' | 'right'; id: string }; second: string | null };
 }) {
+  const { t } = useLocale();
   const { width, fontScale } = useWindowDimensions();
   const board = cp.board!;
   const page = boardPage(ex, cp, pendingPair);
   return (
     <View style={{ gap: 10 }}>
       <Type variant="caption" accessibilityLiveRegion="polite">
-        {board.resolved.length} of {ex.pairs.length} pairs resolved
-      </Type>
+        {t('course.pairsProgress', { count: board.resolved.length, total: ex.pairs.length })}</Type>
       <View style={{ flexDirection: width / fontScale < 330 ? 'column' : 'row', gap: 10 }}>
         {(['left', 'right'] as const).map((side) => (
           <View key={side} style={{ flex: 1, gap: 6 }}>

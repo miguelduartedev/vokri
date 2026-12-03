@@ -1,7 +1,8 @@
+import { matchGloss } from '@/domain/learning/word-match';
+import { useLocale } from '@/i18n/context';
 import { useEffect, useMemo, useState } from 'react';
 import { Animated, View, useWindowDimensions } from 'react-native';
 import type { MatchRound, MatchTile } from '../domain/learning/word-match';
-import { languages } from '../domain/languages';
 import { MatchTileControl } from '../ui/MatchTile';
 import { Type } from '../ui/primitives';
 
@@ -59,6 +60,7 @@ function LiveTile({
   reduceMotion: boolean;
   onPress: () => void;
 }) {
+  const { t } = useLocale();
   const [opacity] = useState(() => new Animated.Value(1));
   useEffect(() => {
     opacity.setValue(1);
@@ -76,7 +78,7 @@ function LiveTile({
         label={[
           label,
           value,
-          correct ? 'Correct' : missed ? 'Try another pair' : selected ? 'Selected' : '',
+          correct ? t('course.correct') : missed ? t('match.tryAnotherPair') : selected ? 'Selected' : '',
         ]
           .filter(Boolean)
           .join(', ')}
@@ -102,12 +104,13 @@ export function WordMatchBoard({
   select: (tile: MatchTile) => void;
   reduceMotion: boolean;
 }) {
+  const { t, languageName } = useLocale();
   const { width, fontScale } = useWindowDimensions();
   const { deck, checkpoint: cp } = round;
   const height = useMemo(
     () =>
       tileHeight(
-        deck.pairs.flatMap(({ english, target }) => [english, target]),
+        deck.pairs.flatMap((pair) => [matchGloss(pair), pair.target]),
         (width - 58) / 2,
         fontScale,
       ),
@@ -116,7 +119,9 @@ export function WordMatchBoard({
   return (
     <View style={{ flexDirection: 'row', gap: 10 }}>
       {(['left', 'right'] as const).map((side) => {
-        const language = side === 'left' ? 'English' : languages[round.languageId].name;
+        const language = side === 'left'
+          ? deck.pairs.some((pair) => pair.translation) ? t('match.meanings') : t('cards.english')
+          : languageName(round.languageId);
         return (
           <View key={side} style={{ flex: 1, gap: 8 }}>
             <Type variant="eyebrow" style={{ textAlign: 'center' }}>
@@ -124,6 +129,8 @@ export function WordMatchBoard({
             </Type>
             {cp[side].map((pair, slot) => {
               if (pair === null) return <View key={slot} style={{ height }} />;
+              const record = deck.pairs[pair];
+              const meaningLanguage = record.translation ? languageName(record.translation.locale) : t('cards.english');
               const first = cp.feedback?.first;
               const second = cp.feedback?.second;
               const correct =
@@ -135,8 +142,8 @@ export function WordMatchBoard({
               return (
                 <LiveTile
                   key={slot + '/' + pair}
-                  label={language}
-                  value={deck.pairs[pair][side === 'left' ? 'english' : 'target']}
+                  label={side === 'left' ? meaningLanguage : language}
+                  value={side === 'left' ? matchGloss(record) : record.target}
                   height={height}
                   selected={cp.selected?.side === side && cp.selected.slot === slot}
                   correct={correct}

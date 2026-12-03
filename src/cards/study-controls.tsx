@@ -1,3 +1,4 @@
+import { useLocale } from '@/i18n/context';
 import type { StudyCaller } from '../navigation/destinations';
 import { router } from 'expo-router';
 import { useState } from 'react';
@@ -34,13 +35,14 @@ export function openStudy(
   });
 }
 export function useLearningAction() {
+  const { t } = useLocale();
   const [error, setError] = useState('');
   function run(action: () => void) {
     try {
       setError('');
       action();
     } catch {
-      setError('Your change could not be saved. Please try again.');
+      setError(t('cards.yourChangeCouldNotBeSavedPlease'));
     }
   }
   return { run, error };
@@ -54,5 +56,6 @@ export function StudyStart({
   origin: Origin;
   selected?: string[];
 }) {
-  return <Button label="Learn New" onPress={() => openStudy(language, origin, { selected })} />;
+  const { t } = useLocale();
+  return <Button label={t('cards.learnNew')} onPress={() => openStudy(language, origin, { selected })} />;
 }

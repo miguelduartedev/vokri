@@ -1,9 +1,12 @@
+import { coursePresentation } from '@/i18n/education';
+import type { Translator } from '@/i18n/messages';
+import { useLocale } from '@/i18n/context';
 import { useStudyActivity } from '../learning/time/runtime';
 import { Redirect, router, useFocusEffect } from 'expo-router';
 import { useCallback, useRef, useState, type ReactNode } from 'react';
 import { BackHandler, Keyboard, Modal, ScrollView, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { languages, type LearningLanguage } from '../domain/languages';
+import { type LearningLanguage } from '../domain/languages';
 import {
   checkpointRoutes,
   nextPracticeRoute,
@@ -37,42 +40,44 @@ import { useLesson } from './use-lesson';
 
 type Caller = 'home' | 'course';
 function stepLabel(
+  { t, languageName }: Translator,
   step: CourseUnit['lesson']['steps'][number],
   ex: Exercise | undefined,
   child: number,
   language: LearningLanguage,
 ) {
   if (step.kind === 'checkpoint')
-    return 'Checkpoint · ' + (child + 1) + ' of ' + step.children.length;
+    return t('course.turnPosition', { step: child + 1, total: step.children.length });
   if (step.kind === 'exercise' && ex)
     return {
-      multiple_choice: 'Choose an answer',
-      text_input: 'Write in ' + languages[language].name,
-      token_build: 'Build the sentence',
-      transform: 'Change the sentence',
-      matching: 'Match the pairs',
+      multiple_choice: t('course.chooseAnAnswer'),
+      text_input: t('language.learningPrompt', { language: languageName(language) }),
+      token_build: t('course.buildTheSentence'),
+      transform: t('course.changeTheSentence'),
+      matching: t('course.matchThePairs'),
     }[ex.kind];
   if (step.kind === 'exercise') throw Error('Missing exercise');
   return {
-    explanation: step.required ? 'Getting started' : 'Optional · Private practice',
-    grammar_explanation: 'Grammar in use',
-    spoken_note: 'Optional · Spoken language',
-    vocabulary_intro: 'New words',
-    phrase_intro: 'Useful expression',
-    example_set: 'In conversation',
+    explanation: step.required ? t('course.gettingStarted') : t('course.optionalPrivatePractice'),
+    grammar_explanation: t('course.grammarInUse'),
+    spoken_note: t('course.optionalSpokenLanguage'),
+    vocabulary_intro: t('course.newWords'),
+    phrase_intro: t('course.usefulExpression'),
+    example_set: t('course.inConversation'),
   }[step.kind];
 }
 function feedbackTitle(
+  t: Translator['t'],
   kind: Outcome['classification'],
-  copy: CourseUnit['lesson']['participation'],
+  copy: Partial<CourseUnit['lesson']['participation']>,
 ) {
   return {
-    accepted: 'Correct',
-    near: copy.nearHeading ?? 'Check the spelling',
-    conflict: copy.incorrectHeading ?? 'Another look',
-    alternative: copy.otherValidFormHeading ?? 'That works in conversation',
-    unresolved: copy.unverifiedFeedback ?? 'One way to answer',
-    not_sure: copy.modelHeading ?? 'One way to answer',
+    accepted: t('course.correct'),
+    near: copy.nearHeading ?? t('course.checkTheSpelling'),
+    conflict: copy.incorrectHeading ?? t('course.anotherLook'),
+    alternative: copy.otherValidFormHeading ?? t('course.thatWorksInConversation'),
+    unresolved: copy.unverifiedFeedback ?? t('course.oneWayToAnswer'),
+    not_sure: copy.modelHeading ?? t('course.oneWayToAnswer'),
   }[kind];
 }
 export function LessonRunner({
@@ -84,6 +89,7 @@ export function LessonRunner({
   lessonId: string;
   caller: Caller;
 }) {
+  const { t } = useLocale();
   const { unit, attempt, open } = useLesson(language, lessonId);
   const { course } = useLearning();
   const [error, setError] = useState('');
@@ -95,28 +101,26 @@ export function LessonRunner({
         header={null}
         primary={
           <Button
-            label="Restart updated lesson"
+            label={t('course.restartUpdatedLesson')}
             onPress={() => {
               try {
                 course.begin(language, lessonId, { restartId: attempt.id });
               } catch {
-                setError('Could not restart. Try again.');
+                setError(t('course.couldNotRestartTryAgain'));
               }
             }}
           />
         }
         secondary={
           <Button
-            label="Back to Course"
+            label={t('course.backToCourse')}
             variant="secondary"
             onPress={() => router.dismissTo('/course')}
           />
         }
       >
-        <Type variant="display">This lesson has changed.</Type>
-        <Type>
-          Your earlier responses are saved. Begin the current version from its first step.
-        </Type>
+        <Type variant="display">{t('course.thisLessonHasChanged')}</Type>
+        <Type>{t('course.yourEarlierResponsesAreSavedBeginThe')}</Type>
         {!!error && <Type accessibilityRole="alert">{error}</Type>}
       </LearningFrame>
     );
@@ -146,6 +150,8 @@ function Interaction({
   caller: Caller;
   open: ReturnType<typeof useLesson>['open'];
 }) {
+  const i18n = useLocale();
+  const { t } = i18n;
   const { course } = useLearning();
   const { colors } = useTheme();
   const pulse = useHapticFeedback();
@@ -162,6 +168,10 @@ function Interaction({
   const index = lesson.steps.findIndex((s) => s.id === cp.stepId),
     step = lesson.steps[index];
   const ex = exerciseAt(lesson, cp.stepId, cp.child, cp.variant);
+  const presentation = coursePresentation(unit, i18n.locale);
+  const visibleExercise = ex && presentation.exercise(ex.id);
+  const visibleCheckpoint = presentation.checkpoint(step.id);
+  const blocks = presentation.blocks(step.id) ?? ('blocks' in step ? step.blocks : undefined);
   const priceLookup = ex?.kind === 'multiple_choice' && ex.priceLookup
     ? unitCompletionCopy('sv', 'unit.daily-timetable').references?.find(({ title }) => title === 'Number lookup')
     : undefined;
@@ -203,7 +213,7 @@ function Interaction({
       setError('');
       return true;
     } catch {
-      setError('Your change could not be saved. Please try again.');
+      setError(t('cards.yourChangeCouldNotBeSavedPlease'));
       return false;
     }
   }
@@ -233,7 +243,7 @@ function Interaction({
   const stageEvidence = extensionDone
     ? course.extensionEvidence(unit.language)
     : foundationsDone ? course.foundationsEvidence(unit.language) : [];
-  const stageLabel = extensionDone ? 'A1 EXTENSION COMPLETE' : 'A1 FOUNDATIONS COMPLETE';
+  const stageLabel = extensionDone ? t('course.a1ExtensionComplete') : t('course.a1FoundationsComplete');
   const copy = unitCompletionCopy(unit.language, unit.unitId);
 
   const fresh = unitDone && copy.fresh && course.freshCheckpoint(a);
@@ -252,8 +262,8 @@ function Interaction({
   const selfCheck = ex?.kind === 'text_input' ? ex.selfCheck : undefined;
   const drafts = draft.split('\n');
   const answerFields = scopedLines
-    ? scopedLines.map((_, index) => ({ label: 'Sentence ' + (index + 1), value: drafts[index] ?? '' }))
-    : [{ label: 'Your answer', value: draft }];
+    ? scopedLines.map((_, index) => ({ label: (t('course.sentence') + " ") + (index + 1), value: drafts[index] ?? '' }))
+    : [{ label: t('cards.yourAnswer'), value: draft }];
   const stations = lesson.steps.filter(isCheckpointStation);
   const exitStations = stations.filter((station) => station.id !== extensionExit.opener);
   const stationIndex = exitStations.findIndex((station) => station.id === step.id);
@@ -261,7 +271,7 @@ function Interaction({
   const finalPair = ex?.kind === 'matching' && cp.board?.resolved.length === ex.pairs.length;
   const backToCourse = (
     <Button
-      label="Back to Course"
+      label={t('course.backToCourse')}
       variant={next ? 'secondary' : 'primary'}
       onPress={() => router.dismissTo('/course')}
     />
@@ -269,14 +279,14 @@ function Interaction({
   const retry = outcome?.canRetry && (
     <Button
       variant={ex?.kind === 'matching' ? 'primary' : 'secondary'}
-      label="Try again"
+      label={t('action.retry')}
       onPress={() => act({ type: 'retry' })}
     />
   );
   const reveal = ex && !cp.pending && (
     <Button
       variant="secondary"
-      label={selfCheck ? 'Skip writing and view model' : lesson.participation.notSureLabel}
+      label={selfCheck ? t('course.skipWritingAndViewModel') : i18n.locale === 'en' ? lesson.participation.notSureLabel : t('cards.iMNotSureYet')}
       onPress={() => act({ type: 'submit', raw: null })}
     />
   );
@@ -285,7 +295,7 @@ function Interaction({
   if (complete) {
     primary = next ? (
       <Button
-        label={'Continue to Lesson ' + following.unit + '.' + following.lesson}
+        label={(t('course.continueToLesson') + " ") + following.unit + '.' + following.lesson}
         onPress={() => save(() => open(caller, next.lesson.id, true))}
       />
     ) : (
@@ -298,7 +308,7 @@ function Interaction({
             variant="secondary"
             label={
               practiceAction ??
-              'Practise ' + nextPracticeRoute(step, cp.variant).label + ' checkpoint'
+              (t('course.practise') + " ") + nextPracticeRoute(step, cp.variant).label + (" " + t('course.checkpoint'))
             }
             onPress={() => save(() => open(caller, lesson.id, true, true))}
           />
@@ -309,7 +319,7 @@ function Interaction({
   } else if ((typed || ex?.kind === 'token_build') && !cp.pending) {
     primary = (
       <Button
-        label={selfCheck ? 'Compare with model' : 'Check answer'}
+        label={selfCheck ? t('course.compareWithModel') : t('cards.checkAnswer')}
         disabled={
           ex?.kind === 'token_build'
             ? !ex.sequences.some((seq) => cp.tokens!.length >= seq.length)
@@ -333,12 +343,12 @@ function Interaction({
           (index === lesson.steps.length - 1 || (stationEnd && cp.practice)) &&
           (ex?.kind !== 'matching' || finalPair) &&
           (step.kind !== 'checkpoint' || cp.child === step.children.length - 1)
-            ? 'Finish lesson'
+            ? t('course.finishLesson')
             : nextBasket && outcome?.capability?.result !== 'demonstrated'
-              ? 'Continue with ' + nextBasket.basket
+              ? (t('common.continueWith') + " ") + nextBasket.basket
               : nextVisitor && outcome?.classification !== 'accepted'
-                ? 'Continue with ' + nextVisitor.person
-                : 'Continue'
+                ? (t('common.continueWith') + " ") + nextVisitor.person
+                : t('action.continue')
         }
         onPress={() => act({ type: 'continue' })}
       />
@@ -349,7 +359,7 @@ function Interaction({
         {stationEnd && index < lesson.steps.length - 1 && !cp.practice && (
           <Button
             variant="secondary"
-            label="Return to Course"
+            label={t('course.returnToCourse')}
             onPress={() => {
               interact();
               Keyboard.dismiss();
@@ -360,7 +370,7 @@ function Interaction({
         {!step.required && (
           <Button
             variant="secondary"
-            label="Skip optional note"
+            label={t('course.skipOptionalNote')}
             onPress={() => act({ type: 'skip' })}
           />
         )}
@@ -395,18 +405,18 @@ function Interaction({
             }}
           >
             <Control
-              accessibilityLabel="Close lesson"
+              accessibilityLabel={t('course.closeLesson')}
               onPress={requestClose}
               style={{ alignItems: 'center' }}
             >
               <Icon name="close" tint={colors.ink} />
             </Control>
             <Type variant="label" style={{ flex: 1 }}>
-              {lesson.title}
+              {presentation.title}
             </Type>
             {!complete && (
               <Type variant="caption">
-                {practice ? cp.child + 1 : index + 1} of {progressMax}
+                {t('course.stepProgress', { step: practice ? cp.child + 1 : index + 1, total: progressMax })}
               </Type>
             )}
           </View>
@@ -414,7 +424,7 @@ function Interaction({
             <View
               accessibilityRole="progressbar"
               accessibilityLabel={
-                practice ? 'Acknowledged checkpoint turns' : 'Acknowledged lesson steps'
+                practice ? t('course.acknowledgedCheckpointTurns') : t('course.acknowledgedLessonSteps')
               }
               accessibilityValue={{ min: 0, max: progressMax, now: progress }}
               style={{ height: 3, backgroundColor: colors.border, marginHorizontal: 24 }}
@@ -445,13 +455,11 @@ function Interaction({
               style={{ backgroundColor: colors.surface, maxHeight: '90%' }}
             >
               <ScrollView contentContainerStyle={{ padding: 24, gap: 14 }}>
-                <Type accessibilityRole="header" variant="title">
-                  Continue another time?
-                </Type>
-                <Type>You can resume this lesson where you left off.</Type>
+                <Type accessibilityRole="header" variant="title">{t('course.continueAnotherTime')}</Type>
+                <Type>{t('course.youCanResumeThisLessonWhereYou')}</Type>
                 {!!error && <Type accessibilityRole="alert">{error}</Type>}
-                <Button label="Keep learning" onPress={() => setPause(false)} />
-                <Button variant="secondary" label="Save and leave" onPress={leave} />
+                <Button label={t('course.keepLearning')} onPress={() => setPause(false)} />
+                <Button variant="secondary" label={t('course.saveAndLeave')} onPress={leave} />
               </ScrollView>
             </SafeAreaView>
           </View>
@@ -461,27 +469,27 @@ function Interaction({
       {complete ? (
         <>
           <Type variant="eyebrow">
-            {stageDone ? stageLabel : unitDone ? 'UNIT ' + position.unit + ' COMPLETE' : 'LESSON COMPLETE'}
+            {stageDone ? stageLabel : unitDone ? (t('course.unit') + " ") + position.unit + ' COMPLETE' : t('course.lessonComplete')}
           </Type>
           <Type variant="display" accessibilityRole="header">
-            {unitDone ? copy.heading : (lesson.completion.heading ?? lesson.title)}
+            {unitDone ? copy.heading : (presentation.completionHeading ?? presentation.title)}
           </Type>
           {(!unitDone || (!stageDone && copy.body !== lesson.completion.body)) && (
-            <Type>{emphasis(lesson.completion.body)}</Type>
+            <Type>{emphasis(presentation.completion)}</Type>
           )}
-          {extensionDone && <Type>You completed the Swedish A1 Extension written pathway.</Type>}
+          {extensionDone && <Type>{t('course.youCompletedTheSwedishA1ExtensionWritten')}</Type>}
           {unitDone && <Type>{copy.body}</Type>}
           {stageDone && (
             <Surface>
-              {extensionDone && <Type variant="label">Written exit report · First sitting</Type>}
+              {extensionDone && <Type variant="label">{t('course.writtenExitReportFirstSitting')}</Type>}
               {stageEvidence.map(({ label, detail }) => (
                 <View key={detail} style={{ gap: 3 }}>
                   <Type variant="label">{label}</Type>
                   <Type>{detail}</Type>
                 </View>
               ))}
-              <Type variant="label">Not sampled</Type>
-              <Type>{extensionDone ? 'Listening, speaking, pronunciation and later retention.' : 'Listening and speaking.'}</Type>
+              <Type variant="label">{t('course.notSampled')}</Type>
+              <Type>{extensionDone ? t('course.listeningSpeakingPronunciationAndLaterRetention') : t('course.listeningAndSpeaking')}</Type>
             </Surface>
           )}
           {unitDone && copy.fresh && !practiceAction && (
@@ -494,18 +502,16 @@ function Interaction({
           )}
           {!!summary?.forms.length && (
             <Surface>
-              <Type variant="label">Words and expressions you met</Type>
+              <Type variant="label">{t('course.wordsAndExpressionsYouMet')}</Type>
               <Type variant="section">{summary.forms.join(' · ')}</Type>
             </Surface>
           )}
-          <Type color={colors.secondary}>
-            Lesson {position.unit}.{position.lesson} · {summary?.count} exercises practised
-          </Type>
+          <Type color={colors.secondary}>{t('course.lesson') + " "}{position.unit}.{position.lesson} · {summary?.count}{" " + t('course.exercisesPractised')}</Type>
   {unitDone && stations.map((station) => (
     <Button
       key={station.id}
       variant="secondary"
-      label={'Practise ' + station.heading}
+      label={(t('course.practise') + " ") + station.heading}
       onPress={() => save(() => open(caller, lesson.id, true, station.id))}
     />
   ))}
@@ -513,7 +519,7 @@ function Interaction({
               <View key={title} style={{ gap: 6 }}>
                 <Button
                   variant="secondary"
-                  label={reference === title ? 'Close ' + title : title}
+                  label={reference === title ? (t('action.close') + " ") + title : title}
                   onPress={() => setReference(reference === title ? undefined : title)}
                 />
                 {reference === title && (
@@ -529,7 +535,7 @@ function Interaction({
       ) : (
         <>
           <Type variant="eyebrow" color={colors.secondary}>
-            {selfCheck ? 'INDEPENDENT WRITING PRACTICE' : stepLabel(step, ex, cp.child, unit.language).toUpperCase()}
+            {selfCheck ? t('course.independentWritingPractice') : stepLabel(i18n, step, ex, cp.child, unit.language).toUpperCase()}
           </Type>
           {step.kind === 'checkpoint' && (
             <View style={{ gap: 4 }}>
@@ -538,15 +544,15 @@ function Interaction({
                   checkpointRoutes(step)[
                     parallelRoute(step, cp.variant) ? 'parallel' : 'primary'
                   ].label + ' · '}
-                {step.heading}
+                {visibleCheckpoint?.heading ?? step.heading}
               </Type>
-              <Type>{emphasis(step.instruction)}</Type>
+              <Type>{emphasis(visibleCheckpoint?.instruction ?? step.instruction)}</Type>
               {step.station && !cp.practice && (
                 <Type variant="caption">
                   {stationIndex < 0
-                    ? 'Unit 16 checkpoint'
-                    : 'Station ' + (stationIndex + 1) + ' of ' + exitStations.length +
-                      ' · ' + exitStations.filter((station) => cp.acknowledged.includes(station.id)).length + ' complete'}
+                    ? t('course.unit16Checkpoint')
+                    : t('course.stationProgress', { step: stationIndex + 1, total: exitStations.length,
+                      completed: exitStations.filter((station) => cp.acknowledged.includes(station.id)).length })}
                 </Type>
               )}
               {cp.variant && step.context?.[cp.variant] && (
@@ -561,8 +567,8 @@ function Interaction({
                 ))}
             </View>
           )}
-          {'blocks' in step &&
-            step.blocks.every((block) => block.kind === 'text') &&
+          {blocks &&
+            blocks.every((block) => block.kind === 'text') &&
             introductionForms(unit, step).map(({ target, form, sense }) => {
               return (
                 <View key={JSON.stringify([target, form, sense])} style={{ gap: 4 }}>
@@ -571,9 +577,8 @@ function Interaction({
                 </View>
               );
             })}
-          {'blocks' in step &&
-            step.blocks.map((b, i) => (
-              <View key={i} style={{ gap: 5 }}>
+          {blocks?.map((b, i) => (
+              <View key={'id' in b && typeof b.id === 'string' ? b.id : i} style={{ gap: 5 }}>
                 {b.context && <Type variant="caption">{b.context}</Type>}
                 <Type variant={b.kind === 'heading' || b.kind === 'example' ? 'title' : 'body'}>
                   {emphasis(b.text)}
@@ -586,24 +591,31 @@ function Interaction({
               {correctedVisitor && <Type>{correctedVisitor}</Type>}
               {correctedBasket && <Type>{correctedBasket}</Type>}
               <Type variant="title" accessibilityRole="header">
-                {emphasis(ex.prompt)}
+                {emphasis(visibleExercise?.instruction ?? ex.prompt)}
               </Type>
               {repeatedReply && (
                 <View style={{ gap: 6 }}>
                   <Button
                     variant="secondary"
-                    label={reference === replyId ? 'Close reply' : 'Read the reply again'}
+                    label={reference === replyId ? t('course.closeReply') : t('course.readTheReplyAgain')}
                     onPress={() => setReference(reference === replyId ? undefined : replyId)}
                   />
                   {reference === replyId && <Type>{emphasis(repeatedReply)}</Type>}
                 </View>
               )}
+              {visibleExercise?.cue && (
+                <View style={{ gap: 4 }}>
+                  <Type variant="caption">{t('language.englishCue')}</Type>
+                  <Type accessibilityLanguage="en">{visibleExercise.cue}</Type>
+                </View>
+              )}
+              {visibleExercise?.hint && !cp.pending && <Type variant="caption">{visibleExercise.hint}</Type>}
               {ex.stimulus && <Type variant="section">{emphasis(ex.stimulus)}</Type>}
               {priceLookup && !cp.pending && (
                 <View style={{ gap: 6 }}>
                   <Button
                     variant="secondary"
-                    label={reference === priceLookup.title ? 'Close number lookup' : 'Open number lookup'}
+                    label={reference === priceLookup.title ? t('course.closeNumberLookup') : t('course.openNumberLookup')}
                     onPress={() => {
                       if (reference === priceLookup.title) {
                         setReference(undefined);
@@ -679,12 +691,13 @@ function Interaction({
             <View style={{ gap: 6 }} accessibilityLiveRegion="polite">
               <Type variant="label" accessibilityRole="header">
                 {finalPair
-                  ? 'Pairs complete'
+                  ? t('course.pairsComplete')
                   : outcome.classification === 'accepted'
-                    ? 'Pair saved'
-                    : feedbackTitle(outcome.classification, lesson.participation)}
+                    ? t('course.pairSaved')
+                    : feedbackTitle(t, outcome.classification, i18n.locale === 'en' ? lesson.participation : {})}
               </Type>
               <Type>{emphasis(outcome.feedback)}</Type>
+              {visibleExercise?.feedback && <Type>{visibleExercise.feedback}</Type>}
               {outcome.classification !== 'accepted' && outcome.feedback !== outcome.model && (
                 <Type>{emphasis(outcome.model)}</Type>
               )}
@@ -701,9 +714,7 @@ function Interaction({
                 </Type>
               )}
               {finalPair && (cp.board!.helped.length > 0 || outcome.assisted) && (
-                <Type variant="caption">
-                  Remaining choices, feedback or a model supported matching on this board.
-                </Type>
+                <Type variant="caption">{t('course.remainingChoicesFeedbackOrAModelSupported')}</Type>
               )}
             </View>
           )}
@@ -714,18 +725,19 @@ function Interaction({
             >
               {selfCheck ? (
                 <Surface>
-                  <Type variant="section" accessibilityRole="header">Compare your writing</Type>
-                  <Type>This practice is self-assessed.</Type>
-                  <Type variant="label">One possible message</Type>
+                  <Type variant="section" accessibilityRole="header">{t('course.compareYourWriting')}</Type>
+                  <Type>{t('course.thisPracticeIsSelfAssessed')}</Type>
+                  <Type variant="label">{t('course.onePossibleMessage')}</Type>
                   <Type>{emphasis(outcome.model)}</Type>
-                  <Type variant="label">Check your message</Type>
+                  <Type variant="label">{t('course.checkYourMessage')}</Type>
                   {selfCheck.map((item) => <Type key={item}>{'• ' + item}</Type>)}
                 </Surface>
               ) : <Surface>
                 <Type variant="section" accessibilityRole="header">
-                  {feedbackTitle(outcome.classification, lesson.participation)}
+                  {feedbackTitle(t, outcome.classification, i18n.locale === 'en' ? lesson.participation : {})}
                 </Type>
                 <Type>{emphasis(outcome.feedback)}</Type>
+              {visibleExercise?.feedback && <Type>{visibleExercise.feedback}</Type>}
                 {outcome.classification !== 'accepted' && outcome.feedback !== outcome.model && (
                   <Type variant="section">{emphasis(outcome.model)}</Type>
                 )}
@@ -734,12 +746,12 @@ function Interaction({
                     <Type>{lesson.participation.modelAcknowledgement}</Type>
                   )}
                 {cp.priceLookup && outcome.assistedDimensions?.includes('Written total') && (
-                  <Type>You read the total with the number lookup.</Type>
+                  <Type>{t('course.youReadTheTotalWithTheNumber')}</Type>
                 )}
                 {outcome.assisted && outcome.classification === 'accepted' && (
                   <Type>
                     {lesson.participation.supportedFeedback ??
-                      'You used the model to complete this turn.'}
+                      t('course.usedModel')}
                   </Type>
                 )}
               </Surface>}

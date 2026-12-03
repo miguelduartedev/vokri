@@ -1,3 +1,4 @@
+import { useLocale } from '@/i18n/context';
 import { useHapticFeedback } from '@/feedback/haptics';
 import { layout } from '@/ui/layout';
 import { Tabs } from 'expo-router';
@@ -9,15 +10,16 @@ import { Control, Icon, Type } from '@/ui/primitives';
 import { useTheme } from '@/ui/theme';
 
 const tabs = {
-  home: 'Home',
-  course: 'Course',
-  cards: 'Cards',
-  review: 'Review',
-  library: 'Library',
+  home: 'nav.home',
+  course: 'nav.course',
+  cards: 'nav.cards',
+  review: 'nav.review',
+  library: 'nav.library',
 } as const;
 
 // At accessibility sizes, horizontal scrolling preserves whole, fully scaled destination names.
 function LargeTextTabs({ state, navigateToTab, emitter, insets }: BottomTabBarProps) {
+  const { t } = useLocale();
   const { colors } = useTheme();
   const { width, fontScale } = useWindowDimensions();
   const itemWidth = Math.max(width / 3, 56 * fontScale + 24);
@@ -47,7 +49,7 @@ function LargeTextTabs({ state, navigateToTab, emitter, insets }: BottomTabBarPr
         accessibilityRole="tablist"
       >
         {state.routes.map((route, index) => {
-          const label = tabs[route.name as keyof typeof tabs];
+          const label = t(tabs[route.name as keyof typeof tabs]);
           const selected = index === state.index;
           return (
             <Control
@@ -83,6 +85,7 @@ function LargeTextTabs({ state, navigateToTab, emitter, insets }: BottomTabBarPr
   );
 }
 export default function TabLayout() {
+  const { t } = useLocale();
   const tap = useHapticFeedback();
   const { colors, fonts } = useTheme();
   const { bottom } = useSafeAreaInsets();
@@ -116,8 +119,8 @@ export default function TabLayout() {
           key={name}
           name={name}
           options={{
-            title: tabs[name],
-            tabBarAccessibilityLabel: tabs[name],
+            title: t(tabs[name]),
+            tabBarAccessibilityLabel: t(tabs[name]),
             tabBarIcon: ({ focused }) => (
               <View
                 style={{

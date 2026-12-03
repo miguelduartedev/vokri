@@ -1,3 +1,4 @@
+import { appLocales, translationLanguages, type AppLocale, type TranslationLanguage } from '../i18n/locale';
 import { directions, type DirectionChoice } from '../domain/learning/model';
 import { z } from 'zod';
 import { languageIds, type LearningLanguage } from '../domain/languages';
@@ -23,6 +24,8 @@ export interface Preferences {
   schemaVersion: 1;
   activeLearningLanguage: LearningLanguage | null;
   appearance: AppearancePreference;
+  appLocale?: AppLocale;
+  translationLanguage?: TranslationLanguage;
   dailyReminder?: DailyReminder;
   hapticFeedback?: boolean;
   soundEffects?: boolean;
@@ -46,6 +49,8 @@ const schema = z
     schemaVersion: z.literal(1),
     activeLearningLanguage: z.enum(languageIds).nullable().catch(null),
     appearance: z.enum(appearances).catch('system'),
+    appLocale: z.enum(appLocales).optional().catch(undefined),
+    translationLanguage: z.enum(translationLanguages).optional().catch(undefined),
     dailyReminder: reminderSchema.optional().catch(undefined),
     hapticFeedback: z.boolean().optional().catch(undefined),
     soundEffects: z.boolean().optional().catch(undefined),
@@ -172,5 +177,8 @@ export class PreferenceStore {
     }));
   setLanguage = (activeLearningLanguage: LearningLanguage) =>
     this.update({ activeLearningLanguage });
+  setAppLocale = (appLocale: AppLocale) => this.update({ appLocale: z.enum(appLocales).parse(appLocale) });
+  setTranslationLanguage = (translationLanguage: TranslationLanguage) =>
+    this.update({ translationLanguage: z.enum(translationLanguages).parse(translationLanguage) });
   setAppearance = (appearance: AppearancePreference) => this.update({ appearance });
 }

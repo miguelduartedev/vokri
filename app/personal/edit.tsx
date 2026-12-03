@@ -1,3 +1,4 @@
+import { useLocale } from '@/i18n/context';
 import { cardsRoutes } from '@/navigation/destinations';
 import { useActionAlert } from '@/ui/alert';
 import { useSaveConfirmation, useHapticFeedback } from '@/feedback/haptics';
@@ -5,7 +6,7 @@ import { CheckRow, useCollectionStore } from '@/cards/collection-controls';
 import { Redirect, router, useLocalSearchParams, usePreventRemove } from 'expo-router';
 import { useRef, useState } from 'react';
 import { Keyboard, View } from 'react-native';
-import { languages, type LearningLanguage } from '@/domain/languages';
+import { type LearningLanguage } from '@/domain/languages';
 import {
   blankDraft,
   entryTypes,
@@ -29,6 +30,7 @@ export default function EditorRoute() {
   return <Editor key={active + (p.id ?? 'new')} language={active} entry={entry} />;
 }
 function Editor({ language, entry }: { language: LearningLanguage; entry?: PersonalEntry }) {
+  const { t, languageName } = useLocale();
   const store = useLearning();
   const confirmSave = useSaveConfirmation();
   const alert = useActionAlert();
@@ -46,12 +48,12 @@ function Editor({ language, entry }: { language: LearningLanguage; entry?: Perso
   const [selected, setSelected] = useState<string[]>([]);
   const [articleOnly, setArticleOnly] = useState(false);
   const busy = useRef(false);
-  const name = languages[language].name;
+  const name = languageName(language);
   const unguard = usePreventRemove(
     !done && (selected.length > 0 || JSON.stringify(initial) !== JSON.stringify(draft)),
     ({ repeat }) =>
-      alert('Discard changes?', 'Your unsaved text will be lost.', [
-        { text: 'Keep editing', style: 'cancel' },
+      alert(t('collection.discardChanges'), t('myWords.yourUnsavedTextWillBeLost'), [
+        { text: t('collection.keepEditing'), style: 'cancel' },
         {
           text: 'Discard',
           style: 'destructive',
@@ -86,7 +88,7 @@ function Editor({ language, entry }: { language: LearningLanguage; entry?: Perso
       setError(
         e instanceof Error && /Reopen/.test(e.message)
           ? e.message
-          : 'Your entry could not be saved. Your text is still here.',
+          : t('myWords.yourEntryCouldNotBeSavedYour'),
       );
       busy.current = false;
     }
@@ -96,12 +98,12 @@ function Editor({ language, entry }: { language: LearningLanguage; entry?: Perso
     setError('');
     if (articleOnly) {
       tap();
-      setError('Enter the noun after its article.');
+      setError(t('myWords.enterTheNounAfterItsArticle'));
       return;
     }
     if (!validDraft(draft)) {
       tap();
-      setError('Enter both the ' + name + ' expression and its English meaning.');
+      setError((t('myWords.enterBothThe') + " ") + name + (" " + t('myWords.expressionAndItsEnglishMeaning')));
       return;
     }
     if (!keepSeparate && (!original || materialChange(original, draft))) {
@@ -117,11 +119,11 @@ function Editor({ language, entry }: { language: LearningLanguage; entry?: Perso
     if (original && materialChange(original, draft) && store.hasStudyHistory(language, id)) {
       tap();
       alert(
-        'Restart study progress?',
-        'Changing the expression or meaning restarts both recall directions. Earlier ratings stay in your history and the edited entry can be learned again.',
+        t('myWords.restartStudyProgress'),
+        t('myWords.changingTheExpressionOrMeaningRestartsBoth'),
         [
-          { text: 'Keep editing', style: 'cancel' },
-          { text: 'Save and restart', haptic: 'action', onPress: () => commit(enrol, true) },
+          { text: t('collection.keepEditing'), style: 'cancel' },
+          { text: t('myWords.saveAndRestart'), haptic: 'action', onPress: () => commit(enrol, true) },
         ],
       );
     } else commit(enrol);
@@ -136,23 +138,23 @@ function Editor({ language, entry }: { language: LearningLanguage; entry?: Perso
   );
   return (
     <PersonalPage
-      title={duplicates.length ? 'Possible duplicate' : original ? 'Edit entry' : 'Add to My Words'}
+      title={duplicates.length ? t('myWords.possibleDuplicate') : original ? t('myWords.editEntry') : t('myWords.addToMyWords')}
       language={name}
     >
       {duplicates.length ? (
         <>
-          <Type variant="eyebrow">BEFORE YOU SAVE</Type>
-          <Type variant="display">This looks familiar.</Type>
+          <Type variant="eyebrow">{t('myWords.beforeYouSave')}</Type>
+          <Type variant="display">{t('myWords.thisLooksFamiliar')}</Type>
           {duplicates.map((m) => (
             <Surface key={m.wordId}>
               <Type variant="title">{m.displayForm}</Type>
               <Type>{m.english}</Type>
               <Type variant="caption">
-                {m.wordId.startsWith(personalPrefix) ? 'Personal vocabulary' : 'Curated vocabulary'}
+                {m.wordId.startsWith(personalPrefix) ? t('myWords.personalVocabulary') : t('myWords.curatedVocabulary')}
               </Type>
               <Button
-                label="View existing entry"
-                accessibilityLabel={'View existing entry: ' + m.displayForm + ', ' + m.english}
+                label={t('myWords.viewExistingEntry')}
+                accessibilityLabel={(t('myWords.viewExistingEntry2') + " ") + m.displayForm + ', ' + m.english}
                 onPress={() =>
                   m.wordId.startsWith(personalPrefix)
                     ? openEntry(language, m.wordId)
@@ -167,30 +169,30 @@ function Editor({ language, entry }: { language: LearningLanguage; entry?: Perso
           <Button
             variant="secondary"
             haptic="action"
-            label={original ? 'Save changes to this entry' : 'Keep as a separate entry'}
+            label={original ? t('myWords.saveChangesToThisEntry') : t('myWords.keepAsASeparateEntry')}
             onPress={() => save(combined, true)}
           />
-          <Button variant="secondary" label="Back to editing" onPress={() => setDuplicates([])} />
+          <Button variant="secondary" label={t('myWords.backToEditing')} onPress={() => setDuplicates([])} />
         </>
       ) : (
         <>
-          <Type variant="eyebrow">MY WORDS / {original ? 'EDIT' : 'QUICK CAPTURE'}</Type>
+          <Type variant="eyebrow">{t('myWords.myWords') + " "}{original ? t('myWords.edit') : t('myWords.quickCapture')}</Type>
           <Type variant="display" accessibilityRole="header">
-            {original ? 'Edit your entry.' : 'A word worth keeping.'}
+            {original ? t('myWords.editYourEntry') : t('myWords.aWordWorthKeeping')}
           </Type>
           <Chips values={entryTypes} value={draft.type} onSelect={(v) => change('type', v)} />
           {field('displayForm', name + ' expression', draft.type !== 'Word')}
           {language === 'sv' && draft.type === 'Word' && (
             <View style={{ gap: 6 }}>
-              <Type variant="caption">Noun article (optional)</Type>
+              <Type variant="caption">{t('myWords.nounArticleOptional')}</Type>
               <Chips
-                values={['No article', 'en', 'ett'] as const}
+                values={[t('myWords.noArticle'), 'en', 'ett'] as const}
                 value={
                   /^en\s/i.test(draft.displayForm)
                     ? 'en'
                     : /^ett\s/i.test(draft.displayForm)
                       ? 'ett'
-                      : 'No article'
+                      : t('myWords.noArticle')
                 }
                 onSelect={(article) => {
                   const bare = draft.displayForm.replace(/^(en|ett)\s+/i, '');
@@ -200,9 +202,9 @@ function Editor({ language, entry }: { language: LearningLanguage; entry?: Perso
               />
             </View>
           )}
-          {field('english', 'English meaning', draft.type !== 'Word')}
+          {field('english', t('myWords.englishMeaning'), draft.type !== 'Word')}
           <Button
-            label={details ? 'Hide optional details' : 'Add optional details'}
+            label={details ? t('myWords.hideOptionalDetails') : t('myWords.addOptionalDetails')}
             accessibilityState={{ expanded: details }}
             variant="secondary"
             onPress={() => setDetails(!details)}
@@ -211,7 +213,7 @@ function Editor({ language, entry }: { language: LearningLanguage; entry?: Perso
             <>
               {!original && collections.length > 0 && (
                 <>
-                  <Type variant="label">Collections (optional)</Type>
+                  <Type variant="label">{t('myWords.collectionsOptional')}</Type>
                   {collections.map((c) => (
                     <CheckRow
                       key={c.id}
@@ -226,20 +228,20 @@ function Editor({ language, entry }: { language: LearningLanguage; entry?: Perso
                   ))}
                 </>
               )}
-              {field('note', 'Personal note')}
-              {field('context', 'Example or context')}
-              {field('lemma', 'Dictionary form', false)}
-              {field('forms', language === 'fi' ? 'Spoken form' : 'Other forms')}
+              {field('note', t('myWords.personalNote'))}
+              {field('context', t('myWords.exampleOrContext'))}
+              {field('lemma', t('myWords.dictionaryForm'), false)}
+              {field('forms', language === 'fi' ? t('myWords.spokenForm') : t('myWords.otherForms'))}
             </>
           )}
           {!!error && <Type accessibilityRole="alert">{error}</Type>}
           <Button
             haptic="action"
-            label={original ? 'Save changes' : 'Save ' + draft.type.toLowerCase()}
+            label={original ? t('collection.saveChanges') : (t('myWords.save') + " ") + draft.type.toLowerCase()}
             onPress={() => save(false)}
           />
           {!original && (
-            <Button haptic="action" variant="secondary" label="Save and add to study" onPress={() => save(true)} />
+            <Button haptic="action" variant="secondary" label={t('myWords.saveAndAddToStudy')} onPress={() => save(true)} />
           )}
         </>
       )}

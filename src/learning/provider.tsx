@@ -1,3 +1,4 @@
+import { useLocale } from '@/i18n/context';
 import { openLearningStore } from './native';
 import {
   createContext,
@@ -15,9 +16,10 @@ import { LearningStore } from './store';
 
 const Context = createContext<LearningStore | null>(null);
 export function LearningProvider({ children }: PropsWithChildren) {
+  const { t } = useLocale();
   const [attempt, retry] = useState(0);
   const [store, setStore] = useState<LearningStore>();
-  const [error, setError] = useState('');
+  const [error, setError] = useState<'newer' | 'open'>();
   useEffect(() => {
     // React owns the subscription; the native connection belongs to the app.
     let active = true;
@@ -27,11 +29,7 @@ export function LearningProvider({ children }: PropsWithChildren) {
       },
       (failure) => {
         if (active)
-          setError(
-            failure instanceof Error && failure.message.includes('newer app')
-              ? failure.message
-              : 'Your learning data could not be opened. Your saved data is still on this device.',
-          );
+          setError(failure instanceof Error && failure.message.includes('newer app') ? 'newer' : 'open');
       },
     );
     return () => {
@@ -41,18 +39,18 @@ export function LearningProvider({ children }: PropsWithChildren) {
   if (error)
     return (
       <View style={{ flex: 1, justifyContent: 'center', padding: 24, gap: 16 }}>
-        <Type variant="title">Learning data unavailable</Type>
-        <Type accessibilityRole="alert">{error}</Type>
+        <Type variant="title">{t('common.learningDataUnavailable')}</Type>
+        <Type accessibilityRole="alert">{t(error === 'newer' ? 'common.newerDatabase' : 'common.yourLearningDataCouldNotBeOpened')}</Type>
         <Button
-          label="Try again"
+          label={t('action.retry')}
           onPress={() => {
-            setError('');
+            setError(undefined);
             retry((n) => n + 1);
           }}
         />
       </View>
     );
-  if (!store) return <ActivityIndicator accessibilityLabel="Loading saved learning progress" />;
+  if (!store) return <ActivityIndicator accessibilityLabel={t('common.loadingSavedLearningProgress')} />;
   return <Context.Provider value={store}>{children}</Context.Provider>;
 }
 export function useLearning() {

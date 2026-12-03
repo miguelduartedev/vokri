@@ -1,10 +1,11 @@
+import { useLocale } from '@/i18n/context';
 import { useRef, useState } from 'react';
 import { Platform } from 'react-native';
 import { useLanguage } from '@/cards/discover-controls';
 import { PersonalPage } from '@/cards/personal-controls';
 import { fileIssue, saveVocabulary, shareVocabulary } from '@/cards/portability-files';
 import { countLabel, FilePanel } from '@/cards/portability-panel';
-import { languages, type LearningLanguage } from '@/domain/languages';
+import { type LearningLanguage } from '@/domain/languages';
 import { useLearning } from '@/learning/provider';
 import { Button, Type } from '@/ui/primitives';
 
@@ -13,6 +14,7 @@ export default function ExportVocabulary() {
   return language ? <ExportPage key={language} language={language} /> : null;
 }
 function ExportPage({ language }: { language: LearningLanguage }) {
+  const { t, languageName } = useLocale();
   const store = useLearning();
   const [message, setMessage] = useState(''),
     [busy, setBusy] = useState(false);
@@ -21,7 +23,7 @@ function ExportPage({ language }: { language: LearningLanguage }) {
     try {
       return { data: store.vocabularyExport(language) };
     } catch (e) {
-      return { error: fileIssue(e, 'Your vocabulary could not be read. Try again.') };
+      return { error: fileIssue(e, t('portability.yourVocabularyCouldNotBeReadTry')) };
     }
   }
   const [snapshot, setSnapshot] = useState(read);
@@ -36,10 +38,10 @@ function ExportPage({ language }: { language: LearningLanguage }) {
         const name = await saveVocabulary(data);
         if (name) setMessage('Saved ' + name);
       } else if (!(await shareVocabulary(data)))
-        setMessage('Sharing is unavailable on this device.');
+        setMessage(t('portability.sharingIsUnavailableOnThisDevice'));
     } catch {
       setMessage(
-        'The file could not be written or shared. Choose another destination and try again.',
+        t('portability.theFileCouldNotBeWrittenOr'),
       );
     } finally {
       lock.current = false;
@@ -47,39 +49,37 @@ function ExportPage({ language }: { language: LearningLanguage }) {
     }
   }
   return (
-    <PersonalPage title="Export vocabulary" language={languages[language].name}>
-      <Type variant="eyebrow">YOUR LOCAL DATA</Type>
-      <Type variant="display" accessibilityRole="header">
-        Keep a copy.
-      </Type>
-      <Type>Save your personal {languages[language].name} vocabulary and collections.</Type>
+    <PersonalPage title={t('portability.exportVocabulary')} language={languageName(language)}>
+      <Type variant="eyebrow">{t('portability.yourLocalData')}</Type>
+      <Type variant="display" accessibilityRole="header">{t('portability.keepACopy')}</Type>
+      <Type>{t('portability.saveYourPersonal') + " "}{languageName(language)}{" " + t('portability.vocabularyAndCollections')}</Type>
       {data ? (
         <>
           <FilePanel>
-            <Type variant="eyebrow">READY TO EXPORT</Type>
+            <Type variant="eyebrow">{t('portability.readyToExport')}</Type>
             <Type variant="section">
               {countLabel(data.entries, 'personal entry', 'personal entries')}
             </Type>
             <Type>
-              {countLabel(data.types[0], 'word')} · {countLabel(data.types[1], 'phrase')} ·{' '}
-              {countLabel(data.types[2], 'sentence')}
+              {countLabel(data.types[0], 'word')} · {countLabel(data.types[1], t('portability.phrase'))} ·{' '}
+              {countLabel(data.types[2], t('portability.sentence'))}
             </Type>
           </FilePanel>
           <FilePanel>
-            <Type variant="eyebrow">COLLECTIONS</Type>
+            <Type variant="eyebrow">{t('portability.collections')}</Type>
             <Type variant="section">{countLabel(data.collections, 'collection')}</Type>
-            <Type>Includes their vocabulary references.</Type>
+            <Type>{t('portability.includesTheirVocabularyReferences')}</Type>
           </FilePanel>
           <FilePanel>
-            <Type variant="label">Portable JSON file</Type>
+            <Type variant="label">{t('portability.portableJsonFile')}</Type>
             <Type>{data.filename}</Type>
-            <Type>Learning progress, review schedules and app settings are excluded.</Type>
+            <Type>{t('portability.learningProgressReviewSchedulesAndAppSettings')}</Type>
           </FilePanel>
           {Platform.OS === 'android' && (
-            <Button label="Save to folder" disabled={busy} onPress={() => void send(true)} />
+            <Button label={t('backup.saveToFolder')} disabled={busy} onPress={() => void send(true)} />
           )}
           <Button
-            label="Share file"
+            label={t('portability.shareFile')}
             variant={Platform.OS === 'android' ? 'secondary' : 'primary'}
             disabled={busy}
             onPress={() => void send(false)}
@@ -88,7 +88,7 @@ function ExportPage({ language }: { language: LearningLanguage }) {
       ) : (
         <>
           <Type accessibilityRole="alert">{snapshot.error}</Type>
-          <Button label="Try again" onPress={() => setSnapshot(read())} />
+          <Button label={t('action.retry')} onPress={() => setSnapshot(read())} />
         </>
       )}
       {!!message && <Type accessibilityLiveRegion="polite">{message}</Type>}

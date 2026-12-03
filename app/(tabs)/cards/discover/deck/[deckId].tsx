@@ -1,3 +1,5 @@
+import { deckPresentation } from '@/i18n/taxonomy';
+import { useLocale } from '@/i18n/context';
 import { cardsRoutes } from '@/navigation/destinations';
 import { DeckEnrolment } from '@/cards/Enrolment';
 import { Redirect, useLocalSearchParams } from 'expo-router';
@@ -24,6 +26,7 @@ export default function DeckPage() {
   return <DeckContents deck={deck} />;
 }
 function DeckContents({ deck }: { deck: CuratedDeck }) {
+  const { t } = useLocale();
   const open = useOpenWord();
   const { colors } = useTheme();
   const { enrolled } = useInventory(deck.languageId);
@@ -36,15 +39,13 @@ function DeckContents({ deck }: { deck: CuratedDeck }) {
         ListHeaderComponent={
           <View style={{ gap: 12, paddingBottom: 8 }}>
             <BackLink />
-            <Type variant="eyebrow" color={colors.secondary}>
-              CURATED VOCABULARY
-            </Type>
+            <Type variant="eyebrow" color={colors.secondary}>{t('cards.curatedVocabulary')}</Type>
             <Type variant="page" accessibilityRole="header">
-              {deck.title}
+              {deckPresentation(deck, t).title}
             </Type>
-            <Type color={colors.secondary}>{deck.description}</Type>
+            <Type color={colors.secondary}>{deckPresentation(deck, t).description}</Type>
             <DeckEnrolment key={deck.deckId} deck={deck} />
-            <Type variant="eyebrow">IN THIS COLLECTION</Type>
+            <Type variant="eyebrow">{t('cards.inThisCollection')}</Type>
           </View>
         }
         renderItem={({ item }) => (

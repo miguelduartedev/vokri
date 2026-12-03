@@ -150,3 +150,16 @@ it('offers the first Android prompt even when SDK 58 initially reports denied, a
     expect(pending.size).toBe(0);
   } finally { Platform.OS = platform; }
 });
+
+it('replaces its scheduled reminder copy at the same time when App Language changes', async () => {
+  const target = { ...enabled, hour: 8, minute: 25 };
+  await reminders.refresh(target, false, 'en');
+  await reminders.refresh(target, false, 'sv');
+  await Promise.all([reminders.refresh(target, false, 'fi'), reminders.refresh(target, false, 'fi')]);
+  expect([...pending.keys()]).toEqual(['vokri.daily-study']);
+  expect(pending.get('vokri.daily-study')).toMatchObject({
+    content: { title: 'Pieni askel joka päivä.', data: { kind: 'vokri.daily-study' } },
+    trigger: { dateComponents: { hour: 8, minute: 25 } },
+  });
+  expect(api.scheduleNotificationAsync).toHaveBeenCalledTimes(3);
+});

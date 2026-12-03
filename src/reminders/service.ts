@@ -1,3 +1,5 @@
+import { translator } from '../i18n/messages';
+import type { AppLocale } from '../i18n/locale';
 import type { CalendarNotificationTrigger, NotificationRequest, NotificationResponse } from 'expo-notifications';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Platform } from 'react-native';
@@ -6,8 +8,6 @@ import type { DailyReminder } from '../preferences/store';
 const identifier = 'vokri.daily-study';
 const androidPromptKey = 'vokri:device:daily-reminder-permission-requested';
 const channelId = 'daily-study';
-const title = 'A little progress every day.';
-const body = 'Take a few minutes to practise your Finnish or Swedish vocabulary.';
 
 // Loading an unavailable native module must not prevent the learning app from opening.
 function notifications(): typeof import('expo-notifications') {
@@ -19,7 +19,7 @@ function owned(request: NotificationRequest) {
   return request.identifier === identifier || request.content.data?.kind === identifier;
 }
 
-function matches(request: NotificationRequest, desired: DailyReminder, zone?: string) {
+function matches(request: NotificationRequest, desired: DailyReminder, title: string, body: string, zone?: string) {
   // iOS serializes UNCalendarNotificationTrigger with nested dateComponents on readback.
   const trigger = request.trigger as NotificationRequest['trigger'] | CalendarNotificationTrigger;
   if (!trigger || !('type' in trigger)) return false;
@@ -37,7 +37,9 @@ type Status = 'checking' | 'off' | 'scheduled' | 'quiet' | 'denied' | 'unrequest
 // store. Only the first enabled reconciliation per process needs to rearm it.
 let confirmedAndroidAlarm = false;
 
-async function reconcile(desired: DailyReminder, ask: boolean): Promise<Status> {
+async function reconcile(desired: DailyReminder, ask: boolean, locale: AppLocale): Promise<Status> {
+  const { t } = translator(locale);
+  const title = t('reminder.title'), body = t('reminder.body');
   const api = notifications();
   const pending = async () => (await api.getAllScheduledNotificationsAsync()).filter(owned);
   const existing = await pending();
@@ -52,7 +54,7 @@ async function reconcile(desired: DailyReminder, ask: boolean): Promise<Status> 
 
   if (Platform.OS === 'android') {
     const channel = await api.setNotificationChannelAsync(channelId, {
-      name: 'Daily study', importance: api.AndroidImportance.DEFAULT,
+      name: t('reminder.channel'), importance: api.AndroidImportance.DEFAULT,
     });
     if (channel?.importance === api.AndroidImportance.NONE) {
       await cancel();
@@ -83,14 +85,14 @@ async function reconcile(desired: DailyReminder, ask: boolean): Promise<Status> 
   for (const extra of existing.filter(item => item.identifier !== identifier)) {
     await api.cancelScheduledNotificationAsync(extra.identifier);
   }
-  if ((Platform.OS === 'android' && !confirmedAndroidAlarm) || !existing.some(item => matches(item, desired, zone))) {
+  if ((Platform.OS === 'android' && !confirmedAndroidAlarm) || !existing.some(item => matches(item, desired, title, body, zone))) {
     await api.scheduleNotificationAsync({
       identifier, content: { title, body, sound: 'default', data: { kind: identifier, ...(zone && { zone }) } },
       trigger: { type: api.SchedulableTriggerInputTypes.DAILY, hour: desired.hour, minute: desired.minute, channelId },
     });
   }
   const actual = await pending();
-  if (actual.length !== 1 || !matches(actual[0], desired, zone)) throw new Error('Schedule unconfirmed');
+  if (actual.length !== 1 || !matches(actual[0], desired, title, body, zone)) throw new Error('Schedule unconfirmed');
   if (Platform.OS === 'android') confirmedAndroidAlarm = true;
   return quiet ? 'quiet' : 'scheduled';
 }
@@ -110,12 +112,12 @@ export const reminders = {
     listeners.add(listener);
     return () => { listeners.delete(listener); };
   },
-  refresh(desired: DailyReminder, ask = false) {
+  refresh(desired: DailyReminder, ask = false, locale: AppLocale = 'en') {
     const revisionAtRequest = ++revision;
     publish('checking');
     queue = queue.then(async () => {
       let result: Status;
-      try { result = await reconcile(desired, ask); }
+      try { result = await reconcile(desired, ask, locale); }
       catch { result = 'failed'; }
       if (revisionAtRequest === revision) publish(result);
     });

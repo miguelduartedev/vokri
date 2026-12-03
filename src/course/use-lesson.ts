@@ -1,3 +1,4 @@
+import { useLocale } from '../i18n/context';
 import { router } from 'expo-router';
 import { useSyncExternalStore } from 'react';
 import type { LearningLanguage } from '../domain/languages';
@@ -6,6 +7,7 @@ import { extensionExit } from '../domain/course/extension';
 import { useLearning } from '../learning/provider';
 
 export function useLesson(language: LearningLanguage, lessonId?: string) {
+  const { t } = useLocale();
   const store = useLearning();
   useSyncExternalStore(store.subscribe, store.getRevision);
   const unit = lessonId ? resolveLesson(language, lessonId) : store.course.recommended(language);
@@ -14,14 +16,14 @@ export function useLesson(language: LearningLanguage, lessonId?: string) {
     attempt?.status === 'completed'
       ? courseSummaryLabel()
       : attempt
-        ? 'Resume lesson'
-        : 'Start lesson';
+        ? t('course.resumeLesson')
+        : t('course.startLesson');
   function courseSummaryLabel() {
     if (unit.lesson.id === extensionExit.lessonId && store.course.extensionComplete(language))
-      return 'View A1 Extension summary';
+      return t('course.viewExtensionSummary');
     return unit.lesson.id === finalFoundationsLesson(language).lesson.id && store.course.foundationsComplete(language)
-      ? 'View Foundations summary'
-      : 'View lesson summary';
+      ? t('course.viewFoundationsSummary')
+      : t('course.viewLessonSummary');
   }
   const open = (
     caller: 'home' | 'course',

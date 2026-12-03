@@ -1,5 +1,8 @@
+import { translator, type MessageKey } from '@/i18n/messages';
+import type { AppLocale } from '@/i18n/locale';
 import {
   createContext,
+  useCallback,
   useContext,
   useEffect,
   useRef,
@@ -12,7 +15,6 @@ import { Button, Type } from '../ui/primitives';
 import { ThemeProvider, useTheme } from '../ui/theme';
 import { isLoaded } from 'expo-font';
 import type { AppearancePreference, PreferenceStore } from '../preferences/store';
-import { BackupError } from './format';
 import { recoverStartup, restoreBackup, RecoveryBlocked, type Candidate } from './native';
 
 const RestoreContext = createContext<(candidate: Candidate, store: PreferenceStore) => void>(() => {
@@ -23,12 +25,15 @@ type Status = 'checking' | 'ready' | 'restoring' | 'restored' | 'reverted' | 'bl
 function RecoveryPanel({
   status,
   message,
+  locale,
   next,
 }: {
   status: Status;
-  message: string;
+  message?: MessageKey;
+  locale: AppLocale;
   next: () => void;
 }) {
+  const { t } = translator(locale);
   const { colors } = useTheme();
   const busy = status === 'checking' || status === 'restoring';
   return (
@@ -38,51 +43,63 @@ function RecoveryPanel({
         <Type variant="title" accessibilityRole="header">
           {
             {
-              checking: 'Opening Vokri Cards',
+              checking: t('common.openingVokriCards'),
               ready: '',
-              restoring: 'Restoring your backup…',
-              restored: 'Backup restored',
-              reverted: 'Your previous data is ready',
-              blocked: 'Recovery needs attention',
+              restoring: t('backup.restoringYourBackup'),
+              restored: t('backup.backupRestored'),
+              reverted: t('backup.yourPreviousDataIsReady'),
+              blocked: t('backup.recoveryNeedsAttention'),
             }[status]
           }
         </Type>
-        {!!message && <Type accessibilityLiveRegion="polite">{message}</Type>}
+        {!!message && <Type accessibilityLiveRegion="polite">{t(message)}</Type>}
         {!busy && (
-          <Button label={status === 'blocked' ? 'Retry recovery' : 'Continue'} onPress={next} />
+          <Button label={status === 'blocked' ? t('backup.retryRecovery') : t('action.continue')} onPress={next} />
         )}
       </View>
     </SafeAreaView>
   );
 }
-export function RecoveryBoundary({ children, onRecovered }: PropsWithChildren<{ onRecovered?: () => void }>) {
+type RecoveryProps = PropsWithChildren<{
+  onRecovered?: () => void;
+  readLocale?: () => Promise<AppLocale>;
+}>;
+export function RecoveryBoundary({ children, onRecovered, readLocale }: RecoveryProps) {
+  const [locale, setLocale] = useState<AppLocale>('en');
   const [status, setStatus] = useState<Status>('checking'),
-    [message, setMessage] = useState('');
+    [message, setMessage] = useState<MessageKey>();
   const [appearance, setAppearance] = useState<AppearancePreference>('system');
   const opening = useRef<ReturnType<typeof recoverStartup> | null>(null),
     restoring = useRef(false);
-  function check(retry = false) {
+  const check = useCallback((retry = false) => {
     opening.current ??= recoverStartup(retry);
     void opening.current
       .then(
         (result) => {
           if (result === 'rolledBack') {
-            setMessage('An interrupted restoration was rolled back.');
+            setMessage('backup.anInterruptedRestorationWasRolledBack');
             setStatus('reverted');
           } else setStatus(result === 'committed' ? 'restored' : 'ready');
         },
         () => {
-          setMessage('Your recovery data is retained. Check available device storage and retry.');
+          setMessage('backup.yourRecoveryDataIsRetainedCheckAvailable');
           setStatus('blocked');
         },
       )
       .finally(() => {
         opening.current = null;
       });
-  }
-  useEffect(() => {
-    check();
   }, []);
+  useEffect(() => { check(); }, [check]);
+  useEffect(() => {
+    if (!readLocale || status === 'checking' || status === 'ready' || status === 'restoring') return;
+    let active = true;
+    void readLocale().then(
+      (storedLocale) => { if (active && !restoring.current) setLocale(storedLocale); },
+      () => undefined,
+    );
+    return () => { active = false; };
+  }, [readLocale, status]);
   useEffect(() => {
     if (status === 'ready') return;
     const subscription = BackHandler.addEventListener('hardwareBackPress', () => true);
@@ -96,25 +113,28 @@ export function RecoveryBoundary({ children, onRecovered }: PropsWithChildren<{ 
     if (restoring.current) return;
     restoring.current = true;
     const current = preferences.getSnapshot();
-    if (current.status === 'ready') setAppearance(current.preferences.appearance);
-    setMessage('Keep Vokri Cards open while it verifies your data.');
+    if (current.status === 'ready') {
+      setAppearance(current.preferences.appearance);
+      setLocale(current.preferences.appLocale ?? 'en');
+    }
+    setMessage('backup.keepVokriCardsOpenWhileItVerifies');
     setStatus('restoring');
     void restoreBackup(candidate, preferences)
       .then(
         () => {
           setAppearance(candidate.header.preferences?.appearance ?? 'system');
-          setMessage('Your vocabulary, study history and preferences are ready.');
+          setLocale((candidate.header.preferences && 'appLocale' in candidate.header.preferences
+            ? candidate.header.preferences.appLocale : undefined) ?? 'en');
+          setMessage('backup.yourVocabularyStudyHistoryAndPreferencesAre');
           setStatus('restored');
         },
         (error) => {
           if (error instanceof RecoveryBlocked) {
-            setMessage(error.message);
+            setMessage('backup.yourRecoveryDataIsRetainedCheckAvailable');
             setStatus('blocked');
           } else {
             setMessage(
-              error instanceof BackupError
-                ? error.message
-                : 'Restoration could not finish. Your previous installation is available.',
+              'backup.restorationCouldNotFinishYourPreviousInstallation',
             );
             setStatus('reverted');
           }
@@ -134,10 +154,11 @@ export function RecoveryBoundary({ children, onRecovered }: PropsWithChildren<{ 
       <RecoveryPanel
         status={status}
         message={message}
+        locale={locale}
         next={() => {
           if (status === 'blocked') {
             setStatus('checking');
-            setMessage('');
+            setMessage(undefined);
             check(true);
           } else setStatus('ready');
         }}

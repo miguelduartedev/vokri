@@ -1,3 +1,4 @@
+import { useLocale } from '@/i18n/context';
 import { cardsRoutes } from '@/navigation/destinations';
 import { useEffect, useRef, useState } from 'react';
 import { BackHandler } from 'react-native';
@@ -7,12 +8,12 @@ import { useLanguage } from '@/cards/discover-controls';
 import { PersonalPage } from '@/cards/personal-controls';
 import { ImportDecisions, unresolved } from '@/cards/import-decisions';
 import { fileIssue, pickVocabulary } from '@/cards/portability-files';
-import { languages } from '@/domain/languages';
 import { useLearning } from '@/learning/provider';
 import { freshChoices, StalePreview, type ImportPreview } from '@/learning/portability';
 import { Button, Type } from '@/ui/primitives';
 
 export default function ImportVocabulary() {
+  const { t, languageName } = useLocale();
   const language = useLanguage(),
     store = useLearning();
   const [picked, setPicked] = useState<Awaited<ReturnType<typeof pickVocabulary>>>(null);
@@ -41,7 +42,7 @@ export default function ImportVocabulary() {
       setStale(false);
       setReview(false);
     } catch (e) {
-      setError(fileIssue(e, 'Your vocabulary could not be read. Try the preview again.'));
+      setError(fileIssue(e, t('portability.yourVocabularyCouldNotBeReadTry2')));
     }
   }
   async function select() {
@@ -57,7 +58,7 @@ export default function ImportVocabulary() {
       }
     } catch (e) {
       setError(
-        fileIssue(e, 'The file could not be read. Choose a local vocabulary file and try again.'),
+        fileIssue(e, t('portability.theFileCouldNotBeReadChoose')),
       );
     } finally {
       lock.current = false;
@@ -78,15 +79,15 @@ export default function ImportVocabulary() {
       setError(
         e instanceof StalePreview
           ? e.message
-          : 'The import could not be saved. All changes were rolled back. You can retry.',
+          : t('portability.theImportCouldNotBeSavedAll'),
       );
     } finally {
       setBusy(false);
     }
   }
   if (!language) return null;
-  const target = picked?.document.learningLanguage ?? language,
-    name = languages[target].name;
+  const target = picked?.document.learningLanguage ?? language;
+  const name = languageName(target);
   const pending = preview ? unresolved(preview, choices) : 0;
   const issues = preview
     ? preview.summary.identityConflicts +
@@ -106,35 +107,31 @@ export default function ImportVocabulary() {
     <PersonalPage
       key={result ? 'complete' : preview ? 'preview' : 'pick'}
       onBack={() => router.dismissTo('/settings')}
-      title="Import vocabulary"
+      title={t('portability.importVocabulary')}
       language={name}
     >
       {!!error && <Type accessibilityRole="alert">{error}</Type>}
       {result ? (
         <>
-          <Type variant="eyebrow">IMPORT COMPLETE</Type>
+          <Type variant="eyebrow">{t('portability.importComplete')}</Type>
           <Type variant="display" accessibilityRole="header">
             {result.entriesAdded + result.collectionsAdded + result.membershipsAdded
-              ? 'Vocabulary imported.'
-              : 'No additions needed.'}
+              ? t('portability.vocabularyImported')
+              : t('portability.noAdditionsNeeded')}
           </Type>
           <FilePanel>
-            <Type variant="section">{name} vocabulary</Type>
+            <Type variant="section">{t('portability.languageVocabulary', { language: name })}</Type>
             <Type>
-              {countLabel(result.entriesAdded, 'entry', 'entries')} added · {result.entriesReused}{' '}
-              reused · {result.entriesSkipped} skipped
-            </Type>
+              {countLabel(result.entriesAdded, 'entry', 'entries')}{" " + t('portability.added') + " "}{result.entriesReused}{' '}{t('portability.reused') + " "}{result.entriesSkipped}{" " + t('portability.skipped')}</Type>
             <Type>
-              {countLabel(result.collectionsAdded, 'collection', 'collections')} created ·{' '}
-              {result.collectionsReused} reused · {result.collectionsSkipped} skipped
-            </Type>
+              {countLabel(result.collectionsAdded, 'collection', 'collections')}{" " + t('portability.created')}{' '}
+              {result.collectionsReused}{" " + t('portability.reused') + " "}{result.collectionsSkipped}{" " + t('portability.skipped')}</Type>
             <Type>
-              {countLabel(result.membershipsAdded, 'membership', 'memberships')} added ·{' '}
-              {result.membershipsSkipped} skipped
-            </Type>
+              {countLabel(result.membershipsAdded, 'membership', 'memberships')}{" " + t('portability.added')}{' '}
+              {result.membershipsSkipped}{" " + t('portability.skipped')}</Type>
           </FilePanel>
           <Button
-            label={target === language ? 'Open My Words' : 'Back to Settings'}
+            label={target === language ? t('portability.openMyWords') : t('portability.backToSettings')}
             onPress={() =>
               target === language ? router.dismissTo(cardsRoutes.myWords) : router.dismissTo('/settings')
             }
@@ -142,12 +139,10 @@ export default function ImportVocabulary() {
         </>
       ) : preview && picked ? (
         <>
-          <Type variant="eyebrow">IMPORT PREVIEW</Type>
-          <Type variant="display" accessibilityRole="header">
-            Review before you add.
-          </Type>
+          <Type variant="eyebrow">{t('portability.importPreview')}</Type>
+          <Type variant="display" accessibilityRole="header">{t('portability.reviewBeforeYouAdd')}</Type>
           <FilePanel>
-            <Type variant="eyebrow">YOUR FILE</Type>
+            <Type variant="eyebrow">{t('portability.yourFile')}</Type>
             <Type variant="label">{picked.name}</Type>
             <Type>
               {name} · {countLabel(preview.summary.entries, 'entry', 'entries')} ·{' '}
@@ -156,7 +151,7 @@ export default function ImportVocabulary() {
             </Type>
           </FilePanel>
           <FilePanel>
-            <Type variant="section">Ready to import</Type>
+            <Type variant="section">{t('portability.readyToImport')}</Type>
             <Type>
               {countLabel(preview.summary.newEntries, 'new entry', 'new entries')} ·{' '}
               {countLabel(
@@ -165,11 +160,11 @@ export default function ImportVocabulary() {
                 'matching identities',
               )}
             </Type>
-            <Type>New entries are saved in My Words. You can enrol them later.</Type>
+            <Type>{t('portability.newEntriesAreSavedInMyWords')}</Type>
           </FilePanel>
           {issues > 0 && (
             <FilePanel>
-              <Type variant="section">Requires attention</Type>
+              <Type variant="section">{t('portability.requiresAttention')}</Type>
               <Type>
                 {countLabel(preview.summary.possibleDuplicates, 'similar entry', 'similar entries')}{' '}
                 ·{' '}
@@ -186,7 +181,7 @@ export default function ImportVocabulary() {
                 )}
               </Type>
               <Button
-                label={'Review matches · ' + pending + ' remaining'}
+                label={(t('portability.reviewMatches') + " ") + pending + (" " + t('portability.remaining'))}
                 variant="secondary"
                 onPress={() => setReview(true)}
               />
@@ -194,8 +189,8 @@ export default function ImportVocabulary() {
           )}
           {!!preview.missing.size && (
             <FilePanel>
-              <Type variant="section">Unavailable curated vocabulary</Type>
-              <Type>{preview.missingEdges.length} memberships refer to unavailable items.</Type>
+              <Type variant="section">{t('portability.unavailableCuratedVocabulary')}</Type>
+              <Type>{preview.missingEdges.length}{" " + t('portability.membershipsReferToUnavailableItems')}</Type>
               {preview.missingEdges.slice(0, edgeLimit).map((m) => (
                 <Type key={JSON.stringify([m.collectionId, m.wordId])}>
                   {preview.doc.collections.find((c) => c.collectionId === m.collectionId)?.name} ·{' '}
@@ -204,7 +199,7 @@ export default function ImportVocabulary() {
               ))}
               {preview.missingEdges.length > edgeLimit && (
                 <Button
-                  label="Show more references"
+                  label={t('portability.showMoreReferences')}
                   variant="secondary"
                   onPress={() => setEdgeLimit((n) => n + 5)}
                 />
@@ -212,8 +207,8 @@ export default function ImportVocabulary() {
               <Button
                 label={
                   choices.skipMissing
-                    ? 'Unavailable references will be skipped'
-                    : 'Skip unavailable references'
+                    ? t('portability.unavailableReferencesWillBeSkipped')
+                    : t('portability.skipUnavailableReferences')
                 }
                 variant="secondary"
                 onPress={() => update({ ...choices, skipMissing: !choices.skipMissing })}
@@ -221,46 +216,40 @@ export default function ImportVocabulary() {
             </FilePanel>
           )}
           {stale ? (
-            <Button label="Refresh preview" onPress={() => inspect(picked)} />
+            <Button label={t('portability.refreshPreview')} onPress={() => inspect(picked)} />
           ) : (
             <Button
-              label={busy ? 'Importing…' : 'Confirm import'}
+              label={busy ? t('portability.importing') : t('portability.confirmImport')}
               disabled={busy || !!pending || (!!preview.missing.size && !choices.skipMissing)}
               onPress={() => void confirm()}
             />
           )}
           <Button
-            label="Cancel import"
+            label={t('portability.cancelImport')}
             variant="secondary"
             onPress={() => router.dismissTo('/settings')}
           />
         </>
       ) : picked ? (
         <>
-          <Type variant="display">Import into {name}?</Type>
+          <Type variant="display">{t('portability.importInto') + " "}{name}?</Type>
           <Type>
-            {picked.name} contains {name} vocabulary. Your current learning language is{' '}
-            {languages[language].name}.
+            {t('portability.languageMismatch', { file: picked.name, source: name, target: languageName(language) })}
           </Type>
-          <Button label={'Preview ' + name + ' vocabulary'} onPress={() => inspect(picked)} />
+          <Button label={(t('portability.preview') + " ") + name + ' vocabulary'} onPress={() => inspect(picked)} />
           <Button
-            label="Cancel import"
+            label={t('portability.cancelImport')}
             variant="secondary"
             onPress={() => router.dismissTo('/settings')}
           />
         </>
       ) : (
         <>
-          <Type variant="eyebrow">VOCABULARY IMPORT</Type>
-          <Type variant="display" accessibilityRole="header">
-            Bring your words.
-          </Type>
-          <Type>
-            Choose a Vokri Cards vocabulary file. You can review its entries, collections and
-            possible matches before saving.
-          </Type>
+          <Type variant="eyebrow">{t('portability.vocabularyImport')}</Type>
+          <Type variant="display" accessibilityRole="header">{t('portability.bringYourWords')}</Type>
+          <Type>{t('portability.chooseAVokriCardsVocabularyFileYou')}</Type>
           <Button
-            label={busy ? 'Opening file…' : 'Choose JSON file'}
+            label={busy ? t('portability.openingFile') : t('portability.chooseJsonFile')}
             disabled={busy}
             onPress={() => void select()}
           />

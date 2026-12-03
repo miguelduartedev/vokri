@@ -1,3 +1,5 @@
+import { useLocale } from '@/i18n/context';
+import { coursePresentation, stageName } from '@/i18n/education';
 import { reviewBatchSize } from '../domain/learning/review';
 import { TodaysLearning } from '../learning/time/Today';
 import { router, useNavigation } from 'expo-router';
@@ -8,7 +10,7 @@ import { useDailyLearning, localDueTime } from '../cards/use-daily-learning';
 import { openStudy, useLearningAction } from '../cards/study-controls';
 import { a2FoundationsPlan, courseUnits, courseLessons, lessonNumber, openingUnit } from '../domain/course';
 import { extensionExit } from '../domain/course/extension';
-import { languages, type LearningLanguage } from '../domain/languages';
+import { type LearningLanguage } from '../domain/languages';
 import { useLearning } from '../learning/provider';
 import { courseWordsRoute, lessonPreview } from '../navigation/destinations';
 import { ActionRow, ShellPage } from '../ui/CoursePage';
@@ -17,15 +19,9 @@ import { useTheme } from '../ui/theme';
 
 import { useLesson } from './use-lesson';
 
-function publishedUnits(count: number, planned: number) {
-  return `${count} ${count === 1 ? 'unit' : 'units'} published · ${planned} units planned`;
-}
-
-function words(n: number) {
-  return n + (n === 1 ? ' word' : ' words');
-}
-
 function DailyPage({ language, area }: { language: LearningLanguage; area: 'home' | 'review' }) {
+  const { t, locale, languageName } = useLocale();
+  const words = (count: number) => t('count.words', { count });
   const { colors } = useTheme();
   const navigation = useNavigation<{ navigate(name: 'cards'): void }>();
   const store = useLearning();
@@ -48,15 +44,16 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
           { mode: active.mode, started: current ? undefined : active.id, caller: area },
         );
     });
-  const sessionLabel = session?.phase === 'completed' ? 'View session summary' : 'Resume session';
-  const reviewLabel = 'Review ' + words(dueWords);
-  const { name } = languages[language];
-  const scope = (area + '   /   ' + name).toUpperCase();
+  const sessionLabel = session?.phase === 'completed' ? t('myWords.viewSessionSummary') : t('myWords.resumeSession');
+  const reviewLabel = t('course.dailyReview', { words: words(dueWords) });
+  const name = languageName(language);
+  const presentation = coursePresentation(unit, locale);
+  const scope = t('course.cardScope', { area: t(`nav.${area}`), language: name }).toUpperCase();
   const [details, setDetails] = useState(false);
   const empty = !dueWords && !session;
   if (area === 'review') {
     const batch = session ? store.cards(session.id).filter((c) => !c.skipped) : [];
-    const mode = session?.mode === 'learn_new' ? 'Learn New' : 'Review';
+    const mode = session?.mode === 'learn_new' ? t('cards.learnNew') : t('nav.review');
     const contextual = session?.mode === 'review_due' && details ? store.contextualReview(session.id) : [];
     const objectiveAttempts = contextual.filter(({ receipt }) => receipt).length;
     return (
@@ -68,25 +65,23 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
           <Type variant="display" accessibilityRole="header">
             {empty
               ? introduced || nextDueAt
-                ? 'You’re all caught up.'
-                : 'Your first review.'
-              : 'Scheduled review.'}
+                ? t('course.youReAllCaughtUp')
+                : t('course.yourFirstReview')
+              : t('course.scheduledReview')}
           </Type>
         </View>
         {empty ? (
           <View style={{ gap: 20 }}>
             <Type>
               {nextDueAt
-                ? 'Next review · ' + localDueTime(nextDueAt)
-                : 'Study a new word in Cards to schedule a review.'}
+                ? t('cards.nextReviewAt', { date: localDueTime(nextDueAt, locale) })
+                : t('course.studyANewWordInCardsTo')}
             </Type>
-            <Button label="Open Cards" onPress={openCards} />
+            <Button label={t('course.openCards')} onPress={openCards} />
           </View>
         ) : (
           <Surface style={{ backgroundColor: colors.action, gap: 14 }}>
-            <Type variant="eyebrow" color={colors.onAction}>
-              DUE NOW
-            </Type>
+            <Type variant="eyebrow" color={colors.onAction}>{t('course.dueNow')}</Type>
             <Type variant="display" color={colors.onAction}>
               {words(dueWords)}
             </Type>
@@ -94,13 +89,13 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
               {session
                 ? mode +
                   (session.phase === 'completed'
-                    ? ' · Your session summary is ready.'
-                    : ' · Your session is in progress.')
-                : name + ' vocabulary ready to revisit.'}
+                    ? (" " + t('course.yourSessionSummaryIsReady'))
+                    : (" " + t('course.yourSessionIsInProgress')))
+                : t('course.dailyReady', { language: name })}
             </Type>
             <Button
               variant="secondary"
-              label={session ? sessionLabel : 'Start review'}
+              label={session ? sessionLabel : t('cards.startReview')}
               onPress={openSession}
             />
           </Surface>
@@ -108,42 +103,38 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
         {!empty && (
           <View>
             <ActionRow
-              title="Session details"
+              title={t('course.sessionDetails')}
               expanded={details}
               onPress={() => setDetails(!details)}
             />
             {details && (
               <View style={{ paddingVertical: 12, gap: 8 }}>
                 <Type>
-                  {due.length} directional {due.length === 1 ? 'card' : 'cards'} due across{' '}
-                  {words(dueWords)}.
+                  {t('course.directionalDue', { count: due.length, words: words(dueWords) })}
                 </Type>
                 {session ? (
                   <Type>
-                    {mode} batch · {batch.filter((c) => c.pass === 'first' && c.rating).length + objectiveAttempts} of{' '}
-                    {batch.filter((c) => c.pass === 'first').length} first-pass {contextual.length ? 'directions attempted' : 'cards rated'}.{' '}
-                    {batch.filter((c) => c.pass === 'revisit' && c.rating).length} optional revisits
-                    rated.
-                  </Type>
+                    {t(contextual.length ? 'course.batchAttempted' : 'course.batchRated', {
+                      mode, count: batch.filter((c) => c.pass === 'first' && c.rating).length + objectiveAttempts,
+                      total: batch.filter((c) => c.pass === 'first').length,
+                    })}{' '}{t('course.revisitsRated', { count: batch.filter((c) => c.pass === 'revisit' && c.rating).length })}</Type>
                 ) : (
-                  <Type>
-                    Each card asks in one direction. Your next batch contains up to{' '}
-                    {reviewBatchSize} cards.
-                  </Type>
+                  <Type>{t('course.eachCardAsksInOneDirectionYour')}{' '}
+                    {reviewBatchSize}{" " + t('course.cards2')}</Type>
                 )}
               </View>
             )}
           </View>
         )}
-        {!empty && <ActionRow title="Vocabulary in Cards" onPress={openCards} />}
+        {!empty && <ActionRow title={t('course.vocabularyInCards')} onPress={openCards} />}
         {!!error && <Type accessibilityRole="alert">{error}</Type>}
       </ShellPage>
     );
   }
   const activeLesson = attempt?.status === 'active';
   const stageLabel = unit.stageId === 'stage.a1-foundations' && store.course.foundationsComplete(language)
-    ? 'A1 FOUNDATIONS COMPLETE'
-    : unit.lesson.id === extensionExit.lessonId && store.course.extensionComplete(language) ? 'A1 EXTENSION COMPLETE' : null;
+    ? t('course.a1FoundationsComplete')
+    : unit.lesson.id === extensionExit.lessonId && store.course.extensionComplete(language) ? t('course.a1ExtensionComplete') : null;
   const showA2 = unit.stageId === a2FoundationsPlan.stageId;
   const preferLesson =
     activeLesson &&
@@ -157,11 +148,11 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
   const openLesson = () => run(() => open('home'));
   const title = preferCards
     ? session.phase === 'completed'
-      ? 'Session complete.'
-      : 'Pick up where you left off.'
+      ? t('cards.sessionComplete')
+      : t('cards.pickUpWhereYouLeftOff')
     : preferDue
-      ? words(dueWords) + ' to revisit.'
-      : lesson.title;
+      ? words(dueWords) + (" " + t('course.toRevisit'))
+      : presentation.title;
   return (
     <ShellPage language={language}>
       <View style={{ gap: 6 }}>
@@ -169,26 +160,26 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
           {scope}
         </Type>
         <Type variant="display" accessibilityRole="header">
-          {enrolled || attempt ? 'Welcome back.' : 'Welcome.'}
+          {enrolled || attempt ? t('course.welcomeBack') : 'Welcome.'}
         </Type>
       </View>
       <Surface>
         <Type variant="eyebrow" color={colors.secondary}>
           {preferCards
-            ? 'YOUR CARDS SESSION'
+            ? t('course.yourCardsSession')
             : preferDue
-              ? 'SCHEDULED REVIEW'
+              ? t('cards.scheduledReview')
               : activeLesson
-                ? 'IN PROGRESS'
+                ? t('course.inProgress')
                 : stageLabel
                   ? stageLabel
                   : attempt
-                  ? 'UNIT ' + lessonNumber(unit).unit + ' COMPLETE'
+                  ? (t('course.unit') + " ") + lessonNumber(unit).unit + ' COMPLETE'
                   : done.size
-                    ? 'NEXT LESSON'
-                    : 'FIRST LESSON'}
+                    ? t('course.nextLesson')
+                    : t('course.firstLesson')}
         </Type>
-        {showA2 && !preferCards && !preferDue && <Type color={colors.secondary}>{unit.stageTitle}</Type>}
+        {showA2 && !preferCards && !preferDue && <Type color={colors.secondary}>{stageName(unit, t)}</Type>}
         <Type variant="page">
           {attempt?.status === 'completed' && !preferCards && !preferDue ? unit.unitTitle : title}
         </Type>
@@ -196,7 +187,7 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
           {preferCards
             ? name + ' flashcards'
             : preferDue
-              ? name + ' vocabulary from your study queue.'
+              ? name + (" " + t('course.vocabularyFromYourStudyQueue'))
               : attempt?.status === 'completed'
                 ? lesson.completion.body
                 : lesson.objective}
@@ -209,19 +200,19 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
       <TodaysLearning />
       <View>
         {preferLesson && session && (
-          <ActionRow title={sessionLabel} detail={name + ' flashcards'} onPress={openSession} />
+          <ActionRow title={sessionLabel} detail={name + (" " + t('course.flashcards'))} onPress={openSession} />
         )}
         {(preferCards || preferDue) && (
-          <ActionRow title={lessonLabel} detail={lesson.title} onPress={openLesson} />
+          <ActionRow title={lessonLabel} detail={presentation.title} onPress={openLesson} />
         )}
-        <ActionRow title="Cards" detail={words(enrolled) + ' in study'} onPress={openCards} />
+        <ActionRow title={t('nav.cards')} detail={words(enrolled) + (" " + t('collection.inStudy'))} onPress={openCards} />
         <ActionRow
-          title="Vocabulary review"
-          detail={dueWords ? words(dueWords) + ' due' : 'Nothing due'}
+          title={t('cards.vocabularyReview')}
+          detail={dueWords ? words(dueWords) + (" " + t('myWords.due')) : t('course.nothingDue')}
           onPress={() => router.navigate('/review')}
         />
         {!attempt && !done.size && (
-          <ActionRow title="Preview lesson" detail={lesson.title} onPress={preview} />
+          <ActionRow title={t('course.previewLesson')} detail={presentation.title} onPress={preview} />
         )}
       </View>
       {!!error && <Type accessibilityRole="alert">{error}</Type>}
@@ -242,6 +233,7 @@ export function Course() {
   return language && <CourseOverview language={language} />;
 }
 function CourseOverview({ language }: { language: LearningLanguage }) {
+  const { t, locale, languageName } = useLocale();
   const { colors } = useTheme();
   const { unit, label, open } = useLesson(language);
   const { run, error } = useLearningAction();
@@ -249,12 +241,13 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
   const groups = courseUnits(language),
     done = course.completed(language);
   const position = lessonNumber(unit);
+  const presentation = coursePresentation(unit, locale);
   const complete = groups[position.unit - 1].lessons.every((u) => done.has(u.lesson.id));
   const foundationsComplete = course.foundationsComplete(language);
   const extensionComplete = course.extensionComplete(language);
   const stageLabel = unit.stageId === 'stage.a1-foundations' && foundationsComplete
-    ? 'A1 FOUNDATIONS COMPLETE'
-    : unit.lesson.id === extensionExit.lessonId && extensionComplete ? 'A1 EXTENSION COMPLETE' : null;
+    ? t('course.a1FoundationsComplete')
+    : unit.lesson.id === extensionExit.lessonId && extensionComplete ? t('course.a1ExtensionComplete') : null;
   const extensionUnits = groups.filter((group) => group.stageId === 'stage.a1-everyday').length;
   const a2Units = groups.filter((group) => group.stageId === a2FoundationsPlan.stageId);
   const a2CompletedCount = a2Units.flatMap(({ lessons }) => lessons).filter(({ lesson }) => done.has(lesson.id)).length;
@@ -263,14 +256,14 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
     <ShellPage language={language}>
       <View style={{ gap: 6 }}>
         <Type variant="eyebrow" color={colors.secondary}>
-          {'YOUR COURSE   /   ' + languages[language].name.toUpperCase()}
+          {(t('course.yourCourse') + "   ") + languageName(language).toUpperCase()}
         </Type>
         <Type variant="display" accessibilityRole="header">
-          {hasExtension ? 'Swedish course.' : unit.stageTitle + '.'}
+          {hasExtension ? t('course.swedishCourse') : stageName(unit, t) + '.'}
         </Type>
         <Type color={colors.secondary}>
-          {a2Units.length ? 'A1 Foundations, A1 Extension and A2 Foundations'
-            : hasExtension ? 'Foundations and A1 Extension' : unit.foundationsUnits + ' units of everyday ' + languages[language].name + '.'}
+          {a2Units.length ? t('course.a1FoundationsA1ExtensionAndA2Foundations')
+            : hasExtension ? t('course.foundationsAndA1Extension') : t('course.everydayUnits', { count: unit.foundationsUnits, language: languageName(language) })}
         </Type>
       </View>
       <Surface>
@@ -278,21 +271,19 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
           {stageLabel
             ? stageLabel
             : complete
-            ? 'UNIT ' + position.unit + ' COMPLETE'
-            : 'UNIT ' + String(position.unit).padStart(2, '0')}
+            ? t('course.unitComplete', { position: position.unit }).toUpperCase()
+            : t('course.unitPosition', { position: String(position.unit).padStart(2, '0') }).toUpperCase()}
         </Type>
-        {hasExtension && <Type color={colors.secondary}>{unit.stageTitle}</Type>}
+        {hasExtension && <Type color={colors.secondary}>{stageName(unit, t)}</Type>}
         <Type variant="page">{unit.unitTitle}</Type>
-        <Type>{stageLabel ? unit.lesson.completion.body : unit.lesson.objective}</Type>
-        <Type variant="caption">
-          Lesson {position.unit}.{position.lesson} · {unit.lesson.title} ·{' '}
-          {[...new Set(unit.lesson.minutes)].join('–')} min
-        </Type>
+        <Type>{stageLabel ? presentation.completion : presentation.objective}</Type>
+        <Type variant="caption">{t('course.lessonPosition', { position: position.unit + '.' + position.lesson,
+          title: presentation.title, minutes: [...new Set(unit.lesson.minutes)].join('–') })}</Type>
         <Button label={label} onPress={() => run(() => open('course'))} />
         {unit === openingUnit(language) && (
           <Button
             variant="secondary"
-            label="Preview lesson"
+            label={t('course.previewLesson')}
             onPress={() => router.push(lessonPreview(language, unit.lesson.id, 'course'))}
           />
         )}
@@ -301,41 +292,41 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
         <View key={group.unitId}>
           {hasExtension && groups[unitIndex - 1]?.stageId !== group.stageId && (
             <View style={{ gap: 6, marginBottom: 16 }}>
-              <Type variant="section" accessibilityRole="header">{group.stageTitle}</Type>
+              <Type variant="section" accessibilityRole="header">{stageName(group.lessons[0], t)}</Type>
               <Type color={colors.secondary}>
                 {group.stageId === 'stage.a1-foundations'
-                  ? foundationsComplete ? 'Stage complete' : unit.foundationsUnits + ' units'
+                  ? foundationsComplete ? t('course.stageComplete') : t('course.unitsCount', { count: unit.foundationsUnits })
                   : group.stageId === a2FoundationsPlan.stageId
-                    ? publishedUnits(a2Units.length, a2FoundationsPlan.units)
-                    : extensionComplete ? 'Stage complete · ' + extensionExit.lessons + ' lessons'
-                      : publishedUnits(extensionUnits, extensionExit.units)}
+                    ? t('course.publishedUnits', { count: a2Units.length, planned: a2FoundationsPlan.units })
+                    : extensionComplete ? t('course.stageCompleteCount', { count: extensionExit.lessons })
+                      : t('course.publishedUnits', { count: extensionUnits, planned: extensionExit.units })}
               </Type>
               {group.stageId === a2FoundationsPlan.stageId && (
-                <Type color={colors.secondary}>{a2CompletedCount} of {a2FoundationsPlan.lessons} planned lessons complete</Type>
+                <Type color={colors.secondary}>{t('course.plannedLessons', { count: a2CompletedCount, total: a2FoundationsPlan.lessons })}</Type>
               )}
             </View>
           )}
           <Type variant="eyebrow">
             {group.unitTitle.toUpperCase()} ·{' '}
-            {group.lessons.filter((u) => done.has(u.lesson.id)).length} OF {group.lessons.length}{' '}
-            LESSONS COMPLETE
-          </Type>
-          {group.lessons.map(({ lesson }, i) => {
+            {t('course.lessonsCompleted', { count: group.lessons.filter((u) => done.has(u.lesson.id)).length, total: group.lessons.length }).toUpperCase()}</Type>
+          {group.lessons.map((entry, i) => {
+            const { lesson } = entry;
+            const { title } = coursePresentation(entry, locale);
             const current = course.current(language, lesson.id);
             const eligible = lesson.prerequisites.every((id) => done.has(id));
             const status =
               current?.status === 'active'
-                ? 'In progress'
+                ? t('course.inProgress2')
                 : done.has(lesson.id)
-                  ? 'Completed'
+                  ? t('course.completed')
                   : eligible
-                    ? 'Available'
-                    : 'Locked';
-            const detail = 'Lesson ' + (unitIndex + 1) + '.' + (i + 1) + ' · ' + status;
+                    ? t('course.available')
+                    : t('course.locked');
+            const detail = t('course.lessonStatus', { position: (unitIndex + 1) + '.' + (i + 1), status });
             return eligible ? (
               <ActionRow
                 key={lesson.id}
-                title={lesson.title}
+                title={title}
                 detail={detail}
                 onPress={() => run(() => open('course', lesson.id))}
               />
@@ -346,13 +337,13 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
                 accessibilityState={{ disabled: true }}
                 style={{ paddingVertical: 12, borderBottomWidth: 1, borderColor: colors.border }}
               >
-                <Type variant="label">{lesson.title}</Type>
+                <Type variant="label">{title}</Type>
                 <Type variant="caption">{detail}</Type>
               </View>
             );
           })}
           <ActionRow
-            title="Course vocabulary"
+            title={t('cards.courseVocabulary')}
             detail={group.unitTitle}
             onPress={() => router.push(courseWordsRoute(language, group.unitId, 'course'))}
           />
@@ -360,8 +351,8 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
       ))}
       <View>
         <ActionRow
-          title="Your progress"
-          detail="Practical learning and study time"
+          title={t('course.yourProgress')}
+          detail={t('course.practicalLearningAndStudyTime')}
           onPress={() => router.push('/progress')}
         />
       </View>

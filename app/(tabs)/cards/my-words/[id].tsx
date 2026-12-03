@@ -1,3 +1,4 @@
+import { useLocale } from '@/i18n/context';
 import { cardsRoutes } from '@/navigation/destinations';
 import { useActionAlert } from '@/ui/alert';
 import { useSaveConfirmation } from '@/feedback/haptics';
@@ -22,6 +23,7 @@ export default function DetailRoute() {
   );
 }
 function Detail({ language, id }: { language: LearningLanguage; id: string }) {
+  const { t } = useLocale();
   const alert = useActionAlert();
   const confirmSave = useSaveConfirmation();
   const store = useCollectionStore(),
@@ -59,12 +61,12 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
   );
   const remove = () =>
     alert(
-      'Delete collection?',
-      'This removes the collection and its memberships. Your vocabulary, ratings and review dates stay saved.',
+      t('myWords.deleteCollection'),
+      t('myWords.thisRemovesTheCollectionAndItsMemberships'),
       [
-        { text: 'Cancel', style: 'cancel' },
+        { text: t('myWords.cancel'), style: 'cancel' },
         {
-          text: 'Delete collection',
+          text: t('myWords.deleteCollection2'),
           style: 'destructive',
           onPress: () =>
             run(() => {
@@ -84,15 +86,15 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
         ListHeaderComponent={
           <View style={{ gap: 12 }}>
 
-            <Type variant="eyebrow">YOUR COLLECTIONS</Type>
+            <Type variant="eyebrow">{t('myWords.yourCollections')}</Type>
             <Type variant="display" accessibilityRole="header">
               {collection.name}
             </Type>
             {!!collection.description && <Type>{collection.description}</Type>}
             <MyWordsSections collections />
             <SectionAction
-              title="Collection items"
-              label="Add items"
+              title={t('myWords.collectionItems')}
+              label={t('myWords.addItems')}
               onPress={() =>
                 router.push({
                   pathname: '/collection/picker',
@@ -102,26 +104,25 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
             />
             {!!members.length && (
               <>
-                <Field label="Search this collection" value={query} onChangeText={setQuery} />
+                <Field label={t('myWords.searchThisCollection')} value={query} onChangeText={setQuery} />
                 <Chips values={['All', ...entryTypes]} value={type} onSelect={setType} />
               </>
             )}
             <Type variant="caption">
               {members.length} {members.length === 1 ? 'item' : 'items'} ·{' '}
-              {members.length - unenrolled.length} in study ·{' '}
-              {members.filter((m) => due.has(m.content.wordId)).length} due
-            </Type>
+              {members.length - unenrolled.length}{" " + t('myWords.inStudy')}{' '}
+              {members.filter((m) => due.has(m.content.wordId)).length}{" " + t('myWords.due')}</Type>
             {!!unenrolled.length && (
               <Button
                 variant="secondary"
                 haptic="action"
-                label={'Add ' + unenrolled.length + ' to study'}
+                label={(t('course.add') + " ") + unenrolled.length + (" " + t('myWords.toStudy'))}
                 onPress={() => run(() => confirmSave(store.enrol(language, unenrolled)))}
               />
             )}
             {current ? (
               <Button
-                label={current.phase === 'completed' ? 'View session summary' : 'Resume session'}
+                label={current.phase === 'completed' ? t('myWords.viewSessionSummary') : t('myWords.resumeSession')}
                 onPress={() => openStudy(language, { kind: 'collection', id })}
               />
             ) : (
@@ -136,8 +137,8 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
           <Surface>
             <Type>
               {members.length
-                ? 'No matching entries.'
-                : 'Your collection is empty. Add vocabulary from Discover or My Words.'}
+                ? t('myWords.noMatchingEntries')
+                : t('myWords.yourCollectionIsEmptyAddVocabularyFrom')}
             </Type>
           </Surface>
         }
@@ -159,10 +160,10 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
               <Type variant="caption">
                 {content.wordId.startsWith(personalPrefix) ? 'Personal' : 'Curated'} ·{' '}
                 {due.has(content.wordId)
-                  ? 'Review due'
+                  ? t('myWords.reviewDue')
                   : inventory.enrolled.has(content.wordId)
-                    ? 'In study'
-                    : 'In collection'}
+                    ? t('myWords.inStudy2')
+                    : t('myWords.inCollection')}
               </Type>
             </Surface>
           </Control>
@@ -171,12 +172,12 @@ function Detail({ language, id }: { language: LearningLanguage; id: string }) {
           <View style={{ gap: 10 }}>
             <Button
               variant="secondary"
-              label="Edit collection"
+              label={t('myWords.editCollection')}
               onPress={() =>
                 router.push({ pathname: '/collection/edit', params: { language, id } })
               }
             />
-            <Button variant="secondary" label="Delete collection" onPress={remove} />
+            <Button variant="secondary" label={t('myWords.deleteCollection2')} onPress={remove} />
           </View>
         }
       />

@@ -1,5 +1,6 @@
+import { useLocale } from '@/i18n/context';
 import { View, useWindowDimensions } from 'react-native';
-import { languages } from '../domain/languages';
+import type { Translator } from '../i18n/messages';
 import { ratings, type Direction, type Rating } from '../domain/learning/model';
 import type { LearningItem } from '../domain/learning/personal';
 import { Control, Surface, Type } from './primitives';
@@ -17,20 +18,21 @@ export function Flashcard({
   revealed: boolean;
   reveal: () => void;
 }) {
+  const { t, languageName, counterpart } = useLocale();
   const { colors } = useTheme();
-  const language = languages[item.content.languageId].name;
+  const language = languageName(item.content.languageId);
   const forward = direction === 'recognition';
   const prompt = forward ? item.content.displayForm : item.content.english;
   const answer = forward ? item.content.english : item.content.displayForm;
   const { height } = useWindowDimensions();
   const details = (
     item.source === 'curated'
-      ? suppliedForms(item.content)
+      ? suppliedForms(item.content, t)
       : [
-          ['Dictionary form', item.content.lemma],
-          ['Context', item.content.context],
-          ['Forms', item.content.forms],
-          ['Personal note', item.content.note],
+          [t('myWords.dictionaryForm'), item.content.lemma],
+          [t('myWords.context'), item.content.context],
+          [t('myWords.forms'), item.content.forms],
+          [t('myWords.personalNote'), item.content.note],
         ].filter(([, value]) => !!value)
   )
     .map(([label, value]) => label + ' · ' + value)
@@ -38,7 +40,7 @@ export function Flashcard({
   const front = (
     <>
       <Type variant="eyebrow" color={colors.secondary}>
-        {(forward ? language : 'English').toUpperCase()} / {revealed ? 'REVEALED' : 'RECALL'}
+        {(forward ? language : t('cards.english')).toUpperCase()} / {t(revealed ? 'cards.revealed' : 'cards.recall').toUpperCase()}
       </Type>
       <Type variant="display" accessibilityRole="header" style={{ fontSize: 42, lineHeight: 47 }}>
         {prompt}
@@ -50,7 +52,7 @@ export function Flashcard({
       <Control
         haptic="action"
         android_disableSound
-        accessibilityLabel={prompt + ', Show answer'}
+        accessibilityLabel={t('cards.showFront', { prompt })}
         onPress={reveal}
         style={{
           backgroundColor: colors.surface,
@@ -65,17 +67,16 @@ export function Flashcard({
         }}
       >
         {front}
+        {counterpart !== 'en' && item.source === 'curated' && (
+          <Type variant="caption" color={colors.secondary}>{t('language.fallback')}</Type>
+        )}
         <View style={{ flex: 1, minHeight: 36 }} />
-        <Type color={colors.secondary}>
-          Try recalling the {forward ? 'meaning' : language + ' expression'} before revealing.
-        </Type>
+        <Type color={colors.secondary}>{t(forward ? 'cards.tryMeaning' : 'cards.tryExpression')}</Type>
         <Type
           variant="caption"
           color={colors.secondary}
           style={{ borderTopWidth: 1, borderColor: colors.border, paddingTop: 12 }}
-        >
-          Tap card or choose Show answer
-        </Type>
+        >{t('cards.tapCardOrChooseShowAnswer')}</Type>
       </Control>
     );
   return (
@@ -83,8 +84,11 @@ export function Flashcard({
       style={{ borderRadius: 22, padding: 24, gap: 16, minHeight: Math.min(418, height * 0.5) }}
     >
       {front}
+      {counterpart !== 'en' && item.source === 'curated' && (
+        <Type variant="caption" color={colors.secondary}>{t('language.fallback')}</Type>
+      )}
       <View style={{ borderTopWidth: 1, borderColor: colors.border, paddingTop: 14, gap: 6 }}>
-        <Type variant="eyebrow">{(forward ? 'English' : language).toUpperCase()} / ANSWER</Type>
+        <Type variant="eyebrow">{(forward ? t('cards.english') : language).toUpperCase()}{" " + t('cards.answer')}</Type>
         <Type variant="title">{answer}</Type>
       </View>
       {item.source === 'curated' && item.content.example && (
@@ -100,7 +104,7 @@ export function Flashcard({
         <FinnishCatalogueForms key={item.content.wordId + direction} item={item.content} />
       )}
       {item.source === 'curated' && item.content.languageId === 'sv' && !!item.content.spokenForms && (
-        <Type variant="caption">Spoken · {item.content.spokenForms}</Type>
+        <Type variant="caption">{t('cards.spoken') + " "}{item.content.spokenForms}</Type>
       )}
       {item.source === 'curated' && item.content.languageId === 'sv' && item.content.notes && (
         <Type variant="caption" color={colors.secondary}>
@@ -116,14 +120,18 @@ export const ratingColors: Record<Rating, string> = {
   'Knew It': '#D6EAE0',
 };
 
+const ratingKeys = { Again: 'cards.againRating', Almost: 'cards.almostRating', 'Knew It': 'cards.knewItRating' } as const;
+export const ratingLabel = (rating: Rating, t: Translator['t']) => t(ratingKeys[rating]);
+
 export function RatingActions({ onRate }: { onRate: (rating: Rating) => void }) {
+  const { t } = useLocale();
   return (
     <View style={{ gap: 10 }}>
-      <Type variant="eyebrow">HOW WELL DID YOU REMEMBER?</Type>
+      <Type variant="eyebrow">{t('cards.howWellDidYouRemember')}</Type>
       <View style={{ flexDirection: 'row', gap: 6 }}>
         {ratings.map((rating) => (
           <Control
-            key={rating}
+            key={ratingLabel(rating, t)}
             haptic="action"
             onPress={() => onRate(rating)}
             style={{
@@ -137,7 +145,7 @@ export function RatingActions({ onRate }: { onRate: (rating: Rating) => void }) 
             }}
           >
             <Type variant="label" color="#183B35" style={{ textAlign: 'center' }}>
-              {rating}
+              {ratingLabel(rating, t)}
             </Type>
           </Control>
         ))}
