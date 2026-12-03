@@ -440,7 +440,7 @@ it('keeps both handover routes separate and opens Unit 20 directly from the shif
     const main = walkLesson(course, course.current('sv', lesson.id)!);
     expect(main.status).toBe('completed');
     expect(course.completed('sv').size).toBe(101);
-    expect(course.recommended('sv').lesson.id).toBe(lesson.id);
+    expect(course.recommended('sv').lesson.id).toBe('lesson.shared-occasions.read-an-invitation');
     const original = inventory(db, ['course_completions']);
     a = course.begin('sv', lesson.id, { practice: true });
     expect(a.checkpoint.variant).toBe('handover-parallel');

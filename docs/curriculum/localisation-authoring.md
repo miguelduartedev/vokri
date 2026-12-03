@@ -12,3 +12,9 @@ Use this workflow for V13B.3 and subsequent milestones. Canonical exercises reta
 For example, the presentation overlay for `ex.hello.i-am-you-are.introduce-aino` has the English assessment cue `I am Aino`, a Swedish and a Finnish instruction, and a short standard-writing hint. The keyed answer `olen aino`, the target language and the saved outcome stay in the canonical package. An explanatory block in the same lesson can have ID `pattern` under `step.hello.i-am-you-are.person-pattern` with its two translations. Move or insert blocks using their IDs and retain any unchanged fields.
 
 For new authored content, group overlays by content identity and preserve the original field role in review. The pilot uses explicit lesson, step and exercise presentation fields. Extend coverage to checkpoint captions, feedback dimensions, capability blocks and model comparison text using the same stable identifiers as those fields are translated.
+
+## V13B.3 pattern
+
+Units 21–22 encode canonical exercises and the corresponding presentation records from their complete manuscripts. Give each teaching block and self-assessment item an ID. Bind prompt, feedback, options, source captions and checklist copy to the semantic exercise or block ID. For an explicit response correction, use the same answer key the existing evaluator uses. Preserve target-language choices and source material as authored. Attach any assessment fact card as a separate canonical cue with its language.
+
+The exercise evaluator sees the same canonical task in every locale. Match feedback against its response key for display and retain the saved outcome. Unit and Library labels use their unit, concept or phrase IDs. Catalogue overlays still use canonical word IDs. Tests compare package and presentation parity with the manuscripts and check that all translated IDs resolve.

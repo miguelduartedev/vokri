@@ -238,6 +238,17 @@ export const messages = {
   'time.statusFinnishReached': ['Finnish goal reached', 'Finskmålet nått', 'Suomen tavoite saavutettu'],
   'time.statusSwedishReached': ['Swedish goal reached', 'Svenskmålet nått', 'Ruotsin tavoite saavutettu'],
   'time.statusNeitherReached': ['Neither daily goal reached', 'Inget dagsmål nått', 'Kumpaakaan päivätavoitetta ei saavutettu'],
+  'course.practiseCheckpointRoute': ['Practise {route} checkpoint', 'Öva på avstämningen {route}', 'Harjoittele tarkistustehtävää {route}'],
+  'course.practiceModelOpened': ['You opened a model for self-assessment.', 'Du öppnade ett modellsvar för självbedömning.', 'Avasit mallivastauksen itsearviointia varten.'],
+  'course.practiceCompared': ['You wrote “{answer}” and opened a model for comparison.', 'Du skrev ”{answer}” och öppnade ett modellsvar för jämförelse.', 'Kirjoitit ”{answer}” ja avasit mallivastauksen vertailua varten.'],
+  'course.progressWithResponse': ['You answered “{answer}”. {feedback}', 'Du svarade ”{answer}”. {feedback}', 'Vastasit ”{answer}”. {feedback}'],
+  'course.localDimensionResult': ['{dimension} · {result}', '{dimension} · {result}', '{dimension} · {result}'],
+  'course.localResult.demonstrated': ['demonstrated', 'visat', 'osoitettu'],
+  'course.localResult.difficulty': ['needs practice', 'behöver övas', 'vaatii harjoittelua'],
+  'course.localResult.unverified': ['unverified', 'ej bedömt', 'ei varmistettu'],
+  'course.localSupported': ['with support', 'med stöd', 'tuettuna'],
+  'language.writeSwedish': ['Write in Swedish', 'Skriv på svenska', 'Kirjoita ruotsiksi'],
+  'course.continueWithHost': ['Continue with {host}', 'Fortsätt med {host}', 'Siirry viestiin ({host})'],
 } as const satisfies Record<string, Translations>;
 
 export type MessageKey = keyof typeof messages;

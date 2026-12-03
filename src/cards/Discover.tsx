@@ -1,3 +1,4 @@
+import { unitTitle } from '@/i18n/authored-course';
 import { deckPresentation, topicLabel, tierLabel } from '@/i18n/taxonomy';
 import { useLocale } from '@/i18n/context';
 import { useHapticFeedback } from '@/feedback/haptics';
@@ -135,7 +136,7 @@ export function Discover({
   all?: boolean;
   initialTopic?: string;
 }) {
-  const { t, languageName } = useLocale();
+  const { t, languageName, locale } = useLocale();
   const { colors, fonts } = useTheme();
   const { height } = useWindowDimensions();
   const tap = useHapticFeedback();
@@ -338,7 +339,7 @@ export function Discover({
               key={unit.unitId}
               title={t('cards.courseVocabulary')}
               detail={
-                unit.unitTitle +
+                unitTitle(unit, locale) +
                 ' · ' +
                 reachedWords(language, unit.unitId, store.course.encounters(language)).length +
                 (" " + t('cards.reached'))

@@ -1,0 +1,2309 @@
+{
+  "language": "sv",
+  "courseId": "course.sv",
+  "stageId": "stage.a2-confidence",
+  "unitId": "unit.invitation-replies",
+  "unitTitle": "Invitations and etiquette",
+  "source": {
+    "manuscript": "docs/curriculum/swedish/authoring/unit-22-invitations-and-etiquette-complete-specification.md",
+    "manuscriptRevision": "1.0",
+    "contentRevision": 1,
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri content. Sequence informed by V13A and the supplied Rivstart A1+A2 chapter 14 overview."
+  },
+  "vocabulary": [
+    {
+      "languageId": "sv",
+      "wordId": "sv-hjalp-a43d0ffe",
+      "form": "hjälp",
+      "sense": "help offered or requested",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "hjälp",
+          "sense": "help offered or requested",
+          "stepId": "step.invitation-replies.help-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-tacka-447bb483",
+      "form": "tacka",
+      "sense": "thank someone for a message or invitation",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "tacka",
+          "sense": "thank someone for a message or invitation",
+          "stepId": "step.invitation-replies.help-words",
+          "role": "production"
+        },
+        {
+          "form": "tackar",
+          "sense": "thank someone for a message or invitation",
+          "stepId": "step.invitation-replies.help-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-maltid-9e8a8e44",
+      "form": "en måltid",
+      "sense": "a meal on an invitation",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en måltid",
+          "sense": "a meal on an invitation",
+          "stepId": "step.invitation-replies.help-words",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-tyvarr-83457cb6",
+      "form": "tyvärr",
+      "sense": "soften an unfavourable reply",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "tyvärr",
+          "sense": "soften an unfavourable reply",
+          "stepId": "step.invitation-replies.reply-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-problem-39eb3d81",
+      "form": "ett problem",
+      "sense": "a stated obstacle",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "ett problem",
+          "sense": "a stated obstacle",
+          "stepId": "step.invitation-replies.reply-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-veta-b2806ca2",
+      "form": "vet",
+      "sense": "know a stated fact",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "vet",
+          "sense": "know a stated fact",
+          "stepId": "step.invitation-replies.question-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-fraga-a163b863",
+      "form": "fråga",
+      "sense": "ask a question",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "fråga",
+          "sense": "ask a question",
+          "stepId": "step.invitation-replies.question-words",
+          "role": "production"
+        },
+        {
+          "form": "frågar",
+          "sense": "ask a question",
+          "stepId": "step.invitation-replies.question-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-undra-206487a5",
+      "form": "undrar",
+      "sense": "wonder about a missing fact",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "undrar",
+          "sense": "wonder about a missing fact",
+          "stepId": "step.invitation-replies.availability-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-om-593a6369",
+      "form": "om",
+      "sense": "whether in an embedded yes/no question",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "om",
+          "sense": "whether in an embedded yes/no question",
+          "stepId": "step.invitation-replies.availability-words",
+          "role": "production"
+        },
+        {
+          "form": "om",
+          "sense": "if, introducing a simple condition",
+          "stepId": "step.invitation-replies.condition-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-villkor-1adc4145",
+      "form": "ett villkor",
+      "sense": "condition or term in a notice",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "ett villkor",
+          "sense": "condition or term in a notice",
+          "stepId": "step.invitation-replies.availability-words",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-senare-49cc78c6",
+      "form": "senare",
+      "sense": "later within a stated window",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "senare",
+          "sense": "later within a stated window",
+          "stepId": "step.invitation-replies.condition-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-bestamma-c2f9b9d1",
+      "form": "bestämmer",
+      "sense": "decide a plan",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "bestämmer",
+          "sense": "decide a plan",
+          "stepId": "step.invitation-replies.condition-words",
+          "role": "production"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "grammar.invitation-replies.embedded-time",
+      "expression": "Vet du när …",
+      "english": "The embedded question puts the subject before its finite verb.",
+      "role": "production"
+    },
+    {
+      "id": "grammar.invitation-replies.embedded-whether",
+      "expression": "om det finns",
+      "english": "Whether introduces an embedded yes/no question with subject before verb.",
+      "role": "production"
+    },
+    {
+      "id": "grammar.invitation-replies.condition-om",
+      "expression": "om det inte …",
+      "english": "A postposed condition limits when a proposal applies.",
+      "role": "production"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase.invitation-replies.bring-ta-med",
+      "expression": "ta med",
+      "english": "Bring an item along to the event.",
+      "role": "production"
+    }
+  ],
+  "reviewBank": [],
+  "participation": {},
+  "completion": {
+    "heading": "Invitations and etiquette",
+    "body": "You responded to invitations, clarified a detail and followed up on the host’s reply.",
+    "independentTurns": [
+      {
+        "turn": "invite-request",
+        "dimension": "Inquiry",
+        "copy": "You asked whether the alternative time worked."
+      },
+      {
+        "turn": "invite-read",
+        "dimension": "Confirmation status",
+        "copy": "You distinguished a confirmed arrangement from one awaiting a reply."
+      },
+      {
+        "turn": "invite-follow-up",
+        "dimension": "Plan status",
+        "copy": "Your follow-up matched the status of the plan."
+      },
+      {
+        "turn": "invite-order",
+        "dimension": "Embedded order",
+        "copy": "You wrote an embedded yes/no question with the taught order."
+      }
+    ]
+  },
+  "reuseVocabulary": [
+    "sv-arbeta-7ed78cf2",
+    "sv-behova-132493ea",
+    "sv-bekrafta-f4704787",
+    "sv-beratta-40dc5125",
+    "sv-borja-2d5d6de8",
+    "sv-brod-44cfa9a7",
+    "sv-da-4ce3ae6c",
+    "sv-eftersom-71ae9283",
+    "sv-fest-e6885d4f",
+    "sv-finnas-a002bfb6",
+    "sv-garna-ebded074",
+    "sv-hjalpa-1df75b87",
+    "sv-inne-03a2139a",
+    "sv-kanske-edb5f084",
+    "sv-komma-049d99ec",
+    "sv-ledig-7f99ae8f",
+    "sv-middag-0cd34d4c",
+    "sv-mycket-47cdbc69",
+    "sv-passa-70c8881c",
+    "sv-plats-892c130e",
+    "sv-saga-90296520",
+    "sv-svara-09b1ec84",
+    "sv-ute-1ea126c6"
+  ],
+  "reusePhrases": [],
+  "teachingFormExtensions": {
+    "sv-kanske-edb5f084": [
+      {
+        "form": "kanske",
+        "sense": "a tentative possible reply",
+        "stepId": "step.invitation-replies.reply-words",
+        "role": "production"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "lesson.invitation-replies.accept-and-offer-help",
+      "title": "Accept and offer help",
+      "objective": "Accept an invitation and offer help that fits the request.",
+      "minutes": [
+        14,
+        14
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.shared-occasions.relay-a-celebration-plan"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You answered an invitation and made an offer that fit the situation."
+      },
+      "steps": [
+        {
+          "id": "step.invitation-replies.help-words",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "accept",
+              "kind": "example",
+              "text": "Ja, gärna! Behöver du hjälp?",
+              "translation": "Yes, please! Do you need help?"
+            },
+            {
+              "id": "thanks",
+              "kind": "example",
+              "text": "Jag tackar gärna ja till middagen.",
+              "translation": "I’d be happy to accept the dinner invitation."
+            }
+          ],
+          "linked": [
+            "sv-hjalp-a43d0ffe",
+            "sv-tacka-447bb483",
+            "sv-maltid-9e8a8e44"
+          ],
+          "encounters": [
+            "sv-hjalp-a43d0ffe",
+            "sv-tacka-447bb483",
+            "sv-maltid-9e8a8e44"
+          ]
+        },
+        {
+          "id": "step.invitation-replies.bring-ta-med",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "bring-direction",
+              "kind": "text",
+              "text": "In an invitation reply, ta med means bringing something along to the event. After kan use ta. Address the request before choosing what to offer."
+            },
+            {
+              "id": "bread",
+              "kind": "example",
+              "text": "Jag kan ta med bröd.",
+              "translation": "I can bring bread."
+            }
+          ],
+          "linked": [
+            "phrase.invitation-replies.bring-ta-med"
+          ],
+          "encounters": [
+            "phrase.invitation-replies.bring-ta-med"
+          ]
+        },
+        {
+          "id": "step.invitation-replies.help-reading",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.invitation-replies.help-reading"
+        },
+        {
+          "id": "step.invitation-replies.assemble-offer",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.invitation-replies.assemble-offer"
+        },
+        {
+          "id": "step.invitation-replies.accept-new-invite",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.invitation-replies.accept-new-invite"
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "multiple_choice",
+          "id": "ex.invitation-replies.help-reading",
+          "lessonId": "lesson.invitation-replies.accept-and-offer-help",
+          "intent": "recognition",
+          "demand": "read Swedish source",
+          "prompt": "Which action would help Yara at the right time?",
+          "stimulus": "HEJ!\nVi äter hos mig på torsdag klockan sex. I går sa jag att vi behövde bröd, men Noa har redan köpt det. Vi har kaffe också. Kan någon ta med mjölk till måltiden? Jag hämtar nyckeln på kontoret klockan fem och har inte tid att gå till butiken efteråt. Kim kan hjälpa mig att öppna rummet. Om ni kommer tidigt kan ni vänta utanför stationen. Svara gärna före onsdag så att jag vet vilka som kommer.\n/ Yara",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-hjalp-a43d0ffe",
+            "sv-maltid-9e8a8e44"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The bread and key are already taken care of. Yara still needs milk at the meal.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Ta med bröd på torsdag."
+            },
+            {
+              "id": "b",
+              "text": "Ta med mjölk till måltiden på torsdag."
+            },
+            {
+              "id": "c",
+              "text": "Hämta nyckeln på fredag."
+            }
+          ]
+        },
+        {
+          "kind": "token_build",
+          "id": "ex.invitation-replies.assemble-offer",
+          "lessonId": "lesson.invitation-replies.accept-and-offer-help",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Build an offer that brings the needed item.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag kan ta med mjölk."
+          ],
+          "linked": [
+            "sv-hjalp-a43d0ffe",
+            "sv-maltid-9e8a8e44"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "After kan the verb is ta.",
+            "notSure": "Jag kan ta med mjölk.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "ta med"
+            },
+            {
+              "id": "b",
+              "text": "Jag"
+            },
+            {
+              "id": "c",
+              "text": "mjölk"
+            },
+            {
+              "id": "d",
+              "text": "kan"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "d",
+              "a",
+              "c"
+            ]
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.invitation-replies.accept-new-invite",
+          "lessonId": "lesson.invitation-replies.accept-and-offer-help",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Reply to a different host. You can attend on Sunday at four. Accept and offer the requested help.",
+          "stimulus": "MIRA: På söndag äter vi klockan fyra. Kan du ta med bröd? Vi har redan kaffe.",
+          "hint": null,
+          "accepted": [
+            "Jag kommer på söndag klockan fyra. Jag kan ta med bröd.",
+            "Ja, gärna! Jag kan ta med bröd.",
+            "Tack, jag kommer klockan fyra och kan ta med bröd.",
+            "Jag kan komma på söndag. Jag kan ta med bröd.",
+            "Jag kommer på söndag klockan fyra."
+          ],
+          "linked": [
+            "sv-tacka-447bb483",
+            "sv-garna-ebded074",
+            "sv-hjalp-a43d0ffe",
+            "sv-brod-44cfa9a7"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "An acceptance and an offer to bring bread address both parts.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "accept-and-help",
+          "capabilityDimension": "Offered action",
+          "dimensionsByAnswer": {
+            "jag kommer på söndag klockan fyra jag kan ta med bröd": {
+              "Acceptance": "demonstrated",
+              "Offered action": "demonstrated"
+            },
+            "ja gärna jag kan ta med bröd": {
+              "Acceptance": "demonstrated",
+              "Offered action": "demonstrated"
+            },
+            "tack jag kommer klockan fyra och kan ta med bröd": {
+              "Acceptance": "demonstrated",
+              "Offered action": "demonstrated"
+            },
+            "jag kan komma på söndag jag kan ta med bröd": {
+              "Acceptance": "demonstrated",
+              "Offered action": "demonstrated"
+            },
+            "jag kommer på söndag klockan fyra": {
+              "Acceptance": "demonstrated",
+              "Offered action": "unverified"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesson.invitation-replies.decline-with-a-reason",
+      "title": "Decline and give a reason",
+      "objective": "Decline an unavailable time and suggest an alternative without implying a decision has been made.",
+      "minutes": [
+        14,
+        14
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.invitation-replies.accept-and-offer-help"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You distinguished a refusal from an undecided reply."
+      },
+      "steps": [
+        {
+          "id": "step.invitation-replies.reply-words",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "decline",
+              "kind": "example",
+              "text": "Tyvärr kan jag inte på fredag eftersom jag arbetar då.",
+              "translation": "Unfortunately I can’t on Friday because I’m working then."
+            },
+            {
+              "id": "tentative",
+              "kind": "example",
+              "text": "Kanske på söndag. Jag svarar i kväll.",
+              "translation": "Maybe Sunday. I’ll reply tonight."
+            },
+            {
+              "id": "degrees",
+              "kind": "text",
+              "text": "Tyvärr can soften a refusal. Kanske leaves the decision open. A different day is a proposal until the other person accepts it."
+            }
+          ],
+          "linked": [
+            "sv-tyvarr-83457cb6",
+            "sv-kanske-edb5f084",
+            "sv-problem-39eb3d81"
+          ],
+          "encounters": [
+            "sv-tyvarr-83457cb6",
+            "sv-kanske-edb5f084",
+            "sv-problem-39eb3d81"
+          ],
+          "promotions": [
+            "sv-kanske-edb5f084"
+          ]
+        },
+        {
+          "id": "step.invitation-replies.read-firmness",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.invitation-replies.read-firmness"
+        },
+        {
+          "id": "step.invitation-replies.build-reason-reply",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.invitation-replies.build-reason-reply"
+        },
+        {
+          "id": "step.invitation-replies.decline-conversation",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.invitation-replies.decline-conversation"
+        },
+        {
+          "id": "step.invitation-replies.reason-order-probe",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.invitation-replies.reason-order-probe"
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "multiple_choice",
+          "id": "ex.invitation-replies.read-firmness",
+          "lessonId": "lesson.invitation-replies.decline-with-a-reason",
+          "intent": "recognition",
+          "demand": "read Swedish source",
+          "prompt": "Who has declined Friday but offered another day?",
+          "stimulus": "SAMS FÖRSLAG\nVi ses vid sjön på fredag efter jobbet om tiden passar alla. Jag har redan frågat om rummet är ledigt på lördag också. Vi behöver bestämma oss i kväll, för sedan måste jag ringa och boka.\n\nLO: Jag kan inte på fredag eftersom jag arbetar då. Kan vi ses på lördag i stället?\nMIRA: Kanske fredag. Jag svarar efter mötet.\nKIM: Fredag passar mig. Jag kan komma direkt från kontoret.\nSAM: Tack! Jag väntar på Miras svar innan jag bokar.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-kanske-edb5f084",
+            "sv-passa-70c8881c",
+            "sv-eftersom-71ae9283"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Lo declines Friday and asks about Saturday. Mira has yet to decide.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Lo"
+            },
+            {
+              "id": "b",
+              "text": "Mira"
+            },
+            {
+              "id": "c",
+              "text": "Kim"
+            }
+          ]
+        },
+        {
+          "kind": "token_build",
+          "id": "ex.invitation-replies.build-reason-reply",
+          "lessonId": "lesson.invitation-replies.decline-with-a-reason",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Build a polite refusal with the reason at the end.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag kan inte på fredag eftersom jag arbetar då."
+          ],
+          "linked": [
+            "sv-eftersom-71ae9283",
+            "sv-arbeta-7ed78cf2"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The reason clause connects Friday’s conflict to work.",
+            "notSure": "Jag kan inte på fredag eftersom jag arbetar då.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "eftersom"
+            },
+            {
+              "id": "b",
+              "text": "på fredag"
+            },
+            {
+              "id": "c",
+              "text": "Jag kan inte"
+            },
+            {
+              "id": "d",
+              "text": "jag arbetar då"
+            }
+          ],
+          "sequences": [
+            [
+              "c",
+              "b",
+              "a",
+              "d"
+            ]
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.invitation-replies.decline-conversation",
+          "lessonId": "lesson.invitation-replies.decline-with-a-reason",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "The host suggests Tuesday. You are working then, but you are free on Wednesday. Decline, explain and suggest an alternative. The host still needs to agree.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag kan inte på tisdag eftersom jag arbetar då. Kan vi ses på onsdag?",
+            "Tyvärr jobbar jag på tisdag. Passar onsdag?",
+            "Jag jobbar på tisdag och kan inte komma. Kan vi ses på onsdag i stället?"
+          ],
+          "linked": [
+            "sv-tyvarr-83457cb6",
+            "sv-eftersom-71ae9283",
+            "sv-arbeta-7ed78cf2",
+            "sv-ledig-7f99ae8f",
+            "sv-passa-70c8881c"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You kept the original conflict and the new proposal distinct.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          }
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.invitation-replies.reason-order-probe",
+          "lessonId": "lesson.invitation-replies.decline-with-a-reason",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Decline a different invitation. You cannot come because you are not free then. Use a reason clause.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag kan inte komma eftersom jag inte är ledig då.",
+            "Tyvärr kan jag inte komma eftersom jag inte är ledig då."
+          ],
+          "linked": [
+            "sv-eftersom-71ae9283",
+            "sv-ledig-7f99ae8f"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "In the reason clause, inte precedes är.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "Jag kan inte komma eftersom jag är inte ledig då.": "The reason is understandable. Put inte before är inside the reason clause."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "decline-reason-order",
+          "capabilityDimension": "Reason clause",
+          "dimensionsByAnswer": {
+            "jag kan inte komma eftersom jag inte är ledig då": {
+              "Reason clause": "demonstrated"
+            },
+            "tyvärr kan jag inte komma eftersom jag inte är ledig då": {
+              "Reason clause": "demonstrated"
+            },
+            "jag kan inte komma eftersom jag är inte ledig då": {
+              "Reason clause": "difficulty"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesson.invitation-replies.ask-about-the-start-time",
+      "title": "Ask indirectly about a time",
+      "objective": "Ask for a missing start time directly or with an embedded question.",
+      "minutes": [
+        16,
+        16
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.invitation-replies.decline-with-a-reason"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You compared direct and embedded question order."
+      },
+      "steps": [
+        {
+          "id": "step.invitation-replies.question-words",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "ask-time",
+              "kind": "example",
+              "text": "Jag frågar Sam om tiden.",
+              "translation": "I’ll ask Sam about the time."
+            }
+          ],
+          "linked": [
+            "sv-veta-b2806ca2",
+            "sv-fraga-a163b863"
+          ],
+          "encounters": [
+            "sv-veta-b2806ca2",
+            "sv-fraga-a163b863"
+          ]
+        },
+        {
+          "id": "step.invitation-replies.embedded-time",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "direct-time",
+              "kind": "example",
+              "text": "När börjar festen?",
+              "translation": "When does the party start?"
+            },
+            {
+              "id": "indirect-time",
+              "kind": "example",
+              "text": "Vet du när festen börjar?",
+              "translation": "Do you know when the party starts?"
+            },
+            {
+              "id": "embedded-order",
+              "kind": "text",
+              "text": "Vet du is the opening question. Inside när festen börjar, festen is the subject and börjar the finite verb. An ordinary direct question still works when you only need the time."
+            }
+          ],
+          "linked": [
+            "grammar.invitation-replies.embedded-time"
+          ],
+          "encounters": [
+            "grammar.invitation-replies.embedded-time"
+          ]
+        },
+        {
+          "id": "step.invitation-replies.missing-time-reading",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.invitation-replies.missing-time-reading"
+        },
+        {
+          "id": "step.invitation-replies.build-embedded-time",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.invitation-replies.build-embedded-time"
+        },
+        {
+          "id": "step.invitation-replies.transform-time-question",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.invitation-replies.transform-time-question"
+        },
+        {
+          "id": "step.invitation-replies.ask-real-time",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.invitation-replies.ask-real-time"
+        },
+        {
+          "id": "step.invitation-replies.independent-time-order",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.invitation-replies.independent-time-order"
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "multiple_choice",
+          "id": "ex.invitation-replies.missing-time-reading",
+          "lessonId": "lesson.invitation-replies.ask-about-the-start-time",
+          "intent": "recognition",
+          "demand": "read Swedish source",
+          "prompt": "Which detail is still missing?",
+          "stimulus": "MEDDELANDE FRÅN IVAR\nVi ses vid stationen på söndag. Ta gärna med något att dricka. Jag har bokat rummet vid parken från klockan tre, men vi ska äta senare. I går sa jag att vi skulle vara hemma hos mig. Det gäller inte nu.\n\nTOVE: Jag har redan frågat var rummet ligger. Det ligger vid parken och vi går dit tillsammans från stationen. Jag vet när rummet öppnar, men ingen har berättat när vi ska äta. Fråga gärna Ivar, så kan jag säga det till de andra.",
+          "hint": null,
+          "accepted": [
+            "c"
+          ],
+          "linked": [
+            "sv-fraga-a163b863",
+            "sv-veta-b2806ca2",
+            "sv-middag-0cd34d4c"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The place and room opening are known. The meal time is still missing.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Var vi möts"
+            },
+            {
+              "id": "b",
+              "text": "När rummet öppnar"
+            },
+            {
+              "id": "c",
+              "text": "När måltiden börjar"
+            }
+          ]
+        },
+        {
+          "kind": "token_build",
+          "id": "ex.invitation-replies.build-embedded-time",
+          "lessonId": "lesson.invitation-replies.ask-about-the-start-time",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Ask if your friend knows when the meeting starts.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vet du när mötet börjar?"
+          ],
+          "linked": [
+            "sv-veta-b2806ca2",
+            "sv-borja-2d5d6de8"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Mötet precedes börjar inside the indirect question.",
+            "notSure": "Vet du när mötet börjar?",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "mötet"
+            },
+            {
+              "id": "b",
+              "text": "Vet du"
+            },
+            {
+              "id": "c",
+              "text": "börjar"
+            },
+            {
+              "id": "d",
+              "text": "när"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "d",
+              "a",
+              "c"
+            ]
+          ]
+        },
+        {
+          "kind": "transform",
+          "id": "ex.invitation-replies.transform-time-question",
+          "lessonId": "lesson.invitation-replies.ask-about-the-start-time",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Rewrite När börjar middagen? as an indirect question beginning with Vet du.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vet du när middagen börjar?"
+          ],
+          "linked": [
+            "sv-veta-b2806ca2",
+            "sv-middag-0cd34d4c",
+            "sv-borja-2d5d6de8"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The embedded part has subject before verb.",
+            "notSure": "Vet du när middagen börjar?",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "preserve": "Vet du …?",
+          "dimensions": [
+            "Embedded order"
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.invitation-replies.ask-real-time",
+          "lessonId": "lesson.invitation-replies.ask-about-the-start-time",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "You know the venue for the dinner, but not when it starts. Ask Liv for the missing fact. Use a question that sounds natural to you.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "När börjar middagen?",
+            "Vet du när middagen börjar?",
+            "Kan du säga när middagen börjar?",
+            "Vilken tid börjar middagen?"
+          ],
+          "linked": [
+            "sv-fraga-a163b863",
+            "sv-veta-b2806ca2",
+            "sv-middag-0cd34d4c"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "A direct or indirect request about the time meets the practical goal.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "ask-for-start-time",
+          "capabilityDimension": "Inquiry",
+          "dimensionsByAnswer": {
+            "när börjar middagen": {
+              "Inquiry": "demonstrated",
+              "Embedded order": "unverified"
+            },
+            "vet du när middagen börjar": {
+              "Inquiry": "demonstrated",
+              "Embedded order": "demonstrated"
+            },
+            "kan du säga när middagen börjar": {
+              "Inquiry": "demonstrated",
+              "Embedded order": "demonstrated"
+            },
+            "vilken tid börjar middagen": {
+              "Inquiry": "demonstrated",
+              "Embedded order": "unverified"
+            }
+          }
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.invitation-replies.independent-time-order",
+          "lessonId": "lesson.invitation-replies.ask-about-the-start-time",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Ask indirectly if someone knows the start time of the showing (visningen). Use the pattern with an opening question and a time clause.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vet du när visningen börjar?",
+            "Vet ni när visningen börjar?",
+            "Kan du säga när visningen börjar?"
+          ],
+          "linked": [
+            "sv-veta-b2806ca2",
+            "sv-borja-2d5d6de8"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The embedded part has visningen before börjar.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "Vet du när börjar visningen?": "The question asks for the right fact. Put visningen before börjar inside the embedded clause."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "time-question-order",
+          "capabilityDimension": "Embedded order",
+          "dimensionsByAnswer": {
+            "vet du när börjar visningen": {
+              "Inquiry": "demonstrated",
+              "Embedded order": "difficulty"
+            },
+            "vet du när visningen börjar": {
+              "Embedded order": "demonstrated"
+            },
+            "vet ni när visningen börjar": {
+              "Embedded order": "demonstrated"
+            },
+            "kan du säga när visningen börjar": {
+              "Embedded order": "demonstrated"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesson.invitation-replies.check-if-there-is-room",
+      "title": "Check whether there is room",
+      "objective": "Ask an organiser for missing availability information.",
+      "minutes": [
+        15,
+        15
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.invitation-replies.ask-about-the-start-time"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You used om in an embedded yes/no question."
+      },
+      "steps": [
+        {
+          "id": "step.invitation-replies.availability-words",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "rule",
+              "kind": "example",
+              "text": "Villkoret står i meddelandet.",
+              "translation": "The condition is in the message."
+            }
+          ],
+          "linked": [
+            "sv-undra-206487a5",
+            "sv-om-593a6369",
+            "sv-villkor-1adc4145"
+          ],
+          "encounters": [
+            "sv-undra-206487a5",
+            "sv-om-593a6369",
+            "sv-villkor-1adc4145"
+          ]
+        },
+        {
+          "id": "step.invitation-replies.embedded-whether",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "direct-room",
+              "kind": "example",
+              "text": "Finns det plats?",
+              "translation": "Is there room?"
+            },
+            {
+              "id": "indirect-room",
+              "kind": "example",
+              "text": "Jag undrar om det finns plats.",
+              "translation": "I wonder whether there is room."
+            },
+            {
+              "id": "what-om-does",
+              "kind": "text",
+              "text": "In the indirect question, det is the subject and finns the finite verb. The question leaves the answer open."
+            }
+          ],
+          "linked": [
+            "grammar.invitation-replies.embedded-whether"
+          ],
+          "encounters": [
+            "grammar.invitation-replies.embedded-whether"
+          ]
+        },
+        {
+          "id": "step.invitation-replies.availability-gap",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.invitation-replies.availability-gap"
+        },
+        {
+          "id": "step.invitation-replies.build-whether-question",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.invitation-replies.build-whether-question"
+        },
+        {
+          "id": "step.invitation-replies.ask-about-friends",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.invitation-replies.ask-about-friends"
+        },
+        {
+          "id": "step.invitation-replies.room-order-new",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.invitation-replies.room-order-new"
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "multiple_choice",
+          "id": "ex.invitation-replies.availability-gap",
+          "lessonId": "lesson.invitation-replies.check-if-there-is-room",
+          "intent": "recognition",
+          "demand": "read Swedish source",
+          "prompt": "What do you need to ask the organiser?",
+          "stimulus": "MEDDELANDE FRÅN LO\nVi äter i rummet vid parken på lördag. Dörren öppnar klockan fyra och middagen börjar klockan fem. Jag har plats för alla som redan har svarat. Skriv till mig i kväll om du vill bjuda någon mer. Jag ska läsa listan efter jobbet.\n\nSAM TILL DIG\nTvå vänner vill gärna följa med. De har inte svarat tidigare, men de kan komma direkt från stationen före klockan fem. De vet var vi äter. Jag har inte frågat Lo om det finns plats för dem.",
+          "hint": null,
+          "accepted": [
+            "c"
+          ],
+          "linked": [
+            "sv-om-593a6369",
+            "sv-plats-892c130e",
+            "sv-finnas-a002bfb6"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The room and time are known. The two friends have no confirmed places.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Om middagen börjar klockan fem"
+            },
+            {
+              "id": "b",
+              "text": "Om rummet ligger vid parken"
+            },
+            {
+              "id": "c",
+              "text": "Om det finns plats för två vänner"
+            }
+          ]
+        },
+        {
+          "kind": "token_build",
+          "id": "ex.invitation-replies.build-whether-question",
+          "lessonId": "lesson.invitation-replies.check-if-there-is-room",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Build an indirect question about one available place.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag undrar om det finns plats för en."
+          ],
+          "linked": [
+            "sv-om-593a6369",
+            "sv-undra-206487a5",
+            "sv-plats-892c130e"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Om introduces det finns in that order.",
+            "notSure": "Jag undrar om det finns plats för en.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "det"
+            },
+            {
+              "id": "b",
+              "text": "Jag undrar"
+            },
+            {
+              "id": "c",
+              "text": "finns plats för en"
+            },
+            {
+              "id": "d",
+              "text": "om"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "d",
+              "a",
+              "c"
+            ]
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.invitation-replies.ask-about-friends",
+          "lessonId": "lesson.invitation-replies.check-if-there-is-room",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Two other friends want to attend. Ask Lo whether the two of them can come. A direct question works in this reply.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Kan två vänner komma?",
+            "Jag undrar om två vänner kan komma.",
+            "Finns det plats för två vänner?",
+            "Kan två av mina vänner följa med?"
+          ],
+          "linked": [
+            "sv-om-593a6369",
+            "sv-fraga-a163b863",
+            "sv-plats-892c130e"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The practical question asks about both additional friends.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          }
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.invitation-replies.room-order-new",
+          "lessonId": "lesson.invitation-replies.check-if-there-is-room",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "For a different event, ask indirectly whether there is space for three.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag undrar om det finns plats för tre.",
+            "Vet du om det finns plats för tre?",
+            "Kan du säga om det finns plats för tre?"
+          ],
+          "linked": [
+            "sv-om-593a6369",
+            "sv-undra-206487a5",
+            "sv-plats-892c130e"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The embedded order is om + det + finns.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "Jag undrar om finns det plats för tre.": "Three is right. Inside the clause det precedes finns."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "availability-question-order",
+          "capabilityDimension": "Embedded order",
+          "dimensionsByAnswer": {
+            "jag undrar om finns det plats för tre": {
+              "Inquiry": "demonstrated",
+              "Embedded order": "difficulty"
+            },
+            "jag undrar om det finns plats för tre": {
+              "Embedded order": "demonstrated"
+            },
+            "vet du om det finns plats för tre": {
+              "Embedded order": "demonstrated"
+            },
+            "kan du säga om det finns plats för tre": {
+              "Embedded order": "demonstrated"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesson.invitation-replies.offer-a-conditional-plan",
+      "title": "Make an offer with a condition",
+      "objective": "Give a feasible offer and state the condition that still has to be met.",
+      "minutes": [
+        15,
+        15
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.invitation-replies.check-if-there-is-room"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You distinguished a condition from a question and a time interval."
+      },
+      "steps": [
+        {
+          "id": "step.invitation-replies.condition-words",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "decide-later",
+              "kind": "example",
+              "text": "Vi bestämmer senare.",
+              "translation": "We’ll decide later."
+            }
+          ],
+          "linked": [
+            "sv-om-593a6369",
+            "sv-senare-49cc78c6",
+            "sv-bestamma-c2f9b9d1"
+          ],
+          "encounters": [
+            "sv-om-593a6369",
+            "sv-senare-49cc78c6",
+            "sv-bestamma-c2f9b9d1"
+          ]
+        },
+        {
+          "id": "step.invitation-replies.condition-om",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "question",
+              "kind": "example",
+              "text": "Jag undrar om vi kan äta ute.",
+              "translation": "I wonder whether we can eat outside."
+            },
+            {
+              "id": "conditional",
+              "kind": "example",
+              "text": "Vi kan äta ute om det inte regnar.",
+              "translation": "We can eat outside if it doesn’t rain."
+            },
+            {
+              "id": "interval",
+              "kind": "example",
+              "text": "Jag kommer om tio minuter.",
+              "translation": "I’ll be there in ten minutes."
+            },
+            {
+              "id": "three-uses",
+              "kind": "text",
+              "text": "The first asks a yes/no question indirectly. The second gives a condition, and the third gives an interval. Regnar means “is raining”. In the condition, inte precedes the finite verb."
+            }
+          ],
+          "linked": [
+            "grammar.invitation-replies.condition-om"
+          ],
+          "encounters": [
+            "grammar.invitation-replies.condition-om"
+          ]
+        },
+        {
+          "id": "step.invitation-replies.read-condition-sources",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.invitation-replies.read-condition-sources"
+        },
+        {
+          "id": "step.invitation-replies.condition-order",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.invitation-replies.condition-order"
+        },
+        {
+          "id": "step.invitation-replies.offer-with-condition",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.invitation-replies.offer-with-condition"
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "multiple_choice",
+          "id": "ex.invitation-replies.read-condition-sources",
+          "lessonId": "lesson.invitation-replies.offer-a-conditional-plan",
+          "intent": "recognition",
+          "demand": "read Swedish source",
+          "prompt": "What is still conditional in Mira’s answer?",
+          "stimulus": "SAM: I går åt vi ute vid sjön. I dag är vi fler och jag vet inte om det finns plats inne. Jag har ringt till Lo men har inte fått svar ännu. Jag åker härifrån om tio minuter och är vid stationen före fem.\n\nMIRA: Vi kan äta inne om Lo har ett rum till oss. Jag har redan köpt bröd och tar med det i vilket fall som helst. Vi bestämmer platsen senare. Ring mig när Lo har svarat, så berättar jag för Kim.",
+          "hint": "I vilket fall som helst means either way.",
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-om-593a6369",
+            "sv-senare-49cc78c6",
+            "sv-bestamma-c2f9b9d1",
+            "sv-inne-03a2139a"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Indoor dining depends on Lo having a room. The bread and departure are stated plans.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Whether they can eat indoors"
+            },
+            {
+              "id": "b",
+              "text": "Whether Mira brings bread"
+            },
+            {
+              "id": "c",
+              "text": "Whether Sam leaves in ten minutes"
+            }
+          ]
+        },
+        {
+          "kind": "token_build",
+          "id": "ex.invitation-replies.condition-order",
+          "lessonId": "lesson.invitation-replies.offer-a-conditional-plan",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Build a proposal that applies only if the venue is open.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vi kan ses om stället inte är stängt."
+          ],
+          "linked": [
+            "sv-om-593a6369",
+            "sv-plats-892c130e"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The proposal depends on the venue being open. Inte precedes är.",
+            "notSure": "Vi kan ses om stället inte är stängt.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "om"
+            },
+            {
+              "id": "b",
+              "text": "Vi kan ses"
+            },
+            {
+              "id": "c",
+              "text": "inte är stängt"
+            },
+            {
+              "id": "d",
+              "text": "stället"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "a",
+              "d",
+              "c"
+            ]
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.invitation-replies.offer-with-condition",
+          "lessonId": "lesson.invitation-replies.offer-a-conditional-plan",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Offer to bring bread if an extra place is available. The host has not confirmed the place. Keep your offer conditional.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag kan ta med bröd om det finns en plats till.",
+            "Jag tar med bröd om det finns en extra plats.",
+            "Jag kan ta med bröd om det finns plats.",
+            "Om det finns plats kan jag ta med bröd."
+          ],
+          "linked": [
+            "sv-om-593a6369",
+            "sv-brod-44cfa9a7",
+            "sv-plats-892c130e"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The offer makes clear that bringing bread depends on an available place.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "Jag tar med bröd.": "The action is clear. Add the condition about the extra place."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "conditional-offer",
+          "capabilityDimension": "Condition",
+          "dimensionsByAnswer": {
+            "jag kan ta med bröd om det finns en plats till": {
+              "Condition": "demonstrated"
+            },
+            "jag tar med bröd om det finns en extra plats": {
+              "Condition": "demonstrated"
+            },
+            "jag kan ta med bröd om det finns plats": {
+              "Condition": "demonstrated"
+            },
+            "om det finns plats kan jag ta med bröd": {
+              "Condition": "demonstrated"
+            },
+            "jag tar med bröd": {
+              "Condition": "difficulty"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesson.invitation-replies.send-an-invitation-reply",
+      "title": "Send a complete invitation reply",
+      "objective": "Reply with a reason, check a missing detail and follow up on the host’s answer.",
+      "minutes": [
+        17,
+        17
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.invitation-replies.offer-a-conditional-plan"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You replied to a changed invitation and checked a new availability detail."
+      },
+      "steps": [
+        {
+          "id": "step.invitation-replies.invitation-free-writing",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.invitation-replies.invitation-free-writing"
+        },
+        {
+          "id": "step.invitation-replies.invitation-checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Invitation reply",
+          "instruction": "Send the first message, read the host’s reply, then answer. The final question uses a different event.",
+          "linked": [],
+          "children": [
+            "ex.invitation-replies.invite-primary-request",
+            "ex.invitation-replies.invite-primary-read",
+            "ex.invitation-replies.invite-primary-follow-up",
+            "ex.invitation-replies.invite-primary-order"
+          ],
+          "parallel": [
+            "ex.invitation-replies.invite-parallel-request",
+            "ex.invitation-replies.invite-parallel-read",
+            "ex.invitation-replies.invite-parallel-follow-up",
+            "ex.invitation-replies.invite-parallel-order"
+          ],
+          "routes": {
+            "primary": {
+              "id": "invite-primary",
+              "label": "Saturday plan"
+            },
+            "parallel": {
+              "id": "invite-parallel",
+              "label": "Sunday plan"
+            },
+            "alternateInPractice": true
+          },
+          "freshTurns": [
+            "invite-request",
+            "invite-read",
+            "invite-follow-up",
+            "invite-order"
+          ],
+          "repeatableReply": {
+            "ex.invitation-replies.invite-primary-follow-up": "ex.invitation-replies.invite-primary-read",
+            "ex.invitation-replies.invite-parallel-follow-up": "ex.invitation-replies.invite-parallel-read"
+          }
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "text_input",
+          "id": "ex.invitation-replies.invitation-free-writing",
+          "lessonId": "lesson.invitation-replies.send-an-invitation-reply",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write two to four Swedish sentences to Lin. Explain the earlier event and your present constraint, offer a workable alternative and ask for confirmation. Choose your own wording.",
+          "stimulus": "LIN\nTack för hjälpen inför festen! Vi äter på måndag klockan fem. I går sa jag att vi skulle ses i rummet där vi brukar äta, men jag har inte bokat det ännu. Jag kan också ses på tisdag efter klockan sex. Kan du säga vad som passar? Ta gärna med bröd om du kan.\n\nDIN ANTECKNING\nI går hämtade du nyckeln. På måndag arbetar du till klockan sex och hinner inte till middagen. Du är ledig på tisdag från klockan sex. Klockan sju passar dig. Platsen måste Lin bekräfta.",
+          "hint": null,
+          "accepted": [
+            "I går hämtade jag nyckeln. På måndag kan jag inte komma eftersom jag arbetar till klockan sex. Kan vi ses på tisdag klockan sju i stället? Vet du var vi kan ses?"
+          ],
+          "linked": [
+            "sv-om-593a6369",
+            "sv-tyvarr-83457cb6",
+            "sv-passa-70c8881c",
+            "sv-eftersom-71ae9283",
+            "sv-tacka-447bb483",
+            "sv-hjalp-a43d0ffe",
+            "sv-maltid-9e8a8e44"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Compare your reply point by point.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "selfCheck": [
+            {
+              "id": "before",
+              "text": "Did I tell Lin what I did yesterday?"
+            },
+            {
+              "id": "constraint",
+              "text": "Is the conflict on Monday clear?"
+            },
+            {
+              "id": "time",
+              "text": "Did I propose Tuesday at seven?"
+            },
+            {
+              "id": "confirmation",
+              "text": "Did I leave the place open until Lin answers?"
+            }
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.invitation-replies.invite-primary-request",
+          "lessonId": "lesson.invitation-replies.send-an-invitation-reply",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Decline the host’s first suggestion, explain that you work then and check whether 17.00 works on Saturday. Write the refusal and the question on separate lines.",
+          "stimulus": "FÖRSLAG FRÅN VÄRDEN: Lördag 13.00\nDAGENS SCHEMA: Du arbetar då. Du är ledig efter 16.00.\nALTERNATIV: Lördag 17.00. Värden behöver bekräfta.",
+          "hint": null,
+          "accepted": [
+            "Jag kan inte klockan ett eftersom jag arbetar då.\nPassar klockan fem?"
+          ],
+          "linked": [
+            "sv-eftersom-71ae9283",
+            "sv-passa-70c8881c",
+            "sv-fraga-a163b863",
+            "sv-om-593a6369"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The two lines are checked separately for the decision, reason, question and alternative time.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "invite-request",
+          "capabilityDimension": "Inquiry",
+          "lineCount": 2,
+          "lineKeys": [
+            [
+              "Jag kan inte klockan ett eftersom jag arbetar då.",
+              "Jag kan inte 13.00 eftersom jag jobbar då.",
+              "Tyvärr, jag jobbar 13.00 och kan inte komma.",
+              "Jag jobbar klockan ett, så jag kan inte komma."
+            ],
+            [
+              "Passar klockan fem?",
+              "Passar 17.00?",
+              "Kan vi ses klockan fem i stället?",
+              "Jag undrar om 17.00 passar.",
+              "Vet du om 17.00 passar?"
+            ]
+          ],
+          "lineEvidence": [
+            {
+              "jag kan inte klockan ett eftersom jag arbetar då": {
+                "Decision": "demonstrated",
+                "Reason": "demonstrated"
+              },
+              "jag kan inte 13 00 eftersom jag jobbar då": {
+                "Decision": "demonstrated",
+                "Reason": "demonstrated"
+              },
+              "tyvärr jag jobbar 13 00 och kan inte komma": {
+                "Decision": "demonstrated",
+                "Reason": "demonstrated"
+              },
+              "jag jobbar klockan ett så jag kan inte komma": {
+                "Decision": "demonstrated",
+                "Reason": "demonstrated"
+              },
+              "jag kan inte klockan ett": {
+                "Decision": "demonstrated",
+                "Reason": "unverified"
+              },
+              "jag kan komma klockan ett": {
+                "Decision": "difficulty",
+                "Reason": "unverified"
+              }
+            },
+            {
+              "passar klockan fem": {
+                "Inquiry": "demonstrated",
+                "Alternative time": "demonstrated"
+              },
+              "passar 17 00": {
+                "Inquiry": "demonstrated",
+                "Alternative time": "demonstrated"
+              },
+              "kan vi ses klockan fem i stället": {
+                "Inquiry": "demonstrated",
+                "Alternative time": "demonstrated"
+              },
+              "jag undrar om 17 00 passar": {
+                "Inquiry": "demonstrated",
+                "Alternative time": "demonstrated"
+              },
+              "vet du om 17 00 passar": {
+                "Inquiry": "demonstrated",
+                "Alternative time": "demonstrated"
+              },
+              "passar 13 00": {
+                "Inquiry": "demonstrated",
+                "Alternative time": "difficulty"
+              }
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "ex.invitation-replies.invite-primary-read",
+          "lessonId": "lesson.invitation-replies.send-an-invitation-reply",
+          "intent": "recognition",
+          "demand": "read Swedish source",
+          "prompt": "Read the host’s reply. Which statement captures both the status and the requested next step?",
+          "stimulus": "Ja, 17.00 passar. Kan du ta med bröd?",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [
+            "sv-kanske-edb5f084",
+            "sv-passa-70c8881c"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The host confirms 17.00 and asks for bread.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "b": "The item is right. Ja and passar confirm the time.",
+              "c": "The time is confirmed. The next step is to bring bread."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "invite-read",
+          "capabilityDimension": "Confirmation status",
+          "dimensionsByAnswer": {
+            "a": {
+              "Confirmation status": "demonstrated",
+              "Next action": "demonstrated"
+            },
+            "b": {
+              "Confirmation status": "difficulty",
+              "Next action": "demonstrated"
+            },
+            "c": {
+              "Confirmation status": "demonstrated",
+              "Next action": "difficulty"
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "17.00 is confirmed. Bring bread."
+            },
+            {
+              "id": "b",
+              "text": "17.00 is only possible. Bring bread."
+            },
+            {
+              "id": "c",
+              "text": "17.00 is confirmed. Wait for a reply tonight."
+            }
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.invitation-replies.invite-primary-follow-up",
+          "lessonId": "lesson.invitation-replies.send-an-invitation-reply",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Respond to the host. Acknowledge the confirmed time and offer to bring the requested item.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vi ses klockan fem. Jag tar med bröd.",
+            "Tack, vi ses 17.00! Jag kan ta med bröd.",
+            "17.00 passar. Jag tar med bröd.",
+            "Vi ses klockan fem."
+          ],
+          "linked": [
+            "sv-kanske-edb5f084",
+            "sv-brod-44cfa9a7",
+            "sv-passa-70c8881c",
+            "sv-senare-49cc78c6"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The new arrangement is confirmed. The host also asked for bread.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "Jag väntar på ditt svar. Jag kan ta med bröd.": "The new arrangement is confirmed. The host also asked for bread."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "invite-follow-up",
+          "capabilityDimension": "Plan status",
+          "dimensionsByAnswer": {
+            "vi ses klockan fem jag tar med bröd": {
+              "Plan status": "demonstrated",
+              "Next action": "demonstrated"
+            },
+            "tack vi ses 17 00 jag kan ta med bröd": {
+              "Plan status": "demonstrated",
+              "Next action": "demonstrated"
+            },
+            "17 00 passar jag tar med bröd": {
+              "Plan status": "demonstrated",
+              "Next action": "demonstrated"
+            },
+            "vi ses klockan fem": {
+              "Plan status": "demonstrated",
+              "Next action": "unverified"
+            },
+            "jag väntar på ditt svar jag kan ta med bröd": {
+              "Plan status": "difficulty",
+              "Next action": "demonstrated"
+            }
+          },
+          "dimensionSupport": [
+            {
+              "exerciseId": "ex.invitation-replies.invite-primary-read",
+              "dimensions": [
+                "Plan status",
+                "Next action"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.invitation-replies.invite-primary-order",
+          "lessonId": "lesson.invitation-replies.send-an-invitation-reply",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "At a new event, ask indirectly whether there is room for 2 people. Choose your own opening and use standard embedded order.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag undrar om det finns plats för två.",
+            "Vet du om det finns plats för två?",
+            "Kan du säga om det finns plats för två?",
+            "Finns det plats för två?"
+          ],
+          "linked": [
+            "sv-om-593a6369",
+            "sv-undra-206487a5",
+            "sv-plats-892c130e",
+            "sv-veta-b2806ca2"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The availability question is clear. The embedded form has det before finns.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "Jag undrar om finns det plats för två.": "The question and group size are right. Put det before finns in the embedded clause."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "invite-order",
+          "capabilityDimension": "Embedded order",
+          "dimensionsByAnswer": {
+            "jag undrar om det finns plats för två": {
+              "Inquiry": "demonstrated",
+              "Group size": "demonstrated",
+              "Embedded order": "demonstrated"
+            },
+            "vet du om det finns plats för två": {
+              "Inquiry": "demonstrated",
+              "Group size": "demonstrated",
+              "Embedded order": "demonstrated"
+            },
+            "kan du säga om det finns plats för två": {
+              "Inquiry": "demonstrated",
+              "Group size": "demonstrated",
+              "Embedded order": "demonstrated"
+            },
+            "finns det plats för två": {
+              "Inquiry": "demonstrated",
+              "Group size": "demonstrated",
+              "Embedded order": "unverified"
+            },
+            "jag undrar om finns det plats för två": {
+              "Inquiry": "demonstrated",
+              "Group size": "demonstrated",
+              "Embedded order": "difficulty"
+            }
+          }
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.invitation-replies.invite-parallel-request",
+          "lessonId": "lesson.invitation-replies.send-an-invitation-reply",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Decline the host’s first suggestion, explain that you work then and check whether 16.00 works on Sunday. Write the refusal and the question on separate lines.",
+          "stimulus": "FÖRSLAG FRÅN VÄRDEN: Söndag 12.00\nDAGENS SCHEMA: Du arbetar då. Du är ledig efter 15.00.\nALTERNATIV: Söndag 16.00. Värden behöver bekräfta.",
+          "hint": null,
+          "accepted": [
+            "Jag kan inte klockan tolv eftersom jag arbetar då.\nPassar klockan fyra?"
+          ],
+          "linked": [
+            "sv-eftersom-71ae9283",
+            "sv-passa-70c8881c",
+            "sv-fraga-a163b863",
+            "sv-om-593a6369"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The two lines are checked separately for the decision, reason, question and alternative time.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "invite-request",
+          "capabilityDimension": "Inquiry",
+          "lineCount": 2,
+          "lineKeys": [
+            [
+              "Jag kan inte klockan tolv eftersom jag arbetar då.",
+              "Jag kan inte 12.00 eftersom jag jobbar då.",
+              "Tyvärr, jag jobbar 12.00 och kan inte komma.",
+              "Jag jobbar klockan tolv, så jag kan inte komma."
+            ],
+            [
+              "Passar klockan fyra?",
+              "Passar 16.00?",
+              "Kan vi ses klockan fyra i stället?",
+              "Jag undrar om 16.00 passar.",
+              "Vet du om 16.00 passar?"
+            ]
+          ],
+          "lineEvidence": [
+            {
+              "jag kan inte klockan tolv eftersom jag arbetar då": {
+                "Decision": "demonstrated",
+                "Reason": "demonstrated"
+              },
+              "jag kan inte 12 00 eftersom jag jobbar då": {
+                "Decision": "demonstrated",
+                "Reason": "demonstrated"
+              },
+              "tyvärr jag jobbar 12 00 och kan inte komma": {
+                "Decision": "demonstrated",
+                "Reason": "demonstrated"
+              },
+              "jag jobbar klockan tolv så jag kan inte komma": {
+                "Decision": "demonstrated",
+                "Reason": "demonstrated"
+              },
+              "jag kan inte klockan tolv": {
+                "Decision": "demonstrated",
+                "Reason": "unverified"
+              },
+              "jag kan komma klockan tolv": {
+                "Decision": "difficulty",
+                "Reason": "unverified"
+              }
+            },
+            {
+              "passar klockan fyra": {
+                "Inquiry": "demonstrated",
+                "Alternative time": "demonstrated"
+              },
+              "passar 16 00": {
+                "Inquiry": "demonstrated",
+                "Alternative time": "demonstrated"
+              },
+              "kan vi ses klockan fyra i stället": {
+                "Inquiry": "demonstrated",
+                "Alternative time": "demonstrated"
+              },
+              "jag undrar om 16 00 passar": {
+                "Inquiry": "demonstrated",
+                "Alternative time": "demonstrated"
+              },
+              "vet du om 16 00 passar": {
+                "Inquiry": "demonstrated",
+                "Alternative time": "demonstrated"
+              },
+              "passar 12 00": {
+                "Inquiry": "demonstrated",
+                "Alternative time": "difficulty"
+              }
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "ex.invitation-replies.invite-parallel-read",
+          "lessonId": "lesson.invitation-replies.send-an-invitation-reply",
+          "intent": "recognition",
+          "demand": "read Swedish source",
+          "prompt": "Read the host’s reply. Which statement captures both the status and the requested next step?",
+          "stimulus": "Kanske klockan 16.00. Jag svarar i kväll.",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-kanske-edb5f084",
+            "sv-passa-70c8881c"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Kanske leaves the time open. The host will answer tonight.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "a": "Waiting is right. The host has not confirmed the time.",
+              "c": "The time is tentative. The host has not asked you to bring anything."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "invite-read",
+          "capabilityDimension": "Confirmation status",
+          "dimensionsByAnswer": {
+            "b": {
+              "Confirmation status": "demonstrated",
+              "Next action": "demonstrated"
+            },
+            "a": {
+              "Confirmation status": "difficulty",
+              "Next action": "demonstrated"
+            },
+            "c": {
+              "Confirmation status": "demonstrated",
+              "Next action": "difficulty"
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "16.00 is confirmed. Wait for a reply tonight."
+            },
+            {
+              "id": "b",
+              "text": "16.00 is only possible. Wait for a reply tonight."
+            },
+            {
+              "id": "c",
+              "text": "16.00 is only possible. Bring bread."
+            }
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.invitation-replies.invite-parallel-follow-up",
+          "lessonId": "lesson.invitation-replies.send-an-invitation-reply",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Respond to the host. Keep the proposal open and acknowledge what happens next.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Klockan fyra passar mig. Jag väntar på ditt svar i kväll.",
+            "Tack! Jag väntar på ditt svar i kväll. Klockan fyra passar mig.",
+            "16.00 kan fungera. Jag väntar på ditt svar i kväll.",
+            "Tack, jag väntar på ditt svar."
+          ],
+          "linked": [
+            "sv-kanske-edb5f084",
+            "sv-brod-44cfa9a7",
+            "sv-passa-70c8881c",
+            "sv-senare-49cc78c6"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Your reply can restate the proposed time, but the decision is still open.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "Vi ses klockan fyra. Jag väntar på ditt svar i kväll.": "Your reply can restate the proposed time, but the decision is still open."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "invite-follow-up",
+          "capabilityDimension": "Plan status",
+          "dimensionsByAnswer": {
+            "klockan fyra passar mig jag väntar på ditt svar i kväll": {
+              "Plan status": "demonstrated",
+              "Next action": "demonstrated"
+            },
+            "tack jag väntar på ditt svar i kväll klockan fyra passar mig": {
+              "Plan status": "demonstrated",
+              "Next action": "demonstrated"
+            },
+            "16 00 kan fungera jag väntar på ditt svar i kväll": {
+              "Plan status": "demonstrated",
+              "Next action": "demonstrated"
+            },
+            "tack jag väntar på ditt svar": {
+              "Plan status": "demonstrated",
+              "Next action": "demonstrated"
+            },
+            "vi ses klockan fyra jag väntar på ditt svar i kväll": {
+              "Plan status": "difficulty",
+              "Next action": "demonstrated"
+            }
+          },
+          "dimensionSupport": [
+            {
+              "exerciseId": "ex.invitation-replies.invite-parallel-read",
+              "dimensions": [
+                "Plan status",
+                "Next action"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.invitation-replies.invite-parallel-order",
+          "lessonId": "lesson.invitation-replies.send-an-invitation-reply",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "At a new event, ask indirectly whether there is room for 4 people. Choose your own opening and use standard embedded order.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag undrar om det finns plats för fyra.",
+            "Vet du om det finns plats för fyra?",
+            "Kan du säga om det finns plats för fyra?",
+            "Finns det plats för fyra?"
+          ],
+          "linked": [
+            "sv-om-593a6369",
+            "sv-undra-206487a5",
+            "sv-plats-892c130e",
+            "sv-veta-b2806ca2"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The availability question is clear. The embedded form has det before finns.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "Jag undrar om finns det plats för fyra.": "The question and group size are right. Put det before finns in the embedded clause."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "invite-order",
+          "capabilityDimension": "Embedded order",
+          "dimensionsByAnswer": {
+            "jag undrar om det finns plats för fyra": {
+              "Inquiry": "demonstrated",
+              "Group size": "demonstrated",
+              "Embedded order": "demonstrated"
+            },
+            "vet du om det finns plats för fyra": {
+              "Inquiry": "demonstrated",
+              "Group size": "demonstrated",
+              "Embedded order": "demonstrated"
+            },
+            "kan du säga om det finns plats för fyra": {
+              "Inquiry": "demonstrated",
+              "Group size": "demonstrated",
+              "Embedded order": "demonstrated"
+            },
+            "finns det plats för fyra": {
+              "Inquiry": "demonstrated",
+              "Group size": "demonstrated",
+              "Embedded order": "unverified"
+            },
+            "jag undrar om finns det plats för fyra": {
+              "Inquiry": "demonstrated",
+              "Group size": "demonstrated",
+              "Embedded order": "difficulty"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

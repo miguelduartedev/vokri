@@ -27,7 +27,9 @@ it('unlocks 2.1, promotes the existing name heading, and keeps read-ahead and sc
   expect(refs().find((r) => r.id === 'phrase.give-an-occupation')?.blocks[0].text).toContain(
     'job itself',
   );
-  expect(refs().filter((r) => r.category === 'grammar' && !/^grammar\.(choosing-goods|sharing-experiences|weather-and-dates|transport-choices|route-changes)\./.test(r.id))).toHaveLength(23);
+  const grammar = refs().filter((r) => r.category === 'grammar');
+  expect(grammar.filter((r) => /^grammar\.(shared-occasions|invitation-replies)\./.test(r.id))).toHaveLength(7);
+  expect(grammar.filter((r) => !/^grammar\.(choosing-goods|sharing-experiences|weather-and-dates|transport-choices|route-changes|shared-occasions|invitation-replies)\./.test(r.id))).toHaveLength(23);
   const extensionGrammar = refs().filter((r) => r.id.startsWith('grammar.choosing-goods.'));
   expect(extensionGrammar).toHaveLength(3);
   expect(extensionGrammar.every((r) => !r.met)).toBe(true);

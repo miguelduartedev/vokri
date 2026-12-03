@@ -28,6 +28,8 @@ import svFoodPreferences from '../../content/course/sv-food-and-preferences.json
 import svRestaurant from '../../content/course/sv-at-the-restaurant.json';
 import svWork from '../../content/course/sv-work-and-professions.json';
 import svWorkHistory from '../../content/course/sv-talking-about-the-past-at-work.json';
+import svOccasions from '../../content/course/sv-holidays-and-traditions.json';
+import svInvitationReplies from '../../content/course/sv-invitations-and-etiquette.json';
 import type { LearningLanguage } from '../languages';
 import { unitSchema, exerciseSchema, type CourseUnit } from './schema';
 
@@ -35,7 +37,7 @@ const openings = { fi: finnish, sv: swedish };
 const hello = { fi: fiHello, sv: svHello };
 const manifests = {
   fi: { revision: 9, following: [fiPeople, fiActions, fiLocations, fiFood, fiDailyLife, fiDescriptions, fiDirections] },
-  sv: { revision: 15, following: [svProfiles, svBelongings, svTimetable, svShopping, svFreeTime, svFinishedEvents, svFamily, svStage, svListings, svExperiences, svWeather, svTransport, svDirectionsPlanning, svNotices, svFriends, svFoodPreferences, svRestaurant, svWork, svWorkHistory] },
+  sv: { revision: 16, following: [svProfiles, svBelongings, svTimetable, svShopping, svFreeTime, svFinishedEvents, svFamily, svStage, svListings, svExperiences, svWeather, svTransport, svDirectionsPlanning, svNotices, svFriends, svFoodPreferences, svRestaurant, svWork, svWorkHistory, svOccasions, svInvitationReplies] },
 };
 type Completion = {
   heading: string;

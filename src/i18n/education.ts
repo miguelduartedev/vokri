@@ -1,3 +1,4 @@
+import { authoredPresentation, authoredVocabulary } from './authored-course';
 import type { CourseUnit } from '../domain/course/schema';
 import type { VocabularyItem } from '../domain/vocabulary/schema';
 import type { AppLocale } from './locale';
@@ -153,15 +154,19 @@ export const courseOverlays: Readonly<Record<string, LessonOverlay>> = {
   },
 };
 
-export function coursePresentation(unit: CourseUnit, locale: AppLocale) {
+export function coursePresentation(unit: CourseUnit, locale: AppLocale, counterpart: AppLocale = 'en') {
+  const authored = authoredPresentation(unit, locale, counterpart);
   const guide = locale === 'en' ? undefined : courseOverlays[unit.lesson.id];
   const localise = (copy: Localised | undefined) => locale === 'en' ? undefined : copy?.[locale];
   return {
-    title: localise(guide?.title) ?? unit.lesson.title,
-    objective: localise(guide?.objective) ?? unit.lesson.objective,
-    completion: localise(guide?.completion) ?? unit.lesson.completion.body,
+    authored,
+    title: authored?.title ?? localise(guide?.title) ?? unit.lesson.title,
+    objective: authored?.objective ?? localise(guide?.objective) ?? unit.lesson.objective,
+    completion: authored?.completion ?? localise(guide?.completion) ?? unit.lesson.completion.body,
     completionHeading: localise(guide?.completionHeading) ?? unit.lesson.completion.heading,
     blocks(stepId: string) {
+      const step = authored && unit.lesson.steps.find((entry) => entry.id === stepId);
+      if (step && 'blocks' in step) return authored?.blocks(stepId, step.blocks);
       return guide?.blocks[stepId]?.map((b) => b.kind === 'text'
         ? { id: b.id, kind: b.kind, text: localise(b.prose)!, translation: undefined, context: undefined }
         : { id: b.id, kind: b.kind, text: b.target, translation: localise(b.translation), context: undefined });
@@ -185,6 +190,7 @@ export function coursePresentation(unit: CourseUnit, locale: AppLocale) {
 
 type VocabularyOverlay = Readonly<{ meaning: string; example?: string; notes?: string }>;
 export const vocabularyOverlays: Readonly<Record<string, Readonly<Partial<Record<'sv' | 'fi', VocabularyOverlay>>>>> = {
+  ...authoredVocabulary,
   'vocab.mina': { sv: { meaning: 'jag', example: 'Jag bor i Finland.' } },
   'vocab.sina': { sv: { meaning: 'du (en person)' } },
   'vocab.olla': { sv: { meaning: 'vara' } },
