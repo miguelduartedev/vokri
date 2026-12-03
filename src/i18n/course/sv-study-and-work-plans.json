@@ -54,10 +54,6 @@
       },
       "exercises": {
         "ex.study-and-work-plans.requirement-reading": {
-          "instruction": {
-            "sv": "Vad krävs för kursen vid parken?",
-            "fi": "Mitä puiston lähellä järjestettävälle kurssille vaaditaan?"
-          },
           "feedback": {
             "correct": {
               "sv": "Det stämmer med uppgifterna.",
@@ -73,13 +69,13 @@
             },
             "specific": {}
           },
+          "instruction": {
+            "sv": "Vad krävs för kursen vid parken?",
+            "fi": "Mitä puiston lähellä järjestettävälle kurssille vaaditaan?"
+          },
           "choices": {}
         },
         "ex.study-and-work-plans.course-guided": {
-          "instruction": {
-            "sv": "Bygg en mening om en planerad ansökan.",
-            "fi": "Muodosta lause hakuaikeesta."
-          },
           "feedback": {
             "correct": {
               "sv": "Lägg märke till vad varje del av meningen tillför.",
@@ -94,13 +90,43 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Bygg en mening om en planerad ansökan.",
+            "fi": "Muodosta lause hakuaikeesta."
           }
         },
         "ex.study-and-work-plans.course-intention": {
+          "feedback": {
+            "correct": {
+              "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
+              "fi": "Vastauksesi välittää pyydetyt tiedot."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          },
           "instruction": {
             "sv": "Berätta för en vän vilken kurs du tänker söka till. Utgå från uppgifterna nedan.",
             "fi": "Kerro ystävälle annettujen tietojen avulla, mille kurssille aiot hakea."
           },
+          "cue": {
+            "english": "You plan to apply to the course by the station. It requires office experience.",
+            "finnish": "Aiot hakea aseman luona järjestettävälle kurssille. Kurssi edellyttää kokemusta toimistotyöstä.",
+            "instructionEnglish": "Using the facts below, tell a friend which course you intend to apply to."
+          },
+          "cueInstruction": {
+            "sv": "Berätta för en vän vilken kurs du tänker söka till. Utgå från uppgifterna nedan.",
+            "fi": "Kerro ystävälle annettujen tietojen avulla, mille kurssille aiot hakea."
+          }
+        },
+        "ex.study-and-work-plans.course-experience-rule": {
           "feedback": {
             "correct": {
               "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
@@ -115,33 +141,57 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
-          }
-        },
-        "ex.study-and-work-plans.course-experience-rule": {
+          },
           "instruction": {
             "sv": "Berätta på svenska för vännen vilken erfarenhet som krävs.",
             "fi": "Kerro samalle ystävälle ruotsiksi, millaista kokemusta kurssille vaaditaan."
           },
-          "feedback": {
-            "correct": {
-              "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
-              "fi": "Vastauksesi välittää pyydetyt tiedot."
-            },
-            "notSure": {
-              "sv": "Jämför med ett möjligt svar nedan.",
-              "fi": "Vertaa alla olevaan mallivastaukseen."
-            },
-            "other": {
-              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
-              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
-            },
-            "specific": {}
+          "cue": {
+            "english": "Office experience is required.",
+            "finnish": "Edellytyksenä on kokemus toimistotyöstä.",
+            "instructionEnglish": "Tell the same friend in Swedish what experience the course requires."
+          },
+          "cueInstruction": {
+            "sv": "Berätta på svenska för vännen vilken erfarenhet som krävs.",
+            "fi": "Kerro samalle ystävälle ruotsiksi, millaista kokemusta kurssille vaaditaan."
           }
         }
       },
       "checkpoints": {},
       "senses": {
         "step.study-and-work-plans.course-listings": {
+          "[\"sv-kurs-c742d2d8\",\"en kurs\",\"course as an advertised study option\"]": {
+            "sv": "studiealternativ",
+            "fi": "kurssi"
+          },
+          "[\"sv-kurs-c742d2d8\",\"kursen\",\"course as an advertised study option\"]": {
+            "sv": "studiealternativ",
+            "fi": "kurssi"
+          },
+          "[\"sv-krav-82d747bd\",\"ett krav\",\"requirement on a course listing\"]": {
+            "sv": "obligatoriskt villkor",
+            "fi": "vaatimus"
+          },
+          "[\"sv-krav-82d747bd\",\"kravet\",\"requirement on a course listing\"]": {
+            "sv": "obligatoriskt villkor",
+            "fi": "vaatimus"
+          },
+          "[\"sv-soka-6f7d35dd\",\"söka\",\"apply to a course\"]": {
+            "sv": "ansöka om en plats",
+            "fi": "hakea kurssille"
+          },
+          "[\"sv-soka-6f7d35dd\",\"söker\",\"apply to a course\"]": {
+            "sv": "ansöka om en plats",
+            "fi": "hakea kurssille"
+          },
+          "[\"sv-utbildning-bd68a410\",\"en utbildning\",\"training or programme\"]": {
+            "sv": "studier eller yrkesutbildning",
+            "fi": "koulutus"
+          },
+          "[\"sv-betyg-2b623038\",\"betyg\",\"grades on a listing\"]": {
+            "sv": "omdömen från en skola",
+            "fi": "arvosanat"
+          },
           "sv-kurs-c742d2d8": {
             "sv": "studiealternativ",
             "fi": "kurssi"
@@ -161,6 +211,12 @@
           "sv-betyg-2b623038": {
             "sv": "omdömen från en skola",
             "fi": "arvosanat"
+          }
+        },
+        "step.study-and-work-plans.apply-to": {
+          "[\"grammar.study-and-work-plans.apply-to\",\"söka till + kurs\",\"Use söka till to say what you will apply to. An application and admission are separate events.\"]": {
+            "sv": "Använd sök till att säga vad du kommer att ansöka om. En ansökan och antagning är separata evenemang.",
+            "fi": "Käytä sökaa, kunnes kerrot, mihin haet. Hakemus ja sisäänpääsy ovat eri tapahtumia."
           }
         }
       }
@@ -204,10 +260,6 @@
       },
       "exercises": {
         "ex.study-and-work-plans.skills-relevance": {
-          "instruction": {
-            "sv": "Vem har redan skrivit rapporter på jobbet?",
-            "fi": "Kuka on jo kirjoittanut raportteja töissä?"
-          },
           "feedback": {
             "correct": {
               "sv": "Det stämmer med uppgifterna.",
@@ -223,13 +275,13 @@
             },
             "specific": {}
           },
+          "instruction": {
+            "sv": "Vem har redan skrivit rapporter på jobbet?",
+            "fi": "Kuka on jo kirjoittanut raportteja töissä?"
+          },
           "choices": {}
         },
         "ex.study-and-work-plans.learn-guided": {
-          "instruction": {
-            "sv": "Bygg en mening om vad du håller på att lära dig.",
-            "fi": "Muodosta lause siitä, mitä olet oppimassa."
-          },
           "feedback": {
             "correct": {
               "sv": "Lägg märke till vad varje del av meningen tillför.",
@@ -244,13 +296,43 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Bygg en mening om vad du håller på att lära dig.",
+            "fi": "Muodosta lause siitä, mitä olet oppimassa."
           }
         },
         "ex.study-and-work-plans.work-history-recall": {
+          "feedback": {
+            "correct": {
+              "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
+              "fi": "Vastauksesi välittää pyydetyt tiedot."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          },
           "instruction": {
             "sv": "Skriv om den relevanta uppgiften från den nya arbetsprofilen. Utgå från den sökandes perspektiv.",
             "fi": "Kirjoita uuden työprofiilin olennaisesta tehtävästä hakijan näkökulmasta."
           },
+          "cue": {
+            "english": "Last year you checked the report. The course asks for experience checking reports.",
+            "finnish": "Tarkistit raportin viime vuonna. Kurssilla edellytetään kokemusta raporttien tarkistamisesta.",
+            "instructionEnglish": "Write about the relevant task from the new work profile. Use the applicant’s point of view."
+          },
+          "cueInstruction": {
+            "sv": "Skriv om den relevanta uppgiften från den nya arbetsprofilen. Utgå från den sökandes perspektiv.",
+            "fi": "Kirjoita uuden työprofiilin olennaisesta tehtävästä hakijan näkökulmasta."
+          }
+        },
+        "ex.study-and-work-plans.reflexive-recall": {
           "feedback": {
             "correct": {
               "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
@@ -265,34 +347,22 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
-          }
-        },
-        "ex.study-and-work-plans.reflexive-recall": {
+          },
           "instruction": {
             "sv": "Säg vad du håller på att lära dig nu. Använd verbets reflexiva form.",
             "fi": "Kerro, mitä olet oppimassa nyt. Käytä oppimista tarkoittavan verbin refleksiivistä muotoa."
           },
-          "feedback": {
-            "correct": {
-              "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
-              "fi": "Vastauksesi välittää pyydetyt tiedot."
-            },
-            "notSure": {
-              "sv": "Jämför med ett möjligt svar nedan.",
-              "fi": "Vertaa alla olevaan mallivastaukseen."
-            },
-            "other": {
-              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
-              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
-            },
-            "specific": {}
+          "cue": {
+            "english": "You are learning to check reports now.",
+            "finnish": "Opettelet parhaillaan tarkistamaan raportteja.",
+            "instructionEnglish": "Say what you are learning now. Use the reflexive form of the verb for learning."
+          },
+          "cueInstruction": {
+            "sv": "Säg vad du håller på att lära dig nu. Använd verbets reflexiva form.",
+            "fi": "Kerro, mitä olet oppimassa nyt. Käytä oppimista tarkoittavan verbin refleksiivistä muotoa."
           }
         },
         "ex.study-and-work-plans.skills-message": {
-          "instruction": {
-            "sv": "Skriv tre till fem meningar till Alex. Presentera dig som sökande, ge ett relevant exempel med en tidsangivelse, berätta vad du lär dig och fråga om din erfarenhet passar.",
-            "fi": "Kirjoita Alexille ruotsiksi kolmesta viiteen virkettä. Esittäydy hakijana, anna olennainen esimerkki ajankohtineen, kerro mitä opettelet ja kysy sopiiko kokemuksesi."
-          },
           "feedback": {
             "correct": {
               "sv": "Jämför punkt för punkt.",
@@ -307,6 +377,10 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Skriv tre till fem meningar till Alex. Presentera dig som sökande, ge ett relevant exempel med en tidsangivelse, berätta vad du lär dig och fråga om din erfarenhet passar.",
+            "fi": "Kirjoita Alexille ruotsiksi kolmesta viiteen virkettä. Esittäydy hakijana, anna olennainen esimerkki ajankohtineen, kerro mitä opettelet ja kysy sopiiko kokemuksesi."
           },
           "checklist": {
             "example": {
@@ -327,6 +401,26 @@
       "checkpoints": {},
       "senses": {
         "step.study-and-work-plans.skills-profiles": {
+          "[\"sv-anvanda-211bf0a3\",\"använda\",\"use a tool at work\"]": {
+            "sv": "bruka ett verktyg",
+            "fi": "käyttää"
+          },
+          "[\"sv-anvanda-211bf0a3\",\"använder\",\"use a tool at work\"]": {
+            "sv": "bruka ett verktyg",
+            "fi": "käyttää"
+          },
+          "[\"sv-lara-d60b4d0f\",\"lära sig\",\"learn oneself in the reflexive construction\"]": {
+            "sv": "lära sig något själv",
+            "fi": "oppia"
+          },
+          "[\"sv-lara-d60b4d0f\",\"lär mig\",\"learn oneself in the reflexive construction\"]": {
+            "sv": "lära sig något själv",
+            "fi": "oppia"
+          },
+          "[\"sv-kunskap-8c5c298a\",\"kunskap\",\"knowledge named as a skill\"]": {
+            "sv": "det man vet eller kan",
+            "fi": "tieto tai osaaminen"
+          },
           "sv-anvanda-211bf0a3": {
             "sv": "bruka ett verktyg",
             "fi": "käyttää"
@@ -338,6 +432,12 @@
           "sv-kunskap-8c5c298a": {
             "sv": "det man vet eller kan",
             "fi": "tieto tai osaaminen"
+          }
+        },
+        "step.study-and-work-plans.learn-reflexive": {
+          "[\"grammar.study-and-work-plans.learn-reflexive\",\"lära sig · jag lär mig\",\"In lär mig, mig refers back to jag: I am learning something myself. Use lär + another person when someone is being taught.\"]": {
+            "sv": "I lär mig syftar mig tillbaka till jag: Jag lär mig något själv. Använd lär + en annan person när någon blir undervisad.",
+            "fi": "lär migissä mig viittaa jag: opettelen itse jotain. Käytä lär + toista henkilöä, kun joku saa opetusta."
           }
         }
       }
@@ -381,10 +481,6 @@
       },
       "exercises": {
         "ex.study-and-work-plans.courses-feasible": {
-          "instruction": {
-            "sv": "Vilken kurs passar båda villkoren?",
-            "fi": "Mikä kurssi täyttää molemmat ehdot?"
-          },
           "feedback": {
             "correct": {
               "sv": "Det stämmer med uppgifterna.",
@@ -400,13 +496,13 @@
             },
             "specific": {}
           },
+          "instruction": {
+            "sv": "Vilken kurs passar båda villkoren?",
+            "fi": "Mikä kurssi täyttää molemmat ehdot?"
+          },
           "choices": {}
         },
         "ex.study-and-work-plans.relative-guided": {
-          "instruction": {
-            "sv": "Bygg en beskrivning av en grupp som har börjat.",
-            "fi": "Kuvaile ryhmää, joka on jo aloittanut."
-          },
           "feedback": {
             "correct": {
               "sv": "Lägg märke till vad varje del av meningen tillför.",
@@ -421,13 +517,13 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Bygg en beskrivning av en grupp som har börjat.",
+            "fi": "Kuvaile ryhmää, joka on jo aloittanut."
           }
         },
         "ex.study-and-work-plans.course-recommendation": {
-          "instruction": {
-            "sv": "Rekommendera det nya alternativet på svenska och ange starttiden.",
-            "fi": "Suosittele uutta vaihtoehtoa ruotsiksi ja mainitse alkamisaika."
-          },
           "feedback": {
             "correct": {
               "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
@@ -442,13 +538,22 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Rekommendera det nya alternativet på svenska och ange starttiden.",
+            "fi": "Suosittele uutta vaihtoehtoa ruotsiksi ja mainitse alkamisaika."
+          },
+          "cue": {
+            "english": "The course by the station is the suitable option. It starts at 19:00.",
+            "finnish": "Aseman luona järjestettävä kurssi on sopiva vaihtoehto. Se alkaa klo 19:00.",
+            "instructionEnglish": "Recommend the new option in Swedish. Include its start time."
+          },
+          "cueInstruction": {
+            "sv": "Rekommendera det nya alternativet på svenska och ange starttiden.",
+            "fi": "Suosittele uutta vaihtoehtoa ruotsiksi ja mainitse alkamisaika."
           }
         },
         "ex.study-and-work-plans.relative-recall": {
-          "instruction": {
-            "sv": "Skriv en mening på svenska om vilken kurs du vill gå. Använd en relativ bisats med negation.",
-            "fi": "Kerro yhdellä ruotsinkielisellä virkkeellä, millaisen kurssin haluat. Käytä kieltomuotoista relatiivilausetta."
-          },
           "feedback": {
             "correct": {
               "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
@@ -468,12 +573,37 @@
                 "fi": "Ajankohta käy ilmi. Sijoita kielto tässä relatiivilauseessa persoonamuotoisen verbin eteen."
               }
             }
+          },
+          "instruction": {
+            "sv": "Skriv en mening på svenska om vilken kurs du vill gå. Använd en relativ bisats med negation.",
+            "fi": "Kerro yhdellä ruotsinkielisellä virkkeellä, millaisen kurssin haluat. Käytä kieltomuotoista relatiivilausetta."
+          },
+          "cue": {
+            "english": "You want a course that does not finish late.",
+            "finnish": "Haluat kurssille, joka ei pääty myöhään.",
+            "instructionEnglish": "Write one Swedish sentence describing which course you want. Use a relative clause with negation."
+          },
+          "cueInstruction": {
+            "sv": "Skriv en mening på svenska om vilken kurs du vill gå. Använd en relativ bisats med negation.",
+            "fi": "Kerro yhdellä ruotsinkielisellä virkkeellä, millaisen kurssin haluat. Käytä kieltomuotoista relatiivilausetta."
           }
         }
       },
       "checkpoints": {},
       "senses": {
         "step.study-and-work-plans.courses-by-time": {
+          "[\"sv-sista-c9e978c7\",\"sista\",\"last, in a deadline phrase\"]": {
+            "sv": "den avslutande dagen",
+            "fi": "viimeinen päivä"
+          },
+          "[\"sv-galla-63c27e9c\",\"gäller\",\"apply to a stated day or group\"]": {
+            "sv": "vara giltigt för någon eller något",
+            "fi": "koskea jotakuta tai jotakin"
+          },
+          "[\"sv-studera-95a7fdec\",\"studera\",\"study a subject or programme\"]": {
+            "sv": "läsa ett ämne eller gå en utbildning",
+            "fi": "opiskella"
+          },
           "sv-sista-c9e978c7": {
             "sv": "den avslutande dagen",
             "fi": "viimeinen päivä"
@@ -485,6 +615,12 @@
           "sv-studera-95a7fdec": {
             "sv": "läsa ett ämne eller gå en utbildning",
             "fi": "opiskella"
+          }
+        },
+        "step.study-and-work-plans.relative-adverbs": {
+          "[\"grammar.study-and-work-plans.relative-adverbs\",\"som + inte eller redan + finit verb\",\"Som refers back to kurs and is the subject here. In this pattern, inte or redan typically comes before the finite verb. Compare kursen börjar inte with en kurs som inte börjar.\"]": {
+            "sv": "Som refererar tillbaka till kurs och är subjektet här. I detta mönster kommer inte eller redan typiskt före det finita verbet. Jämför kursen börjar inte med en kurs som inte blirjar.",
+            "fi": "Som viittaa kurs-sanaan ja on aihe tässä. Tässä kuviossa inte eli redan tulee tyypillisesti äärellisen verbin edelle. Vertaa kursen börjar-sanaa en kurs som inte börjar -sanaan."
           }
         }
       }
@@ -528,10 +664,6 @@
       },
       "exercises": {
         "ex.study-and-work-plans.plan-source": {
-          "instruction": {
-            "sv": "Vilken uppgift kommer från det publicerade schemat?",
-            "fi": "Mikä tieto on julkaistusta aikataulusta?"
-          },
           "feedback": {
             "correct": {
               "sv": "Det stämmer med uppgifterna.",
@@ -547,13 +679,13 @@
             },
             "specific": {}
           },
+          "instruction": {
+            "sv": "Vilken uppgift kommer från det publicerade schemat?",
+            "fi": "Mikä tieto on julkaistusta aikataulusta?"
+          },
           "choices": {}
         },
         "ex.study-and-work-plans.expect-guided": {
-          "instruction": {
-            "sv": "Bygg meningen om förväntningen kring mer tid.",
-            "fi": "Muodosta lause odotuksesta, että aikaa tarvitaan lisää."
-          },
           "feedback": {
             "correct": {
               "sv": "Lägg märke till vad varje del av meningen tillför.",
@@ -568,13 +700,43 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Bygg meningen om förväntningen kring mer tid.",
+            "fi": "Muodosta lause odotuksesta, että aikaa tarvitaan lisää."
           }
         },
         "ex.study-and-work-plans.plan-and-schedule": {
+          "feedback": {
+            "correct": {
+              "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
+              "fi": "Vastauksesi välittää pyydetyt tiedot."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          },
           "instruction": {
             "sv": "Skriv två korta rader. Berätta för en kollega vad du tänker göra och när kursen börjar.",
             "fi": "Kirjoita kaksi lyhyttä riviä. Kerro työkaverille, mitä aiot tehdä ja milloin kurssi alkaa."
           },
+          "cue": {
+            "english": "Your intention: apply to the course by the park. The published course start is Friday.",
+            "finnish": "Aiot hakea puiston luona järjestettävälle kurssille. Ilmoitettu aloituspäivä on perjantai.",
+            "instructionEnglish": "Write two short lines. Tell a colleague what you intend to do and when the course starts."
+          },
+          "cueInstruction": {
+            "sv": "Skriv två korta rader. Berätta för en kollega vad du tänker göra och när kursen börjar.",
+            "fi": "Kirjoita kaksi lyhyttä riviä. Kerro työkaverille, mitä aiot tehdä ja milloin kurssi alkaa."
+          }
+        },
+        "ex.study-and-work-plans.expect-recall": {
           "feedback": {
             "correct": {
               "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
@@ -589,33 +751,37 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
-          }
-        },
-        "ex.study-and-work-plans.expect-recall": {
+          },
           "instruction": {
             "sv": "Använd framtidskonstruktionen för en förväntan. Säg vad du tror blir nödvändigt i morgon.",
             "fi": "Ilmaise odotus tulevaisuuden rakenteella. Kerro, mitä arvelet joutuvasi tekemään huomenna."
           },
-          "feedback": {
-            "correct": {
-              "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
-              "fi": "Vastauksesi välittää pyydetyt tiedot."
-            },
-            "notSure": {
-              "sv": "Jämför med ett möjligt svar nedan.",
-              "fi": "Vertaa alla olevaan mallivastaukseen."
-            },
-            "other": {
-              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
-              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
-            },
-            "specific": {}
+          "cue": {
+            "english": "You expect to need to work at home tomorrow.",
+            "finnish": "Odotat, että joudut työskentelemään huomenna kotona.",
+            "instructionEnglish": "Use the future construction for an expectation. State what you think you will have to do tomorrow."
+          },
+          "cueInstruction": {
+            "sv": "Använd framtidskonstruktionen för en förväntan. Säg vad du tror blir nödvändigt i morgon.",
+            "fi": "Ilmaise odotus tulevaisuuden rakenteella. Kerro, mitä arvelet joutuvasi tekemään huomenna."
           }
         }
       },
       "checkpoints": {},
       "senses": {
         "step.study-and-work-plans.plan-and-goal": {
+          "[\"sv-plan-432ec6b9\",\"en plan\",\"intended future action\"]": {
+            "sv": "vad man tänker göra",
+            "fi": "suunnitelma"
+          },
+          "[\"sv-plan-432ec6b9\",\"planen\",\"intended future action\"]": {
+            "sv": "vad man tänker göra",
+            "fi": "suunnitelma"
+          },
+          "[\"sv-mal-ed16ded0\",\"ett mål\",\"goal for learning or work\"]": {
+            "sv": "något man vill uppnå",
+            "fi": "tavoite"
+          },
           "sv-plan-432ec6b9": {
             "sv": "vad man tänker göra",
             "fi": "suunnitelma"
@@ -623,6 +789,12 @@
           "sv-mal-ed16ded0": {
             "sv": "något man vill uppnå",
             "fi": "tavoite"
+          }
+        },
+        "step.study-and-work-plans.future-readings": {
+          "[\"grammar.study-and-work-plans.future-readings\",\"ska · futuralt presens · kommer att\",\"Use ska for a chosen action, a time-anchored present for the published timetable, and kommer att for an expectation here. These are useful readings, with overlap. In kommer till kontoret the verb describes movement.\"]": {
+            "sv": "Använd ska för en vald handling, en tidsinställd present för den publicerade tidtabellen, och kommer att förvänta dig här. Dessa är användbara avläsningar, med överlappning. I kommande till kontoret beskriver verbet rörelsen.",
+            "fi": "Käytä skaa valittuun toimeen, aika-ankkuroitu lahja julkaistuun aikatauluun ja kommer att odotukselle tässä. Nämä ovat käyttökelpoisia lukemia, joissa on päällekkäisyyksiä. Kommerissa kontoretiin asti verbi kuvaa liikettä."
           }
         }
       }
@@ -660,10 +832,6 @@
       },
       "exercises": {
         "ex.study-and-work-plans.interview-relevance": {
-          "instruction": {
-            "sv": "Vilken uppgift passar bäst för en kurs om att kontrollera skriftliga uppgifter?",
-            "fi": "Mikä tehtävä sopii parhaiten kurssille, jolla tarkistetaan kirjallista tietoa?"
-          },
           "feedback": {
             "correct": {
               "sv": "Det stämmer med uppgifterna.",
@@ -679,13 +847,13 @@
             },
             "specific": {}
           },
+          "instruction": {
+            "sv": "Vilken uppgift passar bäst för en kurs om att kontrollera skriftliga uppgifter?",
+            "fi": "Mikä tehtävä sopii parhaiten kurssille, jolla tarkistetaan kirjallista tietoa?"
+          },
           "choices": {}
         },
         "ex.study-and-work-plans.written-follow-up-guided": {
-          "instruction": {
-            "sv": "Bygg en indirekt ja–nej-fråga.",
-            "fi": "Muodosta epäsuora kyllä–ei-kysymys."
-          },
           "feedback": {
             "correct": {
               "sv": "Lägg märke till vad varje del av meningen tillför.",
@@ -700,34 +868,43 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Bygg en indirekt ja–nej-fråga.",
+            "fi": "Muodosta epäsuora kyllä–ei-kysymys."
           }
         },
         "ex.study-and-work-plans.interview-qualification": {
+          "feedback": {
+            "correct": {
+              "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
+              "fi": "Vastauksesi välittää pyydetyt tiedot."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          },
           "instruction": {
             "sv": "Ge rådgivaren ett relevant exempel från ditt tidigare arbete utifrån den nya profilen.",
             "fi": "Kerro neuvojalle yksi olennainen aiempi työtehtävä uuden profiilin pohjalta."
           },
-          "feedback": {
-            "correct": {
-              "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
-              "fi": "Vastauksesi välittää pyydetyt tiedot."
-            },
-            "notSure": {
-              "sv": "Jämför med ett möjligt svar nedan.",
-              "fi": "Vertaa alla olevaan mallivastaukseen."
-            },
-            "other": {
-              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
-              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
-            },
-            "specific": {}
+          "cue": {
+            "english": "New profile: you wrote a report at the office on Monday. The course asks about writing at work.",
+            "finnish": "Uusi profiili: kirjoitit raportin maanantaina toimistossa. Kurssilla kysytään kirjoittamisesta työssä.",
+            "instructionEnglish": "Using the new profile, give the adviser one relevant past task."
+          },
+          "cueInstruction": {
+            "sv": "Ge rådgivaren ett relevant exempel från ditt tidigare arbete utifrån den nya profilen.",
+            "fi": "Kerro neuvojalle yksi olennainen aiempi työtehtävä uuden profiilin pohjalta."
           }
         },
         "ex.study-and-work-plans.interview-inquiry": {
-          "instruction": {
-            "sv": "Fråga om du kan delta på fredag. Rådgivaren har ännu inte bekräftat den dagen.",
-            "fi": "Kysy, voitko osallistua perjantaina. Neuvoja ei ole vielä vahvistanut päivää."
-          },
           "feedback": {
             "correct": {
               "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
@@ -742,13 +919,13 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Fråga om du kan delta på fredag. Rådgivaren har ännu inte bekräftat den dagen.",
+            "fi": "Kysy, voitko osallistua perjantaina. Neuvoja ei ole vielä vahvistanut päivää."
           }
         },
         "ex.study-and-work-plans.interview-reply": {
-          "instruction": {
-            "sv": "Vilken tid bekräftade rådgivaren?",
-            "fi": "Minkä ajan neuvoja vahvisti?"
-          },
           "feedback": {
             "correct": {
               "sv": "Det stämmer med uppgifterna.",
@@ -763,6 +940,10 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Vilken tid bekräftade rådgivaren?",
+            "fi": "Minkä ajan neuvoja vahvisti?"
           },
           "choices": {}
         }
@@ -778,11 +959,28 @@
             "fi": "Kerro kokemuksesta, kysy osallistumisesta ja lue sitten neuvojan vastaus."
           },
           "routes": {},
-          "repairs": {}
+          "repairs": {},
+          "repairLabels": {}
         }
       },
       "senses": {
         "step.study-and-work-plans.written-interview": {
+          "[\"sv-intervju-3b6cac03\",\"en intervju\",\"a written or scheduled interview\"]": {
+            "sv": "samtal där någon ställer frågor",
+            "fi": "haastattelu"
+          },
+          "[\"sv-delta-6ac58276\",\"delta\",\"take part in a course or session\"]": {
+            "sv": "vara med i kursen eller mötet",
+            "fi": "osallistua"
+          },
+          "[\"sv-delta-6ac58276\",\"deltar\",\"take part in a course or session\"]": {
+            "sv": "vara med i kursen eller mötet",
+            "fi": "osallistua"
+          },
+          "[\"sv-mojlighet-f0cc02a1\",\"en möjlighet\",\"opportunity in an adviser’s note\"]": {
+            "sv": "en chans eller ett möjligt alternativ",
+            "fi": "mahdollisuus"
+          },
           "sv-intervju-3b6cac03": {
             "sv": "samtal där någon ställer frågor",
             "fi": "haastattelu"
@@ -794,6 +992,12 @@
           "sv-mojlighet-f0cc02a1": {
             "sv": "en chans eller ett möjligt alternativ",
             "fi": "mahdollisuus"
+          }
+        },
+        "step.study-and-work-plans.interview-retrieval": {
+          "[\"grammar.study-and-work-plans.interview-retrieval\",\"Har du …? · Vet du om …?\",\"Give a concrete past task. To ask politely about a missing yes/no detail, use vet du om with the clause order you met in Unit 22.\"]": {
+            "sv": "Ge en konkret tidigare uppgift. För att artigt fråga om en saknad ja/ingen detalj, använd vet du om med den klausulordning du träffade i Enhet 22.",
+            "fi": "Anna konkreettinen menneisyystehtävä. Kysyäksesi kohteliaasti puuttuvasta kyllä/ei yksityiskohdasta, käytä eläinlääkäri du om -lauseketta, jonka tapasit yksikössä 22."
           }
         }
       }
@@ -843,10 +1047,6 @@
       },
       "exercises": {
         "ex.study-and-work-plans.deadline-source": {
-          "instruction": {
-            "sv": "Vilket datum är den nya ansökningstiden slut?",
-            "fi": "Milloin uusi hakuaika päättyy?"
-          },
           "feedback": {
             "correct": {
               "sv": "Det stämmer med uppgifterna.",
@@ -862,13 +1062,13 @@
             },
             "specific": {}
           },
+          "instruction": {
+            "sv": "Vilket datum är den nya ansökningstiden slut?",
+            "fi": "Milloin uusi hakuaika päättyy?"
+          },
           "choices": {}
         },
         "ex.study-and-work-plans.fill-guided": {
-          "instruction": {
-            "sv": "Bygg en mening om att fylla i ansökan.",
-            "fi": "Muodosta lause hakemuksen täyttämisestä."
-          },
           "feedback": {
             "correct": {
               "sv": "Lägg märke till vad varje del av meningen tillför.",
@@ -883,13 +1083,13 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Bygg en mening om att fylla i ansökan.",
+            "fi": "Muodosta lause hakemuksen täyttämisestä."
           }
         },
         "ex.study-and-work-plans.send-the-update": {
-          "instruction": {
-            "sv": "Skriv två rader till en kollega om vad du tänker göra och om den nya tidsfristen.",
-            "fi": "Kerro työkaverille kahdella rivillä, mitä aiot tehdä ja mikä uusi määräaika on."
-          },
           "feedback": {
             "correct": {
               "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
@@ -904,13 +1104,22 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Skriv två rader till en kollega om vad du tänker göra och om den nya tidsfristen.",
+            "fi": "Kerro työkaverille kahdella rivillä, mitä aiot tehdä ja mikä uusi määräaika on."
+          },
+          "cue": {
+            "english": "You will fill in the application. The new deadline is 1 May.",
+            "finnish": "Aiot täyttää hakemuksen. Uusi määräpäivä on 1. toukokuuta.",
+            "instructionEnglish": "Write two lines to a colleague with your intended action and the new deadline."
+          },
+          "cueInstruction": {
+            "sv": "Skriv två rader till en kollega om vad du tänker göra och om den nya tidsfristen.",
+            "fi": "Kerro työkaverille kahdella rivillä, mitä aiot tehdä ja mikä uusi määräaika on."
           }
         },
         "ex.study-and-work-plans.application-group-practice": {
-          "instruction": {
-            "sv": "Skriv tre till fem meningar till gruppen. Berätta vad som ändrades, säg vad du ska göra och be dem bekräfta planen.",
-            "fi": "Kirjoita ryhmälle ruotsiksi kolmesta viiteen virkettä. Kerro, mikä muuttui ja mitä aiot tehdä. Pyydä vahvistamaan uusi suunnitelma."
-          },
           "feedback": {
             "correct": {
               "sv": "Jämför punkt för punkt.",
@@ -925,6 +1134,10 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Skriv tre till fem meningar till gruppen. Berätta vad som ändrades, säg vad du ska göra och be dem bekräfta planen.",
+            "fi": "Kirjoita ryhmälle ruotsiksi kolmesta viiteen virkettä. Kerro, mikä muuttui ja mitä aiot tehdä. Pyydä vahvistamaan uusi suunnitelma."
           },
           "checklist": {
             "change": {
@@ -945,6 +1158,26 @@
       "checkpoints": {},
       "senses": {
         "step.study-and-work-plans.application-notices": {
+          "[\"sv-ansokan-39d089d6\",\"en ansökan\",\"an application to a course\"]": {
+            "sv": "begäran om en kursplats",
+            "fi": "hakemus"
+          },
+          "[\"sv-ansokan-39d089d6\",\"ansökan\",\"an application to a course\"]": {
+            "sv": "begäran om en kursplats",
+            "fi": "hakemus"
+          },
+          "[\"sv-fylla-cc5bc4ea\",\"fylla i\",\"fill in a form in the taught particle construction\"]": {
+            "sv": "skriva uppgifter i ett formulär",
+            "fi": "täyttää lomake"
+          },
+          "[\"sv-fylla-cc5bc4ea\",\"fyller i\",\"fill in a form in the taught particle construction\"]": {
+            "sv": "skriva uppgifter i ett formulär",
+            "fi": "täyttää lomake"
+          },
+          "[\"sv-blankett-60229815\",\"en blankett\",\"form named in instructions\"]": {
+            "sv": "formulär att fylla i",
+            "fi": "lomake"
+          },
           "sv-ansokan-39d089d6": {
             "sv": "begäran om en kursplats",
             "fi": "hakemus"
@@ -956,6 +1189,12 @@
           "sv-blankett-60229815": {
             "sv": "formulär att fylla i",
             "fi": "lomake"
+          }
+        },
+        "step.study-and-work-plans.fill-in": {
+          "[\"grammar.study-and-work-plans.fill-in\",\"fylla i · fyller i\",\"Keep fylla i together in this task. Sista dagen names the deadline. Skicka means send and describes a separate action.\"]": {
+            "sv": "Håll ihop Fylla i denna uppgift. Sista dagen anger deadline. Skicka och beskriv en separat åtgärd.",
+            "fi": "Sista Dagen nimeää deadline-ajan. Skicka tarkoittaa, että lähetä ja kuvaa erillisen toimen."
           }
         }
       }
@@ -991,10 +1230,6 @@
       },
       "exercises": {
         "ex.study-and-work-plans.exit-primary-deadline": {
-          "instruction": {
-            "sv": "När är sista dagen för ansökan?",
-            "fi": "Milloin hakuaika päättyy?"
-          },
           "feedback": {
             "correct": {
               "sv": "Det stämmer med uppgifterna.",
@@ -1010,13 +1245,13 @@
             },
             "specific": {}
           },
+          "instruction": {
+            "sv": "När är sista dagen för ansökan?",
+            "fi": "Milloin hakuaika päättyy?"
+          },
           "choices": {}
         },
         "ex.study-and-work-plans.exit-primary-opener-action": {
-          "instruction": {
-            "sv": "Berätta för en vän vad du tänker göra och när det ska vara klart. Skriv två korta rader.",
-            "fi": "Kerro ystävälle kahdella lyhyellä rivillä, mitä aiot tehdä ja mihin mennessä."
-          },
           "feedback": {
             "correct": {
               "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
@@ -1031,13 +1266,74 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Berätta för en vän vad du tänker göra och när det ska vara klart. Skriv två korta rader.",
+            "fi": "Kerro ystävälle kahdella lyhyellä rivillä, mitä aiot tehdä ja mihin mennessä."
+          },
+          "cue": {
+            "english": "You intend to fill in the application. The deadline is 2 May.",
+            "finnish": "Aiot täyttää hakemuksen. Määräpäivä on 2. toukokuuta.",
+            "instructionEnglish": "Tell a friend what you intend to do and when it is due. Write two short lines."
+          },
+          "cueInstruction": {
+            "sv": "Berätta för en vän vad du tänker göra och när det ska vara klart. Skriv två korta rader.",
+            "fi": "Kerro ystävälle kahdella lyhyellä rivillä, mitä aiot tehdä ja mihin mennessä."
+          }
+        },
+        "ex.study-and-work-plans.exit-parallel-deadline": {
+          "feedback": {
+            "correct": {
+              "sv": "Det stämmer med uppgifterna.",
+              "fi": "Se vastaa annettuja tietoja."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          },
+          "instruction": {
+            "sv": "När är sista dagen för ansökan?",
+            "fi": "Milloin hakuaika päättyy?"
+          },
+          "choices": {}
+        },
+        "ex.study-and-work-plans.exit-parallel-opener-action": {
+          "feedback": {
+            "correct": {
+              "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
+              "fi": "Vastauksesi välittää pyydetyt tiedot."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {}
+          },
+          "instruction": {
+            "sv": "Berätta för en vän vad du tänker göra och när det ska vara klart. Skriv två korta rader.",
+            "fi": "Kerro ystävälle kahdella lyhyellä rivillä, mitä aiot tehdä ja mihin mennessä."
+          },
+          "cue": {
+            "english": "You intend to fill in the application. The deadline is 3 June.",
+            "finnish": "Aiot täyttää hakemuksen. Määräpäivä on 3. kesäkuuta.",
+            "instructionEnglish": "Tell a friend what you intend to do and when it is due. Write two short lines."
+          },
+          "cueInstruction": {
+            "sv": "Berätta för en vän vad du tänker göra och när det ska vara klart. Skriv två korta rader.",
+            "fi": "Kerro ystävälle kahdella lyhyellä rivillä, mitä aiot tehdä ja mihin mennessä."
           }
         },
         "ex.study-and-work-plans.exit-primary-selection": {
-          "instruction": {
-            "sv": "Vilken kurs passar både tiden och budgeten?",
-            "fi": "Mikä kurssi sopii sekä aikatauluun että budjettiin?"
-          },
           "feedback": {
             "correct": {
               "sv": "Det stämmer med uppgifterna.",
@@ -1062,18 +1358,21 @@
               }
             }
           },
+          "instruction": {
+            "sv": "Vilken kurs passar både tiden och budgeten?",
+            "fi": "Mikä kurssi sopii sekä aikatauluun että budjettiin?"
+          },
           "choices": {
             "c": {
               "sv": "Ingen av kurserna",
               "fi": "Ei kumpikaan kurssi"
             }
-          }
+          },
+          "legacyChoiceIds": [
+            "c"
+          ]
         },
         "ex.study-and-work-plans.exit-primary-requirement": {
-          "instruction": {
-            "sv": "Vilket krav gäller båda kurserna?",
-            "fi": "Mikä vaatimus koskee molempia kursseja?"
-          },
           "feedback": {
             "correct": {
               "sv": "Det stämmer med uppgifterna.",
@@ -1094,13 +1393,13 @@
               }
             }
           },
+          "instruction": {
+            "sv": "Vilket krav gäller båda kurserna?",
+            "fi": "Mikä vaatimus koskee molempia kursseja?"
+          },
           "choices": {}
         },
         "ex.study-and-work-plans.exit-primary-preference": {
-          "instruction": {
-            "sv": "Skriv två korta rader som den sökande. Ange ditt val och ett skäl och berätta sedan vad du tänker göra.",
-            "fi": "Kirjoita hakijana kaksi lyhyttä riviä. Kerro valintasi ja yksi perustelu, ja sano sitten, mitä aiot tehdä."
-          },
           "feedback": {
             "correct": {
               "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
@@ -1120,13 +1419,123 @@
                 "fi": "Valintasi käy ilmi. Lisää aikaan tai hintaan perustuva syy."
               }
             }
+          },
+          "instruction": {
+            "sv": "Skriv två korta rader som den sökande. Ange ditt val och ett skäl och berätta sedan vad du tänker göra.",
+            "fi": "Kirjoita hakijana kaksi lyhyttä riviä. Kerro valintasi ja yksi perustelu, ja sano sitten, mitä aiot tehdä."
+          },
+          "cue": {
+            "english": "You are Mira. Course A meets your limits: starts at 17.30, costs 30 kr. You intend to apply to that course.",
+            "finnish": "Olet Mira. Kurssi A sopii aikatauluusi ja budjettiisi: se alkaa klo 17.30 ja maksaa 30 kr. Aiot hakea tälle kurssille.",
+            "instructionEnglish": "Write two short lines as the applicant. Give your choice and one reason, then say what you intend to do."
+          },
+          "cueInstruction": {
+            "sv": "Skriv två korta rader som den sökande. Ange ditt val och ett skäl och berätta sedan vad du tänker göra.",
+            "fi": "Kirjoita hakijana kaksi lyhyttä riviä. Kerro valintasi ja yksi perustelu, ja sano sitten, mitä aiot tehdä."
+          }
+        },
+        "ex.study-and-work-plans.exit-parallel-selection": {
+          "feedback": {
+            "correct": {
+              "sv": "Det stämmer med uppgifterna.",
+              "fi": "Se vastaa annettuja tietoja."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "b": {
+                "sv": "Kurs C passar. Den börjar 16.30 och kostar 30 kr.",
+                "fi": "Kurssi C sopii: se alkaa kello 16.30 ja maksaa 30 kr."
+              },
+              "c": {
+                "sv": "Kurs C passar. Den börjar 16.30 och kostar 30 kr.",
+                "fi": "Kurssi C sopii: se alkaa kello 16.30 ja maksaa 30 kr."
+              }
+            }
+          },
+          "instruction": {
+            "sv": "Vilken kurs passar både tiden och budgeten?",
+            "fi": "Mikä kurssi sopii sekä aikatauluun että budjettiin?"
+          },
+          "choices": {
+            "c": {
+              "sv": "Ingen av kurserna",
+              "fi": "Ei kumpikaan kurssi"
+            }
+          },
+          "legacyChoiceIds": [
+            "c"
+          ]
+        },
+        "ex.study-and-work-plans.exit-parallel-requirement": {
+          "feedback": {
+            "correct": {
+              "sv": "Det stämmer med uppgifterna.",
+              "fi": "Se vastaa annettuja tietoja."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "c": {
+                "sv": "Du hittade erfarenhetskravet. Betyg är frivilliga.",
+                "fi": "Löysit kokemusvaatimuksen. Arvosanat ovat vapaaehtoisia."
+              }
+            }
+          },
+          "instruction": {
+            "sv": "Vilket krav gäller båda kurserna?",
+            "fi": "Mikä vaatimus koskee molempia kursseja?"
+          },
+          "choices": {}
+        },
+        "ex.study-and-work-plans.exit-parallel-preference": {
+          "feedback": {
+            "correct": {
+              "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
+              "fi": "Vastauksesi välittää pyydetyt tiedot."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Jag väljer kurs C.\nJag ska söka till kurs C.": {
+                "sv": "Ditt val framgår. Lägg till ett skäl som bygger på tiden eller priset.",
+                "fi": "Valintasi käy ilmi. Lisää aikaan tai hintaan perustuva syy."
+              }
+            }
+          },
+          "instruction": {
+            "sv": "Skriv två korta rader som den sökande. Ange ditt val och ett skäl och berätta sedan vad du tänker göra.",
+            "fi": "Kirjoita hakijana kaksi lyhyttä riviä. Kerro valintasi ja yksi perustelu, ja sano sitten, mitä aiot tehdä."
+          },
+          "cue": {
+            "english": "You are Noor. Course C meets your limits: starts at 16.30, costs 30 kr. You intend to apply to that course.",
+            "finnish": "Olet Noor. Kurssi C sopii aikatauluusi ja budjettiisi: se alkaa klo 16.30 ja maksaa 30 kr. Aiot hakea tälle kurssille.",
+            "instructionEnglish": "Write two short lines as the applicant. Give your choice and one reason, then say what you intend to do."
+          },
+          "cueInstruction": {
+            "sv": "Skriv två korta rader som den sökande. Ange ditt val och ett skäl och berätta sedan vad du tänker göra.",
+            "fi": "Kirjoita hakijana kaksi lyhyttä riviä. Kerro valintasi ja yksi perustelu, ja sano sitten, mitä aiot tehdä."
           }
         },
         "ex.study-and-work-plans.exit-primary-experience": {
-          "instruction": {
-            "sv": "Skriv till rådgivaren som den sökande. Berätta vad du gjorde, var och när.",
-            "fi": "Kirjoita neuvojalle hakijana. Kerro, mitä teit, missä ja milloin."
-          },
           "feedback": {
             "correct": {
               "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
@@ -1146,13 +1555,22 @@
                 "fi": "Työtehtävä käy ilmi. Lisää paikka ja ajankohta."
               }
             }
+          },
+          "instruction": {
+            "sv": "Skriv till rådgivaren som den sökande. Berätta vad du gjorde, var och när.",
+            "fi": "Kirjoita neuvojalle hakijana. Kerro, mitä teit, missä ja milloin."
+          },
+          "cue": {
+            "english": "You are Mira. Last year, you checked a report in a shop.",
+            "finnish": "Olet Mira. Tarkistit viime vuonna raportin kaupassa.",
+            "instructionEnglish": "Write to the adviser as the applicant. Give a relevant past task, where it happened and when."
+          },
+          "cueInstruction": {
+            "sv": "Skriv till rådgivaren som den sökande. Berätta vad du gjorde, var och när.",
+            "fi": "Kirjoita neuvojalle hakijana. Kerro, mitä teit, missä ja milloin."
           }
         },
         "ex.study-and-work-plans.exit-primary-inquiry": {
-          "instruction": {
-            "sv": "Fråga rådgivaren efter båda uppgifterna som saknas om introduktionsmötet.",
-            "fi": "Kysy neuvojalta molemmat aloitustapaamisesta puuttuvat tiedot."
-          },
           "feedback": {
             "correct": {
               "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
@@ -1192,13 +1610,22 @@
                 "fi": "Kysyit paikkaa. Kysy vielä aikaa."
               }
             }
+          },
+          "instruction": {
+            "sv": "Fråga rådgivaren efter båda uppgifterna som saknas om introduktionsmötet.",
+            "fi": "Kysy neuvojalta molemmat aloitustapaamisesta puuttuvat tiedot."
+          },
+          "cue": {
+            "english": "The introductory meeting’s time and place are both unknown.",
+            "finnish": "Aloitustapaamisen aika ja paikka eivät ole tiedossasi.",
+            "instructionEnglish": "Ask the adviser for both missing details about the introductory meeting."
+          },
+          "cueInstruction": {
+            "sv": "Fråga rådgivaren efter båda uppgifterna som saknas om introduktionsmötet.",
+            "fi": "Kysy neuvojalta molemmat aloitustapaamisesta puuttuvat tiedot."
           }
         },
         "ex.study-and-work-plans.exit-primary-reply": {
-          "instruction": {
-            "sv": "Läs rådgivarens svar. Vilken tid och vilket rum gäller nu?",
-            "fi": "Lue neuvojan vastaus. Mikä aika ja huone on nyt vahvistettu?"
-          },
           "feedback": {
             "correct": {
               "sv": "Det stämmer med uppgifterna.",
@@ -1223,13 +1650,134 @@
               }
             }
           },
+          "instruction": {
+            "sv": "Läs rådgivarens svar. Vilken tid och vilket rum gäller nu?",
+            "fi": "Lue neuvojan vastaus. Mikä aika ja huone on nyt vahvistettu?"
+          },
+          "choices": {}
+        },
+        "ex.study-and-work-plans.exit-parallel-experience": {
+          "feedback": {
+            "correct": {
+              "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
+              "fi": "Vastauksesi välittää pyydetyt tiedot."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Jag skrev en rapport.": {
+                "sv": "Det framgår vad du gjorde. Lägg till plats och tid.",
+                "fi": "Työtehtävä käy ilmi. Lisää paikka ja ajankohta."
+              }
+            }
+          },
+          "instruction": {
+            "sv": "Skriv till rådgivaren som den sökande. Berätta vad du gjorde, var och när.",
+            "fi": "Kirjoita neuvojalle hakijana. Kerro, mitä teit, missä ja milloin."
+          },
+          "cue": {
+            "english": "You are Noor. Last year, you wrote a report in a office.",
+            "finnish": "Olet Noor. Kirjoitit viime vuonna raportin toimistossa.",
+            "instructionEnglish": "Write to the adviser as the applicant. Give a relevant past task, where it happened and when."
+          },
+          "cueInstruction": {
+            "sv": "Skriv till rådgivaren som den sökande. Berätta vad du gjorde, var och när.",
+            "fi": "Kirjoita neuvojalle hakijana. Kerro, mitä teit, missä ja milloin."
+          }
+        },
+        "ex.study-and-work-plans.exit-parallel-inquiry": {
+          "feedback": {
+            "correct": {
+              "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
+              "fi": "Vastauksesi välittää pyydetyt tiedot."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "När ses vi?": {
+                "sv": "Du frågade när. Fråga också om platsen.",
+                "fi": "Kysyit aikaa. Kysy vielä paikkaa."
+              },
+              "Vet du när vi ses?": {
+                "sv": "Du frågade när. Fråga också om platsen.",
+                "fi": "Kysyit aikaa. Kysy vielä paikkaa."
+              },
+              "När är mötet?": {
+                "sv": "Du frågade när. Fråga också om platsen.",
+                "fi": "Kysyit aikaa. Kysy vielä paikkaa."
+              },
+              "Var ses vi?": {
+                "sv": "Du frågade var. Fråga också om tiden.",
+                "fi": "Kysyit paikkaa. Kysy vielä aikaa."
+              },
+              "Vet du var vi ses?": {
+                "sv": "Du frågade var. Fråga också om tiden.",
+                "fi": "Kysyit paikkaa. Kysy vielä aikaa."
+              },
+              "Var är mötet?": {
+                "sv": "Du frågade var. Fråga också om tiden.",
+                "fi": "Kysyit paikkaa. Kysy vielä aikaa."
+              }
+            }
+          },
+          "instruction": {
+            "sv": "Fråga rådgivaren efter båda uppgifterna som saknas om introduktionsmötet.",
+            "fi": "Kysy neuvojalta molemmat aloitustapaamisesta puuttuvat tiedot."
+          },
+          "cue": {
+            "english": "The introductory meeting’s time and place are both unknown.",
+            "finnish": "Aloitustapaamisen aika ja paikka eivät ole tiedossasi.",
+            "instructionEnglish": "Ask the adviser for both missing details about the introductory meeting."
+          },
+          "cueInstruction": {
+            "sv": "Fråga rådgivaren efter båda uppgifterna som saknas om introduktionsmötet.",
+            "fi": "Kysy neuvojalta molemmat aloitustapaamisesta puuttuvat tiedot."
+          }
+        },
+        "ex.study-and-work-plans.exit-parallel-reply": {
+          "feedback": {
+            "correct": {
+              "sv": "Det stämmer med uppgifterna.",
+              "fi": "Se vastaa annettuja tietoja."
+            },
+            "notSure": {
+              "sv": "Jämför med ett möjligt svar nedan.",
+              "fi": "Vertaa alla olevaan mallivastaukseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "b": {
+                "sv": "Rummet stämmer. Läs den korrigerade tiden.",
+                "fi": "Huone on oikein. Tarkista korjattu aika."
+              },
+              "c": {
+                "sv": "Tiden stämmer. Kontrollera rumsnumret.",
+                "fi": "Aika on oikein. Tarkista huoneen numero."
+              }
+            }
+          },
+          "instruction": {
+            "sv": "Läs rådgivarens svar. Vilken tid och vilket rum gäller nu?",
+            "fi": "Lue neuvojan vastaus. Mikä aika ja huone on nyt vahvistettu?"
+          },
           "choices": {}
         },
         "ex.study-and-work-plans.exit-primary-confirm": {
-          "instruction": {
-            "sv": "Bekräfta den nya planen på två rader. Säg vad du ska göra med ansökan på den ena raden och ge mötesuppgifterna på den andra.",
-            "fi": "Vahvista uusi suunnitelma kahdella ruotsinkielisellä rivillä. Kerro toisella, mitä teet hakemukselle, ja toisella tapaamisen tiedot."
-          },
           "feedback": {
             "correct": {
               "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
@@ -1265,13 +1813,22 @@
                 "fi": "Toiminta ja huone voivat olla oikein, vaikka aika olisi vanha. Tarkista uusi aika."
               }
             }
+          },
+          "instruction": {
+            "sv": "Bekräfta den nya planen på två rader. Säg vad du ska göra med ansökan på den ena raden och ge mötesuppgifterna på den andra.",
+            "fi": "Vahvista uusi suunnitelma kahdella ruotsinkielisellä rivillä. Kerro toisella, mitä teet hakemukselle, ja toisella tapaamisen tiedot."
+          },
+          "cue": {
+            "english": "The application still needs to be sent. Your confirmed meeting is in room 2 at 17.10.",
+            "finnish": "Hakemus on vielä lähetettävä. Vahvistettu tapaaminen on huoneessa 2 klo 17.10.",
+            "instructionEnglish": "Send two Swedish lines to confirm the new plan. Give the application action on one line and the meeting details on the other."
+          },
+          "cueInstruction": {
+            "sv": "Bekräfta den nya planen på två rader. Säg vad du ska göra med ansökan på den ena raden och ge mötesuppgifterna på den andra.",
+            "fi": "Vahvista uusi suunnitelma kahdella ruotsinkielisellä rivillä. Kerro toisella, mitä teet hakemukselle, ja toisella tapaamisen tiedot."
           }
         },
         "ex.study-and-work-plans.exit-primary-grammar": {
-          "instruction": {
-            "sv": "Skriv frågan som Lin skulle skicka till arrangören. Använd en inledning som frågar om arrangören vet svaret och en indirekt tidsfråga.",
-            "fi": "Kirjoita kysymys, jonka Lin lähettäisi järjestäjälle. Aloita kysymällä, tietääkö järjestäjä ajankohdan, ja käytä epäsuoraa kysymystä."
-          },
           "feedback": {
             "correct": {
               "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
@@ -1295,248 +1852,22 @@
                 "fi": "Epäsuorassa kysymyksessä subjekti tulee ennen persoonamuotoista verbiä."
               }
             }
+          },
+          "instruction": {
+            "sv": "Skriv frågan som Lin skulle skicka till arrangören. Använd en inledning som frågar om arrangören vet svaret och en indirekt tidsfråga.",
+            "fi": "Kirjoita kysymys, jonka Lin lähettäisi järjestäjälle. Aloita kysymällä, tietääkö järjestäjä ajankohdan, ja käytä epäsuoraa kysymystä."
+          },
+          "cue": {
+            "english": "Lin wants to know when the meeting starts.",
+            "finnish": "Lin haluaa tietää, milloin tapaaminen alkaa.",
+            "instructionEnglish": "Write the question Lin would send the organiser. Use the Swedish equivalent of “Do you know when …?”"
+          },
+          "cueInstruction": {
+            "sv": "Skriv frågan som Lin skulle skicka till arrangören. Använd en inledning som frågar om arrangören vet svaret och en indirekt tidsfråga.",
+            "fi": "Kirjoita kysymys, jonka Lin lähettäisi järjestäjälle. Aloita kysymällä, tietääkö järjestäjä ajankohdan, ja käytä epäsuoraa kysymystä."
           }
-        },
-        "ex.study-and-work-plans.exit-parallel-deadline": {
-          "instruction": {
-            "sv": "När är sista dagen för ansökan?",
-            "fi": "Milloin hakuaika päättyy?"
-          },
-          "feedback": {
-            "correct": {
-              "sv": "Det stämmer med uppgifterna.",
-              "fi": "Se vastaa annettuja tietoja."
-            },
-            "notSure": {
-              "sv": "Jämför med ett möjligt svar nedan.",
-              "fi": "Vertaa alla olevaan mallivastaukseen."
-            },
-            "other": {
-              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
-              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
-            },
-            "specific": {}
-          },
-          "choices": {}
-        },
-        "ex.study-and-work-plans.exit-parallel-opener-action": {
-          "instruction": {
-            "sv": "Berätta för en vän vad du tänker göra och när det ska vara klart. Skriv två korta rader.",
-            "fi": "Kerro ystävälle kahdella lyhyellä rivillä, mitä aiot tehdä ja mihin mennessä."
-          },
-          "feedback": {
-            "correct": {
-              "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
-              "fi": "Vastauksesi välittää pyydetyt tiedot."
-            },
-            "notSure": {
-              "sv": "Jämför med ett möjligt svar nedan.",
-              "fi": "Vertaa alla olevaan mallivastaukseen."
-            },
-            "other": {
-              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
-              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
-            },
-            "specific": {}
-          }
-        },
-        "ex.study-and-work-plans.exit-parallel-selection": {
-          "instruction": {
-            "sv": "Vilken kurs passar både tiden och budgeten?",
-            "fi": "Mikä kurssi sopii sekä aikatauluun että budjettiin?"
-          },
-          "feedback": {
-            "correct": {
-              "sv": "Det stämmer med uppgifterna.",
-              "fi": "Se vastaa annettuja tietoja."
-            },
-            "notSure": {
-              "sv": "Jämför med ett möjligt svar nedan.",
-              "fi": "Vertaa alla olevaan mallivastaukseen."
-            },
-            "other": {
-              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
-              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
-            },
-            "specific": {
-              "b": {
-                "sv": "Kurs C passar. Den börjar 16.30 och kostar 30 kr.",
-                "fi": "Kurssi C sopii: se alkaa kello 16.30 ja maksaa 30 kr."
-              },
-              "c": {
-                "sv": "Kurs C passar. Den börjar 16.30 och kostar 30 kr.",
-                "fi": "Kurssi C sopii: se alkaa kello 16.30 ja maksaa 30 kr."
-              }
-            }
-          },
-          "choices": {
-            "c": {
-              "sv": "Ingen av kurserna",
-              "fi": "Ei kumpikaan kurssi"
-            }
-          }
-        },
-        "ex.study-and-work-plans.exit-parallel-requirement": {
-          "instruction": {
-            "sv": "Vilket krav gäller båda kurserna?",
-            "fi": "Mikä vaatimus koskee molempia kursseja?"
-          },
-          "feedback": {
-            "correct": {
-              "sv": "Det stämmer med uppgifterna.",
-              "fi": "Se vastaa annettuja tietoja."
-            },
-            "notSure": {
-              "sv": "Jämför med ett möjligt svar nedan.",
-              "fi": "Vertaa alla olevaan mallivastaukseen."
-            },
-            "other": {
-              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
-              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
-            },
-            "specific": {
-              "c": {
-                "sv": "Du hittade erfarenhetskravet. Betyg är frivilliga.",
-                "fi": "Löysit kokemusvaatimuksen. Arvosanat ovat vapaaehtoisia."
-              }
-            }
-          },
-          "choices": {}
-        },
-        "ex.study-and-work-plans.exit-parallel-preference": {
-          "instruction": {
-            "sv": "Skriv två korta rader som den sökande. Ange ditt val och ett skäl och berätta sedan vad du tänker göra.",
-            "fi": "Kirjoita hakijana kaksi lyhyttä riviä. Kerro valintasi ja yksi perustelu, ja sano sitten, mitä aiot tehdä."
-          },
-          "feedback": {
-            "correct": {
-              "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
-              "fi": "Vastauksesi välittää pyydetyt tiedot."
-            },
-            "notSure": {
-              "sv": "Jämför med ett möjligt svar nedan.",
-              "fi": "Vertaa alla olevaan mallivastaukseen."
-            },
-            "other": {
-              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
-              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
-            },
-            "specific": {
-              "Jag väljer kurs C.\nJag ska söka till kurs C.": {
-                "sv": "Ditt val framgår. Lägg till ett skäl som bygger på tiden eller priset.",
-                "fi": "Valintasi käy ilmi. Lisää aikaan tai hintaan perustuva syy."
-              }
-            }
-          }
-        },
-        "ex.study-and-work-plans.exit-parallel-experience": {
-          "instruction": {
-            "sv": "Skriv till rådgivaren som den sökande. Berätta vad du gjorde, var och när.",
-            "fi": "Kirjoita neuvojalle hakijana. Kerro, mitä teit, missä ja milloin."
-          },
-          "feedback": {
-            "correct": {
-              "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
-              "fi": "Vastauksesi välittää pyydetyt tiedot."
-            },
-            "notSure": {
-              "sv": "Jämför med ett möjligt svar nedan.",
-              "fi": "Vertaa alla olevaan mallivastaukseen."
-            },
-            "other": {
-              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
-              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
-            },
-            "specific": {
-              "Jag skrev en rapport.": {
-                "sv": "Det framgår vad du gjorde. Lägg till plats och tid.",
-                "fi": "Työtehtävä käy ilmi. Lisää paikka ja ajankohta."
-              }
-            }
-          }
-        },
-        "ex.study-and-work-plans.exit-parallel-inquiry": {
-          "instruction": {
-            "sv": "Fråga rådgivaren efter båda uppgifterna som saknas om introduktionsmötet.",
-            "fi": "Kysy neuvojalta molemmat aloitustapaamisesta puuttuvat tiedot."
-          },
-          "feedback": {
-            "correct": {
-              "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
-              "fi": "Vastauksesi välittää pyydetyt tiedot."
-            },
-            "notSure": {
-              "sv": "Jämför med ett möjligt svar nedan.",
-              "fi": "Vertaa alla olevaan mallivastaukseen."
-            },
-            "other": {
-              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
-              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
-            },
-            "specific": {
-              "När ses vi?": {
-                "sv": "Du frågade när. Fråga också om platsen.",
-                "fi": "Kysyit aikaa. Kysy vielä paikkaa."
-              },
-              "Vet du när vi ses?": {
-                "sv": "Du frågade när. Fråga också om platsen.",
-                "fi": "Kysyit aikaa. Kysy vielä paikkaa."
-              },
-              "När är mötet?": {
-                "sv": "Du frågade när. Fråga också om platsen.",
-                "fi": "Kysyit aikaa. Kysy vielä paikkaa."
-              },
-              "Var ses vi?": {
-                "sv": "Du frågade var. Fråga också om tiden.",
-                "fi": "Kysyit paikkaa. Kysy vielä aikaa."
-              },
-              "Vet du var vi ses?": {
-                "sv": "Du frågade var. Fråga också om tiden.",
-                "fi": "Kysyit paikkaa. Kysy vielä aikaa."
-              },
-              "Var är mötet?": {
-                "sv": "Du frågade var. Fråga också om tiden.",
-                "fi": "Kysyit paikkaa. Kysy vielä aikaa."
-              }
-            }
-          }
-        },
-        "ex.study-and-work-plans.exit-parallel-reply": {
-          "instruction": {
-            "sv": "Läs rådgivarens svar. Vilken tid och vilket rum gäller nu?",
-            "fi": "Lue neuvojan vastaus. Mikä aika ja huone on nyt vahvistettu?"
-          },
-          "feedback": {
-            "correct": {
-              "sv": "Det stämmer med uppgifterna.",
-              "fi": "Se vastaa annettuja tietoja."
-            },
-            "notSure": {
-              "sv": "Jämför med ett möjligt svar nedan.",
-              "fi": "Vertaa alla olevaan mallivastaukseen."
-            },
-            "other": {
-              "sv": "Svaret finns inte bland de kontrollerade alternativen. Jämför modellsvaret med uppgiften och försök igen eller gå vidare.",
-              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
-            },
-            "specific": {
-              "b": {
-                "sv": "Rummet stämmer. Läs den korrigerade tiden.",
-                "fi": "Huone on oikein. Tarkista korjattu aika."
-              },
-              "c": {
-                "sv": "Tiden stämmer. Kontrollera rumsnumret.",
-                "fi": "Aika on oikein. Tarkista huoneen numero."
-              }
-            }
-          },
-          "choices": {}
         },
         "ex.study-and-work-plans.exit-parallel-confirm": {
-          "instruction": {
-            "sv": "Bekräfta den nya planen på två rader. Säg vad du ska göra med ansökan på den ena raden och ge mötesuppgifterna på den andra.",
-            "fi": "Vahvista uusi suunnitelma kahdella ruotsinkielisellä rivillä. Kerro toisella, mitä teet hakemukselle, ja toisella tapaamisen tiedot."
-          },
           "feedback": {
             "correct": {
               "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
@@ -1572,13 +1903,22 @@
                 "fi": "Toiminta ja huone voivat olla oikein, vaikka aika olisi vanha. Tarkista uusi aika."
               }
             }
+          },
+          "instruction": {
+            "sv": "Bekräfta den nya planen på två rader. Säg vad du ska göra med ansökan på den ena raden och ge mötesuppgifterna på den andra.",
+            "fi": "Vahvista uusi suunnitelma kahdella ruotsinkielisellä rivillä. Kerro toisella, mitä teet hakemukselle, ja toisella tapaamisen tiedot."
+          },
+          "cue": {
+            "english": "The application still needs to be sent. Your confirmed meeting is in room 4 at 16.05.",
+            "finnish": "Hakemus on vielä lähetettävä. Vahvistettu tapaaminen on huoneessa 4 klo 16.05.",
+            "instructionEnglish": "Send two Swedish lines to confirm the new plan. Give the application action on one line and the meeting details on the other."
+          },
+          "cueInstruction": {
+            "sv": "Bekräfta den nya planen på två rader. Säg vad du ska göra med ansökan på den ena raden och ge mötesuppgifterna på den andra.",
+            "fi": "Vahvista uusi suunnitelma kahdella ruotsinkielisellä rivillä. Kerro toisella, mitä teet hakemukselle, ja toisella tapaamisen tiedot."
           }
         },
         "ex.study-and-work-plans.exit-parallel-grammar": {
-          "instruction": {
-            "sv": "Skriv frågan som Kim skulle skicka till arrangören. Använd en inledning som frågar om arrangören vet svaret och en indirekt tidsfråga.",
-            "fi": "Kirjoita kysymys, jonka Kim lähettäisi järjestäjälle. Aloita kysymällä, tietääkö järjestäjä ajankohdan, ja käytä epäsuoraa kysymystä."
-          },
           "feedback": {
             "correct": {
               "sv": "Ditt svar förmedlar uppgifterna som efterfrågas.",
@@ -1602,6 +1942,19 @@
                 "fi": "Epäsuorassa kysymyksessä subjekti tulee ennen persoonamuotoista verbiä."
               }
             }
+          },
+          "instruction": {
+            "sv": "Skriv frågan som Kim skulle skicka till arrangören. Använd en inledning som frågar om arrangören vet svaret och en indirekt tidsfråga.",
+            "fi": "Kirjoita kysymys, jonka Kim lähettäisi järjestäjälle. Aloita kysymällä, tietääkö järjestäjä ajankohdan, ja käytä epäsuoraa kysymystä."
+          },
+          "cue": {
+            "english": "Kim wants to know when the film starts.",
+            "finnish": "Kim haluaa tietää, milloin elokuva alkaa.",
+            "instructionEnglish": "Write the question Kim would send the organiser. Use the Swedish equivalent of “Do you know when …?”"
+          },
+          "cueInstruction": {
+            "sv": "Skriv frågan som Kim skulle skicka till arrangören. Använd en inledning som frågar om arrangören vet svaret och en indirekt tidsfråga.",
+            "fi": "Kirjoita kysymys, jonka Kim lähettäisi järjestäjälle. Aloita kysymällä, tietääkö järjestäjä ajankohdan, ja käytä epäsuoraa kysymystä."
           }
         }
       },
@@ -1625,7 +1978,8 @@
               "fi": "Noorin hakemus"
             }
           },
-          "repairs": {}
+          "repairs": {},
+          "repairLabels": {}
         },
         "step.study-and-work-plans.confidence-compare": {
           "heading": {
@@ -1646,7 +2000,8 @@
               "fi": "Noorin hakemus"
             }
           },
-          "repairs": {}
+          "repairs": {},
+          "repairLabels": {}
         },
         "step.study-and-work-plans.confidence-inquiry": {
           "heading": {
@@ -1667,7 +2022,8 @@
               "fi": "Noorin hakemus"
             }
           },
-          "repairs": {}
+          "repairs": {},
+          "repairLabels": {}
         },
         "step.study-and-work-plans.confidence-confirm": {
           "heading": {
@@ -1688,7 +2044,8 @@
               "fi": "Noorin hakemus"
             }
           },
-          "repairs": {}
+          "repairs": {},
+          "repairLabels": {}
         }
       },
       "senses": {}
@@ -1696,73 +2053,73 @@
   },
   "references": {
     "grammar.study-and-work-plans.apply-to": {
-      "title": {
-        "sv": "Söka till en kurs",
-        "fi": "Kurssille hakeminen"
-      },
       "meaning": {
         "sv": "Säg söka till när du anger vilken kurs du vill gå. Att söka en plats är ett steg före antagningen.",
         "fi": "Ilmaus söka till kertoo, mille kurssille haet. Hakeminen ja hyväksytyksi tuleminen ovat eri asioita."
+      },
+      "title": {
+        "sv": "Söka till en kurs",
+        "fi": "Kurssille hakeminen"
       },
       "lesson": "lesson.study-and-work-plans.read-entry-requirements",
       "step": "step.study-and-work-plans.apply-to"
     },
     "grammar.study-and-work-plans.learn-reflexive": {
-      "title": {
-        "sv": "Säg vad du lär dig",
-        "fi": "Kerro, mitä olet oppimassa"
-      },
       "meaning": {
         "sv": "I lär mig syftar mig tillbaka på jag: jag håller själv på att lära mig något. Använd lär + en annan person när någon annan får undervisning.",
         "fi": "Ilmauksessa lär mig pronomini mig viittaa tekijään jag: opin itse. Kun opetat toista henkilöä, käytä rakennetta lär + toinen henkilö."
+      },
+      "title": {
+        "sv": "Säg vad du lär dig",
+        "fi": "Kerro, mitä olet oppimassa"
       },
       "lesson": "lesson.study-and-work-plans.describe-a-relevant-skill",
       "step": "step.study-and-work-plans.learn-reflexive"
     },
     "grammar.study-and-work-plans.relative-adverbs": {
-      "title": {
-        "sv": "Negation i en relativ bisats",
-        "fi": "Kielto relatiivilauseessa"
-      },
       "meaning": {
         "sv": "Som syftar på kurs och är subjekt här. I det här mönstret står inte eller redan oftast före det finita verbet. Jämför kursen börjar inte med en kurs som inte börjar.",
         "fi": "Som viittaa sanaan kurs ja on tässä subjektina. Tässä rakenteessa inte tai redan tulee tavallisesti persoonamuotoisen verbin eteen. Vertaa ilmauksia kursen börjar inte ja en kurs som inte börjar."
+      },
+      "title": {
+        "sv": "Negation i en relativ bisats",
+        "fi": "Kielto relatiivilauseessa"
       },
       "lesson": "lesson.study-and-work-plans.filter-courses-by-time",
       "step": "step.study-and-work-plans.relative-adverbs"
     },
     "grammar.study-and-work-plans.future-readings": {
-      "title": {
-        "sv": "Avsikt, schema och förväntan",
-        "fi": "Aikomus, aikataulu ja odotus"
-      },
       "meaning": {
         "sv": "Använd ska för en avsikt, presens med en tidsangivelse för schemat och kommer att för en förväntan här. Mönstren kan överlappa. I kommer till kontoret uttrycker verbet rörelse.",
         "fi": "Käytä tässä ska-rakennetta aikomukseen, ajankohdan sisältävää preesensiä aikatauluun ja kommer att -rakennetta odotukseen. Käyttötavat voivat limittyä. Ilmauksessa kommer till kontoret verbi kuvaa liikkumista."
+      },
+      "title": {
+        "sv": "Avsikt, schema och förväntan",
+        "fi": "Aikomus, aikataulu ja odotus"
       },
       "lesson": "lesson.study-and-work-plans.say-what-you-plan",
       "step": "step.study-and-work-plans.future-readings"
     },
     "grammar.study-and-work-plans.interview-retrieval": {
-      "title": {
-        "sv": "Erfarenhet och en indirekt fråga",
-        "fi": "Kokemus ja epäsuora kysymys"
-      },
       "meaning": {
         "sv": "Ge ett konkret exempel från ett tidigare jobb. Fråga artigt om en uppgift som har ja eller nej som svar med vet du om och ordföljden från enhet 22.",
         "fi": "Anna konkreettinen esimerkki aiemmasta työstä. Kun kysyt kohteliaasti kyllä–ei-tietoa, käytä rakennetta vet du om ja osion 22 sanajärjestystä."
+      },
+      "title": {
+        "sv": "Erfarenhet och en indirekt fråga",
+        "fi": "Kokemus ja epäsuora kysymys"
       },
       "lesson": "lesson.study-and-work-plans.answer-a-written-follow-up",
       "step": "step.study-and-work-plans.interview-retrieval"
     },
     "grammar.study-and-work-plans.fill-in": {
-      "title": {
-        "sv": "Fylla i en ansökan",
-        "fi": "Hakemuksen täyttäminen"
-      },
       "meaning": {
         "sv": "Håll ihop fylla i i den här uppgiften. Sista dagen anger tidsfristen. Skicka beskriver en separat handling.",
         "fi": "Pidä fylla i tässä tehtävässä yhtenä ilmauksena. Sista dagen kertoo määräajan. Skicka tarkoittaa erillistä lähettämistä."
+      },
+      "title": {
+        "sv": "Fylla i en ansökan",
+        "fi": "Hakemuksen täyttäminen"
       },
       "lesson": "lesson.study-and-work-plans.confirm-the-next-step",
       "step": "step.study-and-work-plans.fill-in"

@@ -47,3 +47,11 @@ The optional Foundations checkpoint marker records the Finnish cue-set revision 
 L04.2 extends the Swedish A1 overlay to all 34 Extension lessons. The [coverage inventory](../curriculum/swedish/swedish_a1_extension_localisation_coverage.json) records the source revision, original package hashes, translated fields, preserved Swedish sources and editorial status. A Swedish or Finnish interface presents directions and feedback in its own language. English and Finnish counterparts are selected independently, including mixed stimulus sheets whose Swedish source lines are preserved.
 
 New Swedish Extension attempts that use the Finnish counterpart store `extension-fi-v1` in the same optional checkpoint field used for the Foundations cue-set revision. A checkpoint without a marker keeps the original English counterpart. Report text uses the exercise and evidence dimension to present first-sitting observations in the current App Language. Both cue-set values work with SQLite v9 and backup envelope v5.
+
+## Swedish A2 Foundations presentation
+
+L04.3 completes authored Swedish and Finnish presentation for all 124 Swedish lessons, including the 44 A2 Foundations lessons. The [coverage inventory](../curriculum/swedish/swedish_a2_foundations_localisation_coverage.json) records the newly localised and reused material, canonical hashes, protected Swedish source blocks, and presentation counts for A2.
+
+A new Swedish A2 attempt with a Finnish counterpart stores `confidence-fi-v1` in the same optional checkpoint field used for Swedish A1 cue sets. New English-counterpart attempts store `confidence-en-v1`. Earlier attempts keep the original English fact cues and the five existing choice translations in their former display mode. App Language still selects instructional copy and feedback. The attempt's marker selects counterpart text for exercises, including English fact cards that already had stable exercise IDs. Swedish source documents, models and target-language options remain in their authored language. SQLite v9 and backup envelope v5 retain their existing structure.
+
+Independent writing uses the existing comparison action and shows checklist translations by stable item ID after comparison opens. A2 report copy uses the same 17 capability IDs and first-sitting evidence. Alternate-station receipts continue to be recorded separately.

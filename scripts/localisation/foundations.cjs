@@ -5,12 +5,15 @@ const crypto = require('node:crypto');
 const stageInventory = {
   foundations: { units: 9, lessons: 46 },
   extension: { units: 7, lessons: 34 },
+  confidence: { units: 8, lessons: 44 },
 };
 
-function checkSwedishA1Localisation(stage, root = path.resolve(__dirname, '../..'), units = []) {
+function checkSwedishLocalisation(stage, root = path.resolve(__dirname, '../..'), units = []) {
   const read = (file) => JSON.parse(fs.readFileSync(path.join(root, file), 'utf8'));
   const directory = 'src/i18n/course/' + stage;
-  const coverage = read('docs/curriculum/swedish/swedish_a1_' + stage + '_localisation_coverage.json');
+  const confidence = stage === 'confidence';
+  const coverage = read('docs/curriculum/swedish/swedish_' +
+    (confidence ? 'a2_foundations' : 'a1_' + stage) + '_localisation_coverage.json');
   const errors = [];
   const check = (condition, label) => { if (!condition) errors.push(label); };
   const pair = (copy) => copy && Object.keys(copy).sort().join() === 'fi,sv' &&
@@ -22,7 +25,7 @@ function checkSwedishA1Localisation(stage, root = path.resolve(__dirname, '../..
   for (const id of units) check(Object.hasOwn(coverage.units, id), 'Unknown ' + stage + ' unit ' + id);
   for (const [unit, summary] of Object.entries(coverage.units)) {
     if (units.length && !units.includes(unit)) continue;
-    const overlay = read(directory + '/' + unit.slice(5) + '.json');
+    const overlay = read(confidence ? 'src/i18n/course/' + Object.keys(summary.canonical)[0] : directory + '/' + unit.slice(5) + '.json');
     const words = Object.values(overlay.lessons).reduce((sum, lesson) => sum +
       Object.values(lesson.senses ?? {}).reduce((total, step) => total + Object.keys(step).length, 0), 0);
     check(pair(overlay.unitTitle) && pair(overlay.completion?.body) && pair(overlay.completion?.heading), unit + ' requires unit labels.');
@@ -39,8 +42,11 @@ function checkSwedishA1Localisation(stage, root = path.resolve(__dirname, '../..
     let instructions = 0;
     let feedback = 0;
     let matchingFields = 0;
+    let checklists = 0;
+    let sourceBlocks = 0;
+    let legacyChoiceSets = 0;
     const retainedCues = [];
-    const scope = stage === 'extension';
+    const scope = stage !== 'foundations';
     const clocks = (value) => [...value.matchAll(/\b\d{1,2}\.\d{2}\b/gu)].map(([clock]) => clock).join();
     const references = new Set();
     const expectedLessons = [];
@@ -81,9 +87,11 @@ function checkSwedishA1Localisation(stage, root = path.resolve(__dirname, '../..
           check(keysMatch(copy.blocks[step.id], step.blocks.map(({ id }) => id)), step.id + ' block IDs drifted.');
           for (const block of step.blocks) {
             const presentation = copy.blocks[step.id]?.[block.id];
+            const swedishSource = confidence && summary.canonicalSourceBlocks?.[step.id]?.includes(block.id);
+            if (swedishSource) sourceBlocks++;
             const translated = block.kind === 'example'
               ? !presentation?.text && (!block.translation || pair(presentation?.translation))
-              : pair(presentation?.text);
+              : swedishSource ? !presentation?.text && pair(presentation?.context) : pair(presentation?.text);
             if (block.kind === 'example' && block.translation) translations++;
             check(typeof block.id === 'string' && translated, step.id + ' requires localised prose for ' + block.id);
             const examples = presentation?.exampleGlosses;
@@ -94,7 +102,7 @@ function checkSwedishA1Localisation(stage, root = path.resolve(__dirname, '../..
                 check(keysMatch(examples.counterparts, slots), step.id + ' has unresolved or repeated example slots.');
               }
             }
-            delete block.id;
+            if (!confidence || summary.addedPresentationIds) delete block.id;
           }
         }
         for (const exercise of lesson.exercises) {
@@ -114,10 +122,28 @@ function checkSwedishA1Localisation(stage, root = path.resolve(__dirname, '../..
           if (item.cue) {
             cues++;
             check((exercise.prompt.includes('“' + item.cue.english + '”') ||
-              (scope && exercise.prompt === item.cue.english)) &&
+              (scope && exercise.prompt === item.cue.english) ||
+              (confidence && exercise.cue?.language === 'en' && exercise.cue.text === item.cue.english)) &&
+              (!confidence || (clocks(item.cue.finnish) === clocks(item.cue.english) && item.cue.finnish.trim().length > 0)) &&
               item.cue.english !== item.cue.finnish && pair(item.cueInstruction) &&
               !(exercise.accepted ?? []).some((answer) => answer.toLowerCase() === item.cue.finnish.toLowerCase()),
             exercise.id + ' has an invalid Finnish cue.');
+          }
+          if (confidence) {
+            if (item.legacyChoiceIds) {
+              legacyChoiceSets++;
+              check(new Set(item.legacyChoiceIds).size === item.legacyChoiceIds.length &&
+                item.legacyChoiceIds.every((id) => Object.hasOwn(item.choices ?? {}, id)),
+                exercise.id + ' has an invalid legacy choice label.');
+            }
+            check(!exercise.cue || item.cue || item.retainedEnglishCue, exercise.id + ' has an unclassified explicit assessment cue.');
+            if (exercise.hint) check(pair(item.hint), exercise.id + ' requires translated hint text.');
+            if (exercise.selfCheck) {
+              check(keysMatch(item.checklist, exercise.selfCheck.map(({ id }) => id)) &&
+                Object.values(item.checklist ?? {}).every(pair), exercise.id + ' requires a complete writing checklist.');
+              checklists += exercise.selfCheck.length;
+              if (summary.addedPresentationIds) exercise.selfCheck = exercise.selfCheck.map(({ text }) => text);
+            }
           }
           for (const [id, label] of Object.entries(item.choices ?? {})) {
             check(exercise.choices?.some((choice) => choice.id === id) && pair(label), exercise.id + ' has an invalid option translation.');
@@ -146,8 +172,9 @@ function checkSwedishA1Localisation(stage, root = path.resolve(__dirname, '../..
         localisedRepairs: repairs, captionedSwedishReplies: replies, canonicalChoiceLabels: protectedChoices,
         canonicalStimuli: protectedStimuli, exercises: instructions, translatedFeedbackFields: feedback,
         translatedMatchingFields: matchingFields,
+        ...(confidence ? { checklistItems: checklists, protectedTeachingSources: sourceBlocks, legacyChoiceSets } : {}),
       })) check(count === summary[label], unit + ' ' + label + ' total drifted.');
-      check(Object.entries(overlay.references).every(([id, reference]) => id.startsWith('grammar.') ? pair(reference.meaning) : pair(reference.title)),
+      check(Object.entries(overlay.references).every(([id, reference]) => (id.startsWith('grammar.') || confidence) ? pair(reference.meaning) : pair(reference.title)),
         unit + ' requires bilingual Library reference presentation.');
       check(keysMatch(overlay.references, [...references]), unit + ' Library references drifted.');
       const reportCount = Object.values(overlay.report ?? {});
@@ -160,18 +187,23 @@ function checkSwedishA1Localisation(stage, root = path.resolve(__dirname, '../..
 }
 
 function checkFoundationsLocalisation(root, units) {
-  return checkSwedishA1Localisation('foundations', root, units);
+  return checkSwedishLocalisation('foundations', root, units);
 }
 
 function checkExtensionLocalisation(root, units) {
-  return checkSwedishA1Localisation('extension', root, units);
+  return checkSwedishLocalisation('extension', root, units);
 }
 
-module.exports = { checkFoundationsLocalisation, checkExtensionLocalisation };
+function checkConfidenceLocalisation(root, units) {
+  return checkSwedishLocalisation('confidence', root, units);
+}
+
+module.exports = { checkFoundationsLocalisation, checkExtensionLocalisation, checkConfidenceLocalisation };
 if (require.main === module) {
   const args = process.argv.slice(2);
-  const check = args[0] === '--extension' ? checkExtensionLocalisation : checkFoundationsLocalisation;
-  const errors = check(undefined, args.filter((arg) => arg !== '--extension'));
+  const check = args[0] === '--confidence' ? checkConfidenceLocalisation
+    : args[0] === '--extension' ? checkExtensionLocalisation : checkFoundationsLocalisation;
+  const errors = check(undefined, args.filter((arg) => !arg.startsWith('--')));
   for (const error of errors) process.stderr.write(error + '\n');
   if (errors.length) process.exitCode = 1;
 }

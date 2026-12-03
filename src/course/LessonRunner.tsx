@@ -173,9 +173,11 @@ function Interaction({
   const ex = exerciseAt(lesson, cp.stepId, cp.child, cp.variant);
   const presentation = coursePresentation(unit, i18n.locale, i18n.counterpart);
   const visibleExercise = ex && presentation.exercise(ex.id);
-  const scopedSwedishA1 = presentation.authored?.scopedSwedishA1;
-  const cueLocale = cp.foundationsCounterpart ? 'fi' : 'en';
-  const authoredExercise = ex && presentation.authored?.exercise(ex.id, cueLocale);
+  const cueSet = cp.foundationsCounterpart;
+  const cueLocale = cueSet && cueSet !== 'confidence-en-v1' ? 'fi' : 'en';
+  // Older A2 attempts displayed a small set of non-Swedish choice labels in the UI language.
+  const legacyA2Choices = unit.stageId === 'stage.a2-confidence' && !cueSet;
+  const authoredExercise = ex && presentation.authored?.exercise(ex.id, cueLocale, legacyA2Choices);
   const cue = authoredExercise?.cue ?? ((ex?.cue?.text ?? visibleExercise?.cue)
     ? { text: ex?.cue?.text ?? visibleExercise?.cue, locale: 'en' as const } : undefined);
   const visibleCheckpoint = presentation.checkpoint(step.id);
@@ -187,7 +189,7 @@ function Interaction({
   const response = ex && cp.pending ? course.latest(a, ex.id) : undefined;
   const outcome = response?.outcome;
   const authoredFeedback = ex && response && authoredFeedbackFor(unit, ex, response, i18n.locale);
-  const modelPair = scopedSwedishA1 && ex?.kind === 'matching' && outcome?.pair
+  const modelPair = presentation.authored && ex?.kind === 'matching' && outcome?.pair
     ? ex.pairs.find(({ id }) => id === outcome.pair?.id) : undefined;
   const displayedModel = modelPair
     ? (authoredExercise?.pair(modelPair.id, 'leftText') ?? modelPair.leftText) + ' — ' +
@@ -205,7 +207,10 @@ function Interaction({
   const currentVisitor = ex && visitorRepairs?.[ex.id];
   const replyId = step.kind === 'checkpoint' && ex ? step.repeatableReply?.[ex.id] : undefined;
   const earlierReply = replyId && lesson.exercises.find((e) => e.id === replyId);
-  const repeatedReply = earlierReply && (presentation.authored && !scopedSwedishA1 ? earlierReply.stimulus : presentation.authored?.exercise(earlierReply.id, cueLocale)?.instruction ?? earlierReply.prompt);
+  const repeatedReply = earlierReply && (
+    presentation.authored?.exercise(earlierReply.id, cueLocale)?.stimulus ?? earlierReply.stimulus ??
+    presentation.authored?.exercise(earlierReply.id, cueLocale)?.instruction ?? earlierReply.prompt
+  );
   const correctedVisitor = currentVisitor && course.latest(a, currentVisitor.selectionId)?.outcome.classification !== 'accepted'
     ? authoredCheckpoint?.repair(ex!.id) ?? currentVisitor.correction : undefined;
   const correctedBasket =
@@ -671,7 +676,7 @@ function Interaction({
               {(authoredExercise?.hint ?? (authoredExercise && ex.hint) ?? visibleExercise?.hint) && !cp.pending && (
                 <Type variant="caption">{authoredExercise?.hint ?? visibleExercise?.hint}</Type>
               )}
-              {ex.stimulus && <Type variant={presentation.authored ? "body" : "section"} accessibilityLanguage={authoredExercise?.stimulus ? scopedSwedishA1 ? cueLocale : i18n.locale : presentation.authored && !scopedSwedishA1 ? unit.language : undefined}>{emphasis(authoredExercise?.stimulus ?? ex.stimulus)}</Type>}
+              {ex.stimulus && <Type variant={presentation.authored ? "body" : "section"} accessibilityLanguage={authoredExercise?.stimulusLocale ?? (unit.stageId === 'stage.a2-confidence' ? unit.language : undefined)}>{emphasis(authoredExercise?.stimulus ?? ex.stimulus)}</Type>}
               {priceLookup && !cp.pending && (
                 <View style={{ gap: 6 }}>
                   <Button
@@ -716,7 +721,7 @@ function Interaction({
                   cp={cp}
                   act={act}
                   pendingPair={outcome?.pair?.id}
-                  pairLabel={scopedSwedishA1 ? authoredExercise?.pair : undefined}
+                  pairLabel={authoredExercise?.pair}
                   incorrect={
                     outcome?.classification === 'conflict' && response?.raw
                       ? pairAnswer.parse(JSON.parse(response.raw))

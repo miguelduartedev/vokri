@@ -384,8 +384,10 @@ export class CourseStore {
           : undefined;
       const cueVersion = language === 'sv' && options.counterpart === 'fi'
         ? unit.stageId === 'stage.a1-foundations' ? 'fi-v1'
-          : unit.stageId === 'stage.a1-everyday' ? 'extension-fi-v1' : undefined
-        : undefined;
+          : unit.stageId === 'stage.a1-everyday' ? 'extension-fi-v1'
+          : unit.stageId === 'stage.a2-confidence' ? 'confidence-fi-v1' : undefined
+        : language === 'sv' && unit.stageId === 'stage.a2-confidence' && options.counterpart
+          ? 'confidence-en-v1' : undefined;
       const now = this.now(),
         cp = enterStep(
           unit.lesson,

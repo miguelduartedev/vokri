@@ -1,0 +1,1961 @@
+{
+  "unitTitle": {
+    "sv": "På restaurang",
+    "fi": "Ravintolassa"
+  },
+  "completion": {
+    "heading": {
+      "sv": "På restaurang",
+      "fi": "Ravintolassa"
+    },
+    "body": {
+      "sv": "Du övade på att fråga om ingredienser och komma överens om en ersättningsrätt.",
+      "fi": "Harjoittelit ainesosista kysymistä ja korvaavasta annoksesta sopimista."
+    },
+    "fresh": {
+      "sv": "Under detta sammanträde frågade ni om den saknade ingrediensen, tolkade svaret och bekräftade en ersättning utan modell.",
+      "fi": "Tässä istunnossa kysyitte puuttuvasta ainesosasta, tulkitsitte vastauksen ja vahvistitte, että tilalle ei tullut mallia."
+    },
+    "practice": {
+      "sv": "Öva på det andra restaurangscenariot",
+      "fi": "Harjoittele toista ravintolaskenaariota"
+    }
+  },
+  "lessons": {
+    "lesson.restaurant-requests.read-the-menu": {
+      "title": {
+        "sv": "Läs en kort meny",
+        "fi": "Lue lyhyt ruokalista"
+      },
+      "objective": {
+        "sv": "Läs ingredienslistan och fråga om det som saknas.",
+        "fi": "Lue ainesosat ja kysy tiedosta, jota listalla ei ole."
+      },
+      "completion": {
+        "sv": "Du övade på att läsa en meny och fråga om en saknad uppgift.",
+        "fi": "Harjoittelit ruokalistan lukemista ja puuttuvasta tiedosta kysymistä."
+      },
+      "blocks": {
+        "step.restaurant-requests.menu-labels": {
+          "explanation": {
+            "text": {
+              "sv": "En meny visar vad köket erbjuder. Menyn syftar på den meny ni har framför er. Innehåller talar om vad som finns i rätten. Fisk betecknar fisk. Vegetarisk och vegetariskt är två former av samma adjektiv. En allergi betyder just allergi. Soppa finns här som läshjälp. Om en ingrediens saknas i beskrivningen är det ännu okänt om den finns i maten.",
+              "fi": "En meny tarkoittaa ruokalistaa, ja menyn viittaa esillä olevaan listaan. Innehåller tarkoittaa ’sisältää’ ja fisk tarkoittaa kalaa. Vegetarisk ja vegetariskt ovat saman adjektiivin muotoja. En allergi tarkoittaa allergiaa. Soppa, ’keitto’, annetaan tässä lukemisen tueksi. Jos ainesosaa ei mainita, et vielä tiedä, onko sitä ruoassa."
+            }
+          },
+          "example-innehaller-soppan-fisk": {
+            "translation": {
+              "sv": "Innehåller soppan fisk?",
+              "fi": "Onko keitossa kalaa?"
+            }
+          },
+          "example-pa-menyn-star-det-att-soppan-ar-vegetarisk": {
+            "translation": {
+              "sv": "Menyn säger att soppan är vegetarisk.",
+              "fi": "Ruokalistassa lukee, että keitto on kasvisruokaa."
+            }
+          },
+          "example-en-vegetarisk-soppa-ett-vegetariskt-alternativ": {
+            "translation": {
+              "sv": "En vegetarisk soppa, ett vegetariskt alternativ.",
+              "fi": "Kasviskeitto. Kasvisvaihtoehto."
+            }
+          },
+          "example-citron-och-ris-star-pa-menyn": {
+            "translation": {
+              "sv": "Citron och ris står på menyn.",
+              "fi": "Ruokalistalla on sitruunaa ja riisiä."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.restaurant-requests.menu-vegetarian": {
+          "feedback": {
+            "correct": {
+              "sv": "Den vegetariska etiketten är bredvid soppa A.",
+              "fi": "Kasvistuotemerkki on A-keiton vieressä."
+            },
+            "notSure": {
+              "sv": "Den vegetariska etiketten är bredvid soppa A.",
+              "fi": "Kasvistuotemerkki on A-keiton vieressä."
+            },
+            "specific": {
+              "b": {
+                "sv": "B är listad med fisk.",
+                "fi": "B on merkitty kalalla."
+              },
+              "c": {
+                "sv": "Endast A har det vegetariska märket.",
+                "fi": "Vain A:lla on kasvistuotemerkki."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Vilken maträtt har en vegetarisk etikett?",
+            "fi": "Missä ruokalajissa on kasvismerkki?"
+          },
+          "stimulus": {
+            "sv": "Menyn i dag\nA · Morotssoppa (morotssoppa). Vegetarisk. Innehåller morötter och olja. Fråga personalen om mjölk.\nB · Ris med fisk. Innehåller fisk. Bröd finns också.\nMeddelande: Har du en allergi? Fråga personalen om ingredienser.",
+            "fi": "Menyn i dag\nA · Morotssoppa (porkkanakeitto). Vegetarisk. Innehåller morötter och olja. Fråga personalen om mjölk.\nB · Ris med fisk. Innehåller fisk. Bröd finns också.\nMeddelande: Har du en allergi? Fråga personalen om ingredienser."
+          },
+          "choices": {
+            "a": {
+              "sv": "A, soppan",
+              "fi": "A, keitto"
+            },
+            "b": {
+              "sv": "B, ris med fisk",
+              "fi": "B, riisiä ja kalaa"
+            },
+            "c": {
+              "sv": "Båda alternativen",
+              "fi": "Molemmat vaihtoehdot"
+            }
+          }
+        },
+        "ex.restaurant-requests.menu-missing-milk": {
+          "feedback": {
+            "correct": {
+              "sv": "Det här märket lämnar mjölken obesvarad.",
+              "fi": "Kysykää henkilökunnalta, mutta tämä merkintä jättää maidon vastaamatta."
+            },
+            "notSure": {
+              "sv": "Det här märket lämnar mjölken obesvarad.",
+              "fi": "Kysykää henkilökunnalta, mutta tämä merkintä jättää maidon vastaamatta."
+            },
+            "specific": {
+              "a": {
+                "sv": "Mjölk är en öppen fråga på denna meny.",
+                "fi": "Maito on avoin kysymys tässä ruokalistassa."
+              },
+              "b": {
+                "sv": "En vegetarisk etikett kan inte svara på denna mjölkfråga.",
+                "fi": "Kasvistuotemerkki ei voi vastata tähän maitokysymykseen."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Vad etablerar menyn om mjölk i soppa A?",
+            "fi": "Mitä ruokalista kertoo maidosta A-keitossa?"
+          },
+          "stimulus": {
+            "sv": "Menyn i dag\nA · Morotssoppa (morotssoppa). Vegetarisk. Innehåller morötter och olja. Fråga personalen om mjölk.\nB · Ris med fisk. Innehåller fisk. Bröd finns också.\nMeddelande: Har du en allergi? Fråga personalen om ingredienser.",
+            "fi": "Menyn i dag\nA · Morotssoppa (porkkanakeitto). Vegetarisk. Innehåller morötter och olja. Fråga personalen om mjölk.\nB · Ris med fisk. Innehåller fisk. Bröd finns också.\nMeddelande: Har du en allergi? Fråga personalen om ingredienser."
+          },
+          "choices": {
+            "a": {
+              "sv": "Soppan innehåller mjölk",
+              "fi": "Keitossa on maitoa"
+            },
+            "b": {
+              "sv": "Soppan är mjölkfri",
+              "fi": "Keitto on maidoton"
+            },
+            "c": {
+              "sv": "Menyn säger inget om mjölk",
+              "fi": "Ruokalistasta ei selviä, onko keitossa maitoa"
+            }
+          }
+        },
+        "ex.restaurant-requests.menu-meaning": {
+          "feedback": {
+            "correct": {
+              "sv": "Paren är lösta.",
+              "fi": "Parit on ratkaistu."
+            },
+            "notSure": {
+              "sv": "Matcha varje svenskt uttryck med dess innebörd.",
+              "fi": "Sopikaa yhteen jokaisen ruotsalaisen ilmaisun merkityksen kanssa."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Matcha fyra menyuttryck med deras betydelser.",
+            "fi": "Neljän ruokalistan ilmeet täsmäävät niiden merkityksiin."
+          },
+          "pairs": {
+            "p0": {
+              "feedback": {
+                "sv": "innehåll – innehåller",
+                "fi": "innehåller – sisältää"
+              },
+              "confirmation": {
+                "sv": "innehåll – innehåller",
+                "fi": "innehåller – sisältää"
+              }
+            },
+            "p1": {
+              "feedback": {
+                "sv": "Fisk – fisk",
+                "fi": "fisk – kalat"
+              },
+              "confirmation": {
+                "sv": "Fisk – fisk",
+                "fi": "fisk – kalat"
+              }
+            },
+            "p2": {
+              "feedback": {
+                "sv": "vegetariskt, som i ett alternativ",
+                "fi": "Kasvissyöjä – kasvissyöjä, kuten kohdassa ett."
+              },
+              "confirmation": {
+                "sv": "vegetariskt, som i ett alternativ",
+                "fi": "Kasvissyöjä – kasvissyöjä, kuten kohdassa ett."
+              }
+            },
+            "p3": {
+              "feedback": {
+                "sv": "en allergi – en allergi",
+                "fi": "en allergi – allergia"
+              },
+              "confirmation": {
+                "sv": "en allergi – en allergi",
+                "fi": "en allergi – allergia"
+              }
+            }
+          }
+        },
+        "ex.restaurant-requests.menu-question-build": {
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Bygg ingrediensfrågan med brickorna.",
+            "fi": "Muodosta ainesosakysymys laatoista."
+          },
+          "cue": {
+            "english": "Use the tiles to ask whether the soup contains milk.",
+            "finnish": "Sisältääkö keitto maitoa?",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Bygg ingrediensfrågan med brickorna.",
+            "fi": "Muodosta ainesosakysymys laatoista."
+          }
+        },
+        "ex.restaurant-requests.menu-known-form": {
+          "feedback": {
+            "correct": {
+              "sv": "Menyn namnger menyn som redan nämnts.",
+              "fi": "Menyn nimeää jo mainitun valikosta."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv bara substantivet i bestämd form.",
+            "fi": "Kirjoita vain substantiivi määräisessä muodossa."
+          },
+          "cue": {
+            "english": "Write the Swedish phrase for “the menu” already being discussed. Write only the word.",
+            "finnish": "Se ruokalista, josta jo puhuttiin.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara substantivet i bestämd form.",
+            "fi": "Kirjoita vain substantiivi määräisessä muodossa."
+          }
+        },
+        "ex.restaurant-requests.menu-introduce-form": {
+          "feedback": {
+            "correct": {
+              "sv": "En meny introducerar en meny.",
+              "fi": "En Meny esittelee ruokalistan."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv bara substantivet med obestämd artikel.",
+            "fi": "Kirjoita vain substantiivi epämääräisen artikkelin kanssa."
+          },
+          "cue": {
+            "english": "Ask for a menu for the first time. Write only the Swedish noun with its indefinite article.",
+            "finnish": "Pyydä ruokalistaa, jota ei ole vielä mainittu.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara substantivet med obestämd artikel.",
+            "fi": "Kirjoita vain substantiivi epämääräisen artikkelin kanssa."
+          }
+        },
+        "ex.restaurant-requests.menu-contains": {
+          "feedback": {
+            "correct": {
+              "sv": "Innehåller en ingrediens.",
+              "fi": "Innehåller esittelee ainesosan."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv bara verbet i presens.",
+            "fi": "Kirjoita vain verbi preesensissä."
+          },
+          "cue": {
+            "english": "Write only the Swedish present-tense word for “contains” on a menu.",
+            "finnish": "Sisältää, ruokalistan sanana.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara verbet i presens.",
+            "fi": "Kirjoita vain verbi preesensissä."
+          }
+        },
+        "ex.restaurant-requests.menu-fish": {
+          "feedback": {
+            "correct": {
+              "sv": "Fisk betyder fisk.",
+              "fi": "Fisk tarkoittaa kalaa."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv bara namnet på ingrediensen.",
+            "fi": "Kirjoita vain ainesosan nimi ruotsiksi."
+          },
+          "cue": {
+            "english": "Write the Swedish name of the ingredient “fish”.",
+            "finnish": "Kala ainesosana.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara namnet på ingrediensen.",
+            "fi": "Kirjoita vain ainesosan nimi ruotsiksi."
+          }
+        },
+        "ex.restaurant-requests.menu-fish-inquiry": {
+          "feedback": {
+            "correct": {
+              "sv": "Du frågar om maten innehåller fisk.",
+              "fi": "Kysyt, sisältääkö ruoka kalaa."
+            },
+            "specific": {
+              "Innehåller maten mjölk?": {
+                "sv": "Den här gästen måste fråga om fisk.",
+                "fi": "Kysymys on hyödyllinen, sillä vieraalla on syytä kysyä kalasta."
+              },
+              "Maten innehåller fisk.": {
+                "sv": "Det är en ingrediens, fråga om den finns.",
+                "fi": "Kysy, onko aines mukana."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Ställ en kort fråga om ingrediensen.",
+            "fi": "Esitä lyhyt kysymys ainesosasta."
+          },
+          "cue": {
+            "english": "There is a different dish on a new menu. Ask in Swedish whether the food contains fish. The dish is clear to the server.",
+            "finnish": "Ruokalistalla on uusi annos. Kysy, sisältääkö se kalaa. Tarjoilija tietää, mitä annosta tarkoitat.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Ställ en kort fråga om ingrediensen.",
+            "fi": "Esitä lyhyt kysymys ainesosasta."
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.restaurant-requests.menu-labels": {
+          "[\"sv-meny-2dacd91e\",\"en meny\",\"menu with listed food\"]": {
+            "sv": "meny där rätterna står",
+            "fi": "ruokalista"
+          },
+          "[\"sv-meny-2dacd91e\",\"menyn\",\"menu with listed food\"]": {
+            "sv": "meny där rätterna står",
+            "fi": "ruokalista"
+          },
+          "[\"sv-innehalla-1a99f95c\",\"innehåller\",\"include a stated ingredient\"]": {
+            "sv": "innehålla en viss ingrediens",
+            "fi": "sisältää tiettyä ainesosaa"
+          },
+          "[\"sv-fisk-26ef3baa\",\"fisk\",\"fish as food\"]": {
+            "sv": "fisk som livsmedel",
+            "fi": "kala"
+          },
+          "[\"sv-vegetarisk-0c2591b0\",\"vegetarisk\",\"vegetarian menu label\"]": {
+            "sv": "vegetarisk rätt på menyn",
+            "fi": "kasvisruoka ruokalistalla"
+          },
+          "[\"sv-vegetarisk-0c2591b0\",\"vegetariskt\",\"vegetarian menu label\"]": {
+            "sv": "vegetarisk rätt på menyn",
+            "fi": "kasvisruoka ruokalistalla"
+          },
+          "[\"sv-allergi-6c116ebe\",\"en allergi\",\"allergy in a supplied notice\"]": {
+            "sv": "allergi som nämns i texten",
+            "fi": "ilmoituksessa mainittu allergia"
+          }
+        }
+      }
+    },
+    "lesson.restaurant-requests.locate-the-table-items": {
+      "title": {
+        "sv": "Berätta var sakerna är vid bordet",
+        "fi": "Kerro, missä tavarat ovat pöydän ääressä"
+      },
+      "objective": {
+        "sv": "Använd positionsverb för att beskriva var personer och saker finns.",
+        "fi": "Kuvaa ihmisten ja tavaroiden sijaintia asentoa ilmaisevilla verbeillä."
+      },
+      "completion": {
+        "sv": "Du övade på att ange var någon eller något finns och välja ett verb som passar positionen.",
+        "fi": "Harjoittelit henkilön tai esineen sijainnin kuvaamista ja sopivan asentoverbin valitsemista."
+      },
+      "blocks": {
+        "step.restaurant-requests.table-position": {
+          "explanation": {
+            "text": {
+              "sv": "Sitter beskriver här en person som sitter. I exemplet står det upprätta glaset, medan menyn ligger platt. Vilket verb som passar beror på hur något befinner sig. Ett glas nämner ett dricksglas för första gången och glaset hänvisar tillbaka till det. Ett fönster är obestämd form, fönstret är bestämd form.",
+              "fi": "Sitter kuvaa tässä istuvaa henkilöä. Esimerkissä pystyssä olevasta lasista käytetään verbiä står ja lappeellaan olevasta ruokalistasta verbiä ligger. Verbin valinta riippuu tilanteesta. Ett glas mainitsee juomalasin ensimmäistä kertaa, ja glaset viittaa samaan lasiin. Ett fönster on ikkunan epämääräinen muoto ja fönstret määräinen muoto."
+            }
+          },
+          "example-vi-sitter-vid-fonstret": {
+            "translation": {
+              "sv": "Vi sitter vid fönstret.",
+              "fi": "Istumme ikkunan luona."
+            }
+          },
+          "example-glaset-star-pa-bordet": {
+            "translation": {
+              "sv": "Glaset står på bordet.",
+              "fi": "Lasi on pöydällä."
+            }
+          },
+          "example-menyn-ligger-har": {
+            "translation": {
+              "sv": "Menyn ligger här.",
+              "fi": "Ruokalista on tässä."
+            }
+          },
+          "example-pa-bordet-star-ett-glas": {
+            "translation": {
+              "sv": "Det står ett glas på bordet.",
+              "fi": "Pöydällä on lasi."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.restaurant-requests.table-glass-location": {
+          "feedback": {
+            "correct": {
+              "sv": "Glaset ligger på bordet vid dörren.",
+              "fi": "Lasi on pöydällä oven luona."
+            },
+            "notSure": {
+              "sv": "Glaset ligger på bordet vid dörren.",
+              "fi": "Lasi on pöydällä oven luona."
+            },
+            "specific": {
+              "b": {
+                "sv": "Menyn ligger på det bordet.",
+                "fi": "Ruokalista on pöydällä."
+              },
+              "c": {
+                "sv": "Båda sakerna finns på bordet.",
+                "fi": "Molemmat esineet ovat pöydällä."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Var är det upprättstående glaset?",
+            "fi": "Missä pystylasi on?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Bordet vid dörren",
+              "fi": "Pöytä oven luona"
+            },
+            "b": {
+              "sv": "Bordet vid fönstret",
+              "fi": "Pöytä ikkunan luona"
+            },
+            "c": {
+              "sv": "På golvet",
+              "fi": "Lattialla"
+            }
+          }
+        },
+        "ex.restaurant-requests.table-seat-reading": {
+          "feedback": {
+            "correct": {
+              "sv": "Mira sitter vid fönstret.",
+              "fi": "Mira istuu ikkunan vieressä."
+            },
+            "notSure": {
+              "sv": "Mira sitter vid fönstret.",
+              "fi": "Mira istuu ikkunan vieressä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Lo visas inte på kortet.",
+                "fi": "Lo ei näy kortilla."
+              },
+              "c": {
+                "sv": "Enligt kortet sitter Mira där.",
+                "fi": "Kortissa lukee, että Mira istuu siinä."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Vem sitter vid fönstret?",
+            "fi": "Kuka istuu ikkunan vieressä?"
+          },
+          "choices": {
+            "c": {
+              "sv": "Ingen",
+              "fi": "Ei kukaan"
+            }
+          }
+        },
+        "ex.restaurant-requests.table-position-match": {
+          "feedback": {
+            "correct": {
+              "sv": "Paren är lösta.",
+              "fi": "Parit on ratkaistu."
+            },
+            "notSure": {
+              "sv": "Matcha varje svenskt uttryck med dess innebörd.",
+              "fi": "Sopikaa yhteen jokaisen ruotsalaisen ilmaisun merkityksen kanssa."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Matcha varje fras med den beskrivna situationen.",
+            "fi": "Täsmää kunkin lauseen kuvaamaan tilanteeseen."
+          },
+          "pairs": {
+            "p0": {
+              "feedback": {
+                "sv": "Vi sitter vid fönstret.",
+                "fi": "Vi sitter vid fönstret. – Istumme ikkunan luona."
+              },
+              "confirmation": {
+                "sv": "Vi sitter vid fönstret.",
+                "fi": "Vi sitter vid fönstret. – Istumme ikkunan luona."
+              }
+            },
+            "p1": {
+              "feedback": {
+                "sv": "Glaset står. — Glaset är upprätt.",
+                "fi": "Glaset står. – Lasi on pystyasennossa."
+              },
+              "confirmation": {
+                "sv": "Glaset står. — Glaset är upprätt.",
+                "fi": "Glaset står. – Lasi on pystyasennossa."
+              }
+            },
+            "p2": {
+              "feedback": {
+                "sv": "Menyn ligger. — Menyn ligger platt.",
+                "fi": "Menyn ligger. – Ruokalista on täysillä."
+              },
+              "confirmation": {
+                "sv": "Menyn ligger. — Menyn ligger platt.",
+                "fi": "Menyn ligger. – Ruokalista on täysillä."
+              }
+            }
+          }
+        },
+        "ex.restaurant-requests.table-place-build": {
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Bygg upplysningen med brickorna.",
+            "fi": "Muodosta tilannetta kuvaava lause laatoista."
+          },
+          "cue": {
+            "english": "Build the notice “The menu is on the table by the window.” It lies flat.",
+            "finnish": "Ruokalista on lappeellaan ikkunan vieressä olevalla pöydällä.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Bygg upplysningen med brickorna.",
+            "fi": "Muodosta tilannetta kuvaava lause laatoista."
+          }
+        },
+        "ex.restaurant-requests.table-location-write": {
+          "feedback": {
+            "correct": {
+              "sv": "Svaret lokaliserar glaset vid menyn.",
+              "fi": "Vastaus löytää lasin valikosta."
+            },
+            "specific": {
+              "Glaset ligger vid menyn.": {
+                "sv": "Föremålet och platsen är rätt. Glaset är upprätt på detta kort.",
+                "fi": "Esine ja paikka ovat kohdallaan. Lasi on pystyasennossa tässä kortissa."
+              },
+              "Glaset står vid dörren.": {
+                "sv": "Position verbet passar, men glaset är vid menyn.",
+                "fi": "Asentoverbi sopii, mutta lasi on ruokalistan vieressä."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Berätta för personalen var glaset finns.",
+            "fi": "Kerro henkilökunnalle, missä lasi on."
+          },
+          "cue": {
+            "english": "Changed table card. The upright glass is next to the menu. Tell the server where the glass is in Swedish.",
+            "finnish": "Pystyssä oleva lasi on ruokalistan vieressä.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Berätta för personalen var glaset finns.",
+            "fi": "Kerro henkilökunnalle, missä lasi on."
+          }
+        },
+        "ex.restaurant-requests.table-seat-write": {
+          "feedback": {
+            "correct": {
+              "sv": "Sitter passar de sittande människorna.",
+              "fi": "Sitter sopii istuville ihmisille."
+            },
+            "specific": {
+              "Vi står vid dörren.": {
+                "sv": "Stället har rätt, du sitter.",
+                "fi": "Paikka on oikea."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Beskriv läget med positionsverbet för sittande.",
+            "fi": "Kuvaa sijainti istumista ilmaisevalla verbillä."
+          },
+          "cue": {
+            "english": "Changed seat card. You and your friend are seated by the door. Give your location in Swedish with the position verb for being seated.",
+            "finnish": "Sinä ja ystäväsi istutte oven vieressä.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Beskriv läget med positionsverbet för sittande.",
+            "fi": "Kuvaa sijainti istumista ilmaisevalla verbillä."
+          }
+        },
+        "ex.restaurant-requests.table-upright-verb": {
+          "feedback": {
+            "correct": {
+              "sv": "Står passar ett upprätt glas här.",
+              "fi": "Står sopii tähän pystylasiin."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv bara positionsverbet i presens.",
+            "fi": "Kirjoita vain asentoa kuvaava verbi preesensissä."
+          },
+          "cue": {
+            "english": "Write only the present position verb for an upright glass. The glass is in a new place.",
+            "finnish": "Pystyssä oleva lasi on siirretty uuteen paikkaan.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara positionsverbet i presens.",
+            "fi": "Kirjoita vain asentoa kuvaava verbi preesensissä."
+          }
+        },
+        "ex.restaurant-requests.table-known-glass": {
+          "feedback": {
+            "correct": {
+              "sv": "Glaset avser det kända glaset.",
+              "fi": "Glaset viittaa tunnettuun lasiin."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv bara substantivet i bestämd form.",
+            "fi": "Kirjoita vain substantiivi määräisessä muodossa."
+          },
+          "cue": {
+            "english": "Write “the glass” you just mentioned, using the definite form. Write only the word.",
+            "finnish": "Lasi, jonka juuri mainitsit.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara substantivet i bestämd form.",
+            "fi": "Kirjoita vain substantiivi määräisessä muodossa."
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.restaurant-requests.table-position": {
+          "[\"sv-sitta-e56fd677\",\"sitter\",\"people sitting at a place\"]": {
+            "sv": "sitta på en plats",
+            "fi": "istua jossakin"
+          },
+          "[\"sv-sta-aeb39022\",\"står\",\"an upright object stands\"]": {
+            "sv": "stå upprätt",
+            "fi": "olla pystyssä"
+          },
+          "[\"sv-glas-c0796a0e\",\"ett glas\",\"drinking vessel\"]": {
+            "sv": "dricksglas",
+            "fi": "juomalasi"
+          },
+          "[\"sv-glas-c0796a0e\",\"glaset\",\"drinking vessel\"]": {
+            "sv": "dricksglas",
+            "fi": "juomalasi"
+          },
+          "[\"sv-fonster-65fe2fca\",\"ett fönster\",\"window as a landmark\"]": {
+            "sv": "fönster som riktmärke",
+            "fi": "ikkuna maamerkkinä"
+          },
+          "[\"sv-fonster-65fe2fca\",\"fönstret\",\"window as a landmark\"]": {
+            "sv": "fönster som riktmärke",
+            "fi": "ikkuna maamerkkinä"
+          }
+        }
+      }
+    },
+    "lesson.restaurant-requests.give-a-restaurant-reason": {
+      "title": {
+        "sv": "Gör en beställning och förklara varför",
+        "fi": "Esitä pyyntö ja perustele se"
+      },
+      "objective": {
+        "sv": "Be om en annan rätt och förklara en begränsning i det fiktiva scenariot.",
+        "fi": "Pyydä toista annosta ja kerro kuvitteellisen tilanteen ruokarajoituksesta."
+      },
+      "completion": {
+        "sv": "Du övade på att göra en artig begäran och ange skälet.",
+        "fi": "Harjoittelit kohteliasta pyyntöä ja sen perustelemista."
+      },
+      "blocks": {
+        "step.restaurant-requests.request-and-reason": {
+          "explanation": {
+            "text": {
+              "sv": "Jag skulle vilja ha är en artig begäran. Soppa är den allmänna formen och soppan syftar på den kända soppan. Med utan anger du vilken ingrediens du vill slippa. Eftersom inleder en anledning. I den här efterställda bisatsen kommer subjektet först, sedan inte och sist det finita verbet i den här gruppen.",
+              "fi": "Jag skulle vilja ha on kohtelias tapa pyytää jotakin. Soppa tarkoittaa keittoa yleisesti ja soppan viittaa tuttuun keittoon. Utan kertoo, minkä ainesosan haluat jättää pois. Eftersom aloittaa syytä ilmaisevan sivulauseen. Tässä päälauseen jälkeisessä sivulauseessa subjekti tulee ensin, sitten inte ja sen jälkeen taipuva verbi."
+            }
+          },
+          "example-jag-skulle-vilja-ha-nagot-annat-eftersom-jag-inte-ater-fisk": {
+            "translation": {
+              "sv": "Jag skulle vilja ha något annat eftersom jag inte äter fisk.",
+              "fi": "Haluaisin jotakin muuta, koska en syö kalaa."
+            }
+          },
+          "example-jag-skulle-vilja-ha-soppan-utan-brod": {
+            "translation": {
+              "sv": "Jag vill ha soppan utan bröd.",
+              "fi": "Haluaisin keiton ilman leipää."
+            }
+          },
+          "example-mira-jag-ater-inte-fisk-jag-vill-garna-ha-ris": {
+            "translation": {
+              "sv": "Mira: Jag äter inte fisk. Jag vill ha ris.",
+              "fi": "Mira: En syö kalaa. Ottaisin mielelläni riisiä."
+            }
+          },
+          "example-lo-vill-ha-ris-eftersom-lo-inte-ater-fisk": {
+            "translation": {
+              "sv": "Lo vill ha ris eftersom Lo inte äter fisk.",
+              "fi": "Lo haluaa riisiä, koska Lo ei syö kalaa."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.restaurant-requests.reason-vs-request": {
+          "feedback": {
+            "correct": {
+              "sv": "Klausulen efter efterkälken ger anledning till att det gäller fisk.",
+              "fi": "Eftersomin jälkeinen lauseke kertoo syyn kalaan."
+            },
+            "notSure": {
+              "sv": "Klausulen efter efterkälken ger anledning till att det gäller fisk.",
+              "fi": "Eftersomin jälkeinen lauseke kertoo syyn kalaan."
+            },
+            "specific": {
+              "b": {
+                "sv": "Linjen ger en fiskrestriktion.",
+                "fi": "Linja antaa kalalle rajoituksen."
+              },
+              "c": {
+                "sv": "En meny är inte anledningen till begäran.",
+                "fi": "Ruokalista ei ole syy pyyntöön."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Varför ber gästen om en ny maträtt?",
+            "fi": "Miksi vieras pyytää toisen ruokalajin?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Personen äter inte fisk",
+              "fi": "Henkilö ei syö kalaa"
+            },
+            "b": {
+              "sv": "Personen vill bara ha mjölk",
+              "fi": "Henkilö haluaa vain maitoa"
+            },
+            "c": {
+              "sv": "Menyn saknas",
+              "fi": "Ruokalista puuttuu"
+            }
+          }
+        },
+        "ex.restaurant-requests.without-ingredient": {
+          "feedback": {
+            "correct": {
+              "sv": "Utan bröd ber om inget bröd på sidan.",
+              "fi": "Utan bröd ei pyydä leipää kyljelleen."
+            },
+            "notSure": {
+              "sv": "Utan bröd ber om inget bröd på sidan.",
+              "fi": "Utan bröd ei pyydä leipää kyljelleen."
+            },
+            "specific": {
+              "a": {
+                "sv": "Gästen frågar efter soppan.",
+                "fi": "Vieras pyytää keittoa."
+              },
+              "c": {
+                "sv": "Gästen beställer från menyn.",
+                "fi": "Vieras tilaa ruokalistalta."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Vilken vara utelämnas från begäran?",
+            "fi": "Mikä esine jätetään pois pyynnöstä?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Soppan",
+              "fi": "Keitto"
+            },
+            "b": {
+              "sv": "Brödet",
+              "fi": "Leipä"
+            },
+            "c": {
+              "sv": "Menyn",
+              "fi": "Ruokalista"
+            }
+          }
+        },
+        "ex.restaurant-requests.reason-combine-build": {
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Bygg en begäran och en anledning.",
+            "fi": "Muodosta laatoista pyyntö ja sen perustelu."
+          },
+          "cue": {
+            "english": "Use the tiles to ask for rice because you do not eat fish.",
+            "finnish": "Pyydä riisiä, koska et syö kalaa.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Bygg en begäran och en anledning.",
+            "fi": "Muodosta laatoista pyyntö ja sen perustelu."
+          }
+        },
+        "ex.restaurant-requests.soup-known": {
+          "feedback": {
+            "correct": {
+              "sv": "Soppan namnger den kända soppan.",
+              "fi": "Soppan nimeää tunnetun keiton."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv bara substantivet i bestämd form.",
+            "fi": "Kirjoita vain substantiivi määräisessä muodossa."
+          },
+          "cue": {
+            "english": "Write just “the soup”, referring to the soup already on the menu.",
+            "finnish": "Ruokalistalla jo mainittu keitto.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara substantivet i bestämd form.",
+            "fi": "Kirjoita vain substantiivi määräisessä muodossa."
+          }
+        },
+        "ex.restaurant-requests.without-word": {
+          "feedback": {
+            "correct": {
+              "sv": "Utan är ordet före ingrediensen som utelämnas.",
+              "fi": "Utan on sana ennen ainesosaa, joka jätetään pois."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv bara ordet som markerar den utelämnade ingrediensen.",
+            "fi": "Kirjoita vain pois jätettävää ainesosaa osoittava sana."
+          },
+          "cue": {
+            "english": "Write just the word for “without” when leaving out an ingredient.",
+            "finnish": "Ilman, kun jokin ainesosa jätetään pois.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara ordet som markerar den utelämnade ingrediensen.",
+            "fi": "Kirjoita vain pois jätettävää ainesosaa osoittava sana."
+          }
+        },
+        "ex.restaurant-requests.because-word": {
+          "feedback": {
+            "correct": {
+              "sv": "Eftersom introducerar det angivna skälet.",
+              "fi": "Eftersom esittelee ilmoitetun syyn."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv bara konjunktionen som inleder den övade orsaken.",
+            "fi": "Kirjoita vain harjoiteltu syytä ilmaiseva konjunktio."
+          },
+          "cue": {
+            "english": "Write just the Swedish conjunction meaning “because” that introduces the reason taught here.",
+            "finnish": "Koska.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara konjunktionen som inleder den övade orsaken.",
+            "fi": "Kirjoita vain harjoiteltu syytä ilmaiseva konjunktio."
+          }
+        },
+        "ex.restaurant-requests.polite-request-frame": {
+          "feedback": {
+            "correct": {
+              "sv": "Skulle vilja ha uttrycker begäran artigt.",
+              "fi": "Skulle vilja ha ilmaisee pyynnön kohteliaasti."
+            },
+            "specific": {
+              "Jag vill ha soppa.": {
+                "sv": "Det ber om soppa. Den här övningen ber om ramen.",
+                "fi": "Se vaatii keittoa, ja tämä harjoitus vaatii framea."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Gör en artig beställning med mönstret du övat.",
+            "fi": "Tilaa kohteliaasti harjoitellulla ilmaisulla."
+          },
+          "cue": {
+            "english": "New order card. Politely say “I would like soup” in Swedish using the request frame you practised.",
+            "finnish": "Haluaisin keittoa.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Gör en artig beställning med mönstret du övat.",
+            "fi": "Tilaa kohteliaasti harjoitellulla ilmaisulla."
+          }
+        },
+        "ex.restaurant-requests.reason-request-write": {
+          "feedback": {
+            "correct": {
+              "sv": "Svaret bekräftar ersättningsrätten och anger begränsningen.",
+              "fi": "Vastaus vahvistaa korvaavan annoksen ja kertoo ruokarajoituksen."
+            },
+            "specific": {
+              "Jag tar den andra soppan.": {
+                "sv": "Soppvalet är rätt. Lägg till anledningen om fisk.",
+                "fi": "Keittovalinta on oikea. Lisää syy kalaan."
+              },
+              "Jag äter inte fisk.": {
+                "sv": "Be om den andra soppan.",
+                "fi": "Pyydä toista keittoa."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv en svensk begäran. Du kan ange skälet i samma mening eller skriva två korta meningar.",
+            "fi": "Kirjoita pyyntö ruotsiksi. Voit liittää syyn samaan lauseeseen tai kirjoittaa kaksi lyhyttä lausetta."
+          },
+          "cue": {
+            "english": "Fresh menu card. Ask for the other soup and say you do not eat fish. You can connect the reason or write two short sentences.",
+            "finnish": "Pyydä toista keittoa ja kerro, ettet syö kalaa.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv en svensk begäran. Du kan ange skälet i samma mening eller skriva två korta meningar.",
+            "fi": "Kirjoita pyyntö ruotsiksi. Voit liittää syyn samaan lauseeseen tai kirjoittaa kaksi lyhyttä lausetta."
+          }
+        },
+        "ex.restaurant-requests.reason-fresh-probe": {
+          "feedback": {
+            "correct": {
+              "sv": "Eftersom inleder orsaken. I den här bisatsen står inte före äter.",
+              "fi": "Eftersom aloittaa syytä ilmaisevan lauseen. Tässä sivulauseessa inte tulee ennen verbiä äter."
+            },
+            "specific": {
+              "Kim väljer bröd eftersom hon äter inte fisk.": {
+                "sv": "Skälet är tydligt. Sätt inte mellan bisatsens subjekt och äter.",
+                "fi": "Syy käy ilmi. Sijoita inte sivulauseen subjektin ja äter-verbin väliin."
+              },
+              "Kim väljer bröd för att hon inte äter fisk.": {
+                "sv": "Formuleringen kan uttrycka orsaken. I den här formuppgiften använder du eftersom.",
+                "fi": "Ilmaisu voi kertoa syyn. Tässä rakennetehtävässä käytä sanaa eftersom."
+              },
+              "Kim väljer bröd eftersom hon äter fisk.": {
+                "sv": "Valet stämmer. Ange den givna begränsningen som skäl.",
+                "fi": "Valinta on oikein. Käytä annettua ruokarajoitusta perusteluna."
+              },
+              "Kim väljer bröd. Kim äter inte fisk.": {
+                "sv": "Meningarna återger uppgifterna. I den här formuppgiften binder du ihop dem med eftersom.",
+                "fi": "Lauseet välittävät tiedot oikein. Yhdistä ne tässä rakennetehtävässä sanalla eftersom."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv en mening med konjunktionen för orsak som du just övat.",
+            "fi": "Kirjoita yksi lause käyttäen juuri harjoiteltua syytä ilmaisevaa konjunktiota."
+          },
+          "cue": {
+            "english": "English fact card. Kim chooses bread because she does not eat fish. Write this in one sentence with the conjunction meaning “because” taught in this lesson.",
+            "finnish": "Kim valitsee leipää, koska hän ei syö kalaa.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv en mening med konjunktionen för orsak som du just övat.",
+            "fi": "Kirjoita yksi lause käyttäen juuri harjoiteltua syytä ilmaisevaa konjunktiota."
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.restaurant-requests.request-and-reason": {
+          "[\"sv-eftersom-71ae9283\",\"eftersom\",\"because, introducing a reason\"]": {
+            "sv": "eftersom, som anger orsak",
+            "fi": "koska, syytä ilmaisevan lauseen alussa"
+          },
+          "[\"sv-soppa-9652e77e\",\"soppa\",\"soup as a menu item\"]": {
+            "sv": "soppa på menyn",
+            "fi": "keitto ruokalistalla"
+          },
+          "[\"sv-soppa-9652e77e\",\"soppan\",\"soup as a menu item\"]": {
+            "sv": "soppa på menyn",
+            "fi": "keitto ruokalistalla"
+          },
+          "[\"sv-utan-77892100\",\"utan\",\"without an ingredient\"]": {
+            "sv": "utan en viss ingrediens",
+            "fi": "ilman tiettyä ainesosaa"
+          }
+        }
+      }
+    },
+    "lesson.restaurant-requests.correct-an-order": {
+      "title": {
+        "sv": "Rätta en beställning som blev fel",
+        "fi": "Korjaa väärä tilaus"
+      },
+      "objective": {
+        "sv": "Berätta vad du beställde, be om en rättelse och läs svaret.",
+        "fi": "Kerro, mitä tilasit, pyydä korjausta ja lue vastaus."
+      },
+      "completion": {
+        "sv": "Du övade på att förklara ett fel i en beställning och tolka svaret.",
+        "fi": "Harjoittelit tilausvirheen selittämistä ja vastauksen tulkitsemista."
+      },
+      "blocks": {
+        "step.restaurant-requests.repair-forms": {
+          "explanation": {
+            "text": {
+              "sv": "Beställa betyder att göra en beställning. Beställde berättar vad någon beställde. Ett fel är ett misstag, och Det blev ett fel säger att något gick snett. Du kan inleda rättelsen artigt med Ursäkta, det här är fel. Ersätta betyder här att byta ut en rätt.",
+              "fi": "Beställa tarkoittaa tilaamista, ja beställde kertoo, mitä joku tilasi. Ett fel on virhe, ja Det blev ett fel kertoo, että sattui virhe. Korjauksen voi aloittaa kohteliaasti ilmauksella Ursäkta, det här är fel. Ersätta tarkoittaa tässä annoksen korvaamista toisella."
+            }
+          },
+          "example-jag-bestallde-soppan-utan-fisk": {
+            "translation": {
+              "sv": "Jag beställde soppan utan fisk.",
+              "fi": "Tilasin keiton ilman kalaa."
+            }
+          },
+          "example-det-blev-ett-fel": {
+            "translation": {
+              "sv": "Det var ett misstag.",
+              "fi": "Tässä sattui virhe."
+            }
+          },
+          "example-ursakta-det-har-ar-fel-kan-jag-fa-soppan-utan-fisk": {
+            "translation": {
+              "sv": "Kan jag få soppan utan fisk?",
+              "fi": "Anteeksi, tämä ei ole se, mitä tilasin. Saisinko keiton ilman kalaa?"
+            }
+          },
+          "example-vi-kan-ersatta-soppan": {
+            "translation": {
+              "sv": "Vi kan ersätta soppan.",
+              "fi": "Voimme vaihtaa keiton toiseen annokseen."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.restaurant-requests.order-original": {
+          "feedback": {
+            "correct": {
+              "sv": "Gästen säger att de beställde soppan utan fisk.",
+              "fi": "Vieras kertoo tilanneensa keiton ilman kalaa."
+            },
+            "notSure": {
+              "sv": "Gästen säger att de beställde soppan utan fisk.",
+              "fi": "Vieras kertoo tilanneensa keiton ilman kalaa."
+            },
+            "specific": {
+              "a": {
+                "sv": "Det är vad som kom.",
+                "fi": "Se tuli perille."
+              },
+              "c": {
+                "sv": "Utan fisk är en del av den ursprungliga begäran.",
+                "fi": "Utan fisk on osa alkuperäistä pyyntöä."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Vilket föremål beställde gästen?",
+            "fi": "Minkä esineen vieras tilasi?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Ris med fisk",
+              "fi": "Riisiä ja kalaa"
+            },
+            "b": {
+              "sv": "Soppa utan fisk",
+              "fi": "Keittoa ilman kalaa"
+            },
+            "c": {
+              "sv": "Soppa med fisk",
+              "fi": "Keittoa, jossa on kalaa"
+            }
+          }
+        },
+        "ex.restaurant-requests.order-arrived": {
+          "feedback": {
+            "correct": {
+              "sv": "Gästen säger att ris med fisk kom.",
+              "fi": "Vieras sanoo, että riisiä ja kalaa saapui."
+            },
+            "notSure": {
+              "sv": "Gästen säger att ris med fisk kom.",
+              "fi": "Vieras sanoo, että riisiä ja kalaa saapui."
+            },
+            "specific": {
+              "b": {
+                "sv": "Gästen beställde soppan utan fisk.",
+                "fi": "Vieras tilasi keiton ilman kalaa."
+              },
+              "c": {
+                "sv": "Bröd nämns inte.",
+                "fi": "Leipää ei mainita."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Vad kom i stället?",
+            "fi": "Mikä sen sijaan saapui?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Ris med fisk",
+              "fi": "Riisiä ja kalaa"
+            },
+            "b": {
+              "sv": "Soppa utan fisk",
+              "fi": "Keittoa ilman kalaa"
+            },
+            "c": {
+              "sv": "Bara bröd",
+              "fi": "Pelkkää leipää"
+            }
+          }
+        },
+        "ex.restaurant-requests.order-repair-build": {
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Bygg rättelsen med brickorna.",
+            "fi": "Muodosta korjaus laatoista."
+          },
+          "cue": {
+            "english": "Build “I ordered the rice without fish”.",
+            "finnish": "Tilasin riisiä ilman kalaa.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Bygg rättelsen med brickorna.",
+            "fi": "Muodosta korjaus laatoista."
+          }
+        },
+        "ex.restaurant-requests.order-verb": {
+          "feedback": {
+            "correct": {
+              "sv": "Beställde avser den ursprungliga beställningen.",
+              "fi": "Beställde viittaa alkuperäiseen järjestykseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv bara verbet i preteritum.",
+            "fi": "Kirjoita vain verbi preteritissä."
+          },
+          "cue": {
+            "english": "Write only the past-tense verb meaning “ordered” in a correction at a restaurant.",
+            "finnish": "Tilasi, ravintolatilauksen korjauksessa.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara verbet i preteritum.",
+            "fi": "Kirjoita vain verbi preteritissä."
+          }
+        },
+        "ex.restaurant-requests.order-mistake-noun": {
+          "feedback": {
+            "correct": {
+              "sv": "Ett namnger misstaget.",
+              "fi": "Ett fel nimeää virheen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv substantivet med obestämd artikel.",
+            "fi": "Kirjoita substantiivi epämääräisen artikkelin kanssa."
+          },
+          "cue": {
+            "english": "Write the noun phrase “a mistake” with its article in the line “Det blev ___”.",
+            "finnish": "Virhe. Täydennä Det blev ___.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv substantivet med obestämd artikel.",
+            "fi": "Kirjoita substantiivi epämääräisen artikkelin kanssa."
+          }
+        },
+        "ex.restaurant-requests.order-fresh-request": {
+          "feedback": {
+            "correct": {
+              "sv": "Du identifierar förväxlingen och upprepar orderkravet.",
+              "fi": "Tunnistat sekaannuksen ja toistat tilausvaatimuksen."
+            },
+            "specific": {
+              "Jag fick soppa. Jag beställde ris.": {
+                "sv": "Du identifierar båda rätterna och lägger till kravet på mjölk.",
+                "fi": "Tunnistat molemmat astiat ja lisäät vaatimuksen maidosta."
+              },
+              "Jag fick ris. Jag beställde soppa utan mjölk.": {
+                "sv": "Du fick soppa och bad om ris.",
+                "fi": "Otitte keittoa ja pyysitte riisiä."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Ny beställning. Du beställde ris utan mjölk och blev serverad soppa. Berätta för servern vad som kom av misstag och be om vad du beställde.",
+            "fi": "Tilasit riisiä ilman maitoa ja tarjoilit keittoa. Kerro palvelimelle, mikä tuli vahingossa, ja pyydä, mitä tilasit."
+          },
+          "stimulus": {
+            "sv": "Serverat · soppa\nBeställt · ris utan mjölk",
+            "fi": "Tarjottu · keitto\nTilattu · riisiä ilman maitoa"
+          }
+        },
+        "ex.restaurant-requests.order-fresh-reply": {
+          "feedback": {
+            "correct": {
+              "sv": "Först kommer de att fråga köket. Riset har inte erbjudits ännu.",
+              "fi": "Ensin kysytään keittiöstä, eikä riisiä ole vielä tarjottu."
+            },
+            "notSure": {
+              "sv": "Först kommer de att fråga köket. Riset har inte erbjudits ännu.",
+              "fi": "Ensin kysytään keittiöstä, eikä riisiä ole vielä tarjottu."
+            },
+            "specific": {
+              "b": {
+                "sv": "Först från köpet innebär kontroll innan ett beslut.",
+                "fi": "Först fråga köket tarkoittaa ennen päätöstä tarkastamista."
+              },
+              "c": {
+                "sv": "Servern säger inte att man ska behålla soppan.",
+                "fi": "Palvelin ei käske pitämään keittoa."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Vad föreslår servern?",
+            "fi": "Mitä palvelimen ehdotus on?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Fråga köket innan du erbjuder ris",
+              "fi": "Kysy keittiöstä ennen riisin tarjoamista"
+            },
+            "b": {
+              "sv": "Ta in riset nu",
+              "fi": "Tuo riisi nyt"
+            },
+            "c": {
+              "sv": "Behåll soppan",
+              "fi": "Pidä keitto"
+            }
+          }
+        }
+      },
+      "checkpoints": {
+        "step.restaurant-requests.order-repair-exchange": {
+          "heading": {
+            "sv": "Rätta beställningen",
+            "fi": "Korjaa tilaus"
+          },
+          "instruction": {
+            "sv": "Skriv rättelsen. Läs svaret när det visas.",
+            "fi": "Kirjoita korjaus ja lue vastaus, kun se tulee näkyviin."
+          },
+          "routes": {},
+          "repairs": {
+            "ex.restaurant-requests.order-fresh-reply": {
+              "sv": "Gästen beställde ris utan mjölk och fick soppa.",
+              "fi": "Asiakas tilasi riisiä ilman maitoa ja sai keittoa."
+            }
+          },
+          "repairLabels": {
+            "ex.restaurant-requests.order-fresh-reply": {
+              "sv": "den rättade beställningen",
+              "fi": "korjattu tilaus"
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.restaurant-requests.repair-forms": {
+          "[\"sv-bestalla-4f4088ce\",\"beställa\",\"place a food order\"]": {
+            "sv": "beställa mat",
+            "fi": "tilata ruokaa"
+          },
+          "[\"sv-bestalla-4f4088ce\",\"beställde\",\"place a food order\"]": {
+            "sv": "beställa mat",
+            "fi": "tilata ruokaa"
+          },
+          "[\"sv-fel-d468739d\",\"ett fel\",\"a mistake in an order\"]": {
+            "sv": "fel i en beställning",
+            "fi": "virhe tilauksessa"
+          },
+          "[\"sv-ersatta-5ba2edcc\",\"ersätta\",\"replace an item\"]": {
+            "sv": "byta ut en sak mot en annan",
+            "fi": "korvata toisella"
+          }
+        }
+      }
+    },
+    "lesson.restaurant-requests.confirm-a-replacement": {
+      "title": {
+        "sv": "Bekräfta en lämplig ersättning",
+        "fi": "Vahvista sopiva korvaava annos"
+      },
+      "objective": {
+        "sv": "Fråga om en okänd ingrediens och välj en rätt som fungerar utifrån svaret.",
+        "fi": "Kysy varmistamattomasta ainesosasta ja valitse vastauksen perusteella sopiva annos."
+      },
+      "completion": {
+        "sv": "Du övade på att fråga om ingredienser och bekräfta en ersättningsrätt.",
+        "fi": "Harjoittelit ainesosista kysymistä ja korvaavan annoksen vahvistamista."
+      },
+      "blocks": {},
+      "exercises": {
+        "ex.restaurant-requests.restaurant-warmup": {
+          "feedback": {
+            "correct": {
+              "sv": "Glaset står hänvisar till det upprättstående glaset.",
+              "fi": "Glaset står viittaa pystylasiin."
+            },
+            "notSure": {
+              "sv": "Glaset står hänvisar till det upprättstående glaset.",
+              "fi": "Glaset står viittaa pystylasiin."
+            },
+            "specific": {
+              "b": {
+                "sv": "Menyn ligger på bordet.",
+                "fi": "Ruokalista on pöydällä."
+              },
+              "c": {
+                "sv": "Personen sitter vid fönstret.",
+                "fi": "Henkilö istuu ikkunan vieressä."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "- Vilket objekt är upprätt?",
+            "fi": "Mikä esine on pystyasennossa?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Glaset",
+              "fi": "Lasi"
+            },
+            "b": {
+              "sv": "Menyn",
+              "fi": "Ruokalista"
+            },
+            "c": {
+              "sv": "Stolen",
+              "fi": "Tuoli"
+            }
+          }
+        },
+        "ex.restaurant-requests.restaurant-ingredient-build": {
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Bygg ingrediensfrågan i uppvärmningen.",
+            "fi": "Muodosta lämmittelyn ainesosakysymys."
+          },
+          "cue": {
+            "english": "Warm-up only. Ask whether the food contains milk.",
+            "finnish": "Kysy, onko ruoassa maitoa.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Bygg ingrediensfrågan i uppvärmningen.",
+            "fi": "Muodosta lämmittelyn ainesosakysymys."
+          }
+        },
+        "ex.restaurant-requests.restaurant-primary-ask": {
+          "feedback": {
+            "correct": {
+              "sv": "Frågan gäller ingrediensen som ännu inte har bekräftats för ersättningssoppan.",
+              "fi": "Kysyt ainesosasta, jota ei ole vielä vahvistettu korvaavan keiton osalta."
+            },
+            "specific": {
+              "Innehåller soppan mjölk?": {
+                "sv": "Frågan gäller fisk. Mjölk är inte det gästen undrar över.",
+                "fi": "Asiakas tarvitsee tiedon kalasta. Maidon osuus ei ole tässä kysymys."
+              },
+              "Innehåller riset fisk?": {
+                "sv": "Uppgiften saknas för den föreslagna soppan. Fråga personalen om ingrediensen.",
+                "fi": "Tieto puuttuu ehdotetusta keitosta. Kysy ainesosasta henkilökunnalta."
+              },
+              "Soppan innehåller fisk.": {
+                "sv": "Fråga vad soppan innehåller. Gästen vet ännu inte.",
+                "fi": "Kysy, mitä keitto sisältää. Asiakas ei vielä tiedä."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Ställ en ingrediensfråga till personalen.",
+            "fi": "Kysy henkilökunnalta ainesosasta."
+          },
+          "cue": {
+            "english": "Ask the server in Swedish about fish in the proposed soup.",
+            "finnish": "Kysy tarjoilijalta, onko ehdotetussa keitossa kalaa.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Ställ en ingrediensfråga till personalen.",
+            "fi": "Kysy henkilökunnalta ainesosasta."
+          },
+          "stimulus": {
+            "sv": "Gästen undviker fisk.\nSoppan som beställdes är en annan än den som serverades. I beskrivningen av den föreslagna ersättningssoppan står det inget om fisk. Menyn erbjuder också ris utan tillbehör.",
+            "fi": "Asiakas välttää kalaa.\nTilattu ja tarjottu keitto ovat eri keittoja. Ehdotetun korvaavan keiton kuvauksessa ei mainita, onko siinä kalaa. Vaihtoehtona on myös pelkkä riisi."
+          }
+        },
+        "ex.restaurant-requests.restaurant-primary-reply": {
+          "feedback": {
+            "correct": {
+              "sv": "Svaret bekräftar att det rena riset inte innehåller fisk.",
+              "fi": "Vastaus vahvistaa, ettei pelkkä riisi sisällä kalaa."
+            },
+            "notSure": {
+              "sv": "Svaret bekräftar att det rena riset inte innehåller fisk.",
+              "fi": "Vastaus vahvistaa, ettei pelkkä riisi sisällä kalaa."
+            },
+            "specific": {
+              "a": {
+                "sv": "Enligt svaret innehåller den föreslagna soppan fisk.",
+                "fi": "Vastauksen mukaan ehdotettu keitto sisältää kalaa."
+              },
+              "c": {
+                "sv": "Svaret ger information om båda alternativen.",
+                "fi": "Vastaus kertoo ainesosista kummassakin vaihtoehdossa."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Läs serverns svar. Vilken listad ersättare uppfyller gästens önskemål?",
+            "fi": "Lue serverin vastaus. Kumpi listattu korvaaja täyttää vieraat mieluummin?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Den föreslagna soppan",
+              "fi": "Ehdotettu keitto"
+            },
+            "b": {
+              "sv": "Ris utan tillbehör",
+              "fi": "Pelkkä riisi"
+            },
+            "c": {
+              "sv": "Svaret lämnar båda uppgifterna öppna",
+              "fi": "Vastauksesta ei selviä kumpikaan tieto"
+            }
+          }
+        },
+        "ex.restaurant-requests.restaurant-primary-confirm": {
+          "feedback": {
+            "correct": {
+              "sv": "Svaret bekräftar ersättningsrätten och anger begränsningen.",
+              "fi": "Vastaus vahvistaa korvaavan annoksen ja kertoo ruokarajoituksen."
+            },
+            "specific": {
+              "Jag tar ris.": {
+                "sv": "Rätten är rätt vald. Säg vilken ingrediens du vill undvika.",
+                "fi": "Valitsit oikean annoksen. Kerro, mitä ainesosaa vältät."
+              },
+              "Jag äter inte fisk.": {
+                "sv": "Du angav rätt begränsning. Bekräfta ersättningsrätten också.",
+                "fi": "Ruokarajoitus on oikein. Vahvista myös korvaava annos."
+              },
+              "Jag tar soppan. Jag äter inte fisk.": {
+                "sv": "Du anger begränsningen, men soppan som personalen föreslår innehåller ingrediensen.",
+                "fi": "Kerroit ruokarajoituksen, mutta tarjoilijan ehdottama keitto sisältää ainesosaa."
+              },
+              "Jag tar ris. Jag vill inte ha mjölk.": {
+                "sv": "Ersättningsrätten är rätt. Säg att det är fisk du undviker.",
+                "fi": "Korvaava annos on oikein. Kerro, että vältät kalaa."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Det svenska svaret är stängt. Bekräfta utbytet på svenska och berätta för servern om din begränsning.",
+            "fi": "Ruotsin vastaus on suljettu. Vahvista vaihto ruotsiksi ja kerro palvelimelle rajoituksesi."
+          },
+          "stimulus": {
+            "sv": "Fiktiv beställning · Bekräfta ris utan tillbehör. Du undviker fisk.",
+            "fi": "Kuvitteellinen tilaus · Vahvista, että otat pelkkää riisiä. Vältät kalaa."
+          }
+        },
+        "ex.restaurant-requests.restaurant-primary-form": {
+          "feedback": {
+            "correct": {
+              "sv": "Eftersom inleder orsaken. I den här bisatsen står inte före äter.",
+              "fi": "Eftersom aloittaa syytä ilmaisevan lauseen. Tässä sivulauseessa inte tulee ennen verbiä äter."
+            },
+            "specific": {
+              "Lo väljer ris eftersom hon äter inte kött.": {
+                "sv": "Skälet är tydligt. Sätt inte mellan bisatsens subjekt och äter.",
+                "fi": "Syy käy ilmi. Sijoita inte sivulauseen subjektin ja äter-verbin väliin."
+              },
+              "Lo väljer ris för att hon inte äter kött.": {
+                "sv": "Formuleringen kan uttrycka orsaken. I den här formuppgiften använder du eftersom.",
+                "fi": "Ilmaisu voi kertoa syyn. Tässä rakennetehtävässä käytä sanaa eftersom."
+              },
+              "Lo väljer ris eftersom hon äter kött.": {
+                "sv": "Valet stämmer. Ange den givna begränsningen som skäl.",
+                "fi": "Valinta on oikein. Käytä annettua ruokarajoitusta perusteluna."
+              },
+              "Lo väljer ris. Lo äter inte kött.": {
+                "sv": "Meningarna återger uppgifterna. I den här formuppgiften binder du ihop dem med eftersom.",
+                "fi": "Lauseet välittävät tiedot oikein. Yhdistä ne tässä rakennetehtävässä sanalla eftersom."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Använd den övade orsaksbisatsen och placera negationen inuti den.",
+            "fi": "Käytä harjoiteltua syytä ilmaisevaa sivulausetta ja sijoita kielto siihen."
+          },
+          "cue": {
+            "english": "Fresh English facts. Lo chooses rice because she does not eat meat. Use the taught because-clause and put the negative inside it.",
+            "finnish": "Lo valitsee riisiä, koska hän ei syö lihaa.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Använd den övade orsaksbisatsen och placera negationen inuti den.",
+            "fi": "Käytä harjoiteltua syytä ilmaisevaa sivulausetta ja sijoita kielto siihen."
+          }
+        },
+        "ex.restaurant-requests.restaurant-parallel-ask": {
+          "feedback": {
+            "correct": {
+              "sv": "Frågan gäller ingrediensen som ännu inte har bekräftats för ersättningssoppan.",
+              "fi": "Kysyt ainesosasta, jota ei ole vielä vahvistettu korvaavan keiton osalta."
+            },
+            "specific": {
+              "Innehåller soppan fisk?": {
+                "sv": "Frågan gäller mjölk. Fisk är inte det gästen undrar över.",
+                "fi": "Asiakas tarvitsee tiedon maidosta. Kala ei ole tässä kysymys."
+              },
+              "Innehåller brödet mjölk?": {
+                "sv": "Uppgiften saknas för den föreslagna soppan. Fråga personalen om ingrediensen.",
+                "fi": "Tieto puuttuu ehdotetusta keitosta. Kysy ainesosasta henkilökunnalta."
+              },
+              "Soppan innehåller mjölk.": {
+                "sv": "Fråga vad soppan innehåller. Gästen vet ännu inte.",
+                "fi": "Kysy, mitä keitto sisältää. Asiakas ei vielä tiedä."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Ställ en ingrediensfråga till personalen.",
+            "fi": "Kysy henkilökunnalta ainesosasta."
+          },
+          "cue": {
+            "english": "Ask the server in Swedish about milk in the proposed soup.",
+            "finnish": "Kysy tarjoilijalta, onko ehdotetussa keitossa maitoa.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Ställ en ingrediensfråga till personalen.",
+            "fi": "Kysy henkilökunnalta ainesosasta."
+          },
+          "stimulus": {
+            "sv": "Gästen undviker mjölk.\nSoppan som beställdes är en annan än den som serverades. I beskrivningen av den föreslagna ersättningssoppan står det inget om mjölk. Menyn erbjuder också bröd utan tillbehör.",
+            "fi": "Asiakas välttää maitoa.\nTilattu ja tarjottu keitto ovat eri keittoja. Ehdotetun korvaavan keiton kuvauksessa ei mainita, onko siinä maitoa. Vaihtoehtona on myös pelkkä leipä."
+          }
+        },
+        "ex.restaurant-requests.restaurant-parallel-reply": {
+          "feedback": {
+            "correct": {
+              "sv": "Svaret bekräftar att brödet utan tillbehör inte innehåller mjölk.",
+              "fi": "Vastaus vahvistaa, ettei pelkkä leipä sisällä maitoa."
+            },
+            "notSure": {
+              "sv": "Svaret bekräftar att brödet utan tillbehör inte innehåller mjölk.",
+              "fi": "Vastaus vahvistaa, ettei pelkkä leipä sisällä maitoa."
+            },
+            "specific": {
+              "a": {
+                "sv": "Enligt svaret innehåller den föreslagna soppan mjölk.",
+                "fi": "Vastauksen mukaan ehdotettu keitto sisältää maitoa."
+              },
+              "c": {
+                "sv": "Svaret ger information om båda alternativen.",
+                "fi": "Vastaus kertoo ainesosista kummassakin vaihtoehdossa."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Läs serverns svar. Vilken listad ersättare uppfyller gästens önskemål?",
+            "fi": "Lue serverin vastaus. Kumpi listattu korvaaja täyttää vieraat mieluummin?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Den föreslagna soppan",
+              "fi": "Ehdotettu keitto"
+            },
+            "b": {
+              "sv": "Bröd utan tillbehör",
+              "fi": "Pelkkä leipä"
+            },
+            "c": {
+              "sv": "Svaret lämnar båda uppgifterna öppna",
+              "fi": "Vastauksesta ei selviä kumpikaan tieto"
+            }
+          }
+        },
+        "ex.restaurant-requests.restaurant-parallel-confirm": {
+          "feedback": {
+            "correct": {
+              "sv": "Svaret bekräftar ersättningsrätten och anger begränsningen.",
+              "fi": "Vastaus vahvistaa korvaavan annoksen ja kertoo ruokarajoituksen."
+            },
+            "specific": {
+              "Jag tar brödet.": {
+                "sv": "Rätten är rätt vald. Säg vilken ingrediens du vill undvika.",
+                "fi": "Valitsit oikean annoksen. Kerro, mitä ainesosaa vältät."
+              },
+              "Jag dricker inte mjölk.": {
+                "sv": "Du angav rätt begränsning. Bekräfta ersättningsrätten också.",
+                "fi": "Ruokarajoitus on oikein. Vahvista myös korvaava annos."
+              },
+              "Jag tar soppan. Jag dricker inte mjölk.": {
+                "sv": "Du anger begränsningen, men soppan som personalen föreslår innehåller ingrediensen.",
+                "fi": "Kerroit ruokarajoituksen, mutta tarjoilijan ehdottama keitto sisältää ainesosaa."
+              },
+              "Jag tar brödet. Jag vill inte ha fisk.": {
+                "sv": "Ersättningsrätten är rätt. Säg att det är mjölk du undviker.",
+                "fi": "Korvaava annos on oikein. Kerro, että vältät maitoa."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Det svenska svaret är stängt. Bekräfta utbytet på svenska och berätta för servern om din begränsning.",
+            "fi": "Ruotsin vastaus on suljettu. Vahvista vaihto ruotsiksi ja kerro palvelimelle rajoituksesi."
+          },
+          "stimulus": {
+            "sv": "Fiktiv beställning · Bekräfta bröd utan tillbehör. Du undviker mjölk.",
+            "fi": "Kuvitteellinen tilaus · Vahvista, että otat pelkkää leipää. Vältät maitoa."
+          }
+        },
+        "ex.restaurant-requests.restaurant-parallel-form": {
+          "feedback": {
+            "correct": {
+              "sv": "Eftersom inleder orsaken. I den här bisatsen står inte före äter.",
+              "fi": "Eftersom aloittaa syytä ilmaisevan lauseen. Tässä sivulauseessa inte tulee ennen verbiä äter."
+            },
+            "specific": {
+              "Mira väljer soppa eftersom hon äter inte bröd.": {
+                "sv": "Skälet är tydligt. Sätt inte mellan bisatsens subjekt och äter.",
+                "fi": "Syy käy ilmi. Sijoita inte sivulauseen subjektin ja äter-verbin väliin."
+              },
+              "Mira väljer soppa för att hon inte äter bröd.": {
+                "sv": "Formuleringen kan uttrycka orsaken. I den här formuppgiften använder du eftersom.",
+                "fi": "Ilmaisu voi kertoa syyn. Tässä rakennetehtävässä käytä sanaa eftersom."
+              },
+              "Mira väljer soppa eftersom hon äter bröd.": {
+                "sv": "Valet stämmer. Ange den givna begränsningen som skäl.",
+                "fi": "Valinta on oikein. Käytä annettua ruokarajoitusta perusteluna."
+              },
+              "Mira väljer soppa. Mira äter inte bröd.": {
+                "sv": "Meningarna återger uppgifterna. I den här formuppgiften binder du ihop dem med eftersom.",
+                "fi": "Lauseet välittävät tiedot oikein. Yhdistä ne tässä rakennetehtävässä sanalla eftersom."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Använd den övade orsaksbisatsen och placera negationen inuti den.",
+            "fi": "Käytä harjoiteltua syytä ilmaisevaa sivulausetta ja sijoita kielto siihen."
+          },
+          "cue": {
+            "english": "Fresh English facts. Mira chooses soup because she does not eat bread. Use the taught because-clause and put the negative inside it.",
+            "finnish": "Mira valitsee keittoa, koska hän ei syö leipää.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Använd den övade orsaksbisatsen och placera negationen inuti den.",
+            "fi": "Käytä harjoiteltua syytä ilmaisevaa sivulausetta ja sijoita kielto siihen."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.restaurant-requests.restaurant-checkpoint": {
+          "heading": {
+            "sv": "Kom överens om en ersättningsrätt",
+            "fi": "Sopikaa korvaavasta annoksesta"
+          },
+          "instruction": {
+            "sv": "Fråga om den okända ingrediensen. Svaret visas när du har gått igenom återkopplingen på din fråga.",
+            "fi": "Kysy varmistamattomasta ainesosasta. Tarjoilijan vastaus näkyy, kun olet käynyt läpi kysymyksesi palautteen."
+          },
+          "routes": {
+            "restaurant-primary": {
+              "sv": "Gästen undviker fisk",
+              "fi": "Asiakas välttää kalaa"
+            },
+            "restaurant-parallel": {
+              "sv": "Gästen undviker mjölk",
+              "fi": "Asiakas välttää maitoa"
+            }
+          },
+          "repairs": {
+            "ex.restaurant-requests.restaurant-primary-reply": {
+              "sv": "Gästen vill veta om den föreslagna soppan innehåller fisk.",
+              "fi": "Asiakas haluaa tietää, onko ehdotetussa keitossa kalaa."
+            },
+            "ex.restaurant-requests.restaurant-primary-confirm": {
+              "sv": "Ersättningen är ris utan tillbehör. Det passar gästens önskemål om att undvika fisk i det här scenariot.",
+              "fi": "Korvaava annos on pelkkä riisi. Se sopii tässä kuvitteellisessa tilanteessa kalaa välttävälle asiakkaalle."
+            },
+            "ex.restaurant-requests.restaurant-parallel-reply": {
+              "sv": "Gästen vill veta om den föreslagna soppan innehåller mjölk.",
+              "fi": "Asiakas haluaa tietää, onko ehdotetussa keitossa maitoa."
+            },
+            "ex.restaurant-requests.restaurant-parallel-confirm": {
+              "sv": "Ersättningen är bröd utan tillbehör. Det passar gästens önskemål om att undvika mjölk i det här scenariot.",
+              "fi": "Korvaava annos on pelkkä leipä. Se sopii tässä kuvitteellisessa tilanteessa maitoa välttävälle asiakkaalle."
+            }
+          },
+          "repairLabels": {
+            "ex.restaurant-requests.restaurant-primary-reply": {
+              "sv": "frågan om ingrediensen",
+              "fi": "ainesosakysymys"
+            },
+            "ex.restaurant-requests.restaurant-primary-confirm": {
+              "sv": "ersättningsrätten som fungerar",
+              "fi": "sopiva korvaava annos"
+            },
+            "ex.restaurant-requests.restaurant-parallel-reply": {
+              "sv": "frågan om ingrediensen",
+              "fi": "ainesosakysymys"
+            },
+            "ex.restaurant-requests.restaurant-parallel-confirm": {
+              "sv": "ersättningsrätten som fungerar",
+              "fi": "sopiva korvaava annos"
+            }
+          }
+        }
+      },
+      "senses": {}
+    }
+  },
+  "references": {}
+}

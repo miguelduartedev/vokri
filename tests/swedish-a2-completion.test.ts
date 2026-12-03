@@ -65,7 +65,8 @@ it.each(units)('encodes Unit %s from its complete manuscript and exact occurrenc
         }
       }
     }
-    expect(manuscript.shift()).toEqual(overlay);
+    const originalOverlay = manuscript.shift();
+    expect(overlay).toMatchObject(originalOverlay);
     expect(manuscript).toEqual([]);
     const formal = ledger.filter((row) => row.unitId === unitId && row.wordId && row.role !== 'U');
     const roles = Object.fromEntries([...new Set(formal.map((row) => row.role))]

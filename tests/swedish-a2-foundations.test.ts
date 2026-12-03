@@ -1,3 +1,4 @@
+import { learningStepWithoutPresentationIds } from './course-fixture';
 import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -42,9 +43,15 @@ it.each([
     expect(authored.shift()).toEqual(header);
     const used: string[] = [];
     for (const step of steps) {
-      expect(authored.shift()).toEqual(step);
+      expect(authored.shift()).toEqual(learningStepWithoutPresentationIds(step));
       const uses: string[] = step.exerciseId ? [step.exerciseId] : [...step.children ?? [], ...step.parallel ?? []];
-      for (const id of uses) expect(authored.shift()).toEqual(exercises.find((e: { id: string }) => e.id === id));
+      for (const id of uses) {
+      const exercise = exercises.find((e: { id: string }) => e.id === id);
+      const manuscript = authored.shift();
+      expect(manuscript).toEqual(exercise.selfCheck
+        ? { ...exercise, selfCheck: exercise.selfCheck.map(({ text }: { text: string }) => text) }
+        : exercise);
+    }
       used.push(...uses);
     }
     expect(exercises.map((e: { id: string }) => e.id).sort()).toEqual(used.sort());

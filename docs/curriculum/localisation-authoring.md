@@ -24,3 +24,9 @@ The exercise evaluator sees the same canonical task in every locale. Match feedb
 For a mixed source, localise only the facts or labels authored in English. Leave every Swedish source line that the learner must interpret as authored. Attach the presentation to the existing exercise ID and keep it behind its original checkpoint boundary. Verify both routes using the source facts and keyed answer before reviewing the wording.
 
 An English prompt that contains a production cue can be presented as a short localised instruction and a separate English or Finnish cue. This applies to quoted cues and to whole English prompts that would reveal the answer if translated into Swedish. The original prompt remains the assessment source. A production cue uses the counterpart recorded when the attempt starts. Record the cue set and any justified English-only cues in the existing coverage check. For scoped senses, include the taught form and original sense with the word ID. Use the existing stage evidence and receipts for translated reports.
+
+## L04.3 pattern
+
+A2 source documents often contain longer assessed readings or paired material. Keep the Swedish wording and preserve the original amount of incidental support. A translated caption can sit beside a verbatim source. The coverage ledger lists protected teaching blocks by step and block ID.
+
+Translate explicit English fact cards using the exercise's ID, and exercise the Finnish and English versions through the same stage and attempt recovery contracts. Keep source-role nouns and facts fixed. Check production instructions in the Swedish interface for copied answer strings, even if the spoken and written learning language is Swedish. For independent writing, retain the original Swedish model behind comparison and give each checklist item a stable ID.

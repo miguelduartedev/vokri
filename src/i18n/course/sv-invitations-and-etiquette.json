@@ -77,10 +77,6 @@
       },
       "exercises": {
         "ex.invitation-replies.help-reading": {
-          "instruction": {
-            "sv": "Vilken hjälp behöver Yara, och när?",
-            "fi": "Mikä teko auttaa Yaraa oikeaan aikaan?"
-          },
           "feedback": {
             "correct": {
               "sv": "Brödet och nyckeln är ordnade. Yara behöver fortfarande mjölk till måltiden.",
@@ -96,13 +92,13 @@
             },
             "specific": {}
           },
+          "instruction": {
+            "sv": "Vilken hjälp behöver Yara, och när?",
+            "fi": "Mikä teko auttaa Yaraa oikeaan aikaan?"
+          },
           "choices": {}
         },
         "ex.invitation-replies.assemble-offer": {
-          "instruction": {
-            "sv": "Bygg ett erbjudande om att ta med det som behövs.",
-            "fi": "Muodosta tarjous tarvittavan asian tuomisesta."
-          },
           "feedback": {
             "correct": {
               "sv": "Efter kan kommer ta.",
@@ -117,13 +113,13 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Bygg ett erbjudande om att ta med det som behövs.",
+            "fi": "Muodosta tarjous tarvittavan asian tuomisesta."
           }
         },
         "ex.invitation-replies.accept-new-invite": {
-          "instruction": {
-            "sv": "Svara en annan värd. Du kan komma på söndag klockan fyra. Tacka ja och erbjud den efterfrågade hjälpen.",
-            "fi": "Vastaa toiselle järjestäjälle. Pääset paikalle sunnuntaina neljältä. Hyväksy kutsu ja tarjoa pyydettyä apua."
-          },
           "feedback": {
             "correct": {
               "sv": "Ett ja och ett erbjudande att ta med bröd svarar på båda delarna.",
@@ -138,12 +134,32 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Svara en annan värd. Du kan komma på söndag klockan fyra. Tacka ja och erbjud den efterfrågade hjälpen.",
+            "fi": "Vastaa toiselle järjestäjälle. Pääset paikalle sunnuntaina neljältä. Hyväksy kutsu ja tarjoa pyydettyä apua."
           }
         }
       },
       "checkpoints": {},
       "senses": {
         "step.invitation-replies.help-words": {
+          "[\"sv-hjalp-a43d0ffe\",\"hjälp\",\"help offered or requested\"]": {
+            "sv": "stöd man ber om eller erbjuder",
+            "fi": "apu"
+          },
+          "[\"sv-tacka-447bb483\",\"tacka\",\"thank someone for a message or invitation\"]": {
+            "sv": "säga tack för något",
+            "fi": "kiittää"
+          },
+          "[\"sv-tacka-447bb483\",\"tackar\",\"thank someone for a message or invitation\"]": {
+            "sv": "säga tack för något",
+            "fi": "kiittää"
+          },
+          "[\"sv-maltid-9e8a8e44\",\"en måltid\",\"a meal on an invitation\"]": {
+            "sv": "tillfälle då man äter",
+            "fi": "ateria"
+          },
           "sv-hjalp-a43d0ffe": {
             "sv": "stöd man ber om eller erbjuder",
             "fi": "apu"
@@ -155,6 +171,12 @@
           "sv-maltid-9e8a8e44": {
             "sv": "tillfälle då man äter",
             "fi": "ateria"
+          }
+        },
+        "step.invitation-replies.bring-ta-med": {
+          "[\"phrase.invitation-replies.bring-ta-med\",\"ta med\",\"Bring an item along to the event.\"]": {
+            "sv": "Ta med ett föremål till evenemanget.",
+            "fi": "Tuo tapahtumaan esine."
           }
         }
       }
@@ -196,10 +218,6 @@
       },
       "exercises": {
         "ex.invitation-replies.read-firmness": {
-          "instruction": {
-            "sv": "Vem har tackat nej till fredag och föreslagit en annan dag?",
-            "fi": "Kuka kieltäytyi perjantaista mutta ehdotti toista päivää?"
-          },
           "feedback": {
             "correct": {
               "sv": "Lo tackar nej till fredag och föreslår lördag. Mira har inte bestämt sig.",
@@ -215,13 +233,13 @@
             },
             "specific": {}
           },
+          "instruction": {
+            "sv": "Vem har tackat nej till fredag och föreslagit en annan dag?",
+            "fi": "Kuka kieltäytyi perjantaista mutta ehdotti toista päivää?"
+          },
           "choices": {}
         },
         "ex.invitation-replies.build-reason-reply": {
-          "instruction": {
-            "sv": "Bygg ett vänligt nej med skälet sist.",
-            "fi": "Muodosta kohtelias kieltäytyminen ja sijoita syy loppuun."
-          },
           "feedback": {
             "correct": {
               "sv": "Bisatsen förklarar att arbetet krockar med fredagsplanen.",
@@ -236,13 +254,13 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Bygg ett vänligt nej med skälet sist.",
+            "fi": "Muodosta kohtelias kieltäytyminen ja sijoita syy loppuun."
           }
         },
         "ex.invitation-replies.decline-conversation": {
-          "instruction": {
-            "sv": "Värden föreslår tisdag. Då jobbar du, men du är ledig på onsdag. Tacka nej, förklara och föreslå en annan tid. Värden måste fortfarande säga ja.",
-            "fi": "Järjestäjä ehdottaa tiistaita. Olet silloin töissä, mutta keskiviikkona olet vapaa. Kieltäydy, kerro syy ja ehdota toista ajankohtaa. Järjestäjän täytyy vielä hyväksyä ehdotus."
-          },
           "feedback": {
             "correct": {
               "sv": "Du höll isär hindret på tisdag och förslaget om onsdag.",
@@ -257,13 +275,13 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Värden föreslår tisdag. Då jobbar du, men du är ledig på onsdag. Tacka nej, förklara och föreslå en annan tid. Värden måste fortfarande säga ja.",
+            "fi": "Järjestäjä ehdottaa tiistaita. Olet silloin töissä, mutta keskiviikkona olet vapaa. Kieltäydy, kerro syy ja ehdota toista ajankohtaa. Järjestäjän täytyy vielä hyväksyä ehdotus."
           }
         },
         "ex.invitation-replies.reason-order-probe": {
-          "instruction": {
-            "sv": "Tacka nej till en annan inbjudan. Din tillgänglighet vid den tiden: nej. Ange skälet i en bisats.",
-            "fi": "Kieltäydy toisesta kutsusta. Et pääse, koska et ole silloin vapaa. Ilmaise syy sivulauseella."
-          },
           "feedback": {
             "correct": {
               "sv": "I bisatsen står inte före är.",
@@ -283,12 +301,28 @@
                 "fi": "Syy on ymmärrettävä. Sijoita inte sivulauseessa ennen är-verbiä."
               }
             }
+          },
+          "instruction": {
+            "sv": "Tacka nej till en annan inbjudan. Din tillgänglighet vid den tiden: nej. Ange skälet i en bisats.",
+            "fi": "Kieltäydy toisesta kutsusta. Et pääse, koska et ole silloin vapaa. Ilmaise syy sivulauseella."
           }
         }
       },
       "checkpoints": {},
       "senses": {
         "step.invitation-replies.reply-words": {
+          "[\"sv-tyvarr-83457cb6\",\"tyvärr\",\"soften an unfavourable reply\"]": {
+            "sv": "uttrycker att något är beklagligt",
+            "fi": "valitettavasti"
+          },
+          "[\"sv-kanske-edb5f084\",\"kanske\",\"a tentative possible reply\"]": {
+            "sv": "det är möjligt men ännu inte säkert",
+            "fi": "ehkä"
+          },
+          "[\"sv-problem-39eb3d81\",\"ett problem\",\"a stated obstacle\"]": {
+            "sv": "ett hinder för det man föreslår",
+            "fi": "ongelma, este"
+          },
           "sv-tyvarr-83457cb6": {
             "sv": "uttrycker att något är beklagligt",
             "fi": "valitettavasti"
@@ -349,10 +383,6 @@
       },
       "exercises": {
         "ex.invitation-replies.missing-time-reading": {
-          "instruction": {
-            "sv": "Vilken uppgift saknas fortfarande?",
-            "fi": "Mikä tieto puuttuu edelleen?"
-          },
           "feedback": {
             "correct": {
               "sv": "Mötesplatsen och rummets öppningstid är kända. Tiden för måltiden saknas.",
@@ -368,13 +398,13 @@
             },
             "specific": {}
           },
+          "instruction": {
+            "sv": "Vilken uppgift saknas fortfarande?",
+            "fi": "Mikä tieto puuttuu edelleen?"
+          },
           "choices": {}
         },
         "ex.invitation-replies.build-embedded-time": {
-          "instruction": {
-            "sv": "Fråga om din vän vet när mötet börjar.",
-            "fi": "Kysy, tietääkö ystäväsi, milloin kokous alkaa."
-          },
           "feedback": {
             "correct": {
               "sv": "Mötet står före börjar i den indirekta frågan.",
@@ -389,13 +419,13 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Fråga om din vän vet när mötet börjar.",
+            "fi": "Kysy, tietääkö ystäväsi, milloin kokous alkaa."
           }
         },
         "ex.invitation-replies.transform-time-question": {
-          "instruction": {
-            "sv": "Gör om När börjar middagen? till en indirekt fråga som börjar med Vet du.",
-            "fi": "Muuta När börjar middagen? epäsuoraksi kysymykseksi, joka alkaa sanoilla Vet du."
-          },
           "feedback": {
             "correct": {
               "sv": "I bisatsen står subjektet före verbet.",
@@ -410,13 +440,13 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Gör om När börjar middagen? till en indirekt fråga som börjar med Vet du.",
+            "fi": "Muuta När börjar middagen? epäsuoraksi kysymykseksi, joka alkaa sanoilla Vet du."
           }
         },
         "ex.invitation-replies.ask-real-time": {
-          "instruction": {
-            "sv": "Du vet var middagen hålls men saknar starttiden. Fråga Liv om det du behöver veta. Välj en fråga som känns naturlig.",
-            "fi": "Tiedät illallispaikan, mutta et alkamisaikaa. Kysy Liviltä puuttuvaa tietoa. Muotoile kysymys luontevasti."
-          },
           "feedback": {
             "correct": {
               "sv": "En direkt eller indirekt fråga om tiden fyller uppgiften.",
@@ -431,13 +461,13 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Du vet var middagen hålls men saknar starttiden. Fråga Liv om det du behöver veta. Välj en fråga som känns naturlig.",
+            "fi": "Tiedät illallispaikan, mutta et alkamisaikaa. Kysy Liviltä puuttuvaa tietoa. Muotoile kysymys luontevasti."
           }
         },
         "ex.invitation-replies.independent-time-order": {
-          "instruction": {
-            "sv": "Ta reda på visningens starttid med en indirekt fråga. Använd en inledning och en bisats om tiden.",
-            "fi": "Kysy epäsuorasti, tietääkö toinen näytöksen alkamisaikaa (visningen). Aloita kysymyksellä ja käytä aikaa koskevaa sivulausetta."
-          },
           "feedback": {
             "correct": {
               "sv": "I bisatsen kommer visningen före börjar.",
@@ -457,12 +487,28 @@
                 "fi": "Kysyt oikeaa asiaa. Sijoita visningen sivulauseessa ennen alkaa-verbiä börjar."
               }
             }
+          },
+          "instruction": {
+            "sv": "Ta reda på visningens starttid med en indirekt fråga. Använd en inledning och en bisats om tiden.",
+            "fi": "Kysy epäsuorasti, tietääkö toinen näytöksen alkamisaikaa (visningen). Aloita kysymyksellä ja käytä aikaa koskevaa sivulausetta."
           }
         }
       },
       "checkpoints": {},
       "senses": {
         "step.invitation-replies.question-words": {
+          "[\"sv-veta-b2806ca2\",\"vet\",\"know a stated fact\"]": {
+            "sv": "känna till en uppgift",
+            "fi": "tietää"
+          },
+          "[\"sv-fraga-a163b863\",\"fråga\",\"ask a question\"]": {
+            "sv": "be om ett svar",
+            "fi": "kysyä"
+          },
+          "[\"sv-fraga-a163b863\",\"frågar\",\"ask a question\"]": {
+            "sv": "be om ett svar",
+            "fi": "kysyä"
+          },
           "sv-veta-b2806ca2": {
             "sv": "känna till en uppgift",
             "fi": "tietää"
@@ -470,6 +516,12 @@
           "sv-fraga-a163b863": {
             "sv": "be om ett svar",
             "fi": "kysyä"
+          }
+        },
+        "step.invitation-replies.embedded-time": {
+          "[\"grammar.invitation-replies.embedded-time\",\"Vet du när …\",\"The embedded question puts the subject before its finite verb.\"]": {
+            "sv": "Den inbäddade frågan sätter ämnet före dess finita verb.",
+            "fi": "Sisällytetty kysymys asettaa kohteen sen rajallisen verbin edelle."
           }
         }
       }
@@ -519,10 +571,6 @@
       },
       "exercises": {
         "ex.invitation-replies.availability-gap": {
-          "instruction": {
-            "sv": "Vad behöver du fråga arrangören?",
-            "fi": "Mitä sinun pitää kysyä järjestäjältä?"
-          },
           "feedback": {
             "correct": {
               "sv": "Plats och tid är kända. De två vännerna har ännu inga bekräftade platser.",
@@ -538,13 +586,13 @@
             },
             "specific": {}
           },
+          "instruction": {
+            "sv": "Vad behöver du fråga arrangören?",
+            "fi": "Mitä sinun pitää kysyä järjestäjältä?"
+          },
           "choices": {}
         },
         "ex.invitation-replies.build-whether-question": {
-          "instruction": {
-            "sv": "Bygg en indirekt fråga om en ledig plats.",
-            "fi": "Muodosta epäsuora kysymys yhdestä vapaasta paikasta."
-          },
           "feedback": {
             "correct": {
               "sv": "Efter om kommer det finns i den ordningen.",
@@ -559,13 +607,13 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Bygg en indirekt fråga om en ledig plats.",
+            "fi": "Muodosta epäsuora kysymys yhdestä vapaasta paikasta."
           }
         },
         "ex.invitation-replies.ask-about-friends": {
-          "instruction": {
-            "sv": "Två andra vänner vill följa med. Fråga Lo om båda kan komma. En direkt fråga fungerar i det här svaret.",
-            "fi": "Kaksi muuta ystävää haluaisi osallistua. Kysy Lolta, pääsevätkö molemmat mukaan. Tässä voit käyttää suoraa kysymystä."
-          },
           "feedback": {
             "correct": {
               "sv": "Frågan gäller båda de extra gästerna.",
@@ -580,13 +628,13 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Två andra vänner vill följa med. Fråga Lo om båda kan komma. En direkt fråga fungerar i det här svaret.",
+            "fi": "Kaksi muuta ystävää haluaisi osallistua. Kysy Lolta, pääsevätkö molemmat mukaan. Tässä voit käyttää suoraa kysymystä."
           }
         },
         "ex.invitation-replies.room-order-new": {
-          "instruction": {
-            "sv": "En annan tillställning: tre gäster behöver plats. Ställ en indirekt ja–nej-fråga om platserna.",
-            "fi": "Kysy eri tilaisuudesta epäsuorasti, onko kolmelle tilaa."
-          },
           "feedback": {
             "correct": {
               "sv": "I bisatsen är ordningen om + det + finns.",
@@ -606,12 +654,28 @@
                 "fi": "Kolme on oikein. Sivulauseessa det tulee ennen finns-verbiä."
               }
             }
+          },
+          "instruction": {
+            "sv": "En annan tillställning: tre gäster behöver plats. Ställ en indirekt ja–nej-fråga om platserna.",
+            "fi": "Kysy eri tilaisuudesta epäsuorasti, onko kolmelle tilaa."
           }
         }
       },
       "checkpoints": {},
       "senses": {
         "step.invitation-replies.availability-words": {
+          "[\"sv-undra-206487a5\",\"undrar\",\"wonder about a missing fact\"]": {
+            "sv": "vilja ha svar på en fråga",
+            "fi": "miettiä, mahtaako"
+          },
+          "[\"sv-om-593a6369\",\"om\",\"whether in an embedded yes/no question\"]": {
+            "sv": "inleder en indirekt ja–nej-fråga",
+            "fi": "-ko/-kö, esim. onko"
+          },
+          "[\"sv-villkor-1adc4145\",\"ett villkor\",\"condition or term in a notice\"]": {
+            "sv": "ett krav för att något ska kunna ske",
+            "fi": "ehto"
+          },
           "sv-undra-206487a5": {
             "sv": "vilja ha svar på en fråga",
             "fi": "miettiä, mahtaako"
@@ -623,6 +687,12 @@
           "sv-villkor-1adc4145": {
             "sv": "ett krav för att något ska kunna ske",
             "fi": "ehto"
+          }
+        },
+        "step.invitation-replies.embedded-whether": {
+          "[\"grammar.invitation-replies.embedded-whether\",\"om det finns\",\"Whether introduces an embedded yes/no question with subject before verb.\"]": {
+            "sv": "Om en inbäddad ja/ingen fråga med subjekt före verb introduceras.",
+            "fi": "Esitetäänkö subjekti ennen verbiä upotettu kyllä/ei-kysymys."
           }
         }
       }
@@ -678,10 +748,6 @@
       },
       "exercises": {
         "ex.invitation-replies.read-condition-sources": {
-          "instruction": {
-            "sv": "Vad i Miras svar gäller bara på ett villkor?",
-            "fi": "Mikä Miran vastauksessa riippuu vielä ehdosta?"
-          },
           "feedback": {
             "correct": {
               "sv": "Att äta inne beror på om Lo har ett rum. Brödet och avresan är redan planerade.",
@@ -701,6 +767,10 @@
             "sv": "I vilket fall som helst betyder oavsett vad svaret blir.",
             "fi": "I vilket fall som helst tarkoittaa tässä tapauksessa joka tapauksessa."
           },
+          "instruction": {
+            "sv": "Vad i Miras svar gäller bara på ett villkor?",
+            "fi": "Mikä Miran vastauksessa riippuu vielä ehdosta?"
+          },
           "choices": {
             "a": {
               "sv": "Om de kan äta inne",
@@ -714,13 +784,14 @@
               "sv": "Om Sam åker om tio minuter",
               "fi": "Lähteekö Sam kymmenen minuutin kuluttua"
             }
-          }
+          },
+          "legacyChoiceIds": [
+            "a",
+            "b",
+            "c"
+          ]
         },
         "ex.invitation-replies.condition-order": {
-          "instruction": {
-            "sv": "Bygg ett förslag som bara gäller om stället är öppet.",
-            "fi": "Muodosta ehdotus, joka pätee vain, jos paikka on auki."
-          },
           "feedback": {
             "correct": {
               "sv": "Förslaget gäller om stället är öppet. Inte står före är.",
@@ -735,13 +806,13 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Bygg ett förslag som bara gäller om stället är öppet.",
+            "fi": "Muodosta ehdotus, joka pätee vain, jos paikka on auki."
           }
         },
         "ex.invitation-replies.offer-with-condition": {
-          "instruction": {
-            "sv": "Vad du kan bidra med: bröd. Villkor: en extra ledig plats. Formulera erbjudandet så att värden förstår att villkoret ännu inte är uppfyllt.",
-            "fi": "Tarjoudu tuomaan leipää, jos ylimääräinen paikka löytyy. Järjestäjä ei ole vielä vahvistanut paikkaa. Pidä tarjous ehdollisena."
-          },
           "feedback": {
             "correct": {
               "sv": "Det framgår att du tar med bröd om det finns plats.",
@@ -761,12 +832,28 @@
                 "fi": "Teko on selvä. Lisää ehto ylimääräisestä paikasta."
               }
             }
+          },
+          "instruction": {
+            "sv": "Vad du kan bidra med: bröd. Villkor: en extra ledig plats. Formulera erbjudandet så att värden förstår att villkoret ännu inte är uppfyllt.",
+            "fi": "Tarjoudu tuomaan leipää, jos ylimääräinen paikka löytyy. Järjestäjä ei ole vielä vahvistanut paikkaa. Pidä tarjous ehdollisena."
           }
         }
       },
       "checkpoints": {},
       "senses": {
         "step.invitation-replies.condition-words": {
+          "[\"sv-om-593a6369\",\"om\",\"if, introducing a simple condition\"]": {
+            "sv": "om ett villkor uppfylls",
+            "fi": "jos"
+          },
+          "[\"sv-senare-49cc78c6\",\"senare\",\"later within a stated window\"]": {
+            "sv": "vid en senare tidpunkt",
+            "fi": "myöhemmin"
+          },
+          "[\"sv-bestamma-c2f9b9d1\",\"bestämmer\",\"decide a plan\"]": {
+            "sv": "fatta beslut om något",
+            "fi": "päättää"
+          },
           "sv-om-593a6369": {
             "sv": "om ett villkor uppfylls",
             "fi": "jos"
@@ -778,6 +865,12 @@
           "sv-bestamma-c2f9b9d1": {
             "sv": "fatta beslut om något",
             "fi": "päättää"
+          }
+        },
+        "step.invitation-replies.condition-om": {
+          "[\"grammar.invitation-replies.condition-om\",\"om det inte …\",\"A postposed condition limits when a proposal applies.\"]": {
+            "sv": "En uppskjuten begränsning av villkoren när ett förslag gäller.",
+            "fi": "Jälkimmäinen ehto rajoittaa, kun ehdotusta sovelletaan."
           }
         }
       }
@@ -798,10 +891,6 @@
       "blocks": {},
       "exercises": {
         "ex.invitation-replies.invitation-free-writing": {
-          "instruction": {
-            "sv": "Skriv två till fyra meningar till Lin. Ta upp den tidigare händelsen och ditt hinder nu, föreslå något som fungerar och be om bekräftelse. Välj formuleringar själv.",
-            "fi": "Kirjoita Linille ruotsiksi kahdesta neljään virkettä. Kerro aiemmasta tapahtumasta ja nykyisestä esteestä, ehdota toimivaa vaihtoehtoa ja pyydä vahvistus. Valitse sanamuodot itse."
-          },
           "feedback": {
             "correct": {
               "sv": "Jämför punkt för punkt.",
@@ -816,6 +905,10 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Skriv två till fyra meningar till Lin. Ta upp den tidigare händelsen och ditt hinder nu, föreslå något som fungerar och be om bekräftelse. Välj formuleringar själv.",
+            "fi": "Kirjoita Linille ruotsiksi kahdesta neljään virkettä. Kerro aiemmasta tapahtumasta ja nykyisestä esteestä, ehdota toimivaa vaihtoehtoa ja pyydä vahvistus. Valitse sanamuodot itse."
           },
           "checklist": {
             "before": {
@@ -837,10 +930,6 @@
           }
         },
         "ex.invitation-replies.invite-primary-request": {
-          "instruction": {
-            "sv": "Tacka nej till den första tiden, förklara att du jobbar då och fråga om lördag klockan 17.00 passar. Skriv nejet och frågan på var sin rad.",
-            "fi": "Kieltäydy ensimmäisestä ajasta, kerro olevasi silloin töissä ja kysy, sopiiko lauantai klo 17.00. Kirjoita kieltäytyminen ja kysymys eri riveille."
-          },
           "feedback": {
             "correct": {
               "sv": "Raderna kontrolleras var för sig för beslut, skäl, fråga och alternativ tid.",
@@ -855,13 +944,13 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Tacka nej till den första tiden, förklara att du jobbar då och fråga om lördag klockan 17.00 passar. Skriv nejet och frågan på var sin rad.",
+            "fi": "Kieltäydy ensimmäisestä ajasta, kerro olevasi silloin töissä ja kysy, sopiiko lauantai klo 17.00. Kirjoita kieltäytyminen ja kysymys eri riveille."
           }
         },
         "ex.invitation-replies.invite-primary-read": {
-          "instruction": {
-            "sv": "Läs värdens svar. Vilket alternativ anger både vad som är bestämt och vad som händer härnäst?",
-            "fi": "Lue järjestäjän vastaus. Mikä vaihtoehto kertoo, mitä on sovittu ja mitä seuraavaksi tapahtuu?"
-          },
           "feedback": {
             "correct": {
               "sv": "Värden bekräftar 17.00 och ber dig ta med bröd.",
@@ -886,6 +975,10 @@
               }
             }
           },
+          "instruction": {
+            "sv": "Läs värdens svar. Vilket alternativ anger både vad som är bestämt och vad som händer härnäst?",
+            "fi": "Lue järjestäjän vastaus. Mikä vaihtoehto kertoo, mitä on sovittu ja mitä seuraavaksi tapahtuu?"
+          },
           "choices": {
             "a": {
               "sv": "17.00 är bekräftat. Ta med bröd.",
@@ -899,13 +992,14 @@
               "sv": "17.00 är bekräftat. Vänta på svar i kväll.",
               "fi": "Klo 17.00 on vahvistettu. Odota vastausta illalla."
             }
-          }
+          },
+          "legacyChoiceIds": [
+            "a",
+            "b",
+            "c"
+          ]
         },
         "ex.invitation-replies.invite-primary-follow-up": {
-          "instruction": {
-            "sv": "Svara värden. Bekräfta tiden och erbjud dig att ta med det som efterfrågas.",
-            "fi": "Vastaa järjestäjälle. Kuittaa vahvistettu aika ja tarjoudu tuomaan pyydetty asia."
-          },
           "feedback": {
             "correct": {
               "sv": "Den nya tiden är bekräftad. Värden bad också om bröd.",
@@ -925,13 +1019,13 @@
                 "fi": "Uusi aika on vahvistettu. Järjestäjä pyysi myös leipää."
               }
             }
+          },
+          "instruction": {
+            "sv": "Svara värden. Bekräfta tiden och erbjud dig att ta med det som efterfrågas.",
+            "fi": "Vastaa järjestäjälle. Kuittaa vahvistettu aika ja tarjoudu tuomaan pyydetty asia."
           }
         },
         "ex.invitation-replies.invite-primary-order": {
-          "instruction": {
-            "sv": "Ett annat evenemang: 2 personer behöver plats. Ställ en indirekt ja–nej-fråga om platserna. Välj själv en inledning.",
-            "fi": "Kysy uudesta tilaisuudesta epäsuorasti, onko 2 hengelle tilaa. Valitse itse aloitus ja käytä sivulauseen sanajärjestystä."
-          },
           "feedback": {
             "correct": {
               "sv": "Frågan om plats är tydlig. I en indirekt fråga står det före finns.",
@@ -951,13 +1045,13 @@
                 "fi": "Kysymys ja henkilömäärä ovat oikein. Sijoita det sivulauseessa ennen finns-verbiä."
               }
             }
+          },
+          "instruction": {
+            "sv": "Ett annat evenemang: 2 personer behöver plats. Ställ en indirekt ja–nej-fråga om platserna. Välj själv en inledning.",
+            "fi": "Kysy uudesta tilaisuudesta epäsuorasti, onko 2 hengelle tilaa. Valitse itse aloitus ja käytä sivulauseen sanajärjestystä."
           }
         },
         "ex.invitation-replies.invite-parallel-request": {
-          "instruction": {
-            "sv": "Tacka nej till den första tiden, förklara att du jobbar då och fråga om söndag klockan 16.00 passar. Skriv nejet och frågan på var sin rad.",
-            "fi": "Kieltäydy ensimmäisestä ajasta, kerro olevasi silloin töissä ja kysy, sopiiko sunnuntai klo 16.00. Kirjoita kieltäytyminen ja kysymys eri riveille."
-          },
           "feedback": {
             "correct": {
               "sv": "Raderna kontrolleras var för sig för beslut, skäl, fråga och alternativ tid.",
@@ -972,13 +1066,13 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Tacka nej till den första tiden, förklara att du jobbar då och fråga om söndag klockan 16.00 passar. Skriv nejet och frågan på var sin rad.",
+            "fi": "Kieltäydy ensimmäisestä ajasta, kerro olevasi silloin töissä ja kysy, sopiiko sunnuntai klo 16.00. Kirjoita kieltäytyminen ja kysymys eri riveille."
           }
         },
         "ex.invitation-replies.invite-parallel-read": {
-          "instruction": {
-            "sv": "Läs värdens svar. Vilket alternativ anger både vad som är bestämt och vad som händer härnäst?",
-            "fi": "Lue järjestäjän vastaus. Mikä vaihtoehto kertoo, mitä on sovittu ja mitä seuraavaksi tapahtuu?"
-          },
           "feedback": {
             "correct": {
               "sv": "Kanske lämnar tiden öppen. Värden svarar i kväll.",
@@ -1003,6 +1097,10 @@
               }
             }
           },
+          "instruction": {
+            "sv": "Läs värdens svar. Vilket alternativ anger både vad som är bestämt och vad som händer härnäst?",
+            "fi": "Lue järjestäjän vastaus. Mikä vaihtoehto kertoo, mitä on sovittu ja mitä seuraavaksi tapahtuu?"
+          },
           "choices": {
             "a": {
               "sv": "16.00 är bekräftat. Vänta på svar i kväll.",
@@ -1016,13 +1114,14 @@
               "sv": "16.00 är ett möjligt förslag. Ta med bröd.",
               "fi": "Klo 16.00 on vasta mahdollinen ehdotus. Tuo leipää."
             }
-          }
+          },
+          "legacyChoiceIds": [
+            "a",
+            "b",
+            "c"
+          ]
         },
         "ex.invitation-replies.invite-parallel-follow-up": {
-          "instruction": {
-            "sv": "Svara värden. Håll förslaget öppet och visa att du har förstått nästa steg.",
-            "fi": "Vastaa järjestäjälle. Jätä ehdotus avoimeksi ja osoita ymmärtäneesi, mitä seuraavaksi tapahtuu."
-          },
           "feedback": {
             "correct": {
               "sv": "Du kan upprepa den föreslagna tiden. Beslutet är fortfarande öppet.",
@@ -1042,13 +1141,13 @@
                 "fi": "Voit toistaa ehdotetun ajan. Päätös on edelleen avoin."
               }
             }
+          },
+          "instruction": {
+            "sv": "Svara värden. Håll förslaget öppet och visa att du har förstått nästa steg.",
+            "fi": "Vastaa järjestäjälle. Jätä ehdotus avoimeksi ja osoita ymmärtäneesi, mitä seuraavaksi tapahtuu."
           }
         },
         "ex.invitation-replies.invite-parallel-order": {
-          "instruction": {
-            "sv": "Ett annat evenemang: 4 personer behöver plats. Ställ en indirekt ja–nej-fråga om platserna. Välj själv en inledning.",
-            "fi": "Kysy uudesta tilaisuudesta epäsuorasti, onko 4 hengelle tilaa. Valitse itse aloitus ja käytä sivulauseen sanajärjestystä."
-          },
           "feedback": {
             "correct": {
               "sv": "Frågan om plats är tydlig. I en indirekt fråga står det före finns.",
@@ -1068,6 +1167,10 @@
                 "fi": "Kysymys ja henkilömäärä ovat oikein. Sijoita det sivulauseessa ennen finns-verbiä."
               }
             }
+          },
+          "instruction": {
+            "sv": "Ett annat evenemang: 4 personer behöver plats. Ställ en indirekt ja–nej-fråga om platserna. Välj själv en inledning.",
+            "fi": "Kysy uudesta tilaisuudesta epäsuorasti, onko 4 hengelle tilaa. Valitse itse aloitus ja käytä sivulauseen sanajärjestystä."
           }
         }
       },
@@ -1091,60 +1194,61 @@
               "fi": "Sunnuntain suunnitelma"
             }
           },
-          "repairs": {}
+          "repairs": {},
+          "repairLabels": {}
         }
       },
       "senses": {}
     }
   },
   "references": {
-    "phrase.invitation-replies.bring-ta-med": {
-      "title": {
-        "sv": "Erbjud dig att ta med något",
-        "fi": "Tarjoudu tuomaan jotakin"
-      },
-      "meaning": {
-        "sv": "Ta något med dig till tillställningen.",
-        "fi": "Tuo jotakin mukanasi tilaisuuteen."
-      },
-      "lesson": "lesson.invitation-replies.accept-and-offer-help",
-      "step": "step.invitation-replies.bring-ta-med"
-    },
     "grammar.invitation-replies.embedded-time": {
-      "title": {
-        "sv": "Indirekta tidsfrågor",
-        "fi": "Epäsuorat aikaa koskevat kysymykset"
-      },
       "meaning": {
         "sv": "I den indirekta frågan står subjektet före det finita verbet.",
         "fi": "Epäsuorassa kysymyksessä subjekti on ennen finiittiverbiä."
+      },
+      "title": {
+        "sv": "Indirekta tidsfrågor",
+        "fi": "Epäsuorat aikaa koskevat kysymykset"
       },
       "lesson": "lesson.invitation-replies.ask-about-the-start-time",
       "step": "step.invitation-replies.embedded-time"
     },
     "grammar.invitation-replies.embedded-whether": {
-      "title": {
-        "sv": "Indirekta ja–nej-frågor med om",
-        "fi": "Epäsuorat kyllä–ei-kysymykset ja om"
-      },
       "meaning": {
         "sv": "Om inleder en indirekt ja–nej-fråga där subjektet står före verbet.",
         "fi": "Om aloittaa epäsuoran kyllä–ei-kysymyksen, jossa subjekti tulee ennen verbiä."
+      },
+      "title": {
+        "sv": "Indirekta ja–nej-frågor med om",
+        "fi": "Epäsuorat kyllä–ei-kysymykset ja om"
       },
       "lesson": "lesson.invitation-replies.check-if-there-is-room",
       "step": "step.invitation-replies.embedded-whether"
     },
     "grammar.invitation-replies.condition-om": {
-      "title": {
-        "sv": "Villkorssatser med om",
-        "fi": "Om ehtolauseessa"
-      },
       "meaning": {
         "sv": "En efterställd villkorsbisats anger när förslaget gäller.",
         "fi": "Päälauseen jäljessä oleva ehtolause rajaa, milloin ehdotus pätee."
       },
+      "title": {
+        "sv": "Villkorssatser med om",
+        "fi": "Om ehtolauseessa"
+      },
       "lesson": "lesson.invitation-replies.offer-a-conditional-plan",
       "step": "step.invitation-replies.condition-om"
+    },
+    "phrase.invitation-replies.bring-ta-med": {
+      "meaning": {
+        "sv": "Ta något med dig till tillställningen.",
+        "fi": "Tuo jotakin mukanasi tilaisuuteen."
+      },
+      "title": {
+        "sv": "Erbjud dig att ta med något",
+        "fi": "Tarjoudu tuomaan jotakin"
+      },
+      "lesson": "lesson.invitation-replies.accept-and-offer-help",
+      "step": "step.invitation-replies.bring-ta-med"
     }
   },
   "vocabulary": {
