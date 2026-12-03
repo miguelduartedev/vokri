@@ -59,9 +59,9 @@ test('resumes the saved attempt counterpart, draft and pending outcome while con
     course.draft(a, 'Hej');
     course = new LearningStore(db, () => true).course;
     const reopened = course.begin('sv', target.lesson.id, { counterpart: 'en' });
-    expect(reopened).toMatchObject({ id: a.id, checkpoint: { foundationsCounterpart: 'fi-v1', draft: 'Hej' } });
+    expect(reopened).toMatchObject({ id: a.id, checkpoint: { foundationsCounterpart: 'fi-v2', draft: 'Hej' } });
     course.act(reopened, { type: 'submit', raw: null });
-    expect(course.current('sv', target.lesson.id)?.checkpoint).toMatchObject({ pending: true, foundationsCounterpart: 'fi-v1' });
+    expect(course.current('sv', target.lesson.id)?.checkpoint).toMatchObject({ pending: true, foundationsCounterpart: 'fi-v2' });
     expect(inventory(db, cardsTables)).toEqual(before);
   } finally { db.closeSync(); }
 });
@@ -92,4 +92,45 @@ test('keeps canonical matching slots and Swedish tiles when setting Finnish labe
     expect(copy?.pair(pair.id, 'leftText')).toBeUndefined();
     expect(copy?.pair(pair.id, 'rightText')).toBeTruthy();
   }
+});
+
+test('opens the 56 reviewed Finnish cues only for the new attempt version', () => {
+  let reviewed = 0;
+  for (const unit of foundations) {
+    for (const locale of ['en', 'sv', 'fi'] as const) {
+      const copy = coursePresentation(unit, locale, 'fi').authored!;
+      for (const exercise of unit.lesson.exercises) {
+        const original = copy.exercise(exercise.id, 'fi');
+        if (!original?.retainedEnglishCue) continue;
+        const translated = copy.exercise(exercise.id, 'fi', false, true)!;
+        expect(original.cue).toBeUndefined();
+        expect(translated.retainedEnglishCue).toBe(false);
+        expect(translated.cue).toMatchObject({ locale: 'fi' });
+        expect(translated.cue?.text).not.toBe(exercise.prompt);
+        expect(copy.exercise(exercise.id, 'sv', false, true)?.retainedEnglishCue).toBe(true);
+        if ('accepted' in exercise) {
+          expect(exercise.accepted).not.toContain(translated.cue?.text.toLowerCase());
+        }
+        if (locale === 'fi') reviewed++;
+      }
+    }
+  }
+  expect(reviewed).toBe(56);
+});
+
+test('reopens the previous Finnish cue set without updating the marker or the draft', () => {
+  const db = testDatabase();
+  migrateLearning(db);
+  try {
+    let course = new LearningStore(db, () => true).course;
+    const target = foundations[1];
+    walkLesson(course, course.begin('sv', foundations[0].lesson.id));
+    const a = course.begin('sv', target.lesson.id, { counterpart: 'fi' });
+    course.draft(a, 'Hej');
+    db.runSync("UPDATE lesson_attempts SET checkpoint=json_set(checkpoint,'$.foundationsCounterpart','fi-v1') WHERE id=?", a.id);
+    course = new LearningStore(db, () => true).course;
+    expect(course.begin('sv', target.lesson.id, { counterpart: 'fi' })).toMatchObject({
+      id: a.id, checkpoint: { foundationsCounterpart: 'fi-v1', draft: 'Hej' },
+    });
+  } finally { db.closeSync(); }
 });

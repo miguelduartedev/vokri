@@ -927,7 +927,16 @@
               }
             }
           },
-          "retainedEnglishCue": true
+          "retainedEnglishCue": true,
+          "cue": {
+            "english": "The log already says **ett kort**. Change just that label to “the card” for the next line.",
+            "finnish": "Luettelossa lukee jo **ett kort**. Muuta seuraavalle riville vain nimitys niin, että se viittaa juuri tähän korttiin.",
+            "instructionEnglish": "Rewrite the Swedish text as directed."
+          },
+          "cueInstruction": {
+            "sv": "Skriv om den svenska texten enligt anvisningen.",
+            "fi": "Muokkaa ruotsinkielistä tekstiä ohjeen mukaan."
+          }
         },
         "ex.belongings.locate-the-furniture": {
           "instruction": {
@@ -999,7 +1008,16 @@
               }
             }
           },
-          "retainedEnglishCue": true
+          "retainedEnglishCue": true,
+          "cue": {
+            "english": "A listing introduces **ett rum**. Its next heading needs “the room”. Type only the known form.",
+            "finnish": "Ilmoituksessa esitellään ensin **ett rum**. Seuraavan otsikon pitää viitata juuri tähän huoneeseen. Kirjoita vain määräinen muoto.",
+            "instructionEnglish": "Rewrite the Swedish text as directed."
+          },
+          "cueInstruction": {
+            "sv": "Skriv om den svenska texten enligt anvisningen.",
+            "fi": "Muokkaa ruotsinkielistä tekstiä ohjeen mukaan."
+          }
         },
         "ex.belongings.locate-the-returned-book": {
           "instruction": {
@@ -1111,7 +1129,16 @@
               "fi": "Ett kort tai ett rommi esittelee uuden tuotteen. Käytä kortettia ja rummettia tässä."
             }
           },
-          "retainedEnglishCue": true
+          "retainedEnglishCue": true,
+          "cue": {
+            "english": "The card and the room are already in the log. Write the Swedish labels for “the card” and “the room”, in that order. Separate them with a line break or a full stop. The previous Swedish labels are closed.",
+            "finnish": "Kortti ja huone on jo mainittu luettelossa. Kirjoita ensin tämän kortin ja sitten tämän huoneen ruotsinkielinen nimitys. Erota ne rivinvaihdolla tai pisteellä. Aiemmat ruotsinkieliset nimitykset ovat piilossa.",
+            "instructionEnglish": "Write your answer in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv svaret på svenska.",
+            "fi": "Kirjoita vastaus ruotsiksi."
+          }
         },
         "ex.belongings.tell-the-next-shift": {
           "instruction": {
@@ -1134,7 +1161,16 @@
               }
             }
           },
-          "retainedEnglishCue": true
+          "retainedEnglishCue": true,
+          "cue": {
+            "english": "The shift log already mentions a key. Give its location at your desk. Start with “the key” and use the word meaning “lies”.",
+            "finnish": "Vuororaportissa on jo mainittu avain. Kerro, missä se on työpisteelläsi. Aloita määräisellä avainta tarkoittavalla sanalla ja käytä verbin ”olla pitkällään” merkitystä, kun kerrot avaimen sijainnin.",
+            "instructionEnglish": "Write your answer in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv svaret på svenska.",
+            "fi": "Kirjoita vastaus ruotsiksi."
+          }
         }
       },
       "senses": {
@@ -1460,7 +1496,16 @@
               }
             }
           },
-          "retainedEnglishCue": true
+          "retainedEnglishCue": true,
+          "cue": {
+            "english": "Expected objects: key and card. Only the key is in your hand. Begin with “I have the key” and use the Swedish word for “but” to add that you don’t have the card.",
+            "finnish": "Odotetut esineet ovat avain ja kortti. Vain avain on kädessäsi. Aloita sanomalla ”Minulla on avain”. Käytä ruotsin sanaa ”mutta” ja lisää, ettei sinulla ole korttia.",
+            "instructionEnglish": "Write your answer in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv svaret på svenska.",
+            "fi": "Kirjoita vastaus ruotsiksi."
+          }
         },
         "ex.belongings.leave-a-handover": {
           "instruction": {

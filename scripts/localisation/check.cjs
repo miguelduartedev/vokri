@@ -43,7 +43,8 @@ if (require.main === module) {
   const issues = audit(path.resolve(__dirname, '../..'));
   const vocabulary = require('./vocabulary.cjs').checkVocabularyLocalisation();
   const { checkFoundationsLocalisation, checkExtensionLocalisation, checkConfidenceLocalisation, checkFinnishLocalisation } = require('./foundations.cjs');
-  const course = [...checkFoundationsLocalisation(), ...checkExtensionLocalisation(), ...checkConfidenceLocalisation(), ...checkFinnishLocalisation()];
+  const course = [...checkFoundationsLocalisation(), ...checkExtensionLocalisation(), ...checkConfidenceLocalisation(), ...checkFinnishLocalisation(),
+    ...require('./coverage.cjs').checkCoverage()];
   for (const error of course) process.stderr.write(error + '\n');
   for (const error of vocabulary) process.stderr.write(error + '\n');
   for (const { file, line, value } of issues) process.stderr.write(`${file}:${line} ${value}\n`);

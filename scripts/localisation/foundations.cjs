@@ -157,6 +157,7 @@ function checkStageLocalisation(stage, root = path.resolve(__dirname, '../..'), 
                 !(exercise.accepted ?? []).some((answer) => answer.toLowerCase() === item.cue.swedish.toLowerCase()),
               exercise.id + ' has an invalid Swedish cue.');
             } else check((exercise.prompt.includes('“' + item.cue.english + '”') ||
+              (stage === 'foundations' && item.retainedEnglishCue && exercise.prompt === item.cue.english) ||
               (scope && exercise.prompt === item.cue.english) ||
               (confidence && exercise.cue?.language === 'en' && exercise.cue.text === item.cue.english)) &&
               (!confidence || (clocks(item.cue.finnish) === clocks(item.cue.english) && item.cue.finnish.trim().length > 0)) &&
@@ -200,6 +201,12 @@ function checkStageLocalisation(stage, root = path.resolve(__dirname, '../..'), 
       check(crypto.createHash('sha256').update(JSON.stringify(canonical)).digest('hex') === hash, file + ' changed outside presentation metadata.');
     }
     check(keysMatch(overlay.lessons, expectedLessons) && expectedLessons.length === summary.lessons, unit + ' lesson IDs drifted.');
+    if (stage === 'foundations') {
+      check(retainedCues.length === summary.newFinnishCues && retainedCues.every((id) =>
+        typeof coverage.historicalInlineEnglishCues[id] === 'string' &&
+        Object.values(overlay.lessons).some((lesson) => !!lesson.exercises[id]?.cue?.finnish?.trim())),
+      unit + ' requires complete versioned Finnish cues for historical inline prompts.');
+    }
     if (finnish) {
       for (const [label, count] of Object.entries({
         exercises: instructions, counterpartCues: cues, hints, feedback, choiceTranslations: choices,

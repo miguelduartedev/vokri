@@ -1,6 +1,20 @@
 import type { Translations } from '../messages';
 
 export const cards = {
+  'cards.welcome': ['WELCOME', 'VÄLKOMMEN', 'TERVETULOA'],
+  'cards.dailySwedish': ['A little Swedish, every day.', 'Lite svenska varje dag.', 'Hieman ruotsia joka päivä.'],
+  'cards.dailyFinnish': ['A little Finnish, every day.', 'Lite finska varje dag.', 'Hieman suomea joka päivä.'],
+  'cards.languageStartsWithOneWord': ['{language} begins with one word.', '{language} börjar med ett ord.', 'Yhdestä sanasta se alkaa: {language}.'],
+  'cards.exploreSwedishWords': ['Explore Swedish words', 'Utforska svenska ord', 'Selaa ruotsin sanoja'],
+  'cards.exploreFinnishWords': ['Explore Finnish words', 'Utforska finska ord', 'Selaa suomen sanoja'],
+  'cards.languageReview': ['{language} review', 'Repetition · {language}', 'Kertaus · {language}'],
+  'cards.languageVocabularyReview': ['{language} vocabulary review', 'Ordförrådsrepetition · {language}', 'Sanaston kertaus · {language}'],
+  'cards.languageFlashcards': ['{language} flashcards', 'Ordkort · {language}', 'Sanakortit · {language}'],
+  'cards.reviewWordsAction': [
+    { one: 'Review {count} word', other: 'Review {count} words' },
+    { one: 'Repetera {count} ord', other: 'Repetera {count} ord' },
+    { one: 'Kertaa {count} sana', other: 'Kertaa {count} sanaa' },
+  ],
   'cards.aChangedOrUnavailableEntryWasSkipped': ["A changed or unavailable entry was skipped.","En ändrad eller otillgänglig post hoppades över.","Muuttunut tai puuttuva merkintä ohitettiin."],
   'cards.aFewToRevisit': ["A few to revisit.","Några att öva igen","Muutama vielä kerrattavaksi"],
   'cards.aFreshStart': ["A FRESH START","EN NY BÖRJAN","UUSI ALKU"],

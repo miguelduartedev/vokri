@@ -22,10 +22,10 @@ export function Today() {
   return <DailyDashboard language={state.preferences.activeLearningLanguage} />;
 }
 
-function dashboardCopy(t: Translator['t'], locale: string, name: string, enrolled: number, due: number, nextDueAt?: number) {
+function dashboardCopy(t: Translator['t'], locale: string, language: LearningLanguage, name: string, enrolled: number, due: number, nextDueAt?: number) {
   if (due)
     return {
-      heading: (t('cards.aLittle') + " ") + name + t('cards.everyDay'),
+      heading: t(language === 'sv' ? 'cards.dailySwedish' : 'cards.dailyFinnish'),
       caption: t('cards.yourVocabularyIsReadyWhenYouAre'),
       eyebrow: t('cards.readyForReview'),
       headline: '',
@@ -33,7 +33,7 @@ function dashboardCopy(t: Translator['t'], locale: string, name: string, enrolle
     };
   if (!enrolled)
     return {
-      heading: name + (" " + t('cards.beginsWithOneWord')),
+      heading: t('cards.languageStartsWithOneWord', { language: name }),
       caption: t('cards.startWithAFewUsefulWords'),
       eyebrow: t('cards.aFreshStart'),
       headline: t('cards.startWithTheEssentials'),
@@ -88,7 +88,7 @@ function DailyDashboard({ language }: { language: LearningLanguage }) {
   const frozen = session
     ? store.cards(session.id).filter((card) => card.pass === pass && !card.skipped)
     : [];
-  const copy = dashboardCopy(t, locale, name, enrolled, dueWords, nextDueAt);
+  const copy = dashboardCopy(t, locale, language, name, enrolled, dueWords, nextDueAt);
   const heading = session
     ? session.phase === 'completed'
       ? t('cards.yourSessionIsComplete')
@@ -105,10 +105,10 @@ function DailyDashboard({ language }: { language: LearningLanguage }) {
   const action = active
     ? due.length > reviewBatchSize
       ? t('cards.startReview')
-      : (t('nav.review') + " ") + dueWords + (dueWords === 1 ? ' word' : ' words')
+      : t('cards.reviewWordsAction', { count: dueWords })
     : primaryLearn
       ? t('cards.learnNew')
-      : 'Explore ' + name + ' words';
+      : t(language === 'sv' ? 'cards.exploreSwedishWords' : 'cards.exploreFinnishWords');
   const onPress = active
     ? () => start('review_due')
     : primaryLearn
@@ -123,7 +123,7 @@ function DailyDashboard({ language }: { language: LearningLanguage }) {
 
         <View style={{ marginTop: 12, gap: 8 }}>
           <Type variant="eyebrow" color={colors.secondary}>
-            {session ? t('cards.continue') : enrolled ? t('cards.today2') : 'WELCOME'} / {name.toUpperCase()}
+            {session ? t('cards.continue') : enrolled ? t('cards.today2') : t('cards.welcome')} / {name.toUpperCase()}
           </Type>
           <Type variant="display" accessibilityRole="header">
             {heading}
@@ -140,7 +140,7 @@ function DailyDashboard({ language }: { language: LearningLanguage }) {
               </Type>
               <Type variant="title">
                 {originTitle ||
-                  (session.mode === 'review_due' ? name + ' review' : name + ' flashcards')}
+                  t(session.mode === 'review_due' ? 'cards.languageReview' : 'cards.languageFlashcards', { language: name })}
               </Type>
               <Type variant="caption">
                 {t(pass === 'revisit' ? 'cards.revisitRatingCount' : 'cards.ratingCount',

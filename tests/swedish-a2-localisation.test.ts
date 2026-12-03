@@ -134,3 +134,16 @@ it('preserves new cue sets, drafts, canonical replies and the original A2 report
     db.closeSync();
   }
 });
+
+it('keeps the Unit 21 guest description independent when the app is in Swedish', () => {
+  const unit = resolveLesson('sv', 'lesson.shared-occasions.describe-the-person');
+  const id = 'ex.shared-occasions.new-guest';
+  const exercise = unit.lesson.exercises.find((candidate) => candidate.id === id)!;
+  const presentation = authoredPresentation(unit, 'sv', 'fi')?.exercise(id, 'fi');
+  expect(presentation?.instruction).toContain('relativ bisats');
+  expect(presentation?.cue).toEqual({ locale: 'fi', text: 'Ystävä etsii vierasta, joka asuu asemalla. Käytä ruotsin sanaa gästen.' });
+  for (const answer of exercise.accepted) {
+    expect(presentation?.instruction?.toLowerCase()).not.toContain(answer.toLowerCase());
+    expect(presentation?.cue?.text.toLowerCase()).not.toContain(answer.toLowerCase());
+  }
+});

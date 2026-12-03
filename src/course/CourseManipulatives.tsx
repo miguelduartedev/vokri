@@ -19,10 +19,10 @@ import { MatchTileControl } from '../ui/MatchTile';
 import { useTheme } from '../ui/theme';
 import type { CourseAction } from '../learning/course-store';
 
-export function emphasis(text: string) {
+export function emphasis(text: string, emphasisLanguage?: string) {
   return text.split(/(\*\*[^*]+\*\*)/g).map((part, index) =>
     part.startsWith('**') ? (
-      <Text key={index} style={{ fontWeight: '700', textDecorationLine: 'underline' }}>
+      <Text key={index} accessibilityLanguage={emphasisLanguage} style={{ fontWeight: '700', textDecorationLine: 'underline' }}>
         {part.slice(2, -2)}
       </Text>
     ) : (

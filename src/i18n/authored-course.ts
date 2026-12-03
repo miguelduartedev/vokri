@@ -126,8 +126,10 @@ type TeachingBlock = Extract<CourseUnit['lesson']['steps'][number], { blocks: un
 
 function blockPresentation(block: TeachingBlock, copies: Record<string, BlockCopy> | undefined, locale: AppLocale, counterpart: AppLocale) {
   const local = block.id ? copies?.[block.id] : undefined;
-  if (!local) return block;
-  const translation = pick(counterpart, local.translation) ?? block.translation;
+  const translated = pick(counterpart, local?.translation);
+  const translationLocale = translated ? counterpart : block.translation ? 'en' as const : undefined;
+  if (!local) return { ...block, translationLocale };
+  const translation = translated ?? block.translation;
   const examples = local.exampleGlosses;
   const text = examples && (locale !== 'en' || counterpart !== 'en')
     ? examples.templates[locale].replace(/\s*\{\{(\d+)\}\}\s*/gu, (_, id, offset, template: string) => {
@@ -139,7 +141,7 @@ function blockPresentation(block: TeachingBlock, copies: Record<string, BlockCop
       })
     : pick(locale, local.text) ?? block.text;
   return { ...block, text,
-    context: pick(locale, local.context) ?? block.context, translation };
+    context: pick(locale, local.context) ?? block.context, translation, translationLocale };
 }
 
 export function unitTitle(unit: Pick<CourseUnit, 'unitId' | 'unitTitle'>, locale: AppLocale) {
@@ -180,25 +182,29 @@ export function authoredPresentation(unit: CourseUnit, locale: AppLocale, counte
       return blocks.map((block) => blockPresentation(block, lesson.blocks[stepId], locale, safeCounterpart));
     },
     sense(stepId: string, wordId: string, form?: string, sense?: string) {
-      // Finnish concept copy explains the target form in the interface language.
-      if (unit.language === 'fi' && (wordId.startsWith('grammar.') || wordId.startsWith('spoken.')))
-        return pick(locale, source.references[wordId]?.meaning) ?? sense;
       const senses = lesson.senses?.[stepId];
       const key = form && sense ? JSON.stringify([wordId, form, sense]) : wordId;
-      return pick(safeCounterpart, senses?.[key] ?? senses?.[wordId]);
+      const copy = senses?.[key] ?? senses?.[wordId];
+      // Concept copy explains the forms in the interface language.
+      if (wordId.startsWith('grammar.') || wordId.startsWith('spoken.'))
+        return pick(locale, source.references[wordId]?.meaning) ?? pick(locale, copy) ?? sense;
+      return pick(safeCounterpart, copy);
     },
-    exercise(id: string, cueLocale: AppLocale = 'en', legacyChoiceLabels = false) {
+    exercise(id: string, cueLocale: AppLocale = 'en', legacyChoiceLabels = false, expandedFoundationsCues = false) {
       const exercise = lesson.exercises[id];
       if (!exercise) return;
       const safeCue = cueLocale === unit.language ? 'en' : cueLocale;
-      const translatedCue = safeCue === 'fi' ? exercise.cue?.finnish
-        : safeCue === 'sv' ? exercise.cue?.swedish : undefined;
+      const retainsInlineCue = !!exercise.retainedEnglishCue && !(expandedFoundationsCues && safeCue === 'fi');
+      const separateCue = retainsInlineCue ? undefined : exercise.cue;
+      const translatedCue = safeCue === 'fi' ? separateCue?.finnish
+        : safeCue === 'sv' ? separateCue?.swedish : undefined;
       return {
-        instruction: exercise.cue
-          ? pick(locale, exercise.cueInstruction) ?? exercise.cue.instructionEnglish
+        instruction: separateCue
+          ? pick(locale, exercise.cueInstruction) ?? separateCue.instructionEnglish
           : pick(locale, exercise.instruction) ?? (safeCue === 'sv' ? exercise.instructionWithSwedishCounterpart : undefined),
-        retainedEnglishCue: exercise.retainedEnglishCue,
-        cue: exercise.cue && { text: translatedCue ?? exercise.cue.english,
+        retainedEnglishCue: retainsInlineCue,
+        inlineTargetLanguage: exercise.retainedEnglishCue && translatedCue ? unit.language : undefined,
+        cue: separateCue && { text: translatedCue ?? separateCue.english,
           locale: translatedCue ? safeCue : 'en' as const },
         stimulus: pick(safeCue, exercise.stimulus),
         stimulusLocale: exercise.stimulus ? safeCue : undefined,

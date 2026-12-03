@@ -14,7 +14,7 @@ export function LanguageSettings() {
   const { colors } = useTheme();
   const { saving, error, save } = usePreferenceAction();
   if (state.status !== 'ready') return null;
-  const { appLocale = 'en', translationLanguage = 'automatic' } = state.preferences;
+  const { appLocale = 'en', translationLanguage = 'automatic', activeLearningLanguage } = state.preferences;
   const effective = t(translationLanguage === 'automatic' ? 'settings.effectiveAutomatic' : 'settings.effectiveExplicit',
     { language: localeNames[counterpart] });
   const appTitle = t('settings.appLanguage');
@@ -31,6 +31,9 @@ export function LanguageSettings() {
         value={translationLanguage === 'automatic' ? t('settings.automatic') : localeNames[translationLanguage]}
         trigger={translationSheet.trigger} onPress={translationSheet.show} />
       <Type variant="caption" color={colors.secondary}>{t('settings.counterpartAvailability')}</Type>
+      {translationLanguage === activeLearningLanguage && (
+        <Type variant="caption" color={colors.secondary}>{t('settings.sameLanguageCounterpart')}</Type>
+      )}
       {(appSheet.open || translationSheet.open) && (
         <Sheet title={appSheet.open ? appTitle : counterpartTitle}
           description={t(appSheet.open ? 'settings.appLanguageHelp' : 'settings.translationLanguageHelp')}

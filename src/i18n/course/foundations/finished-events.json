@@ -1497,7 +1497,16 @@
               }
             }
           },
-          "retainedEnglishCue": true
+          "retainedEnglishCue": true,
+          "cue": {
+            "english": "Yesterday you had planned to watch a film. In fact, you met Mira instead. In Swedish tell a friend what you actually did, using the expression for “instead”. A single sentence is enough.",
+            "finnish": "Eilen aioit katsoa elokuvan, mutta tapasitkin Miran. Kerro ystävällesi, mitä oikeasti teit. Käytä ilmausta, joka tarkoittaa ”sen sijaan”. Yksi lause riittää.",
+            "instructionEnglish": "Write your answer in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv svaret på svenska.",
+            "fi": "Kirjoita vastaus ruotsiksi."
+          }
         },
         "ex.finished-events.reply-to-the-old-invitation": {
           "instruction": {
@@ -1847,7 +1856,16 @@
               }
             }
           },
-          "retainedEnglishCue": true
+          "retainedEnglishCue": true,
+          "cue": {
+            "english": "Now file your other finished event, on the 13th. Start with the supplied **I förrgår** (“the day before yesterday”). Write a full line saying what you watched.",
+            "finnish": "Kirjaa toinenkin jo tapahtunut asia. Se tapahtui kuun 13. päivänä. Aloita annetulla ilmauksella **I förrgår** (”toissapäivänä”). Kirjoita kokonainen lause siitä, mitä katsoit.",
+            "instructionEnglish": "Write your answer in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv svaret på svenska.",
+            "fi": "Kirjoita vastaus ruotsiksi."
+          }
         },
         "ex.finished-events.free-evening-pick-the-day": {
           "instruction": {
@@ -1914,7 +1932,16 @@
               }
             }
           },
-          "retainedEnglishCue": true
+          "retainedEnglishCue": true,
+          "cue": {
+            "english": "Reply to **Vad gjorde Mira i går?** Say what Mira actually did. You may use her name, “she”, or a brief chat reply if the subject is already clear.",
+            "finnish": "Vastaa kysymykseen **Vad gjorde Mira i går?** Kerro, mitä Mira oikeasti teki. Voit käyttää hänen nimeään, häneen viittaavaa pronominia tai lyhyttä vastausta, jos keskustelusta käy jo ilmi, kenestä puhutaan.",
+            "instructionEnglish": "Write your answer in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv svaret på svenska.",
+            "fi": "Kirjoita vastaus ruotsiksi."
+          }
         },
         "ex.finished-events.free-evening-deny-the-meeting": {
           "instruction": {

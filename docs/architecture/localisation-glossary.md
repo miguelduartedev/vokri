@@ -21,7 +21,9 @@
 | Guided practice | Övning med stöd | Ohjattu harjoittelu |
 | Recognition | Igenkänning | Tunnistaminen |
 | Production | Aktiv återkallning | Tuottaminen |
+| Vocabulary | Ordförråd | Sanasto |
 | Grammar | Grammatik | Kielioppi |
+| Practised with support | Övade med stöd | Harjoitteli tuetusti |
 | Model answer | Modellsvar | Mallivastaus |
 | Word Match | Para ihop ord | Sanaparit |
 | My Words | Mina ord | Omat sanat |

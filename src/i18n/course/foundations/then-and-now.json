@@ -489,7 +489,16 @@
               "fi": "Förut jobbade Ali i Lund viestii vanhoista asetuksista hakematta pyydettyä då:ta. Käänteiset työpaikat vaihtavat viestiä myös oikeilla lopetuksilla."
             }
           },
-          "retainedEnglishCue": true
+          "retainedEnglishCue": true,
+          "cue": {
+            "english": "A label for an image (**en bild**) gives “2020 · Ali worked in Lund”. Today’s card gives “2026 · Ali works at home”. Write both facts. Begin the earlier statement with the word meaning “at that time”.",
+            "finnish": "Kuvan (**en bild**) tekstissä lukee ”2020 · Ali työskenteli Lundissa”. Tämän päivän kortissa lukee ”2026 · Ali työskentelee kotona”. Kirjoita molemmat tiedot. Aloita aiempi tapahtuma sanalla, joka tarkoittaa ”silloin”.",
+            "instructionEnglish": "Write your answer in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv svaret på svenska.",
+            "fi": "Kirjoita vastaus ruotsiksi."
+          }
         }
       },
       "senses": {
@@ -658,7 +667,16 @@
               "fi": "Här är en vän. Min vän jobbar i Lund kertoo molemmat faktat. Pidä ohjattua käännöstä varten painettuna mukana."
             }
           },
-          "retainedEnglishCue": true
+          "retainedEnglishCue": true,
+          "cue": {
+            "english": "Source: **Här är en vän som bor i Lund**. Keep the friend and visible **Här är en vän som …** frame. Now the identifying fact is “works in Lund”. Write the whole joined description.",
+            "finnish": "Lähtölause on **Här är en vän som bor i Lund**. Säilytä sama ystävä ja annettu rakenne **Här är en vän som …**. Uusi tuntomerkki on ”työskentelee Lundissa”. Kirjoita koko kuvaus.",
+            "instructionEnglish": "Rewrite the Swedish text as directed."
+          },
+          "cueInstruction": {
+            "sv": "Skriv om den svenska texten enligt anvisningen.",
+            "fi": "Muokkaa ruotsinkielistä tekstiä ohjeen mukaan."
+          }
         },
         "ex.then-and-now.read-a-new-clue": {
           "instruction": {
@@ -905,7 +923,16 @@
               "fi": "Sam jobbar hemma antaa työpaikan. Sam jobbar fortfarande hemma sen sijaan korostaisi jatkuvuutta."
             }
           },
-          "retainedEnglishCue": true
+          "retainedEnglishCue": true,
+          "cue": {
+            "english": "The reader knows Ada works at home. Sam does too. Write the additional current fact about Sam with the word meaning “also”.",
+            "finnish": "Lukija tietää, että Ada työskentelee kotona. Sam tekee samoin. Kerro Samista tämä tämänhetkinen tieto ja käytä sanaa, joka tarkoittaa ”myös”.",
+            "instructionEnglish": "Write your answer in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv svaret på svenska.",
+            "fi": "Kirjoita vastaus ruotsiksi."
+          }
         },
         "ex.then-and-now.read-the-visitors-habits": {
           "instruction": {
@@ -1093,8 +1120,8 @@
           },
           "feedback": {
             "correct": {
-              "sv": "En direkt plats fråga får det saknade fältet. Record hälsning endast när levereras.",
-              "fi": "Suora paikkakysymys saa puuttuvan kentän. Kirjaa tervehdys vain silloin, kun se toimitetaan."
+              "sv": "En direkt fråga om bostadsorten ger uppgiften som saknas. Anteckna hälsningen om eleven hälsade.",
+              "fi": "Suoralla kysymyksellä asuinpaikasta saa puuttuvan tiedon. Kirjaa tervehdys, jos oppija tervehti."
             },
             "other": {
               "sv": "Bor du i Lund ber om bekräftelse på en gissning. Vad heter du ber om namnet redan på brickan. En saknad hälsning lämnar den användbara frågan intakt.",
@@ -1185,12 +1212,12 @@
           },
           "feedback": {
             "correct": {
-              "sv": "Frågan gäller den saknade språkuppgiften. Record hälsning separat.",
-              "fi": "Kysymyksessä kysytään puuttuvaa kieli yksityiskohta."
+              "sv": "Frågan gäller den språkuppgift som saknas. Anteckna hälsningen separat.",
+              "fi": "Kysymys koskee puuttuvaa kielitietoa. Kirjaa tervehdys erikseen."
             },
             "other": {
-              "sv": "Var bor du ber om information redan närvarande. Du talar svenska är ett uttalande i denna skriftliga övning.",
-              "fi": "Var bor du kysyy jo paikalla olevia tietoja. Du talar in English on lausunto tässä kirjoitusharjoituksessa."
+              "sv": "Var bor du? frågar efter en uppgift som redan finns. Du talar svenska är ett påstående i den här skrivövningen.",
+              "fi": "Var bor du? kysyy tietoa, joka on jo annettu. Du talar svenska on tässä kirjoitustehtävässä väitelause."
             },
             "otherValidForm": {
               "En gång till, tack": {
@@ -1415,8 +1442,8 @@
           },
           "feedback": {
             "correct": {
-              "sv": "Säljaren kan fylla beställningen. Spela in produkt, räkna, plural och någon faktiskt producerad begäran ram.",
-              "fi": "Myyjä voi täyttää tilauksen. Record tuote, laskenta, monikko ja mikä tahansa todella tuotettu pyyntökehys."
+              "sv": "Säljaren kan ta emot beställningen. Anteckna varan, antalet, pluralformen och en eventuell fras som eleven använde för att beställa.",
+              "fi": "Myyjä voi ottaa tilauksen vastaan. Kirjaa tuote, määrä, monikkomuoto ja mahdollinen tilauksessa käytetty ilmaus."
             },
             "other": {
               "sv": "Två bulle ger båda fakta men behöver bullar efter två. Tre bullar har plural men ändrar räkningen. Digits förmedlar kvantitet utan nummerordsåterkallelse.",
