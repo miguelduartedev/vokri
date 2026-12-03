@@ -80,7 +80,7 @@ it.each(units.map((u, i) => [i, u] as const))(
         const suffix = step.id.split('.').at(-1)!;
         expect(step.encounters).toEqual(resolve(formalSteps[suffix] ?? ''));
         expect(step.promotions ?? []).toEqual(suffix === 'label-a-profile' ? [aliases.namn] : []);
-        expect(step.blocks).toEqual([{ kind: 'text', text }]);
+        expect(step.blocks.map(({ kind, text }) => ({ kind, text }))).toEqual([{ kind: 'text', text }]);
         expect(step.linked).toEqual(resolve(header.split(' · ').at(-1)!));
       } else if (step.kind === 'exercise')
         expect(header).toContain('\x60' + step.exerciseId + '\x60');

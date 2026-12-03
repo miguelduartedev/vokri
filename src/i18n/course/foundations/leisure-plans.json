@@ -1,0 +1,2199 @@
+{
+  "editorialStatus": "needs_review",
+  "lessons": {
+    "lesson.leisure-plans.share-an-interest": {
+      "title": {
+        "sv": "Berätta om ett intresse",
+        "fi": "Kerro kiinnostuksenkohteestasi"
+      },
+      "objective": {
+        "sv": "Berätta för någon vad du tycker om så att de kan föreslå något som ni båda skulle vilja ha.",
+        "fi": "Kerro jollekin, mistä nautit, jotta hän voi ehdottaa jotain, mistä molemmat pitäisivät."
+      },
+      "completion": {
+        "sv": "Du övade på att dela med dig av ett intresse och säga vad du tycker om att göra.",
+        "fi": "Harjoitit kiinnostuksen jakamista ja sen kertomista, mitä nautit tekemisestä."
+      },
+      "nextRetrieval": {
+        "sv": "Använd en preferens för att välja ett verkligt alternativ i 6.2 och för att hitta gemensam grund i 6.5.",
+        "fi": "Valitse mieluummin oikea vaihtoehto 6.2:ssä ja löydä yhteinen sävel 6.5:ssä."
+      },
+      "blocks": {
+        "step.leisure-plans.what-you-like": {
+          "what-you-like": {
+            "text": {
+              "sv": "**Jag tycker om film.** Här **film** är ett intresse, som **musik**. **tycker om** Tillsammans för att säga att du gillar något. **Jag tycker om musik** ger ett annat intresse. **Tycker du om film?** Tycker du om filmer?",
+              "fi": "**Jag tycker om film.** Pidän elokuvista. ** Film** on kiinnostus, kuten **musik** (musiikki). Pidä **tycker om** yhdessä ja sano, että pidät jostain. **Jag tycker om musik** antaa erilaisen kiinnostuksen. Ystävä kysyy **Tycker du om film?** (Tykkäätkö elokuvista?)"
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Jag tycker om film.** {{901}} Here **film** is an interest, like **musik** ( {{902}} ). Keep **tycker om** together to say you like something. **Jag tycker om musik** gives a different interest. A friend asks **Tycker du om film?** ( {{903}} ).",
+                "sv": "**Jag tycker om film.** {{901}} Här **film** är ett intresse, som **musik** ( {{902}} ). Håll **tycker om** tillsammans för att säga att du gillar något. **Jag tycker om musik** ger ett annat intresse. En vän frågar **Tycker du om film?** ( {{903}} ).",
+                "fi": "**Jag tycker om film.** {{901}} Tässä **filmi** on kiinnostus, kuten **musik** ( {{902}} ). Pidä **tycker om** yhdessä ja sano, että pidät jostain. **Jag tycker om musik** antaa erilaisen kiinnostuksen. Ystävä kysyy **Tycker du om film?** ( {{903}} )."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "I like films.",
+                  "fi": "Pidän elokuvista."
+                },
+                "902": {
+                  "en": "music",
+                  "fi": "musiikki"
+                },
+                "903": {
+                  "en": "Do you like films?",
+                  "fi": "Pidätkö elokuvista?"
+                }
+              }
+            }
+          }
+        },
+        "step.leisure-plans.two-activities": {
+          "two-activities": {
+            "text": {
+              "sv": "**En bok** är en bok. I hem dagboken du läser **Hon läser** (en bok som hon läser). Handlingsnamnet är **läsa**, Läsa. **Simma** betyder på engelska. En biograf lista säger **se en film**, och titta på en film. Ett spelbord säger **spela**, och spelar. Läs *se en film* för att välja en visning idag. Speletiketten levereras för nu. Den fullständiga etiketten *se en film* är synlig för detta val.",
+              "fi": "**En bok** on kirja. Kotipäiväkirjassa lukee **Hon läser** (hän lukee). Toimintanimi on **läsa**, read. **Simma** tarkoittaa swim. Elokuvaluettelossa sanotaan **se en film**, katsella elokuvaa. Pelipöydän mukaan **spela**, play. Lue *se en film* valitaksesi näytöksen tänään. Pelitunnus on nyt saatavilla. Koko etiketti *se en film* on näkyvissä tämän valinnan kannalta."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**En bok** is a book. In the home diary you read **Hon läser** ( {{901}} ). The action name is **läsa**, {{902}} . **Simma** means {{903}} . A cinema listing says **se en film**, {{904}} . A games table says **spela**, {{905}} . Read *se en film* to choose a screening today. The game label is supplied for now. The full label *se en film* is visible for this choice.",
+                "sv": "**En bok** är en bok. I hemdagboken läser du **Hon läser** ( {{901}} ). Handlingsnamnet är **läsa**, {{902}} . **Simma** betyder {{903}} . En biograflista säger **se en film**, {{904}} . Ett spelbord säger **spela**, {{905}} . Läs *se en film* för att välja en visning idag. Speletiketten levereras för nu. Den fullständiga etiketten *se en film* är synlig för detta val.",
+                "fi": "**En bok** on kirja. Kotipäiväkirjassa lukee **Hon läser** ( {{901}} ). Toiminimenä on **läsa**, {{902}} . **Simma** tarkoittaa {{903}} . Elokuvaluettelossa lukee **se en film**, {{904}} . Pelipöydässä lukee **spela**, {{905}} . Lue *se en film*, jotta voit valita näytöksen tänään. Pelitunnus on nyt saatavilla. Koko tunnuksen *se en film* on näkyvissä tässä valinnassa."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "She reads",
+                  "fi": "Hän lukee"
+                },
+                "902": {
+                  "en": "read",
+                  "fi": "Lue"
+                },
+                "903": {
+                  "en": "swim",
+                  "fi": "ui"
+                },
+                "904": {
+                  "en": "watch a film",
+                  "fi": "katso elokuva"
+                },
+                "905": {
+                  "en": "play",
+                  "fi": "pelaa"
+                }
+              }
+            }
+          }
+        },
+        "step.leisure-plans.enjoying-an-activity": {
+          "enjoying-an-activity": {
+            "text": {
+              "sv": "**Jag tycker om att läsa. Jag tycker om att simma.** Jag tycker om att läsa. Jag gillar att simma.. För aktivitetsmönstret, håll **att** före bas verbet. Jämför **Jag vill läsa** Jag vill läsa och **Jag tycker om att läsa** Jag gillar att läsa.",
+              "fi": "**Jag tycker om att läsa. Jag tycker om att simma.** Pidän lukemisesta. Tykkään uimisesta. Aktiviteettimallia varten pidä **att** ennen perusverbiä. Vertaa **Jag vill läsa** (haluan lukea) ja **Jag tycker om att läsa**' (pidän lukemisesta)."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Jag tycker om att läsa. Jag tycker om att simma.** {{901}} For the activity pattern, keep **att** before the base verb. Compare **Jag vill läsa** ( {{902}} ) and **Jag tycker om att läsa** ( {{903}} ).",
+                "sv": "**Jag tycker om att läsa. Jag tycker om att simma.** {{901}} För aktivitetsmönstret, behåll **att** före basverbet. Jämför **Jag vill läsa** ( {{902}} ) och **Jag tycker om att läsa** ( {{903}} ).",
+                "fi": "**Jag tycker om att läsa. Jag tycker om att simma.** {{901}} Toimintamallia varten pidä **att** pohjaverbin edessä. Vertaa **Jag vill läsa** ( {{902}} ) ja **Jag tycker om att läsa** ( {{903}} )."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "I like reading. I like swimming.",
+                  "fi": "Pidän lukemisesta ja uimisesta."
+                },
+                "902": {
+                  "en": "I want to read",
+                  "fi": "Haluan lukea"
+                },
+                "903": {
+                  "en": "I like reading",
+                  "fi": "Pidän lukemisesta"
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.leisure-plans.meet-over-coffee": {
+          "instruction": {
+            "sv": "På ett café sparar en kollega en plats. Beställ en kaffe innan du börjar chatta.",
+            "fi": "Kahvilassa kollega säästää sinulle paikan. Tilaa yksi kahvi ennen kuin alat jutella."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du har beställt en drink för pausen.",
+              "fi": "Tilasit paukun tauolle."
+            },
+            "specific": {
+              "Ett kvitto": {
+                "sv": "Det kräver ett kvitto efter att ha betalat.",
+                "fi": "Se vaatii kuitin maksamisen jälkeen."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.find-the-music-fan": {
+          "instruction": {
+            "sv": "Lo skriver **Jag tycker om film**. Liv skriver **Jag tycker om musik**. Vem skulle välkomna ett musikförslag?",
+            "fi": "Lo kirjoittaa **Jag tycker om film**. Liv kirjoittaa **Jag tycker om musik**. Kuka haluaisi musiikkiehdotuksen?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Liv nämner musik som ett intresse.",
+              "fi": "Liv nimeää musiikin kiinnostukseksi."
+            },
+            "specific": {
+              "a": {
+                "sv": "Lo nämner filmer.",
+                "fi": "Lo mainitsee elokuvat."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.build-a-film-interest": {
+          "instruction": {
+            "sv": "Berätta för en ny bekantskap att filmer är något du gillar. Använd orden på plattorna.",
+            "fi": "Kerro uudelle tuttavallesi, että elokuvat ovat jotain, mistä pidät."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Intressefilmen följer hela uttrycket tycker om.",
+              "fi": "Kiinnostava elokuva noudattaa koko ilmaisua tycker om."
+            },
+            "other": {
+              "sv": "Håll ihop tycker, följt av film.",
+              "fi": "Pidä tycker om kasassa, minkä jälkeen seuraa elokuva."
+            }
+          }
+        },
+        "ex.leisure-plans.choose-the-screening": {
+          "instruction": {
+            "sv": "Du vill se en film med någon, vilket aktivitetsbolag erbjuder det?",
+            "fi": "Kumman aktiivisuusmerkin kanssa haluat katsoa elokuvan jonkun kanssa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Se en film betyder att titta på en film.",
+              "fi": "Se en -elokuva tarkoittaa elokuvan katsomista."
+            },
+            "specific": {
+              "a": {
+                "sv": "Det är att läsa en bok.",
+                "fi": "Se on kirjan lukemista."
+              },
+              "b": {
+                "sv": "Simma simmar.",
+                "fi": "Simma ui."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.build-a-swimmers-interest": {
+          "instruction": {
+            "sv": "Ge simmaren intresse, börjar med “I”.",
+            "fi": "Anna uimareille kiinnostusta, alkaen “I”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Att introducerar åtgärden simma här.",
+              "fi": "Atti esittelee toimintasimman tässä."
+            },
+            "other": {
+              "sv": "Efter tycker om, sätt att före aktiviteten.",
+              "fi": "Kun tycker om, laita aktiviteetti etusijalle."
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.leisure-plans.change-from-want-to-enjoy": {
+          "instruction": {
+            "sv": "Du vet redan vad du vill göra i kväll. Ändra meddelandet att säga att läsa är något du tycker om. Håll talaren och aktiviteten.",
+            "fi": "Muuta viestiä niin, että voit sanoa, että lukemisesta nautit. Pidä puhuja ja aktiviteetti."
+          },
+          "preserve": {
+            "sv": "Håll talaren och läs.",
+            "fi": "Pidä kaiutin ja lue."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du använde läsa i aktivitetsmönstret.",
+              "fi": "Käytit aktiivisuuskuviossa läsa."
+            },
+            "specific": {
+              "Jag tycker om läsa": {
+                "sv": "Behåll att före läsa efter tycker om.",
+                "fi": "Pidä atti ennen läsa jälkeen tycker om."
+              },
+              "Jag vill att läsa": {
+                "sv": "Vill tar bas verbet direkt.",
+                "fi": "Vill vie pohjaverbin suoraan."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.name-your-film-interest": {
+          "instruction": {
+            "sv": "Din partner frågar vad du gillar. De vet redan att du pratar om intressen i allmänhet. Säg att du gillar filmer.",
+            "fi": "Parisi kysyy, mistä pidät. He tietävät jo, että puhut kiinnostuksista yleensä. Kerro, että pidät elokuvista."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "De kan föreslå en filmkväll.",
+              "fi": "He voivat ehdottaa elokuvailtaa."
+            },
+            "specific": {
+              "Jag vill se en film": {
+                "sv": "Det ger en önskan om en utflykt. För ett allmänt intresse, prova Jag tycker om film.",
+                "fi": "Se antaa toiveen reissusta. Yleisen edun puolesta kannattaa kokeilla Jag tycker om -elokuvaa."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.recommend-the-pool": {
+          "instruction": {
+            "sv": "Du vill att någon ska veta att simning är en aktivitet som du tycker om. Använd en fullständig mening jag gillar att... till meningen med uttrycket som lärs här.",
+            "fi": "Haluat jonkun tietävän, että uinti on harrastusta, josta nautit. Käytä täysillä lausetta, jota täällä opetetaan."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Din partner vet varför poolen passar dig.",
+              "fi": "Parisi tietää, miksi uima-allas sopisi sinulle."
+            },
+            "specific": {
+              "Jag tycker om simmar": {
+                "sv": "Använd att simma.",
+                "fi": "Käytä att simmaa."
+              }
+            },
+            "otherValidForm": {
+              "Jag gillar att simma": {
+                "sv": "Det kommunicerar intresset. Prova läran tycker om mönstret också.",
+                "fi": "Tämä viestittää kiinnostusta. Kokeile myös opetettua tycker om-mallia."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.reply-to-the-book-person": {
+          "instruction": {
+            "sv": "Vid ett annat bord frågar en läsare vad du tycker om att göra. Säg att du gillar att läsa, med hjälp av aktivitetsmönstret du övade. Handlingsordet visas inte längre.",
+            "fi": "Toisessa pöydässä lukija kysyy, mitä tykkäät tehdä. Sano, että pidät lukemisesta harjoittamasi aktiviteettikuvion avulla. Toimintasanaa ei enää näytetä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du levererade läsa och använde den för att dela ett intresse.",
+              "fi": "Toimitit läsa ja käytit sitä jakaaksesi korkoa."
+            },
+            "specific": {
+              "Jag tycker om en bok": {
+                "sv": "Det är en bok du gillar.",
+                "fi": "Se nimeää kirjan, josta pidät."
+              },
+              "Jag tycker om att läser": {
+                "sv": "Använd basformuläret läsa här.",
+                "fi": "Käytä peruslomaketta läsa tässä."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.leisure-plans.what-you-like": {
+          "[\"phrase.share-an-interest\",\"Jag tycker om film.\",\"I like films.\"]": {
+            "sv": "Jag gillar filmer.",
+            "fi": "Pidän elokuvista."
+          },
+          "[\"sv-tycka-627a647b\",\"tycker om\",\"to like, in tycka om\"]": {
+            "sv": "till som, i tycka om",
+            "fi": "Tycka om -elokuvassa"
+          },
+          "[\"sv-film-a71ce3f1\",\"film\",\"film as an interest or a particular movie\"]": {
+            "sv": "film som ett intresse eller en viss film",
+            "fi": "elokuva kiinnostavana tai tietynlaisena elokuvana"
+          },
+          "[\"sv-musik-4e738446\",\"musik\",\"music as an interest\"]": {
+            "sv": "musik som ett intresse",
+            "fi": "musiikki kiinnostuksen kohteena"
+          }
+        },
+        "step.leisure-plans.two-activities": {
+          "[\"sv-simma-ed58425a\",\"simma\",\"to swim\"]": {
+            "sv": "för att simma",
+            "fi": "uimaan"
+          },
+          "[\"sv-se-1741e600\",\"se\",\"to see or watch a film\"]": {
+            "sv": "för att se eller se en film",
+            "fi": "elokuvan näkemiseen tai katsomiseen"
+          },
+          "[\"sv-lasa-a5bf0e46\",\"läsa\",\"to read for leisure\"]": {
+            "sv": "att läsa för fritid",
+            "fi": "lue vapaa-ajalle"
+          }
+        },
+        "step.leisure-plans.enjoying-an-activity": {
+          "[\"grammar.like-an-activity\",\"Jag tycker om att simma.\",\"I like swimming.\"]": {
+            "sv": "Jag gillar att simma.",
+            "fi": "Pidän uimisesta."
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.leisure-plans.describe-an-option": {
+      "title": {
+        "sv": "Beskriv ett tilltalande alternativ",
+        "fi": "Kuvaile houkutteleva vaihtoehto"
+      },
+      "objective": {
+        "sv": "Beskriv en film eller ett spel så att en vän vet vilket alternativ som låter roligt.",
+        "fi": "Kuvaile elokuva tai peli niin ystävä tietää, mikä vaihtoehto kuulostaa hauskalta."
+      },
+      "completion": {
+        "sv": "Du övade på att beskriva en film, ett spel och mer än en film.",
+        "fi": "Harjoittelit elokuvan, pelin ja useamman elokuvan kuvaamista."
+      },
+      "nextRetrieval": {
+        "sv": "Välj en tilltalande händelse för två personer i 6.5. Återvänd till beskrivningar efter är bara när Enhet 8 lär att använda.",
+        "fi": "Valitse houkuttava tapahtuma kahdelle henkilölle 6.5:ssä. Palaa kuvauksiin ä:n jälkeen vasta, kun yksikkö 8 opettaa tämän käytön."
+      },
+      "blocks": {
+        "step.leisure-plans.count-the-options": {
+          "count-the-options": {
+            "text": {
+              "sv": "**Film** kan vara ett helt intresse. Räkna enskilda titlar med **en film → två filmer**. Vid nästa bord **ett spel** är ett spel och **spela** är åtgärden på spel. **Jag tycker om att spela** betyder. Jag gillar att spela. En vän som gillar läsning säger **Jag tycker om att läsa**. Matcha händelsen till vad de vill göra.",
+              "fi": "**Film** voi olla kokonainen kiinnostuksen kohde. Laske yksittäiset otsikot **en film → två filmer**. Seuraavassa pöydässä **ett spel** on peli ja **spela** on toiminta play. **Jag tycker om att spela** tarkoittaa Pidän pelaamisesta. Ystävä, joka pitää lukemisesta sanoo **Jag tycker om att läsa**. Match the event to what he want to do."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Film** can be a whole interest. Count individual titles with **en film → två filmer**. At the next table **ett spel** is a game and **spela** is the action {{901}} . **Jag tycker om att spela** means {{902}} . A friend who likes reading says **Jag tycker om att läsa**. Match the event to what they want to do.",
+                "sv": "**Film** kan vara ett helt intresse. Räkna enskilda titlar med **en film → två filmer**. Vid nästa bord **ett spel** är ett spel och **spela** är åtgärden {{901}} . **Jag tycker om att spela** betyder {{902}} . En vän som gillar läsning säger **Jag tycker om att läsa**. Matcha händelsen med vad de vill göra.",
+                "fi": "**Tulokset** voivat olla kokonaisia kiinnostuksen kohteita. Laske yksittäiset otsikot **en film → två filmer**. Seuraavassa pöydässä **ett spel** on peli ja **spela** on toiminta {{901}} . **Jag tycker om att spela** tarkoittaa {{902}} . Ystävä, joka pitää lukemisesta, sanoo **Jag tycker om att läsa**. Match the event to the thing."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "play",
+                  "fi": "pelaa"
+                },
+                "902": {
+                  "en": "I like playing",
+                  "fi": "Pidän pelaamisesta"
+                }
+              }
+            }
+          }
+        },
+        "step.leisure-plans.describe-one-option": {
+          "describe-one-option": {
+            "text": {
+              "sv": "**En rolig film** är en rolig film. **Ett roligt spel** är ett roligt spel. Ordet som betyder \"spel\" kommer före substantivet. Använd **rolig** med detta ord och **roligt** med detta ett -ord. Pausa här om du vill träna bara ett objekt i taget.",
+              "fi": "**En rolig film** on hauska elokuva. **Ett roligt spel** on hauska peli. Sana \"hauska\" tulee substantiivin edelle. Käytä **rolig** tällä en-sanalla ja **roligt** tällä ett -sanalla. Pysäytä täällä, jos haluat harjoitella vain yhden esineen kerrallaan."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**En rolig film** is a fun film. **Ett roligt spel** is a fun game. The word meaning {{901}} comes before the noun. Use **rolig** with this en-word and **roligt** with this ett-word. Pause here if you want to practise just one item at a time.",
+                "sv": "**En rolig film** är en rolig film. **Ett roligt spel** är ett roligt spel. Ordet betyder {{901}} kommer före substantivet. Använd **rolig** med detta en-ord och **roligt** med detta ett -ord. Paus här om du vill träna bara ett objekt i taget.",
+                "fi": "**En rolig film** on hauska elokuva. **Ett roligt spel** on hauska peli. Sana {{901}} tulee substantiivin edelle. Käytä **rolig** tällä en-sanalla ja **roligt** tällä ett -sanalla. Pysähdy tässä, jos haluat harjoitella vain yhden esineen kerrallaan."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "fun",
+                  "fi": "hauskaa"
+                }
+              }
+            }
+          }
+        },
+        "step.leisure-plans.describe-more-than-one": {
+          "describe-more-than-one": {
+            "text": {
+              "sv": "Du har redan ändrat **en film** till **två filmer**. Nu beskriva både: **två roliga filmer**. Slutet på *roliga* går med mer än en film. Substantivet *filmaren* stannar i sin egen plural form.",
+              "fi": "Muutit jo **en film** muotoon **två filmer**. Kuvaile nyt molemmat: **två roliga filmer**. *roliga* päättyy useamman kuin yhden elokuvan myötä. Substantiivi *filmer* pysyy omassa monikossaan."
+            }
+          }
+        },
+        "step.leisure-plans.read-a-new-listing": {
+          "read-a-new-listing": {
+            "text": {
+              "sv": "**Ett program** här är ett program av evenemang. Filmnotisen i det står **En ny film** (en ny film ). **Ny** berättar för dig att filmen är ny. Noten säger ingenting ännu om huruvida det är roligt.",
+              "fi": "**Ett program** tässä on ohjelma tapahtumista. Elokuvailmoituksessa lukee **En ny film** (uusi elokuva). **Ny** kertoo, että elokuva on uusi. Viestissä ei vielä sanota mitään siitä, onko se hauskaa."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Ett program** here is a programme of events. The cinema notice in it says **En ny film** ( {{901}} ). **Ny** tells you the film is new. The note says nothing yet about whether it is fun.",
+                "sv": "**Ett program** här är ett program av evenemang. Filmnotisen i det står **En ny film** ( {{901}} ). **Ny** berättar att filmen är ny. Noten säger ingenting ännu om huruvida det är roligt.",
+                "fi": "**Ett program** on tapahtumaohjelma. Elokuvailmoituksessa lukee **En ny film** ( {{901}} ). **Ny** kertoo, että elokuva on uusi. Viestissä ei vielä sanota mitään siitä, onko se hauskaa."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "a new film",
+                  "fi": "uusi elokuva"
+                }
+              }
+            }
+          }
+        },
+        "step.leisure-plans.hear-i-and-y": {
+          "hear-i-and-y": {
+            "text": {
+              "sv": "I en inspelning, lyssna efter vokalen i **film** och den rundade vokalen i **ny**. För **y**, försök att föra läpparna framåt samtidigt som du håller tungan högt och framåt. De två orden skiljer sig också åt i ljudlängd. För en närmare jämförelse, lyssna på **sil** (strainer) och **syl** (awl). Dessa två ord är bara ljudexempel.",
+              "fi": "Äänitteellä kuuntele vokaalia **filmissä** ja pyöristettyä vokaalia **ny:ssä**. Jos **y**, yritä nostaa huulet esiin ja pitää kieli korkealla ja eteenpäin. Nämä kaksi sanaa eroavat myös äänen pituudessa. Tarkemmin sanottuna kuuntele **sil**:ää (trainer) ja **syl**:ää (awl). Nämä kaksi sanaa ovat vain hyviä esimerkkejä."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.leisure-plans.sort-the-programme-items": {
+          "instruction": {
+            "sv": "Matcha varje etikett med vad det betyder för kvällen.",
+            "fi": "Sopikaa jokaiseen etikettiin, mitä se tarkoittaa tälle illalle."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Filmare räknar filmer, ett spel namn ett spel och spel namn åtgärden.",
+              "fi": "Filmer laskee elokuvia, ett spel nimeää pelin ja Spela nimeää toiminnan."
+            },
+            "notSure": {
+              "sv": "A–y, b–z, c–x",
+              "fi": "a–y, b–z, c–x"
+            }
+          },
+          "pairs": {
+            "a": {
+              "rightText": {
+                "sv": "två visningar av olika filmer",
+                "fi": "kaksi näytöstä eri elokuvista"
+              },
+              "feedback": {
+                "sv": "Två filmer.",
+                "fi": "kaksi elokuvaa."
+              },
+              "reveal": {
+                "sv": "två filmer — två visningar av olika filmer",
+                "fi": "Två-elokuvan tekijä – kaksi eri elokuvien näytöstä"
+              }
+            },
+            "b": {
+              "rightText": {
+                "sv": "ett spel",
+                "fi": "yksi peli"
+              },
+              "feedback": {
+                "sv": "En match.",
+                "fi": "yksi peli."
+              }
+            },
+            "c": {
+              "rightText": {
+                "sv": "en aktivitet du gör",
+                "fi": "aktiivisuutta, jota teet"
+              },
+              "feedback": {
+                "sv": "För att leka.",
+                "fi": "pelatakseen."
+              },
+              "reveal": {
+                "sv": "spela – en aktivitet du gör",
+                "fi": "Spela – toimintaa, jota teet"
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.name-a-single-title": {
+          "instruction": {
+            "sv": "Din vän frågar hur många filmer som finns på kortlistan. Det finns en. Skriv en film på svenska.",
+            "fi": "Ystäväsi kysyy, kuinka monta elokuvaa lyhytlistalla on."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det räknebara uttrycket är en film.",
+              "fi": "Laskettava ilme on filmeissä."
+            },
+            "specific": {
+              "Ett film": {
+                "sv": "Använd en med film.",
+                "fi": "Käytä fi elokuvassa."
+              },
+              "Film": {
+                "sv": "Inkludera räkningen här.",
+                "fi": "Sisällytä luku tähän."
+              }
+            }
+          },
+          "cue": {
+            "english": "one film",
+            "finnish": "yksi elokuva",
+            "instructionEnglish": "Your friend asks how many films are on the short list. There is one. Write the cue in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Din vän undrar hur många filmer ni har valt ut. Skriv det korta svaret i ledtråden på svenska.",
+            "fi": "Ystävä kysyy, kuinka monta elokuvaa olette valinneet. Kirjoita vihjeen mukainen lyhyt vastaus ruotsiksi."
+          }
+        },
+        "ex.leisure-plans.add-a-second-title": {
+          "instruction": {
+            "sv": "Behåll objekttypen och ändra antalet från ett till två. Skriv hela etiketten.",
+            "fi": "Pidä tuotetyyppi ja vaihda luku yhdestä kahteen. Kirjoita koko etiketti."
+          },
+          "preserve": {
+            "sv": "Behåll varan.",
+            "fi": "Pidä esine."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Filmaren nämner mer än en film.",
+              "fi": "Filmer nimeää useamman kuin yhden elokuvan."
+            },
+            "specific": {
+              "Två film": {
+                "sv": "Räknandet ändrades. Använd den lärda pluralfilmaren.",
+                "fi": "Kreivi vaihtui. Käytä opetettua monikkofilmaajaa."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.label-a-game": {
+          "instruction": {
+            "sv": "Någon tar med sig ett spel till caféet. Märk det på ett spel, inklusive artikeln.",
+            "fi": "Joku tuo pelin kahvilaan. Merkitse se peliksi, mukaan lukien artikkeli."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ett spel namn det du kan spela. Du kan pausa innan du lägger till en beskrivning.",
+              "fi": "Ett spel nimeää sen, mitä voit pelata. Voit pysähtyä ennen kuvauksen lisäämistä."
+            },
+            "specific": {
+              "Spela": {
+                "sv": "Det är vad det handlar om.",
+                "fi": "Se nimeää toiminnan."
+              },
+              "En spel": {
+                "sv": "Substantivparet är ett.",
+                "fi": "Substantiivipari on ett spel."
+              }
+            }
+          },
+          "cue": {
+            "english": "a game",
+            "finnish": "peli",
+            "instructionEnglish": "Someone brings a game to the café. Label it the cue, including the article."
+          },
+          "cueInstruction": {
+            "sv": "Någon tar med sig ett spel till kaféet. Skriv etiketten i ledtråden. Ta med artikeln.",
+            "fi": "Joku tuo kahvilaan pelin. Kirjoita vihjeen mukainen nimilappu. Muista artikkeli."
+          }
+        },
+        "ex.leisure-plans.supply-the-games-action": {
+          "instruction": {
+            "sv": "Din vän frågar vad du vill göra med ett spel. Supply endast actionordet i **Jag tycker om att ___**.",
+            "fi": "Ystäväsi kysyy, mitä haluat tehdä pelille. Toimita vain toimintasana **Jag tycker om att ___**."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Spela beskriver spelandet.",
+              "fi": "Spela kuvailee pelaamista."
+            },
+            "specific": {
+              "Spel": {
+                "sv": "Det är vad spelet heter, aktiviteten slutar i A.",
+                "fi": "Se nimeää pelin, ja toiminta päättyy..."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.describe-the-games-table": {
+          "instruction": {
+            "sv": "Substantivet finns redan på kortet. Vilken form av kul avslut **ett ___ spel**?",
+            "fi": "Kumman muotoinen on kortilla **ett ___ spel**?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ett spel tar roligt i denna beskrivning.",
+              "fi": "Ett spel kestää tässä kuvauksessa roimasti."
+            },
+            "specific": {
+              "a": {
+                "sv": "Roliga är det formulär du kommer att se med flera objekt.",
+                "fi": "Roliga on lomake, jonka näet useiden erien kanssa."
+              },
+              "c": {
+                "sv": "Rolig passar en film.",
+                "fi": "Rolig sopii elokuvaan."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.recommend-the-double-bill": {
+          "instruction": {
+            "sv": "Bygg etiketten för två roliga filmer. Varje kakel är ett ord.",
+            "fi": "Rakenna levy-yhtiö kahdelle hauskalle elokuvalle. Jokainen laatta on yksi sana."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Två ger räkningen, roliga beskriver filmerna och filmaren namnger dem.",
+              "fi": "Två laskee, roliga kuvaa elokuvia ja kuvaaja nimeää ne."
+            },
+            "other": {
+              "sv": "Placera beskrivningen mellan greven och substantivet.",
+              "fi": "Aseta kuvaus laskennan ja substantiivin väliin."
+            }
+          }
+        },
+        "ex.leisure-plans.read-the-programme": {
+          "instruction": {
+            "sv": "En arrangör skriver **I kväll: en ny film** ( “tonight: …” ). Vad berättar programmet om filmen?",
+            "fi": "Järjestäjä kirjoittaa **I kväll: en ny film** ( “tonight: …” ). Mitä ohjelma kertoo elokuvasta?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Det är nytt",
+              "fi": "Se on uusi"
+            },
+            "b": {
+              "sv": "Det är kul.",
+              "fi": "Se on hauskaa"
+            },
+            "c": {
+              "sv": "Det är långt.",
+              "fi": "Se on pitkä"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ny ger informationen ny.",
+              "fi": "Ny kertoo asiasta."
+            },
+            "notSure": {
+              "sv": "Det är nytt",
+              "fi": "Se on uusi"
+            },
+            "specific": {
+              "b": {
+                "sv": "Rolig skulle ge den beskrivningen.",
+                "fi": "Rolig antaisi kuvauksen."
+              },
+              "c": {
+                "sv": "Ingen längd anges.",
+                "fi": "Pituutta ei mainita."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.leisure-plans.describe-the-en-word": {
+          "instruction": {
+            "sv": "Din vän behöver adjektivet \"roligt\" för **en ___ film**. Skriv bara det saknade ordet.",
+            "fi": "Ystäväsi tarvitsee adjektiivia **en ___ film** varten. Kirjoita vain puuttuva sana."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En film tar Rolig.",
+              "fi": "En-elokuva vie roligin."
+            },
+            "specific": {
+              "Roligt": {
+                "sv": "Det passar till ett spell.",
+                "fi": "Se sopii ett spellään."
+              },
+              "Roliga": {
+                "sv": "Det passar två filmer.",
+                "fi": "Se sopii kahteen elokuvaan."
+              }
+            }
+          },
+          "cue": {
+            "english": "fun",
+            "finnish": "hauska",
+            "instructionEnglish": "Your friend needs the adjective the cue for **en ___ film**. Type only the missing word."
+          },
+          "cueInstruction": {
+            "sv": "Fyll bara i adjektivet i **en ___ film** enligt ledtråden.",
+            "fi": "Täydennä vain adjektiivi kohtaan **en ___ film** vihjeen mukaan."
+          }
+        },
+        "ex.leisure-plans.describe-the-ett-word": {
+          "instruction": {
+            "sv": "Du rekommenderar ett spel. Fyll bara tom mening på **ett ___ spel**.",
+            "fi": "Suosittelet peliä. Täytä vain tyhjä merkitys **ett ___ spel**."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ett roligt spel ger din vän beskrivningen.",
+              "fi": "Ett roligt spel antaa ystävälle kuvauksen."
+            },
+            "specific": {
+              "Rolig": {
+                "sv": "Med denna ett -ord använd roligt.",
+                "fi": "Tällä ett -sanalla käytetään roligtia."
+              }
+            }
+          },
+          "cue": {
+            "english": "fun",
+            "finnish": "hauska",
+            "instructionEnglish": "You are recommending a game. Fill only the blank meaning the cue in **ett ___ spel**."
+          },
+          "cueInstruction": {
+            "sv": "Du rekommenderar ett spel. Fyll bara i adjektivet i **ett ___ spel** enligt ledtråden.",
+            "fi": "Suosittelet peliä. Täydennä vain adjektiivi kohtaan **ett ___ spel** vihjeen mukaan."
+          }
+        },
+        "ex.leisure-plans.write-the-pair-label": {
+          "instruction": {
+            "sv": "Din vän vill veta vad som finns på din kortlista. Skriv hela etiketten två roliga filmer, inklusive antalet i ord.",
+            "fi": "Ystäväsi haluaa tietää, mitä karsinnassasi on. Kirjoita koko levy-yhtiö, jossa on kaksi hauskaa elokuvaa, mukaan lukien sanamäärä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Räkna, beskrivning och substantiv passar paret.",
+              "fi": "Kreivi, kuvaus ja substantiivi sopivat yhteen."
+            },
+            "specific": {
+              "Två rolig filmer": {
+                "sv": "Substantivet har rätt. Beskriv flera med roliga.",
+                "fi": "Kuvaile useita roligan kanssa."
+              },
+              "Två roliga film": {
+                "sv": "Beskrivningen är rätt. Använd filmare för substantivet.",
+                "fi": "Kuvaus on oikea, käytä substantiiviin filmausta."
+              }
+            }
+          },
+          "cue": {
+            "english": "two fun films",
+            "finnish": "kaksi hauskaa elokuvaa",
+            "instructionEnglish": "Your friend wants to know what is on your shortlist. Write the complete label the cue, including the number in words."
+          },
+          "cueInstruction": {
+            "sv": "Din vän vill veta vad som står på listan. Skriv hela etiketten på svenska enligt ledtråden. Skriv talet med bokstäver.",
+            "fi": "Ystävä haluaa tietää, mitä on listalla. Kirjoita nimilappu kokonaan ruotsiksi vihjeen mukaan. Kirjoita luku kirjaimin."
+          }
+        },
+        "ex.leisure-plans.recommend-a-table": {
+          "instruction": {
+            "sv": "På ett nytt spel café, din vän vill ha ett roligt spel. Skicka en kort positiv beskrivning av ett spel. En vanlig rekommendation är tillräckligt.",
+            "fi": "Uudessa pelikahvilassa ystäväsi haluaa nautittavan pelin. Lähetä lyhyt positiivinen kuvaus yhdestä pelistä. Tavallinen suositus riittää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Din vän har en anledning att välja spelet.",
+              "fi": "Ystävälläsi on syy valita peli."
+            },
+            "specific": {
+              "En rolig film": {
+                "sv": "Det rekommenderar en annan aktivitet.",
+                "fi": "Se suosittelee erilaista toimintaa."
+              }
+            },
+            "otherValidForm": {
+              "Ett rolig spel": {
+                "sv": "Spelet och dess lockelse är tydliga. För den lärda blanketten säga ett roligt spel.",
+                "fi": "Peli ja sen vetovoima ovat selvät. Opetussa lomakkeessa lukee ett roligt spel."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.leisure-plans.count-the-options": {
+          "[\"sv-spel-30ff2093\",\"ett spel\",\"game to play\"]": {
+            "sv": "spel att spela",
+            "fi": "peliä pelataan"
+          },
+          "[\"sv-spela-1cf35f62\",\"spela\",\"to play a game\"]": {
+            "sv": "för att spela ett spel",
+            "fi": "pelata peliä"
+          },
+          "[\"sv-film-a71ce3f1\",\"en film\",\"film as an interest or a particular movie\"]": {
+            "sv": "film som ett intresse eller en viss film",
+            "fi": "elokuva kiinnostavana tai tietynlaisena elokuvana"
+          },
+          "[\"sv-film-a71ce3f1\",\"filmer\",\"film as an interest or a particular movie\"]": {
+            "sv": "film som ett intresse eller en viss film",
+            "fi": "elokuva kiinnostavana tai tietynlaisena elokuvana"
+          }
+        },
+        "step.leisure-plans.describe-one-option": {
+          "[\"grammar.adjective-before-a-familiar-noun\",\"en rolig film / ett roligt spel / två roliga filmer\",\"a fun film / a fun game / two fun films\"]": {
+            "sv": "en rolig film / ett roligt spel / två roliga filmer",
+            "fi": "hauska elokuva / hauska peli / kaksi hauskaa elokuvaa"
+          },
+          "[\"sv-rolig-2bd011d5\",\"rolig\",\"fun, describing a film or game\"]": {
+            "sv": "roligt, som beskriver en film eller ett spel",
+            "fi": "hauskaa, kuvaa elokuvaa tai peliä"
+          },
+          "[\"sv-rolig-2bd011d5\",\"roligt\",\"fun, describing a film or game\"]": {
+            "sv": "roligt, som beskriver en film eller ett spel",
+            "fi": "hauskaa, kuvaa elokuvaa tai peliä"
+          }
+        },
+        "step.leisure-plans.describe-more-than-one": {
+          "[\"sv-rolig-2bd011d5\",\"roliga\",\"fun, describing a film or game\"]": {
+            "sv": "roligt, som beskriver en film eller ett spel",
+            "fi": "hauskaa, kuvaa elokuvaa tai peliä"
+          }
+        },
+        "step.leisure-plans.read-a-new-listing": {
+          "[\"sv-ny-435a3e4f\",\"ny\",\"new, of an activity or programme\"]": {
+            "sv": "ny verksamhet eller nytt program",
+            "fi": "uusi, jokin toiminto tai ohjelma"
+          },
+          "[\"sv-program-a9263305\",\"ett program\",\"programme of events\"]": {
+            "sv": "Program för evenemang",
+            "fi": "tapahtumaohjelma"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.leisure-plans.compare-usual-evenings": {
+      "title": {
+        "sv": "Säg hur ofta du gör något",
+        "fi": "Sano, kuinka usein teet jotain"
+      },
+      "objective": {
+        "sv": "Ge en vän en bild av en vanlig vecka så att de kan föreslå en förändring.",
+        "fi": "Anna ystävälle tavallisen viikon kuva, jotta hän voi ehdottaa muutosta."
+      },
+      "completion": {
+        "sv": "Du övade på att beskriva hur ofta du gör något.",
+        "fi": "Harjoittelit kuvailemaan, kuinka usein teet jotain."
+      },
+      "nextRetrieval": {
+        "sv": "Jämför en vanlig kväll med en bestämd plan i 6.4 och en tidigare rutin i 7.3.",
+        "fi": "Vertaa tavallista iltaa lopulliseen suunnitelmaan 6.4. ja aiempaan rutiiniin 7.3."
+      },
+      "blocks": {
+        "step.leisure-plans.an-evening-calendar": {
+          "an-evening-calendar": {
+            "text": {
+              "sv": "**En kväll** är en kväll. **På kvällen** (en kväll) levereras som en hel tid uttryck. **Ofta** betyder på många. **Ibland** betyder och ibland. Liv läser de flesta kvällar men spelar bara ett spel från tid till annan. Hennes not **Jag går till jobbet på kvällen** betyder att jag går till jobbet på kvällen.",
+              "fi": "**En kväll** on ilta. **På kvällen** (in the illassa) esitetään koko ajan ilmaisuna. **Takaisin ** tarkoittaa usein. **Ibland** tarkoittaa joskus iltaisin. Liv lukee useimpia iltoja, mutta pelaa peliä vain silloin tällöin. Hänen muistiinpanonsa **Jag går till jobbet på kvällen** tarkoittaa, että kävelen illalla töihin."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**En kväll** is an evening. **På kvällen** ( {{901}} ) is supplied as a whole time expression. **Ofta** means {{902}} . **Ibland** means {{903}} . Liv reads most evenings but plays a game only from time to time. Her note **Jag går till jobbet på kvällen** means {{904}} .",
+                "sv": "**En kväll** är en kväll. **På kvällen** ( {{901}} ) levereras som en hel tid uttryck. **Ofta** betyder {{902}} . **Ibland** betyder {{903}} . Liv läser de flesta kvällar men spelar ett spel endast då och då. Hennes not **Jag går till jobbet på kvällen** betyder {{904}} .",
+                "fi": "**En kväll** on ilta. **På kvällen** ( {{901}} ) toimitetaan koko ajan. **Osta** tarkoittaa {{902}} . **Ibland** tarkoittaa {{903}} . Liv lukee useimpia iltoja mutta pelaa peliä vain silloin tällöin. Hänen muistiinpanonsa **Jag går till jobbet på kvällen** tarkoittaa {{904}} ."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "in the evening",
+                  "fi": "illalla"
+                },
+                "902": {
+                  "en": "often",
+                  "fi": "usein"
+                },
+                "903": {
+                  "en": "sometimes",
+                  "fi": "joskus"
+                },
+                "904": {
+                  "en": "I walk to work in the evening",
+                  "fi": "kävelen illalla töihin"
+                }
+              }
+            }
+          }
+        },
+        "step.leisure-plans.three-evening-actions": {
+          "three-evening-actions": {
+            "text": {
+              "sv": "Använd **läser** i **Jag läser ofta** (som jag ofta läser). Jämför **läsa → läser**, **spela → spelar**, **simma → simmar**. **Jag spelar ibland** betyder och jag spelar ibland. **Jag simmar ofta** betyder att jag ofta simmar. Lär dig varje nuvarande form för sin egen handling.",
+              "fi": "Käytä **läser** in **Jag läser ofta** (luen usein **läsa → läser**, **spela → spelar**, **simma → simmar**. **Jag spelar ibland** tarkoittaa, että pelaan joskus. **Jag simmar ofta** tarkoittaa, että olen usein uinut. Opi jokainen tämänhetkinen muoto oman toimintansa."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "Use **läser** in **Jag läser ofta** ( {{901}} ). Compare **läsa → läser**, **spela → spelar**, **simma → simmar**. **Jag spelar ibland** means {{902}} . **Jag simmar ofta** means {{903}} . Learn each present form for its own action.",
+                "sv": "Använd **läser** i **Jag läser ofta** ( {{901}} ). Jämför **läsa → läser**, **spela → spelar**, **simma → simmar**. **Jag spelar ibland** betyder {{902}} . **Jag simmar ofta** betyder {{903}} . Lär dig varje form för sin egen handling.",
+                "fi": "Käytä **läser** kohdassa **Jag läser ofta** ( {{901}} ). Vertaa **läsa → läser**, **spela → spelar**, **simma → simmar**. **Jag spelar ibland** tarkoittaa {{902}} . **Jag simmar ofta** tarkoittaa {{903}} . Opi jokainen nykyinen lomake omaa toimintaa varten."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "I often read",
+                  "fi": "Luen usein"
+                },
+                "902": {
+                  "en": "I play sometimes",
+                  "fi": "Pelaan joskus"
+                },
+                "903": {
+                  "en": "I often swim",
+                  "fi": "Uin usein"
+                }
+              }
+            }
+          }
+        },
+        "step.leisure-plans.always-or-seldom": {
+          "always-or-seldom": {
+            "text": {
+              "sv": "**Jag läser alltid på kvällen** betyder att jag alltid läser på kvällen. **Jag spelar sällan** betyder \"jag spelar sällan\". Jämför en regelbunden del av varje kväll med något som nästan aldrig händer.",
+              "fi": "**Jag läser alltid på kvällen** tarkoittaa, että luen aina illalla. **Jag spelar sällan** tarkoittaa, että pelaan harvoin. Vertaa säännöllisesti joka ilta johonkin, mitä tuskin koskaan tapahtuu."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Jag läser alltid på kvällen** means {{901}} . **Jag spelar sällan** means {{902}} . Compare a regular part of every evening with something that hardly ever happens.",
+                "sv": "**Jag läser alltid på kvällen** betyder {{901}} . **Jag spelar sällan** betyder {{902}} . Jämför en regelbunden del av varje kväll med något som nästan aldrig händer.",
+                "fi": "**Jag läser alltid på kvällen** tarkoittaa {{901}} . **Jag spelar sällan** tarkoittaa {{902}} . Vertaile säännöllisesti joka ilta johonkin, mitä tuskin koskaan tapahtuu."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "I always read in the evening",
+                  "fi": "Luen aina illalla"
+                },
+                "902": {
+                  "en": "I seldom play",
+                  "fi": "Pelaan harvoin"
+                }
+              }
+            }
+          }
+        },
+        "step.leisure-plans.start-with-how-often": {
+          "start-with-how-often": {
+            "text": {
+              "sv": "**Jag spelar ibland. Ibland spelar jag.** Båda beskriver samma vana. Om du leder med *ibland*, kommer åtgärden nästa och sedan personen, som i en tid-första tidtabellspost. Använd antingen för att berätta för en vän om din vecka.",
+              "fi": "**Jag spelar ibland. Ibland spelar jag.** kuvaa molemmat samaa tapaa. Jos johdat *iblandilla*, toiminta tulee seuraavaksi ja sitten henkilö, kuten aika-ajoissa ensimmäisessä aikataulussa. Käytä jompaakumpaa tilausta kertoaksesi ystävälle viikostasi."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.leisure-plans.read-the-evening-diaries": {
+          "instruction": {
+            "sv": "Vem gör vad? Matcha varje persons linje till aktiviteten.",
+            "fi": "Kuka tekee mitäkin? Match kunkin henkilön linjan toimintaan."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "verbet talar om aktiviteten; det sista ordet talar om för dig hur ofta.",
+              "fi": "Verbi kertoo toiminnan, viimeinen sana kertoo, kuinka usein."
+            },
+            "notSure": {
+              "sv": "A–y, b–z, c–x",
+              "fi": "a–y, b–z, c–x"
+            }
+          },
+          "pairs": {
+            "a": {
+              "rightText": {
+                "sv": "att spela ett spel",
+                "fi": "pelaaminen peliä"
+              },
+              "feedback": {
+                "sv": "Jag leker.",
+                "fi": "pelaaminen."
+              }
+            },
+            "b": {
+              "rightText": {
+                "sv": "läsning",
+                "fi": "lukemista"
+              },
+              "feedback": {
+                "sv": "Läser.",
+                "fi": "lukemista."
+              }
+            },
+            "c": {
+              "feedback": {
+                "sv": "Simma.",
+                "fi": "uinti."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.unpack-the-swimmers-note": {
+          "instruction": {
+            "sv": "Lo säger **Jag simmar sällan**. Liv säger **Jag simmar alltid på fredagskvällar** ( *på fredagskvällar* levereras som på fredag kvällar). Vem beskriver en vanlig fredag simning?",
+            "fi": "Lo sanoo **Jag simmar sällan**. Liv sanoo **Jag simmar alltid på fredagskvällar** ( *på fredagskvällar* toimitetaan perjantai-iltaisin). Kuka kuvailee tavallista perjantai-uintia?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Liv beskriver varje fredagskväll.",
+              "fi": "Liv kuvailee joka perjantai-iltaa. Lo ui harvoin."
+            },
+            "specific": {
+              "a": {
+                "sv": "Sällan betyder att det händer sällan.",
+                "fi": "Sällan tarkoittaa, että niin käy harvoin."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.describe-a-game-routine": {
+          "instruction": {
+            "sv": "Börja med personen och säg \"jag spelar ibland\".",
+            "fi": "Aloita henkilöstä ja sano: \"Joskus pelaan.\""
+          },
+          "feedback": {
+            "correct": {
+              "sv": "I denna person-första rad följer frekvensordet handlingen.",
+              "fi": "Tällä henkilö-ensilinjalla taajuussana seuraa toimintaa."
+            },
+            "other": {
+              "sv": "Sätt spear efter Jag i detta uttalande.",
+              "fi": "Pane Jagin perään spelar tähän lausuntoon."
+            }
+          },
+          "cue": {
+            "english": "I sometimes play",
+            "finnish": "Pelaan joskus.",
+            "instructionEnglish": "Start with the person and say the cue."
+          },
+          "cueInstruction": {
+            "sv": "Börja med personen och bygg meningen i ledtråden.",
+            "fi": "Aloita henkilöstä ja muodosta vihjeen mukainen lause."
+          }
+        },
+        "ex.leisure-plans.bring-sometimes-forward": {
+          "instruction": {
+            "sv": "Behåll samma person, aktivitet och frekvens. Skriv om meningen som börjar med frekvensordet.",
+            "fi": "Pidä sama henkilö, toiminta ja taajuus. Kirjoita lause uudelleen, joka alkaa taajuussanalla."
+          },
+          "preserve": {
+            "sv": "Behåll högtalaren, aktiviteten och frekvensen.",
+            "fi": "Pidä kaiutin, toiminta ja taajuus."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ibland tar första plats och spear kommer nästa.",
+              "fi": "Ibland ottaa ensimmäisen sijan ja spelari tulee seuraavaksi."
+            },
+            "specific": {
+              "Ibland jag spelar": {
+                "sv": "Behåll [Ibland] [spelar] [jag].",
+                "fi": "Pidä [Ibland] [pilkku] [jag]."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.label-an-evening": {
+          "instruction": {
+            "sv": "Din dagbok delar upp varje dag i morgon och kväll. Etikettera kvällens bild på kvällen med dess artikel.",
+            "fi": "Päiväkirjasi jakautuu joka päivä aamuun ja iltaan. Merkitse iltakuva artikkelillaan."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En kväll nämner en kväll.",
+              "fi": "En kväll nimeää eräänä iltana."
+            },
+            "specific": {
+              "På kvällen": {
+                "sv": "Det säger när något händer. För etiketten använd en kväll.",
+                "fi": "Se kertoo, milloin jotain tapahtuu."
+              }
+            }
+          },
+          "cue": {
+            "english": "an evening",
+            "finnish": "ilta",
+            "instructionEnglish": "Your diary divides each day into morning and evening. Label the evening picture the cue with its article."
+          },
+          "cueInstruction": {
+            "sv": "Dagboken skiljer på morgon och kväll. Skriv etiketten för kvällsbilden på svenska. Ta med artikeln.",
+            "fi": "Päiväkirja erottaa aamun ja illan. Kirjoita iltakuvan nimilappu ruotsiksi. Muista artikkeli."
+          }
+        },
+        "ex.leisure-plans.describe-your-swims": {
+          "instruction": {
+            "sv": "Din dagbok beskriver simning som något du ofta gör. Berätta för en vän i en mening, med hjälp av den nuvarande formen av “swim”.",
+            "fi": "Päiväkirjasi kuvaa uimista usein. Sano ystävälle lauseella “swim”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Din vän vet hur ofta du simmar.",
+              "fi": "Ystäväsi tietää, kuinka säännöllisesti uit."
+            },
+            "specific": {
+              "Jag simma ofta": {
+                "sv": "Använd simmar för det du gör.",
+                "fi": "Käytä Simmaria työssäsi."
+              },
+              "Jag simmar ibland": {
+                "sv": "Det ger en annan frekvens.",
+                "fi": "Se antaa erilaisen taajuuden."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.leisure-plans.describe-the-game-nights": {
+          "instruction": {
+            "sv": "Du spelar spel då och då. Skriv en kort svensk mening med det lärda ordet för “sometimes” och den nuvarande formen av “play”.",
+            "fi": "Pelaat pelejä silloin tällöin. Kirjoita lyhyt ruotsinkielinen lause käyttäen opetettua sanaa “sometimes” ja nykyistä muotoa “play”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du har beskrivit dina enstaka spelkvällar.",
+              "fi": "Olet kuvannut satunnaisia peli-iltojasi."
+            },
+            "specific": {
+              "Jag spela ibland": {
+                "sv": "Behåll ibland och ändra verbet till spel.",
+                "fi": "Pidä ibland ja vaihda verbi spelariksi."
+              },
+              "Alltid": {
+                "sv": "Det skulle betyda varje gång.",
+                "fi": "Se tarkoittaisi joka kerta."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.leisure-plans.read-your-new-week": {
+          "instruction": {
+            "sv": "En ny vecka hemma visas nedan. Mönstret är typiskt för dig. En vän frågar vad du ofta gör på kvällarna. Svara med aktiviteten och dess frekvens i en svensk mening.",
+            "fi": "Alla näkyy uusi kotiviikko. Malli on tyypillinen sinulle. Ystävä kysyy, mitä teet usein iltaisin. Vastaa aktiivisuudella ja sen taajuudella ruotsalaisella lauseella."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Din vän kan föreslå en kväll som passar din läsvanor.",
+              "fi": "Ystäväsi voi ehdottaa lukutottumukseen sopivaa iltaa."
+            },
+            "specific": {
+              "Jag läser ibland": {
+                "sv": "Du läser de flesta kvällar här.",
+                "fi": "Luet suurimman osan illoista täällä."
+              },
+              "Jag läsa ofta": {
+                "sv": "Använd läser för din rutin.",
+                "fi": "Käytä läser rutiineihin."
+              },
+              "Film as the frequent activity": {
+                "sv": "Boken markerar de flesta kvällar.",
+                "fi": "Kirja merkitsee useimpia iltoja."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.leisure-plans.an-evening-calendar": {
+          "[\"sv-ofta-8b49fcb5\",\"ofta\",\"often\"]": {
+            "sv": "ofta",
+            "fi": "usein"
+          },
+          "[\"sv-ibland-5106795c\",\"ibland\",\"sometimes\"]": {
+            "sv": "ibland",
+            "fi": "joskus"
+          },
+          "[\"sv-kvall-156bfd99\",\"en kväll\",\"evening\"]": {
+            "sv": "kväll",
+            "fi": "ilta"
+          }
+        },
+        "step.leisure-plans.three-evening-actions": {
+          "[\"grammar.describe-activity-frequency\",\"Jag läser ofta.\",\"I often read.\"]": {
+            "sv": "Jag läser ofta.",
+            "fi": "Luen usein."
+          },
+          "[\"sv-spela-1cf35f62\",\"spelar\",\"to play a game\"]": {
+            "sv": "för att spela ett spel",
+            "fi": "pelata peliä"
+          },
+          "[\"sv-lasa-a5bf0e46\",\"läser\",\"to read for leisure\"]": {
+            "sv": "att läsa för fritid",
+            "fi": "lue vapaa-ajalle"
+          },
+          "[\"sv-simma-ed58425a\",\"simmar\",\"to swim\"]": {
+            "sv": "för att simma",
+            "fi": "uimaan"
+          }
+        },
+        "step.leisure-plans.always-or-seldom": {
+          "[\"sv-sallan-fabef357\",\"sällan\",\"seldom\"]": {
+            "sv": "sällan",
+            "fi": "harvoin"
+          },
+          "[\"sv-alltid-9c25a34c\",\"alltid\",\"always\"]": {
+            "sv": "alltid",
+            "fi": "aina"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.leisure-plans.suggest-a-plan": {
+      "title": {
+        "sv": "Föreslå en tid och aktivitet",
+        "fi": "Ehdota aikaa ja aktiivisuutta"
+      },
+      "objective": {
+        "sv": "Gör ett gemensamt intresse och en ledig kväll till en konkret plan.",
+        "fi": "Muuta yhteinen kiinnostus ja vapaa ilta konkreettiseksi suunnitelmaksi."
+      },
+      "completion": {
+        "sv": "Du övade på att skapa en plan och välja dag och tid.",
+        "fi": "Harjoittelit suunnitelman laatimista ja päivän ja ajan valintaa."
+      },
+      "nextRetrieval": {
+        "sv": "Använd planens redogörelse eller ett kort förslag när du förhandlar om de två kalendrarna i 6.5.",
+        "fi": "Käytä suunnitelmaa tai lyhyttä ehdotusta, kun neuvottelet kahdesta kalenterista 6.5."
+      },
+      "blocks": {
+        "step.leisure-plans.two-days-to-meet": {
+          "two-days-to-meet": {
+            "text": {
+              "sv": "**Fredag** är fredag och **lördag** är lördag. **Jag är ledig på lördag** betyder \"jag är ledig på lördagen\". Här *ledig* talar om för din partner att du är tillgänglig att träffa. Skriv veckodag namn med en mindre bokstäver inuti en mening.",
+              "fi": "**Fredag** on perjantai ja **lördag** on lauantai. **Jag är ledig på lördag** tarkoittaa, että olet vapaa lauantaina. Tässä *ledig* kertoo kumppanillesi, että voit tavata. Kirjoita arkipäivän nimet pienellä kirjaimella lauseen sisällä."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Fredag** is Friday and **lördag** is Saturday. **Jag är ledig på lördag** means {{901}} . Here *ledig* tells your partner you are available to meet. Write weekday names with a lower-case letter inside a sentence.",
+                "sv": "**Fredag** är fredag och **lördag** är lördag. **Jag är ledig på lördag** betyder {{901}} . Här *ledig* berättar för din partner att du är tillgänglig att träffa. Skriv veckodag namn med en mindre bokstäver inuti en mening.",
+                "fi": "**Fredag** on perjantai ja **lördag** on lauantai. **Jag är ledig på lördag** tarkoittaa {{901}} . Tässä *ledig* kertoo kumppanillesi, että voit tavata. Kirjoita arkipäivän nimet pienellä kirjaimella lauseen sisällä."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "I’m free on Saturday",
+                  "fi": "Olen vapaa lauantaina"
+                }
+              }
+            }
+          }
+        },
+        "step.leisure-plans.tell-a-friend-the-plan": {
+          "tell-a-friend-the-plan": {
+            "text": {
+              "sv": "**Jag läser ofta** beskriver en vana. **Jag ska läsa i kväll** betyder att jag planerar att läsa ikväll. För en avsikt som denna användning **ska** följt direkt av grundåtgärden. **Vi ska se en film på fredag** betyder och vi kommer att titta på en film på fredag. Du träffade *se* på biokortet.",
+              "fi": "**Jag läser ofta** kuvaa tapaa. **Jag ska läsa i kväll** tarkoittaa, että aion lukea tänä iltana. Tämänkaltaista tarkoitusta varten **ska** seurasi suoraan pohjan toiminta. **Vi ska se en film på fredag** tarkoittaa, että aiomme katsoa elokuvan perjantaina. Tapasit *se* elokuvakortilla."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Jag läser ofta** describes a habit. **Jag ska läsa i kväll** means {{901}} . For an intention like this use **ska** followed directly by the base action. **Vi ska se en film på fredag** means {{902}} . You met *se* on the cinema card.",
+                "sv": "**Jag läser ofta** beskriver en vana. **Jag ska läsa i kväll** betyder {{901}} . För en avsikt som denna användning **ska** följt direkt av grundåtgärden. **Vi ska se en film på fredag** betyder {{902}} . Du träffade *se* på biokortet.",
+                "fi": "**Jag läser ofta** kuvaa tapaa. **Jag ska läsa i kväll** tarkoittaa {{901}} . Tällaiseen tarkoitukseen **ska**, jota seuraa suoraan perustoiminta. **Vi ska se en film på fredag** tarkoittaa {{902}} . Tapasit *se* elokuvakortilla."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "I plan to read tonight",
+                  "fi": "Aion lukea tänä iltana"
+                },
+                "902": {
+                  "en": "We’re going to watch a film on Friday",
+                  "fi": "Me aiomme katsoa elokuvan perjantaina"
+                }
+              }
+            }
+          }
+        },
+        "step.leisure-plans.invite-someone-along": {
+          "invite-someone-along": {
+            "text": {
+              "sv": "**Vill du följa med?** betyder \"vill du följa med?\"Lär dig det som en inbjudan. **Kanske** betyder \"kanske\". **Vi kan gå tillsammans** betyder \"Vi kan gå tillsammans\". Någon som säger \"kanske\" har fortfarande kvar att bekräfta. En vän kan också föreslå **Ska vi se en film?** (ska vi titta på en film?\") Hela detta förslag är tillgängligt om du vill.",
+              "fi": "**Vill du följa med?** tarkoittaa, että haluaisitko tulla mukaan? Opi se yhtenä kutsuna. **Kanske** tarkoittaa \"ehkä\". **Vi kan gå tillsammans** tarkoittaa, että voimme mennä yhdessä. Joku, joka sanoo *kanske* on vielä vahvistettava. Ystävä voi myös ehdottaa **Ska vi se en film?**' (katsomme elokuvan?) Tämä koko ehdotus on saatavilla, jos haluat."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Vill du följa med?** means {{901}} Learn it as one invitation. **Kanske** means {{902}} . **Vi kan gå tillsammans** means {{903}} . Someone who says *kanske* has still to confirm. A friend can also suggest **Ska vi se en film?** ( {{904}} ). This whole suggestion is available if you want it.",
+                "sv": "**Vill du följa med?** betyder {{901}} Lär dig det som en inbjudan. **Kanske** betyder {{902}} . **Vi kan gå tillsammans** betyder {{903}} . Någon som säger *kanske* har fortfarande att bekräfta. En vän kan också föreslå **Ska vi se en film?** ( {{904}} ).",
+                "fi": "**Vill du följa med?** tarkoittaa {{901}} Opettele se yhtenä kutsuna. **Kanske** tarkoittaa {{902}} . **Vi kan gå tillsammans** tarkoittaa {{903}} . Henkilö, joka sanoo *kanske*:n olevan vielä vahvistamatta. Ystävä voi myös ehdottaa **Ska vi se en film?** ( {{904}} ). Koko ehdotus on saatavilla, jos haluat."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "Would you like to come along?",
+                  "fi": "Haluaisitko tulla mukaan?"
+                },
+                "902": {
+                  "en": "maybe",
+                  "fi": "ehkä"
+                },
+                "903": {
+                  "en": "We can go together",
+                  "fi": "Voimme mennä yhdessä"
+                },
+                "904": {
+                  "en": "Shall we watch a film?",
+                  "fi": "Katsotaanko elokuva?"
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.leisure-plans.choose-the-programme": {
+          "instruction": {
+            "sv": "En värd erbjuder **ett program** för kvällen. Vad kan du använda den till i detta samtal?",
+            "fi": "Isäntä tarjoaa illaksi **ett program**. Mihin voit käyttää sitä tässä keskustelussa?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Kontroll av vilka verksamheter som är på",
+              "fi": "Toimien tarkastaminen"
+            },
+            "b": {
+              "sv": "Bevisa att du redan har betalat",
+              "fi": "Osoittaa, että olet jo maksanut"
+            },
+            "c": {
+              "sv": "Namnge den vän du kommer att träffa",
+              "fi": "Ystävän nimeäminen, jonka tapaat"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Här ett programmet listar de evenemang som erbjuds.",
+              "fi": "Tässä ett ohjelma listaa tarjolla olevat tapahtumat."
+            },
+            "notSure": {
+              "sv": "Kontroll av vilka verksamheter som är på",
+              "fi": "Toimien tarkastaminen"
+            },
+            "specific": {
+              "b": {
+                "sv": "Ett kvitto eller en biljett tjänar ett annat syfte.",
+                "fi": "Kuitti tai lippu palvelee eri tarkoitusta."
+              },
+              "c": {
+                "sv": "Programmet ger aktiviteter och tider.",
+                "fi": "Ohjelma antaa aktiviteetteja ja aikoja."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.choose-the-free-evening": {
+          "instruction": {
+            "sv": "Bo skriver **Jag kan inte på fredag, men jag är ledig på lördag**. Vilken kväll kan du erbjuda Bo?",
+            "fi": "Bo kirjoittaa **Jag kan inte på fredag, men jag är ledig på lördag**. Minkä illan voit tarjota Bolle?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Fredag",
+              "fi": "Perjantai"
+            },
+            "b": {
+              "sv": "Lördag",
+              "fi": "Lauantai"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Bo är ledig på lördag.",
+              "fi": "Bo on vapaa lauantaina."
+            },
+            "notSure": {
+              "sv": "Lördag",
+              "fi": "Lauantai"
+            },
+            "specific": {
+              "a": {
+                "sv": "Kan inte utesluta fredag.",
+                "fi": "Kan Inte sulkee pois perjantain."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.find-the-planned-activity": {
+          "instruction": {
+            "sv": "Den första raden säger **Jag läser ofta**. Nästa säger **Jag ska se en film i kväll**. Vilket evenemang har talaren planerat för ikväll?",
+            "fi": "Ensimmäisessä rivissä lukee **Jag läser ofta**. Seuraavassa sanotaan **Jag ska se en film i kväll**. Mihin tapahtumaan puhuja on suunnitellut illan?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Att läsa en bok",
+              "fi": "Kirjan lukeminen"
+            },
+            "b": {
+              "sv": "Tittar på en film",
+              "fi": "Elokuvan katsominen"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ska se namnge filmplanen.",
+              "fi": "Ska se nimeää elokuvasuunnitelman."
+            },
+            "notSure": {
+              "sv": "Tittar på en film",
+              "fi": "Elokuvan katsominen"
+            },
+            "specific": {
+              "a": {
+                "sv": "Den första raden visar den vanliga aktiviteten.",
+                "fi": "Ensimmäinen rivi kertoo tavallisesta toiminnasta."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.assemble-a-weekend-plan": {
+          "instruction": {
+            "sv": "Berätta för din vän att ni två planerar att titta på en film på lördag. Börja med “we”. Håll filmaktiviteten och daggruppen intakt.",
+            "fi": "Kerro ystävällesi, että aiot katsoa elokuvan lauantaina. Aloita “we”. Pidä elokuvatoiminta ja päiväryhmä ennallaan."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ska bär på avsikten och namnger handlingen.",
+              "fi": "Ska kantaa aikomuksen ja nimeää toiminnan."
+            },
+            "other": {
+              "sv": "Efter Vi, använd ska följt av se en film.",
+              "fi": "Vi:n jälkeen käytä ska:ta ja sen jälkeen se fi fi film."
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.leisure-plans.swap-the-outing": {
+          "instruction": {
+            "sv": "Håll två personer och fredag. Ändra sin plan från att spela ett spel till att titta på en film. Använd aktivitetsgruppen se en film.",
+            "fi": "Pidä kaksi ihmistä ja perjantai. Muuta heidän suunnitelmansa pelaamisesta elokuvan katsomiseen. Käytä aktiviteettiryhmä se fi fi fi."
+          },
+          "preserve": {
+            "sv": "Behåll de två personerna och fredag.",
+            "fi": "Pidä kaksi ihmistä ja perjantai."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du ändrade på aktiviteten medan du behöll Ska och dagen.",
+              "fi": "Muutit toimintaa pitämällä skaa ja päivää."
+            },
+            "specific": {
+              "Vi ska ser": {
+                "sv": "Efter ska använda se.",
+                "fi": "Kun ska käyttää se."
+              },
+              "Vi ska spela en film": {
+                "sv": "För att se en film, använd se en film.",
+                "fi": "Katsoaksesi elokuvan, käytä se fi fi fi film."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.read-the-response": {
+          "instruction": {
+            "sv": "Din vän svarar **Kanske. Vi kan gå tillsammans.** Hur fast är arrangemanget?",
+            "fi": "Ystäväsi vastaa **Kanske. Vi kan gå tillsammans.** Kuinka luja järjestely on?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Ni ska definitivt gå tillsammans.",
+              "fi": "Te lähdette ehdottomasti yhdessä."
+            },
+            "b": {
+              "sv": "Att gå samman är möjligt och ännu inte bekräftat",
+              "fi": "Yhdessä kulkeminen on mahdollista ja vielä vahvistettavaa"
+            },
+            "c": {
+              "sv": "Din vän vill åka ensam.",
+              "fi": "Ystäväsi haluaa mennä yksin"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kanske lämnar det öppet. Tillsammans beskriver att gå tillsammans.",
+              "fi": "Kanske jättää sen auki. Tillsammans kuvailee yhteiskuvaa."
+            },
+            "notSure": {
+              "sv": "Att gå samman är möjligt och ännu inte bekräftat",
+              "fi": "Yhdessä kulkeminen on mahdollista ja vielä vahvistettavaa"
+            },
+            "specific": {
+              "a": {
+                "sv": "Kanske fortfarande behöver ett beslut.",
+                "fi": "Ehkä päätös on vielä tehtävä."
+              },
+              "c": {
+                "sv": "Tillsammans betyder tillsammans.",
+                "fi": "Tillsammans tarkoittaa yhdessä."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.ask-when-it-starts": {
+          "instruction": {
+            "sv": "Kulturcentret har skickat **ett program** (ett evenemangsprogram) för **film och musik**. Din vän kör musiksessionen och starten saknas. Fråga din vän när de börjar. Du använder svaret för att välja en session.",
+            "fi": "Kulttuurikeskus on lähettänyt **ett program** (tapahtumaohjelma) **film och musik**:lle. Ystäväsi pyörittää musiikkisessiota ja alku puuttuu. Kysy ystävältäsi, kun he aloittavat. Käytät vastausta istunnon valintaan."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "De svarar **Klockan åtta**. Du kan använda den starttiden när du gör planer.",
+              "fi": "He vastaavat **Klockan åtta**. Voit käyttää aloitusaikaa suunnitellessasi suunnitelmia."
+            },
+            "specific": {
+              "Var bor du": {
+                "sv": "Du behöver tid. Fråga När börjar du?",
+                "fi": "Kysy När börjar dulta."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.give-your-free-day": {
+          "instruction": {
+            "sv": "En vän föreslår lördag men du kan bara träffas på fredag. Säg till när du är ledig i en hel svensk mening.",
+            "fi": "Ystävä ehdottaa lauantaita, mutta voit tavata vain perjantaina. Sano, kun olet vapaa ruotsinkielisessä lauseessa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Din vän kan flytta utflykten till fredag.",
+              "fi": "Ystäväsi voi siirtää retken perjantaille."
+            },
+            "specific": {
+              "Jag är ledig på lördag": {
+                "sv": "Det ger den otillgängliga dagen.",
+                "fi": "Se antaa vapaapäivän."
+              },
+              "Ledigt": {
+                "sv": "Använd ledig om dig själv här.",
+                "fi": "Käytä ledigiä itsestäsi täällä."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.tell-them-the-new-plan": {
+          "instruction": {
+            "sv": "Du och en vän har beslutat att titta på en film på lördag kl 19.00. Ge en fullständig “we are going to …” uttalande. Inkludera dagen och kvällen timme.",
+            "fi": "Sinä ja eräs ystävä olette päättäneet katsoa elokuvan lauantaina kello 19.00. Antakaa täydellinen “we are going to …” -lausunto, johon sisältyy päivä ja iltatunti."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Din vän känner till aktiviteten, dag och timme.",
+              "fi": "Ystäväsi tietää toiminnan, päivän ja tunnin."
+            },
+            "specific": {
+              "Jag ska se": {
+                "sv": "Gör det till en plan för er båda med vi.",
+                "fi": "Tee suunnitelma teille molemmille Vi:n kanssa."
+              },
+              "Vi ska ser": {
+                "sv": "Planen är klar. Använd se efter ska.",
+                "fi": "Suunnitelma on selvä."
+              },
+              "På fredag": {
+                "sv": "Visningen är på lördag.",
+                "fi": "Näytös on lauantaina."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        }
+      },
+      "senses": {
+        "step.leisure-plans.two-days-to-meet": {
+          "[\"sv-ledig-7f99ae8f\",\"ledig\",\"free, available to meet\"]": {
+            "sv": "gratis, tillgängligt att mötas",
+            "fi": "ilmainen, tavattavissa"
+          },
+          "[\"sv-fredag-60081bb2\",\"fredag\",\"Friday\"]": {
+            "sv": "Fredag",
+            "fi": "Perjantai"
+          },
+          "[\"sv-lordag-269f5713\",\"lördag\",\"Saturday\"]": {
+            "sv": "Lördag",
+            "fi": "Lauantai"
+          }
+        },
+        "step.leisure-plans.tell-a-friend-the-plan": {
+          "[\"phrase.state-a-shared-plan\",\"Vi ska se en film på fredag.\",\"We’re going to watch a film on Friday.\"]": {
+            "sv": "Vi ska se en film på fredag.",
+            "fi": "Menemme katsomaan elokuvaa perjantaina."
+          },
+          "[\"grammar.ska-plus-infinitive\",\"Jag ska läsa.\",\"I’m going to read.\"]": {
+            "sv": "Jag ska läsa.",
+            "fi": "Aion lukea."
+          },
+          "[\"sv-se-1741e600\",\"se\",\"to see or watch a film\"]": {
+            "sv": "för att se eller se en film",
+            "fi": "elokuvan näkemiseen tai katsomiseen"
+          }
+        },
+        "step.leisure-plans.invite-someone-along": {
+          "[\"phrase.invite-someone-along\",\"Vill du följa med?\",\"Would you like to come along?\"]": {
+            "sv": "Vill du följa med?",
+            "fi": "Haluaisitko tulla mukaan?"
+          },
+          "[\"sv-kanske-edb5f084\",\"kanske\",\"maybe, in a reply to a suggestion\"]": {
+            "sv": "kanske, i ett svar på ett förslag",
+            "fi": "ehkä vastauksena ehdotukseen"
+          },
+          "[\"sv-tillsammans-569a5f1d\",\"tillsammans\",\"together with someone\"]": {
+            "sv": "tillsammans med någon",
+            "fi": "yhdessä jonkun kanssa"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.leisure-plans.settle-an-evening": {
+      "title": {
+        "sv": "Kom överens om en kvällsplan",
+        "fi": "Sovitaan iltasuunnitelmasta"
+      },
+      "objective": {
+        "sv": "Föreslå en kväll som passar två personers intressen och tillgänglighet.",
+        "fi": "Ehdota iltaa, joka sopii kahden ihmisen kiinnostuksen kohteisiin ja käytettävyyteen."
+      },
+      "completion": {
+        "sv": "Du övade på att välja och kommunicera en fungerande kvällsplan.",
+        "fi": "Harjoittelit toimivan iltasuunnitelman valitsemista ja välittämistä."
+      },
+      "nextRetrieval": {
+        "sv": "Använd en tidigare plan som utgångspunkt för ett ändrat resultat i 7.4. Återgå till att ordna tid med familjen i Enhet 8.",
+        "fi": "Käytä aiempaa suunnitelmaa lähtökohtana muuttuneelle tulokselle 7.4. Palaa järjestämään aikaa perheen kanssa yksikössä 8."
+      },
+      "blocks": {
+        "step.leisure-plans.two-friends-browse": {
+          "two-friends-browse": {
+            "text": {
+              "sv": "En ny listning säger **Ny film**. På caféet säger Liv **Jag tycker om att läsa. Jag läser alltid på kvällen.** Lo säger **Jag spelar sällan, men jag tycker om film.** Man kan gilla något även om man sällan gör det.",
+              "fi": "Uudessa listauksessa lukee **Ny film**. Kahvilassa Liv sanoo **Jag tycker om att läsa. Jag läser alltid på kvällen.** Lo sanoo **Jag spelar sällan, men jag tycker om film.** Voit pitää jostain, vaikka sitä tekisikin harvoin."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.leisure-plans.describe-a-new-film-night": {
+          "instruction": {
+            "sv": "I morgon vill filmklubben ha en lista på en annan dubbelräkning. Båda filmerna är roliga. Skriv hela det svenska bolaget \"två roliga filmer\".",
+            "fi": "Huomenna elokuvakerho haluaa listauksen erilaisesta tuplalaskusta. Molemmat elokuvat ovat hauskoja. Kirjoita koko ruotsalainen levy-yhtiö kahdesta hauskasta elokuvasta."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Både adjektivet och substantivet passar två filmer.",
+              "fi": "Sekä adjektiivi että substantiivi sopivat kahteen elokuvaan."
+            },
+            "other": {
+              "sv": "Två rolig filmare behåller plural substantivet. Använd roliga för beskrivningen. Två roliga film behåller adjektivet. Använd filmare för substantivet.",
+              "fi": "Två rolig -elokuva pitää monikon substantiivin. Kuvauksessa käytetään roligaa. Två roliga -elokuva pitää adjektiivin. Käytä substantiivia."
+            }
+          },
+          "cue": {
+            "english": "two funny films",
+            "finnish": "kaksi hauskaa elokuvaa",
+            "instructionEnglish": "Tomorrow the film club wants a listing for a different double bill. Both films are funny. Write the whole Swedish label the cue."
+          },
+          "cueInstruction": {
+            "sv": "Filmklubben visar två roliga filmer i morgon. Skriv hela den svenska etiketten enligt ledtråden.",
+            "fi": "Elokuvakerho näyttää huomenna kaksi hauskaa elokuvaa. Kirjoita koko nimilappu ruotsiksi vihjeen mukaan."
+          }
+        },
+        "ex.leisure-plans.read-the-evening-options": {
+          "instruction": {
+            "sv": "Matcha de tre programetiketterna med rätt rekommendation.",
+            "fi": "Soveltuuko kolmen ohjelman etiketit oikeaan suositukseen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Adjektivet och substantivet berättar vilken typ av kväll varje etikett beskriver.",
+              "fi": "Adjektiivi ja substantiivi kertovat, minkälaista iltaa kukin levy-yhtiö kuvailee."
+            },
+            "notSure": {
+              "sv": "I denna bilaga gäller följande definitioner:",
+              "fi": "a–z, b–y, c–x"
+            }
+          },
+          "pairs": {
+            "a": {
+              "rightText": {
+                "sv": "en rolig film",
+                "fi": "hauska elokuva"
+              },
+              "feedback": {
+                "sv": "En rolig film.",
+                "fi": "yksi hauska elokuva."
+              }
+            },
+            "b": {
+              "rightText": {
+                "sv": "ett roligt spel",
+                "fi": "hauska peli"
+              },
+              "feedback": {
+                "sv": "En rolig match.",
+                "fi": "yksi hauska peli."
+              }
+            },
+            "c": {
+              "rightText": {
+                "sv": "två roliga filmer",
+                "fi": "kaksi hauskaa elokuvaa"
+              },
+              "feedback": {
+                "sv": "Två roliga filmer.",
+                "fi": "kaksi hauskaa elokuvaa."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.check-the-usual-choice": {
+          "instruction": {
+            "sv": "En vän skriver **Jag läser ofta, men jag spelar ibland. Kanske kan vi spela tillsammans?** Vilket svar passar meddelandet?",
+            "fi": "Ystävä kirjoittaa **Jag läser ofta, men jag spelar ibland. Kanske kan vi spela tillsammans?** Mikä vastaus sopii viestiin?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Spel är omöjligt",
+              "fi": "Soittaminen on mahdotonta"
+            },
+            "b": {
+              "sv": "Läsning är vanligt och att spela tillsammans är en möjlighet",
+              "fi": "Lukeminen on yleistä ja yhdessä pelaaminen on mahdollista"
+            },
+            "c": {
+              "sv": "Spelet är redan bokat",
+              "fi": "Peli on jo varattu"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ofta beskriver läsning vana. Kanske gör spelet ett förslag.",
+              "fi": "Kanske kuvaa usein lukutottumusta. Kanske tekee pelistä ehdotuksen."
+            },
+            "notSure": {
+              "sv": "Läsning är vanligt och att spela tillsammans är en möjlighet",
+              "fi": "Lukeminen on yleistä ja yhdessä pelaaminen on mahdollista"
+            },
+            "specific": {
+              "a": {
+                "sv": "Ibland tillåter att man leker.",
+                "fi": "Ibland mahdollistaa pelaamisen."
+              },
+              "c": {
+                "sv": "Kanske lämnar den öppen.",
+                "fi": "Kanske jättää sen auki."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.repair-a-missing-hour": {
+          "instruction": {
+            "sv": "Ett meddelande om helgen kom med en timme avskuren. Använd en välbekant svensk begäran för en upprepning.",
+            "fi": "Viikonlopusta tuli viesti, jonka mukaan tunti on poikki. Käytä tuttua ruotsalaista uusintapyyntöä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du kan kolla tiden innan du går med på det.",
+              "fi": "Voit tarkistaa tunnin ennen kuin suostut."
+            },
+            "specific": {
+              "Vill du följa med": {
+                "sv": "Be dem att upprepa de saknade detaljerna.",
+                "fi": "Pyydä jotakuta toistamaan puuttuva yksityiskohta."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.courtyard-common-interest": {
+          "instruction": {
+            "sv": "Vilket intresse nämner båda vännerna egentligen?",
+            "fi": "Minkä kiinnostuksen molemmat ystävät oikeastaan nimeävät?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Filmen visas i båda meddelandena.",
+              "fi": "Elokuva näkyy molemmissa viesteissä."
+            },
+            "specific": {
+              "b": {
+                "sv": "Bara Kim nämner musik.",
+                "fi": "Vain Kim nimeää musiikin."
+              },
+              "c": {
+                "sv": "Endast Lo namn spel.",
+                "fi": "Vain Lo nimeää pelejä."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.courtyard-read-the-calendars": {
+          "instruction": {
+            "sv": "Arrangören erbjuder fredagsvisningen. Kan båda delta?",
+            "fi": "Järjestäjä tarjoaa perjantain näytöksen."
+          },
+          "choices": {
+            "a": {
+              "sv": "Ja, båda gillar det.",
+              "fi": "Kyllä, molemmat pitävät tapahtumasta"
+            },
+            "b": {
+              "sv": "Nej, då kan Han inte komma",
+              "fi": "Ei, Lo ei voi tulla silloin"
+            },
+            "c": {
+              "sv": "Nej, Kim jobbar då.",
+              "fi": "Ei, Kim on silloin töissä."
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Lo utesluter fredag trots att filmen passar båda.",
+              "fi": "Lo sulkee pois perjantain, vaikka elokuva sopii molemmille."
+            },
+            "notSure": {
+              "sv": "Nej, då kan Han inte komma",
+              "fi": "Ei, Lo ei voi tulla silloin"
+            },
+            "specific": {
+              "a": {
+                "sv": "Företräde i sig gör inte dagen tillgänglig.",
+                "fi": "Preference ei yksin tee päivästä vapaampaa."
+              },
+              "c": {
+                "sv": "Kim är ledig på båda dagarna.",
+                "fi": "Kim on vapaa molempina päivinä."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.courtyard-suggest-an-evening": {
+          "instruction": {
+            "sv": "Meddelande Lo med delad aktivitet, dag och starttid du föreslår. Ett kort svenskt förslag räcker.",
+            "fi": "Viesti Lo, jossa on yhteinen aktiviteetti, päivä ja aloitusaika, jota ehdotat. Lyhyt ruotsalaisehdotus riittää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Lördagsfilmen är den som delas ut. Om du namnger dess timme, Lo har också en uttrycklig starttid.",
+              "fi": "Lauantai-elokuva on jaettu retkille. Jos sen ajankohta on nimetty, Lolla on myös selkeä aloitusaika."
+            },
+            "specific": {
+              "Friday film": {
+                "sv": "Rätt intresse, otillgänglig dag.",
+                "fi": "Oikea korko, vapaapäivä."
+              },
+              "Saturday at seven": {
+                "sv": "Det är spelen slot. En lördagsfilm förslag utan timme identifierar visningen här. För att göra tiden explicit, lägga till Klockanta.",
+                "fi": "Se on pelipaikka. Lauantai-elokuvaehdotus, jossa ei ole tuntia, tunnistaa näytöksen tässä. Jotta aika olisi selkeä, lisää klockan åtta."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.courtyard-agree": {
+          "instruction": {
+            "sv": "Lo svarar **Ja, vi kan gå tillsammans!** Vad kan du berätta för arrangören?",
+            "fi": "Lo vastaa **Ja, vi kan gå tillsammans!** Mitä voit kertoa järjestäjälle?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Du väntar fortfarande på att Lo ska bestämma",
+              "fi": "Odotat yhä, että Lo päättää"
+            },
+            "b": {
+              "sv": "Lo vill komma på en annan dag",
+              "fi": "Lo haluaa tulla jonain toisena päivänä"
+            },
+            "c": {
+              "sv": "Ni har gått med på att gå tillsammans.",
+              "fi": "Suostuitte lähtemään yhdessä."
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ja bekräftar förslaget och tillsammans betyder tillsammans.",
+              "fi": "Ja vahvistaa ehdotuksen ja tillsammans tarkoittaa yhdessä."
+            },
+            "notSure": {
+              "sv": "Ni har gått med på att gå tillsammans.",
+              "fi": "Suostuitte lähtemään yhdessä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Kanske skulle lämna den öppen.",
+                "fi": "Kanske jättäisi sen auki."
+              },
+              "b": {
+                "sv": "Lo accepterar planen som just föreslagits.",
+                "fi": "Lo hyväksyy juuri ehdotetun suunnitelman."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.courtyard-write-your-own-intention": {
+          "instruction": {
+            "sv": "En separat fråga om i kväll: du har bestämt dig för att läsa hemma. Berätta för en kollega vad **du** planerar att göra, med hjälp av den undervisade planen konstruktion. “Tonight” levereras som **i kväll**.",
+            "fi": "Erillinen kysymys tästä illasta: olet päättänyt lukea kotona. Kerro kollegallesi, mitä ** aiot tehdä käyttäen opetettua suunnitelmaa. “Tonight” on **i kväll**."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du levererade ska med basåtgärden läsa.",
+              "fi": "Toimitit skalle tukikohdan läsa."
+            },
+            "specific": {
+              "Jag läser hemma i kväll": {
+                "sv": "Detta kan förmedla ett arrangemang. För detta formulär sond använda ska läsa.",
+                "fi": "Tämä voi välittää järjestelyn. Tähän muotoon luotain käyttää ska läsa."
+              },
+              "Jag ska läser": {
+                "sv": "Använd läsa efter ska.",
+                "fi": "Käytä skan jälkeen läsa."
+              },
+              "Jag ska läser hemma i kväll": {
+                "sv": "Använd läsa efter ska.",
+                "fi": "Käytä skan jälkeen läsa."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.leisure-plans.games-common-interest": {
+          "instruction": {
+            "sv": "Vad säger båda vännerna att de gillar?",
+            "fi": "Mistä ystävät pitävät?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Båda namnspelen.",
+              "fi": "Kummankin nimiset pelit."
+            },
+            "specific": {
+              "a": {
+                "sv": "Bara Ina namnger filmer.",
+                "fi": "Vain Ina nimeää elokuvia."
+              },
+              "b": {
+                "sv": "Bara Sam nämner musik.",
+                "fi": "Vain Sam nimeää musiikin."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.games-read-the-calendars": {
+          "instruction": {
+            "sv": "Kan båda gå med i den första fredag spel grupp kl 18.00?",
+            "fi": "Voivatko molemmat liittyä perjantain ensimmäiseen kisaryhmään klo 18.00?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Ja, fredag fungerar för båda",
+              "fi": "Kyllä, perjantai toimii molemmille"
+            },
+            "b": {
+              "sv": "Nej, Ina är gratis endast från 19.00",
+              "fi": "Ei, Ina on vapaa vain 19.00 alkaen"
+            },
+            "c": {
+              "sv": "Nej, Sam kan inte komma på fredag.",
+              "fi": "Ei, Sam ei voi tulla perjantaina"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Deras dag överlappar varandra, men den första starten är för tidig för Ina.",
+              "fi": "Heidän päivänsä on päällekkäinen, mutta ensimmäinen startti on liian aikaista Inalle."
+            },
+            "notSure": {
+              "sv": "Nej, Ina är gratis endast från 19.00",
+              "fi": "Ei, Ina on vapaa vain 19.00 alkaen"
+            },
+            "specific": {
+              "a": {
+                "sv": "Kolla tiden och dagen.",
+                "fi": "Tarkista aika sekä päivä."
+              },
+              "c": {
+                "sv": "Sam uteslöt lördag.",
+                "fi": "Sam sulki pois lauantain."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.games-suggest-an-evening": {
+          "instruction": {
+            "sv": "Skicka in ett svenskt förslag som ger den gemensamma aktiviteten, dag och starttid. En kort inbjudan fungerar.",
+            "fi": "Lähetä Inalle ruotsalainen ehdotus, joka antaa yhteiselle toiminnalle, päivälle ja aloitusajalle. Lyhyt kutsu toimii."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Fredagens spelgrupp på sju passar båda kalendrarna.",
+              "fi": "Perjantain kisaryhmä seitsemältä sopii kumpaankin kalenteriin."
+            },
+            "specific": {
+              "Friday at six": {
+                "sv": "Ina kan inte gå med än.",
+                "fi": "Ina ei voi vielä liittyä."
+              },
+              "Saturday games": {
+                "sv": "Sam kan inte komma då.",
+                "fi": "Sam ei voi tulla silloin."
+              },
+              "Film": {
+                "sv": "Bara Ina nämnde det.",
+                "fi": "Vain Ina nimesi sen kiinnostuksen."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.games-agree": {
+          "instruction": {
+            "sv": "Ina skriver ** Kanske**. Har utflykten blivit överenskommen?",
+            "fi": "Ina kirjoittaa **Kanske**. Onko retki sovittu?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Ja, tiden är nu bokad",
+              "fi": "Kyllä, aika on nyt varattu"
+            },
+            "b": {
+              "sv": "Nej, hon har definitivt avböjt.",
+              "fi": "Hän on ehdottomasti kieltäytynyt."
+            },
+            "c": {
+              "sv": "Hennes svar är fortfarande öppet",
+              "fi": "Hänen vastauksensa on yhä auki"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kanske betyder kanske att du behöver ett definitivt svar.",
+              "fi": "Kanske tarkoittaa ehkä."
+            },
+            "notSure": {
+              "sv": "Hennes svar är fortfarande öppet",
+              "fi": "Hänen vastauksensa on yhä auki"
+            },
+            "specific": {
+              "a": {
+                "sv": "Hon har varken gett ett fast ja eller ett fast nej.",
+                "fi": "Hän ei ole suostunut eikä kieltäytynyt."
+              },
+              "b": {
+                "sv": "Hon har varken gett ett fast ja eller ett fast nej.",
+                "fi": "Hän ei ole suostunut eikä kieltäytynyt."
+              }
+            }
+          }
+        },
+        "ex.leisure-plans.games-state-your-other-intention": {
+          "instruction": {
+            "sv": "Ina följer upp med **Ja, gärna!** ( “Yes, gladly!” ). Spelet är avgjort. Du har också bestämt dig för att simma före fredagsgruppen. I ett separat meddelande, berätta för någon din egen fredag simningsplan med hjälp av den lärade “I am going to …” uttalande.",
+            "fi": "Ina jatkaa: **Ja, gärna!** ( “Yes, gladly!” ). Peli on pelattu, ja olet myös päättänyt uida ennen perjantairyhmää. Kerro erillisessä viestissä oma perjantain uintisuunnitelmasi opetetun “I am going to …” lausunnon avulla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du gav din egen plan med hjälp av ska och basformen simma.",
+              "fi": "Annoit oman suunnitelmasi skan ja tukikohdan avulla."
+            },
+            "specific": {
+              "Vi ska spela": {
+                "sv": "Det upprepar gruppplanen.",
+                "fi": "Tämä toistaa ryhmäsuunnitelman."
+              },
+              "Jag ska simmar": {
+                "sv": "Den nya aktiviteten är klar. Använd simma efter ska.",
+                "fi": "Uusi aktiviteetti on selvää. Käytä skan jälkeen simmaa."
+              },
+              "Jag ska simmar på fredag": {
+                "sv": "Den nya aktiviteten är klar. Använd simma efter ska.",
+                "fi": "Uusi aktiviteetti on selvää. Käytä skan jälkeen simmaa."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        }
+      },
+      "checkpoints": {
+        "step.leisure-plans.agree-on-a-meeting": {
+          "heading": {
+            "sv": "Kom överens om en kvällsplan",
+            "fi": "Sovitaan iltasuunnitelmasta"
+          },
+          "instruction": {
+            "sv": "Läs de två meddelandena, kontrollera programmet och skicka ett fungerande förslag. Bekräfta sedan beslutet i ett separat meddelande.",
+            "fi": "Lue kaksi kaveriviestiä, tarkista ohjelma ja lähetä toimiva ehdotus ja vahvista päätös erillisessä viestissä."
+          },
+          "routes": {
+            "cinema-courtyard": {
+              "sv": "Filmgård",
+              "fi": "Elokuvapiha"
+            },
+            "games-cafe": {
+              "sv": "Spelcafé",
+              "fi": "Pelikahvila"
+            }
+          },
+          "facts": {
+            "ex.leisure-plans.games-common-interest": {
+              "sv": "Du är Sam. Sam: **Jag tycker om spel och musik. Jag kan inte på lördag.** Ina: **Jag tycker om spel och film. Jag är ledig på fredag och lördag.** På fredag Sam är gratis från 18.00 och Ina från 19.00. Caféet erbjuder fredag spel 18.00 och 19.00, fredag film 20.00 och lördag spel 20.00. Varje grupp börjar tillsammans vid den angivna tiden.",
+              "fi": "Olet Sam. Sam: **Jag tycker om spel och musik. Jag kan inte på lördag.** Ina: **Jag tycker om spel och film. Jag är ledig på fredag och lördag.** Perjantaina Sam on vapaa kello 18.00 ja Ina kello 19.00. Kahvila tarjoaa perjantain pelejä kello 18.00 ja 19.00, perjantain filmejä kello 20.00 ja lauantain pelejä kello 20.00. Jokainen ryhmä aloittaa yhdessä aikataulun mukaisesti."
+            }
+          }
+        }
+      }
+    }
+  },
+  "references": {
+    "phrase.share-an-interest": {
+      "meaning": {
+        "sv": "Jag gillar filmer.",
+        "fi": "Pidän elokuvista."
+      }
+    },
+    "phrase.state-a-shared-plan": {
+      "meaning": {
+        "sv": "Vi ska se en film på fredag.",
+        "fi": "Menemme katsomaan elokuvaa perjantaina."
+      }
+    },
+    "phrase.invite-someone-along": {
+      "meaning": {
+        "sv": "Vill du följa med?",
+        "fi": "Haluaisitko tulla mukaan?"
+      }
+    },
+    "grammar.like-an-activity": {
+      "meaning": {
+        "sv": "Jag gillar att simma.",
+        "fi": "Pidän uimisesta."
+      }
+    },
+    "grammar.adjective-before-a-familiar-noun": {
+      "meaning": {
+        "sv": "en rolig film / ett roligt spel / två roliga filmer",
+        "fi": "hauska elokuva / hauska peli / kaksi hauskaa elokuvaa"
+      }
+    },
+    "grammar.describe-activity-frequency": {
+      "meaning": {
+        "sv": "Jag läser ofta.",
+        "fi": "Luen usein."
+      }
+    },
+    "grammar.ska-plus-infinitive": {
+      "meaning": {
+        "sv": "Jag ska läsa.",
+        "fi": "Aion lukea."
+      }
+    },
+    "capability.agree-on-an-activity-and-time": {
+      "meaning": {
+        "sv": "Kom överens om en aktivitet och en tid som passar två personer.",
+        "fi": "Sovitaan aktiviteetista ja ajasta, joka sopii kahdelle ihmiselle."
+      }
+    },
+    "step.leisure-plans.hear-i-and-y": {
+      "title": {
+        "sv": "Beskriv ett tilltalande alternativ",
+        "fi": "Kuvaile houkutteleva vaihtoehto"
+      }
+    }
+  },
+  "unitTitle": {
+    "sv": "Fritid",
+    "fi": "Vapaa-aika"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Fritid",
+      "fi": "Vapaa-aika"
+    },
+    "body": {
+      "sv": "Du övade på att hitta en delad aktivitet och kom överens om när du skulle gå.",
+      "fi": "Harjoittelit yhteisen toiminnan löytämistä ja sopimista siitä, milloin lähdet."
+    },
+    "fresh": {
+      "sv": "Du använde två scheman för att föreslå en fungerande plan och förstod svaret.",
+      "fi": "Käytit kahta aikataulua ehdottaaksesi toimivaa suunnitelmaa ja ymmärsit vastauksen."
+    },
+    "practice": {
+      "sv": "Försök att planera en till kväll.",
+      "fi": "Yritä suunnitella toista iltaa."
+    },
+    "independentTurns": {
+      "own-plan-statement": {
+        "sv": "Du skrev en plan med ska och ett bas verb",
+        "fi": "Kirjoitit suunnitelman SKA:n ja perusverbin kanssa."
+      }
+    }
+  }
+}

@@ -1,0 +1,1800 @@
+{
+  "editorialStatus": "needs_review",
+  "lessons": {
+    "lesson.then-and-now.read-two-captions": {
+      "title": {
+        "sv": "Läs ett par bildtexter",
+        "fi": "Lue pari kuvatekstiä"
+      },
+      "objective": {
+        "sv": "Använd två daterade bildtexter för att berätta för en nykomling var någon bor nu.",
+        "fi": "Käytä kahta päivättyä kuvatekstiä kertoaksesi tulokkaalle, missä joku asuu nyt."
+      },
+      "completion": {
+        "sv": "Du övade på att använda datum och fältetiketter för att läsa någons nuvarande profil.",
+        "fi": "Harjoittelit päivämäärien ja kenttäetikettien käyttöä lukeaksesi jonkun nykyisen profiilin."
+      },
+      "blocks": {
+        "step.then-and-now.open-the-visitor-book": {
+          "open-the-visitor-book": {
+            "text": {
+              "sv": "På en utställning betyder **en bild** en bild eller bild. **Ett foto** är ett fotografi. Ett foto kan också kallas *en bild*. En grannkarta med namn **ett område**, ett område där någon bor. En kalenderetikett **ett år** betyder ett år. Datumen som skrivs under varje post berättar när det skrevs.",
+              "fi": "Näyttelyssä **en bild** tarkoittaa kuvaa tai kuvaa. **Ett foto** on valokuva. Kuvaa voi myös kutsua *en bild*. Naapuruston karttatekstin nimi on **ett område**, jossa asuu joku. Kalenterimerkintä **ett år** tarkoittaa yhtä vuotta. Alla olevat päivämäärät kertovat, milloin se on kirjoitettu."
+            }
+          }
+        },
+        "step.then-and-now.two-captions-one-person": {
+          "two-captions-one-person": {
+            "text": {
+              "sv": "Värden märker anslutningen **en vän** och introducerar en fiktiv besökare: **Det här är min vän Ira**. Datumetiketterna tillhör Ira i båda posterna ** Maj 2023 · Tidigare:** *Jag bor i Borås.* ** Maj 2026 · Nu:** *Jag bor i Umeå.* Varje författare använde presenten på skrivdagen. Från 2026 skrivbord säger **Förut bodde Ira i Borås. Nu bor Ira i Umeå.** Hennes not **Min familj bor i Borås** gäller hennes familjs hem.",
+              "fi": "Isäntä leimaa yhteyden **en vän** ja esittelee kuvitteellisen vierailijan: **Det här är min vän Ira**. Päiväysmerkit kuuluvat Iralle molemmissa kirjoituksissa. **Toukokuu 2023 · Aiemmin: ** *Jag bor i Borås.* **Toukokuu 2026 · Nyt:** *Jag bor i Umeå.* Jokainen kirjoittaja käytti tätä lahjaa kirjoituspäivänä. Vuoden 2026 kirjoituspöydältä **Förut bodde Ira i Borås. Nu bor Ira i Umeå.** Hänen muistiinpanonsa **Min familj bor i Borås** koskee hänen perhettään."
+            }
+          }
+        },
+        "step.then-and-now.desk-card-for-elin": {
+          "desk-card-for-elin": {
+            "text": {
+              "sv": "**Fiktionell idag: 2026 juni.** Elin på plats i juni 2022: hem Falun, arbete hemma. Elin på plats i juni 2026: hem Lund, arbete i Malmö. Värd: Bo. Anslutning: Elin är vän med Bo. Datum och fakta stannar på skärmen på engelska. Ingen svensk bildtext tillhandahålls.",
+              "fi": "**Fictional tänään: Kesäkuu 2026.** Elinés entry in June 2022: home Falun, work at home. Elinés entry in June 2026: home Lund, work in Malmö. Isäntä: Bo. Yhteys: Elin on Boon ystävä. Päivät ja faktat pysyvät valkokankaalla englanniksi. Ruotsalaista kuvaketta ei toimiteta."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.then-and-now.read-the-labels": {
+          "instruction": {
+            "sv": "Matcha etiketten med den information den ger.",
+            "fi": "Soveltuu etiketin antamiin tietoihin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Etiketterna utmärker en plats, en tid och ett slags bild.",
+              "fi": "Merkinnät erottavat paikan, ajan pituuden ja kuvan."
+            },
+            "notSure": {
+              "sv": "A–y, b–z, c–x",
+              "fi": "a–y, b–z, c–x"
+            },
+            "other": {
+              "sv": "Var och en av dessa etiketter börjar med ett.",
+              "fi": "Tarkista itse sana. Jokainen näistä tarroista alkaa merkillä ett."
+            }
+          },
+          "pairs": {
+            "a": {
+              "rightText": {
+                "sv": "ett område",
+                "fi": "alue"
+              },
+              "feedback": {
+                "sv": "Var och en av dessa etiketter börjar med ett.",
+                "fi": "Tarkista itse sana. Jokainen näistä tarroista alkaa merkillä ett."
+              }
+            },
+            "b": {
+              "rightText": {
+                "sv": "1 år",
+                "fi": "vuosi"
+              },
+              "feedback": {
+                "sv": "Var och en av dessa etiketter börjar med ett.",
+                "fi": "Tarkista itse sana. Jokainen näistä tarroista alkaa merkillä ett."
+              }
+            },
+            "c": {
+              "rightText": {
+                "sv": "ett fotografi",
+                "fi": "valokuva"
+              },
+              "feedback": {
+                "sv": "Var och en av dessa etiketter börjar med ett.",
+                "fi": "Tarkista itse sana. Jokainen näistä tarroista alkaa merkillä ett."
+              }
+            }
+          }
+        },
+        "ex.then-and-now.match-a-caption-to-the-right-item": {
+          "instruction": {
+            "sv": "Den nära och fjärran bilder varje visar en bulle och ett ägg. Värden säger **den här bullen**. Vilken engelsk bildtext passar?",
+            "fi": "Lähi- ja kaukokuvissa kussakin on pulla ja muna. Isäntä sanoo **den här bullen**. Mikä englanninkielinen kuvateksti sopii?"
+          },
+          "choices": {
+            "b": {
+              "sv": "Det här brödet.",
+              "fi": "Tämä pulla täällä"
+            },
+            "c": {
+              "sv": "Det här ägget.",
+              "fi": "tämä muna täällä"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den pekande frasen och bullen identifierar en specifik bulle här.",
+              "fi": "Osoituslause ja bullen tunnistaa tässä yhden tietyn pullan."
+            },
+            "notSure": {
+              "sv": "Det här brödet.",
+              "fi": "Tämä pulla täällä"
+            },
+            "other": {
+              "sv": "a ändrar pekande avstånd. c ändrar objektet. Du kommer att använda samma uppmärksamhet till källetiketter i besöksboken.",
+              "fi": "a muuttaa osoitinetäisyyttä. c muuttaa kohdetta. Käytät samaa huomiota vierailijakirjan lähdeetiketteihin."
+            }
+          }
+        },
+        "ex.then-and-now.label-the-drawing": {
+          "instruction": {
+            "sv": "En linjeteckning behöver den allmänna svenska etiketten \"en bild\". Skriv artikeln och substantiv.",
+            "fi": "Viivapiirustus tarvitsee ruotsalaisen yleistunnuksen a image. Kirjoita artikkeli ja substantiivi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Bild innehåller såväl ritningar som fotografier.",
+              "fi": "Bild sisältää sekä piirustuksia että valokuvia."
+            },
+            "other": {
+              "sv": "Ett foto beskriver specifikt ett fotografi. Håll en med bild.",
+              "fi": "Ett foto kuvaa erityisesti valokuvaa."
+            }
+          },
+          "cue": {
+            "english": "a picture",
+            "finnish": "kuva",
+            "instructionEnglish": "A line drawing needs the general Swedish label the cue. Write the article and noun."
+          },
+          "cueInstruction": {
+            "sv": "Skriv den allmänna svenska etiketten för teckningen enligt ledtråden. Ta med artikel och substantiv.",
+            "fi": "Kirjoita piirroksen yleinen nimilappu ruotsiksi vihjeen mukaan. Kirjoita sekä artikkeli että substantiivi."
+          }
+        },
+        "ex.then-and-now.name-the-photograph": {
+          "instruction": {
+            "sv": "Redaktören har redan den allmänna etiketten. Skriv den specifika svenska etiketten för foto, med sin artikel.",
+            "fi": "Päätoimittajalla on jo yleisnimi. Kirjoittakaa artikkelillaan erityinen ruotsinkielinen nimimerkki a photography."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Foto är ett ett -ord.",
+              "fi": "Foto on ett -sana."
+            },
+            "other": {
+              "sv": "En bild beskriver objektet mer vitt. Detta fält frågar efter fotoetiketten.",
+              "fi": "En bild kuvaa kohdetta laajemmin. Tämä kenttä pyytää valokuvan etikettiä."
+            }
+          },
+          "cue": {
+            "english": "a photograph",
+            "finnish": "valokuva",
+            "instructionEnglish": "The editor already has the general label. Write the specific Swedish label for the cue, with its article."
+          },
+          "cueInstruction": {
+            "sv": "Redaktören har redan den allmänna etiketten. Skriv den mer specifika etiketten på svenska enligt ledtråden. Ta med artikeln.",
+            "fi": "Toimittajalla on jo yleinen kuvateksti. Kirjoita vihjeen täsmällisempi nimilappu ruotsiksi ja lisää artikkeli."
+          }
+        },
+        "ex.then-and-now.choose-the-current-caption": {
+          "instruction": {
+            "sv": "Det är maj 2026. Vilken instruktion skickar ett brev till Ira med nuvarande stad?",
+            "fi": "On toukokuu 2026. Mikä ohje lähettää kirjeen nykyiselle Iražin kaupungille?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Skicka den till Borås eftersom familjen bor där",
+              "fi": "Lähetä se Boråsiin, koska perhe asuu siellä"
+            },
+            "b": {
+              "sv": "Skicka den till Umeå med hjälp av den senare posten",
+              "fi": "Lähetä se Uumajaan myöhemmin"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Senare datum ligger Ira i Umeå.",
+              "fi": "Myöhemmät päivämäärät sijoittuvat Uumajaan."
+            },
+            "notSure": {
+              "sv": "Skicka den till Umeå med hjälp av den senare posten",
+              "fi": "Lähetä se Uumajaan myöhemmin"
+            },
+            "other": {
+              "sv": "a ersätter familjens hem. c läser de två bildtexterna som om de skrevs samma dag.",
+              "fi": "A korvaa perheen kodin. c lukee nämä kaksi kuvatekstiä ikään kuin kirjoitettu samana päivänä."
+            }
+          }
+        },
+        "ex.then-and-now.update-one-caption": {
+          "instruction": {
+            "sv": "Ändra **Förut bodde Ira i Borås** för att beskriva hennes nuvarande hem. Håll Ira som person och börja med Nu.",
+            "fi": "Vaihda **Förut bodde Ira i Borås** kuvaamaan nykyistä kotiaan. Pidä Ira henkilönä ja aloita Nusta."
+          },
+          "preserve": {
+            "sv": "Behåll Ira och börja med Nu.",
+            "fi": "Pidä Ira ja aloita Nusta."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Bor och den nuvarande staden hör ihop.",
+              "fi": "Bor ja nykyinen kaupunki kuuluvat yhteen."
+            },
+            "other": {
+              "sv": "Nu bodde Ira i Umeå har rätt stad men behåller det tidigare verbet.",
+              "fi": "Nu bodde Ira i Uumaja on oikea kaupunki, mutta pitää aikaisemman verbin."
+            }
+          }
+        },
+        "ex.then-and-now.choose-elins-town": {
+          "instruction": {
+            "sv": "Vilken stad ska Bo sätta på Elins nuvarande hemetikett?",
+            "fi": "Mihin kaupunkiin Bon pitäisi laittaa Elinöön nykyinen kotietiketti?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Lund är hemma i den senare posten.",
+              "fi": "Lund on kotona myöhemmässä sisääntulossa."
+            },
+            "other": {
+              "sv": "a är den nuvarande arbetsplatsen. b är det tidigare hemmet.",
+              "fi": "a on nykyinen työpaikka. b on aiempi koti."
+            }
+          }
+        },
+        "ex.then-and-now.give-the-new-caption": {
+          "instruction": {
+            "sv": "Skriv Elins nuvarande hem och arbetsplats för besöksboken i ett eller två korta svenska uttalanden. Hennes pronomen är hon.",
+            "fi": "Kirjoita Elinöön nykyinen koti ja työpaikka vierailijakirjaan muutamalla lyhyellä ruotsalaisella lausunnolla. Pronomini on hieno."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Adressetiketten och arbetsrubriken hänvisar nu till samma aktuella post. Kreditera varje sak separat.",
+              "fi": "Osoitemerkintä ja työnimike viittaavat nyt samaan nykyiseen merkintään."
+            },
+            "other": {
+              "sv": "Elin bor i Malmö utbyter hem och arbete. Jobbade sätter rätt arbetsplats i det förflutna.",
+              "fi": "Elin bor i Malmö vaihtaa asuntoa ja työtä. Jobbade tuo oikean työpaikan menneisyyteen."
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.then-and-now.open-the-visitor-book": {
+          "[\"sv-bild-03026f2e\",\"en bild\",\"picture\"]": {
+            "sv": "bild",
+            "fi": "kuva"
+          },
+          "[\"sv-foto-dddd43a8\",\"ett foto\",\"photograph\"]": {
+            "sv": "foto",
+            "fi": "valokuva"
+          },
+          "[\"sv-omrade-0057ffc1\",\"ett område\",\"area where someone lives\"]": {
+            "sv": "område där någon bor",
+            "fi": "alue, jolla asuu joku"
+          },
+          "[\"sv-ar-3616fe95\",\"ett år\",\"year\"]": {
+            "sv": "år",
+            "fi": "vuosi"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.then-and-now.locate-a-change": {
+      "title": {
+        "sv": "Rapportera vad som förändrades",
+        "fi": "Kerro, mikä on muuttunut"
+      },
+      "objective": {
+        "sv": "Berätta för någon vad som förändrades mellan en tidigare post och en nuvarande.",
+        "fi": "Kerro jollekin, mikä on muuttunut aiemman ja nykyisen tulon välillä."
+      },
+      "completion": {
+        "sv": "Ni övade på att beskriva vad som förändrades och jämförde bekanta nutidsformer och tidigare former.",
+        "fi": "Harjoittelit sen kuvailemista, mikä muuttui ja vertaili tuttuja nyky- ja menneitä muotoja."
+      },
+      "blocks": {
+        "step.then-and-now.a-visit-or-a-move": {
+          "a-visit-or-a-move": {
+            "text": {
+              "sv": "I Leas kalender står det i maj 2023 **ett besök i Lund** (ett besök i Lund). I maj 2024 flyttade hon dit: **Lea flög till Lund**. **Flytta** är den medföljande ordboksblanketten. Lär dig **flygade** för den färdiga flytten. Punkt tillbaka till maj 2024 med **då**, sedan, vid den tidpunkten: **Då flyttade Lea till Lund**. En kartlegend säger **ett område** (ett område), skalan **ett år** betyder ett år.",
+              "fi": "Leathesin kalenterissa toukokuu 2023 sanoo **ett besök i Lund** (vierailu Lundöön). Toukokuussa 2024 hän muutti sinne: **Lea flyttade till Lund**. **Flytta** on toimitettu sanakirjan lomake. Opi **flytade** päätökseensaatettua muuttoa varten. Kohta takaisin toukokuuhun 2024 **då**, sitten **Då flyttade Lea till Lund**. Karttalegenda sanoo **ett område** (alue\"); asteikko **ett år** tarkoittaa vuotta."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "In Lea’s calendar, May 2023 says **ett besök i Lund** ( {{901}} ). In May 2024 she moved there: **Lea flyttade till Lund**. **Flytta** is the supplied dictionary form. Learn **flyttade** for the completed move. Point back to May 2024 with **då**, {{902}} : **Då flyttade Lea till Lund**. A map legend says **ett område** ( {{903}} ); the scale **ett år** means one year.",
+                "sv": "I Leas kalender, 2023 säger **ett besök i Lund** ( {{901}} ). I maj 2024 flyttade hon dit: **Lea flygade till Lund**. **Flytta** är den medföljande ordboken form. Lära ** flygade** för den avslutade flytten. Punkt tillbaka till maj 2024 med **då**, {{902}} : **Då flyttade Lea till Lund**. En karta legenden säger **ett område** ( {{903}} ); skalan **ett år** betyder ett år.",
+                "fi": "Toukokuussa 2023 Leathesin kalenterissa lukee **ett besök i Lund** ( {{901}} ). Toukokuussa 2024 hän muutti sinne: **Lea flyttade till Lund**. **Flytta** on toimitettu sanakirjalomake. Opi **Flyttade** päätökseensaatettua muuttoa varten. Piste takaisin toukokuuhun 2024 **då**, {{902}} , **Då flyttade Lea till Lund**. Karttalegenda sanoo **ett område** ( {{903}} ); asteikko **ett år** tarkoittaa vuotta."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "a visit to Lund",
+                  "fi": "vierailu Lundissa"
+                },
+                "902": {
+                  "en": "then, at that time",
+                  "fi": "silloin, tuolloin"
+                },
+                "903": {
+                  "en": "an area",
+                  "fi": "alue"
+                }
+              }
+            }
+          }
+        },
+        "step.then-and-now.compare-three-known-pairs": {
+          "compare-three-known-pairs": {
+            "text": {
+              "sv": "Titta på åtgärder du redan vet. **Jobbar → jobbade**, **bor → bodde**, **ser → såg**. Du kan höra eller se en delad del i *jobbar/jobbade*. * Bodde* ändrar stavningen efter *bo*. I *såg* även vokalen skiljer sig från *ser *. Lär varje bekant par med sin händelse. Ett nytt verb behöver sin egen modell. **Förr** och **tigare** i äldre bildtexter pekar på en tidigare tid.",
+              "fi": "Katso jo tuntemiasi toimintoja. **Jobbar → jobbade**, **bor → bodde**, **ser → såg**. Voit kuulla tai nähdä osan *jobbar/jobbade*. *Bodde* muuttaa kirjoitusasua *bo* jälkeen. *såg* jopa vokaali poikkeaa *ser*:stä. Opi jokainen tuttu pari tapahtumansa kanssa. Uusi verbi tarvitsee oman mallinsa. **Förr** ja **tidigare** vanhemmissa kuvauksissa viittaavat aiempaan aikaan."
+            }
+          }
+        },
+        "step.then-and-now.stress-the-changing-detail": {
+          "stress-the-changing-detail": {
+            "text": {
+              "sv": "Läs **Då jobbade Lea här. Nu jobbar Lea hemma.** Låt de gamla och nya platserna stå ut. Prova den rundade vokalen du träffade i *du* igen i *nu*. En framtida lyssnare kan peka på de två olika platserna. På detta tysta kort kan du helt enkelt fortsätta.",
+              "fi": "Lue **Då jobbade Lea här. Nu jobbar Lea hemma.** Anna vanhojen ja uusien paikkojen erottautua. Kokeile pyöristettyä vokaalia, jonka tapasit *du* uudelleen *nu*. Tuleva kuuntelija voi osoittaa kahteen eri paikkaan. Tällä hiljaisella kortilla voit vain jatkaa."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.then-and-now.read-the-timeline-first": {
+          "instruction": {
+            "sv": "En kusin kallar maj 2023 för ett drag.",
+            "fi": "Serkku kutsuu toukokuun 2023 saapumista liikkeeksi."
+          },
+          "choices": {
+            "a": {
+              "sv": "Ett besök ägde rum",
+              "fi": "Vierailu tapahtui"
+            },
+            "b": {
+              "sv": "Lea bodde redan där.",
+              "fi": "Lea asui jo siellä"
+            },
+            "c": {
+              "sv": "Lea jobbar fortfarande där.",
+              "fi": "Lea työskentelee yhä siellä"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ett spelar in ett besök. Den senare posten registrerar flytten.",
+              "fi": "Ett besök kirjaa vierailun. Myöhempi merkintä kirjaa muuttoa."
+            },
+            "notSure": {
+              "sv": "Ett besök ägde rum",
+              "fi": "Vierailu tapahtui"
+            },
+            "other": {
+              "sv": "b tar information från flyttdatumet. c lägger till ett arbete faktum som ingen etikett ger.",
+              "fi": "b ottaa tiedon muuttopäivästä. c lisää teosfaktan, jota kumpikaan merkintä ei anna."
+            }
+          }
+        },
+        "ex.then-and-now.reunite-the-known-pairs": {
+          "instruction": {
+            "sv": "Matcha den aktuella åtgärden med dess välkända färdiga form.",
+            "fi": "Sovita nykyinen toiminta tutun valmiiseen muotoonsa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Alla tre kan beskriva en tidigare tid; deras former skiljer sig åt.",
+              "fi": "Kaikki kolme voivat kuvailla aikaisempaa aikaa, ja niiden muodot eroavat toisistaan."
+            },
+            "notSure": {
+              "sv": "A–y, b–z, c–x",
+              "fi": "a–y, b–z, c–x"
+            },
+            "other": {
+              "sv": "För ett missat par visa sina egna två former. En korrekt match visar erkännande av det paret.",
+              "fi": "Kadonneelle parille näytetään omat kaksi lomaketta. Oikea ottelu osoittaa tunnustuksen parille."
+            }
+          },
+          "pairs": {
+            "a": {
+              "feedback": {
+                "sv": "För ett missat par visa sina egna två former. En korrekt match visar erkännande av det paret.",
+                "fi": "Kadonneelle parille näytetään omat kaksi lomaketta. Oikea ottelu osoittaa tunnustuksen parille."
+              }
+            },
+            "b": {
+              "feedback": {
+                "sv": "För ett missat par visa sina egna två former. En korrekt match visar erkännande av det paret.",
+                "fi": "Kadonneelle parille näytetään omat kaksi lomaketta. Oikea ottelu osoittaa tunnustuksen parille."
+              }
+            },
+            "c": {
+              "feedback": {
+                "sv": "För ett missat par visa sina egna två former. En korrekt match visar erkännande av det paret.",
+                "fi": "Kadonneelle parille näytetään omat kaksi lomaketta. Oikea ottelu osoittaa tunnustuksen parille."
+              }
+            }
+          }
+        },
+        "ex.then-and-now.put-the-move-under-its-date": {
+          "instruction": {
+            "sv": "Ett daterat inlägg etablerar redan 2024. Bygga det var då Lea flyttade till Lund och började med tidsordet.",
+            "fi": "Päivätty merkintä jo vahvistaa 2024. Rakentaa â Se oli silloin, kun Lea muutti Lundöön, alkaen aika sana."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Efter Då kommer det förflutna verbet före Lea.",
+              "fi": "Dån jälkeen menneen verbin edessä on Lea."
+            },
+            "other": {
+              "sv": "Håll ihop till Lund som destination.",
+              "fi": "Pidä Lund yhdessä määränpäänä."
+            }
+          },
+          "cue": {
+            "english": "That was when Lea moved to Lund",
+            "finnish": "Silloin Lea muutti Lundiin.",
+            "instructionEnglish": "A dated entry already establishes 2024. Build the cue, starting with the time word."
+          },
+          "cueInstruction": {
+            "sv": "Anteckningen gäller redan år 2024. Bygg ledtrådens mening och börja med tidsordet.",
+            "fi": "Merkintä koskee jo vuotta 2024. Muodosta vihjeen mukainen lause ja aloita ajan ilmauksella."
+          }
+        },
+        "ex.then-and-now.change-the-old-work-line": {
+          "instruction": {
+            "sv": "**Nu jobbar Ivo hemma.** Den gamla posten säger Ivo arbetade i Falun 2021. Börja med Då. Håll kvar arbetaren och arbetsinsatsen, ändra inställning och tid.",
+            "fi": "**Nu jobbar Ivo hemma.** Vanhan artikkelin mukaan Ivo työskenteli Falunissa vuonna 2021. Aloita Då:sta. Pidä työntekijä ja työtoiminta, muuta asetelmaa ja aikaa."
+          },
+          "preserve": {
+            "sv": "Behåll Ivo och arbetet.",
+            "fi": "Pidä Ivo ja työtoimet toiminnassa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det tidigare datumet kallar för jobbade. verbet följer Då.",
+              "fi": "Aikaisempi päivämäärä vaatii jobbade. Verbi seuraa Dåta."
+            },
+            "other": {
+              "sv": "Då Ivo jobbade i Falun ger gamla fakta och tidigare verb. Placera jobbade direkt efter Då.",
+              "fi": "Då Ivo jobbade i Falun antaa vanhan faktan ja menneen verbin. Paikka jobbade heti Dån jälkeen."
+            }
+          }
+        },
+        "ex.then-and-now.recall-the-moving-word": {
+          "instruction": {
+            "sv": "En vän frågar vad som faktiskt hände i mars. Asta flyttade till Mora. Skriv hennes färdiga drag som en svensk mening. Inget verb visas.",
+            "fi": "Ystävä kysyy, mitä maaliskuussa oikeasti tapahtui. Asta muutti Moraan. Kirjoittakaa hänen loppuunsaatettu siirtonsa ruotsalaiseksi lauseeksi. Verbiä ei näytetä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Flyttade beskriver den färdiga flytten. Destinationen är Mora.",
+              "fi": "Flyttade kuvaa tehtyä siirtoa. Määränpää on Mora."
+            },
+            "other": {
+              "sv": "Asta Bodde i Mora rapporterar endast bostad. Asta ska flyga till Mora gör flytten till en plan.",
+              "fi": "Asta bodde i Mora raportoi vain asuinpaikastaan. Asta ska flytta kunnes Mora tekee siirtosuunnitelmansa."
+            }
+          }
+        },
+        "ex.then-and-now.give-the-then-and-now-report": {
+          "instruction": {
+            "sv": "En etikett för en bild ( **en bild** ) ger “2020 · Ali worked in Lund”. Dagens kort ger “2026 · Ali works at home”. Skriv båda fakta. Börja det tidigare uttalandet med ordet betydelse “at that time”.",
+            "fi": "Kuvan nimimerkki ( **en bild** ) antaa “2020 · Ali worked in Lund”. Tänään kortti antaa “2026 · Ali works at home”. Kirjoita molemmat faktat. Aloita aiempi lausunto sanalla “at that time”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Läsaren vet vem som arbetade var vid varje tillfälle. Observera då, de två arbetsformerna och beställningen efter tidsordet separat.",
+              "fi": "Lukija tietää, kuka työskenteli missäkin. Tarkkailkaa då, kahta työmuotoa ja järjestystä aikasanan jälkeen erikseen."
+            },
+            "other": {
+              "sv": "Förut jobbade Ali i Lund kommunicerar den gamla miljön utan att hämta det begärda då. Reverserade arbetsplatser ändrar meddelandet även med rätt slut.",
+              "fi": "Förut jobbade Ali i Lund viestii vanhoista asetuksista hakematta pyydettyä då:ta. Käänteiset työpaikat vaihtavat viestiä myös oikeilla lopetuksilla."
+            }
+          },
+          "retainedEnglishCue": true
+        }
+      },
+      "senses": {
+        "step.then-and-now.a-visit-or-a-move": {
+          "[\"sv-flytta-3939cf15\",\"flyttade\",\"to move house\"]": {
+            "sv": "för att flytta hus",
+            "fi": "muuttoon asuntoon"
+          },
+          "[\"sv-da-4ce3ae6c\",\"då\",\"then, at the earlier time described\"]": {
+            "sv": "sedan, vid tidigare tidpunkt beskrivs",
+            "fi": "sitten aiemmin kuvattiin"
+          },
+          "[\"sv-besok-bbe3943e\",\"ett besök\",\"a visit\"]": {
+            "sv": "ett besök",
+            "fi": "vierailu"
+          }
+        },
+        "step.then-and-now.compare-three-known-pairs": {
+          "[\"grammar.notice-familiar-present-and-past-pairs\",\"jobbar/jobbade · bor/bodde · ser/såg\",\"Recognise familiar present and past forms.\"]": {
+            "sv": "Erkänn välbekanta nuvarande och tidigare former.",
+            "fi": "Tunnista tuttu nykyisyys ja menneet muodot."
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.then-and-now.identify-by-a-shared-fact": {
+      "title": {
+        "sv": "Identifiera någon genom ett extra faktum",
+        "fi": "Tunnista joku yhdellä lisäfaktalla"
+      },
+      "objective": {
+        "sv": "Välj rätt person från en beskrivning och gå med levererade fakta om den personen.",
+        "fi": "Valitse oikea henkilö kuvauksesta ja liity mukaan toimitettuihin tietoihin kyseisestä henkilöstä."
+      },
+      "completion": {
+        "sv": "Du tränade på att identifiera någon genom ett extra faktum och att förena dig med två levererade fakta.",
+        "fi": "Harjoititte henkilön tunnistamista ylimääräisellä faktalla ja liityitte kahteen toimitettuun faktaan."
+      },
+      "blocks": {
+        "step.then-and-now.people-at-work": {
+          "people-at-work": {
+            "text": {
+              "sv": "**En kollega** är en kollega, någon du arbetar med. **En arbetsplats** är en arbetsplats. Ett besökskort säger **Det här är en kollega**. En karta etikett säger **en arbetsplats**. Man namnger en person, de andra etiketter där människor arbetar.",
+              "fi": "**En kollega** on työtoveri, jonka kanssa työskentelet. **En arbetsplats** on työpaikka. Vierailijakortissa lukee **Det här är en kollega**. Karttamerkissä lukee **en arbetsplats**. Toinen nimeää henkilön; toinen nimeää henkilön, toinen tekee työtä."
+            }
+          }
+        },
+        "step.then-and-now.two-lines-same-person": {
+          "two-lines-same-person": {
+            "text": {
+              "sv": "Vid en sammankomst, **Här är en vän. Min vän jobbar här.** Båda raderna beskriver samma vän. Du kan peka ut vilken vän med **Här är en vän som jobbar här**. Orden *som jobbar här* berätta vilken vän. Vännen gör arbetet. Säg personen en gång, sedan *som * och den bekanta handlingen. Jämför 8,5 ledtråden *en vän som bor i Lund*.",
+              "fi": "Kokouksessa **Här är en vän. Min vän jobbar här.** molemmat rivit kuvaavat samaa ystävää. Voit kertoa, kuka ystävä on **Här är en vän som jobbar här**. Sanat *som jobbar här* kertovat meille, kuka ystävä. Ystävä tekee työn. Sano henkilö kerran, sitten *som* ja tuttu toiminta. Vertaa 8,5 vihjettä *en vän som bor i Lund*."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.then-and-now.person-or-place": {
+          "instruction": {
+            "sv": "Ett formulär frågar efter **en arbetsplats**. Vilken post passar?",
+            "fi": "Lomakkeessa kysytään **en arbetsplats**."
+          },
+          "choices": {
+            "a": {
+              "sv": "en person du känner väl",
+              "fi": "ihminen, jonka tunnet hyvin"
+            },
+            "b": {
+              "sv": "biblioteket där du arbetar",
+              "fi": "kirjasto, jossa työskentelet"
+            },
+            "c": {
+              "sv": "en kollegas hemadress",
+              "fi": "kollegan kotiosoite"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Formuläret frågar efter arbetsplatsen.",
+              "fi": "Lomakkeessa kysytään työpaikkaa."
+            },
+            "notSure": {
+              "sv": "biblioteket där du arbetar",
+              "fi": "kirjasto, jossa työskentelet"
+            },
+            "other": {
+              "sv": "a är en person. c ger ett hem. Inte heller etablerar en arbetsplats.",
+              "fi": "a is a person. c antaa kodin, eikä kumpikaan perusta työpaikkaa."
+            }
+          }
+        },
+        "ex.then-and-now.write-the-work-contact-label": {
+          "instruction": {
+            "sv": "Du och Ivo arbetar tillsammans. Etikettera honom på svenska, inklusive artikeln.",
+            "fi": "Sinä ja Ivo työskentelette yhdessä. Merkitkää hänet ruotsiksi, artikkeli mukaan lukien."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ordet identifierar Ivos koppling till dig.",
+              "fi": "En-sanalla tunnistetaan Ivos-yhteys sinuun."
+            },
+            "other": {
+              "sv": "En vän kan vara sant om en kollega, men det ger inte arbetsförhållandet.",
+              "fi": "En vän voi olla kollega, mutta se ei anna työsuhdetta."
+            }
+          },
+          "cue": {
+            "english": "a colleague",
+            "finnish": "työkaveri",
+            "instructionEnglish": "You and Ivo work together. Label him the cue in Swedish, including the article."
+          },
+          "cueInstruction": {
+            "sv": "Du och Ivo arbetar tillsammans. Skriv hans etikett på svenska enligt ledtråden. Ta med artikeln.",
+            "fi": "Sinä ja Ivo työskentelette yhdessä. Kirjoita hänestä nimilappu ruotsiksi vihjeen mukaan. Muista artikkeli."
+          }
+        },
+        "ex.then-and-now.find-the-person-who-helps": {
+          "instruction": {
+            "sv": "Ett program listar Bo, som hjälper Liv, och Kim, som Liv hjälper. Värden säger **Här är en kollega som hjälper Liv**. Vem introduceras?",
+            "fi": "Ohjelmassa luetellaan Liviä auttava Bo ja Kim, jota Liv auttaa. Isäntä sanoo **Här är en kollega som hjälper Liv**. Keitä esitellään?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kollegan före som är den som hjälper till.",
+              "fi": "Työtoveri ennen som on se henkilö, joka auttaa."
+            },
+            "other": {
+              "sv": "b får hjälp av Liv. c är den person som fått sitt namn efter hjälpare.",
+              "fi": "B saa apua Liv. c on henkilö, joka on nimetty hjälperin mukaan."
+            }
+          }
+        },
+        "ex.then-and-now.join-the-two-work-facts": {
+          "instruction": {
+            "sv": "Gå med i de två levererade fakta: Här är en kollega. Kollegan bor i Mora. och länkordet tillhandahålls. Använd varje grupp.",
+            "fi": "Liittykää kahteen esitettyyn faktaan: \"Tässä on kollega.\" Kollega asuu Morassa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det här är en guidad förening.",
+              "fi": "Kollega on Morassa asuva henkilö."
+            },
+            "other": {
+              "sv": "Efter som gå direkt till vad kollegan gör. Den medföljande som ger ingen oberoende ord hämtning.",
+              "fi": "Kun som on mennyt suoraan kollegan tekemisiin. Toimitettu som ei anna riippumatonta sanahakua."
+            }
+          }
+        },
+        "ex.then-and-now.change-the-guided-clue": {
+          "instruction": {
+            "sv": "Källa: **Här är en vän som bor i Lund**. Håll vän och synlig **Här är en vän som …** ram. Nu identifierande faktum är “works in Lund”. Skriv hela den förenade beskrivningen.",
+            "fi": "Lähde: **Här är en vän som bor i Lund**. Pidä ystävä ja näkyvä **Här är en vän som …** frame. Nyt tunnistava fakta on “works in Lund”. Kirjoita koko yhdistetty kuvaus."
+          },
+          "preserve": {
+            "sv": "Behåll den medföljande identifieringsramen.",
+            "fi": "Pidä mukana toimitettu tunnistekehys."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den nya åtgärden identifierar samma person.",
+              "fi": "Uusi toiminta tunnistaa saman henkilön."
+            },
+            "other": {
+              "sv": "Här är en vän. Min vän jobbar i Lund ger båda fakta. För denna guidade tur, hålla den tryckta gå.",
+              "fi": "Här är en vän. Min vän jobbar i Lund kertoo molemmat faktat. Pidä ohjattua käännöstä varten painettuna mukana."
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.then-and-now.read-a-new-clue": {
+          "instruction": {
+            "sv": "Rita leder en workshop. Noor och Liv är båda lärarna ( **lärare** ). Kontaktregistret säger Noor känner Vera; Liv känner Bo. Rita pekar på **en lärare som känner Bo**. Vilken besökare menar hon?",
+            "fi": "Rita johtaa työpajaa. Noor ja Liv ovat molemmat opettajia ( **lärare** ). Yhteystietorekisterin mukaan Noor tuntee Veran; Liv tuntee Bo:n. Rita huomauttaa **en lärare som känner Bo**. Ketä vierailijaa hän tarkoittaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "- Båda besökarna har samma jobb.",
+              "fi": "Tunnistava fakta on Bo'n tunteminen. Molemmilla kävijöillä on sama työpaikka."
+            },
+            "other": {
+              "sv": "b har rätt jobb men en annan kontakt. a är personen Noor känner.",
+              "fi": "B:llä on oikea työpaikka mutta toinen kontakti. a on henkilö, jonka Noor tuntee."
+            }
+          }
+        },
+        "ex.then-and-now.introduce-the-contact-openly": {
+          "instruction": {
+            "sv": "Tala som Lo till en ny ankomst. Din kollega vid namn Teo (han) arbetar här. Ge Teos relation till dig och arbetet faktum. Två enkla uttalanden fungerar.",
+            "fi": "Puhu kuin Lo uudelle tulokkaalle. Kollegasi Teo (han) työskentelee täällä. Anna Teoésin suhde sinuun ja työasiaan. Kaksi yksinkertaista lausuntoa toimii."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Besökaren känner personen, arbetsförhållandet och var Teo arbetar. Två separata uttalanden förmedlar alla tre.",
+              "fi": "Vierailija tuntee henkilön, työsuhteen ja Teon työskentelypaikan. Kaksi erillistä lausuntoa välittävät kaikki kolme."
+            },
+            "other": {
+              "sv": "Teo bor här ändrar faktumet till bostad. Endast den tidigare levereras gå är en nödvändig konstruktion observation.",
+              "fi": "Teo bor här muuttaa asuinpaikkaa. Vain aiemmin toimitettu liittymä on välttämätön rakennushavainto."
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.then-and-now.people-at-work": {
+          "[\"sv-kollega-f2da8583\",\"en kollega\",\"colleague\"]": {
+            "sv": "kollega",
+            "fi": "kollega"
+          },
+          "[\"sv-arbetsplats-6382d9db\",\"en arbetsplats\",\"place of work\"]": {
+            "sv": "Arbetsplats",
+            "fi": "Työpaikka"
+          }
+        },
+        "step.then-and-now.two-lines-same-person": {
+          "[\"phrase.identify-with-a-subject-relative\",\"Här är en vän som jobbar här.\",\"Here is a friend who works here.\"]": {
+            "sv": "Här är en vän som jobbar här.",
+            "fi": "Tässä on ystävä, joka työskentelee täällä."
+          },
+          "[\"grammar.guided-subject-relative\",\"Här är en kollega som bor i Mora.\",\"Join two supplied facts about the same person.\"]": {
+            "sv": "Gå två levererade fakta om samma person.",
+            "fi": "Liity kahteen faktaan samasta henkilöstä."
+          },
+          "[\"sv-som-10e400c7\",\"som\",\"who, introducing a description of a person\"]": {
+            "sv": "som inför en beskrivning av en person",
+            "fi": "kuka, joka esittelee henkilön kuvauksen"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.then-and-now.write-a-current-profile": {
+      "title": {
+        "sv": "Skriv en aktuell profil",
+        "fi": "Kirjoita nykyinen profiili"
+      },
+      "objective": {
+        "sv": "Skriv en kort aktuell introduktion med hjälp av fakta en besökare behöver.",
+        "fi": "Kirjoita lyhyt ajankohtainen esittely vierailijan tarvitsemien faktojen pohjalta."
+      },
+      "completion": {
+        "sv": "Du övade på att välja användbara aktuella fakta och presentera någon för en besökare.",
+        "fi": "Harjoittelit hyödyllisen ajankohtaisen faktan valitsemista ja vierailijan esittelemistä."
+      },
+      "blocks": {
+        "step.then-and-now.the-detail-that-continues": {
+          "the-detail-that-continues": {
+            "text": {
+              "sv": "Två poster säger att Liv bodde i Lund förra året och bor där nu. **Liv bor fortfarande i Lund** betyder att Liv fortfarande bor i Lund. Läs nu ytterligare en detalj: **Bo jobbar här. Liv jobbar också här** (.Liv arbetar här också). I dessa ämnes-första meningar **fortfarande** eller **också** efter *bor/jobbar*. Läs **en relation** som en relation mellan människor.",
+              "fi": "Kaksi merkintää sanovat, että Liv asui Lundissa viime vuonna ja asuu siellä nyt. **Liv bor fortfarande i Lund** tarkoittaa, että Liv asuu edelleen Lundissa. Lue nyt vielä yksi yksityiskohta: **Bo jobbar här. Liv jobbar också här** (Liv toimii täälläkin). Näissä aihepiirin ensimmäisissä lauseissa **fortfarande** tai **också** *bor/jobbar* jälkeen. Lue **en relation** ihmisten välisenä suhteena."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "Two entries say that Liv lived in Lund last year and lives there now. **Liv bor fortfarande i Lund** means {{901}} . Now read an additional detail: **Bo jobbar här. Liv jobbar också här** ( {{902}} ). In these subject-first sentences put **fortfarande** or **också** after *bor/jobbar*. Read **en relation** as a relationship between people.",
+                "sv": "Två poster säger att Liv bodde i Lund förra året och bor där nu. **Liv bor fortfarande i Lund** betyder {{901}} . Läs nu ytterligare en detalj: **Bo jobbar här. Liv jobbar också här** ( {{902}} ). I dessa ämne-första meningar **fortfarande** eller **också** efter *bor/jobbar*. Läs **en relation** som en relation mellan människor.",
+                "fi": "Kahdessa kohdassa sanotaan, että Liv asui Lundissa viime vuonna ja asuu siellä nyt. **Liv bor fortfarande i Lund** tarkoittaa {{901}} . Lue nyt lisätieto: **Bo jobbar här. Liv jobbar också här** ( {{902}} ). Näissä aihekohtaisissa ensimmäisissä lauseissa **fortfarande** tai **också** *bor/jobbar* jälkeen. Lue **en relation** ihmissuhteeksi."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "Liv still lives in Lund",
+                  "fi": "Liv asuu yhä Lundissa"
+                },
+                "902": {
+                  "en": "Liv works here too",
+                  "fi": "Liv työskentelee täälläkin"
+                }
+              }
+            }
+          }
+        },
+        "step.then-and-now.choose-for-the-reader": {
+          "choose-for-the-reader": {
+            "text": {
+              "sv": "Bearbetad bricka: **en bild** av Isa; hennes bildtext säger att hon känner sig lycklig, arbetar här idag och är Lo. **Nu jobbar hon här** ger det nuvarande jobbet. Lo introducerar henne: **Det här är min kollega Isa. Hon jobbar här.** Gästen vill ha en arbetskontakt, så introduktionen kan utelämna **Hon är glad**. Ett annat kort ringer någon **en kollega** och **en vän**; välj kopplingen läsaren behöver.",
+              "fi": "Työskennelty nimilappu: Isan **en bild**; kuvatekstin mukaan hän on onnellinen, työskentelee täällä tänään ja on Loöösin kollega. **Nu jobbar hon här** antaa nykyisen työn. Lo esittelee hänet: **Det här är min kollega Isa. Hon jobbar här.** Vieras haluaa työkontaktin, joten esittelyn voi jättää pois **Hon är glad**. Erilainen korttipuhelut joku **en kollega** ja **en vän**; valitse yhteys lukijan tarpeisiin."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.then-and-now.which-information-is-new": {
+          "instruction": {
+            "sv": "En sida med rubriken **En relation** nämner två kollegor. **Isa jobbar här. Lo jobbar också här. Isa bor fortfarande i Mora.** Vilken sammanfattning passar?",
+            "fi": "Sivu, jonka otsikkona on **En relation** kahta kollegaa. **Isa jobbar här. Lo jobbar också här. Isa bor fortfarande i Mora.** Mikä yhteenveto sopii yhteen?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Lo flyttade till Mora",
+              "fi": "Lo muutti Moraan"
+            },
+            "b": {
+              "sv": "Både här och Isa bor fortfarande i Mora",
+              "fi": "Molemmat työskentelevät täällä ja Isa asuu edelleen Morassa"
+            },
+            "c": {
+              "sv": "Ära brukade arbeta med Lo men har slutat",
+              "fi": "Isa työskenteli ennen Lon kanssa, mutta on lopettanut"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Också lägger till Lo till de människor som arbetar här; fortfarande håller Isa på samma sätt hemma. Rubriken gäller deras anknytning.",
+              "fi": "Också lisää Lon täällä työskenteleville; Fortfarande pitää Isaöön kotinsa samana. Otsikko koskee heidän yhteyttään."
+            },
+            "notSure": {
+              "sv": "Både här och Isa bor fortfarande i Mora",
+              "fi": "Molemmat työskentelevät täällä ja Isa asuu edelleen Morassa"
+            },
+            "other": {
+              "sv": "a tilldelar ett drag till Lo. c förlorar nuvarande delade arbetsdetaljer. Rubriken är bakgrunden till denna sväng.",
+              "fi": "a Määrää siirron Lo. c:hen menettää nykyisen jaetun työtehtävän. Otsikko on taustoitettu tällä käänteellä."
+            }
+          }
+        },
+        "ex.then-and-now.file-the-relationship-note": {
+          "instruction": {
+            "sv": "Ett tomt besöksboksfält lyder **En relation**. Vilken anteckning skulle du lägga till där?",
+            "fi": "Tyhjässä vieraskirjakentässä lukee **En relation**. Minkä viestin laittaisit sinne?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Arbetsplatsen är i Lund",
+              "fi": "Työpaikka on Lundissa"
+            },
+            "b": {
+              "sv": "Bilden är två år gammal",
+              "fi": "Kuva on kaksi vuotta vanha"
+            },
+            "c": {
+              "sv": "Liv och Lo är kollegor",
+              "fi": "Liv ja Lo ovat kollegoita"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Fältet frågar hur människorna är anslutna.",
+              "fi": "Kentällä kysytään, miten ihmiset ovat yhteydessä toisiinsa."
+            },
+            "notSure": {
+              "sv": "Liv och Lo är kollegor",
+              "fi": "Liv ja Lo ovat kollegoita"
+            },
+            "other": {
+              "sv": "a ger en arbetsplats. b daterar bilden.",
+              "fi": "a antaa työpaikan. b ajoittaa kuvan."
+            }
+          }
+        },
+        "ex.then-and-now.build-a-continuing-detail": {
+          "instruction": {
+            "sv": "Bygg den linje som håller Ada på hemmaplan i Lund över båda datumen.",
+            "fi": "Rakenna linja, joka pitää Adaööt kotonaan Lundissa yli molempien päivämäärien."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Fortfarande passar hemmet som fortsätter.",
+              "fi": "Fortfarande sopii kotiin, joka jatkuu."
+            },
+            "other": {
+              "sv": "Sätt bor direkt efter Ada i denna modell, lägg sedan till fortfarande innan platsen.",
+              "fi": "Laita bor suoraan Adan jälkeen tähän malliin ja lisää sitten fortfarande ennen paikkaa."
+            }
+          }
+        },
+        "ex.then-and-now.add-a-second-colleague": {
+          "instruction": {
+            "sv": "Källa: **Eli jobbar här**. Tara arbetar också här. Skriv en ny rad om Tara och behålla den nuvarande arbetsplatsen.",
+            "fi": "Lähde: **Eli jobbar här**. Tara työskentelee myös täällä. Kirjoita uusi linja Tarasta ja pidä nykyinen työpaikka."
+          },
+          "preserve": {
+            "sv": "Behåll den gemensamma arbetsplatsen.",
+            "fi": "Pidä yhteinen työpaikka."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Också lägger till Tara till de som arbetar här.",
+              "fi": "Också lisää Taran täällä työskenteleviin."
+            },
+            "other": {
+              "sv": "Fortfarande skulle säga att Tara fortsätter att arbeta här, ett annat påstående.",
+              "fi": "Fortfarande sanoisi, että Tara jatkaa täällä töissä, mikä on eri väite."
+            }
+          }
+        },
+        "ex.then-and-now.say-what-continues": {
+          "instruction": {
+            "sv": "Läsaren vet redan Lo levde i Falun tidigare. Säg att Lo ** fortfarande** bor där, med tidsordet.",
+            "fi": "Lukija tietää, että Lo asui Falunissa jo aiemmin. Sano, että Lo ** asuu siellä yhä ja käyttää aikasanaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Fortfarande bär in det tidigare faktumet i nuet.",
+              "fi": "Fortfarande vie aikaisemman tosiasian nykyhetkeen."
+            },
+            "other": {
+              "sv": "Lo bor i Falun ger det nuvarande hemmet. Lägg till ordet för kontinuitet.",
+              "fi": "Lo bor i Falun antaa nykyisen kodin. Lisää sana jatkuvuudelle."
+            }
+          }
+        },
+        "ex.then-and-now.write-the-added-person": {
+          "instruction": {
+            "sv": "Läsaren vet att Ada arbetar hemma. Sam gör det också. Skriv det ytterligare aktuella faktumet om Sam med ordet “also”.",
+            "fi": "Lukija tietää, että Ada työskentelee kotonaan. Samillakin on. Kirjoita tämänhetkinen lisäfakta Samista sanalla “also”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Jämförelsen inkluderar båda. Ordplacering kan skifta betoningen.",
+              "fi": "Vertailussa on mukana molemmat henkilöt. Sanasijoittelu voi siirtää painotusta."
+            },
+            "other": {
+              "sv": "Sam jobbar hemma ger arbetsplatsen. Sam jobbar fortfarande hemma skulle lyfta fram kontinuiteten istället.",
+              "fi": "Sam jobbar hemma antaa työpaikan. Sam jobbar fortfarande hemma sen sijaan korostaisi jatkuvuutta."
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.then-and-now.read-the-visitors-habits": {
+          "instruction": {
+            "sv": "Värden behöver en partner till filmkvällen. **Liv tycker om film och läser ofta. Bo läser ibland men tycker inte om film.** Vilken presentation passar in på förfrågan?",
+            "fi": "Isäntä tarvitsee kumppanin elokuvailtaan. **Liv tycker om film och läser ofta. Bo läser ibland men tycker inte om film.** Mikä esittely sopii pyyntöön?"
+          },
+          "choices": {
+            "b": {
+              "sv": "Liv, som gillar film och ofta läser",
+              "fi": "Liv, joka pitää elokuvasta ja lukee usein"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Båda läser, men bara Liv gillar film. Ofta ger frekvensen av hennes läsning.",
+              "fi": "Molemmat lukevat, mutta vain Liv pitää elokuvasta."
+            },
+            "notSure": {
+              "sv": "Liv, som gillar film och ofta läser",
+              "fi": "Liv, joka pitää elokuvasta ja lukee usein"
+            },
+            "other": {
+              "sv": "a Misses Bo på grund av negation. c behandlar läsning som en film preferens.",
+              "fi": "A miss Boöösin kieltäminen. c pitää lukemista elokuvamieltymyksenä."
+            }
+          }
+        },
+        "ex.then-and-now.select-the-facts-for-a-visitor": {
+          "instruction": {
+            "sv": "En besökare vill hitta din vän på jobbet idag. Profilen ger ett namn, din anslutning, en aktuell arbetsplats och förra året är hem. Vilket paket hjälper mest?",
+            "fi": "Vierailija haluaa löytää ystäväsi tänään töistä. Profiili antaa nimen, yhteyden, nykyisen työpaikan ja viime vuoden kodin. Mikä nippu auttaa eniten?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Förra året är bara hemma",
+              "fi": "Viime vuonna vain koti"
+            },
+            "b": {
+              "sv": "Namn och förra årets hem",
+              "fi": "Nimi ja viime vuoden koti"
+            },
+            "c": {
+              "sv": "Namn, vänskap och nuvarande arbetsplats",
+              "fi": "Nimi, ystävyys ja nykyinen työpaikka"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Besökaren kan identifiera vännen och hitta rätt arbetsplats.",
+              "fi": "Vierailija voi tunnistaa ystävän ja löytää oikean työpaikan."
+            },
+            "notSure": {
+              "sv": "Namn, vänskap och nuvarande arbetsplats",
+              "fi": "Nimi, ystävyys ja nykyinen työpaikka"
+            },
+            "other": {
+              "sv": "b identifierar personen men skickar besökaren till ett gammalt hem.",
+              "fi": "b tunnistaa henkilön, mutta lähettää vierailijan vanhaan kotiin."
+            }
+          }
+        },
+        "ex.then-and-now.write-a-new-current-profile": {
+          "instruction": {
+            "sv": "Du är Elis. Din vän Noor (hon) arbetar här idag. Förra året bodde hon i Umeå. Hennes favoritspel är på i kväll. Presentera henne för en besökare som letar efter en vän som arbetar här. Välj två eller tre korta uttalanden.",
+            "fi": "Olet Elis. Ystäväsi Noor (hon) työskentelee täällä tänään. Viime vuonna hän asui Uumajassa. Hänen suosikkipelinsä on tänään. Esittele hänet vierailijalle, joka etsii täällä työskentelevää ystävää. Valitse kaksi tai kolme lyhyttä lausuntoa. Työmerkki on piilotettu."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Namnet, vänskapen och nuvarande arbetsfakta var och en hjälper besökaren. En upprepad Noor är välkommen.",
+              "fi": "Nimi, ystävyys ja nykyinen työ auttavat vierailijaa. Toistuva Noor on tervetullut."
+            },
+            "other": {
+              "sv": "Ett korrekt namn och relation räknas fortfarande om arbetsplatsen saknas. Ett gammalt hem kan inte svara där Noor arbetar idag.",
+              "fi": "Oikea nimi ja suhde ovat yhä tärkeitä, jos työpaikka puuttuu. Vanha koti ei voi vastata, missä Noor työskentelee tänään."
+            }
+          }
+        },
+        "ex.then-and-now.use-the-reference-separately": {
+          "instruction": {
+            "sv": "Noor använder hon. Som Elis, säga och jag känner henne med hjälp av objekt pronomen. Detta är en separat fråga om Noor.",
+            "fi": "Noor käyttää hon. Kuten Elis, sano, että tiedän hänen käyttää esine pronomini. Tämä on erillinen kysymys Noor."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Henne refererar till Noor, med Elis som vet.",
+              "fi": "Henne viittaa Nooriin, jonka Elis tietää."
+            },
+            "other": {
+              "sv": "Jag känner Noor har rätt relation. Det lämnar det specifikt efterfrågade pronomenet obemärkt.",
+              "fi": "Jag Känner Noorilla on oikea suhde, ja se jättää erikseen pyydetyn pronominin huomaamatta."
+            },
+            "otherValidForm": {
+              "Jag känner Noor": {
+                "sv": "Jag känner Noor har rätt relation. Det lämnar det specifikt efterfrågade pronomenet obemärkt.",
+                "fi": "Jag Känner Noorilla on oikea suhde, ja se jättää erikseen pyydetyn pronominin huomaamatta."
+              }
+            }
+          },
+          "cue": {
+            "english": "I know her",
+            "finnish": "Tunnen hänet.",
+            "instructionEnglish": "Noor uses hon. As Elis, say the cue using the object pronoun. This is a separate question about Noor."
+          },
+          "cueInstruction": {
+            "sv": "Noor använder **hon**. Tala som Elis och uttryck ledtråden med objektspronomenet. Frågan gäller Noor.",
+            "fi": "Noor käyttää pronominia **hon**. Vastaa Elisinä ja käytä objektipronominia vihjeen mukaisesti. Tämä kysymys koskee Nooria."
+          }
+        }
+      },
+      "senses": {
+        "step.then-and-now.the-detail-that-continues": {
+          "[\"sv-fortfarande-a48dfb8d\",\"fortfarande\",\"still, continuing to be true\"]": {
+            "sv": "fortfarande, fortsätter att vara sant",
+            "fi": "yhä edelleen totta"
+          },
+          "[\"sv-ocksa-ad47e469\",\"också\",\"also, adding another true detail\"]": {
+            "sv": "också, lägga till en annan sann detalj",
+            "fi": "myös lisää toinen todellinen yksityiskohta"
+          },
+          "[\"sv-relation-e5336041\",\"en relation\",\"relationship between people\"]": {
+            "sv": "Förhållandet mellan människor",
+            "fi": "ihmisten välinen suhde"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.then-and-now.share-a-before-and-after-profile": {
+      "title": {
+        "sv": "Beskriv en person förr och nu",
+        "fi": "Kerro, miten henkilön elämä on muuttunut"
+      },
+      "objective": {
+        "sv": "Hjälp en besökare genom fyra vardagliga situationer och rapportera vad som förändrades för någon.",
+        "fi": "Auta vierailijaa neljässä arkisessa tilanteessa ja kerro, mikä on muuttunut."
+      },
+      "completion": {
+        "sv": "Du har slutfört Svenska A1-stiftelserna. Dina stationsjournaler visar dina observationer och den hjälp du använde. Du kan besöka en enskild station med olika personer och fakta.",
+        "fi": "Olet suorittanut ruotsalaisia A1-säätiöitä. Asematietosi näyttävät havaintosi ja käyttämäsi avun. Voit käydä läpi yksittäisen aseman eri ihmisten ja tosiasioiden kanssa."
+      },
+      "blocks": {
+        "step.then-and-now.how-to-use-the-four-stations": {
+          "how-to-use-the-four-stations": {
+            "text": {
+              "sv": "Välj en rutt genom de fyra stationerna. Människorna och fakta är fiktiva. Håll meddelanden och diagram tillgängliga. Där talaren nästa gång innehåller svaret, öppnas det efter ditt första försök eller avslöja. **Kan du säga det igen?** (Kan du säga det igen?) är alltid tillgänglig som en förtydligande begäran. Du kan lämna efter en station. Dina andra stationer håller sina egna resultat.",
+              "fi": "Valitse yksi reitti neljän aseman läpi. Ihmiset ja faktat ovat kuvitteellisia. Pidä ilmoitukset ja kaaviot saatavilla. Jos puhujan vuoro sisältää vastauksen, se avautuu ensimmäisen yrityksen jälkeen tai paljastaa. **Kan du säga det igen?**' (Voitko sanoa sen uudelleen?) on aina saatavilla selvityspyyntönä. Voit lähteä aseman jälkeen. Muut asemat pitävät omat tuloksensa."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "Choose one route through the four stations. The people and facts are fictional. Keep the notices and diagrams available. Where the speaker’s next turn contains the answer, it opens after your first attempt or reveal. **Kan du säga det igen?** ( {{901}} ) is always available as a clarification request. You can leave after a station. Your other stations keep their own results.",
+                "sv": "Välj en rutt genom de fyra stationerna. Människorna och fakta är påhittade. Håll meddelanden och diagram tillgängliga. Där talaren nästa gång innehåller svaret, öppnas det efter ditt första försök eller avslöjar. **Kan du säga det igen?** ( {{901}} ) är alltid tillgänglig som en förtydligande begäran. Du kan lämna efter en station. Dina andra stationer behåller sina egna resultat.",
+                "fi": "Valitse yksi reitti neljän aseman läpi. Ihmiset ja faktat ovat kuvitteellisia. Pidä ilmoitukset ja kaaviot saatavilla. Jos puhujan seuraava vuoro sisältää vastauksen, se avautuu ensimmäisen yrityksen tai paljastuksen jälkeen. **Kan du säga det igen?** ( {{901}} ) on aina saatavilla selvityspyyntönä. Voit lähteä aseman jälkeen. Muut asemat pitävät omat tuloksensa."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "Can you say that again?",
+                  "fi": "Voitko toistaa?"
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.then-and-now.visitor-find-the-local-worker": {
+          "instruction": {
+            "sv": "Noors anteckning säger **en lärare som jobbar här**. Vilken namnbricka behöver du?",
+            "fi": "Noorin muistiinpanossa lukee **en lärare som jobbar här**. Minkä nimilapun tarvitset?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Båda är vänner och lärare, bara Vera jobbar här.",
+              "fi": "Vain Vera on täällä töissä."
+            },
+            "other": {
+              "sv": "a ger den andra arbetsplatsen. c är talaren. Avslöja om det behövs: En lärare som arbetar här; markera ledtråden assisterad.",
+              "fi": "a antaa toisen työpaikan. c on puhuja. Paljasta tarvittaessa: opettaja, joka työskentelee täällä; merkitse vihje apuna."
+            }
+          }
+        },
+        "ex.then-and-now.visitor-ask-the-home-question": {
+          "instruction": {
+            "sv": "Fråga Vera direkt var hon bor. Ställ en fråga som går att besvara med ett ortsnamn.",
+            "fi": "Kysy Veralta suoraan, missä hän asuu. Muotoile kysymys niin, että siihen voi vastata paikkakunnan nimellä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En direkt plats fråga får det saknade fältet. Record hälsning endast när levereras.",
+              "fi": "Suora paikkakysymys saa puuttuvan kentän. Kirjaa tervehdys vain silloin, kun se toimitetaan."
+            },
+            "other": {
+              "sv": "Bor du i Lund ber om bekräftelse på en gissning. Vad heter du ber om namnet redan på brickan. En saknad hälsning lämnar den användbara frågan intakt.",
+              "fi": "Bor du i Lund pyytää vahvistusta arvaukselle. Vad heter du kysyy nimeä jo nimilapussa. Kadonnut tervehdys jättää hyödyllisen kysymyksen ehjäksi."
+            },
+            "otherValidForm": {
+              "En gång till, tack": {
+                "sv": "Du bad om en upprepning, be om den försvunna hemstaden.",
+                "fi": "Pyysit toistamiseen, pyydä kadonnutta kotikaupunkia."
+              },
+              "Kan du säga det igen": {
+                "sv": "Du bad om en upprepning, be om den försvunna hemstaden.",
+                "fi": "Pyysit toistamiseen, pyydä kadonnutta kotikaupunkia."
+              },
+              "Kan du upprepa det": {
+                "sv": "Du bad om en upprepning, be om den försvunna hemstaden.",
+                "fi": "Pyysit toistamiseen, pyydä kadonnutta kotikaupunkia."
+              }
+            }
+          }
+        },
+        "ex.then-and-now.visitor-interpret-the-reply": {
+          "instruction": {
+            "sv": "Vera svarar **Jag bor inte i Lund. Jag bor i Mora**. Vad ska det stå på Veras namnbricka?",
+            "fi": "Vera vastaa **Jag bor inte i Lund. Jag bor i Mora**. Miten Veran nimilappua pitää päivittää?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Hemma hos Mora",
+              "fi": "Kotiin Mora"
+            },
+            "b": {
+              "sv": "Hemma i Lund",
+              "fi": "Home Lund"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hon rättar Lund och levererar Mora som sitt hem.",
+              "fi": "Hän korjaa Lundia ja toimittaa Moran kotiinsa."
+            },
+            "notSure": {
+              "sv": "Hemma hos Mora",
+              "fi": "Kotiin Mora"
+            },
+            "other": {
+              "sv": "b förlorar inte. c ändrar fältet från hem till arbete.",
+              "fi": "B häviää. c vaihtaa kenttää kotoa töihin."
+            }
+          }
+        },
+        "ex.then-and-now.visitor-introduce-vera": {
+          "instruction": {
+            "sv": "Du är Noor och talar med en ny person. Säg vad besökaren heter, hur du känner henne och var hon bor. Använd en eller flera korta rader. Behåll den uppdaterade namnskylten och stäng den svenska ledtråden, frågan och svaret.",
+            "fi": "Olet Noor ja puhut uudelle tulijalle. Kerro vieraan nimi, hänen suhteensa Nooriin ja hänen asuinpaikkansa. Kirjoita yksi tai useampi lyhyt rivi. Pidä päivitetty nimilappu näkyvissä ja sulje ruotsinkielinen vihje, kysymys ja vastaus."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Rekord identitet, vänskap, nuvarande hem och perspektiv separat. Föregående svar gav bor i Mora; dess upprepning stöds fortfarande på dessa ord.",
+              "fi": "Record-identiteetti, ystävyys, nykyinen koti ja näkökulma erikseen. Edellinen vastaus oli bor i Mora, ja sen toistoa tuetaan edelleen näillä sanoilla."
+            },
+            "other": {
+              "sv": "Vera bor i Mora ger ett användbart hem men lämnar anslutningen ospecificerad. Min kollega ändrar den dokumenterade relationen. Antingen ett namn eller hon kan bära den andra klausulen.",
+              "fi": "Vera bor i Mora antaa hyödyllisen kodin, mutta jättää yhteyden ilmoittamatta. Min kollega muuttaa dokumentoidun suhteen. Joko nimi tai honka voi kantaa toista lauseketta."
+            }
+          }
+        },
+        "ex.then-and-now.visitor-find-maxs-sister": {
+          "instruction": {
+            "sv": "Max pekar ut **en person som bor i Falun**. Här betyder *en person* en människa. Vilken besökare menar Max?",
+            "fi": "Max osoittaa henkilöä ja sanoo **en person som bor i Falun**. Ilmaus *en person* tarkoittaa tässä henkilöä. Ketä vierailijaa Max tarkoittaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Falun identifierar Asta. Brickan ger henne relation till Max på engelska.",
+              "fi": "Falun tunnistaa Astan. Virkamerkki antaa hänen suhteensa Maxiin englanniksi."
+            },
+            "other": {
+              "sv": "b är kollegan. Om så önskas, visa en person som bor i Falun och markera ledtråden assisterad.",
+              "fi": "B on kollega. Jos sitä pyydetään, näytä Falunissa asuva henkilö ja merkitse hänen apunaan ollut vihje."
+            }
+          }
+        },
+        "ex.then-and-now.visitor-ask-about-swedish": {
+          "instruction": {
+            "sv": "Fråga Asta direkt om hon talar svenska. Lämna språkfältet tomt tills hon svarar.",
+            "fi": "Kysy Astalta suoraan, puhuuko hän ruotsia. Jätä kielikenttä tyhjäksi, kunnes hän vastaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Frågan gäller den saknade språkuppgiften. Record hälsning separat.",
+              "fi": "Kysymyksessä kysytään puuttuvaa kieli yksityiskohta."
+            },
+            "other": {
+              "sv": "Var bor du ber om information redan närvarande. Du talar svenska är ett uttalande i denna skriftliga övning.",
+              "fi": "Var bor du kysyy jo paikalla olevia tietoja. Du talar in English on lausunto tässä kirjoitusharjoituksessa."
+            },
+            "otherValidForm": {
+              "En gång till, tack": {
+                "sv": "Du bad om en upprepning, be om den saknade språkuppgiften.",
+                "fi": "Pyysit toistamaan ja pyytämään puuttuvaa kielitietoa."
+              },
+              "Kan du säga det igen": {
+                "sv": "Du bad om en upprepning, be om den saknade språkuppgiften.",
+                "fi": "Pyysit toistamaan ja pyytämään puuttuvaa kielitietoa."
+              },
+              "Kan du upprepa det": {
+                "sv": "Du bad om en upprepning, be om den saknade språkuppgiften.",
+                "fi": "Pyysit toistamaan ja pyytämään puuttuvaa kielitietoa."
+              }
+            }
+          }
+        },
+        "ex.then-and-now.visitor-interpret-the-language-reply": {
+          "instruction": {
+            "sv": "Asta svarar **Nej, jag talar inte svenska. Jag talar engelska**. Vad ska Max skriva i fältet?",
+            "fi": "Asta vastaa **Nej, jag talar inte svenska. Jag talar engelska**. Mitä Maxin pitää kirjoittaa kenttään?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Svenska ja",
+              "fi": "Ruotsalainen kyllä"
+            },
+            "b": {
+              "sv": "Svenska nr",
+              "fi": "Ruotsalainen no"
+            },
+            "c": {
+              "sv": "Hemma i England",
+              "fi": "Koti-Englanti"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den första meningen besvarar ja/nej-frågan. Den andra nämner ett språk.",
+              "fi": "Ensimmäinen lause vastaa kyllä/ei kysymykseen, toinen nimeää kielen."
+            },
+            "notSure": {
+              "sv": "Svenska nr",
+              "fi": "Ruotsalainen no"
+            },
+            "other": {
+              "sv": "a förlorar negationen. c behandlar ett språk som bosättningsland.",
+              "fi": "a häviää kieltämisen. c kohtelee kieltä asuinmaana."
+            }
+          }
+        },
+        "ex.then-and-now.visitor-introduce-asta": {
+          "instruction": {
+            "sv": "Du är Max. Presentera Asta för en ny person. Nämn hennes namn, hur ni känner varandra och vilket språk hon talar. Behåll namnskylten och stäng ledtråden och svaret.",
+            "fi": "Olet Max. Esittele Asta uudelle tulijalle. Kerro hänen nimensä, miten tunnette toisenne ja mitä kieltä hän puhuu. Pidä nimilappu näkyvissä ja sulje vihje ja vastaus."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Besökaren känner till hennes namn, släktskap och språk. Markera de upprepade språkorden som medföljer. Den svenska systerfrasen var dold och kan visa oberoende relationsfras.",
+              "fi": "Vierailija tuntee hänen nimensä, perheyhteytensä ja kielensä. Merkitse toistuvat kielisanat oheisiksi. Ruotsalainen sisarlause oli piilotettu ja se voi näyttää itsenäisen suhteen muotoilua."
+            },
+            "other": {
+              "sv": "Min vän ändrar relationen. Asta talar engelska ger ett användbart faktum men lämnar anslutningen öppen.",
+              "fi": "Min vän muuttaa suhdetta. Asta talar Engelska antaa hyödyllisen faktan, mutta jättää yhteyden auki."
+            }
+          }
+        },
+        "ex.then-and-now.class-send-the-meeting-details": {
+          "instruction": {
+            "sv": "Din kurskamrat behöver adressen och starttiden för dagens lektion. Skicka gatunamnet, gatunumret och klockslaget. Ett kort meddelande räcker.",
+            "fi": "Kurssikaverisi tarvitsee tämän päivän oppitunnin osoitteen ja aloitusajan. Lähetä kadunnimi, talon numero ja kellonaika. Lyhyt viesti riittää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Parkgatan 5 är klassen. Nio är starten. Behåll varje korrekt detalj separat.",
+              "fi": "Parkgatan 5 on luokkaa, yhdeksän on sen alku. Pidä jokainen oikea yksityiskohta erikseen."
+            },
+            "other": {
+              "sv": "Hamngatan 2 är till för leveransen. Parkgatan 5 klocka blandar klassen med din personliga tidtabell.",
+              "fi": "Hamngatan 2 on toimitusta varten. Parkgatan 5 klockan åtta sekoittaa luokan henkilökohtaiseen aikatauluusi."
+            }
+          }
+        },
+        "ex.then-and-now.class-read-the-arrival-note": {
+          "instruction": {
+            "sv": "Vad ska din kurskamrat göra enligt skylten, och vilken sak har hittats?",
+            "fi": "Miten kurssikaverisi pitää toimia kyltin mukaan ja mikä esine on löytynyt?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Gå till leveransdörren för ett kort",
+              "fi": "Hae postiluukusta kortti"
+            },
+            "b": {
+              "sv": "Vänta vid ingången A; nyckeln ligger på bordet",
+              "fi": "Odota sisäänkäynnissä A; avain on pöydällä"
+            },
+            "c": {
+              "sv": "Vänta vid bordet tills klassen börjar klockan sju.",
+              "fi": "Odota pöydässä, että kurssi alkaa seitsemältä"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Här pekar på skyltens plats. Nyckeln är den kända nyckeln.",
+              "fi": "Här viittaa kylttien sijaintiin. Nyckeln on tunnettu avain."
+            },
+            "notSure": {
+              "sv": "Vänta vid ingången A; nyckeln ligger på bordet",
+              "fi": "Odota sisäänkäynnissä A; avain on pöydällä"
+            },
+            "other": {
+              "sv": "a ändrar både plats och objekt. c misstag leveranstimmen för klassen tid och förvirrar bordet med väntepunkten.",
+              "fi": "a muuttaa sekä sijaintia että esinettä. c erehtyy toimitustunnilla luokan ajaksi ja sekoittaa pöydän odotuspisteeseen."
+            }
+          }
+        },
+        "ex.then-and-now.class-file-the-morning-entry": {
+          "instruction": {
+            "sv": "Din separata tidtabell säger att du börjar arbeta vid åtta. Fyll i meningen efter den levererade **Klockan åtta …**. Skriv bara och jag börjar i den ordning som behövs här.",
+            "fi": "Erillinen aikataulusi kertoo, että aloitat työt kahdeksalta. Täydennä lause **Klockan åtta …** jälkeen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Klocka skalla börjar jag lägger verbet framför personen. Varken timmen eller klockan återfanns.",
+              "fi": "Klockan åtta börjar jag asettaa verbin henkilön eteen. Tuntia tai klockania ei saatu takaisin."
+            },
+            "other": {
+              "sv": "Jag blirjar uttrycker rätt aktivitet. Efter den medföljande tiden öppning använd börjar jag. Om du upprepar hela korrekt mening, observera samma verb och ämne.",
+              "fi": "Jag börjar ilmaisee oikeaa aktiviteettia. Avauksen jälkeen käytä börjar jag -lausetta. Jos toistat koko lauseen, noudata samaa verbiä ja aihetta."
+            }
+          },
+          "cue": {
+            "english": "I start",
+            "finnish": "minä aloitan",
+            "instructionEnglish": "Your separate timetable says you start work at eight. Complete the sentence after the supplied **Klockan åtta …**. Write just the cue in the order needed here."
+          },
+          "cueInstruction": {
+            "sv": "Ditt eget schema visar att du börjar jobba klockan åtta. Slutför **Klockan åtta …** med den svenska delen i ledtråden. Anpassa ordningen efter inledningen.",
+            "fi": "Oman aikataulusi mukaan aloitat työt kahdeksalta. Täydennä **Klockan åtta …** vihjeen mukaisella ruotsinkielisellä osalla. Käytä aloitukseen sopivaa sanajärjestystä."
+          }
+        },
+        "ex.then-and-now.class-send-the-evening-details": {
+          "instruction": {
+            "sv": "Berätta för din kurskamrat vilken gata och vilket nummer som gäller och när kvällskursen börjar. Ett kort meddelande räcker.",
+            "fi": "Kerro kurssikaverillesi kadunnimi, talon numero ja iltakurssin aloitusaika. Lyhyt viesti riittää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Bokgatan 3 vid sju i kväll identifierar klassen.",
+              "fi": "Bokgatan 3:n seitsemältä tänä iltana tunnistaa luokan."
+            },
+            "other": {
+              "sv": "Ängsgatan är till för leveransen. Klocka båtta är den senare delen av arbetet. Bevara alla korrekta platsdetaljer.",
+              "fi": "Ängsgatan on toimitusta varten. Klockan åtta on myöhempänä työnä. Pidä varana oikea sijaintitieto."
+            }
+          }
+        },
+        "ex.then-and-now.class-read-the-pointing-instruction": {
+          "instruction": {
+            "sv": "Läs texten som beskriver värdens gest och meddelandet om fyndet. Vad ska din kurskamrat göra, och vad har hittats?",
+            "fi": "Lue kuvaus järjestäjän eleestä ja viesti löytyneestä esineestä. Mitä kurssikaverisi pitää tehdä ja mikä esine löytyi?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Vänta på B; ett kort är på bordet",
+              "fi": "Odota B:ssä, kortti on pöydällä"
+            },
+            "b": {
+              "sv": "Vänta vid A; ett kort är på bordet",
+              "fi": "Odota A:ssa; kortti on pöydällä"
+            },
+            "c": {
+              "sv": "Vänta på B; en nyckel är på bordet",
+              "fi": "Odota B:ssä; pöydällä on avain"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Där pekar på B i noten; kort avser kortet.",
+              "fi": "Där huomauttaa B-kirjaimesta; kortetti viittaa korttiin."
+            },
+            "notSure": {
+              "sv": "Vänta på B; ett kort är på bordet",
+              "fi": "Odota B:ssä, kortti on pöydällä"
+            },
+            "other": {
+              "sv": "b får kortet men missar pekande riktning. c får vänta plats men ändrar objektet.",
+              "fi": "B saa kortin, mutta ei osu suuntaa. c saa odotuspaikan, mutta vaihtaa kohdetta."
+            }
+          }
+        },
+        "ex.then-and-now.class-file-the-evening-entry": {
+          "instruction": {
+            "sv": "Tidtabellen säger att du avslutar arbetet klockan åtta i kväll. Fyll i **Klockan åtta …** med svenskan för på att jag avslutar i den ordning öppningen kräver.",
+            "fi": "Aikataulussa sanotaan, että saat työt päätökseen kahdeksalta tänä iltana. Täydennä **Klockan åtta …** ruotsalaisen kanssa niin, että lopetan avauksen siinä järjestyksessä, jota avaus edellyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Tiden ges; du skrev slutet verb och dess ämne i ordning.",
+              "fi": "Aika on varattu; kirjoitit loppuverbin ja sen aiheen järjestykseen."
+            },
+            "other": {
+              "sv": "Jag slampar ger rätt händelse men behöver inversion här. Börjar jag har rätt ordning och en annan händelse. En korrekt full mening accepteras också.",
+              "fi": "Jag slugar antaa oikean tapahtuman, mutta se pitää kääntää tässä. Börjar jag on oikeassa järjestyksessä ja eri tapahtumassa. Myös oikea täyslause hyväksytään."
+            }
+          },
+          "cue": {
+            "english": "I finish",
+            "finnish": "minä lopetan",
+            "instructionEnglish": "The timetable says you finish work at eight this evening. Complete **Klockan åtta …** with the Swedish for the cue in the order the opening requires."
+          },
+          "cueInstruction": {
+            "sv": "Schemat visar att du slutar klockan åtta i kväll. Slutför **Klockan åtta …** med ledtrådens svenska motsvarighet och använd den ordning som inledningen kräver.",
+            "fi": "Aikataulun mukaan lopetat työt tänä iltana kahdeksalta. Täydennä **Klockan åtta …** vihjeen mukaisella ruotsinkielisellä osalla ja käytä aloitukseen sopivaa sanajärjestystä."
+          }
+        },
+        "ex.then-and-now.break-order-buns": {
+          "instruction": {
+            "sv": "Tala med säljaren. Beställ rätt antal av rätt vara på svenska. En kort beställning räcker.",
+            "fi": "Puhu myyjälle. Tilaa oikea määrä oikeaa tuotetta ruotsiksi. Lyhyt tilaus riittää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Säljaren kan fylla beställningen. Spela in produkt, räkna, plural och någon faktiskt producerad begäran ram.",
+              "fi": "Myyjä voi täyttää tilauksen. Record tuote, laskenta, monikko ja mikä tahansa todella tuotettu pyyntökehys."
+            },
+            "other": {
+              "sv": "Två bulle ger båda fakta men behöver bullar efter två. Tre bullar har plural men ändrar räkningen. Digits förmedlar kvantitet utan nummerordsåterkallelse.",
+              "fi": "Två Bulle kertoo molemmat faktat, mutta tarvitsee tvån jälkeen bullaria. Tre bullarilla on monikko, mutta se muuttaa laskentaa. Digit välittävät määrän ilman lukusanaa."
+            },
+            "otherValidForm": {
+              "två bulle": {
+                "sv": "Två bulle ger båda fakta men behöver bullar efter två. Tre bullar har plural men ändrar räkningen. Digits förmedlar kvantitet utan nummerordsåterkallelse.",
+                "fi": "Två Bulle kertoo molemmat faktat, mutta tarvitsee tvån jälkeen bullaria. Tre bullarilla on monikko, mutta se muuttaa laskentaa. Digit välittävät määrän ilman lukusanaa."
+              },
+              "jag vill ha två bulle": {
+                "sv": "Två bulle ger båda fakta men behöver bullar efter två. Tre bullar har plural men ändrar räkningen. Digits förmedlar kvantitet utan nummerordsåterkallelse.",
+                "fi": "Två Bulle kertoo molemmat faktat, mutta tarvitsee tvån jälkeen bullaria. Tre bullarilla on monikko, mutta se muuttaa laskentaa. Digit välittävät määrän ilman lukusanaa."
+              },
+              "jag vill köpa två bulle": {
+                "sv": "Två bulle ger båda fakta men behöver bullar efter två. Tre bullar har plural men ändrar räkningen. Digits förmedlar kvantitet utan nummerordsåterkallelse.",
+                "fi": "Två Bulle kertoo molemmat faktat, mutta tarvitsee tvån jälkeen bullaria. Tre bullarilla on monikko, mutta se muuttaa laskentaa. Digit välittävät määrän ilman lukusanaa."
+              },
+              "jag skulle vilja ha två bulle": {
+                "sv": "Två bulle ger båda fakta men behöver bullar efter två. Tre bullar har plural men ändrar räkningen. Digits förmedlar kvantitet utan nummerordsåterkallelse.",
+                "fi": "Två Bulle kertoo molemmat faktat, mutta tarvitsee tvån jälkeen bullaria. Tre bullarilla on monikko, mutta se muuttaa laskentaa. Digit välittävät määrän ilman lukusanaa."
+              }
+            }
+          }
+        },
+        "ex.then-and-now.break-read-the-bun-quote": {
+          "instruction": {
+            "sv": "När beställningen fungerar eller har rättats säger säljaren **Det kostar tjugo kronor**. Vilken totalsumma ska det stå på kvittot?",
+            "fi": "Kun tilaus on ymmärrettävä tai se on korjattu, myyjä vastaa **Det kostar tjugo kronor**. Mikä on kuitin loppusumma?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Tjugo kronor är totalt 20 kr.",
+              "fi": "Tjugo kruunu on yhteensä 20 kr."
+            },
+            "other": {
+              "sv": "a ger räkningen. b ändrar beloppet. Att öppna talet uppslagning ger stöd för prisläsning.",
+              "fi": "a antaa laskun. b muuttaa summaa. Numerolookupin avaaminen antaa tuetun hinnanlukemisen."
+            }
+          }
+        },
+        "ex.then-and-now.break-plan-the-screening": {
+          "instruction": {
+            "sv": "Skicka ett meddelande till Kim. Föreslå något ni båda gillar och ange dagen och starttiden som passar båda. På anslagstavlan finns tre alternativ.",
+            "fi": "Lähetä Kimille viesti. Ehdota tekemistä, josta molemmat pidätte, ja kerro molemmille sopiva päivä ja aloitusaika. Ilmoitustaululla on kolme vaihtoehtoa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Endast lördagskvällen film passar både intresse och tillgänglighet. En unik kort förslag identifierar det. Credit en uttrycklig tid eller modal form endast om den är skriven.",
+              "fi": "Vain lauantai-illan elokuva sopii sekä kiinnostukseen että saatavuuteen. Ainutlaatuinen lyhyt ehdotus tunnistaa sen. Luoda selkeä aika tai modaalimuoto vain, jos se on kirjoitettu."
+            },
+            "other": {
+              "sv": "Fredagens film passar intresset men Kim arbetar. Lördagsspelet ändrar den delade preferensen. En explicit klockan åtta väljer fel start.",
+              "fi": "Perjantain elokuva sopii mielenkiintoon, mutta Kim on töissä. Lauantain peli muuttaa yhteistä mieltymystä. Kello kahdeksan valitsee väärän alun."
+            }
+          }
+        },
+        "ex.then-and-now.break-order-eggs": {
+          "instruction": {
+            "sv": "Beställ det som står på inköpslappen. Ange antal och vara.",
+            "fi": "Tilaa ostoslapussa mainittu tuote. Kerro määrä ja tuote."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Säljaren har räkningen och produkten. Den obestämda plural-ägg ser samma ut som den kala singular.",
+              "fi": "Myyjällä on luku ja tuote. Määrittelemätön monikollinen ägg näyttää samalta kuin paljaalla yksiköllä."
+            },
+            "other": {
+              "sv": "Ett ägg ger rätt produkt men bara en. Tre äggar ger rätt fakta; modell den oförändrade plural ägg.",
+              "fi": "Ett ägg antaa oikean tuotteen, mutta vain yhden. Tre äggar antaa oikeat faktat; malli on muuttumaton monikko ägg."
+            },
+            "otherValidForm": {
+              "tre äggar": {
+                "sv": "Ett ägg ger rätt produkt men bara en. Tre äggar ger rätt fakta; modell den oförändrade plural ägg.",
+                "fi": "Ett ägg antaa oikean tuotteen, mutta vain yhden. Tre äggar antaa oikeat faktat; malli on muuttumaton monikko ägg."
+              },
+              "jag vill ha tre äggar": {
+                "sv": "Ett ägg ger rätt produkt men bara en. Tre äggar ger rätt fakta; modell den oförändrade plural ägg.",
+                "fi": "Ett ägg antaa oikean tuotteen, mutta vain yhden. Tre äggar antaa oikeat faktat; malli on muuttumaton monikko ägg."
+              },
+              "jag vill köpa tre äggar": {
+                "sv": "Ett ägg ger rätt produkt men bara en. Tre äggar ger rätt fakta; modell den oförändrade plural ägg.",
+                "fi": "Ett ägg antaa oikean tuotteen, mutta vain yhden. Tre äggar antaa oikeat faktat; malli on muuttumaton monikko ägg."
+              },
+              "jag skulle vilja ha tre äggar": {
+                "sv": "Ett ägg ger rätt produkt men bara en. Tre äggar ger rätt fakta; modell den oförändrade plural ägg.",
+                "fi": "Ett ägg antaa oikean tuotteen, mutta vain yhden. Tre äggar antaa oikeat faktat; malli on muuttumaton monikko ägg."
+              }
+            }
+          }
+        },
+        "ex.then-and-now.break-read-the-egg-quote": {
+          "instruction": {
+            "sv": "När beställningen fungerar eller har rättats skriver säljaren **Det kostar nio kronor**. Vad kostar alla tre tillsammans?",
+            "fi": "Kun tilaus on ymmärrettävä tai se on korjattu, myyjä kirjoittaa **Det kostar nio kronor**. Paljonko kaikki kolme maksavat yhteensä?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nio är nio, det här är hela priset.",
+              "fi": "Nio on yhdeksän, tämä on koko hinta."
+            },
+            "other": {
+              "sv": "b ger kvantiteten. c skulle vara nitton. Ingen multiplikation behövs.",
+              "fi": "b antaa määrän. c olisi 19, eikä kertolaskua tarvita."
+            }
+          }
+        },
+        "ex.then-and-now.break-choose-the-later-game": {
+          "instruction": {
+            "sv": "Ge Sara ett förslag som passar er båda. Det finns två speltillfällen samma dag. Ge tillräckligt med information för att skilja dem åt.",
+            "fi": "Tee Saralle ehdotus, joka sopii teille molemmille. Samana päivänä on kaksi pelivuoroa. Kerro, kummalle vuorolle ehdotat meneväsi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den senare fredagssessionen passar båda scheman. Ett kort förslag ger samma praktiska resultat som en längre inbjudan.",
+              "fi": "Myöhempi perjantain istunto sopii molempiin aikatauluihin. Lyhyt esitys saa pidemmän kutsuna saman käytännön tuloksen."
+            },
+            "other": {
+              "sv": "Spel på fredag får dag och aktivitet men lämnar två sessioner öppna. Fredag klockan sex är för tidigt. Lördag ändrar dagen du är ledig.",
+              "fi": "Spel på fredag saa päivän ja aktiviteetin, mutta jättää kaksi istuntoa auki. Perjantai kuudelta on liian aikaista. Lauantai vaihtuu vapaapäivänä."
+            }
+          }
+        },
+        "ex.then-and-now.change-send-veras-update": {
+          "instruction": {
+            "sv": "En tidigare kurskamrat minns Vera från Lund. Berätta vart Vera faktiskt flyttade och hur hon jobbar nu. Använd hennes namn eller låt sammanhanget visa vem du menar. Två enkla meningar räcker.",
+            "fi": "Entinen kurssikaveri muistaa Veran Lundista. Kerro, minne Vera todella muutti ja miten hän työskentelee nykyään. Käytä Veran nimeä tai anna asiayhteyden kertoa, kenestä puhut. Kaksi lyhyttä lausetta riittää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Läsaren vet vad som förändrats och hur hennes arbetsdag ser ut nu. Observera skådespelare, händelse/destination, nuvarande rutin, tidsram och verb formulär separat.",
+              "fi": "Lukija tietää, mikä hänen työpäivänsä nyt on muuttunut ja miltä se näyttää. Seuraa näyttelijää, tapahtuma-/destinaatiota, nykyrutiinia, aikataulua ja verbimuotoa erikseen."
+            },
+            "other": {
+              "sv": "Vera ska flyga till Mora gör det avslutade evenemanget till en plan. Hon jobbade hemma sätter den nuvarande rutinen i det förflutna. Ett korrekt drag håller sin egen kredit.",
+              "fi": "Vera ska flytta kunnes Mora tekee valmistuneesta tapahtumasta suunnitelman. Hon jobbade hemma laittaa nykyisen rutiinin menneisyyteen. Oikea liike pitää oman kunniansa."
+            }
+          }
+        },
+        "ex.then-and-now.change-send-astas-update": {
+          "instruction": {
+            "sv": "En vän minns att Asta bodde i Mora. Berätta vad hon gjorde på jobbet och var hon bor nu. Använd Astas namn eller låt sammanhanget visa vem du menar. Frågan om den 8 oktober har redan fastställt vilken dag som var i går.",
+            "fi": "Ystävä muistaa Astan asuneen Morassa. Kerro, mitä Asta teki töissä ja missä hän asuu nykyään. Käytä Astan nimeä tai anna asiayhteyden kertoa, kenestä puhut. Lokakuun 8. päivää koskevasta kysymyksestä selviää jo, mitä päivää eilinen tarkoittaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Arbetet ägde rum den 8:e. Det nuvarande hemmet är Falun. Den förra adressen gör förändringen meningsfull.",
+              "fi": "Työ tapahtui 8. päivä. Nykyinen koti on Falun. Entinen osoite tekee muutoksesta mielekkään."
+            },
+            "other": {
+              "sv": "Asta såg en film behandlar en inbjudan som en verklig utflykt. Hon bor i Mora ändrar bara det aktuella faktumet. Behåll en korrekt komplett-händelse observation separat från det aktuella-stadsresultatet.",
+              "fi": "Asta såg en -elokuva pitää kutsua varsinaisena retkikohteena. Hon bor i Mora muuttaa vain tämänhetkistä faktaa. Pidä oikea tapahtumahavainto erillään kaupungin nykytuloksesta."
+            }
+          }
+        }
+      },
+      "checkpoints": {
+        "step.then-and-now.meet-the-visitor": {
+          "heading": {
+            "sv": "Träffa besökaren",
+            "fi": "Tapaa vierailija"
+          },
+          "instruction": {
+            "sv": "Identifiera besökaren med hjälp av namnskylten. Fråga efter den uppgift som saknas och presentera sedan personen.",
+            "fi": "Tunnista vieras nimilapun avulla. Kysy puuttuva tieto ja esittele sitten vieras."
+          },
+          "routes": {
+            "foundations-primary": {
+              "sv": "Ursprungliga fakta",
+              "fi": "Alkuperäiset tosiasiat"
+            },
+            "foundations-parallel": {
+              "sv": "Ändrade fakta",
+              "fi": "Muuttuneet tosiasiat"
+            }
+          },
+          "repairs": {
+            "ex.then-and-now.visitor-ask-the-home-question": {
+              "sv": "Deskt använder Vera och fältet är tomt.",
+              "fi": "Pöydällä on Veraöösin nimilappu. Kotikaupunkikenttä on edelleen tyhjä."
+            },
+            "ex.then-and-now.visitor-ask-about-swedish": {
+              "sv": "Skrivbordet använder Astas bricka. Det svenska språkfältet är tomt.",
+              "fi": "Työhuoneessa käytetään Astas-merkkiä. Ruotsin kielikenttä on edelleen tyhjä."
+            }
+          },
+          "context": {
+            "foundations-primary": {
+              "sv": "**Speaker Noor, lyssnare först besökaren, sedan en nykomling.** Besöksboken är på väg **Ett besök** (en vistelse). Dess märkesfält läs **Namn · En relation · En arbetsplats** (namn, anslutning, arbetsplats). Besöksmärken i läsordning: Vera, Noor på sin vän, undervisar på denna plats på måndagar, hemstad tom. Lova, Noor med vän, arbetar på en skola tvärs över staden som lärare, hem Lund.",
+              "fi": "**Puhuja Noor, kuulijana ensin vieras ja sitten uusi tulija.** Vieraskirjan otsikko on **Ett besök** (vierailu). Nimilappujen kentät ovat **Namn · En relation · En arbetsplats** (nimi, suhde, työpaikka). Lue laput järjestyksessä. Vera on Noorin ystävä ja opettaa täällä maanantaisin. Asuinpaikka on merkitsemättä. Lova on Noorin ystävä ja opettaa koulussa toisella puolella kaupunkia. Hän asuu Lundissa."
+            },
+            "foundations-parallel": {
+              "sv": "**Speaker Max, lyssnar först besökaren, sedan nykomlingen.** Besöksmärken: Asta, Max och syster, sjuksköterska (medföljande jobb), hem Falun, talar svenskt fält tomt. Pia, en annan sjuksköterska, Max och kollega, hem Gävle, svenskt fält ja. Max ska notera om Pia: **En kollega. Jag känner henne. Hon jobbar fortfarande här.** I noten står det att hon fortsätter arbeta här.",
+              "fi": "**Puhuja Max, kuulijana ensin vieras ja sitten uusi tulija.** Asta on Maxin sisko ja sairaanhoitaja. Hän asuu Falunissa. Kenttä ruotsin kielen taidosta on tyhjä. Pia on myös sairaanhoitaja, Maxin kollega, ja asuu Gävlessä. Hänen kentässään lukee, että hän puhuu ruotsia. Max kirjoittaa Piasta **En kollega. Jag känner henne. Hon jobbar fortfarande här.** Muistiinpanon mukaan Pia työskentelee edelleen täällä."
+            }
+          }
+        },
+        "step.then-and-now.arrive-at-class": {
+          "heading": {
+            "sv": "Anländ till lektionen",
+            "fi": "Tunnille saapumista"
+          },
+          "instruction": {
+            "sv": "Läs dagens kursmeddelande och sedan den separata raden i schemat.",
+            "fi": "Lue tämän päivän kurssi-ilmoitus ja sen jälkeen erillinen aikataulumerkintä."
+          },
+          "routes": {
+            "foundations-primary": {
+              "sv": "Ursprungliga fakta",
+              "fi": "Alkuperäiset tosiasiat"
+            },
+            "foundations-parallel": {
+              "sv": "Ändrade fakta",
+              "fi": "Muuttuneet tosiasiat"
+            }
+          },
+          "context": {
+            "foundations-primary": {
+              "sv": "**Klassmeddelande · högtalare du, lyssnar din klasskamrat.** Värden frågar efter **en adress**, en adress. Leverans endast: Hamngatan 2, 07.00. Dagens klass: Parkgatan 5, 09.00. Skylten vid entrén A lyder **Vänta här**; en fund-punktsedel lyder **Nyckeln ligger på bordet** (en tabell är *bord*). Din personliga tidtabell har en separat post klockan 08.00: börja arbetet.",
+              "fi": "**Oppitunnin ilmoitus · sinä puhut kurssikaverillesi.** Järjestäjä pyytää **en adress**, osoitetta. Vain toimituksille: Hamngatan 2 klo 07.00. Tämän päivän oppitunti: Parkgatan 5 klo 09.00. Sisäänkäynnin A kyltissä lukee **Vänta här**. Löytötavaraviestissä lukee **Nyckeln ligger på bordet** (*bordet* tarkoittaa tässä pöytää). Omassa aikataulussasi on erillinen merkintä: työt alkavat klo 08.00."
+            },
+            "foundations-parallel": {
+              "sv": "**Kvällsmeddelande · talare du, lyssnare en klasskamrat.** Tidigare leverans: Ängsgatan 5, 17.00. Idag klass: Bokgatan 3, 19.00. Vid entrén A värdpunkterna mot entrén B: **Vänta där**. Found-punkt: **Kortet ligger på bordet**. Din separata personliga tidtabell: vid 20.00 färdigt arbete.",
+              "fi": "**Iltakurssin ilmoitus · sinä puhut kurssikaverillesi.** Aikaisempi toimitus: Ängsgatan 5 klo 17.00. Tämän päivän oppitunti: Bokgatan 3 klo 19.00. Sisäänkäynnillä A järjestäjä osoittaa sisäänkäyntiä B ja viestii **Vänta där**. Löytötavaraviestissä lukee **Kortet ligger på bordet**. Omassa aikataulussasi on erillinen merkintä: työt päättyvät klo 20.00."
+            }
+          }
+        },
+        "step.then-and-now.arrange-a-break": {
+          "heading": {
+            "sv": "Ordna en paus",
+            "fi": "Järjestä tauko"
+          },
+          "instruction": {
+            "sv": "Beställ vid disken, läs totalen och föreslå en plan som passar båda.",
+            "fi": "Tilaa tiskillä, lue summa ja ehdota suunnitelmaa, joka sopii molemmille."
+          },
+          "routes": {
+            "foundations-primary": {
+              "sv": "Ursprungliga fakta",
+              "fi": "Alkuperäiset tosiasiat"
+            },
+            "foundations-parallel": {
+              "sv": "Ändrade fakta",
+              "fi": "Muuttuneet tosiasiat"
+            }
+          },
+          "repairs": {
+            "ex.then-and-now.break-read-the-bun-quote": {
+              "sv": "Säljaren lägger två bullar åt sidan för den avsedda beställningen. Citatet är för denna korg.",
+              "fi": "Myyjä varaa kaksi pullaa suunniteltua tilausta varten. Lainaus on tätä koria varten."
+            },
+            "ex.then-and-now.break-read-the-egg-quote": {
+              "sv": "Säljaren lägger undan tre ägg för den avsedda beställningen. Citatet är för denna korg.",
+              "fi": "Myyjä varaa kolme munaa suunniteltua tilausta varten. Lainaus on tätä koria varten."
+            }
+          },
+          "context": {
+            "foundations-primary": {
+              "sv": "**Gemenskapscafé · talare du, vän Kim.** Counter objekt i den tillgängliga bild legend: bullar och ägg. Din biljett ber dig att köpa två bullar. Kvällsbräde: fredag 19.00 film; lördag 19.00 film; lördag 20.00 spel. Du gillar filmer och spel och kan komma på antingen kväll. Kim skriver **Jag tycker också om film. Jag är inte ledig på fredag**. Den engelska kalendern bekräftar Kim är gratis lördag från 18.00.",
+              "fi": "**Yhteisökahvila · sinä puhut ystävällesi Kimille.** Kuvan tekstivastineessa tiskillä on pullia ja kananmunia. Ostoslapussa pyydetään kahta pullaa. Iltaohjelma: elokuva perjantaina klo 19.00, elokuva lauantaina klo 19.00 ja pelejä lauantaina klo 20.00. Pidät sekä elokuvista että peleistä ja pääset kumpanakin iltana. Kim kirjoittaa **Jag tycker också om film. Jag är inte ledig på fredag**. Kalenterin mukaan Kim on vapaa lauantaina klo 18.00 alkaen."
+            },
+            "foundations-parallel": {
+              "sv": "**Market stall · högtalare du, vän Sara.** Counter objekt på engelska: ägg och bullar. Shopping biljett: köpa tre ägg. Kvälls program: fredag 18.00 spel, fredag 20.00 spel, lördag 20.00 film. Ni båda gillar spel; Sara gillar också filmer. Du är ledig fredag från 19.00 och är upptagen lördag. Sara kan komma antingen dag från 18.00.",
+              "fi": "**Torikoju · sinä puhut ystävällesi Saralle.** Tiskillä on kananmunia ja pullia. Ostoslapussa pyydetään kolmea kananmunaa. Iltaohjelma: pelejä perjantaina klo 18.00 ja klo 20.00 sekä elokuva lauantaina klo 20.00. Pidätte molemmat peleistä. Sara pitää myös elokuvista. Olet vapaa perjantaina klo 19.00 alkaen, ja lauantaina sinulla on muuta menoa. Sara pääsee kumpanakin päivänä klo 18.00 alkaen."
+            }
+          }
+        },
+        "step.then-and-now.then-and-now": {
+          "heading": {
+            "sv": "Då och nu.",
+            "fi": "Silloin ja nyt"
+          },
+          "instruction": {
+            "sv": "Berätta med hjälp av datumen vad som hände och vad som gäller i dag.",
+            "fi": "Kerro päivämäärien avulla, mitä tapahtui ja mikä pitää paikkansa nyt."
+          },
+          "routes": {
+            "foundations-primary": {
+              "sv": "Ursprungliga fakta",
+              "fi": "Alkuperäiset tosiasiat"
+            },
+            "foundations-parallel": {
+              "sv": "Ändrade fakta",
+              "fi": "Muuttuneet tosiasiat"
+            }
+          },
+          "context": {
+            "foundations-primary": {
+              "sv": "**Återvänder till Vera · daterad gästbok, skönlitterär idag 18 maj 2026.** Namn Vera, pronomen hon. Arkivetikett: **En bild** (en bild), 2024. **Då bodde Vera i Lund.** Avslutat evenemang, april 2025: flyttat till Mora. Nuvarande rutin, maj 2026: arbetar hemma på fredagar. Veckodagen levereras bakgrund. Planer för att se en film ikväll.",
+              "fi": "**Palataan Veraan · päivätty vieraskirja, kuvitteellinen päivä 18. toukokuuta 2026.** Nimi Vera, pronomini **hon**. Arkiston lappu: **En bild** (kuva), 2024. **Då bodde Vera i Lund.** Toteutunut tapahtuma huhtikuussa 2025: Vera muutti Moraan. Nykyinen rutiini toukokuussa 2026: Vera työskentelee kotona perjantaisin. Viikonpäivä on taustatieto. Vera aikoo katsoa elokuvan tänä iltana."
+            },
+            "foundations-parallel": {
+              "sv": "**Återvänder till Asta · daterad gästbok, skönlitterär idag 9 oktober 2026.** Namn Asta, pronomen hon. Arkivetikett: **Ett foto** (ett fotografi), förra året, Mora. Vännen noterar: **Vad gjorde Asta i går?** (på engelska) Vad gjorde Asta igår?. Färdig händelse den 8 oktober: arbetade hemma för dagen. Nuvarande hem: Falun. Inbjudan för 10 oktober: en film. De gamla och aktuella adresserna beskriver en förändring; loggen anger inte datumet för flytten.",
+              "fi": "**Palataan Astaan · päivätty vieraskirja, kuvitteellinen päivä 9. lokakuuta 2026.** Nimi Asta, pronomini **hon**. Arkiston lappu: **Ett foto** (valokuva), viime vuoden asuinpaikka Mora. Ystävä kysyy **Vad gjorde Asta i går?** (Mitä Asta teki eilen?). Toteutunut tapahtuma 8. lokakuuta: Asta työskenteli päivän kotona. Nykyinen asuinpaikka: Falun. Elokuvakutsu 10. lokakuuta. Aiemman ja nykyisen osoitteen perusteella asuinpaikka vaihtui. Merkinnässä ei kerrota muuttopäivää."
+            }
+          }
+        }
+      }
+    }
+  },
+  "references": {
+    "phrase.identify-with-a-subject-relative": {
+      "meaning": {
+        "sv": "Här är en vän som jobbar här.",
+        "fi": "Tässä on ystävä, joka työskentelee täällä."
+      }
+    },
+    "grammar.guided-subject-relative": {
+      "meaning": {
+        "sv": "Gå två levererade fakta om samma person.",
+        "fi": "Liity kahteen faktaan samasta henkilöstä."
+      }
+    },
+    "grammar.notice-familiar-present-and-past-pairs": {
+      "meaning": {
+        "sv": "Erkänn välbekanta nuvarande och tidigare former.",
+        "fi": "Tunnista tuttu nykyisyys ja menneet muodot."
+      }
+    },
+    "capability.introduce-a-person-and-describe-a-change": {
+      "meaning": {
+        "sv": "Presentera en person och beskriv en förändring.",
+        "fi": "Esittele henkilö ja kuvaile muutosta."
+      }
+    },
+    "step.then-and-now.stress-the-changing-detail": {
+      "title": {
+        "sv": "Rapportera vad som förändrades",
+        "fi": "Kerro, mikä on muuttunut"
+      }
+    }
+  },
+  "unitTitle": {
+    "sv": "Människor förr och nu",
+    "fi": "Ihmiset ennen ja nyt"
+  },
+  "completion": {
+    "heading": {
+      "sv": "A1-grunder i svenska klara",
+      "fi": "Ruotsin A1-perusteet suoritettu"
+    },
+    "body": {
+      "sv": "Du har slutfört A1-grunderna i svenska. Här ser du vad du har övat.",
+      "fi": "Olet suorittanut ruotsin A1-perusteet. Tässä näet, mitä harjoittelit."
+    }
+  },
+  "report": {
+    "visitor-question": {
+      "sv": "Fråga efter uppgiften som saknas om besökaren",
+      "fi": "Kysy vierailijalta puuttuva tieto"
+    },
+    "visitor-reply": {
+      "sv": "Läs besökarens svar",
+      "fi": "Lue vierailijan vastaus"
+    },
+    "visitor-introduction": {
+      "sv": "Skriv hur du känner besökaren",
+      "fi": "Kerro kirjallisesti, miten tunnet vierailijan"
+    },
+    "class-meeting": {
+      "sv": "Berätta för en kurskamrat var och när ni ska ses",
+      "fi": "Kerro kurssikaverille tapaamispaikka ja -aika"
+    },
+    "class-personal-timetable": {
+      "sv": "Skriv klart en schemarad som börjar med en given tid",
+      "fi": "Täydennä aikataulurivi, joka alkaa annetulla kellonajalla"
+    },
+    "break-price": {
+      "sv": "Läs totalpriset som säljaren anger",
+      "fi": "Lue myyjän ilmoittama loppusumma"
+    },
+    "break-plan": {
+      "sv": "Föreslå en aktivitet som passar er båda",
+      "fi": "Ehdota tekemistä, joka sopii teille molemmille"
+    },
+    "dated-profile": {
+      "sv": "Berätta vad som hände och vad som gäller nu",
+      "fi": "Kerro, mitä tapahtui ja mikä pitää paikkansa nyt"
+    }
+  }
+}

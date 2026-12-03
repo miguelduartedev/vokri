@@ -8,36 +8,73 @@ import occasions from './course/sv-holidays-and-traditions.json';
 import studyPlans from './course/sv-study-and-work-plans.json';
 import smallTalk from './course/sv-small-talk-and-personal-belongings.json';
 import invitations from './course/sv-invitations-and-etiquette.json';
+import first_meetings from './course/foundations/first-meetings.json';
+import personal_profiles from './course/foundations/personal-profiles.json';
+import belongings from './course/foundations/belongings.json';
+import daily_timetable from './course/foundations/daily-timetable.json';
+import cafe_and_market from './course/foundations/cafe-and-market.json';
+import leisure_plans from './course/foundations/leisure-plans.json';
+import finished_events from './course/foundations/finished-events.json';
+import people_close_to_me from './course/foundations/people-close-to-me.json';
+import then_and_now from './course/foundations/then-and-now.json';
 
 type Copy = { sv: string; fi: string };
 type LocalCopy = Readonly<Record<string, Copy | undefined>>;
-type BlockCopy = { text?: Copy; translation?: Copy; context?: Copy };
+type BlockCopy = { text?: Copy; translation?: Copy; context?: Copy;
+  exampleGlosses?: {
+    templates: Record<AppLocale, string>;
+    counterparts: Record<string, { en: string; fi: string }>;
+  };
+};
 type ExerciseCopy = {
   instruction: Copy;
   hint?: Copy;
   choices?: LocalCopy;
+  stimulus?: Copy;
+  preserve?: Copy;
+  cueInstruction?: Copy;
+  retainedEnglishCue?: boolean;
+  cue?: { english: string; finnish: string; instructionEnglish: string };
+  pairs?: Record<string, { leftText?: Copy; rightText?: Copy; feedback?: Copy; confirmation?: Copy; reveal?: Copy }>;
   checklist?: LocalCopy;
-  feedback: { correct: Copy; notSure: Copy; other: Copy; specific: LocalCopy };
+  feedback: { correct?: Copy; notSure?: Copy; other?: Copy; specific?: LocalCopy; near?: LocalCopy; contains?: LocalCopy; otherValidForm?: LocalCopy };
 };
-type CheckpointCopy = { heading: Copy; instruction: Copy; routes: LocalCopy; repairs: LocalCopy };
+type CheckpointCopy = { heading: Copy; instruction: Copy; routes?: LocalCopy; repairs?: LocalCopy; context?: LocalCopy; facts?: LocalCopy };
 type LessonCopy = {
   title: Copy;
   objective: Copy;
   completion: Copy;
+  completionHeading?: Copy;
+  nextRetrieval?: Copy;
   blocks: Record<string, Record<string, BlockCopy>>;
   exercises: Record<string, ExerciseCopy>;
   checkpoints: Record<string, CheckpointCopy>;
-  senses: Record<string, LocalCopy>;
+  senses?: Record<string, LocalCopy>;
 };
 type UnitCopy = {
   unitTitle: Copy;
-  completion: { heading: Copy; body: Copy; independentTurns: LocalCopy };
+  completion: { heading: Copy; body: Copy; fresh?: Copy; practice?: Copy; independentTurns?: LocalCopy;
+    references?: Record<string, { title: Copy; lines?: LocalCopy }>;
+  };
   lessons: Record<string, LessonCopy>;
-  references: Record<string, { title: Copy; meaning: Copy; lesson: string; step: string }>;
-  vocabulary: Record<string, { fi: { meaning: string } }>;
+  references: Record<string, { title?: Copy; meaning?: Copy }>;
+
+};
+
+const foundationsUnits: Readonly<Record<string, UnitCopy | undefined>> = {
+  'unit.first-meetings': first_meetings,
+  'unit.personal-profiles': personal_profiles,
+  'unit.belongings': belongings,
+  'unit.daily-timetable': daily_timetable,
+  'unit.cafe-and-market': cafe_and_market,
+  'unit.leisure-plans': leisure_plans,
+  'unit.finished-events': finished_events,
+  'unit.people-close-to-me': people_close_to_me,
+  'unit.then-and-now': then_and_now,
 };
 
 export const authoredUnits: Readonly<Record<string, UnitCopy | undefined>> = {
+  ...foundationsUnits,
   'unit.shared-occasions': occasions,
   'unit.invitation-replies': invitations,
   'unit.small-talk': smallTalk,
@@ -46,8 +83,9 @@ export const authoredUnits: Readonly<Record<string, UnitCopy | undefined>> = {
 
 const pick = (locale: AppLocale, copy?: Copy) => locale === 'en' ? undefined : copy?.[locale];
 
-export function authoredEncounterSense(unitId: string, lessonId: string, stepId: string, wordId: string, locale: AppLocale) {
-  return pick(locale, authoredUnits[unitId]?.lessons[lessonId]?.senses[stepId]?.[wordId]);
+export function authoredEncounterSense(unitId: string, lessonId: string, stepId: string, wordId: string, locale: AppLocale, form?: string, sense?: string) {
+  const senses = authoredUnits[unitId]?.lessons[lessonId]?.senses?.[stepId];
+  return pick(locale, form && sense ? senses?.[JSON.stringify([wordId, form, sense])] ?? senses?.[wordId] : senses?.[wordId]);
 }
 
 type TeachingBlock = Extract<CourseUnit['lesson']['steps'][number], { blocks: unknown }>['blocks'][number];
@@ -57,7 +95,18 @@ function blockPresentation(block: TeachingBlock, copies: Record<string, BlockCop
   if (!local) return block;
   // A Swedish example retains its original words. Only a distinct counterpart can translate it.
   const translation = counterpart === 'fi' ? local.translation?.fi ?? block.translation : block.translation;
-  return { ...block, text: pick(locale, local.text) ?? block.text,
+  const examples = local.exampleGlosses;
+  const glossLocale = counterpart === 'fi' ? 'fi' : 'en';
+  const text = examples && (locale !== 'en' || glossLocale !== 'en')
+    ? examples.templates[locale].replace(/\s*\{\{(\d+)\}\}\s*/gu, (_, id, offset, template: string) => {
+        const word = examples.counterparts[id]?.[glossLocale];
+        const left = offset > 0 && !/[(\s]/u.test(template[offset - 1]) ? ' ' : '';
+        const end = offset + _.length;
+        const right = end < template.length && !/[).,;:!?\s]/u.test(template[end]) ? ' ' : '';
+        return left + '“' + word + '”' + right;
+      })
+    : pick(locale, local.text) ?? block.text;
+  return { ...block, text,
     context: pick(locale, local.context) ?? block.context, translation };
 }
 
@@ -77,38 +126,60 @@ export function authoredPresentation(unit: CourseUnit, locale: AppLocale, counte
   const lesson = source?.lessons[unit.lesson.id];
   if (!source || !lesson) return;
   return {
+    foundations: !!foundationsUnits[unit.unitId],
     title: pick(locale, lesson.title),
     objective: pick(locale, lesson.objective),
     completion: pick(locale, lesson.completion),
+    completionHeading: pick(locale, lesson.completionHeading),
+    nextRetrieval: pick(locale, lesson.nextRetrieval),
     unitCompletion: {
       heading: pick(locale, source.completion.heading),
       body: pick(locale, source.completion.body),
-      turn: (id: string) => pick(locale, source.completion.independentTurns[id]),
+      turn: (id: string) => pick(locale, source.completion.independentTurns?.[id]),
+      fresh: pick(locale, source.completion.fresh),
+      practice: pick(locale, source.completion.practice),
+      reference(title: string, value?: string) {
+        const ref = source.completion.references?.[title];
+        return value ? pick(locale, ref?.lines?.[value]) : pick(locale, ref?.title);
+      },
     },
     blocks(stepId: string, blocks: TeachingBlock[]) {
       return blocks.map((block) => blockPresentation(block, lesson.blocks[stepId], locale, counterpart));
     },
-    sense: (stepId: string, wordId: string) => pick(counterpart, lesson.senses[stepId]?.[wordId]),
-    exercise(id: string) {
+    sense: (stepId: string, wordId: string, form?: string, sense?: string) => pick(counterpart,
+      lesson.senses?.[stepId]?.[form && sense ? JSON.stringify([wordId, form, sense]) : wordId] ?? lesson.senses?.[stepId]?.[wordId]),
+    exercise(id: string, cueLocale: AppLocale = 'en') {
       const exercise = lesson.exercises[id];
       if (!exercise) return;
       return {
-        instruction: pick(locale, exercise.instruction),
+        instruction: exercise.cue
+          ? pick(locale, exercise.cueInstruction) ?? exercise.cue.instructionEnglish
+          : pick(locale, exercise.instruction),
+        retainedEnglishCue: exercise.retainedEnglishCue,
+        cue: exercise.cue && { text: cueLocale === 'fi' ? exercise.cue.finnish : exercise.cue.english,
+          locale: cueLocale === 'fi' ? 'fi' as const : 'en' as const },
+        stimulus: pick(foundationsUnits[unit.unitId] ? cueLocale : locale, exercise.stimulus),
+        preserve: pick(locale, exercise.preserve),
+        pair: (id: string, field: 'leftText' | 'rightText' | 'feedback' | 'confirmation' | 'reveal') =>
+          pick(field === 'leftText' || field === 'rightText' ? cueLocale : locale, exercise.pairs?.[id]?.[field]),
         hint: pick(locale, exercise.hint),
-        choice: (id: string) => pick(locale, exercise.choices?.[id]),
+        choice: (id: string) => pick(foundationsUnits[unit.unitId] ? cueLocale : locale, exercise.choices?.[id]),
         checklist: (id: string) => pick(locale, exercise.checklist?.[id]),
         feedback(kind: keyof ExerciseCopy['feedback'], key?: string) {
-          return pick(locale, kind === 'specific' ? exercise.feedback.specific[key ?? ''] : exercise.feedback[kind]);
+          const field = exercise.feedback[kind];
+          return pick(locale, key === undefined ? field as Copy | undefined : (field as LocalCopy | undefined)?.[key]);
         },
       };
     },
     checkpoint(id: string) {
-      const checkpoint = lesson.checkpoints[id];
+      const checkpoint = lesson.checkpoints?.[id];
       if (!checkpoint) return;
       return {
         heading: pick(locale, checkpoint.heading), instruction: pick(locale, checkpoint.instruction),
-        route: (route: string) => pick(locale, checkpoint.routes[route]),
-        repair: (exercise: string) => pick(locale, checkpoint.repairs[exercise]),
+        route: (route: string) => pick(locale, checkpoint.routes?.[route]),
+        repair: (exercise: string) => pick(locale, checkpoint.repairs?.[exercise]),
+        context: (variant: string, cueLocale: AppLocale) => pick(cueLocale, checkpoint.context?.[variant]),
+        fact: (exercise: string, cueLocale: AppLocale) => pick(cueLocale, checkpoint.facts?.[exercise]),
       };
     },
   };
@@ -122,7 +193,7 @@ export function authoredReference(ref: Reference, locale: AppLocale, counterpart
   const copy = unit.references[ref.id];
   const meaning = copy
     ? pick(locale, copy.meaning)
-    : ref.wordId ? authoredEncounterSense(origin.unitId, origin.lessonId, origin.stepId, ref.wordId, counterpart) : undefined;
+    : ref.wordId ? authoredEncounterSense(origin.unitId, origin.lessonId, origin.stepId, ref.wordId, counterpart, ref.title, ref.meaning) : undefined;
   return {
     ...ref,
     title: pick(locale, copy?.title) ?? ref.title,
@@ -209,9 +280,29 @@ export function authoredProgress(
 }
 
 export function authoredFeedbackFor(unit: CourseUnit, exercise: Exercise, row: Pick<EvidenceRow, 'outcome' | 'raw'>, locale: AppLocale) {
-  const copy = authoredPresentation(unit, locale, 'en')?.exercise(exercise.id);
+  if (locale === 'en') return;
+  const presentation = authoredPresentation(unit, locale, 'en');
+  const copy = presentation?.exercise(exercise.id);
   if (!copy) return;
   const { raw, outcome } = row;
+  if (presentation?.foundations) {
+    if (outcome.pair) {
+      const pair = exercise.kind === 'matching' && exercise.pairs.find(({ id }) => id === outcome.pair?.id);
+      if (pair) {
+        for (const field of ['feedback', 'confirmation', 'reveal'] as const) {
+          if (pair[field] === outcome.feedback) return copy.pair(pair.id, field);
+        }
+      }
+    }
+    for (const kind of ['correct', 'notSure', 'other'] as const) {
+      if (exercise.feedback[kind] === outcome.feedback) return copy.feedback(kind);
+    }
+    for (const kind of ['specific', 'near', 'contains', 'otherValidForm'] as const) {
+      const key = Object.keys(exercise.feedback[kind] ?? {}).find((id) => exercise.feedback[kind]?.[id] === outcome.feedback);
+      if (key) return copy.feedback(kind, key);
+    }
+    return undefined;
+  }
   if (outcome.classification === 'accepted') return copy.feedback('correct');
   if (outcome.classification === 'not_sure') return copy.feedback('notSure');
   if (outcome.classification === 'conflict' && raw !== null) {
@@ -222,4 +313,24 @@ export function authoredFeedbackFor(unit: CourseUnit, exercise: Exercise, row: P
     if (specific) return specific;
   }
   return copy.feedback('other');
+}
+
+export function foundationsReportLabel(
+  locale: AppLocale, row: { turn: string; detail: string; label: string; modelOpened: boolean },
+) {
+  const { detail, label, turn, modelOpened } = row;
+  const translation = pick(locale, (then_and_now.report as LocalCopy)[turn]);
+  const { t } = translator(locale);
+  const names: Record<string, string> = {
+    'With support': t('course.foundationWithSupport'),
+    'Understood in writing': t('course.foundationUnderstood'),
+    'Communicated independently in writing': t('course.foundationIndependent'),
+    'Worth revisiting': t('course.foundationRevisit'),
+    'Not yet verified': t('course.foundationUnverified'),
+  };
+  return {
+    detail: modelOpened && translation ? t('course.foundationModelOpened', { task: translation }) : translation || detail,
+    label: names[label] ?? label,
+    revisit: label === 'Worth revisiting',
+  };
 }

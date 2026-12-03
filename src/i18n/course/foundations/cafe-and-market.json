@@ -1,0 +1,2295 @@
+{
+  "editorialStatus": "needs_review",
+  "lessons": {
+    "lesson.cafe-and-market.read-a-menu": {
+      "title": {
+        "sv": "Hitta något på menyn",
+        "fi": "Etsi sopiva vaihtoehto ruokalistalta"
+      },
+      "objective": {
+        "sv": "Läs en kort cafémeny och beställ den dryck du vill ha.",
+        "fi": "Lue lyhyt kahvilan ruokalista ja tilaa haluamasi juoma."
+      },
+      "completion": {
+        "sv": "Du övade på att läsa en meny och beställa en drink.",
+        "fi": "Harjoittelit ruokalistan lukemista ja juoman tilaamista."
+      },
+      "nextRetrieval": {
+        "sv": "Läs en ny bricka etikett i 5.2. Köpa återvänder för oberoende beställning i 5.3.",
+        "fi": "Lue uusi tarjotinmerkki 5.2. Köpa palaa itsenäiseen tilaamiseen 5.3."
+      },
+      "blocks": {
+        "step.cafe-and-market.coffee-break-at-the-centre": {
+          "coffee-break-at-the-centre": {
+            "text": {
+              "sv": "En kollega föreslår **ta en fika**, ta en kaffepaus tillsammans. **En fika** namnar pausen. Det kan vara kaffe och något att äta. Vid disken du plocka upp **en meny**, en meny.",
+              "fi": "Kollega ehdottaa **ta en fika**, kahvitaukoa yhdessä. **En fika** nimeää tauon. Se voi olla kahvia ja jotain syötävää. Tiskiltä poimit **en meny**, ruokalista."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "A colleague suggests **ta en fika**, {{901}} . **En fika** names the break. It might be coffee and something to eat. At the counter you pick up **en meny**, a menu.",
+                "sv": "En kollega föreslår **ta en fika**, {{901}} . **En fika** namnger pausen. Det kan vara kaffe och något att äta. Vid disken du plocka upp **en meny**, en meny.",
+                "fi": "Kollega ehdottaa **ta en fika**, {{901}} . **En fika** nimeää tauon. Se voi olla kahvia ja jotain syötävää. Tiskiltä poimit **en meny**, ruokalistan."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "take a coffee break together",
+                  "fi": "käydä yhdessä kahvilla"
+                }
+              }
+            }
+          }
+        },
+        "step.cafe-and-market.three-drinks": {
+          "three-drinks": {
+            "text": {
+              "sv": "**Kaffe** är kaffe, **vatten** är vatten och **mjölk** är mjölk. **Kaffe med mjölk** är kaffe *med* mjölk. Här dryckesnamnen säger vad som serveras.",
+              "fi": "**Kaffe** on kahvia, **vatten** on vettä ja **mjölk** on maitoa. **Kaffe med mjölk** on kahvia *maitoineen. Tässä juoman nimet kertovat, mitä tarjotaan."
+            }
+          }
+        },
+        "step.cafe-and-market.order-one-serving": {
+          "order-one-serving": {
+            "text": {
+              "sv": "Vid disken **En kaffe, tack** betyder och ett kaffe, tack. Här frågar du efter en servering. **Kaffe, tack** fungerar också. För vatten eller mjölk kan du helt enkelt säga **Vatten, tack** eller **Mjölk, tack**.",
+              "fi": "Laskurilla **En kaffe, tack** tarkoittaa \"One coffee\", kiitos. Tässä pyydät yhtä tarjoilua. **Kaffe, tack** toimii myös. Vedelle tai maidolle voit vain sanoa **Vatten, tack** tai **Mjölk, tack**."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "At the counter **En kaffe, tack** means {{901}} . Here you are asking for one serving. **Kaffe, tack** also works. For water or milk you can simply say **Vatten, tack** or **Mjölk, tack**.",
+                "sv": "Vid disken **En kaffe, tack** betyder {{901}} . Här frågar du efter en servering. **Kaffe, tack** fungerar också. För vatten eller mjölk kan du helt enkelt säga **Vatten, tack** eller **Mjölk, tack**.",
+                "fi": "Laskurilla **En kaffe, tack** tarkoittaa {{901}} . Tässä pyydät yhden tarjoilun. **Kaffe, tack** toimii myös. Vedestä tai maidosta voi vain sanoa **Vatten, tack** tai **Mjölk, tack**."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "One coffee, please",
+                  "fi": "Yksi kahvi, kiitos"
+                }
+              }
+            }
+          }
+        },
+        "step.cafe-and-market.read-the-next-order": {
+          "read-the-next-order": {
+            "text": {
+              "sv": "Kunden innan du skriver **Jag vill köpa en bulle**, Jag vill köpa en bulle. **Köpa** betyder och köpa. Bun och hela meningen är här för att hjälpa dig att läsa denna kunds avsikt.",
+              "fi": "Asiakas ennen kuin kirjoitat **Jag vill köpa en bulle**, haluan ostaa pullan. **Köpa** tarkoittaa osta. Bun ja koko lause ovat täällä auttaa sinua lukemaan tämän asiakkaan aikeen."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "The customer before you writes **Jag vill köpa en bulle**, {{901}} . **Köpa** means {{902}} . The bun and the whole sentence are here to help you read this customer’s intention.",
+                "sv": "Kunden innan du skriver **Jag vill köpa en bulle**, {{901}} . **Köpa** betyder {{902}} . Bummen och hela meningen är här för att hjälpa dig att läsa denna kunds avsikt.",
+                "fi": "Asiakas ennen kuin kirjoitat **Jag vill köpa en bulle**, {{901}} . **Köpa** tarkoittaa {{902}} . Pulla ja koko lause ovat täällä auttaa sinua lukemaan tämän asiakkaan tarkoitus."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "I want to buy a bun",
+                  "fi": "Haluan ostaa pullan"
+                },
+                "902": {
+                  "en": "buy",
+                  "fi": "Osta"
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.cafe-and-market.read-the-invitation": {
+          "instruction": {
+            "sv": "Meddelandet **Ska vi ta en fika?** levereras som en helhetsinbjudan. Vad föreslår din kollega?",
+            "fi": "Viesti **Ska vi ta en fika?** on kokonaisuudessaan kutsu. Mitä kollegasi ehdottaa?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Sök efter ett kvitto",
+              "fi": "Etsi kuitti"
+            },
+            "b": {
+              "sv": "Ta en paus tillsammans över en drink",
+              "fi": "Pidä taukoa yhdessä drinkin äärellä"
+            },
+            "c": {
+              "sv": "Fråga efter menyn",
+              "fi": "Kysy valikkoa"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En fila namnger den paus du kan dela.",
+              "fi": "En fika nimeää tauon, jonka voit jakaa."
+            },
+            "notSure": {
+              "sv": "Ta en paus tillsammans över en drink",
+              "fi": "Pidä taukoa yhdessä drinkin äärellä"
+            },
+            "specific": {
+              "a": {
+                "sv": "Du kanske ser en meny där, men en fila är själva pausen.",
+                "fi": "Siellä voi nähdä ruokalistan, mutta en fika on itse tauko."
+              },
+              "c": {
+                "sv": "Du kanske ser en meny där, men en fila är själva pausen.",
+                "fi": "Siellä voi nähdä ruokalistan, mutta en fika on itse tauko."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.find-the-menu": {
+          "instruction": {
+            "sv": "Du vill se vad du kan beställa.",
+            "fi": "Haluat nähdä, mitä voit tilata."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En meny listar vad kaféet serverar.",
+              "fi": "En meny listaa, mitä kahvila tarjoaa."
+            },
+            "specific": {
+              "b": {
+                "sv": "Det är ett kort.",
+                "fi": "Se on kortti."
+              },
+              "c": {
+                "sv": "Ett kvitto registrerar ett köp som redan gjorts.",
+                "fi": "Kuitti kirjaa jo tehdyn ostoksen."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.read-drink-lines": {
+          "instruction": {
+            "sv": "Tre kunder lämnar anteckningar. Matcha varje not till den dryck som begärs.",
+            "fi": "Kolme asiakasta jättää muistiinpanoja, jotka vastaavat pyydettyä juomaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Med tillför mjölk till kaffet. Mjölk kan också vara drycken på egen hand.",
+              "fi": "Med lisää maitoa kahviin. Maito voi olla myös juoma yksin."
+            },
+            "notSure": {
+              "sv": "A–y, b–z, c–x",
+              "fi": "a–y, b–z, c–x"
+            }
+          },
+          "pairs": {
+            "a": {
+              "rightText": {
+                "sv": "kaffe med mjölk",
+                "fi": "kahvi maidon kanssa"
+              },
+              "feedback": {
+                "sv": "Kaffe med mjölk.",
+                "fi": "kahvi maidon kanssa."
+              },
+              "reveal": {
+                "sv": "kaffe med mjölk — kaffe med mjölk",
+                "fi": "kaffe med mjölk – kahvi maidon kanssa"
+              }
+            },
+            "b": {
+              "rightText": {
+                "sv": "vatten",
+                "fi": "vettä"
+              },
+              "feedback": {
+                "sv": "vatten.",
+                "fi": "Vettä."
+              },
+              "reveal": {
+                "sv": "Vatten – vatten",
+                "fi": "vatten – vesi"
+              }
+            },
+            "c": {
+              "rightText": {
+                "sv": "Mjölk på egen hand",
+                "fi": "maito yksin"
+              },
+              "feedback": {
+                "sv": "Mjölk på egen hand.",
+                "fi": "maito yksin."
+              },
+              "reveal": {
+                "sv": "mjölk – mjölk på egen hand",
+                "fi": "mjölk – maito yksin"
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.find-the-intended-action": {
+          "instruction": {
+            "sv": "En kollega pekar på kaffe och skriver **Jag vill köpa kaffe**. Vad vill de göra?",
+            "fi": "Kollega viittaa kahviin ja kirjoittaa **Jag vill köpa kaffe**. Mitä he haluavat tehdä?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Köp kaffe här",
+              "fi": "Osta kahvia täältä"
+            },
+            "b": {
+              "sv": "Säg att de redan har kaffe",
+              "fi": "Sano, että heillä on jo kahvia"
+            },
+            "c": {
+              "sv": "Fråga vem som har kaffet.",
+              "fi": "Kysy, kenellä on kahvia"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Köpa berättar att köpet fortfarande är tänkt.",
+              "fi": "Köpa kertoo, että ostos on edelleen tarkoitettu."
+            },
+            "notSure": {
+              "sv": "Köp kaffe här",
+              "fi": "Osta kahvia täältä"
+            },
+            "specific": {
+              "b": {
+                "sv": "Har skulle rapportera vad någon har.",
+                "fi": "Har raportoisi, mitä jollakulla on."
+              },
+              "c": {
+                "sv": "I meddelandet anges en avsikt.",
+                "fi": "Viestissä on tarkoitus."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.guide-the-milk-order": {
+          "instruction": {
+            "sv": "Bygga en artig beställning för en servering av kaffe med mjölk.",
+            "fi": "Tee kohtelias tilaus kahvin ja maidon tarjoilusta."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du döpte serveringen och vad som finns i den.",
+              "fi": "Nimesit tarjoilun ja sen, mitä siinä tapahtuu."
+            },
+            "other": {
+              "sv": "Behåll med mjölk efter kaffet den beskriver. Avsluta med tack.",
+              "fi": "Pidä med mjölk sen kuvaaman kahvin jälkeen. Lue loppuun tack."
+            }
+          }
+        },
+        "ex.cafe-and-market.order-plain-water": {
+          "instruction": {
+            "sv": "Det är din tur. Be om vatten som en kort motbeställning.",
+            "fi": "On sinun vuorosi pyytää vettä lyhyenä tiskitilauksena."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Personen vid disken vet vilken dryck du vill ha.",
+              "fi": "Tiskillä oleva tietää, mitä juotavaa haluat."
+            },
+            "specific": {
+              "Mjölk": {
+                "sv": "Det där är mjölk.",
+                "fi": "Se tilaa maitoa."
+              }
+            },
+            "near": {
+              "Vaten": {
+                "sv": "Kolla dubbelt i vatten.",
+                "fi": "Tarkista Vattenin tuplat."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.order-milk-alone": {
+          "instruction": {
+            "sv": "Din vän vill ha mjölk att dricka själv.",
+            "fi": "Ystäväsi haluaa, että maito juodaan itse."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kassan kan servera mjölk på egen hand.",
+              "fi": "Kassanhoitaja voi tarjoilla maitoa itse."
+            },
+            "specific": {
+              "Kaffe med mjölk": {
+                "sv": "Det skulle lägga till kaffe.",
+                "fi": "Se lisäisi kahvia."
+              }
+            },
+            "near": {
+              "Mjolk": {
+                "sv": "Håll ö i milk.",
+                "fi": "Pidä ö mjölkissä."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.order-at-a-second-counter": {
+          "instruction": {
+            "sv": "På ett stationscafé vill du ha ett kaffe med mjölk. Beställ det på svenska. Menyn läggs undan.",
+            "fi": "Asemakahvilassa haluat yhden kahvin maidon kanssa. Tilaa se ruotsiksi. Ruokalista on laitettu pois."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kassören känner till drycken och tillägget.",
+              "fi": "Kassanhoitaja tietää juoman ja lisän."
+            },
+            "specific": {
+              "En kaffe": {
+                "sv": "Kaffet är klart. Lägg till med mjölk för denna beställning.",
+                "fi": "Kahvi on valmista, lisää med mjölk tähän tilaukseen."
+              },
+              "Mjölk": {
+                "sv": "Det är bara tillägget.",
+                "fi": "Tämä on vain lisäys."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.cafe-and-market.coffee-break-at-the-centre": {
+          "[\"sv-fika-717476fe\",\"en fika\",\"a coffee break with something to eat or drink\"]": {
+            "sv": "en kaffepaus med något att äta eller dricka",
+            "fi": "kahvitauolla jotain syötävää tai juotavaa"
+          },
+          "[\"sv-meny-2dacd91e\",\"en meny\",\"menu\"]": {
+            "sv": "meny",
+            "fi": "valikko"
+          }
+        },
+        "step.cafe-and-market.three-drinks": {
+          "[\"sv-kaffe-adca303a\",\"kaffe\",\"coffee, including a single serving at a counter\"]": {
+            "sv": "kaffe, inklusive en enda servering vid en disk",
+            "fi": "kahvi, mukaan lukien yksi tarjoilu tiskillä"
+          },
+          "[\"sv-vatten-e20cc41e\",\"vatten\",\"water to drink\"]": {
+            "sv": "vatten att dricka",
+            "fi": "vettä juomaan"
+          },
+          "[\"sv-mjolk-74103454\",\"mjölk\",\"milk in a drink\"]": {
+            "sv": "mjölk i en dryck",
+            "fi": "maito juomassa"
+          },
+          "[\"sv-med-7689c5c8\",\"med\",\"with an ingredient\"]": {
+            "sv": "med en ingrediens",
+            "fi": "jossa on ainesosa"
+          }
+        },
+        "step.cafe-and-market.order-one-serving": {
+          "[\"phrase.place-a-counter-order\",\"En kaffe, tack.\",\"A coffee, please.\"]": {
+            "sv": "En kaffe, tack.",
+            "fi": "Kahvi, kiitos."
+          },
+          "[\"sv-kaffe-adca303a\",\"en kaffe\",\"coffee, including a single serving at a counter\"]": {
+            "sv": "kaffe, inklusive en enda servering vid en disk",
+            "fi": "kahvi, mukaan lukien yksi tarjoilu tiskillä"
+          }
+        },
+        "step.cafe-and-market.read-the-next-order": {
+          "[\"sv-kopa-1e76ea9c\",\"köpa\",\"to buy an item\"]": {
+            "sv": "för att köpa en vara",
+            "fi": "ostokohteen"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.cafe-and-market.point-to-an-item": {
+      "title": {
+        "sv": "Välj det här objektet vid disken",
+        "fi": "Valitse tämä kohde tiskiltä"
+      },
+      "objective": {
+        "sv": "Peka ut en viss bulle eller limpa så att säljaren kan välja rätt.",
+        "fi": "Osoita tietty pulla tai leipä, jotta myyjä voi valita oikean."
+      },
+      "completion": {
+        "sv": "Du övade på att fråga efter en specifik bulle eller limpa.",
+        "fi": "Harjoittelit tietyn pullan tai leivän pyytämistä."
+      },
+      "nextRetrieval": {
+        "sv": "Särskilj en känd bulle från flera bullar i 5.3. Återanvänd pekar för en ny räknare i 5.5.",
+        "fi": "Tunnista yksi tunnettu pulla usealta pullalta 5.3. Uusi osoite uudelle laskurille 5.5."
+      },
+      "blocks": {
+        "step.cafe-and-market.bread-and-a-bun": {
+          "bread-and-a-bun": {
+            "text": {
+              "sv": "Du har redan **kaffe med mjölk** och **vatten**. Nu finns det ett val av mat. **En bulle** är en bulle. **Bröd** betyder bröd som mat. På denna disk kan en enda hel limpa också märkas **ett bröd**. Två små rätter är **ost** (ost) och **smör** (smör). Deras etiketter är här för att läsa.",
+              "fi": "Sinulla on jo **kaffe med mjölk** ja **vatten**. Nyt on tarjolla valikoima ruokaa. **En bulle** on pulla. **Bröd** tarkoittaa leipää ruokana. Tällä pöydällä voi myös merkitä yhden kokonaisen leivän **ett bröd**. Kaksi pientä ruokalajia on **ost** (juusto) ja **smör** (voi)."
+            }
+          }
+        },
+        "step.cafe-and-market.establish-the-two-known-forms": {
+          "establish-the-two-known-forms": {
+            "text": {
+              "sv": "**En bulle → bullen** är en bulle → bullen. **Ett bröd → brödet** är en limpa → limpa till här. Första gången du namnger bröd som mat, **bröd** på egen hand är tillräckligt. När du väljer ut just denna limpa, använd **brödet**.",
+              "fi": "**En bulle → bullen** on pullaa → pullaa. **Ett bröd → brödet** on leipä → leipää täällä. Ensimmäinen kerta, kun nimeät leivän ruoaksi, **bröd** yksin riittää. Kun valitset tämän leivän, käytä **brödet**."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**En bulle → bullen** is {{901}} . **Ett bröd → brödet** is {{902}} here. The first time you name bread as food, **bröd** on its own is enough. When you pick out this particular loaf, use **brödet**.",
+                "sv": "**En bulle → bullen** är {{901}} . **Ett bröd → brödet** är {{902}} här. Första gången du namnger bröd som mat, **bröd** på egen hand är tillräckligt. När du väljer ut denna särskilda limpa, använd **brödet**.",
+                "fi": "**En bulle → bullen** on {{901}} . **Ett bröd → brödet** on {{902}} tässä. Ensimmäinen kerta, kun nimeät leivän ruuaksi, **bröd** yksinään riittää. Kun valitset tämän leivän, käytä **brödet**."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "a bun → the bun",
+                  "fi": "pulla → pulla"
+                },
+                "902": {
+                  "en": "a loaf → the loaf",
+                  "fi": "a break → the break"
+                }
+              }
+            }
+          }
+        },
+        "step.cafe-and-market.point-from-the-counter": {
+          "point-from-the-counter": {
+            "text": {
+              "sv": "Två brickor är inom räckhåll. Ditt finger är bredvid en bulle: **Den här bullen, tack.** och denna bulle, tack. och förutom en limpa: **Det här brödet, tack.** och denna limpa, tack.. Med ett ord använda **den här**. Med ett -ord använda **det här**. Håll den kända substantiv slut.",
+              "fi": "Kaksi tarjotinta on ulottuvilla. Sormesi on yhden pullan vieressä: **Den här bullen, tack.** Tämä pulla, kiitos. **Det här brödet, tack.** «Tämä leipä, kiitos. **den här**. ett -sanan käyttö **det här**. Pidä tunnettu substantiivin loppu."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "Two trays are in reach. Your finger is beside one bun: **Den här bullen, tack.** {{901}} Beside one loaf: **Det här brödet, tack.** {{902}} With the en-word use **den här**. With the ett-word use **det här**. Keep the known noun ending.",
+                "sv": "Två brickor är inom räckhåll. Ditt finger är bredvid en bulle: **Den här bullen, tack.** {{901}} Bredvid en limpa: **Det här brödet, tack.** {{902}} Med ett ord använda **den här**. Med ett -ord använda **det här**. Håll den kända substantiv slut.",
+                "fi": "Kaksi tarjotinta on käden ulottuvilla. Sormesi on yhden pullan vieressä: **Den här bullen, tack.** {{901}} Yhden leivän vieressä: **Det här brödet, tack.** {{902}} En-sanalla **den här**. ett -sanalla **det här**. Pidä tunnettu loppu."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "This bun, please.",
+                  "fi": "Tämä pulla, kiitos."
+                },
+                "902": {
+                  "en": "This loaf, please.",
+                  "fi": "Tämä leipä, kiitos."
+                }
+              }
+            }
+          }
+        },
+        "step.cafe-and-market.follow-or-point": {
+          "follow-or-point": {
+            "text": {
+              "sv": "**Bullen? Den är här.** och bulan? Den är här., **Den** hänvisar tillbaka. **Den här bullen** namn den specifika bulle du anger. Och **Det här brödet** pekar på en limpa. Identifiera det jobb som orden gör i detta utbyte.",
+              "fi": "**Bullen? Den är här.** The bun? Se on täällä. **Den** yksin viittaa takaisin. **Den här bullen** nimeää tietyn pullan osoitat. Ja **Det här brödet** osoittaa leipä. Tunnista työtä sanat tekevät tässä vaihdossa."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Bullen? Den är här.** {{901}} **Den** alone refers back. **Den här bullen** names the specific bun you are indicating. And **Det här brödet** points to a loaf. Identify the job the words are doing in this exchange.",
+                "sv": "**Bullen? Den är här.** {{901}} **Den** hänvisar bara tillbaka. **Den här bullen** namn den specifika bulle du anger. Och **Det här brödet** pekar på en limpa. Identifiera det jobb som orden gör i denna utbyte.",
+                "fi": "**Bullen? Den är här.** {{901}} **Den** yksin viittaa takaisin. **Den här bullen** nimeää ilmoittamasi pullan. Ja **Det här brödet** viittaa leipä. Tunnista työ, jonka sanat tekevät tässä vaihdossa."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "The bun? It’s here.",
+                  "fi": "Pulla on täällä."
+                }
+              }
+            }
+          }
+        },
+        "step.cafe-and-market.listen-to-the-counter-words": {
+          "listen-to-the-counter-words": {
+            "text": {
+              "sv": "För senare lyssnande, jämför **ost** (ost** (ost), **på** (på) och **mat** (mat). Lägg märke till den vokal du hör i varje ord. **Kaffekopp** betyder och kaffekopp. Lyssna på den som en förening. Du kan fortsätta med att läsa räknaretiketter.",
+              "fi": "Voit myöhemmin kuunnella vertailemalla **ost** (juusto), **på** (on) ja **mat** (ruoka). Huomaa vokaali, jonka todella kuulet jokaisesta sanasta. **Kaffekopp** tarkoittaa \"coffee cup\" -kuppia. Kuuntele sitä yhtenä kokonaisuutena. Voit jatkaa lukemalla laskurietikettejä."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "For later listening, compare **ost** (cheese), **på** (on) and **mat** (food). Notice the vowel you actually hear in each word. **Kaffekopp** means {{901}} . Listen to it as one compound. You can continue by reading the counter labels.",
+                "sv": "För senare lyssnande, jämför **ost** (ost** (ost), **på** (på) och **mat** (mat**). Lägg märke till den vokal som du faktiskt hör i varje ord. **Kaffekopp** betyder {{901}} . Lyssna på den som en förening. Du kan fortsätta med att läsa räknaretiketterna.",
+                "fi": "Voit myöhemmin kuunnella vertailemalla **ost** (juusto), **på** (on) ja **mat** (ruoka). Huomaa vokaali, jonka todella kuulet kussakin sanassa. **Kaffekopp** tarkoittaa {{901}} '. Kuuntele sitä yhtenä kokonaisuutena. Voit jatkaa lukemalla laskurietikettejä."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "coffee cup",
+                  "fi": "kahvikuppi"
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.cafe-and-market.read-the-side-dishes": {
+          "instruction": {
+            "sv": "En kund vill att ost ska gå med bröd.",
+            "fi": "Asiakas haluaa juustoa leivän kanssa. Minkä etiketin syötät?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ost märker osten.",
+              "fi": "Osti juuston pakkausmerkinnät."
+            },
+            "specific": {
+              "a": {
+                "sv": "Smör märker smöret.",
+                "fi": "Smör leimaa voin."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.find-the-butter": {
+          "instruction": {
+            "sv": "En annan kund vill bara ha smör. Deras not säger **smör**. Vad bör säljaren passera?",
+            "fi": "Toinen asiakas haluaa vain voita. Viestissä lukee **smör**."
+          },
+          "choices": {
+            "a": {
+              "sv": "En skål med ost",
+              "fi": "Juustoruoka"
+            },
+            "b": {
+              "sv": "En bit bröd",
+              "fi": "Leipäpala"
+            },
+            "c": {
+              "sv": "En skål smör",
+              "fi": "Voiruoka"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Smör identifierar smöret.",
+              "fi": "Smör tunnistaa voin."
+            },
+            "notSure": {
+              "sv": "En skål smör",
+              "fi": "Voiruoka"
+            },
+            "specific": {
+              "a": {
+                "sv": "Ost är ost.",
+                "fi": "Juusto on pois päältä."
+              },
+              "b": {
+                "sv": "Bröd är bröd.",
+                "fi": "Leipä on brödiä."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.make-the-bun-known": {
+          "instruction": {
+            "sv": "Säljaren har plockat upp en bulle. Ändra sin etikett till “the bun”.",
+            "fi": "Myyjä on hakenut pullan. Vaihda sen etiketti “the bun”."
+          },
+          "preserve": {
+            "sv": "Behåll samma bull.",
+            "fi": "Pidä sama pulla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kulan namnger bullen ni båda känner.",
+              "fi": "Bullen nimeää pullan, jonka te molemmat tunnette."
+            },
+            "specific": {
+              "Bullar": {
+                "sv": "Det är mer än en.",
+                "fi": "Se on enemmän kuin yksi."
+              },
+              "Bulle": {
+                "sv": "Behåll det sista n för denna kända bulle.",
+                "fi": "Pidä viimeinen n tämän tunnetun pullan kunniaksi."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.cafe-and-market.make-the-loaf-known": {
+          "instruction": {
+            "sv": "Ni ser båda en hel limpa. Ändra denna individuella limpa etikett till “the loaf”.",
+            "fi": "Voit molemmat nähdä yhden kokonaisen leivän. Vaihda tämä yksittäinen leivän etiketti “the loaf”."
+          },
+          "preserve": {
+            "sv": "Behåll samma limpa.",
+            "fi": "Pidä sama leipä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Brödet namnger just den här limpan.",
+              "fi": "Brödet nimeää juuri leivän."
+            },
+            "specific": {
+              "Bröd": {
+                "sv": "Lägg till det lärda slutet för det kända brödet.",
+                "fi": "Se voi nimetä leivän ruuaksi. Lisää opetettu loppu tunnetulle leivälle."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.cafe-and-market.identify-the-pointed-loaf": {
+          "instruction": {
+            "sv": "På framsidan av disken finns en limpa och en bulle. Det finns en annan limpa på baksidan. Läs **Det här brödet, tack**. Vilket objekt ber du säljaren att slå in?",
+            "fi": "Tiskin etuosassa on leipä ja pulla. Takana on toinen leipä. Lue **Det här brödet, tack**. Minkä tuotteen pyydät myyjää käärimään?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Rygglimpan.",
+              "fi": "Takalepakko"
+            },
+            "b": {
+              "sv": "Bummen",
+              "fi": "Pulla"
+            },
+            "c": {
+              "sv": "Loppan längst fram",
+              "fi": "Leipä edessä"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Brödet ger objektet. Det här väljer den nära högtalaren.",
+              "fi": "Brödet antaa kohteen. Det här valitsee sen, joka on lähellä puhujaa."
+            },
+            "notSure": {
+              "sv": "Loppan längst fram",
+              "fi": "Leipä edessä"
+            },
+            "specific": {
+              "a": {
+                "sv": "Det här pekar på limpan här på framsidan.",
+                "fi": "Det här osoittaa leivän täällä edessä."
+              },
+              "b": {
+                "sv": "Bunnen skulle vara bullen.",
+                "fi": "Pulla olisi härkänen."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.build-the-near-bun-order": {
+          "instruction": {
+            "sv": "Säljaren sträcker sig efter den långt bulle. Peka på den vid din hand och bygga denna bulle, tack.",
+            "fi": "Myyjä tavoittelee kauempaa pullaa. Osoita yhdellä kädellä ja rakenna tämä pulla, ole hyvä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den här går med den kända en-word bullen.",
+              "fi": "Den här kuuluu tunnettuun en-sanaan bullen."
+            },
+            "other": {
+              "sv": "Led med den pekande gruppen, namnge sedan den specifika bulan.",
+              "fi": "Johda kärkiryhmällä ja nimeä sitten tietty sämpylä."
+            }
+          },
+          "cue": {
+            "english": "This bun, please",
+            "finnish": "Tämä pulla, kiitos.",
+            "instructionEnglish": "The seller reaches for the far bun. Point to the one by your hand and build the cue."
+          },
+          "cueInstruction": {
+            "sv": "Säljaren sträcker sig efter bullen längre bort. Peka på bullen närmast dig och bygg beställningen i ledtråden.",
+            "fi": "Myyjä kurottaa kauempana olevaa pullaa kohti. Osoita lähintä pullaa ja muodosta tilaus vihjeen mukaan."
+          }
+        },
+        "ex.cafe-and-market.select-bread-as-food": {
+          "instruction": {
+            "sv": "En menyredaktör frågar efter den svenska ingrediensetiketten \"bröd\" utan att ange en viss limpa. Skriv etiketten.",
+            "fi": "Valikkoeditori kysyy ruotsalaisen ainesosan etiketistä \"Leipäleipä\". Kirjoita etiketti."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Bröd fungerar som ingrediensetikett.",
+              "fi": "Bröd työskentelee ainesosaetikettinä."
+            },
+            "specific": {
+              "Brödet": {
+                "sv": "Det identifierar speciellt bröd. Behåll bröd för denna etikett.",
+                "fi": "Tämä tunnistaa tietyn leivän. Pidä brödiä tätä etikettiä varten."
+              }
+            }
+          },
+          "cue": {
+            "english": "bread",
+            "finnish": "leipä",
+            "instructionEnglish": "A menu editor asks for the Swedish ingredient label the cue, without specifying one particular loaf. Write the label."
+          },
+          "cueInstruction": {
+            "sv": "Skriv den svenska ingrediensetiketten i ledtråden. Det handlar om ett livsmedel utan att ange en viss limpa.",
+            "fi": "Kirjoita vihjeen mukainen ainesosan nimi ruotsiksi. Tarkoitus on nimetä elintarvike yleisesti."
+          }
+        },
+        "ex.cafe-and-market.name-a-single-bun": {
+          "instruction": {
+            "sv": "En ny bricka behöver en etikett för en bulle. Ge substantivet och dess ord för “a”.",
+            "fi": "Uusi tarjotin tarvitsee yhden pullan etiketin. Anna substantiivi ja sen sana “a”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Etiketten namnger ett enda räknebart objekt.",
+              "fi": "Etiketissä nimetään yksi lukukelpoinen kohde."
+            },
+            "specific": {
+              "Bullen": {
+                "sv": "Det skulle redan identifiera vilken bulle.",
+                "fi": "Se tunnistaisi jo pullan."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.cafe-and-market.point-to-the-other-bun": {
+          "instruction": {
+            "sv": "På en annan bricka två bullar ser likadana ut. Ditt finger är nu bredvid den du vill. Berätta för säljaren på denna bullen, namnge objektet.",
+            "fi": "Toisella tarjottimella kaksi pullaa näyttävät samanlaisilta. Sormesi on nyt sen vieressä, jonka haluat. Kerro myyjälle, että tämä pulla nimeää tuotteen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Säljaren har både pekaren och den speciella bulle.",
+              "fi": "Myyjällä on sekä osoitin että tietty pulla."
+            },
+            "specific": {
+              "Den här bulle": {
+                "sv": "Den här är rätt. Använd bullen för den kända bulle.",
+                "fi": "Den här on oikeassa. Käytä Bullenia tunnettuun pullaan."
+              },
+              "Det här bullen": {
+                "sv": "Behåll Bullen och använd den här.",
+                "fi": "Pidä bullen ja käytä deniä här."
+              }
+            }
+          },
+          "cue": {
+            "english": "this bun",
+            "finnish": "tämä pulla",
+            "instructionEnglish": "On another tray two buns look alike. Your finger is now beside the one you want. Tell the seller the cue, naming the item."
+          },
+          "cueInstruction": {
+            "sv": "På en annan bricka ligger två likadana bullar. Peka på den närmaste. Säg till säljaren vad du vill ha enligt ledtråden och nämn varan.",
+            "fi": "Toisella tarjottimella on kaksi samanlaista pullaa. Osoita lähempää. Pyydä myyjältä vihjeen mukaista tuotetta nimeltä."
+          }
+        },
+        "ex.cafe-and-market.choose-the-loaf-to-wrap": {
+          "instruction": {
+            "sv": "På ett bageri finns det två bröd. Du rör etiketten bredvid din valda limpa. Fråga efter denna limpa vid namn så bagaren lindar det.",
+            "fi": "Leipomossa on kaksi leipää, joissa voit koskettaa etikettiä valitsemasi leivän vieressä. Kysy tätä leipää nimeltä, niin leipuri käärii sen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Bagaren kan slå in limpan du angav.",
+              "fi": "Leipuri voi kääriä ilmoittamasi leivän."
+            },
+            "specific": {
+              "Den här brödet": {
+                "sv": "Brödet behöver det här.",
+                "fi": "Brödet tarvitsee det här."
+              },
+              "Det här bröd": {
+                "sv": "Behåll det här och använd brödet.",
+                "fi": "Pidä det här ja käytä brödetiä."
+              },
+              "Den här": {
+                "sv": "En gest kan fungera, men det begärda brödnamnet saknas.",
+                "fi": "Ele voi toimia, mutta pyydetty leipänimi puuttuu."
+              }
+            }
+          },
+          "cue": {
+            "english": "this loaf",
+            "finnish": "tämä leipä",
+            "instructionEnglish": "At a bakery there are two loaves. You touch the label next to your chosen loaf. Ask for the cue by name so the baker wraps it."
+          },
+          "cueInstruction": {
+            "sv": "På bageriet finns två limpor. Du rör vid etiketten vid den du valt. Be om varan enligt ledtråden så att bagaren kan slå in den.",
+            "fi": "Leipomossa on kaksi leipää. Kosketat valitsemasi leivän hintalappua. Pyydä tuotetta vihjeen mukaan, jotta myyjä voi pakata sen."
+          }
+        }
+      },
+      "senses": {
+        "step.cafe-and-market.bread-and-a-bun": {
+          "[\"sv-bulle-fd6e4ab4\",\"en bulle\",\"bun, an individual bakery item\"]": {
+            "sv": "bröd, ett enskilt bageri objekt",
+            "fi": "pulla, yksittäinen leipomotuote"
+          },
+          "[\"sv-brod-44cfa9a7\",\"bröd\",\"bread as food or a particular loaf at the counter\"]": {
+            "sv": "bröd som mat eller en viss limpa vid disken",
+            "fi": "leipä ruokana tai tietty leipä tiskillä"
+          },
+          "[\"sv-ost-36008fc9\",\"ost\",\"cheese as food\"]": {
+            "sv": "ost som livsmedel",
+            "fi": "Juusto ruuaksi"
+          },
+          "[\"sv-smor-115c9707\",\"smör\",\"butter as food\"]": {
+            "sv": "smör som livsmedel",
+            "fi": "voita ruuaksi"
+          }
+        },
+        "step.cafe-and-market.establish-the-two-known-forms": {
+          "[\"sv-bulle-fd6e4ab4\",\"bullen\",\"bun, an individual bakery item\"]": {
+            "sv": "bröd, ett enskilt bageri objekt",
+            "fi": "pulla, yksittäinen leipomotuote"
+          },
+          "[\"sv-brod-44cfa9a7\",\"brödet\",\"bread as food or a particular loaf at the counter\"]": {
+            "sv": "bröd som mat eller en viss limpa vid disken",
+            "fi": "leipä ruokana tai tietty leipä tiskillä"
+          }
+        },
+        "step.cafe-and-market.point-from-the-counter": {
+          "[\"grammar.point-with-a-known-noun\",\"Den här bullen · Det här brödet\",\"Pointing to a known item\"]": {
+            "sv": "Peka på ett känt föremål",
+            "fi": "Viitataan tunnettuun kohtaan"
+          },
+          "[\"sv-den-7168bc1f\",\"den\",\"this/that, pointing to a common-gender item in den här\"]": {
+            "sv": "detta/som pekar på en gemensam-gender objekt i den här",
+            "fi": "tämä/se, osoittaen den härissä tavallista sukupuolta olevaa esinettä"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.cafe-and-market.order-a-quantity": {
+      "title": {
+        "sv": "Säg hur många du vill ha.",
+        "fi": "Sano kuinka monta haluat"
+      },
+      "objective": {
+        "sv": "Ge säljaren föremålet och mängden, ange sedan vad du vill köpa.",
+        "fi": "Anna myyjälle tuote ja määrä, sitten tarkenna, mitä haluat ostaa."
+      },
+      "completion": {
+        "sv": "Du övade på att beställa en mängd och att säga vad du vill köpa.",
+        "fi": "Harjoittelit määrän tilaamista ja sen sanomista, mitä haluat ostaa."
+      },
+      "nextRetrieval": {
+        "sv": "Fråga om att betala i 5.4. Beställ en annan mängd utan att se säljarens svar i 5.5.",
+        "fi": "Kysy maksamisesta 5.4. Tilaa eri määrä näkemättä myyjän vastausta 5.5."
+      },
+      "blocks": {
+        "step.cafe-and-market.count-two-kinds-of-food": {
+          "count-two-kinds-of-food": {
+            "text": {
+              "sv": "Du plockar upp **en meny**. Bordet har redan beställt **kaffe med mjölk** och **bröd med ost** ( ska bröd med ost ). Säljaren behöver en räkning för nästa objekt. **En bulle → två bullar**. En bull blir två bullar. **Ett ägg → två ägg**. Ett ägg blir två ägg. Med *ägg*, numret talar om för dig hur många. Använd dessa två par vid beställning.",
+              "fi": "Ostat **en meny**. Pöytä on jo tilannut **kaffe med mjölk** ja **bröd med ost** (juustoleipä). Myyjä tarvitsee laskun seuraavista tuotteista. **En bulle → två bullar**. Yhdestä pullasta tulee kaksi pullaa. **Ett ägg → två ägg**. Yhdestä munasta tulee kaksi munaa. *ägg*, numero kertoo kuinka monta. Käytä näitä kahta paria tilattaessa."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "You pick up **en meny**. The table has already ordered **kaffe med mjölk** and **bröd med ost** ( {{901}} ). The seller needs a count for the next items. **En bulle → två bullar**. One bun becomes two buns. **Ett ägg → två ägg**. One egg becomes two eggs. With *ägg*, the number tells you how many. Use these two pairs when ordering.",
+                "sv": "Du plockar upp **en meny**. Bordet har redan beställt **kaffe med mjölk** och **bröd med ost** ( {{901}} ). Säljaren behöver en räkning för nästa objekt. **En bulle → två bullar**. En bull blir två bullar. **Ett ägg → två ägg**. Ett ägg blir två ägg. Med *ägg*, numret talar om för dig hur många. Använd dessa två par vid beställning.",
+                "fi": "Poimit **en meny**. Pöytä on jo tilannut **kaffe med mjölk** ja **bröd med ost** ( {{901}} ). Myyjä tarvitsee laskun seuraaville erille. **En bulle → två bullar**. Yhdestä pullasta tulee kaksi pullaa. **Ett ägg → två ägg**. Yhdestä munasta tulee kaksi munaa. *ägg*:lla numero kertoo, kuinka monta. Käytä näitä kahta paria tilaaessasi."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "bread with cheese",
+                  "fi": "leipää juustolla"
+                }
+              }
+            }
+          }
+        },
+        "step.cafe-and-market.name-the-base-actions": {
+          "name-the-base-actions": {
+            "text": {
+              "sv": "**Ha** betyder och har. **Köpa** betyder. Du har använt **har** för att säga vad du redan har. För att säga vad du *want*, använd **vill** följt av basåtgärden: **Jag vill ha två bullar. Jag vill köpa två ägg.** Basformen, även kallad den infinitiv, stannar **ha** eller **köpa** direkt efter **vill**.",
+              "fi": "**Ha ** tarkoittaa \"have have\". **Köpa** tarkoittaa \"buy\". Olet käyttänyt **har** sanoaksesi, mitä sinulla on jo. Sanoaksesi, mitä haluat*, käytä **vill** ja sen jälkeen perustoimintoa: **Jag vill ha två bullar. Jag vill köpa två ägg.** Peruslomake, jota kutsutaan myös \"infiniittiseksi\", pysyy **ha** tai **köpa** heti **vill** jälkeen."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Ha** means {{901}} . **Köpa** means {{902}} . You have used **har** to say what you already have. To say what you *want*, use **vill** followed by the base action: **Jag vill ha två bullar. Jag vill köpa två ägg.** The base form, also called the infinitive, stays **ha** or **köpa** directly after **vill**.",
+                "sv": "**Ha** betyder {{901}} . **Köpa** betyder {{902}} . Du har använt **har** för att säga vad du redan har. För att säga vad du *vill ha*, använd **vill** följt av basåtgärden: **Jag vill ha två bullar. Jag vill köpa två ägg.** Basformen, som också kallas den oändliga, stannar **ha** eller **köpa** direkt efter **vill**.",
+                "fi": "**Ha** tarkoittaa {{901}} . **Köpa** tarkoittaa {{902}} . Olet käyttänyt **har** sanoaksesi, mitä sinulla jo on. Sanoaksesi mitä haluat*, käytä **vill** ja sen jälkeen perustoimintoa: **Jag vill ha två bullar. Jag vill köpa två ägg.** Perusmuoto, jota kutsutaan myös infiniittiseksi, pysyy **ha** tai **köpa** heti **vill** jälkeen."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "have",
+                  "fi": "on"
+                },
+                "902": {
+                  "en": "buy",
+                  "fi": "Osta"
+                }
+              }
+            }
+          }
+        },
+        "step.cafe-and-market.read-the-offer": {
+          "read-the-offer": {
+            "text": {
+              "sv": "Vid dryckesdisken **mer vatten** betyder och mer vatten. **Vill du dricka mer vatten?** frågar \"Vill du dricka mer vatten?\" Läs **dricka** som \"drink\". Du kan också se **Jag skulle vilja ha …**, Jag skulle vilja.... Du kan använda de kortare beställningar du känner.",
+              "fi": "Drinkkitiskillä **mer vatten** tarkoittaa lisää vettä. **Vill du dricka mer vatten?** kysyy Haluatko juoda enemmän vettä?Lue **dricka** kuin juoma. Voit myös nähdä **Jag skulle vilja ha …**, I toivoisin.... Voit käyttää lyhyempiä tilauksia tiedät."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "At the drinks counter **mer vatten** means {{901}} . **Vill du dricka mer vatten?** asks {{902}} Read **dricka** as {{903}} . You may also see **Jag skulle vilja ha …**, {{904}} . You can use the shorter orders you know.",
+                "sv": "Vid dryckesdisken **mer vatten** betyder {{901}} . **Vill du dricka mer vatten?** frågar {{902}} Läs **drricka** som {{903}} . Du kan också se **Jag skulle vilja ha …**, {{904}} . Du kan använda de kortare beställningar du känner.",
+                "fi": "Juomatiskillä **mer vatten** tarkoittaa {{901}} . **Vill du dricka mer vatten?** kysyy {{902}} Lue **dricka** {{903}} . Voit myös katsoa **Jag skulle vilja ha …**, {{904}} . Voit käyttää tuntemiasi lyhyempiä tilauksia."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "more water",
+                  "fi": "lisää vettä"
+                },
+                "902": {
+                  "en": "Do you want to drink more water?",
+                  "fi": "Haluatko juoda lisää vettä?"
+                },
+                "903": {
+                  "en": "drink",
+                  "fi": "drinkki"
+                },
+                "904": {
+                  "en": "I would like …",
+                  "fi": "Haluaisin..."
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.cafe-and-market.pack-the-right-bag": {
+          "instruction": {
+            "sv": "Kunden skriver **tre bullar**. Vad ska det vara i väskan?",
+            "fi": "Asiakas kirjoittaa **tre bullar**. Mitä laukussa pitäisi olla?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Tre ägg",
+              "fi": "Kolme munaa"
+            },
+            "b": {
+              "sv": "En bulle",
+              "fi": "Yksi pulla"
+            },
+            "c": {
+              "sv": "Tre bullar",
+              "fi": "Kolme pullaa"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Tre ger tre namn och bullar.",
+              "fi": "Tre antaa kolme ja Bullar-nimet."
+            },
+            "notSure": {
+              "sv": "Tre bullar",
+              "fi": "Kolme pullaa"
+            },
+            "specific": {
+              "a": {
+                "sv": "Ägg skulle vara ägg.",
+                "fi": "Munat olisivat äggiä."
+              },
+              "b": {
+                "sv": "En tjur är en bulle.",
+                "fi": "En Bulle on yksi pulla."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.scale-the-bun-order": {
+          "instruction": {
+            "sv": "Ordningen är nu för tre bullar. Ändra hela den korta ordningen. Skriv numret med ord.",
+            "fi": "Tilaus on nyt kolmelle pullalle. Vaihda koko lyhyt tilaus ja kirjoita numero sanoiksi."
+          },
+          "preserve": {
+            "sv": "Behåll varan och hövligheten.",
+            "fi": "Pidä tavara ja kohteliaisuus."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den nya greven och Bullar håller med.",
+              "fi": "Uusi kreivi ja bullar ovat samaa mieltä."
+            },
+            "specific": {
+              "Tre bulle": {
+                "sv": "Räkna är klar. Använd en bulle → tre bullar.",
+                "fi": "Laskenta on selvä. Käytä sanaa → tre bullar."
+              },
+              "Två bullar": {
+                "sv": "Formuläret passar, men lappen ber om tre.",
+                "fi": "Lomake sopii, mutta lipussa pyydetään kolmea."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.scale-the-egg-order": {
+          "instruction": {
+            "sv": "Ändra ordningen till två ägg. Skriv numret med ord.",
+            "fi": "Muuta tilaus kahdeksi munaksi ja kirjoita numero sanoiksi."
+          },
+          "preserve": {
+            "sv": "Behåll varan och hövligheten.",
+            "fi": "Pidä tavara ja kohteliaisuus."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Numret ändras. Ägg behåller formen.",
+              "fi": "Määrä muuttuu. Ägg pitää muotonsa."
+            },
+            "specific": {
+              "Två äggar": {
+                "sv": "Behåll ägg, som i ett ägg → två ägg.",
+                "fi": "Pidä ägg, kuten ett ägg → två ägg."
+              },
+              "Ett ägg": {
+                "sv": "Det är fortfarande en.",
+                "fi": "Se on vielä yksi."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.pack-one-egg": {
+          "instruction": {
+            "sv": "Innan du stänger kartongen frågar säljaren vad du ska reservera åt dig. Fråga efter ett ägg, inklusive det svenska ordet för “one”.",
+            "fi": "Ennen pahvilaatikon sulkemista myyjä kysyy, mitä varataan. Pyydä yksi muna, mukaan lukien ruotsinkielinen sana “one”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ett säger ett ägg.",
+              "fi": "Ett ägg ottaa esiin yhden munan."
+            },
+            "specific": {
+              "En ägg": {
+                "sv": "Lär dig paret ett ägg.",
+                "fi": "Opi pari ett ägg."
+              },
+              "Ägg": {
+                "sv": "Lägg till ett för det begärda enstaka objektet.",
+                "fi": "Lisää ett pyydettyyn yksittäiseen kohtaan."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.cafe-and-market.build-a-wish": {
+          "instruction": {
+            "sv": "Bygga kundens mening säger att de vill ha två bullar.",
+            "fi": "Rakenna asiakaslause, jossa sanotaan, että he haluavat kaksi pullaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vill bär den vill. Ha ger åtgärder som följer.",
+              "fi": "Vill kantaa halua. Ha antaa toimintaa, joka seuraa."
+            },
+            "other": {
+              "sv": "Sätt vill först och behåll ha i sin basform.",
+              "fi": "Laita vill ensin ja pidä ha perusmuodossaan."
+            }
+          }
+        },
+        "ex.cafe-and-market.change-the-base-action": {
+          "instruction": {
+            "sv": "Du vill uttryckligen säga att du vill köpa bullarna. Byt ut basåtgärden i modellen för köpa ( “buy” ). Håll räkningen.",
+            "fi": "Haluat sanoa selkeästi, että haluat ostaa pullat. Vaihda malliin köpa ( “buy” ). Pidä luku."
+          },
+          "preserve": {
+            "sv": "Behåll önskan, mängd och objekt.",
+            "fi": "Pidä toivomus, määrä ja kohde."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vill stannar på plats och Köpa namnger den planerade åtgärden.",
+              "fi": "Vill pysyy paikallaan ja köpa nimeää suunnitellun toiminnan."
+            },
+            "specific": {
+              "Jag vill köper": {
+                "sv": "Efter vill använd basformen Köpa.",
+                "fi": "Kun vill on käytetty peruslomaketta köpa."
+              },
+              "Jag köper": {
+                "sv": "Det rapporterar ett köp och tappar önskan.",
+                "fi": "Se kertoo ostoksesta ja luopuu toiveesta."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.cafe-and-market.respond-to-the-offer": {
+          "instruction": {
+            "sv": "Säljaren frågar **Vill du dricka mer vatten?** Vad erbjuder du?",
+            "fi": "Myyjä kysyy **Vill du dricka mer vatten?** Mitä on tarjolla?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Mer vatten att dricka",
+              "fi": "Lisää vettä juotavaksi"
+            },
+            "b": {
+              "sv": "Fler bullar att köpa",
+              "fi": "Lisää pullaa ostettavaksi"
+            },
+            "c": {
+              "sv": "Betalning av vatten",
+              "fi": "Vesimaksu"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Mer lägger till det du redan hade.",
+              "fi": "Dricka antaa panoksen, ja Mer lisää siihen, mitä sinulla jo oli."
+            },
+            "notSure": {
+              "sv": "Mer vatten att dricka",
+              "fi": "Lisää vettä juotavaksi"
+            },
+            "specific": {
+              "b": {
+                "sv": "Köpa skulle innebära köp.",
+                "fi": "Köpa tarkoittaisi ostamista."
+              },
+              "c": {
+                "sv": "Det råder inget tvivel om att betala här.",
+                "fi": "Ei ole epäilystäkään siitä, että maksamme täällä."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.order-for-two-at-the-counter": {
+          "instruction": {
+            "sv": "Du behöver två bullar för en paus. Placera beställningen som du skulle vid disken.",
+            "fi": "Tarvitset kaksi sämpylää tauolle."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Säljaren kan avsätta två bullar.",
+              "fi": "Myyjä voi varata kaksi pullaa."
+            },
+            "specific": {
+              "Tre bullar": {
+                "sv": "Det är en bulle för mycket.",
+                "fi": "Yksi pulla liikaa."
+              }
+            },
+            "otherValidForm": {
+              "Två bulle": {
+                "sv": "Två bullar förstås. Använd bullar för den lärda pluralen.",
+                "fi": "Kaksi pullaa ymmärretään. Käytä bullaria opetettuun monikkoon."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.state-what-you-want-to-have": {
+          "instruction": {
+            "sv": "Din partner frågar vad du vill ha. Gör en komplett “I want to have …” mening för tre ägg. Skriv numret med ord.",
+            "fi": "Parisi kysyy, mitä haluat. Tee kolmesta munasta täydellinen “I want to have …” lause. Kirjoita numero sanoilla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vill följs av ha, sedan den begärda kvantiteten.",
+              "fi": "Vill seuraa ha, sitten pyydetty määrä."
+            },
+            "specific": {
+              "Jag vill har": {
+                "sv": "Använd basformen ha efter vill.",
+                "fi": "Käytä peruslomaketta ha vill jälkeen."
+              }
+            },
+            "otherValidForm": {
+              "Tre ägg": {
+                "sv": "Det fungerar som en order. Lägg till Jaga vill ha för denna mening.",
+                "fi": "Tämä toimii tilauksena. Lisää Jag vill ha tähän lauseeseen."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.cafe-and-market.buy-for-a-different-table": {
+          "instruction": {
+            "sv": "Ett nytt bord behöver två ägg. Säg till en kollega “I want to buy …” i en hel svensk mening. Skriv numret med ord.",
+            "fi": "Uusi pöytä tarvitsee kaksi munaa. Kerro kollegallesi “I want to buy …” ruotsinkielisessä lauseessa. Kirjoita numero sanoilla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du levererade käppa efter vill och beställde två ägg.",
+              "fi": "Toimitit köppaa vill:n jälkeen ja tilasit kaksi munaa."
+            },
+            "specific": {
+              "Jag vill köper": {
+                "sv": "Använd vill direkt med Köpa.",
+                "fi": "Käytä vill suoraan köpan kanssa."
+              },
+              "Jag vill att köpa": {
+                "sv": "Använd vill direkt med Köpa.",
+                "fi": "Käytä vill suoraan köpan kanssa."
+              }
+            },
+            "otherValidForm": {
+              "Två ägg": {
+                "sv": "Den här gången säger du att du vill köpa.",
+                "fi": "Tilaus toimii. Tällä kertaa haluat ostaa."
+              },
+              "Jag vill ha två ägg": {
+                "sv": "Den här gången säger du att du vill köpa.",
+                "fi": "Tilaus toimii. Tällä kertaa haluat ostaa."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        }
+      },
+      "senses": {
+        "step.cafe-and-market.count-two-kinds-of-food": {
+          "[\"grammar.count-buns-and-eggs\",\"en bulle → bullar · ett ägg → ägg\",\"Counting buns and eggs\"]": {
+            "sv": "Räkna bullar och ägg",
+            "fi": "Lasketaan pullat ja munat"
+          },
+          "[\"sv-agg-d54d87de\",\"ett ägg\",\"egg as a countable item\"]": {
+            "sv": "ägg som en räknebar post",
+            "fi": "kananmuna laskettavissa"
+          },
+          "[\"sv-agg-d54d87de\",\"ägg\",\"egg as a countable item\"]": {
+            "sv": "ägg som en räknebar post",
+            "fi": "kananmuna laskettavissa"
+          },
+          "[\"sv-bulle-fd6e4ab4\",\"bullar\",\"bun, an individual bakery item\"]": {
+            "sv": "bröd, ett enskilt bageri objekt",
+            "fi": "pulla, yksittäinen leipomotuote"
+          }
+        },
+        "step.cafe-and-market.name-the-base-actions": {
+          "[\"phrase.say-what-you-want\",\"Jag vill ha …\",\"I want …\"]": {
+            "sv": "Jag vill...",
+            "fi": "Haluan..."
+          },
+          "[\"grammar.vill-plus-infinitive\",\"Jag vill ha … · Jag vill köpa …\",\"Using a base verb after vill\"]": {
+            "sv": "Använda ett basverb efter vill",
+            "fi": "Käyttämällä pohjaverbiä villin jälkeen"
+          },
+          "[\"sv-vilja-67efb6ef\",\"vill\",\"to want an item or to buy it\"]": {
+            "sv": "för att vilja ha en vara eller köpa den",
+            "fi": "haluaa esineen tai ostaa sen"
+          },
+          "[\"sv-kopa-1e76ea9c\",\"köpa\",\"to buy an item\"]": {
+            "sv": "för att köpa en vara",
+            "fi": "ostokohteen"
+          },
+          "[\"sv-ha-bc2d586d\",\"ha\",\"to have an item\"]": {
+            "sv": "för att ha en vara",
+            "fi": "Kohteen saaminen"
+          }
+        },
+        "step.cafe-and-market.read-the-offer": {
+          "[\"phrase.make-a-polite-wish\",\"Jag skulle vilja ha …\",\"I would like …\"]": {
+            "sv": "Jag skulle vilja...",
+            "fi": "Haluaisin..."
+          },
+          "[\"sv-dricka-b1ae2c47\",\"dricka\",\"to drink\"]": {
+            "sv": "för att dricka",
+            "fi": "juomaan"
+          },
+          "[\"sv-mer-1e2b3023\",\"mer\",\"more of an item\"]": {
+            "sv": "mer av en vara",
+            "fi": "lisää esinettä"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.cafe-and-market.check-price-and-pay": {
+      "title": {
+        "sv": "Kontrollera priset och betala",
+        "fi": "Tarkista hinta ja maksa"
+      },
+      "objective": {
+        "sv": "Förstå den angivna summan och be att betala eller ta ett kvitto.",
+        "fi": "Ymmärrä lainattu kokonaissumma ja pyydä maksamaan tai ottamaan kuitti."
+      },
+      "completion": {
+        "sv": "Du övade på att läsa en noterad total och fråga om betalning eller ett kvitto.",
+        "fi": "Harjoittelit kokonaissumman lukemista ja maksusta tai kuitista kysymistä."
+      },
+      "nextRetrieval": {
+        "sv": "Separera det antal som köpts från det totala beloppet på grund av det nya köpet i 5.5.",
+        "fi": "Erota 5,5-kertaiseksi ostettu määrä uuden ostoksen erääntyneestä kokonaismäärästä."
+      },
+      "blocks": {
+        "step.cafe-and-market.read-the-price-label": {
+          "read-the-price-label": {
+            "text": {
+              "sv": "**Ett pris** är ett pris. **Pengar** betyder pengar. **En krona** är en svensk krona. I **fem kronor** (5 kr), används ordet efter siffran **kronor**. Använd **kr** när man skriver ett belopp i siffror.",
+              "fi": "**Ett pris** on hinta. **Pengar** tarkoittaa rahaa. **En krona** on yksi Ruotsin kruunu. **fem kronor** (5 kr) numeron jälkeen käytetty sana on **kronor**. Käytä **kr**, kun kirjoitat summaa."
+            }
+          }
+        },
+        "step.cafe-and-market.ask-what-it-costs": {
+          "ask-what-it-costs": {
+            "text": {
+              "sv": "**Vad kostar det?** Hur mycket kostar det? på disken kan du peka på en vara eller ange hela beställningen. Säljarens svar **Tjugo kronor** Det betyder 20 kr. Du kan läsa *tjugo* utan att behöva stava det från minnet.",
+              "fi": "**Vad kostar det?** € Kuinka paljon se maksaa? € tiskillä voit osoittaa yhden tuotteen tai ilmoittaa koko tilauksen. Myyjä vastaa **Tjugo kronor** tarkoittaa 20 kr. Voit lukea *tjugo* ilman tavata sen muistista."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Vad kostar det?** {{901}} At the counter you can point to one item or indicate the whole order. The seller’s answer **Tjugo kronor** means 20 kr. You can read *tjugo* without having to spell it from memory.",
+                "sv": "**Vad kostar det?** {{901}} Vid disken kan du peka på ett objekt eller ange hela beställningen. Säljarens svar **Tjugo kronor** betyder 20 kr. Du kan läsa *tjugo* utan att behöva stava det från minnet.",
+                "fi": "**Vad kostar det?** {{901}} Tiskillä voit viitata yhteen kohtaan tai ilmoittaa koko tilauksen. Myyjän vastaus **Tjugo kronor** tarkoittaa 20 kr:aa. Voit lukea *tjugo* ilman, että sen tarvitsee kirjoittaa muistiin."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "How much does it cost?",
+                  "fi": "Paljonko se maksaa?"
+                }
+              }
+            }
+          }
+        },
+        "step.cafe-and-market.ask-to-pay-by-card": {
+          "ask-to-pay-by-card": {
+            "text": {
+              "sv": "**Betala** betyder och betala. ** Med kort** betyder. Du vet **ett kort** som ett objekt. Här, använd bar **kort** för metoden. **Jag vill betala med kort** ger din preferens. **Jag kan betala med kort** betyder att jag kan betala med kort. Att fråga, leda med **kan**: **Kan jag betala med kort?** Åtgärden stannar **betala**.",
+              "fi": "**Betala** tarkoittaa maksua. **Med kort** tarkoittaa korttia. Tiedät, että **ett kort** on esine. Tässä käytetään paljaalla **kort** menetelmään. **Jag vill betala med kort** antaa sinulle etusijan. **Jag kan betala med kort** tarkoittaa, että voin maksaa kortilla. Voit kysyä, johtaa **kan**: **Kan jag betala med kort?** Toimi pysyy **betala**."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Betala** means {{901}} . **Med kort** means {{902}} . You know **ett kort** as an object. Here, use bare **kort** for the method. **Jag vill betala med kort** gives your preference. **Jag kan betala med kort** means {{903}} . To ask, lead with **kan**: **Kan jag betala med kort?** The action stays **betala**.",
+                "sv": "**Betala** betyder {{901}} . **Med kort** betyder {{902}} . Du vet **ett kort** som objekt. Här, använd bare **kort** för metoden. **Jag vill betala med kort** ger din preferens. **Jag kan betala med kort** betyder {{903}} . För att fråga, led med **kan**: **Kan jag betala med kort?** Åtgärden stannar **betala**.",
+                "fi": "**Betala** tarkoittaa {{901}} . **Med kort** tarkoittaa {{902}} . Tiedät, että **ett kort** on esine. Käytä tässä paljaalla **kort** menetelmässä. **Jag vill betala med kort** antaa sinulle etusijan. **Jag kan betala med kort** tarkoittaa {{903}} . Voit kysyä, johtaa **kan**: **Kan jag betala med kort?** Toimi pysyy **betala**."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "pay",
+                  "fi": "palkka"
+                },
+                "902": {
+                  "en": "by card",
+                  "fi": "kortilla"
+                },
+                "903": {
+                  "en": "I can pay by card",
+                  "fi": "Voin maksaa kortilla"
+                }
+              }
+            }
+          }
+        },
+        "step.cafe-and-market.take-the-receipt": {
+          "take-the-receipt": {
+            "text": {
+              "sv": "Vid den förlorade egendomen skrivbord du såg **ett kvitto**, ett kvitto. Vid kassan, fråga **Ett kvitto, tack**. Det ger dig ett register över köpet.",
+              "fi": "Kadonneesta tavarapöydästä näki kuitin **ett kvitto**. Tillistä kysy **Ett kvitto, tack**. Näin saat tiedot ostoksesta."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.cafe-and-market.read-what-the-till-shows": {
+          "instruction": {
+            "sv": "Matcha var och en till etikett eller skrivet belopp till dess innebörd.",
+            "fi": "Match kunkin asti etiketin tai kirjoitettu summa sen merkitys."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "De andra etiketterna anger pengar och ett pris.",
+              "fi": "Määrän nimi on seitsemän kruunua. Muut etiketit tunnistavat rahan ja hinnan."
+            },
+            "notSure": {
+              "sv": "A–y, b–z, c–x",
+              "fi": "a–y, b–z, c–x"
+            }
+          },
+          "pairs": {
+            "a": {
+              "feedback": {
+                "sv": "Pengar.",
+                "fi": "Rahaa."
+              }
+            },
+            "b": {
+              "rightText": {
+                "sv": "ett pris",
+                "fi": "hinta"
+              },
+              "feedback": {
+                "sv": "Ett pris.",
+                "fi": "hinta."
+              }
+            },
+            "c": {
+              "feedback": {
+                "sv": "7 kronor",
+                "fi": "7 kr."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.read-a-quoted-total": {
+          "instruction": {
+            "sv": "En äggetikett säger **5 kr/st** (per ägg). Din korg innehåller också bröd. En lapp säger **2 st** (två ägg). Säljaren skriver summan för allt: **Tjugo kronor**. Vilket belopp citerade säljaren?",
+            "fi": "Munaetiketissä lukee **5 kr/st** (munaa kohti). Korissasi on myös leipää. Lipukkeessa lukee **2 s** (kaksi munaa). Myyjä kirjoittaa kaiken yhteensä: **Tjugo kronor**. Minkä summan myyjä lainasi?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Tjugo kronor är den angivna summan.",
+              "fi": "Tjugo kruunu on ilmoitettu kokonaismäärä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Två är antalet ägg.",
+                "fi": "Kaksi on munien määrä."
+              },
+              "b": {
+                "sv": "Fem är priset på ett ägg. Läs säljarens ord för hela korgen.",
+                "fi": "Viisi on yhden munan hinta. Lue myyjän sanat koko korista."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.ask-before-you-buy": {
+          "instruction": {
+            "sv": "En limpa har ingen prismärkning. Peka på den och fråga på svenska vad den kostar.",
+            "fi": "Viipaleella ei ole hintamerkintää. Osoita sitä ja kysy ruotsiksi, mitä se maksaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Säljaren kan uppge ett pris.",
+              "fi": "Myyjä voi noteerata hinnan."
+            },
+            "specific": {
+              "När börjar du": {
+                "sv": "Det frågar när någon börjar.",
+                "fi": "Se kysyy, milloin joku aloittaa."
+              },
+              "Vad kosta det": {
+                "sv": "Använd Kostar för frågan.",
+                "fi": "Kysy Kostarilta."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.write-the-currency": {
+          "instruction": {
+            "sv": "Vid tills du skriver ut en liten avgift på **5 kr**. Numret är redan skrivet som **fem**. Lägg till det svenska valutaordet för detta belopp.",
+            "fi": "Siihen asti, kun kirjoitat pienen latauksen **5 kr**. Numero on jo kirjoitettu **fem**. Lisää Ruotsin valuuttasana tähän summaan."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Fem kronor ger beloppet i ord.",
+              "fi": "Fem-kruunu antaa summan sanoilla."
+            },
+            "specific": {
+              "Krona": {
+                "sv": "Använd kronor efter fem.",
+                "fi": "Käytä kruunua reisiluun jälkeen."
+              }
+            },
+            "otherValidForm": {
+              "Kr": {
+                "sv": "Den förkortningen är bra på en prislapp. Här skrivs numret ut.",
+                "fi": "Tuo lyhenne on hyvä hintalapussa. Tässä numero kirjoitetaan ulos."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.look-up-a-larger-quote": {
+          "instruction": {
+            "sv": "På ett bageri är den citerade summan **trettiofem kronor**. Till displayen är bortkastad. Använd den lilla prisnyckeln för att välja det belopp som ska godkännas.",
+            "fi": "Leipomossa lainattu summa on **trettiofem kronor**. Till-näyttö on käännetty pois. Käytä pientä hinta-avainta valitaksesi summan."
+          },
+          "stimulus": {
+            "sv": "Prisnyckel: trettio = 30 · trettiofem = 35 · fyrtio = 40 · femtio = 50.",
+            "fi": "Hinta-avain: trettio = 30 · trettiofem = 35 · fyrtio = 40 · femtio = 50."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hela ordet trettiofem ger 35 kr.",
+              "fi": "Trettiofemin koko sana antaa 35 kr."
+            },
+            "specific": {
+              "a": {
+                "sv": "Trettio ger bara trettio.",
+                "fi": "Trettio antaa vain kolmekymmentä."
+              },
+              "c": {
+                "sv": "Femtio är femtio, läs hela citatet.",
+                "fi": "Femtio on viisikymppinen. Lue koko lainattu sana."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.turn-payment-into-a-question": {
+          "instruction": {
+            "sv": "Du måste kontrollera att ditt kort accepteras. Ändra uttalandet till en fråga till kassan.",
+            "fi": "Sinun täytyy tarkistaa, että korttisi hyväksytään. Muuta lausunto kysymykseksi kassanhoitajalle."
+          },
+          "preserve": {
+            "sv": "Behåll högtalaren och betalningsmetod.",
+            "fi": "Pidä puhuja ja maksutapa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kassören kan svara ja eller nej.",
+              "fi": "Kassanhoitaja voi vastata kyllä tai ei."
+            },
+            "specific": {
+              "Kan betalar jag": {
+                "sv": "Starta Kan jaga och hålla betala i sin basform.",
+                "fi": "Käynnistä kan jag ja säilytä betala perusmuodossaan."
+              },
+              "Jag kan betala med kort": {
+                "sv": "Det visar din förmåga.",
+                "fi": "Se kertoo kyvyistäsi."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.recognise-the-receipt-again": {
+          "instruction": {
+            "sv": "Vilken punkt skulle dokumentera vad du har betalat?",
+            "fi": "Mikä kappale dokumentoisi, mitä olet maksanut?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ett kvitto registrerar köpet.",
+              "fi": "Ett kvitto kirjaa ostoksen."
+            },
+            "specific": {
+              "a": {
+                "sv": "Kortet är ett sätt att betala.",
+                "fi": "Kortti on keino maksaa."
+              },
+              "c": {
+                "sv": "En meny visar vad som finns tillgängligt.",
+                "fi": "Valikko näyttää, mitä on tarjolla."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.rehearse-a-receipt-request": {
+          "instruction": {
+            "sv": "Lägg ihop den korta begäran om kvitto.",
+            "fi": "Kokoa lyhyt kuittipyyntö."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ett kvitto namnger dokumentet.",
+              "fi": "Ett kvitto nimeää asiakirjan."
+            },
+            "other": {
+              "sv": "Behåll ett med kvitto och avsluta begäran med tack.",
+              "fi": "Pidä ett mukanasi kvitto ja viimeistele pyyntö tack."
+            }
+          }
+        },
+        "ex.cafe-and-market.settle-a-new-sale": {
+          "instruction": {
+            "sv": "Vid en annan disk har du ett bankkort. Ställ en fullständig fråga om att betala med kort. Du kan använda det frågemönster du lärt dig här.",
+            "fi": "Toisella tiskillä on pankkikortti. Kysy korttimaksusta täysi kysymys. Voit käyttää oppimaasi kysymyskuviota."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Säljaren vet vilken betalningsmetod du behöver.",
+              "fi": "Myyjä tietää, mitä maksutapaa tarvitset."
+            },
+            "specific": {
+              "Kan jag betalar": {
+                "sv": "Behåll betala efter kan. Med kort på egen hand ger metoden. Ställ en fråga till säljaren för att kontrollera den.",
+                "fi": "Pidä betala kanin jälkeen. Med kort yksinään antaa menetelmän. Kysy myyjältä kysymys tarkistaa se."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.take-a-receipt-after-paying": {
+          "instruction": {
+            "sv": "Kaféet har debiterat ditt kort och är på väg att stänga försäljningen. Be om kvitto på svenska.",
+            "fi": "Kahvila on veloittanut korttisi ja on sulkemassa kaupan. Pyydä kuitti ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kassören vet vilket dokument du ska få.",
+              "fi": "Kassanhoitaja tietää, minkä asiakirjan saat."
+            },
+            "specific": {
+              "Ett kort": {
+                "sv": "Det kräver ett kort.",
+                "fi": "Se vaatii kortin."
+              }
+            },
+            "otherValidForm": {
+              "En kvitto": {
+                "sv": "Kvittot är klart. Dess par är ett kvitto.",
+                "fi": "Kuitti on selkeä. Sen pari on ett kvitto."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.cafe-and-market.read-the-price-label": {
+          "[\"sv-krona-5f2a199c\",\"kronor\",\"krona, a unit of Swedish money\"]": {
+            "sv": "kronor, en enhet svenska pengar",
+            "fi": "Ruotsin rahayksikkö kruunu"
+          },
+          "[\"sv-pengar-c901392d\",\"pengar\",\"money\"]": {
+            "sv": "pengar",
+            "fi": "rahaa"
+          },
+          "[\"sv-pris-9a03b9bb\",\"ett pris\",\"price of an item\"]": {
+            "sv": "priset på en vara",
+            "fi": "tuotteen hinta"
+          }
+        },
+        "step.cafe-and-market.ask-what-it-costs": {
+          "[\"phrase.ask-the-price\",\"Vad kostar det?\",\"How much does it cost?\"]": {
+            "sv": "Hur mycket kostar det?",
+            "fi": "Paljonko se maksaa?"
+          },
+          "[\"sv-kosta-86931a2e\",\"kostar\",\"to cost an amount\"]": {
+            "sv": "för att kosta ett belopp",
+            "fi": "maksaakseen summan"
+          }
+        },
+        "step.cafe-and-market.ask-to-pay-by-card": {
+          "[\"phrase.ask-to-pay-by-card\",\"Kan jag betala med kort?\",\"Can I pay by card?\"]": {
+            "sv": "Kan jag betala med kort?",
+            "fi": "Voinko maksaa kortilla?"
+          },
+          "[\"grammar.kan-plus-infinitive\",\"Kan jag betala …?\",\"Using a base verb after kan\"]": {
+            "sv": "Använda ett basverb efter kan",
+            "fi": "Perusverbin käyttö kanin jälkeen"
+          },
+          "[\"sv-betala-85856eb2\",\"betala\",\"to pay for a purchase\"]": {
+            "sv": "att betala för ett köp",
+            "fi": "ostosten maksaminen"
+          },
+          "[\"sv-kunna-0b8ce1d6\",\"kan\",\"can, asking whether an action is possible\"]": {
+            "sv": "kan, fråga om en åtgärd är möjlig",
+            "fi": "voi, kysyen, onko toiminta mahdollista"
+          },
+          "[\"sv-kort-e5983aeb\",\"kort\",\"card, specifically a payment card\"]": {
+            "sv": "kort, särskilt ett betalkort",
+            "fi": "kortti, erityisesti maksukortti"
+          }
+        },
+        "step.cafe-and-market.take-the-receipt": {
+          "[\"sv-kvitto-701ed8f2\",\"ett kvitto\",\"receipt for a purchase\"]": {
+            "sv": "kvitto för ett köp",
+            "fi": "ostokuitti"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.cafe-and-market.make-a-purchase": {
+      "title": {
+        "sv": "Gör ett nytt köp",
+        "fi": "Tee toinen ostos"
+      },
+      "objective": {
+        "sv": "Fyll i ett köp genom att välja objektet, placera beställningen och svara på den skriftliga summan.",
+        "fi": "Tee ostos valitsemalla tuote, tekemällä tilaus ja vastaamalla kirjalliseen kokonaisuuteen."
+      },
+      "completion": {
+        "sv": "Du övade på att beställa en vara i angiven mängd, läsa dess pris och avsluta köpet.",
+        "fi": "Harjoittelit tuotteen tilaamista ilmoitettuna määränä, sen hinnan lukemista ja ostoksen viimeistelyä."
+      },
+      "nextRetrieval": {
+        "sv": "Återvänd till caféet när du gör en aktivitetsplan i enhet 6 och vid kontrollpunkten i enhet 9.",
+        "fi": "Palaa kahvilaan, kun teet toimintasuunnitelman yksikössä 6 ja tarkastuspisteellä yksikössä 9."
+      },
+      "blocks": {
+        "step.cafe-and-market.read-a-fika-board": {
+          "read-a-fika-board": {
+            "text": {
+              "sv": "En kollega föreslår **ta en fika**. Du plockar upp **en meny**. På tavlan: **Kaffe med mjölk · Bröd med smör**. Din kollega beställer **En kaffe, tack** och poäng på limpa: **Det här brödet, tack**. På din svenska inköpslista **ett pris** är ett pris och **pengar** är pengar för köpet.",
+              "fi": "Kollega ehdottaa **ta en fika**. Voit nostaa **en meny**. Johtokunnassa: **Kaffe med mjölk · Bröd med smör**. Kollegasi tilaukset **En kaffe, tack** ja pisteet **Det här brödet, tack**. Ruotsin ostoslistalla **ett pris** on hinta ja ** pengar** on rahaa ostoon."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.cafe-and-market.choose-the-near-bun-again": {
+          "instruction": {
+            "sv": "Vid den första disken assistenten håller fel bulle. Din hand pekar på en annan bulle. Fråga efter denna bulle vid namn.",
+            "fi": "Ensimmäisessä tiskillä avustajalla on väärä pulla. Kätesi osoittaa toiseen pullaan. Kysy tätä pullaa nimeltä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Assistenten kan byta till den bulle du anger.",
+              "fi": "Avustaja voi vaihtaa näyttämäsi pullan."
+            },
+            "specific": {
+              "Det här bullen": {
+                "sv": "Med Bullen, använd den här.",
+                "fi": "Käytä Bullenin kanssa den här."
+              },
+              "Den här bulle": {
+                "sv": "Behåll den kända formen Bullen.",
+                "fi": "Pidä tunnettu lomake bullenissa."
+              }
+            }
+          },
+          "cue": {
+            "english": "this bun",
+            "finnish": "tämä pulla",
+            "instructionEnglish": "At the first counter the assistant holds the wrong bun. Your hand points to another bun. Ask for the cue by name."
+          },
+          "cueInstruction": {
+            "sv": "Vid första disken håller biträdet fel bulle. Peka på den andra och be om varan enligt ledtråden.",
+            "fi": "Ensimmäisellä tiskillä myyjällä on väärä pulla kädessään. Osoita toista pullaa ja pyydä sitä nimeltä vihjeen mukaan."
+          }
+        },
+        "ex.cafe-and-market.help-at-the-drinks-table": {
+          "instruction": {
+            "sv": "En hjälpare visar **Vill du dricka mer vatten?** Vilket svar avböjer mer vatten artigt?",
+            "fi": "Avustaja näyttää **Vill du dricka mer vatten?** Kumpi vastaus kieltäytyy juomasta kohteliaasti?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nej, tack avböjer erbjudandet.",
+              "fi": "Nej, tack hylkää tarjouksen."
+            },
+            "specific": {
+              "a": {
+                "sv": "Det accepterar erbjudandet.",
+                "fi": "Se hyväksyy tarjouksen."
+              },
+              "c": {
+                "sv": "Det kräver ett kvitto.",
+                "fi": "Se vaatii kuitin."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.recover-a-price": {
+          "instruction": {
+            "sv": "En linje med ett pris saknas i ett meddelande. Be säljaren att ge den igen med en välbekant svensk reparationsbegäran.",
+            "fi": "Viestistä puuttuu viiva, jolla on hintansa. Pyydä myyjää antamaan se uudelleen tutulla ruotsalaisella korjauspyynnöllä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du kan be om den saknade delen innan du betalar.",
+              "fi": "Voit pyytää puuttuvaa osaa ennen kuin maksat."
+            },
+            "specific": {
+              "Ett kvitto, tack": {
+                "sv": "Det kräver ett rekord efter ett köp.",
+                "fi": "Se vaatii levyn oston jälkeen."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.community-select-a-tray": {
+          "instruction": {
+            "sv": "Vilken bricka ska du besöka?",
+            "fi": "Kollegasi haluaa pullaa."
+          },
+          "stimulus": {
+            "sv": "På samtidscaféet. **A · Bröd / B · Bulle / C · Ägg**",
+            "fi": "Yhteisökahvilassa. **A · Bröd / B · Bulle / C · Ägg**"
+          },
+          "choices": {
+            "a": {
+              "sv": "Bricka A",
+              "fi": "A-kaukalo"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kulan identifierar bricka B.",
+              "fi": "Bulle tunnistaa tarjottimen B."
+            },
+            "specific": {
+              "a": {
+                "sv": "Bröd är bröd.",
+                "fi": "Bröd on leipää."
+              },
+              "c": {
+                "sv": "Ägg betyder ägg.",
+                "fi": "Ägg tarkoittaa munaa."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.community-order-before-the-quote": {
+          "instruction": {
+            "sv": "Kaféet har de bullar du behöver. Beställ två av dem vid namn på svenska.",
+            "fi": "Kahvilassa on tarvitsemasi pullat. Tilaa niistä kaksi nimeltä ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Säljaren kan linda två bullar.",
+              "fi": "Myyjä voi kääriä kaksi pullaa."
+            },
+            "specific": {
+              "En bulle": {
+                "sv": "Det skulle köpa en.",
+                "fi": "Se ostaisi sellaisen."
+              },
+              "en bulle": {
+                "sv": "Det skulle köpa en.",
+                "fi": "Se ostaisi sellaisen."
+              },
+              "jag vill ha en bulle": {
+                "sv": "Det skulle köpa en.",
+                "fi": "Se ostaisi sellaisen."
+              },
+              "jag vill köpa en bulle": {
+                "sv": "Det skulle köpa en.",
+                "fi": "Se ostaisi sellaisen."
+              },
+              "jag skulle vilja ha en bulle": {
+                "sv": "Det skulle köpa en.",
+                "fi": "Se ostaisi sellaisen."
+              },
+              "tre bullar": {
+                "sv": "Tre skulle beställa tre bullar.",
+                "fi": "Tre tilasi kolme pullaa."
+              },
+              "jag vill ha tre bullar": {
+                "sv": "Tre skulle beställa tre bullar.",
+                "fi": "Tre tilasi kolme pullaa."
+              },
+              "jag vill köpa tre bullar": {
+                "sv": "Tre skulle beställa tre bullar.",
+                "fi": "Tre tilasi kolme pullaa."
+              },
+              "jag skulle vilja ha tre bullar": {
+                "sv": "Tre skulle beställa tre bullar.",
+                "fi": "Tre tilasi kolme pullaa."
+              },
+              "två ägg": {
+                "sv": "Rätt räkna, olika produkt.",
+                "fi": "Oikea luku, eri tuote."
+              },
+              "jag vill ha två ägg": {
+                "sv": "Rätt räkna, olika produkt.",
+                "fi": "Oikea luku, eri tuote."
+              },
+              "jag vill köpa två ägg": {
+                "sv": "Rätt räkna, olika produkt.",
+                "fi": "Oikea luku, eri tuote."
+              },
+              "jag skulle vilja ha två ägg": {
+                "sv": "Rätt räkna, olika produkt.",
+                "fi": "Oikea luku, eri tuote."
+              }
+            },
+            "otherValidForm": {
+              "Två bulle": {
+                "sv": "Produkt och kvantitet är tydliga. Använd Bullar för mer än en.",
+                "fi": "Tuote ja määrä ovat selkeitä. Käytä bullaria useamman kuin yhden."
+              },
+              "Två ägg": {
+                "sv": "Rätt räkna, olika produkt.",
+                "fi": "Oikea luku, eri tuote."
+              },
+              "två bulle": {
+                "sv": "Produkt och kvantitet är tydliga. Använd Bullar för mer än en.",
+                "fi": "Tuote ja määrä ovat selkeitä. Käytä bullaria useamman kuin yhden."
+              },
+              "jag vill ha två bulle": {
+                "sv": "Produkt och kvantitet är tydliga. Använd Bullar för mer än en.",
+                "fi": "Tuote ja määrä ovat selkeitä. Käytä bullaria useamman kuin yhden."
+              },
+              "jag vill köpa två bulle": {
+                "sv": "Produkt och kvantitet är tydliga. Använd Bullar för mer än en.",
+                "fi": "Tuote ja määrä ovat selkeitä. Käytä bullaria useamman kuin yhden."
+              },
+              "jag skulle vilja ha två bulle": {
+                "sv": "Produkt och kvantitet är tydliga. Använd Bullar för mer än en.",
+                "fi": "Tuote ja määrä ovat selkeitä. Käytä bullaria useamman kuin yhden."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.community-read-the-total": {
+          "instruction": {
+            "sv": "När två-bun ordern är klar skriver säljaren **Tjugo kronor** för hela väskan. Vilket belopp ska betalas? Ange beloppet i siffror eller svenska ord.",
+            "fi": "Kun kahden punnan tilaus on selvitetty, myyjä kirjoittaa **Tjugo kronor** koko laukusta. Paljonko summa on maksettava? Kirjoita summa lukuina tai ruotsinkielisinä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hela väskan kostar 20 kr.",
+              "fi": "Koko laukku maksaa 20 kr."
+            },
+            "specific": {
+              "2": {
+                "sv": "Det är den beställda kvantiteten.",
+                "fi": "Tämä on tilattu määrä."
+              },
+              "10": {
+                "sv": "Det är inte den totala summan.",
+                "fi": "Tämä ei ole lainattu kokonaissumma."
+              }
+            },
+            "otherValidForm": {
+              "Tjugo krona": {
+                "sv": "Efter numret, använd kronor.",
+                "fi": "Määrä on selvä. Numeron jälkeen käytä kruunua."
+              },
+              "20 krona": {
+                "sv": "Efter numret, använd kronor.",
+                "fi": "Määrä on selvä. Numeron jälkeen käytä kruunua."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.community-ask-about-the-card": {
+          "instruction": {
+            "sv": "Du har bara ditt bankkort. Fråga säljaren om du kan betala med det.",
+            "fi": "Sinulla on vain pankkikortti. Kysy myyjältä, voitko maksaa sillä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Säljaren kan svara om kortbetalning.",
+              "fi": "Myyjä voi vastata korttimaksuun."
+            },
+            "specific": {
+              "Ett kvitto, tack": {
+                "sv": "Det kräver ett kvitto.",
+                "fi": "Se vaatii kuitin."
+              },
+              "Med kort": {
+                "sv": "Att fråga gör osäkerheten tydlig.",
+                "fi": "Se nimeää menetelmän. Kysyminen tekee epävarmuuden selväksi."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.community-respond-to-the-seller": {
+          "instruction": {
+            "sv": "Efter betalning frågar säljaren **Kvitto?** Du vill ha en. Välj svaret som accepterar den.",
+            "fi": "Maksun jälkeen myyjä kysyy **Kvitto?** Haluatko sellaisen. Valitse vastaus, joka hyväksyy sen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ja, tack accepterar kvittot.",
+              "fi": "Ja, tack hyväksyy kuitin."
+            },
+            "specific": {
+              "a": {
+                "sv": "Det avböjer.",
+                "fi": "Se on vähentynyt."
+              },
+              "b": {
+                "sv": "Du vet redan hur mycket.",
+                "fi": "Tiedät jo summan."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.farm-select-the-product": {
+          "instruction": {
+            "sv": "Vilken del av montern bär vad din granne vill ha?",
+            "fi": "Mikä osa telineestä kantaa sitä mitä naapuri haluaa?"
+          },
+          "stimulus": {
+            "sv": "Vid gårdens monter. **A · Ägg / B · Bröd / C · Bulle**",
+            "fi": "Tilalla. **A · Ägg / B · Bröd / C · Bulle"
+          },
+          "choices": {
+            "a": {
+              "sv": "Avsnitt A",
+              "fi": "A jakso"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ägg är äggsektionen.",
+              "fi": "Ägg on kananmunaosasto."
+            },
+            "notSure": {
+              "sv": "Avsnitt A",
+              "fi": "A jakso"
+            },
+            "specific": {
+              "b": {
+                "sv": "Bröd är bröd.",
+                "fi": "Bröd on leipää."
+              },
+              "c": {
+                "sv": "Bulle är en bulle.",
+                "fi": "Bulle on pullaa."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.farm-order-before-the-quote": {
+          "instruction": {
+            "sv": "Säljaren har lösa ägg. Be om tre ägg vid namn på svenska.",
+            "fi": "Myyjällä on irtomunia. Pyydä kolme kananmunaa nimeltä ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Säljaren kan packa rätt antal ägg.",
+              "fi": "Myyjä voi pakata oikean määrän munia."
+            },
+            "specific": {
+              "Ett ägg": {
+                "sv": "Det är bara en.",
+                "fi": "Se on vain yksi."
+              },
+              "Tre bullar": {
+                "sv": "En annan produkt.",
+                "fi": "Erilainen tuote."
+              },
+              "ett ägg": {
+                "sv": "Det är bara en.",
+                "fi": "Se on vain yksi."
+              },
+              "jag vill ha ett ägg": {
+                "sv": "Det är bara en.",
+                "fi": "Se on vain yksi."
+              },
+              "jag vill köpa ett ägg": {
+                "sv": "Det är bara en.",
+                "fi": "Se on vain yksi."
+              },
+              "jag skulle vilja ha ett ägg": {
+                "sv": "Det är bara en.",
+                "fi": "Se on vain yksi."
+              },
+              "två ägg": {
+                "sv": "Två skulle beställa två ägg. Fråga efter tre.",
+                "fi": "Två tilasi kaksi munaa."
+              },
+              "jag vill ha två ägg": {
+                "sv": "Två skulle beställa två ägg. Fråga efter tre.",
+                "fi": "Två tilasi kaksi munaa."
+              },
+              "jag vill köpa två ägg": {
+                "sv": "Två skulle beställa två ägg. Fråga efter tre.",
+                "fi": "Två tilasi kaksi munaa."
+              },
+              "jag skulle vilja ha två ägg": {
+                "sv": "Två skulle beställa två ägg. Fråga efter tre.",
+                "fi": "Två tilasi kaksi munaa."
+              },
+              "tre bullar": {
+                "sv": "En annan produkt.",
+                "fi": "Erilainen tuote."
+              },
+              "jag vill ha tre bullar": {
+                "sv": "En annan produkt.",
+                "fi": "Erilainen tuote."
+              },
+              "jag vill köpa tre bullar": {
+                "sv": "En annan produkt.",
+                "fi": "Erilainen tuote."
+              },
+              "jag skulle vilja ha tre bullar": {
+                "sv": "En annan produkt.",
+                "fi": "Erilainen tuote."
+              }
+            },
+            "otherValidForm": {
+              "Tre äggar": {
+                "sv": "Räkna och objektet är klart. Behåll ägg för plural.",
+                "fi": "Laskenta ja kohde ovat selvillä. Pidä ägg monikkoa varten."
+              },
+              "tre äggar": {
+                "sv": "Räkna och objektet är klart. Behåll ägg för plural.",
+                "fi": "Laskenta ja kohde ovat selvillä. Pidä ägg monikkoa varten."
+              },
+              "jag vill ha tre äggar": {
+                "sv": "Räkna och objektet är klart. Behåll ägg för plural.",
+                "fi": "Laskenta ja kohde ovat selvillä. Pidä ägg monikkoa varten."
+              },
+              "jag vill köpa tre äggar": {
+                "sv": "Räkna och objektet är klart. Behåll ägg för plural.",
+                "fi": "Laskenta ja kohde ovat selvillä. Pidä ägg monikkoa varten."
+              },
+              "jag skulle vilja ha tre äggar": {
+                "sv": "Räkna och objektet är klart. Behåll ägg för plural.",
+                "fi": "Laskenta ja kohde ovat selvillä. Pidä ägg monikkoa varten."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.farm-read-the-total": {
+          "instruction": {
+            "sv": "När treäggsbeställningen är klar skriver säljaren **Nio kronor** för hela kartongen. Ange totalsumman i siffror eller svenska ord.",
+            "fi": "Kun kolmen munan tilaus on selvitetty, myyjä kirjoittaa koko pakkaukseen **Nio kronor**. Syötä summa lukuina tai ruotsinkielisinä kirjaimina."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nio kronor är beloppet för hela beställningen.",
+              "fi": "Yhdeksän kruunua on koko tilauksen summa."
+            },
+            "specific": {
+              "3": {
+                "sv": "Tre är antalet ägg.",
+                "fi": "Kolme on munien määrä."
+              },
+              "20": {
+                "sv": "Det var en annan försäljning.",
+                "fi": "Se oli eri myynti."
+              }
+            },
+            "otherValidForm": {
+              "Nio krona": {
+                "sv": "Efter numret, använd kronor.",
+                "fi": "Määrä on selvä. Numeron jälkeen käytä kruunua."
+              },
+              "9 krona": {
+                "sv": "Efter numret, använd kronor.",
+                "fi": "Määrä on selvä. Numeron jälkeen käytä kruunua."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.farm-request-your-copy": {
+          "instruction": {
+            "sv": "Betalningen är klar. Din granne behöver ett kvitto. Be säljaren om en på svenska.",
+            "fi": "Maksu on suoritettu. Naapurisi tarvitsee kuitin. Kysy myyjältä ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Grannen kommer att ha ett register över försäljningen.",
+              "fi": "Naapurilla on kirjaa myynnistä."
+            },
+            "specific": {
+              "Ett kort": {
+                "sv": "Det är ett kort.",
+                "fi": "Se on kortti."
+              }
+            },
+            "otherValidForm": {
+              "En kvitto": {
+                "sv": "Begäran är tydlig. Substantivparet är ett kvitto.",
+                "fi": "Pyyntö on selvä. Substantiivipari on ett kvitto."
+              }
+            }
+          }
+        },
+        "ex.cafe-and-market.farm-decline-a-second-drink": {
+          "instruction": {
+            "sv": "Säljaren har redan hällt upp lite vatten och erbjuder **Mer vatten?** Du har tillräckligt. Välj ett lämpligt svar.",
+            "fi": "Myyjä on jo kaatanut sinulle vettä ja tarjoaa **Mer vattenia?** Sinulla on tarpeeksi. Valitse sopiva vastaus."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nej, tack låter säljaren veta att du har tillräckligt.",
+              "fi": "Nej, tack kertoo myyjälle, että sinulla on tarpeeksi."
+            },
+            "specific": {
+              "a": {
+                "sv": "Det tar emot mer.",
+                "fi": "Se hyväksyy enemmän."
+              },
+              "c": {
+                "sv": "Det frågar om ett pris.",
+                "fi": "Se kysyy hintaa."
+              }
+            }
+          }
+        }
+      },
+      "checkpoints": {
+        "step.cafe-and-market.buy-at-a-new-stall": {
+          "heading": {
+            "sv": "Fullborda ett köp",
+            "fi": "Suorita ostos"
+          },
+          "instruction": {
+            "sv": "Läs vad som finns tillgängligt och placera beställningen. Om produkten eller räkningen är fel eller olöst, visa modellen och erbjuda en försök eller fortsättning med den korrigerade ordningen. Nästa citat är för den korrigerade ordningen. En inlärare som beställt med stöd kan fortfarande läsa citatet självständigt.",
+            "fi": "Lue, mitä on tarjolla, ja tilaa. Jos tuote tai lasku on väärä tai ratkaisematon, näytä malli ja tarjoa korjattua tilausta uudelleen tai jatka. Seuraava lainaus on korjattua tilausta varten. Tuella tilaava oppija voi silti lukea lainauksen itsenäisesti."
+          },
+          "routes": {
+            "community-cafe": {
+              "sv": "Gemenskapscafé",
+              "fi": "Yhdyskuntakahvila"
+            },
+            "farm-stand": {
+              "sv": "Jordbruksställning",
+              "fi": "Maatilakoju"
+            }
+          },
+          "repairs": {
+            "ex.cafe-and-market.community-read-the-total": {
+              "sv": "Säljaren reserverar två bullar för den avsedda beställningen. Citatet är för dessa två bullar.",
+              "fi": "Myyjä varaa kaksi pullaa suunniteltua tilausta varten. Lainaus on näille kahdelle pullalle."
+            },
+            "ex.cafe-and-market.farm-read-the-total": {
+              "sv": "Säljaren avsätter tre ägg för den avsedda beställningen. Citatet är för dessa tre ägg.",
+              "fi": "Myyjä varaa kolme kananmunaa suunniteltua tilausta varten."
+            }
+          }
+        }
+      }
+    }
+  },
+  "references": {
+    "phrase.place-a-counter-order": {
+      "meaning": {
+        "sv": "En kaffe, tack.",
+        "fi": "Kahvi, kiitos."
+      }
+    },
+    "phrase.say-what-you-want": {
+      "meaning": {
+        "sv": "Jag vill...",
+        "fi": "Haluan..."
+      }
+    },
+    "phrase.make-a-polite-wish": {
+      "meaning": {
+        "sv": "Jag skulle vilja...",
+        "fi": "Haluaisin..."
+      }
+    },
+    "phrase.ask-the-price": {
+      "meaning": {
+        "sv": "Hur mycket kostar det?",
+        "fi": "Paljonko se maksaa?"
+      }
+    },
+    "phrase.ask-to-pay-by-card": {
+      "meaning": {
+        "sv": "Kan jag betala med kort?",
+        "fi": "Voinko maksaa kortilla?"
+      }
+    },
+    "grammar.point-with-a-known-noun": {
+      "meaning": {
+        "sv": "Peka på ett känt föremål",
+        "fi": "Viitataan tunnettuun kohtaan"
+      }
+    },
+    "grammar.count-buns-and-eggs": {
+      "meaning": {
+        "sv": "Räkna bullar och ägg",
+        "fi": "Lasketaan pullat ja munat"
+      }
+    },
+    "grammar.vill-plus-infinitive": {
+      "meaning": {
+        "sv": "Använda ett bas verb efter vill",
+        "fi": "Käyttämällä perusverbiä vill jälkeen"
+      }
+    },
+    "grammar.kan-plus-infinitive": {
+      "meaning": {
+        "sv": "Använda ett basverb efter kan",
+        "fi": "Perusverbin käyttö kanin jälkeen"
+      }
+    },
+    "capability.buy-a-quantity-and-read-the-price": {
+      "meaning": {
+        "sv": "Beställ en kvantitet och förstå det noterade priset.",
+        "fi": "Tilaa määrä ja ymmärrä noteerattu hinta."
+      }
+    },
+    "step.cafe-and-market.listen-to-the-counter-words": {
+      "title": {
+        "sv": "Välj det här objektet vid disken",
+        "fi": "Valitse tämä kohde tiskiltä"
+      }
+    }
+  },
+  "unitTitle": {
+    "sv": "Handla och fika",
+    "fi": "Ostoksilla ja kahvilla"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Shopping och fika",
+      "fi": "Ostokset ja fika"
+    },
+    "body": {
+      "sv": "Du övade på att beställa en mängd, kontrollera totalsumman och avsluta ett köp.",
+      "fi": "Harjoittelit määrän tilaamista, kokonaissumman tarkastamista ja ostoksen viimeistelyä."
+    },
+    "fresh": {
+      "sv": "Du gjorde en skriftlig beställning och förstod det pris som säljaren citerade skriftligen.",
+      "fi": "Teit kirjallisen tilauksen ja ymmärsit hinnan, jonka myyjä lainasi kirjallisesti."
+    },
+    "practice": {
+      "sv": "Försök med en annan disk.",
+      "fi": "Kokeile toista tiskiä."
+    }
+  }
+}

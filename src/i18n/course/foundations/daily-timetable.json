@@ -1,0 +1,2288 @@
+{
+  "editorialStatus": "needs_review",
+  "lessons": {
+    "lesson.daily-timetable.find-the-address": {
+      "title": {
+        "sv": "Hitta rätt ingång",
+        "fi": "Etsi oikea sisäänkäynti"
+      },
+      "objective": {
+        "sv": "Hitta rätt byggnad från en skriftlig adress och skicka dess nummer till någon annan.",
+        "fi": "Etsi oikea rakennus kirjallisesta osoitteesta ja anna sen numero jollekulle toiselle."
+      },
+      "completion": {
+        "sv": "Du övade på att hitta och vidarebefordra en adress.",
+        "fi": "Harjoittelit osoitteen löytämistä ja välittämistä."
+      },
+      "nextRetrieval": {
+        "sv": "Använd ett erkänt byggnadsnummer som klocktimme i 4.2 och läs en ny adress i 4.6.",
+        "fi": "Käytä tunnustettua rakennusnumeroa kellotunnina 4,2 ja lue uusi osoite 4.6."
+      },
+      "blocks": {
+        "step.daily-timetable.read-the-address": {
+          "read-the-address": {
+            "text": {
+              "sv": "**En gata** är en gata. **En adress** är en adress. I **Storgatan 7**, *Storgatan* är gatunamnet och *7* är byggnadens nummer. **Entré B** betyder entrance B. Ett rum inuti byggnaden är ytterligare en detalj. På din guides slip, **Namn: Lo** identifierar personen. I nästa byggnad ett besökskort läser **nio (9)**. Det numret levereras.",
+              "fi": "**En gata** on katu. **En adress** on osoite. **Storgatan 7**, *Storgatan* on kadun nimi ja *7* on rakennuksen numero. **Entré B** tarkoittaa sisäänkäyntiä Böö. Talon sisällä oleva huone on yksityiskohta. **Namn: Lo** tunnistaa henkilön. Seuraavassa rakennuksessa vierailijakortissa lukee **nio (9)**."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**En gata** is a street. **En adress** is an address. In **Storgatan 7**, *Storgatan* is the street name and *7* is the building number. **Entré B** means {{901}} . A room inside the building is a further detail. On your guide’s slip, **Namn: Lo** identifies the person. At the next building a visitor card reads **nio (9)**. That number is supplied.",
+                "sv": "**En gata** är en gata. **En adress** är en adress. I **Storgatan 7**, *Storgatan* är gatunamnet och *7* är byggnadens nummer. **Entré B** betyder {{901}} . Ett rum inuti byggnaden är ytterligare en detalj. På din guides slip, **Namn: Lo** identifierar personen. I nästa byggnad ett besökskort läser **nio (9)**. Det numret levereras.",
+                "fi": "**En gata** on katu. **En adress** on osoite. **Storgatan 7**, *Storgatan* on kadun nimi ja *7* on rakennuksen numero. **Entré B** tarkoittaa {{901}} . Talon sisällä oleva huone on yksityiskohta. **Namn: Lo** tunnistaa henkilön. Seuraavassa rakennuksessa vierailijakortissa lukee **nio (9)**."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "entrance B",
+                  "fi": "sisäänkäynti B"
+                }
+              }
+            }
+          }
+        },
+        "step.daily-timetable.three-door-numbers": {
+          "three-door-numbers": {
+            "text": {
+              "sv": "På denna gata, 2 är **två**, 3 är **tre**, och 4 är **fyra**. En skriftlig adress brukar ha siffror. Om någon ger numret med ord, måste du fortfarande hitta samma dörr.",
+              "fi": "Tällä kadulla 2 on **två**, 3 on **tre** ja 4 on **fyra**. Kirjallisessa osoitteessa on yleensä numeroita. Jos joku antaa numeron sanoilla, sinun on silti löydettävä sama ovi."
+            }
+          }
+        },
+        "step.daily-timetable.two-more-entrances": {
+          "two-more-entrances": {
+            "text": {
+              "sv": "Två andra byggnadsnummer är **sju** (7) och **tjugo** (20). För tillfället, känna igen dem på någon annans anteckningar.",
+              "fi": "Kaksi muuta rakennusnumeroa ovat **sju** (7) ja **tjugo** (20). Tunnista ne nyt jonkun muun ilmoituksessa."
+            }
+          }
+        },
+        "step.daily-timetable.two-initial-sounds": {
+          "two-initial-sounds": {
+            "text": {
+              "sv": "**Sju** och **tjugo** börjar med olika ljud. En inspelning kan låta dig höra sj-ljudet i första och tj-ljudet i andra. Du kan avsluta denna adressuppgift genom att läsa.",
+              "fi": "**Sju** ja **tjugo** alkavat eri äänistä. Äänitteen avulla voit kuulla sj-äänen ensimmäisessä ja tj-äänen toisessa. Voit suorittaa tämän osoitetehtävän lukemalla."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.daily-timetable.meet-your-guide": {
+          "instruction": {
+            "sv": "Din guide har anlänt. Fråga var de bor med hjälp av den bekanta korta frågan.",
+            "fi": "Oppaasi on saapunut. Kysy, missä he asuvat tutun lyhyen kysymyksen avulla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Din guide svarar **Jag bor i Lund**. Nu känner du till staden.",
+              "fi": "Oppaasi vastaa **Jag bor i Lund**. Tunnet kaupungin nyt."
+            },
+            "specific": {
+              "Vad heter du": {
+                "sv": "Fråga var de bor.",
+                "fi": "Kysy, missä he asuvat."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.distinguish-entrance": {
+          "instruction": {
+            "sv": "Läs **Storgatan 7 · Entré B · Rummet är där.** Vilken detalj tar dig till höger när du når byggnaden?",
+            "fi": "Lue **Storgatan 7 · Entré B · Rummet är där.** Mikä yksityiskohta vie oikeaan sisäänkäyntiin, kun saavut rakennukseen?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "B identifierar ingången vid nummer 7.",
+              "fi": "B tunnistaa sisäänkäynnin numerosta 7."
+            },
+            "specific": {
+              "a": {
+                "sv": "Det där kallar gatan.",
+                "fi": "Se nimeää kadun."
+              },
+              "b": {
+                "sv": "Där finns byggnaden på gatan.",
+                "fi": "Se paikantaa rakennuksen kadulla."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.locate-small-numbers": {
+          "instruction": {
+            "sv": "Matcha varje skrivet svenskt nummer med ett husnummer.",
+            "fi": "Täsmää jokainen kirjoitettu ruotsalainen numero rakennuksen numeroon."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ordet och dörrnumret identifierar samma byggnad.",
+              "fi": "Sana ja oven numero tunnistavat saman rakennuksen."
+            },
+            "notSure": {
+              "sv": "Du kan titta över det här och fortsätta.",
+              "fi": "Voit katsoa tämän läpi ja jatkaa."
+            }
+          }
+        },
+        "ex.daily-timetable.read-seventh-door": {
+          "instruction": {
+            "sv": "En guidetext **Storgatan sju**. Vilken dörr ska du använda?",
+            "fi": "Opastekstejä **Storgatan sju**. Mitä ovea kannattaa käyttää?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Både gatan och numret är överens.",
+              "fi": "Sekä katu että numero ovat samaa mieltä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Sju är 7.",
+                "fi": "Sju on 7-vuotias."
+              },
+              "b": {
+                "sv": "Kolla gatunamnet också.",
+                "fi": "Tarkista katunimikin."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.recognise-twenty": {
+          "instruction": {
+            "sv": "Nästa anteckning säger **Parkgatan tjugo**. Vilket bolag tillhör byggnaden?",
+            "fi": "Seuraavassa lapussa lukee **Parkgatan tjugo**. Mikä levy-yhtiö kuuluu rakennukseen?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Tjugo ger dig hus 20 på Parkgatan.",
+              "fi": "Tjugo antaa sinulle 20 rakennusta Parkgatanille."
+            },
+            "specific": {
+              "a": {
+                "sv": "Två är två.",
+                "fi": "Kaksi on två."
+              },
+              "c": {
+                "sv": "Numret stämmer, men gatan har förändrats.",
+                "fi": "Numero sopii, mutta katu on muuttunut."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.label-the-whole-address": {
+          "instruction": {
+            "sv": "Ett bildlexikon visar en hel postadress, inklusive gata och nummer. Ge den svenska etiketten en adress, med dess lilla ord för.",
+            "fi": "Kuvasanakirjassa on koko postiosoite, katu ja numero mukaan lukien. Anna ruotsalaiselle etiketille osoite, jolla on vain vähän sananvaltaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Adressen anger hela adressen.",
+              "fi": "Osoite nimeää koko osoitteen."
+            },
+            "specific": {
+              "En gata": {
+                "sv": "Det där är bara gatan.",
+                "fi": "Se nimeää vain kadun."
+              }
+            },
+            "near": {
+              "Address": {
+                "sv": "På svenska skriver man en adress med en d.",
+                "fi": "ruotsiksi kirjoita adressi yhdellä d:llä."
+              }
+            }
+          },
+          "cue": {
+            "english": "an address",
+            "finnish": "osoite",
+            "instructionEnglish": "A picture dictionary shows a whole mailing address, including the street and number. Give the Swedish label the cue, with its little word for “an”."
+          },
+          "cueInstruction": {
+            "sv": "En bildordbok visar hela postadressen, både gatan och numret. Skriv etiketten på svenska med obestämd artikel.",
+            "fi": "Kuvasanakirjassa näkyy koko postiosoite, katu ja talon numero. Kirjoita nimilappu ruotsiksi ja lisää epämääräinen artikkeli."
+          }
+        },
+        "ex.daily-timetable.label-the-street": {
+          "instruction": {
+            "sv": "En annan ingång visar en gata som löper förbi flera byggnader. Etikettera den på svenska.",
+            "fi": "Toisella sivulla näkyy katu, joka kulkee useiden rakennusten ohi. Merkitse se ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En gata märker gatan själv.",
+              "fi": "En gata merkitsee itse katua."
+            },
+            "specific": {
+              "En adress": {
+                "sv": "En adress skulle hitta en viss byggnad.",
+                "fi": "Osoite etsisi tietyn rakennuksen."
+              }
+            }
+          },
+          "cue": {
+            "english": "a street",
+            "finnish": "katu",
+            "instructionEnglish": "Another entry shows a street running past several buildings. Label it the cue in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Nästa bild visar en gata som passerar flera byggnader. Skriv etiketten på svenska.",
+            "fi": "Seuraavassa kuvassa katu kulkee usean rakennuksen ohi. Kirjoita kuvateksti ruotsiksi."
+          }
+        },
+        "ex.daily-timetable.relay-the-pair": {
+          "instruction": {
+            "sv": "En anteckning för två besökare ger hus 2 första och byggnad 4 andra. Skicka bara de två svenska talorden i den ordningen.",
+            "fi": "Kahdelle kävijälle tarkoitettu viesti antaa rakennuksen 2 ensin ja 4 toiseksi. Lähetä vain kaksi ruotsalaista numeroa siinä järjestyksessä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Besökarna har sina två byggnadsnummer i ordning.",
+              "fi": "Vierailijoiden kaksi rakennusnumeroa ovat kunnossa."
+            },
+            "specific": {
+              "Fyra två": {
+                "sv": "Det skickar den första besökaren till den andra byggnaden.",
+                "fi": "Se lähettää ensimmäisen vierailijan toiseen rakennukseen."
+              }
+            },
+            "near": {
+              "Tva": {
+                "sv": "Håll å i två.",
+                "fi": "Pidä tv:ssä."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.pass-the-new-address": {
+          "instruction": {
+            "sv": "Din kollega känner till gatunamnet men behöver fullständig adress. Ditt kort säger **Bergsgatan 3 · Entré A**. Skicka gatu- och byggnummer. Skriv numret med svenska ord så att de kan repetera det.",
+            "fi": "Kollegasi tietää kadun nimen, mutta tarvitsee koko osoitteen. Kortissasi lukee **Bergsgatan 3 · Entré A**. Lähetä katu ja rakennusnumero. Kirjoita numero ruotsinkielisinä, jotta he voivat harjoitella sitä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "De kan gå till rätt byggnad och säga dess nummer.",
+              "fi": "He voivat mennä oikeaan rakennukseen ja sanoa sen numeron."
+            },
+            "specific": {
+              "For the word practice, write tre. A": {
+                "sv": "Det märker ingången.",
+                "fi": "Se merkitsee sisääntulon."
+              }
+            },
+            "otherValidForm": {
+              "Bergsgatan 3": {
+                "sv": "Det är en giltig adress.",
+                "fi": "Se on pätevä osoite."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.daily-timetable.read-the-address": {
+          "[\"sv-adress-cec5c239\",\"en adress\",\"street address\"]": {
+            "sv": "gatuadress",
+            "fi": "katuosoite"
+          },
+          "[\"sv-gata-183cc4d0\",\"en gata\",\"street\"]": {
+            "sv": "gatan",
+            "fi": "katu"
+          }
+        },
+        "step.daily-timetable.three-door-numbers": {
+          "[\"sv-tva-e5d30d9a\",\"två\",\"two\"]": {
+            "sv": "två",
+            "fi": "kaksi"
+          },
+          "[\"sv-tre-fdab875f\",\"tre\",\"three\"]": {
+            "sv": "tre",
+            "fi": "kolme"
+          },
+          "[\"sv-fyra-2cad307b\",\"fyra\",\"four\"]": {
+            "sv": "fyra",
+            "fi": "neljä"
+          }
+        },
+        "step.daily-timetable.two-more-entrances": {
+          "[\"sv-sju-6594c307\",\"sju\",\"seven\"]": {
+            "sv": "sju",
+            "fi": "seitsemän"
+          },
+          "[\"sv-tjugo-96134bc0\",\"tjugo\",\"twenty\"]": {
+            "sv": "20 år",
+            "fi": "parikymppinen"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.daily-timetable.check-a-start-time": {
+      "title": {
+        "sv": "Kontrollera starttiden",
+        "fi": "Tarkista aloitusaika"
+      },
+      "objective": {
+        "sv": "Fråga när någon börjar och passerar den reviderade hela timmen.",
+        "fi": "Kysy milloin joku aloittaa ja siirtää uudistetun koko tunnin."
+      },
+      "completion": {
+        "sv": "Du övade på att be om en starttid och att ge en hel timme.",
+        "fi": "Harjoittelit starttiajan pyytämistä ja kokonaisen tunnin antamista."
+      },
+      "nextRetrieval": {
+        "sv": "Använd tiden i en rutin i 4.3. Halv timme tolkning återvänder med en morgon roster.",
+        "fi": "Käytä aika rutiinissa 4.3. Puolituntinen tulkinta palaa aamulistalla."
+      },
+      "blocks": {
+        "step.daily-timetable.ask-for-a-start": {
+          "ask-for-a-start": {
+            "text": {
+              "sv": "**En tid** är en tid, såsom en tid som avtalas för ett besök. **När börjar du?** betyder \"När börjar du?\" **När** frågar *när*. **Börjar** säger att det är början.",
+              "fi": "**En tid** on aika, kuten vierailulle sovittu aika. **När börjar du?** tarkoittaa milloin aloitat? **När** kysyy *milloin*. **Börjar** kertoo, että se on alku."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**En tid** is a time, such as a time agreed for a visit. **När börjar du?** means {{901}} **När** asks *when*. **Börjar** tells you it is the start.",
+                "sv": "**En tid** är en tid, såsom en tid avtalad för ett besök. **När börjar du?** betyder {{901}} **När** frågar *när*. **Börjar** säger att det är början.",
+                "fi": "**En tid** on aika, kuten vierailulle sovittu aika. **När börjar du?** tarkoittaa {{901}} **När** kysyy *milloin*. **Börjar** kertoo, että se on alku."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "When do you start?",
+                  "fi": "Milloin aloitat?"
+                }
+              }
+            }
+          }
+        },
+        "step.daily-timetable.give-the-whole-hour": {
+          "give-the-whole-hour": {
+            "text": {
+              "sv": "Morgonroten visar **07.00 → Klockan sju** och **08.00 → Klockan åtta**. **Klockan** introducerar klocktiden. Du läser *sju* på en dörr. Nu övar du på att skriva den för sju klockan. En hel eftermiddagstimme fungerar på samma sätt: 14.00 är **klockan två** när eftermiddagen förstås.",
+              "fi": "Aamun rota näyttää **07.00 → Klockan sju** ja **08.00 → Klockan åtta**. **Klockan** esittelee kellonajan. Ovella lukee *sju*. Harjoittele sen kirjoittamista seitsemältä. Koko iltapäivän tunti toimii samalla tavalla: 14.00 on **klockan två**, kun iltapäivä ymmärretään."
+            }
+          }
+        },
+        "step.daily-timetable.read-a-half-hour": {
+          "read-a-half-hour": {
+            "text": {
+              "sv": "Morgonklockan **08.30**. ** Halv nio** betyder halvvägs till nio, en halvtimme före den. Här ** nio** betyder nio. Klockan 08.30 ligger nio fortfarande framför dig. Du behöver bara förstå detta uttryck idag. Valfritt **Klockslag** visar två kvart om du behöver dem.",
+              "fi": "Aamukello **08.30**. **Halv nio** tarkoittaa puoliväliä yhdeksään, puoleen tuntiin ennen sitä. Tässä **nio** tarkoittaa yhdeksää. Kello 08.30 yhdeksän on yhä edessä. Tämän ilmaisun ymmärtäminen on tarpeen vain tänään. Vapaaehtoinen **Clock lookup** näyttää kaksi varttia, jos niitä tarvitsee."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.daily-timetable.change-to-seven": {
+          "instruction": {
+            "sv": "Värden ändrar en morgon start från åtta till sju. Ändra bara timmen i svaret. Använd det medföljande ordet sju.",
+            "fi": "Isäntä vaihtaa aamun kahdeksasta seitsemään. Vaihda vain vastaustunti. Käytä toimitettua sanaa sju."
+          },
+          "preserve": {
+            "sv": "Behåll Klockan och byt tid.",
+            "fi": "Pidä Klockan ja vaihda aikaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Sju fyller nu timtiden.",
+              "fi": "Sju täyttää nyt tunnin lähtöruudun."
+            },
+            "specific": {
+              "Klockan åtta": {
+                "sv": "Det ger den gamla tiden. Använd sju för sju.",
+                "fi": "Käytä sjua seitsemällä."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.read-the-afternoon-rota": {
+          "instruction": {
+            "sv": "Alla möten är på eftermiddagen. Matcha varje skriftlig start på sin klocka.",
+            "fi": "Kaikki tapaamiset ovat iltapäivällä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Två, tre och fyra faller efter tolv på denna rota.",
+              "fi": "Kaksi, kolme ja neljä putoavat keskipäivän jälkeen tällä rotalla."
+            },
+            "notSure": {
+              "sv": "Du kan titta över det här och fortsätta.",
+              "fi": "Voit katsoa tämän läpi ja jatkaa."
+            }
+          },
+          "pairs": {
+            "a": {
+              "feedback": {
+                "sv": "På eftermiddagen fyra är 16.00.",
+                "fi": "Iltapäivällä kello on 16.00."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.build-the-time-question": {
+          "instruction": {
+            "sv": "Ta reda på när din kollega börjar.",
+            "fi": "Ota selvää, milloin kollegasi aloittaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "När begär den saknade tiden.",
+              "fi": "När pyytää puuttuvaa aikaa."
+            },
+            "other": {
+              "sv": "Efter När, sätt handlingen börjar framför personen du.",
+              "fi": "Närhin jälkeen laita toimintabörjari henkilön edelle."
+            }
+          }
+        },
+        "ex.daily-timetable.write-seven": {
+          "instruction": {
+            "sv": "En annan morgonleverans är kl. 07.00. Ge tid med svenska ord med klockuttrycket.",
+            "fi": "Eri aamutoimitus on kello 07.00. Anna kellon ilmauksella aikaa ruotsinkielisille sanoille."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Sju gör nu arbetet av ett nummer som du kan leverera.",
+              "fi": "Sju tekee nyt joukon työtä, jonka voit toimittaa."
+            },
+            "specific": {
+              "Spell it with sju. Tjugo": {
+                "sv": "Det skulle vara tjugo.",
+                "fi": "Se olisi 20."
+              }
+            },
+            "otherValidForm": {
+              "07.00": {
+                "sv": "Timmen är rätt.",
+                "fi": "Tunti on oikea."
+              },
+              "7": {
+                "sv": "Timmen är rätt.",
+                "fi": "Tunti on oikea."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.choose-the-updated-clock": {
+          "instruction": {
+            "sv": "En morgonnot ger den nya tiden endast i ord: ** Halv nio**. Välj den reviderade klockan.",
+            "fi": "Aamun viesti antaa uuden ajan vain sanoilla: **halv nio**. Valitse tarkistettu kello."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den annalkande timmen är nio, så det är 08.30.",
+              "fi": "Lähestyvä tunti on yhdeksän, joten kello on 08.30."
+            },
+            "specific": {
+              "a": {
+                "sv": "Klockan 09.30 blir det tio.",
+                "fi": "Kello 9.30 lähestyvä tunti olisi kymmenen."
+              },
+              "c": {
+                "sv": "Halv sätter tiden en halvtimme tidigare.",
+                "fi": "Halv laittaa aikaa puoli tuntia aiemmin."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.read-the-booking-slip": {
+          "instruction": {
+            "sv": "Det står **en tid**. Vilken typ av information hör hemma i det fältet?",
+            "fi": "Lapussa lukee **en tid**. Millaisia tietoja tällä alalla on?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Ett gatunamn",
+              "fi": "Kadun nimi"
+            },
+            "b": {
+              "sv": "En persons namn",
+              "fi": "Henkilönimi"
+            },
+            "c": {
+              "sv": "En tid för att boka tid",
+              "fi": "Ajanvaraus"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En tid hör hemma på denna linje.",
+              "fi": "Aika kuuluu tähän linjaan."
+            },
+            "notSure": {
+              "sv": "En tid för att boka tid",
+              "fi": "Ajanvaraus"
+            },
+            "specific": {
+              "a": {
+                "sv": "En adress eller namn passar ett annat fält.",
+                "fi": "Osoite tai nimi sopii eri kentälle."
+              },
+              "b": {
+                "sv": "En adress eller namn passar ett annat fält.",
+                "fi": "Osoite tai nimi sopii eri kentälle."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.ask-to-repeat-a-time": {
+          "instruction": {
+            "sv": "Den sista delen av ett skriftligt meddelande inte komma igenom. Be för tiden igen med en bekant upprepa begäran.",
+            "fi": "Kirjallisen viestin viimeinen osa ei tullut perille. Pyydä aikaa uudestaan tutulla uusintapyynnöllä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du kan fråga igen innan du går med på en tid.",
+              "fi": "Voit kysyä uudelleen ennen kuin suostut."
+            },
+            "specific": {
+              "Hur stavas det": {
+                "sv": "Det frågar hur något stavas.",
+                "fi": "Se kysyy, miten jokin kirjoitetaan."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.ask-the-next-worker": {
+          "instruction": {
+            "sv": "En annan kollega har lagt ner sin adress men lämnat sin starttid tom. Fråga dem direkt när de börjar.",
+            "fi": "Toinen kollega on laittanut osoitteensa muistiin, mutta jättänyt aloitusajan tyhjäksi. Kysy heti, kun he aloittavat."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "De kan leverera den saknade starttiden.",
+              "fi": "He voivat toimittaa puuttuvan aloitusajan."
+            },
+            "specific": {
+              "Var bor du": {
+                "sv": "Du har redan adressen.",
+                "fi": "Sinulla on jo osoite."
+              },
+              "Börjar du": {
+                "sv": "Fråga om tiden med när.",
+                "fi": "Kysy aikaa närhen kanssa."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.send-the-revised-hour": {
+          "instruction": {
+            "sv": "Ditt morgonskift har flyttat från 07.00 till **08.00**. Koordinatorn vet att det är på morgonen. Svara med svenska ord med den nya hela timmen.",
+            "fi": "Aamuvuorosi on siirtynyt 07.00:sta **08.00:een. Koordinaattori tietää, että se on aamuisin. Vastaa ruotsinkielisillä sanoilla uudella koko tunnilla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Koordinatorn har nu den reviderade timmen.",
+              "fi": "Koordinaattorilla on nyt tarkistettu tunti."
+            },
+            "specific": {
+              "Klockan sju": {
+                "sv": "Det var förr i tiden.",
+                "fi": "Se oli vanhaa aikaa."
+              }
+            },
+            "otherValidForm": {
+              "08.00": {
+                "sv": "Tid förmedlad i figurer. Försök med vada för ordet.",
+                "fi": "Ajankulkua luvuissa. Kokeile sanaa åtta."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.daily-timetable.ask-for-a-start": {
+          "[\"phrase.ask-when-someone-starts\",\"När börjar du?\",\"When do you start?\"]": {
+            "sv": "När börjar du?",
+            "fi": "Milloin aloitat?"
+          },
+          "[\"sv-nar-baffc85c\",\"när\",\"when, asking for a time\"]": {
+            "sv": "när, ber om en tid",
+            "fi": "milloin, pyytää aikaa"
+          },
+          "[\"sv-borja-2d5d6de8\",\"börjar\",\"to start an activity or shift\"]": {
+            "sv": "att starta en aktivitet eller skift",
+            "fi": "aktiivisuus tai työvuoron aloittaminen"
+          },
+          "[\"sv-tid-417847e0\",\"en tid\",\"an appointment time or time slot\"]": {
+            "sv": "en tid eller en tid för möten",
+            "fi": "ajanvarausaika tai -aika"
+          }
+        },
+        "step.daily-timetable.give-the-whole-hour": {
+          "[\"phrase.give-a-whole-hour\",\"Klockan åtta.\",\"At eight o’clock.\"]": {
+            "sv": "Klockan åtta.",
+            "fi": "Kahdeksalta."
+          },
+          "[\"sv-klocka-890ad54d\",\"klockan\",\"clock, in an expression giving the hour\"]": {
+            "sv": "klocka, i ett uttryck som ger timmen",
+            "fi": "kello, ilmauksella, joka antaa tunnin"
+          },
+          "[\"sv-sju-6594c307\",\"sju\",\"seven\"]": {
+            "sv": "sju",
+            "fi": "seitsemän"
+          },
+          "[\"sv-atta-6a283b63\",\"åtta\",\"eight\"]": {
+            "sv": "åtta",
+            "fi": "kahdeksan"
+          }
+        },
+        "step.daily-timetable.read-a-half-hour": {
+          "[\"sv-halv-49dcc550\",\"halv\",\"half, in telling the time before the named hour\"]": {
+            "sv": "hälften, genom att berätta tiden före namngivna timme",
+            "fi": "Puolet, kertoen aikaa ennen nimettyä tuntia"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.daily-timetable.describe-a-routine": {
+      "title": {
+        "sv": "Säg när din arbetsdag börjar",
+        "fi": "Sano, kun työpäiväsi alkaa"
+      },
+      "objective": {
+        "sv": "Ge en kollega en exakt replik om din vanliga dag.",
+        "fi": "Anna kollegalle yksi tarkka linja normaalista päivästäsi."
+      },
+      "completion": {
+        "sv": "Du tränade på att beskriva en arbetsplats och en starttid.",
+        "fi": "Harjoittelit työpaikan ja aloitusajan kuvaamista."
+      },
+      "nextRetrieval": {
+        "sv": "Flytta samma rutin under sin tid i 4.4. Håll läser mottaglig till 6.1.",
+        "fi": "Samaa rutiinia jatketaan ajassa 4.4. Pidä läser vastaanottavaisena 6.1. asti."
+      },
+      "blocks": {
+        "step.daily-timetable.read-the-home-rota": {
+          "read-the-home-rota": {
+            "text": {
+              "sv": "**Jag jobbar hemma** betyder att jag jobbar hemma. **Hon jobbar hemma** säger samma sak om henne. **Hon läser hemma** betyder att hon läser hemma. **En lektion** är en lektion. Någon kan också ha en lektion hemma. **Jag bor i Lund och jobbar hemma** berättar både var jag bor och var jag arbetar.",
+              "fi": "**Jag jobbar hemma** tarkoittaa, että olen töissä kotona. **Hon jobbar hemma** sanoo hänestä samaa. **Hon läser hemma** tarkoittaa, että hän lukee kotona. **En lektion** on opetus. Joku voi oppia kotonakin. **Jag bor i Lund och jobbar hemma** kertoo sekä missä asun että missä työskentelen."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Jag jobbar hemma** means {{901}} . **Hon jobbar hemma** says the same about her. **Hon läser hemma** means {{902}} . **En lektion** is a lesson. Someone can have a lesson at home, too. **Jag bor i Lund och jobbar hemma** tells you both where I live and where I work.",
+                "sv": "**Jag jobbar hemma** betyder {{901}} . **Hon jobbar hemma** säger samma sak om henne. **Hon läser hemma** betyder {{902}} . **En lektion** är en lektion. Någon kan också få en lektion hemma. **Jag bor i Lund och jobbar hemma** berättar var jag bor och var jag arbetar.",
+                "fi": "**Jag jobbar hemma** tarkoittaa {{901}} . **Hon jobbar hemma** sanoo hänestä samaa. **Hon läser hemma** tarkoittaa {{902}} . **En lektion** on opetus. Joku voi oppia myös kotonaan. **Jag bor i Lund och jobbar hemma** kertoo, missä asun ja missä työskentelen."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "I work at home",
+                  "fi": "Olen töissä kotona."
+                },
+                "902": {
+                  "en": "She reads at home",
+                  "fi": "Hän lukee kotona"
+                }
+              }
+            }
+          }
+        },
+        "step.daily-timetable.start-with-the-person": {
+          "start-with-the-person": {
+            "text": {
+              "sv": "**Jag börjar klockan åtta.** och jag börjar kl. 8. på att hålla personen först i denna dagboksrad. **Hon börjar klockan sju.** Hon börjar kl. 7. på verbet stannar **börjar**.",
+              "fi": "**Jag börjar klockan åtta.** Aloitan kahdeksalta.Pidä henkilö ensimmäisenä tässä päiväkirjassa. **Hon börjar klockan sju.** «Hän aloittaa seitsemältä. **börjar**."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Jag börjar klockan åtta.** {{901}} Keep the person first in this diary line. **Hon börjar klockan sju.** {{902}} The verb stays **börjar**.",
+                "sv": "**Jag börjar klockan åtta.** {{901}} Håll personen först i denna dagboksrad. **Hon börjar klockan sju.** {{902}} verbet stannar **börjar**.",
+                "fi": "**Jag börjar klockan åtta.** {{901}} Pidä henkilö ensimmäisenä tässä päiväkirjassa. **Hon börjar klockan sju.** {{902}} Verbi pysyy **börjar**."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "I start at eight.",
+                  "fi": "Aloitan kahdeksalta."
+                },
+                "902": {
+                  "en": "She starts at seven.",
+                  "fi": "Hän aloittaa seitsemältä."
+                }
+              }
+            }
+          }
+        },
+        "step.daily-timetable.walk-in-the-morning": {
+          "walk-in-the-morning": {
+            "text": {
+              "sv": "**En morgon** betyder \"en morgon\". **På morgonen** betyder \"en morgon\". Lär dig att hela tidsgruppen tillsammans. **Jag går till jobbet på morgonen** betyder \"jag går till jobbet på morgonen\". I detta gående meddelande **går** betyder \"walk\". Håll **till jobb** (att arbeta) levereras.",
+              "fi": "**En morgon** tarkoittaa aamua. **På morgonen** tarkoittaa aamua. Opi, että koko ajan ryhmä yhdessä. **Jag går till jobbet på morgonen** tarkoittaa, että kävelen töihin aamuun. Tässä kävelyviestissä **går** tarkoittaa kävelyä. Pidä **työpanos** (työpanos) toimitettuna."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**En morgon** means {{901}} . **På morgonen** means {{902}} . Learn that whole time group together. **Jag går till jobbet på morgonen** means {{903}} . In this walking message **går** means {{904}} . Keep **till jobbet** ( {{905}} ) supplied.",
+                "sv": "**En morgon** betyder {{901}} . **På morgonen** betyder {{902}} . Lär dig att hela tidsgruppen tillsammans. **Jag går till jobbet på morgonen** betyder {{903}} . I detta vandrande meddelande **går** betyder {{904}} . Behåll **till jobb** ( {{905}} ) tillhandahållet.",
+                "fi": "**En morgon** tarkoittaa {{901}} . **På morgonen** tarkoittaa {{902}} . Opi, että koko ajan ryhmä yhdessä. **Jag går till jobbet på morgonen** tarkoittaa {{903}} . Tässä kävelyviestissä **går** tarkoittaa {{904}} . Pidä **työpanos** ( {{905}} ) toimitettuna."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "a morning",
+                  "fi": "aamupala"
+                },
+                "902": {
+                  "en": "in the morning",
+                  "fi": "aamulla"
+                },
+                "903": {
+                  "en": "I walk to work in the morning",
+                  "fi": "Kävelen aamulla töihin"
+                },
+                "904": {
+                  "en": "walk",
+                  "fi": "kävele"
+                },
+                "905": {
+                  "en": "to work",
+                  "fi": "töihin"
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.daily-timetable.identify-a-reader": {
+          "instruction": {
+            "sv": "Två personer är hemma. Lo skriver **Jag jobbar hemma**. Liv skriver **Jag läser hemma**. Vem säger att de läser?",
+            "fi": "Lo kirjoittaa **Jag jobbar hemma**. Liv kirjoittaa **Jag läser hemma**. Kuka sanoo lukevansa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Läser är ledtråden i Livs not.",
+              "fi": "Läser on vihje Livésin tiedotteessa."
+            },
+            "specific": {
+              "b": {
+                "sv": "Jobbar säger Lo fungerar. Platsen är densamma.",
+                "fi": "Jobbar kertoo Lon työskentelevän. Sijainti on sama."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.choose-the-course-entry": {
+          "instruction": {
+            "sv": "Kvällskursen dagbok har raden **En lektion · halv nio**. Vilken påminnelse hör till den? Sessionen är på kvällen.",
+            "fi": "Iltapäivän päiväkirjassa on rivi **En lektion · halv nio**. Mikä muistutus siihen kuuluu? Sessio on illalla."
+          },
+          "choices": {
+            "a": {
+              "sv": "En lektion kl. 20.30.",
+              "fi": "Opetus kello 20.30"
+            },
+            "b": {
+              "sv": "Arbete vid 20.30.",
+              "fi": "Työ kello 20.30"
+            },
+            "c": {
+              "sv": "En lektion kl. 21.30.",
+              "fi": "Opetus kello 21.30"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det här är en lektion, en halvtimme före nio på kvällen.",
+              "fi": "Tämä on oppitunti puoli tuntia ennen yhdeksää illalla."
+            },
+            "notSure": {
+              "sv": "En lektion kl. 20.30.",
+              "fi": "Opetus kello 20.30"
+            },
+            "specific": {
+              "b": {
+                "sv": "En lektion är en läxa.",
+                "fi": "Leikkaus on opetus."
+              },
+              "c": {
+                "sv": "Halv nio pekar till 20.30 i kväll.",
+                "fi": "Halv nio -pisteet kello 20.30 tänä iltana."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.put-a-home-day-together": {
+          "instruction": {
+            "sv": "Skriv hemarbetarens dagbokslinje med talaren först.",
+            "fi": "Kirjoita ensin kotityöntekijän päiväkirjalinja puhujan kanssa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Säg först vem, sedan vad de gör, sedan var.",
+              "fi": "Ensin sanotaan kuka, sitten mitä he tekevät, sitten missä."
+            },
+            "other": {
+              "sv": "Hemma ger platsen. Lägg den efter jobbar i denna person-första post.",
+              "fi": "Hemma antaa paikan. Laita se jobbar:n jälkeen tähän henkilökohtaiseen ensimmäiseen merkintään."
+            }
+          }
+        },
+        "ex.daily-timetable.another-person-at-home": {
+          "instruction": {
+            "sv": "Rota handlar om henne nu. Behåll samma arbete och plats. Börja med..",
+            "fi": "Rota on nyt hänestä kiinni. Pidä sama työ ja paikka."
+          },
+          "preserve": {
+            "sv": "Behåll samma arbete och plats.",
+            "fi": "Pidä sama työ ja paikka."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Personen förändras och jobbar förblir densamma.",
+              "fi": "Henkilö vaihtuu ja jobbar pysyy samana."
+            },
+            "specific": {
+              "Hon jobba": {
+                "sv": "Använd samma formulär, jobbar.",
+                "fi": "Käytä samaa nykymuotoa jobbar."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.label-the-morning": {
+          "instruction": {
+            "sv": "Din dagbok har en bild av soluppgången för en ny del-av-dag post. Etikettera det på morgonen med hjälp av substantivet med sin artikel.",
+            "fi": "Päiväkirjassasi on kuva auringonnoususta uutta osapäivämerkintää varten. Merkitse se aamuksi käyttäen substantiivia artikkelillaan."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "På morgondagen namnges en morgon.",
+              "fi": "Morgon-nimiä eräänä aamuna."
+            },
+            "specific": {
+              "På morgonen": {
+                "sv": "Det ger när något händer. substantivet är en morgon.",
+                "fi": "Kun jotain tapahtuu, substantiivi on morgon."
+              }
+            }
+          },
+          "cue": {
+            "english": "a morning",
+            "finnish": "aamu",
+            "instructionEnglish": "Your diary has a picture of sunrise for a new part-of-day entry. Label it the cue using the noun with its article."
+          },
+          "cueInstruction": {
+            "sv": "I dagboken finns en bild av soluppgången. Skriv substantivet med obestämd artikel enligt ledtråden.",
+            "fi": "Päiväkirjassa on kuva auringonnoususta. Kirjoita vihjeen substantiivi ja lisää epämääräinen artikkeli."
+          }
+        },
+        "ex.daily-timetable.walk-to-the-shift": {
+          "instruction": {
+            "sv": "Du går till jobbet. Fyll i din person-första anteckning med den enda saknade åtgärden: **Jag ___ till jobbet.** Här *till jobb* levereras som arbetsuppgift.",
+            "fi": "Voit kävellä töihin. Täydennä henkilö-ensihuomautuksesi yhdellä kadonneella toimella: **Jag ___ till jobbet.** Tässä *till jobbet* toimitetaan työnhakuna."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Går ger resan till fots i denna not.",
+              "fi": "Går antaa matkan jalkaisin tässä viestissä."
+            },
+            "specific": {
+              "Gå": {
+                "sv": "För åtgärden i detta uttalande används går.",
+                "fi": "Tämän lausunnon yhteydessä käytetään kohtaa går."
+              },
+              "Jobbar": {
+                "sv": "Du beskriver promenaden där.",
+                "fi": "Kuvailette kävelyä."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.give-the-work-location": {
+          "instruction": {
+            "sv": "En kollega tror att du jobbar på centret. Skicka ett kort person-först uttalande säger att du arbetar hemma.",
+            "fi": "Kollegan mielestä olet töissä keskuksessa. Lähetä ensin lyhyt henkilölausunto, jossa kerrotaan, että olet töissä kotona."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Din kollega vet var du jobbar.",
+              "fi": "Kollegasi tietää, missä olet töissä."
+            },
+            "specific": {
+              "Jag läser hemma": {
+                "sv": "Det står att du läser hemma.",
+                "fi": "Sen mukaan luet kotona."
+              },
+              "Hem": {
+                "sv": "Använd Hemma för att vara hemma.",
+                "fi": "Käytä hemmaa kotona oloon."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.send-the-evening-start": {
+          "instruction": {
+            "sv": "Du fyller i en ny kursdagbok. Din kvällskurs börjar kl. **19.00**. Skriv en mening som börjar med “I” och ger din egen starttid med svenska ord.",
+            "fi": "Täytät uuden kurssipäiväkirjan. Iltakurssi alkaa **19.00**. Kirjoita yksi lause, joka alkaa “I”:lla ja antaa oman aloitusajan ruotsinkielisin sanoin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Läsaren kan sätta din start i kvällsdagboken.",
+              "fi": "Lukija voi laittaa aloituksesi iltapäiväkirjaan."
+            },
+            "specific": {
+              "Klockan sju": {
+                "sv": "Det ger en timme.",
+                "fi": "Siinä on tunti aikaa."
+              },
+              "For the diary, include who starts. Jag jobbar": {
+                "sv": "Frågan är när du börjar.",
+                "fi": "Kysymys kuuluukin, milloin aloitat."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        }
+      },
+      "senses": {
+        "step.daily-timetable.read-the-home-rota": {
+          "[\"sv-jobba-c1819b20\",\"jobbar\",\"to work, at one's job\"]": {
+            "sv": "för att arbeta, på sitt jobb",
+            "fi": "Töihin, omaan työhön"
+          },
+          "[\"sv-hemma-10a61d0c\",\"hemma\",\"at home\"]": {
+            "sv": "hemma",
+            "fi": "kotona"
+          },
+          "[\"sv-lasa-a5bf0e46\",\"läser\",\"to read for leisure\"]": {
+            "sv": "att läsa för fritid",
+            "fi": "lue vapaa-ajalle"
+          },
+          "[\"sv-lektion-a435cf66\",\"en lektion\",\"class session\"]": {
+            "sv": "Klasssession",
+            "fi": "Luokkakokous"
+          }
+        },
+        "step.daily-timetable.start-with-the-person": {
+          "[\"grammar.subject-first-routine\",\"Jag börjar klockan åtta.\",\"Starting a routine statement with the person\"]": {
+            "sv": "Starta ett rutinmässigt uttalande med personen",
+            "fi": "Rutiinilausunnon aloittaminen henkilön kanssa"
+          }
+        },
+        "step.daily-timetable.walk-in-the-morning": {
+          "[\"sv-morgon-fc9ee3ec\",\"en morgon\",\"morning\"]": {
+            "sv": "morgon",
+            "fi": "aamu"
+          },
+          "[\"sv-ga-0dffbd99\",\"går\",\"to walk to a place\"]": {
+            "sv": "att gå till en plats",
+            "fi": "Kävelypaikka"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.daily-timetable.lead-with-the-time": {
+      "title": {
+        "sv": "Sätt en händelse under sin tid",
+        "fi": "Laita tapahtuma aikansa alle"
+      },
+      "objective": {
+        "sv": "Skriv ett schema som leder med tiden och ändå berättar vem som gör vad.",
+        "fi": "Kirjoita aikataulumerkintä, joka johtaa ajan myötä ja kertoo silti, kuka tekee mitäkin."
+      },
+      "completion": {
+        "sv": "Du övade på att sätta en tid först i ett schema.",
+        "fi": "Harjoittelitte ajan laittamista ensimmäiseksi aikataulussa."
+      },
+      "nextRetrieval": {
+        "sv": "Kontrollera om detta utan brickor efter ankomst lektionen, sedan med en daterad tidigare händelse i Enhet 7.",
+        "fi": "Tarkista tämä uudelleen ilman laattoja saapumistunnin jälkeen, sitten päivätyllä aiemmalla tapahtumalla yksikössä 7."
+      },
+      "blocks": {
+        "step.daily-timetable.time-takes-one-place": {
+          "time-takes-one-place": {
+            "text": {
+              "sv": "**Jag | börjar | klockan åtta.** och jag börjar klockan åtta., På en tidtabell kan du leda med tiden: **Klockan åtta | börjar | jag.** Den första gruppen svarar på när? och båda orden fyller ett ställe. **Börjar**, verbet som berättar vad som händer, kommer nästa. Sedan kommer **jag**, personen. De två raderna ger samma nyheter. Detta mönster kallas **V2**: verbet tar andra plats i denna typ av uttalande. Räkna hela öppningen som en grupp, även när det har flera ord.",
+              "fi": "**Jag | börjar | klockan åtta.** Aloitan kahdeksalta.Aikataululla voit johtaa: **Klockan åtta | börjar | jag.** Ensimmäinen ryhmä vastaa: milloin? Molemmat sanat täyttävät yhden paikan. **Börjar** Seuraavaksi tulee verbi, joka kertoo, mitä tapahtuu. **jag**, henkilö. Nämä kaksi riviä kertovat saman uutisen. Tätä kaavaa kutsutaan **V2**: verbi ottaa toisen sijan tällaisessa lausunnossa. Laske koko avaus yhtenä ryhmänä, vaikka siinä olisikin useita sanoja."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Jag | börjar | klockan åtta.** {{901}} On a timetable you can lead with the time: **Klockan åtta | börjar | jag.** The first group answers {{902}} Both words fill one place. **Börjar**, the verb that tells what happens, comes next. Then comes **jag**, the person. The two lines give the same news. This pattern is called **V2**: the verb takes the second place in this kind of statement. Count the whole opening as one group, even when it has several words.",
+                "sv": "**Jag | börjar | klockan åtta.** {{901}} På en tidtabell kan du leda med tiden: **Klockan åtta | börjar | jag.** Den första gruppen svarar {{902}} Båda orden fyller en plats. **Börjar**, verbet som berättar vad som händer, kommer nästa. Sedan kommer **jag**, personen. De två raderna ger samma nyheter. Detta mönster kallas **V2**: verbet tar den andra platsen i denna typ av uttalande. Räkna hela öppningen som en grupp, även när det har flera ord.",
+                "fi": "**Jag | börjar | klockan åtta.** {{901}} Aikataululla voit johtaa aikaa: **Klockan åtta | börjar | jag.** Ensimmäinen ryhmä vastaa {{902}} Molemmat sanat täyttävät yhden paikan. **Börjar**, verbi, joka kertoo, mitä tapahtuu, tulee seuraavaksi. Sitten tulee **jag**, henkilö. Nämä kaksi riviä antavat samat uutiset. Tätä kaavaa kutsutaan **V2**: verbi ottaa toisen sijan tällaisessa lausunnossa. Laske koko avaus yhdeksi ryhmäksi, vaikka siinä olisi useita sanoja."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "I start at eight.",
+                  "fi": "Aloitan kahdeksalta."
+                },
+                "902": {
+                  "en": "when?",
+                  "fi": "Milloin?"
+                }
+              }
+            }
+          }
+        },
+        "step.daily-timetable.start-versus-finish": {
+          "start-versus-finish": {
+            "text": {
+              "sv": "**Nio** är 9. **Jag slutar klockan nio** betyder att jag slutar kl. 9. **Jag börjar** ger start och **jag slutar** ger slut. En kollega skriver **Jag slutar sent** (jag slutar sent).",
+              "fi": "**Nio** on 9. **Jag slutar klockan nio** tarkoittaa, että lopetan yhdeksältä. **Jag börjar** antaa alun ja **jag slutar** antaa lopun. Kollega kirjoittaa **Jag slutar sent** (minä lopetan myöhään)."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Nio** is 9. **Jag slutar klockan nio** means {{901}} . **Jag börjar** gives the start and **jag slutar** gives the finish. A colleague writes **Jag slutar sent** ( {{902}} ).",
+                "sv": "**Nio** är 9. **Jag slutar klockan nio** betyder {{901}} . **Jag börjar** ger start och **jag slutar** ger slut. En kollega skriver **Jag slutar sent** ( {{902}} ).",
+                "fi": "**Nio** on 9. **Jag slutar klockan nio** tarkoittaa {{901}} . **Jag börjar** aloittaa ja **jag slutar** lopettaa. Kollega kirjoittaa **Jag slutar sent** ( {{902}} )."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "I finish at nine",
+                  "fi": "Lopetan yhdeksältä."
+                },
+                "902": {
+                  "en": "I finish late",
+                  "fi": "Olen myöhässä."
+                }
+              }
+            }
+          }
+        },
+        "step.daily-timetable.a-morning-group": {
+          "a-morning-group": {
+            "text": {
+              "sv": "Samma mönster fungerar med den tidsgrupp du träffade i dagboken. **Jag jobbar på morgonen. → På morgonen | jobbar | jag.** på morgonen arbetar jag... Håll **på morgonen** tillsammans. En vandrare skriver **Klockan sju går jag till jobbet** (. Vid sju går jag till jobbet ). Du kan pausa här innan du skriver en egen rad.",
+              "fi": "Sama malli toimii aikaryhmän kanssa, jonka tapasit päiväkirjassa. **Jag jobbar på morgonen. → På morgonen | jobbar | jag.** «Aamulla teen töitä. **på morgonen** yhdessä. Kävelijä kirjoittaa **Klockan sju går jag till jobbet** (A at seitsemän kävelen töihin). Voit pysähtyä tähän ennen kuin kirjoitat oman rivisi."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "The same pattern works with the time group you met in the diary. **Jag jobbar på morgonen. → På morgonen | jobbar | jag.** {{901}} Keep **på morgonen** together. A walker writes **Klockan sju går jag till jobbet** ( {{902}} ). You can pause here before writing a line of your own.",
+                "sv": "Samma mönster fungerar med den tidsgrupp du träffade i dagboken. **Jag jobbar på morgonen. → På morgonen | jobbar | jag.** {{901}} Håll ihop **på morgonen**. En gångare skriver **Klockan sju går jag till jobbet** ( {{902}} ). Du kan pausa här innan du skriver en egen rad.",
+                "fi": "Sama malli sopii aikaryhmään, jonka tapasit päiväkirjassa. **Jag jobbar på morgonen. → På morgonen | jobbar | jag.** {{901}} Pidä **på morgonen** koossa. Kävelijä kirjoittaa **Klockan sju går jag till jobbet** ( {{902}} ). Voit pysähtyä tähän ennen kuin kirjoitat oman rivisi."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "In the morning I work.",
+                  "fi": "Aamulla teen töitä."
+                },
+                "902": {
+                  "en": "At seven I walk to work",
+                  "fi": "Seitsemän maissa kävelen töihin"
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.daily-timetable.retrieve-the-person-first-line": {
+          "instruction": {
+            "sv": "Morgonskift kl. 08.00. Ge din start som en svensk mening, med början med “I”. Skriv timmen i ord.",
+            "fi": "Aamuvuoro kello 08.00. Aloita ruotsinkielisenä lauseena alkaen “I”. Kirjoita tunti sanoilla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Personen kommer först i din rutinlinje.",
+              "fi": "Hän on ensimmäinen rutiinilinjallasi."
+            },
+            "specific": {
+              "Klockan åtta": {
+                "sv": "Lägg till person och handling för denna dagboksrad.",
+                "fi": "Lisää henkilö ja toimi tälle päiväkirjalle."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.daily-timetable.move-the-whole-time": {
+          "instruction": {
+            "sv": "Arkivera posten under sin tid. Flytta hela öppningen tillsammans.",
+            "fi": "Arkistoi merkintä sen ajan alle. Siirrä koko avaus yhdessä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "[Klockan åtta] [örjar] [jag] ger tid, handling, person.",
+              "fi": "[Klockan åtta] [börjar] [jag] antaa aikaa, toimintaa, henkilöä."
+            },
+            "specific": {
+              "[\"tile-2\",\"tile-1\",\"tile-3\"]": {
+                "sv": "Hela tiden är redan först. Sätt Börjar direkt efter det.",
+                "fi": "Koko aika on jo ensimmäinen. Laita börjari heti perään."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.interpret-the-finish": {
+          "instruction": {
+            "sv": "Läs **Hon slutar sent**. Vilken detalj kan du ange nu?",
+            "fi": "Lue **Hon slutar sent**. Minkä yksityiskohdan voit nyt kirjoittaa?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Hon börjar vid nio.",
+              "fi": "Hän aloittaa yhdeksältä."
+            },
+            "c": {
+              "sv": "Hon börjar sent.",
+              "fi": "Hän aloittaa myöhään"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Slutar ger finish och skickas innebär sent.",
+              "fi": "Slutar antaa viimeistelyn ja lähettää tarkoittaa myöhässä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Ingen exakt timme dyker upp.",
+                "fi": "Tarkkaa tuntia ei näy."
+              },
+              "c": {
+                "sv": "Börjar skulle börja.",
+                "fi": "Börjar antaisi aloituksen."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.give-the-finish-hour": {
+          "instruction": {
+            "sv": "Klassen slutar kl 09.00. Ange det svenska talordet för måltiden.",
+            "fi": "Kurssi päättyy kello 9.00. Toimita ruotsinkielinen numerosana lopputuntia varten."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du kan ge nio ord nu.",
+              "fi": "Voit nyt antaa yhdeksän sanoin."
+            },
+            "specific": {
+              "Halv nio": {
+                "sv": "Det är en halvtimme tidigare.",
+                "fi": "Tämä tapahtui puoli tuntia aiemmin."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.file-her-start": {
+          "instruction": {
+            "sv": "En kollega börjar vid sju. Skriv om sin dagbok mening med hela sin tid uttryck först.",
+            "fi": "Kollega aloittaa seitsemältä ja kirjoittaa päiväkirjalauseensa uudelleen koko ajan ensin."
+          },
+          "preserve": {
+            "sv": "Behåll start, timme och person.",
+            "fi": "Pidä alku, tunti ja henkilö."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hon rör sig efter Börjar när tiden kommer först.",
+              "fi": "Hon liikkuu börjarin perässä, kun aika tulee ensin."
+            },
+            "specific": {
+              "Klockan sju hon börjar": {
+                "sv": "- Det är inte sant.",
+                "fi": "[Klockan sju] [börjar] [hon]."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.place-a-morning-routine": {
+          "instruction": {
+            "sv": "Led med morgonen och säg att hon jobbar hemma.",
+            "fi": "Johda aamua ja sano, että hän työskentelee kotona."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Tidsgruppen följs av jobbar och sedan av honung.",
+              "fi": "Aikaryhmää seuraavat jobbar ja sen jälkeen hon."
+            },
+            "specific": {
+              "[\"tile-3\",\"tile-2\",\"tile-4\",\"tile-1\"]": {
+                "sv": "verbet följer hela öppningen.",
+                "fi": "Verbi seuraa koko avausta."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.give-an-open-start": {
+          "instruction": {
+            "sv": "En koordinator frågar **När börjar du?** Din morgonstart är 09.00. Ge ett vanligt svenskt svar.",
+            "fi": "Koordinaattori kysyy **När börjar du?** Aamun aloituksesi on 09.00. Anna tavallinen ruotsalainen vastaus."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Samordnaren kan ange rätt tidpunkt.",
+              "fi": "Koordinaattori voi tulla oikeaan aikaan."
+            },
+            "specific": {
+              "Klockan åtta": {
+                "sv": "Åtta var det andra skiftet.",
+                "fi": "Kahdeksan oli toinen vuoro."
+              }
+            },
+            "otherValidForm": {
+              "Klockan nio jag börjar": {
+                "sv": "Timmen är klar. Använd Klockan nio Börjar Jag för meningen.",
+                "fi": "Tunti on selvä. Käytä tuomioon Klockan nio börjar jagia."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.type-a-new-time-led-entry": {
+          "instruction": {
+            "sv": "Ditt kvällsskift avslutas klockan nio. Skriv en hel rad för tidtabellen. Börja med **Klockan nio** och berätta för läsaren att du avslutar.",
+            "fi": "Iltavuorosi päättyy yhdeksältä. Kirjoita aikataulusta koko rivi. Aloita **Klockan nio** ja kerro lukijalle, että olet valmis."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "[Klockan nio] [slutar] [jag]. Tid och händelse båda passar tidtabellen.",
+              "fi": "Aika ja tapahtuma sopivat aikatauluun."
+            },
+            "specific": {
+              "Begin this timetable line with the time. Klockan nio jag slutar": {
+                "sv": "Håll hela öppningen, och lägg sedan slamp före jagg.",
+                "fi": "Pidä koko avaus ja laita hutsu ennen jakoa."
+              },
+              "Börjar": {
+                "sv": "Det ändrar till att börja med.",
+                "fi": "Se muuttuu, ja se alkaa."
+              }
+            },
+            "otherValidForm": {
+              "Jag slutar klockan nio": {
+                "sv": "Det kommunicerar målet.",
+                "fi": "Se viestii maalista."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.daily-timetable.time-takes-one-place": {
+          "[\"grammar.time-first-main-clause\",\"Klockan åtta | börjar | jag.\",\"Giving the time first in a main clause\"]": {
+            "sv": "Att ge tid först i en huvudklausul",
+            "fi": "Ajan antaminen ensin päälausekkeessa"
+          }
+        },
+        "step.daily-timetable.start-versus-finish": {
+          "[\"sv-nio-cd279aa2\",\"nio\",\"nine\"]": {
+            "sv": "nio",
+            "fi": "yhdeksän"
+          },
+          "[\"sv-sluta-a1739f40\",\"slutar\",\"to finish work or class\"]": {
+            "sv": "för att avsluta arbete eller klass",
+            "fi": "loppuun töihin tai tunnille"
+          },
+          "[\"sv-sent-142f2645\",\"sent\",\"late, in the day\"]": {
+            "sv": "sent, på dagen",
+            "fi": "myöhään, päivällä"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.daily-timetable.follow-arrival-instructions": {
+      "title": {
+        "sv": "Lag om mötesinstruktioner",
+        "fi": "Toimi kokousohjeessa"
+      },
+      "objective": {
+        "sv": "Fundera ut var du kan vänta och hjälpa nästa ankomst hitta ett känt objekt.",
+        "fi": "Selvitä, missä odottaa ja auta seuraavaa tulokasta löytämään tunnettu esine."
+      },
+      "completion": {
+        "sv": "Du tränade efter en väntande instruktion och hänvisade tillbaka till en nyckel.",
+        "fi": "Harjoittelit odotusohjeen noudattamista ja viittasit takaisin avaimeen."
+      },
+      "nextRetrieval": {
+        "sv": "Följ värdens instruktioner i 4.6. Återanvänd det kända substantivet när du pekar på en specifik produkt i 5.2.",
+        "fi": "Noudata isännöitsijän ohjetta 4.6. Käytä tunnettua substantiivia osoittaessasi tiettyä tuotetta 5.2."
+      },
+      "blocks": {
+        "step.daily-timetable.outside-the-building": {
+          "outside-the-building": {
+            "text": {
+              "sv": "**En dörr** är en dörr. **En port** här är ingången till en byggnad. **En plats** är en plats eller plats. Mötesplatserna på denna plats är numrerade. **Fem** betyder 5. Webbplatsen kartan använder **port** för byggnadens ingång och **dörr** för en dörr inuti.",
+              "fi": "**En dörr** on ovi. **En port** on sisäänkäynti rakennukseen. **En plats** on paikka tai paikka. Tällä sivustolla tapaamispaikat ovat numeroitu. **Fem** tarkoittaa 5. Sivuston kartassa käytetään **porttia** rakennuksen sisäänkäyntiin ja **dörr** sisäoveen."
+            }
+          }
+        },
+        "step.daily-timetable.an-instruction-at-the-door": {
+          "an-instruction-at-the-door": {
+            "text": {
+              "sv": "Din värd poäng till den plats där du står: **Vänta här.** på Vänta här. på **Jag väntar här** betyder och jag väntar här. Använd **Vänta här** som en hel instruktion. **Väntar** levereras när du läser rapporten.",
+              "fi": "Isäntäsi viittaa paikkaan, jossa seisot: **Vänta här.** **Jag väntar här** tarkoittaa, että odotat täällä. Käytä **Vänta här** koko ohjeena. **Väntar** toimitetaan, kun luet raporttia."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "Your host points to the spot where you are standing: **Vänta här.** {{901}} **Jag väntar här** means {{902}} . Use **Vänta här** as a whole instruction. **Väntar** is supplied when you read the report.",
+                "sv": "Värden pekar mot den plats där du står: **Vänta här.** {{901}} **Jag väntar här** betyder {{902}} . Använd **Vänta här** som en hel instruktion. **Väntar** tillhandahålls när du läser rapporten.",
+                "fi": "Isäntäsi viittaa paikkaan, jossa seisot: **Vänta här.** {{901}} **Jag väntar här** tarkoittaa {{902}} . Käytä **Vänta här**':ta koko ohjeena. **Väntar**' annetaan raportin lukemisen yhteydessä."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "Wait here.",
+                  "fi": "Odota tässä."
+                },
+                "902": {
+                  "en": "I’m waiting here",
+                  "fi": "Odotan tässä."
+                }
+              }
+            }
+          }
+        },
+        "step.daily-timetable.where-is-the-key": {
+          "where-is-the-key": {
+            "text": {
+              "sv": "**Nyckeln ligger på bordet.** och nyckeln ligger på bordet.. **På** sätter nyckeln på en yta. För detta möte **bord** (en tabell) är en tillhandahållen plats etikett.",
+              "fi": "**Nyckeln ligger på bordet.** Avain on pöydällä. **På** asettaa avaimen pinnalle.Tätä kokousta varten **bordet** (taulukko) on varustettu paikan merkinnällä."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Nyckeln ligger på bordet.** {{901}} **På** puts the key on a surface. For this meeting **bordet** ( {{902}} ) is a supplied place label.",
+                "sv": "**Nyckeln ligger på bordet.** {{901}} **På** sätter nyckeln på en yta. För detta möte **bord** ( {{902}} ) är en tillhandahållen plats etikett.",
+                "fi": "**Nyckeln ligger på bordet.** {{901}} **På** asettaa avaimen pintaan. Tähän kokoukseen **bordet** ( {{902}} ) on toimitettu paikkamerkintä."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "The key is on the table.",
+                  "fi": "Avain on pöydällä."
+                },
+                "902": {
+                  "en": "the table",
+                  "fi": "pöytä"
+                }
+              }
+            }
+          }
+        },
+        "step.daily-timetable.point-back-to-the-key": {
+          "point-back-to-the-key": {
+            "text": {
+              "sv": "**Var är nyckeln? Den är här.** Var är nyckeln? **Den** poäng tillbaka till **en nyckel** Med ett betalkort, **ett kort**, läs **Var är kortet? Det är här.** Du har redan använt den. **Det är en nyckel** för att identifiera ett nytt objekt. I de två svaren här är objektet redan känt.",
+              "fi": "**Var är nyckeln? Den är här.** Missä avain on? Se on tässä. **Den** osoittaa takaisin **en nyckel**. Maksukortilla, **ett kort**, lue **Var är kortet? Det är här.** Käytit jo **Det är en nyckel**' tunnistaaksesi uuden kohteen. Kahdessa vastauksessa kohde on jo tiedossa."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Var är nyckeln? Den är här.** {{901}} **Den** points back to **en nyckel**. With a payment card, **ett kort**, read **Var är kortet? Det är här.** You already used **Det är en nyckel** to identify a new object. In the two replies here the object is already known.",
+                "sv": "**Var är nyckeln? Den är här.** {{901}} **Den** poäng tillbaka till **en nyckel**. Med ett betalkort, **ett kort**, läs **Var är kortet? Det är här.** Du har redan använt **Det är en nyckel** för att identifiera ett nytt objekt. I de två svaren här objektet är redan känt.",
+                "fi": "**Var är nyckeln? Den är här.** {{901}} **Den** viittaa kohtaan **en nyckel**. Maksukortilla **ett kort** luki **Var är kortet? Det är här.** Käytit jo **Det är en nyckel** uuden kohteen tunnistamiseen. Kahdessa vastauksessa kohde on jo tiedossa."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "Where is the key? It’s here.",
+                  "fi": "Missä avain on?"
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.daily-timetable.read-the-site-legend": {
+          "instruction": {
+            "sv": "Matcha orden på denna webbplatskarta med vad de märker.",
+            "fi": "Vertaa tämän sivuston kartassa olevia sanoja siihen, mitä he merkkaavat."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Legenden utmärker ingången, mötesplatsen och dörren inuti.",
+              "fi": "Legenda erottaa sisäänkäynnin, kokouspaikan ja oven sisältä."
+            },
+            "notSure": {
+              "sv": "Du kan titta över det här och fortsätta.",
+              "fi": "Voit katsoa tämän läpi ja jatkaa."
+            }
+          },
+          "pairs": {
+            "a": {
+              "rightText": {
+                "sv": "en byggnadsingång",
+                "fi": "rakennuksen sisäänkäynti"
+              },
+              "feedback": {
+                "sv": "byggnadens ingång på denna plan.",
+                "fi": "Sisäänkäynti tämän suunnitelman mukaan."
+              },
+              "reveal": {
+                "sv": "en hamn – en byggnadsingång",
+                "fi": "En port – sisäänkäynti rakennukseen"
+              }
+            },
+            "b": {
+              "rightText": {
+                "sv": "en mötesplats",
+                "fi": "kohtaamispaikka"
+              },
+              "feedback": {
+                "sv": "Plats.",
+                "fi": "pilkku."
+              },
+              "reveal": {
+                "sv": "en plats – en mötesplats",
+                "fi": "en plats – kokouspaikka"
+              }
+            },
+            "c": {
+              "rightText": {
+                "sv": "en inomhusdörr",
+                "fi": "sisäovi"
+              },
+              "feedback": {
+                "sv": "Inomhusdörren på den här planen.",
+                "fi": "Sisäovi tässä suunnitelmassa."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.who-should-stay": {
+          "instruction": {
+            "sv": "En värd möter dig vid ingången och säger **Vänta här**. Vad ska du göra?",
+            "fi": "Isäntä tapaa sinut sisäänkäynnillä ja sanoo **Vänta här**. Mitä sinun pitäisi tehdä?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Gå vidare till nästa rum",
+              "fi": "Mene seuraavaan huoneeseen"
+            },
+            "b": {
+              "sv": "Stanna med denna ingång som din vänteplats",
+              "fi": "Pysy tämän sisäänkäynnin luona odotuspaikkanasi"
+            },
+            "c": {
+              "sv": "Säg till någon att värden redan väntar.",
+              "fi": "Kerro jollekulle, että isäntä odottaa jo."
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Värden ger dig en riktning.",
+              "fi": "Isäntä antaa sinulle ohjeita."
+            },
+            "notSure": {
+              "sv": "Stanna med denna ingång som din vänteplats",
+              "fi": "Pysy tämän sisäänkäynnin luona odotuspaikkanasi"
+            },
+            "specific": {
+              "a": {
+                "sv": "Här pekar på din nuvarande plats.",
+                "fi": "Här viittaa nykyiseen paikkaan."
+              },
+              "c": {
+                "sv": "Jag vet. här skulle rapportera vad talaren gör.",
+                "fi": "Jag väntar här kertoo, mitä puhuja tekee."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.move-the-waiting-spot": {
+          "instruction": {
+            "sv": "Din värd nu pekar över rummet. Ändra bara platsen i instruktionen att på det.",
+            "fi": "Isäntäsi osoittaa nyt huoneen poikki. Vaihda vain ohjeen paikka."
+          },
+          "preserve": {
+            "sv": "Behåll instruktionerna och byt plats att vänta på.",
+            "fi": "Pidä ohjeet ja vaihda paikkaa, missä odottaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Besökaren bör vänta på den plats som du anger.",
+              "fi": "Vierailijan kannattaa odottaa osoittamassasi paikassa."
+            },
+            "specific": {
+              "Vänta här": {
+                "sv": "Här skulle be dem att stanna på din nuvarande plats.",
+                "fi": "Här pyytäisi heitä pysymään nykyisessä paikassasi."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.tell-the-host-what-you-have": {
+          "instruction": {
+            "sv": "Värden letar efter nyckeln ni båda känner till. Tala om för värden att du har nyckeln, med hjälp av det kända substantivet.",
+            "fi": "Isäntä etsii avainta, josta te molemmat tiedätte. Kerro isännälle, että sinulla on avain, käyttäen tunnettua substantiivia."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Värden vet vem som har just den här nyckeln.",
+              "fi": "Isäntä tietää, kenellä tämä avain on."
+            },
+            "specific": {
+              "Jag har en nyckel": {
+                "sv": "Det introducerar en nyckel. Använd nyckeln för den nyckel som ni båda diskuterar.",
+                "fi": "Tämä tuo avaimen. Käytä nyckeln avainta, josta molemmat keskustelette."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.put-the-key-on-the-surface": {
+          "instruction": {
+            "sv": "Nyckeln ligger på bordet. Fyll i **Nyckeln ligger ___ bordet** med ordet för förhållandet.",
+            "fi": "Avain on pöydällä. Täydennä **Nyckeln ligger ___ bordet** sanalla suhteelle."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "På sätter nyckeln på bordet.",
+              "fi": "På asettaa avaimen pöydälle."
+            },
+            "specific": {
+              "I": {
+                "sv": "Det sätter det inuti.",
+                "fi": "Se on siis sisällä."
+              }
+            },
+            "near": {
+              "Pa": {
+                "sv": "Håll ringen i på.",
+                "fi": "Pidä sormus auki."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.follow-the-card-reference": {
+          "instruction": {
+            "sv": "Nyckeln är med Lo. Du frågar om kortet: **Var är kortet? Det är där.** Vad finns där borta?",
+            "fi": "Avain on Lolla. Kysyt kortista: **Var är kortet? Det är där.** Mitä tuolla on?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Kortet",
+              "fi": "Kortti"
+            },
+            "b": {
+              "sv": "Nyckeln",
+              "fi": "Avain"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det hänvisar tillbaka till det kort som bara frågas om.",
+              "fi": "Det viittaa juuri kysyttyyn korttiin."
+            },
+            "notSure": {
+              "sv": "Kortet",
+              "fi": "Kortti"
+            },
+            "specific": {
+              "b": {
+                "sv": "En nyckel skulle hänvisas till med den.",
+                "fi": "En nyckel viitattaisiin hakemistoon."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.refer-back-with-help": {
+          "instruction": {
+            "sv": "Din värd frågar om den kända nyckeln. Sätta ihop det är här.",
+            "fi": "Isäntäsi kysyy tunnetusta avaimesta."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den låter värden följa samma nyckel.",
+              "fi": "Den antaa isännän seurata samaa avainta."
+            },
+            "other": {
+              "sv": "Börja med Den för att hänvisa tillbaka till nyckeln. Ställ platsen sist.",
+              "fi": "Aloita Denistä viittaamalla avaimeen. Aseta sijainti viimeiseksi."
+            }
+          },
+          "cue": {
+            "english": "It is here",
+            "finnish": "Se on täällä.",
+            "instructionEnglish": "Your host asks about the known key. Put together the cue."
+          },
+          "cueInstruction": {
+            "sv": "Värden frågar om nyckeln ni redan har nämnt. Bygg meningen i ledtråden.",
+            "fi": "Isäntä kysyy avaimesta, jonka mainitsitte jo. Muodosta vihjeen mukainen lause."
+          }
+        },
+        "ex.daily-timetable.refer-across-the-room": {
+          "instruction": {
+            "sv": "Det finns bara ett objekt i detta samtal. **Var är nyckeln?** Det är där borta. Svara med en hel mening som börjar med det svenska ordet för “it”.",
+            "fi": "Tässä keskustelussa on vain yksi kohde. **Var är nyckeln?** Se on tuolla. Vastaa koko lauseella, joka alkaa ruotsin sanalla “it”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den pekar tillbaka till nyckeln och där lokaliserar den.",
+              "fi": "Den viittaa takaisin avaimeen ja där paikallistaa sen."
+            },
+            "specific": {
+              "Det är där": {
+                "sv": "För ett-ord nyckel, hänvisa tillbaka med den.",
+                "fi": "Sanojen nyckel kohdalla viitataan takaisin."
+              },
+              "Use den for the requested second mention. Den är här": {
+                "sv": "Den refererar fortfarande korrekt, men nyckeln är där borta.",
+                "fi": "Den viittaa yhä oikein, mutta avain on tuolla."
+              }
+            },
+            "otherValidForm": {
+              "Nyckeln är där": {
+                "sv": "Platsen fungerar.",
+                "fi": "Sijainti toimii."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.daily-timetable.label-an-indoor-door": {
+          "instruction": {
+            "sv": "Arrangören behöver en svensk etikett för en inomhusdörr på planen. Ge substantivet med sitt ord för “a”.",
+            "fi": "Järjestäjä tarvitsee ruotsalaisen etiketin suunnitelmassa olevaan sisäoveen. Anna substantiiville sanalla “a”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Planen kan märka en dörr.",
+              "fi": "Suunnitelma voi merkitä oven."
+            },
+            "specific": {
+              "En port": {
+                "sv": "Kartan reserverar hamn för byggnadens entré.",
+                "fi": "Kartalla varataan portti rakennuksen sisäänkäyntiin."
+              },
+              "Dörr": {
+                "sv": "För denna etikett, inkludera sv.",
+                "fi": "Tätä etikettiä varten on oltava merkintä fi."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.daily-timetable.relay-meeting-spot-five": {
+          "instruction": {
+            "sv": "Spot 5 är gratis. Text bara dess nummer i svenska ord.",
+            "fi": "Spot 5 on ilmainen. Tekstissä on vain sen numero ruotsinkielisinä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Mötesplatsen är fem.",
+              "fi": "Kokouspaikka on viisi."
+            },
+            "specific": {
+              "Fyra": {
+                "sv": "Det skulle skicka besökaren till punkt 4.",
+                "fi": "Se lähettäisi vierailijan nelospaikalle."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.leave-the-next-arrival-a-direction": {
+          "instruction": {
+            "sv": "Du är på den nya väntplatsen med nästa besökare. Be dem att vänta här. Använd den korta instruktionen du lärt dig.",
+            "fi": "Olet uudella odotuspaikalla seuraavan vierailijan kanssa. Pyydä heitä odottamaan tässä. Käytä oppimaasi lyhyttä ohjetta."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Besökaren vet att han ska stanna här.",
+              "fi": "Vierailija osaa pysyä tässä paikassa."
+            },
+            "specific": {
+              "Jag väntar här": {
+                "sv": "Det visar vad du gör. Ge riktning Vänta här.",
+                "fi": "Siinä kerrotaan, mitä teet. Anna suunta Vänta här."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.daily-timetable.outside-the-building": {
+          "[\"sv-dorr-32955b5d\",\"en dörr\",\"door\"]": {
+            "sv": "dörr",
+            "fi": "ovi"
+          },
+          "[\"sv-port-186c8364\",\"en port\",\"building entrance\"]": {
+            "sv": "byggnadsingång",
+            "fi": "rakennuksen sisäänkäynti"
+          },
+          "[\"sv-plats-892c130e\",\"en plats\",\"meeting spot\"]": {
+            "sv": "Mötesplats",
+            "fi": "kokouspaikka"
+          },
+          "[\"sv-fem-ce79d769\",\"fem\",\"five\"]": {
+            "sv": "fem",
+            "fi": "viisi"
+          }
+        },
+        "step.daily-timetable.an-instruction-at-the-door": {
+          "[\"phrase.tell-someone-where-to-wait\",\"Vänta här. / Vänta där.\",\"Wait here. / Wait there.\"]": {
+            "sv": "Vänta här.",
+            "fi": "Odota tässä."
+          },
+          "[\"sv-vanta-c409e478\",\"vänta\",\"to wait for someone\"]": {
+            "sv": "att vänta på någon",
+            "fi": "odotellaan jotakuta"
+          }
+        },
+        "step.daily-timetable.where-is-the-key": {
+          "[\"sv-pa-badaf21e\",\"på\",\"on a surface\"]": {
+            "sv": "på en yta",
+            "fi": "pinnalla"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.daily-timetable.confirm-an-arrival": {
+      "title": {
+        "sv": "Bekräfta när och var du ska mötas",
+        "fi": "Vahvista, milloin ja missä tavataan"
+      },
+      "objective": {
+        "sv": "Använd ett nytt meddelande för att komma överens om rätt plats och tid.",
+        "fi": "Käytä uutta ilmoitusta sopiaksesi oikeasta paikasta ja ajasta."
+      },
+      "completion": {
+        "sv": "Du övade på att bekräfta plats och tid för ett möte från en skriftlig kallelse.",
+        "fi": "Harjoittelit kokouksen paikan ja ajan vahvistamista kirjallisesta ilmoituksesta."
+      },
+      "nextRetrieval": {
+        "sv": "Använd dessa små tal vid disken. Besök tid-första mönstret med planer och tidigare händelser.",
+        "fi": "Käytä näitä pieniä lukuja tiskillä. Päivitä aika-ensimmäinen kuvio suunnitelmilla ja menneillä tapahtumilla."
+      },
+      "blocks": {
+        "step.daily-timetable.read-the-induction-board": {
+          "read-the-induction-board": {
+            "text": {
+              "sv": "Vid ett träningscenter en karta etiketter **en gata** (en gata), **en port** (en byggnadsingång) och **en dörr** (en dörr). Vid ingången värdpunkterna till punkt 5: **Plats fem. Vänta här.** På rotan: **En lektion klockan två** (en lektion vid två). En arbetare lägger till **Jag slutar sent** ( jag slutar sent).",
+              "fi": "Koulutuskeskuksessa karttamerkit **en gata** (katu), **en port** (rakennuksen sisäänkäynti) ja **en dörr** (ovi). Sisäänkäynnissä isäntä osoittaa paikkaan 5: **Plats fem. Vänta här.** Rota: **En lektion klockan två** (kahden hengen oppitunti). Työntekijä lisää numeroon **Jag slutar sent** (lopetan myöhemmin)."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "At a training centre a map labels **en gata** (a street), **en port** (a building entrance) and **en dörr** (a door). At the entrance the host points to spot 5: **Plats fem. Vänta här.** On the rota: **En lektion klockan två** ( {{901}} ). A worker adds **Jag slutar sent** ( {{902}} ).",
+                "sv": "Vid ett utbildningscenter en karta etiketter **en gata** (en gata), **en port** (en byggnadsingång) och **en dörr** (en dörr). Vid ingången värdpunkterna till punkt 5: **Plats fem. Vänta här.** På rota: **En lektion klockan två** ( {{901}} ). En arbetstagare lägger till **Jag slutar sent** ( {{902}} ).",
+                "fi": "Koulutuskeskuksessa karttamerkit **en gata** (katu), **en port** (rakennuksen sisäänkäynti) ja **en dörr** (ovi). Sisäänkäynnissä isäntä osoittaa kohtaan 5: **Plats fem. Vänta här.** Rota: **En lektion klockan två** ( {{901}} ). Työntekijä lisää numeroon **Jag slutar sent** ( {{902}} )."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "a lesson at two",
+                  "fi": "oppitunti kahden aikaan"
+                },
+                "902": {
+                  "en": "I finish late",
+                  "fi": "Olen myöhässä."
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.daily-timetable.introduce-yourself-to-the-host": {
+          "instruction": {
+            "sv": "Din värd känner dig endast via e-post. Introducera dig själv med det fiktiva namnet **Kim** med hjälp av den välkända namnmeningen.",
+            "fi": "Isäntä tuntee sinut vain sähköpostitse. Esittele itsesi fiktiivisellä nimellä **Kim** käyttäen tuttua nimilausetta."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Värden kan lägga ditt meddelande under Kim.",
+              "fi": "Isäntä voi laittaa viestisi Kimin alle."
+            },
+            "specific": {
+              "Vad heter du": {
+                "sv": "Det ber om värdens namn.",
+                "fi": "Se kysyy isännältä nimeä."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.separate-the-notice-details": {
+          "instruction": {
+            "sv": "Arkivera tre bitar av ett besöksmeddelande under rätt svenska etiketter.",
+            "fi": "Lähetä kolme kappaletta vierailijaviestiä oikeisiin ruotsalaisiin etiketteihin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Adressen tar dig till byggnaden, platsen talar om var du ska vänta och tiden talar om när.",
+              "fi": "Osoite vie rakennukseen, paikka kertoo, missä odottaa ja kellonaika kertoo, milloin."
+            },
+            "notSure": {
+              "sv": "Du kan titta över det här och fortsätta.",
+              "fi": "Voit katsoa tämän läpi ja jatkaa."
+            }
+          },
+          "pairs": {
+            "a": {
+              "rightText": {
+                "sv": "mottagning (väntplats)",
+                "fi": "vastaanotto (odotuspaikka)"
+              },
+              "feedback": {
+                "sv": "Väntan här.",
+                "fi": "odotuspaikka tässä."
+              }
+            },
+            "b": {
+              "feedback": {
+                "sv": "gatan och nummer.",
+                "fi": "katu ja numero."
+              }
+            },
+            "c": {
+              "feedback": {
+                "sv": "Tidpunkten för mötet.",
+                "fi": "Nimitysaika."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.correct-the-work-location": {
+          "instruction": {
+            "sv": "Någon säger att du arbetar hemma. Idag jobbar du på centret istället. Ge bara svensk korrigering och jag jobbar inte hemma.",
+            "fi": "Joku sanoo, että olet töissä kotona, mutta tänään olet töissä keskustassa. Anna vain ruotsalainen korjaus."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Värden kan utesluta hem som din arbetsplats idag.",
+              "fi": "Isäntä voi sulkea kodin pois työpaikkanasi tänään."
+            },
+            "specific": {
+              "Jag inte jobbar hemma": {
+                "sv": "Lägg inte efter jobbar i denna person-första mening.",
+                "fi": "Lisää tähän ensimmäiseen lauseeseen numeron jobbar jälkeen."
+              }
+            }
+          },
+          "cue": {
+            "english": "I don’t work at home",
+            "finnish": "En työskentele kotona.",
+            "instructionEnglish": "Someone says you work at home. Today you work at the centre instead. Give only the Swedish correction the cue."
+          },
+          "cueInstruction": {
+            "sv": "Någon tror att du jobbar hemma. I dag jobbar du på centret. Skriv bara den svenska rättelsen i ledtråden.",
+            "fi": "Joku luulee, että työskentelet kotona. Tänään työskentelet keskuksessa. Kirjoita vain vihjeen mukainen korjaus ruotsiksi."
+          }
+        },
+        "ex.daily-timetable.use-the-known-card": {
+          "instruction": {
+            "sv": "Värddatorn nämner **nyckeln** och **kortet**, skickar sedan **Det ligger på bordet**. Här * borddet* betyder bord. Vilket objekt pekar **det** tillbaka till?",
+            "fi": "Isäntä mainitsee **nyckeln** ja **kortet** ja lähettää sitten **Det ligger på bordet**. Tässä *bordet* tarkoittaa taulukkoa. Mihin kohtaan **det** viittaa?"
+          },
+          "choices": {
+            "a": {
+              "sv": "En nyckel",
+              "fi": "Avain"
+            },
+            "b": {
+              "sv": "Ett kort",
+              "fi": "Kortti"
+            },
+            "c": {
+              "sv": "Ett kvitto",
+              "fi": "Kuitti"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det hänvisar tillbaka till kortet, det kända kortet.",
+              "fi": "Det viittaa Kortettiin, tunnettuun korttiin."
+            },
+            "notSure": {
+              "sv": "Ett kort",
+              "fi": "Kortti"
+            },
+            "specific": {
+              "a": {
+                "sv": "Nyckeln är ett ord. Använd den för att peka tillbaka till den.",
+                "fi": "Nyckeln on enint. Käytä den viittaa takaisin siihen."
+              },
+              "c": {
+                "sv": "Värden har bara nämnt nyckeln och kortet.",
+                "fi": "Isäntä on maininnut vain avaimen ja kortin."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.studio-find-the-building": {
+          "instruction": {
+            "sv": "Vilket bolag ska din kollega leta efter på gatan?",
+            "fi": "Mitä merkkiä kollegasi pitäisi etsiä kadulta?"
+          },
+          "stimulus": {
+            "sv": "Morgon induktion. **Bergsgatan fyra · Entré B · Vänta här.** Värden postade skylten bredvid ingången B. En andra skylt vid ingången A markerar leveransdisken.",
+            "fi": "Aamuinduktio. **Bergsgatan fyra · Entré B · Vänta här.** Isäntä laittoi kyltin sisääntulon viereen B. Toinen kyltti sisääntulon kohdalla A merkitsee jakelupöytää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Bergsgatan och Fyra lokaliserar byggnaden.",
+              "fi": "Bergsgatan ja Fyra paikantavat rakennuksen."
+            },
+            "specific": {
+              "b": {
+                "sv": "Fyra är 4.",
+                "fi": "Fyra on neljävuotias."
+              },
+              "c": {
+                "sv": "Rätt nummer, olika gata.",
+                "fi": "Oikea numero, eri katu."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.studio-follow-the-sign": {
+          "instruction": {
+            "sv": "Du når skylten vid B. Vad ska du göra nu?",
+            "fi": "Saavut kylttiin B:ssä. Mitä sinun pitäisi nyt tehdä?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Gå till förlossningsdisken",
+              "fi": "Kävelkää jakelutiskille"
+            },
+            "b": {
+              "sv": "Vänta på B.",
+              "fi": "Odota B:ssä."
+            },
+            "c": {
+              "sv": "Gå in och leta efter värden",
+              "fi": "Mene sisään etsimään isäntää"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Här avser den plats där skylten är upplagd.",
+              "fi": "Här viittaa paikkaan, jossa kyltti on lähetetty."
+            },
+            "notSure": {
+              "sv": "Vänta på B.",
+              "fi": "Odota B:ssä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Vänta här ber dig stanna vid skylten.",
+                "fi": "Vänta här pyytää sinua pysymään tämän kyltin luona."
+              },
+              "c": {
+                "sv": "Vänta här ber dig stanna vid skylten.",
+                "fi": "Vänta här pyytää sinua pysymään tämän kyltin luona."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.studio-request-the-hour": {
+          "instruction": {
+            "sv": "Din kollega börjar samma skift som du. Meddelande har ingen tid. Fråga din kollega direkt när de börjar.",
+            "fi": "Kollegasi aloittaa saman vuoron kuin sinä. Ilmoitukseen ei ole aikaa. Kysy suoraan kollegaltasi, kun he aloittavat."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Er kollega kan nu ge oss de saknade detaljerna.",
+              "fi": "Kollegasi voi nyt kertoa puuttuvat yksityiskohdat."
+            },
+            "specific": {
+              "Var bor du": {
+                "sv": "Stället är redan känt.",
+                "fi": "Paikka on jo tiedossa. Pyydä aloitusta."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.studio-pass-it-on": {
+          "instruction": {
+            "sv": "Din kollega svarar **Klockan åtta**. En tredje person behöver gatan, byggnadsnummer och morgonstart. Texta dessa fakta på svenska.",
+            "fi": "Kollegasi vastaa **Klockan åtta**. Kolmas henkilö tarvitsee katua, rakennusnumeroa ja aamun alkua."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den tredje personen har byggnaden och klockan 08.00 börjar.",
+              "fi": "Kolmannella on rakennus ja kello 08.00 alku."
+            },
+            "other": {
+              "sv": "Inkludera båda för tredje person.",
+              "fi": "Sisällytä molemmat kolmannelle henkilölle."
+            },
+            "specific": {
+              "Bergsgatan 8": {
+                "sv": "Åtta är timmen.",
+                "fi": "Kahdeksan on se hetki."
+              },
+              "04.00": {
+                "sv": "Fyra tillhör adressen.",
+                "fi": "Neljä kuuluu osoitteeseen."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.studio-rota-entry": {
+          "instruction": {
+            "sv": "En sista rota linje. Du slutar klockan nio i morse. Skriv hela svenska linjen börjar med **Klockan nio**.",
+            "fi": "Viimeinen rota-repliikki, joka päättyy yhdeksältä tänä aamuna. Kirjoita koko ruotsinkielinen rivi alkaen **Klockan nio**."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "[Klockan nio] [slutar] [jag] ger slut i tid ordning.",
+              "fi": "[Klockan nio] [jag] antaa viimeistelyn ajoissa."
+            },
+            "specific": {
+              "This line asks for time first. Klockan nio jag slutar": {
+                "sv": "Sätt en slampa före jag.",
+                "fi": "Laita hutsu ennen jaguaaria."
+              }
+            },
+            "otherValidForm": {
+              "Jag slutar klockan nio": {
+                "sv": "Slutet är klart.",
+                "fi": "Loppu on selvä."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.rehearsal-find-the-building": {
+          "instruction": {
+            "sv": "Vilket gatubolag tar din partner till replokalen?",
+            "fi": "Mikä katumaasturi vie parisi harjoitusrakennukseen?"
+          },
+          "stimulus": {
+            "sv": "Kvällsrepetition. **Lindgatan tre · Port A.** Port A betyder ingång A. Spot A är välkomstdisken. Spot B är uppvärmningsrummet, där du är med värden. Värden pekar mot A och säger **Vänta där**.",
+            "fi": "Iltaharjoitus. **Lindgatan tre · Port A. ** Port A tarkoittaa sisäänkäyntiä A. Spot A on vastaanottopöytä. Spot B on lämmittelyhuone, jossa olet isännän kanssa. Isäntä osoittaa A:han ja sanoo **Vänta där**."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Tre och Lindgatan ger rätt byggnad.",
+              "fi": "Tre ja Lindgatan antavat oikean rakennuksen."
+            },
+            "specific": {
+              "a": {
+                "sv": "Tre är 3.",
+                "fi": "Tre on kolme."
+              },
+              "b": {
+                "sv": "Numret passar, men gatan måste också hålla med.",
+                "fi": "Numero sopii, mutta myös kadun on oltava samaa mieltä."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.rehearsal-follow-the-host": {
+          "instruction": {
+            "sv": "Var ska du vänta?",
+            "fi": "Missä sinun pitäisi odottaa?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Vid uppvärmningsrummet med värden",
+              "fi": "Lämpenemishuoneessa isännän kanssa"
+            },
+            "b": {
+              "sv": "Vid välkomstdisken på A",
+              "fi": "A:n vastaanottotiskillä"
+            },
+            "c": {
+              "sv": "Utanför på en annan gata",
+              "fi": "Ulkopuolella toisella kadulla"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Där skickar dig till skrivbordet värdpoängen till.",
+              "fi": "Där lähettää sinut postiluukulle, johon isäntä osoittaa."
+            },
+            "notSure": {
+              "sv": "Vid välkomstdisken på A",
+              "fi": "A:n vastaanottotiskillä"
+            },
+            "specific": {
+              "a": {
+                "sv": "Att stanna här skulle följa här.",
+                "fi": "Tänne jääminen seuraisi här."
+              },
+              "c": {
+                "sv": "Värden pekade på A inuti denna webbplats.",
+                "fi": "Isäntä osoitti A:ta tämän sivuston sisällä."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.rehearsal-request-the-hour": {
+          "instruction": {
+            "sv": "En annan artist börjar med dig. Be den personen om deras starttid.",
+            "fi": "Toinen esiintyjä aloittaa sinusta. Kysy siltä henkilöltä heidän aloitusaikaansa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Konstnären kan berätta tiden.",
+              "fi": "Esittäjä voi kertoa kellonajan."
+            },
+            "specific": {
+              "Börjar du": {
+                "sv": "Du behöver en timme, så inkludera när eller vilken tid.",
+                "fi": "Tarvitset tunnin, joten ota mukaan närhen tai vilken tid."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.rehearsal-pass-it-on": {
+          "instruction": {
+            "sv": "Artisten svarar **Klockan sju**. Text en ankommande vän gatan, byggnadsnummer och kväll start. Siffrorna är bra.",
+            "fi": "Esittäjä vastaa **Klockan sju**. Lähetä paikalle saapuvalle ystävälle katu, rakennusnumero ja ilta-alku. Luvut ovat hyviä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Din vän kan komma fram till rätt adress för 19.00 start.",
+              "fi": "Ystäväsi voi saapua oikeaan osoitteeseen kello 19.00 alkajaisiksi."
+            },
+            "other": {
+              "sv": "Skicka båda.",
+              "fi": "Lähetä molemmat."
+            },
+            "specific": {
+              "07.00": {
+                "sv": "Den här repetitionen är på kvällen.",
+                "fi": "Harjoitukset ovat illalla."
+              },
+              "Lindgatan 7": {
+                "sv": "Sju tillhör klockan.",
+                "fi": "Seitsemän kuuluu kelloon."
+              }
+            }
+          }
+        },
+        "ex.daily-timetable.rehearsal-rota-entry": {
+          "instruction": {
+            "sv": "Du skriver för Liv. Hon börjar klockan åtta på kvällen. Skriv en hel svensk rad med start **Klockan åtta**. Använd “she” för Liv.",
+            "fi": "Kirjoitat Liville. Hän aloittaa iltakahdeksalta. Kirjoita koko ruotsinkielinen rivi, joka alkaa **Klockan åtta**. Käytä “she” Liville."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "[Klockan vadta] [börjar] [hon] ger Liv med start.",
+              "fi": "[Klockan åtta] [börjar] [hon] aloittaa Livésin."
+            },
+            "specific": {
+              "Lead this line with the time. Klockan åtta hon börjar": {
+                "sv": "Flytta Börjar framför honungen.",
+                "fi": "Siirrä börjaria hongin edessä."
+              }
+            },
+            "otherValidForm": {
+              "Hon börjar klockan åtta": {
+                "sv": "Det kommunicerar början.",
+                "fi": "Se viestittää alkua."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        }
+      },
+      "checkpoints": {
+        "step.daily-timetable.meeting-notice": {
+          "heading": {
+            "sv": "Bekräfta var och när",
+            "fi": "Vahvista missä ja milloin"
+          },
+          "instruction": {
+            "sv": "En värd har lämnat ett skriftligt mötesmeddelande. Välj byggnaden, följ instruktionerna och skicka detaljerna till någon som missat kallelsen. Lägg sedan till en rad i rotan.",
+            "fi": "Isäntä on jättänyt kirjallisen kokouskutsun. Valitse rakennus, noudata ohjeita ja lähetä yksityiskohdat henkilölle, joka on jättänyt ilmoituksen väliin. Lisää sitten yksi rivi rotalle."
+          },
+          "routes": {
+            "pottery-studio": {
+              "sv": "Pottery studio",
+              "fi": "Pottery Studio"
+            },
+            "evening-rehearsal": {
+              "sv": "Kvällsreplik",
+              "fi": "Iltaharjoitukset"
+            }
+          },
+          "facts": {
+            "ex.daily-timetable.studio-find-the-building": {
+              "sv": "Morgon induktion. **Bergsgatan fyra · Entré B · Vänta här.** Värden postade skylten bredvid ingången B. En andra skylt vid ingången A markerar leveransdisken.",
+              "fi": "Aamuinduktio. **Bergsgatan fyra · Entré B · Vänta här.** Isäntä laittoi kyltin sisääntulon viereen B. Toinen kyltti sisääntulon kohdalla A merkitsee jakelupöytää."
+            },
+            "ex.daily-timetable.rehearsal-find-the-building": {
+              "sv": "Kvällsrepetition. **Lindgatan tre · Port A.** Port A betyder ingång A. Spot A är välkomstdisken. Spot B är uppvärmningsrummet, där du är med värden. Värden pekar mot A och säger **Vänta där**.",
+              "fi": "Iltaharjoitus. **Lindgatan tre · Port A. ** Port A tarkoittaa sisäänkäyntiä A. Spot A on vastaanottopöytä. Spot B on lämmittelyhuone, jossa olet isännän kanssa. Isäntä osoittaa A:han ja sanoo **Vänta där**."
+            }
+          }
+        }
+      }
+    }
+  },
+  "references": {
+    "phrase.ask-when-someone-starts": {
+      "meaning": {
+        "sv": "När börjar du?",
+        "fi": "Milloin aloitat?"
+      }
+    },
+    "phrase.give-a-whole-hour": {
+      "meaning": {
+        "sv": "Klockan åtta.",
+        "fi": "Kahdeksalta."
+      }
+    },
+    "phrase.tell-someone-where-to-wait": {
+      "meaning": {
+        "sv": "Vänta här.",
+        "fi": "Odota tässä."
+      }
+    },
+    "grammar.subject-first-routine": {
+      "meaning": {
+        "sv": "Starta ett rutinmässigt uttalande med personen",
+        "fi": "Rutiinilausunnon aloittaminen henkilön kanssa"
+      }
+    },
+    "grammar.time-first-main-clause": {
+      "meaning": {
+        "sv": "Att ge tid först i en huvudklausul",
+        "fi": "Ajan antaminen ensin päälausekkeessa"
+      }
+    },
+    "capability.confirm-a-meeting-and-routine": {
+      "meaning": {
+        "sv": "Rapportera plats och tid i ett skriftligt utbyte.",
+        "fi": "Raportoi paikka ja aika kirjallisessa vaihdossa."
+      }
+    },
+    "step.daily-timetable.two-initial-sounds": {
+      "title": {
+        "sv": "Hitta rätt ingång",
+        "fi": "Etsi oikea sisäänkäynti"
+      }
+    }
+  },
+  "unitTitle": {
+    "sv": "Din vardag",
+    "fi": "Oma arkesi"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Din vardag",
+      "fi": "Arkielämäsi"
+    },
+    "body": {
+      "sv": "Du övade på att läsa ett mötesmeddelande och att rapportera tid och plats.",
+      "fi": "Harjoittelit tapaamisilmoituksen lukemista ja ajan ja paikan ilmoittamista."
+    },
+    "fresh": {
+      "sv": "Du använde ett skriftligt utbyte för att bekräfta var du ska vänta och när du ska börja.",
+      "fi": "Käytit kirjallista vaihtoa vahvistaaksesi, missä odottaa ja milloin aloittaa."
+    },
+    "practice": {
+      "sv": "Försök med ett mötesmeddelande till.",
+      "fi": "Kokeile toista tapaamisilmoitusta."
+    },
+    "independentTurns": {
+      "arrival-rota": {
+        "sv": "Du skrev ett första inlägg om den här rotan.",
+        "fi": "Kirjoitit aika-ajon tähän rotaan."
+      }
+    },
+    "references": {
+      "Number lookup": {
+        "title": {
+          "sv": "Nummeruppslagning",
+          "fi": "Numerohaku"
+        }
+      },
+      "Clock lookup": {
+        "title": {
+          "sv": "Uppslagning av klocka",
+          "fi": "Kellon haku"
+        },
+        "lines": {
+          "08.30 · halv nio · half an hour before nine": {
+            "sv": "08.30 · halv nio · en halvtimme före nio",
+            "fi": "08.30 · halv nio · puoli tuntia ennen yhdeksää"
+          },
+          "08.45 · kvart i nio · a quarter to nine": {
+            "sv": "08.45 · kvart i nio · en fjärdedel till nio",
+            "fi": "08.45 · kvart i nio · varttia vaille yhdeksän"
+          },
+          "An evening meeting at 20.30 can also be halv nio.": {
+            "sv": "Ett kvällsmöte kl. 20.30 kan också vara halv nio.",
+            "fi": "Iltakokous kello 20.30 voi olla myös halv nio."
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2112 @@
+{
+  "editorialStatus": "needs_review",
+  "lessons": {
+    "lesson.first-meetings.greet-a-classmate": {
+      "title": {
+        "sv": "Möt en kurskamrat vid dörren",
+        "fi": "Tapaa kurssikaveri ovella"
+      },
+      "objective": {
+        "sv": "Hälsen någon som kommer och vet vad han ska säga när han går.",
+        "fi": "Tervehtikää jotakuta, joka saapuu paikalle ja tunnistakaa, mitä sanoa, kun hän lähtee."
+      },
+      "completion": {
+        "sv": "Du övade på att hälsa på en klasskamrat, tacka en värd och säga adjö.",
+        "fi": "Harjoittelit luokkakaverin tervehtimistä, kiitos isännälle ja hyvästien jättämistä."
+      },
+      "nextRetrieval": {
+        "sv": "Hälsa till nästa märkeshållare i 1.2.",
+        "fi": "Tervehtikää seuraavaa nimilapun haltijaa 1.2."
+      },
+      "blocks": {
+        "step.first-meetings.door-opens": {
+          "door-opens": {
+            "text": {
+              "sv": "Din kvällskurs börjar i dag. Någon kommer in genom dörren. Hälsa gärna med ett enkelt **Hej!**",
+              "fi": "Iltakurssisi alkaa tänään. Joku tulee luokkaan. Voit tervehtiä häntä sanomalla **Hej!** (Hei!)."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "Your evening course starts today. Someone comes through the classroom door. Hej! means {{901}} You can greet them with just that one word.",
+                "sv": "Din kvällskurs börjar i dag. Någon kommer in genom dörren. **Hej!** betyder {{901}}. Du kan hälsa med det enda ordet.",
+                "fi": "Iltakurssisi alkaa tänään. Joku tulee luokkaan. **Hej!** tarkoittaa {{901}}. Voit tervehtiä häntä yhdellä sanalla."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "Hi!",
+                  "fi": "Hei!"
+                }
+              }
+            }
+          }
+        },
+        "step.first-meetings.someone-leaves": {
+          "someone-leaves": {
+            "text": {
+              "sv": "En kurskamrat vinkar vid dörren. Säg **Hej!** när personen kommer och **Hej då!** när personen går hem. Lär dig de två orden **hej då** som ett uttryck.",
+              "fi": "Kurssikaveri vilkuttaa ovella. Sano **Hej!**, kun hän saapuu, ja **Hej då!** (Hei hei!), kun hän lähtee kotiin. Opettele sanat **hej då** yhtenä ilmauksena."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "A classmate waves from the doorway. As they arrive, you can say Hej! When they head home, you can say Hej då! Learn the two words together for {{901}}",
+                "sv": "En kurskamrat vinkar vid dörren. Säg **Hej!** när personen kommer och **Hej då!** när personen går hem. Lär dig de två orden för {{901}} som ett uttryck.",
+                "fi": "Kurssikaveri vilkuttaa ovella. Sano **Hej!**, kun hän saapuu, ja **Hej då!**, kun hän lähtee kotiin. Opettele sanat **hej då** yhtenä ilmauksena. Se tarkoittaa {{901}}."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "Bye!",
+                  "fi": "Hei hei!"
+                }
+              }
+            }
+          }
+        },
+        "step.first-meetings.hold-the-door": {
+          "hold-the-door": {
+            "text": {
+              "sv": "Arrangören håller upp dörren och säger **Välkommen!** Du svarar **Tack!** Hälsningen riktar sig till en person.",
+              "fi": "Järjestäjä pitää ovea auki ja sanoo **Välkommen!** (Tervetuloa!). Vastaat **Tack!** (Kiitos!). Tervehdys on osoitettu yhdelle ihmiselle."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "The organiser holds the door and says Välkommen! ({{901}}). You answer Tack! ({{902}}). The welcome is addressed to one person.",
+                "sv": "Arrangören håller upp dörren och säger **Välkommen!** ({{901}}). Du svarar **Tack!** ({{902}}). Hälsningen riktar sig till en person.",
+                "fi": "Järjestäjä pitää ovea auki ja sanoo **Välkommen!** ({{901}}). Vastaat **Tack!** ({{902}}). Tervehdys on osoitettu yhdelle ihmiselle."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "Welcome!",
+                  "fi": "Tervetuloa!"
+                },
+                "902": {
+                  "en": "Thank you!",
+                  "fi": "Kiitos!"
+                }
+              }
+            }
+          }
+        },
+        "step.first-meetings.how-is-the-guest": {
+          "how-is-the-guest": {
+            "text": {
+              "sv": "Din granne frågar Hur mår du? (en gång hur mår du?) Bra, tack. betyder \"bra, tack\". För nu, läs hela utbytet. Du kommer att få en tur att ge svaret i en senare lektion.",
+              "fi": "Naapurisi kysyy Hur mår du? (Miten voit?) Bra, tack. tarkoittaa «hyvä, kiitos.Lue nyt koko vaihto. Saat vuoron antaaksesi vastauksen myöhemmin oppitunnilla."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "Your neighbour asks Hur mår du? ({{901}}). Bra, tack. means {{902}} For now, read the whole exchange. You’ll get a turn to give the reply in a later lesson.",
+                "sv": "Din bänkgranne frågar **Hur mår du?** ({{901}}). **Bra, tack.** betyder {{902}}. Läs hela samtalet nu. Du får svara själv i en senare lektion.",
+                "fi": "Vieressäsi istuva kysyy **Hur mår du?** ({{901}}). **Bra, tack.** tarkoittaa {{902}}. Lue nyt koko keskustelu. Harjoittelet vastaamista myöhemmällä oppitunnilla."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "How are you?",
+                  "fi": "Mitä kuuluu?"
+                },
+                "902": {
+                  "en": "Fine, thanks.",
+                  "fi": "Hyvää, kiitos."
+                }
+              }
+            }
+          }
+        },
+        "step.first-meetings.notice-length": {
+          "notice-length": {
+            "text": {
+              "sv": "Titta på tack. I stressad tack, vokalen är kort och följande k ljud varar längre. Jämför stöds tak ( på höjden), med en längre vokal av en annan kvalitet och en kortare k. Bokstäverna ck ger dig en ledtråd i detta ord. Du kan fortsätta att använda de skrivna orden.",
+              "fi": "Katso tack. Korostettuna tack vokaali on lyhyt ja seuraava k soundi kestää pidempään. Vertaile tuettua tak' (katto), jossa pidempi vokaali on eri laatua ja lyhyempi k. Kirjaimet ck antavat vihjeen tähän sanaan. Voit jatkaa kirjoittamillasi sanoilla."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "Look at tack. In stressed tack, the vowel is short and the following k sound lasts longer. Compare supported tak ({{901}}), with a longer vowel of a different quality and a shorter k. The letters ck give you a clue in this word. You can carry on using the written words.",
+                "sv": "Titta på **tack**. Vokalen är kort och k-ljudet varar längre. Jämför med **tak** ({{901}}), där vokalen är längre och låter annorlunda och k-ljudet är kortare. Bokstäverna **ck** ger en ledtråd i det här ordet.",
+                "fi": "Tarkastele sanaa **tack**. Vokaali on lyhyt ja sitä seuraava k-äänne pidempi. Vertaa sanaan **tak** ({{901}}), jossa vokaali on pidempi ja kuulostaa erilaiselta ja k-äänne on lyhyempi. Tässä sanassa kirjaimet **ck** antavat vihjeen."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "roof",
+                  "fi": "katto"
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.first-meetings.first-hello": {
+          "instruction": {
+            "sv": "En klasskamrat har just skrivit till dig Hej!. Vad gör de?",
+            "fi": "Luokkatoveri on juuri kirjoittanut Hej! sinulle. Mitä he tekevät?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Tack.",
+              "fi": "Kiitokset"
+            },
+            "b": {
+              "sv": "Hälsningar till dig",
+              "fi": "Terveisiä sinulle"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "De säger hej.",
+              "fi": "He tervehtivät."
+            },
+            "notSure": {
+              "sv": "Hälsningar till dig",
+              "fi": "Terveisiä sinulle"
+            },
+            "specific": {
+              "a": {
+                "sv": "En klasskamrat kan säga Hej! så fort ni träffas.",
+                "fi": "Luokkatoveri voi sanoa Hej! heti, kun tapaat."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.doorway-turns": {
+          "instruction": {
+            "sv": "En klasskamrat har plockat upp sin rock och ska åka hem.",
+            "fi": "Luokkatoveri on ottanut takkinsa ja lähtee kotiin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hej då! skickar iväg dem.",
+              "fi": "Hej då! lähettää heidät matkaan."
+            },
+            "specific": {
+              "b": {
+                "sv": "Du använde Hej! vid mötet. Här väljer du två-ordet adjö.",
+                "fi": "Käytit tapaamishetkellä Hej!. Valitse tässä kaksi sanaa hyvästiksi."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.who-welcomes": {
+          "instruction": {
+            "sv": "Ett meddelande på din plats säger Välkommen! Vad vill arrangören säga?",
+            "fi": "Sinun paikallasi olevassa viestissä lukee Välkommen! Mitä järjestäjä haluaa sanoa?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Välkomsthälsning",
+              "fi": "Tervetulotoivotukset"
+            },
+            "b": {
+              "sv": "Tack.",
+              "fi": "Kiitos."
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det är ett välkomnande för dig.",
+              "fi": "Se on tervetuliaistoivotus."
+            },
+            "notSure": {
+              "sv": "Välkomsthälsning",
+              "fi": "Tervetulotoivotukset"
+            },
+            "specific": {
+              "b": {
+                "sv": "Arrangören välkomnar dig. Du kan svara Tack!",
+                "fi": "Järjestäjä toivottaa sinut tervetulleeksi. Voit vastata Tack!"
+              }
+            }
+          }
+        },
+        "ex.first-meetings.read-the-reply": {
+          "instruction": {
+            "sv": "Gästen svarar Bra, tack. Hur säger gästen att de känner sig?",
+            "fi": "Vieras vastaa Bra, tack. Miltä vieraasta tuntuu?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Ovälkommet",
+              "fi": "Huonosti"
+            },
+            "b": {
+              "sv": "Bra.",
+              "fi": "Selvä."
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Bra säger att gästen mår bra.",
+              "fi": "Bra kertoi, että vieras voi hyvin."
+            },
+            "notSure": {
+              "sv": "Bra.",
+              "fi": "Selvä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Gästen säger behå, vilket betyder \"bra\" här.",
+                "fi": "Vieras sanoo rintsikat, mikä tarkoittaa hyvää."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.welcome-a-latecomer": {
+          "instruction": {
+            "sv": "En annan klasskamrat har precis anlänt. Skriv det enda ord du lärt dig.",
+            "fi": "Toinen luokkakaveri on juuri saapunut. Kirjoita oppimasi yksi sana."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hej! öppnar samtalet.",
+              "fi": "Hej! avaa keskustelun."
+            },
+            "other": {
+              "sv": "Hälsningen här är Hej!",
+              "fi": "Tervehdys tässä on Hej!"
+            },
+            "specific": {
+              "Hej då": {
+                "sv": "Det är farväl. Använd Hej! för att hälsa denna ankomst.",
+                "fi": "Tämä on hyvästit. Käytä Hej! tervehtiäksesi tätä saapumista."
+              }
+            }
+          },
+          "cue": {
+            "english": "hi",
+            "finnish": "hei",
+            "instructionEnglish": "Another classmate has just arrived. Type the one-word the cue you learned."
+          },
+          "cueInstruction": {
+            "sv": "En klasskamrat har just kommit in. Hälsa med ett enda ord på svenska.",
+            "fi": "Kurssikaveri on juuri saapunut. Tervehdi häntä yhdellä ruotsinkielisellä sanalla."
+          }
+        },
+        "ex.first-meetings.thank-the-organiser": {
+          "instruction": {
+            "sv": "Arrangören hittar en plats åt dig. Skriv ett ord tack från denna lektion.",
+            "fi": "Järjestäjä löytää sinulle paikan. Kirjoita yksi sana kiitos tästä oppitunnista."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Tack! erkänner hjälpen.",
+              "fi": "Tack! myöntää avun."
+            },
+            "other": {
+              "sv": "Använd Tack! för tack!",
+              "fi": "Käytä Tack!:ta kiittääksesi!"
+            },
+            "specific": {
+              "Hej": {
+                "sv": "Du har hälsat arrangören. För att tacka dem, skriv Tack!",
+                "fi": "Olet tervehtinyt järjestäjää. Kiitä heitä kirjoittamalla Tack!"
+              }
+            }
+          }
+        },
+        "ex.first-meetings.last-out-the-door": {
+          "instruction": {
+            "sv": "Du har redan tackat din värd och valt farväl när du går.",
+            "fi": "Olet jo kiittänyt isäntääsi. Valitse hyvästit lähtiessäsi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hej då! stänger bytet.",
+              "fi": "Hej då! sulkee pörssin."
+            },
+            "specific": {
+              "a": {
+                "sv": "Tack tack värd. Hej då här är Hej då!",
+                "fi": "Tack kiittää isäntää. Jäähyväiset ovat tässä Hej då!"
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.first-meetings.door-opens": {
+          "[\"sv-hej-54d97fd3\",\"hej\",\"hi, when meeting someone\"]": {
+            "sv": "Hej, när du träffar någon",
+            "fi": "hei, kun tapaat jonkun"
+          }
+        },
+        "step.first-meetings.someone-leaves": {
+          "[\"phrase.say-goodbye\",\"Hej då!\",\"Bye!\"]": {
+            "sv": "Hejdå!",
+            "fi": "Hei sitten!"
+          }
+        },
+        "step.first-meetings.hold-the-door": {
+          "[\"sv-tack-31604781\",\"tack\",\"thank you\"]": {
+            "sv": "Tack.",
+            "fi": "kiitos"
+          },
+          "[\"sv-valkommen-6bd18500\",\"välkommen\",\"welcome, addressed to one visitor\"]": {
+            "sv": "välkommen, adresserad till en besökare",
+            "fi": "Tervetuloa, osoitettu yhdelle vierailijalle"
+          }
+        },
+        "step.first-meetings.how-is-the-guest": {
+          "[\"sv-bra-99a1758c\",\"bra\",\"fine, in a reply about wellbeing\"]": {
+            "sv": "bra, i ett svar om välbefinnande",
+            "fi": "hieno, vastauksessa hyvinvointiin"
+          },
+          "[\"phrase.ask-how-someone-feels\",\"Hur mår du?\",\"How are you?\"]": {
+            "sv": "Hur mår du?",
+            "fi": "Mitä kuuluu?"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.first-meetings.give-your-name": {
+      "title": {
+        "sv": "Ange ditt namn",
+        "fi": "Kerro nimesi"
+      },
+      "objective": {
+        "sv": "Introducera dig själv från en namnbricka.",
+        "fi": "Esittele itsesi nimimerkillä."
+      },
+      "completion": {
+        "sv": "Du övade på att presentera dig själv och hitta ett givet namn på ett formulär.",
+        "fi": "Harjoittelit itsesi esittelemistä ja tietyn nimen löytämistä lomakkeella."
+      },
+      "blocks": {
+        "step.first-meetings.badge-speakers": {
+          "badge-speakers": {
+            "text": {
+              "sv": "**Jag heter Liv.** och mitt namn är Liv. och jag heter Liv.. **Jag** är och. **Heter** berättar för någon vad du kallas. Liv är personen som talar.",
+              "fi": "**Jag heter Liv.** Nimeni on Liv. **Jag** on Il. **Heter** kertoo jollekulle, mitä te kutsutte. Liv on puhuva henkilö."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Jag heter Liv.** {{901}} **Jag** is {{902}} . **Heter** tells someone what you’re called. Liv is the person speaking.",
+                "sv": "**Jag heter Liv.** {{901}} **Jag** är {{902}} . **Heter** berättar för någon vad man kallas. Liv är den person som talar.",
+                "fi": "**Jag heter Liv.** {{901}} **Jag** on {{902}} . **Heter** kertoo jollekulle, mitä te kutsuitte. Liv on puhuva henkilö."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "My name is Liv.",
+                  "fi": "Minä olen Liv."
+                },
+                "902": {
+                  "en": "I",
+                  "fi": "Minä"
+                }
+              }
+            }
+          }
+        },
+        "step.first-meetings.swap-the-name": {
+          "swap-the-name": {
+            "text": {
+              "sv": "Liv säger **Jag heter Liv.** Bo säger **Jag heter Bo.** Behåll **Jag heter** och sätta ditt namn i slutet. Du kan använda ett fiktivt namn hela.",
+              "fi": "Liv sanoo **Jag heter Liv.** Bo sanoo **Jag heter Bo.** Pidä **Jag heter** ja laita nimesi loppuun. Voit käyttää kuvitteellista nimeä kauttaaltaan."
+            }
+          }
+        },
+        "step.first-meetings.read-registration": {
+          "read-registration": {
+            "text": {
+              "sv": "**Namn** betyder namn. Du kan se det ovanför en bricka. **Förnamn** betyder påstått namn. Om ditt fullständiga namn är Liv Berg, är ditt förnamn Liv.",
+              "fi": "**Namn** tarkoittaa etunimeä. Voit nähdä sen nimilapun yläpuolella. **Förnamn** tarkoittaa etunimeä. Jos nimesi on Liv Berg, nimesi on Liv."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Namn** means {{901}} . You might see it above a badge. **Förnamn** means {{902}} . If your full name is Liv Berg, your given name is Liv.",
+                "sv": "**Namn** betyder {{901}} . Du kan se det ovanför en bricka. **Förnamn** betyder {{902}} . Om ditt fullständiga namn är Liv Berg, är ditt förnamn Liv.",
+                "fi": "**Namn** tarkoittaa {{901}} . Voit nähdä sen virkamerkin yläpuolella. **Förnamn** tarkoittaa {{902}} . Jos koko nimesi on Liv Berg, nimesi on Liv."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "name",
+                  "fi": "nimi"
+                },
+                "902": {
+                  "en": "given name",
+                  "fi": "etunimi"
+                }
+              }
+            }
+          }
+        },
+        "step.first-meetings.stress-in-heter": {
+          "stress-in-heter": {
+            "text": {
+              "sv": "Titta på **he**-ter. Den första stavelsen bär på stressen. Genom att skriva, hålla ihop ordet: **heter**.",
+              "fi": "Katso **he**-teriä. Ensimmäinen tavu kantaa stressiä. Kirjallisessa mielessä pidä sana kasassa: **heter**."
+            }
+          }
+        },
+        "step.first-meetings.personal-turn": {
+          "personal-turn": {
+            "text": {
+              "sv": "Nu prova det med namnet du vill som någon att använda. Du kan säga det privat eller skriva det på papper. Om du föredrar ett fiktivt namn, använd Elin. Du kan också bara fortsätta.",
+              "fi": "Nyt kokeile nimeä, jota haluat jonkun käyttävän. Voit sanoa sen yksityisesti tai kirjoittaa sen paperille. Jos haluat fiktiivisen nimen, käytä Eliniä. Voit myös vain jatkaa."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.first-meetings.greet-the-badge-holder": {
+          "instruction": {
+            "sv": "En ny person kommer till polisbrickan och skriver ett enda ord från dörren.",
+            "fi": "Virkamerkkipöytään tulee uusi henkilö, joka kirjoittaa yhden sanan tervehdyksen ovelta."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du har öppnat börsen.",
+              "fi": "Olet avannut vaihtokaupan."
+            },
+            "other": {
+              "sv": "Hälsa dem med Hej!",
+              "fi": "Tervehdi heitä Hej!:llä\""
+            },
+            "specific": {
+              "Hej då": {
+                "sv": "De har just anlänt.",
+                "fi": "He saapuivat juuri."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.seat-the-speakers": {
+          "instruction": {
+            "sv": "Matcha introduktionerna på sittsedlarna till brickorna. Varje högtalare behöver sin egen bricka.",
+            "fi": "Vastaa nimilappujen istumalapuissa olevia esittelyjä. Jokainen puhuja tarvitsee oman virkamerkkinsä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Namnet i slutet identifierar innehavaren av märket.",
+              "fi": "Lopussa oleva nimi tunnistaa nimilapun haltijan."
+            },
+            "notSure": {
+              "sv": "Titta på det här paret och fortsätt sen.",
+              "fi": "Katso tätä paria ja jatka sitten."
+            },
+            "specific": {
+              "a": {
+                "sv": "Hitta Bo och hans bricka.",
+                "fi": "Etsi Bo'sin nimilappu."
+              },
+              "b": {
+                "sv": "Leta efter Liv.",
+                "fi": "Etsi Liviä."
+              },
+              "c": {
+                "sv": "Leta efter Pia.",
+                "fi": "Etsi Pia."
+              }
+            }
+          },
+          "pairs": {
+            "a": {
+              "feedback": {
+                "sv": "Hitta Bo och hans bricka.",
+                "fi": "Etsi Bo'sin nimilappu."
+              }
+            },
+            "b": {
+              "feedback": {
+                "sv": "Leta efter Liv.",
+                "fi": "Etsi Liviä."
+              }
+            },
+            "c": {
+              "feedback": {
+                "sv": "Leta efter Pia.",
+                "fi": "Etsi Pia."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.read-a-badge-label": {
+          "instruction": {
+            "sv": "En tom bricka har bara en rubrik, **Namn**. Vilken information hör hemma på den?",
+            "fi": "Tyhjällä nimilapulla on vain yksi suunta: **Namn**."
+          },
+          "choices": {
+            "a": {
+              "sv": "Hur personen känner sig",
+              "fi": "Miltä ihmisestä tuntuu"
+            },
+            "b": {
+              "sv": "Personens namn",
+              "fi": "Henkilön nimi"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Namn säger åt dig att skriva ett namn här.",
+              "fi": "Namn käski laittaa nimen tähän."
+            },
+            "notSure": {
+              "sv": "Personens namn",
+              "fi": "Henkilön nimi"
+            },
+            "specific": {
+              "a": {
+                "sv": "Detta märke identifierar personen. Namn betyder namn.",
+                "fi": "Tämä merkki tunnistaa henkilön. Namn tarkoittaa nimeä."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.field-headings": {
+          "instruction": {
+            "sv": "Du vet **Liv** är det förnamn. Vilken svensk rubrik kräver just den delen?",
+            "fi": "Missä ruotsinkielisessä otsikossa nimenomaan kysytään juuri sitä osaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Förnamn frågar efter förnamn.",
+              "fi": "Förnamn kysyy etunimeä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Namn betyder namn. Välj den rubrik som specifikt säger Ge namn.",
+                "fi": "Namn tarkoittaa nimeä. Valitse otsikko, jossa lukee erikseen \"anneltu nimi\"."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.build-the-introduction": {
+          "instruction": {
+            "sv": "Din bricka läser \"Kim**\".",
+            "fi": "Virkamerkissä lukee **Kim**. Rakenna lause Nimeni on Kim."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Talaren kommer först och namnet följer heter.",
+              "fi": "Puhuja tulee ensin, ja nimi on heter."
+            },
+            "other": {
+              "sv": "Börja med personen som talar och använd namnordet.",
+              "fi": "Aloita puhuvasta henkilöstä ja käytä nimeämissanaa. Nimi jää viimeiseksi."
+            }
+          },
+          "cue": {
+            "english": "My name is Kim.",
+            "finnish": "Minun nimeni on Kim.",
+            "instructionEnglish": "Your badge reads **Kim**. Build the sentence the cue"
+          },
+          "cueInstruction": {
+            "sv": "Det står **Kim** på din namnskylt. Bygg meningen på svenska.",
+            "fi": "Nimilapussasi lukee **Kim**. Muodosta vihjeen mukainen lause ruotsiksi."
+          }
+        },
+        "ex.first-meetings.another-badge": {
+          "instruction": {
+            "sv": "Din nya bricka läser **Sam**. Använd hela tre-ord namngivning mönster du lärt dig att presentera dig själv.",
+            "fi": "Uusi nimilapussasi lukee **Sam**. Käytä koko kolmen sanan nimeämiskaavaa, jonka opit esittelemään itsesi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nån som läser det här vet vad man ska kalla dig.",
+              "fi": "Joku, joka lukee tätä, tietää miksi kutsua sinua."
+            },
+            "other": {
+              "sv": "Sätt Jaga heter före Sam.",
+              "fi": "Laita Jag heter Samin eteen."
+            },
+            "specific": {
+              "Jag heta Sam": {
+                "sv": "Du har rätt verb. I denna mening använda heter.",
+                "fi": "Sinulla on oikea verbi. Tässä lauseessa käytetään heter."
+              }
+            },
+            "otherValidForm": {
+              "Sam": {
+                "sv": "Den här gången övar du på hela ramen.",
+                "fi": "Nimi on selkeä, ja tällä kertaa harjoitellaan kokonaisuutta."
+              },
+              "Jag är Sam": {
+                "sv": "Det kan identifiera dig. Den här uppgiften frågar efter namngivningsramen.",
+                "fi": "Se voi tunnistaa sinut. Tämä tehtävä vaatii nimeämiskehystä."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.first-meetings.badge-speakers": {
+          "[\"sv-jag-f0c08efd\",\"jag\",\"I, the speaker\"]": {
+            "sv": "I, talaren",
+            "fi": "I, puhuja"
+          },
+          "[\"sv-heta-4e28a655\",\"heter\",\"to be called (a name)\"]": {
+            "sv": "som ska kallas (ett namn)",
+            "fi": "Nimettävä (nimi)"
+          }
+        },
+        "step.first-meetings.swap-the-name": {
+          "[\"phrase.give-your-name\",\"Jag heter …\",\"My name is …\"]": {
+            "sv": "Mitt namn är...",
+            "fi": "Nimeni on..."
+          }
+        },
+        "step.first-meetings.read-registration": {
+          "[\"sv-namn-3fcf931a\",\"namn\",\"name on a badge or form\"]": {
+            "sv": "Namn på en bricka eller blankett",
+            "fi": "nimi nimilapussa tai lomakkeessa"
+          },
+          "[\"sv-fornamn-556ddc1e\",\"förnamn\",\"given name\"]": {
+            "sv": "förnamn",
+            "fi": "etunimi"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.first-meetings.ask-a-name": {
+      "title": {
+        "sv": "Ta reda på vad någon heter",
+        "fi": "Selvitä, mikä toisen nimi on"
+      },
+      "objective": {
+        "sv": "Få ett saknat namn från personen bredvid dig.",
+        "fi": "Hanki puuttuva nimi viereiseltä henkilöltä."
+      },
+      "completion": {
+        "sv": "Du övade på att fråga efter ett namn och svara när någon frågar hur du mår.",
+        "fi": "Harjoitit nimen kysymistä ja vastaamista, kun joku kysyy, miten voit."
+      },
+      "blocks": {
+        "step.first-meetings.turn-to-a-partner": {
+          "turn-to-a-partner": {
+            "text": {
+              "sv": "**Vad heter du?** betyder \"Vad är ditt namn?\" Använd hela frågan när den andra personens namn saknas. **Vad** betyder \"vad\" och **du** Det är den enda personen du pratar med. **Jag heter Alva** ger ett namn. **Alva** är också ett naturligt kort svar.",
+              "fi": "**Vad heter du?** tarkoittaa nimeäsi?Käytä koko kysymystä, kun toisen henkilön nimi puuttuu. **Vad** tarkoittaa mitä, ja **du** On ainoa henkilö, jolle puhut. **Jag heter Alva** antaa nimen. **Alva** on myös luonnollinen lyhyt vastaus."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Vad heter du?** means {{901}} Use the whole question when the other person’s name is missing. **Vad** means {{902}} , and **du** is the one person you’re speaking to. **Jag heter Alva** gives a name. **Alva** is also a natural short reply.",
+                "sv": "**Vad heter du?** betyder {{901}} Använd hela frågan när den andra personens namn saknas. **Vad** betyder {{902}} , och **du** är den person du talar med. **Jag heter Alva** ger ett namn. **Alva** är också ett naturligt kort svar.",
+                "fi": "**Vad heter du?** tarkoittaa {{901}} Käytä koko kysymystä, kun toisen henkilön nimi puuttuu. **Vad** tarkoittaa {{902}} ja **du** on ainoa henkilö, jolle puhut. **Jag heter Alva** antaa nimen. **Alva** on myös luonnollinen lyhyt vastaus."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "What’s your name?",
+                  "fi": "Mikä sinun nimesi on?"
+                },
+                "902": {
+                  "en": "what",
+                  "fi": "mitä"
+                }
+              }
+            }
+          }
+        },
+        "step.first-meetings.confirm-one-person": {
+          "confirm-one-person": {
+            "text": {
+              "sv": "**Du** betyder \"du\" när du talar med en person. **Ja** betyder \"ja\". Din bricka läser Alva. Någon pekar på den och frågar **Alva?** Du kan bekräfta med **Ja.**",
+              "fi": "**Du** tarkoittaa, että kun puhut yhdelle henkilölle. **Ja** tarkoittaa \"kyllä\". Virkamerkkisi lukee Alvaa. Joku osoittaa siihen ja kysyy **Alvaa?** Voit vahvistaa sen **Jalla.**"
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Du** means {{901}} when you speak to one person. **Ja** means {{902}} . Your badge reads Alva. Someone points to it and asks **Alva?** You can confirm with **Ja.**",
+                "sv": "**Du** betyder {{901}} när du talar med en person. **Ja** betyder {{902}} . Din bricka läser Alva. Någon pekar på den och frågar **Alva?** Du kan bekräfta med **Ja.**",
+                "fi": "**Du** tarkoittaa {{901}} , kun puhuu yhdelle henkilölle. **Ja** tarkoittaa {{902}} . Virkamerkkisi lukee Alva. Joku viittaa siihen ja kysyy **Alva?** Voit vahvistaa sen **Jalla.**"
+              },
+              "counterparts": {
+                "901": {
+                  "en": "you",
+                  "fi": "sinä"
+                },
+                "902": {
+                  "en": "yes",
+                  "fi": "kyllä"
+                }
+              }
+            }
+          }
+        },
+        "step.first-meetings.feeling-well": {
+          "feeling-well": {
+            "text": {
+              "sv": "**Hur mår du?** frågar hur du känner dig. **Hur** betyder på vilket sätt och **mår** handlar om hur någon känner sig här. Du såg **Bra, tack** vid dörren. Försök nu att ge det svaret själv.",
+              "fi": "**Hur mår du?** kysyy, miltä sinusta tuntuu. **Hur** tarkoittaa, että \"miten tuntuu\" ja **mår** kertoo siitä, miltä täällä tuntuu. Näit **Bra, tack** ovella. Yritä nyt itse antaa vastaus."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Hur mår du?** asks how you feel. **Hur** means {{901}} and **mår** is about how someone feels here. You saw **Bra, tack** at the door. Now try giving that reply yourself.",
+                "sv": "**Hur mår du?** frågar hur du känner dig. **Hur** betyder {{901}} och **mår** handlar om hur någon känner sig här. Du såg **Bra, tack** vid dörren. Försök nu ge det svaret själv.",
+                "fi": "**Hur mår du?** kysyy, miltä sinusta tuntuu. **Hur** tarkoittaa {{901}} ja **mår** tarkoittaa sitä, miltä täällä tuntuu. Näit **Bra, tack** ovella. Yritä nyt itse vastata."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "how",
+                  "fi": "miten"
+                }
+              }
+            }
+          }
+        },
+        "step.first-meetings.two-question-melodies": {
+          "two-question-melodies": {
+            "text": {
+              "sv": "Båda frågorna kan låta vänliga. Titta på orden som berättar vad talaren vill veta. Du kan prova de två frågorna tyst om du vill.",
+              "fi": "Molemmat kysymykset voivat kuulostaa ystävällisiltä. Katso sanoja, jotka kertovat, mitä puhuja haluaa tietää. Voit kokeilla näitä kahta kysymystä hiljaa, jos haluat."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.first-meetings.whose-badge": {
+          "instruction": {
+            "sv": "Ta brickan **Noor**. Hälsa den nya partnern om du vill, introducera dig själv genom att använda det fullständiga namnmönstret från sista lektionen.",
+            "fi": "Ota nimilappu **Noor**. Tervehdi uutta kumppania, jos haluat, ja esittele itsesi viimeisen oppitunnin täydellä nimikuviolla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du har gett namnet på din bricka.",
+              "fi": "Olet antanut nimen virkamerkissäsi."
+            },
+            "other": {
+              "sv": "Sätt Jaga heter före Noor.",
+              "fi": "Laita Jag heter Noorin edelle."
+            },
+            "otherValidForm": {
+              "Noor": {
+                "sv": "Försök med hela namngivningen här.",
+                "fi": "Se tunnistaa sinut."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.match-two-replies": {
+          "instruction": {
+            "sv": "Någon frågar **Vad heter du?** Vilket svar ger detaljerna de vill ha?",
+            "fi": "Joku kysyy **Vad heter du?** Mikä vastaus antaa haluamansa yksityiskohdat?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Lo levererar ett namn.",
+              "fi": "Lo toimittaa nimen."
+            },
+            "specific": {
+              "a": {
+                "sv": "Den här personen har bett om ett namn.",
+                "fi": "Se kertoo, miltä sinusta tuntuu."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.read-question-words": {
+          "instruction": {
+            "sv": "Matcha varje markerat ord i sin välkända fråga med dess innebörd här.",
+            "fi": "Match jokainen korostettu sana tutussa kysymyksessään sen merkitykseen tässä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vad frågar Vad. Hur frågar Hur. Mår handlar om känsla.",
+              "fi": "\"Vad kysyy, mitä on tekeillä.\" Hur kysyy, kuinka on. Mår kertoo tunteesta."
+            },
+            "notSure": {
+              "sv": "Titta på det här paret och fortsätt sen.",
+              "fi": "Katso tätä paria ja jatka sitten."
+            },
+            "specific": {
+              "a": {
+                "sv": "Vad betyder \"vad\".",
+                "fi": "Vad tarkoittaa \"mitä\"."
+              },
+              "b": {
+                "sv": "Hur betyder \"hur\".",
+                "fi": "Hur tarkoittaa \"miten\"."
+              },
+              "c": {
+                "sv": "Mår hänvisar till hur någon känner sig.",
+                "fi": "Mår viittaa siihen, miltä ihmisestä tuntuu."
+              }
+            }
+          },
+          "pairs": {
+            "a": {
+              "rightText": {
+                "sv": "vad",
+                "fi": "mitä"
+              },
+              "feedback": {
+                "sv": "Vad betyder \"vad\".",
+                "fi": "Vad tarkoittaa \"mitä\"."
+              }
+            },
+            "b": {
+              "rightText": {
+                "sv": "hur",
+                "fi": "miten"
+              },
+              "feedback": {
+                "sv": "Hur betyder \"hur\".",
+                "fi": "Hur tarkoittaa \"miten\"."
+              }
+            },
+            "c": {
+              "feedback": {
+                "sv": "Mår hänvisar till hur någon känner sig.",
+                "fi": "Mår viittaa siihen, miltä ihmisestä tuntuu."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.assemble-a-question": {
+          "instruction": {
+            "sv": "Fråga en ny klasskamrat vad de heter.",
+            "fi": "Kysy uudelta luokkakaverilta heidän nimeään ja kokoa koko kysymys."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vad heter du? får det saknade namnet.",
+              "fi": "Vad heter du? saa puuttuvan nimen."
+            },
+            "other": {
+              "sv": "Håll ihop Vad heter du? som en fråga.",
+              "fi": "Pidä Vad heter du? yhdessä yhtenä kysymyksenä."
+            }
+          }
+        },
+        "ex.first-meetings.address-one-person": {
+          "instruction": {
+            "sv": "Du läser båda delarna av utbytet. Skriv det svenska ordet för \"du\" när du vänder dig till en person.",
+            "fi": "Luet molemmat osat vaihdosta. Kirjoita ruotsinkielinen sana YouYou-sanalle, kun puhut yhdelle henkilölle."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du pekar på din partner.",
+              "fi": "Du osoittaa pariasi."
+            },
+            "other": {
+              "sv": "Ordet är du.",
+              "fi": "Sana on du."
+            },
+            "specific": {
+              "jag": {
+                "sv": "Jag är den person som talar. Använd du för den person du talar med.",
+                "fi": "Jag on henkilö puhuu. Käytä du henkilö, jolle puhut."
+              }
+            }
+          },
+          "cue": {
+            "english": "you",
+            "finnish": "sinä",
+            "instructionEnglish": "You’re reading both parts of the exchange. Write the Swedish word for the cue when you address one person."
+          },
+          "cueInstruction": {
+            "sv": "Du läser båda replikerna. Skriv det svenska ordet i ledtråden när du talar till en person.",
+            "fi": "Luet molemmat repliikit. Kirjoita vihjeen ruotsinkielinen vastine, kun puhuttelet yhtä henkilöä."
+          }
+        },
+        "ex.first-meetings.confirm-the-badge": {
+          "instruction": {
+            "sv": "Din bricka läser **Lo**. Din partner checkar “Lo?” Skriv ett ord “yes” du lärt dig.",
+            "fi": "Virkamerkkisi lukee **Lo**. Kumppanisi tarkistaa “Lo?” Kirjoita yksi sana “yes”, jonka olet oppinut."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ja bekräftar rätt namn.",
+              "fi": "Ja vahvistaa oikean nimen."
+            },
+            "other": {
+              "sv": "Ja betyder ja.",
+              "fi": "Ja tarkoittaa kyllä."
+            },
+            "otherValidForm": {
+              "Lo": {
+                "sv": "Upprepar namnet kan bekräfta det. Här använd ordet för ja.",
+                "fi": "Nimen toistaminen voi vahvistaa sen. Käytä tässä sanaa \"kyllä\"."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.first-meetings.guide-the-wellbeing-reply": {
+          "instruction": {
+            "sv": "Din klasskamrat frågar hur du känner.",
+            "fi": "Luokkakaverisi kysyy, miltä sinusta tuntuu."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Bra ger svaret och tack lägger till tack.",
+              "fi": "Bra antaa vastauksen ja tack lisää kiitosta."
+            },
+            "other": {
+              "sv": "Ge hur du känner dig först, tacka personen.",
+              "fi": "Kerro ensin, miltä sinusta tuntuu. Kiitä sitten henkilöä."
+            }
+          },
+          "cue": {
+            "english": "Fine, thanks.",
+            "finnish": "Hyvää, kiitos.",
+            "instructionEnglish": "Your classmate asks how you feel. Build the cue"
+          },
+          "cueInstruction": {
+            "sv": "Din klasskamrat frågar hur du mår. Bygg det korta svaret på svenska.",
+            "fi": "Kurssikaveri kysyy vointiasi. Muodosta vihjeen mukainen lyhyt vastaus ruotsiksi."
+          }
+        },
+        "ex.first-meetings.reply-to-the-host": {
+          "instruction": {
+            "sv": "Värden frågar **Hur mår du?** Ge den korta “fine” svar du lärt dig. Lägg till tack om du vill.",
+            "fi": "Isäntä kysyy **Hur mår du?** Anna oppimasi lyhyt “fine” vastaus. Kiitokset, jos haluat."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du har sagt att du mår bra.",
+              "fi": "Olet sanonut, että voit hyvin."
+            },
+            "other": {
+              "sv": "Svaret som övas här är Bra eller Bra, tack.",
+              "fi": "Tässä vastaus on Bra tai Bra, tack."
+            },
+            "specific": {
+              "Tack": {
+                "sv": "Tacka värden och lägg till hur du känner.",
+                "fi": "Se kiittää isäntää."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.first-meetings.missing-detail": {
+          "instruction": {
+            "sv": "En klasskamrat har sagt hur de känner, brickan är tom. Vilken fråga får den saknade detaljen?",
+            "fi": "Luokkakaveri on kertonut, miltä heistä tuntuu, ja heidän virkamerkkinsä on tyhjä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Namnfrågan fyller brickan.",
+              "fi": "Nimikysymys täyttää nimilapun."
+            },
+            "specific": {
+              "a": {
+                "sv": "Du vet redan hur de känner, fråga efter deras namn.",
+                "fi": "Tiedät jo, miltä heistä tuntuu."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.meet-the-new-partner": {
+          "instruction": {
+            "sv": "Vid ett annat bord är någon redo att presentera sig. Skriv hela namnfrågan från denna lektion.",
+            "fi": "Toisessa pöydässä joku on valmis esittelemään itsensä. Kirjoittakaa koko nimikysymys tästä oppitunnista."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nu kan din partner ange namnet.",
+              "fi": "Nyt kumppanisi voi antaa nimen."
+            },
+            "other": {
+              "sv": "Använd Vad heter du? för att fråga den andra personen.",
+              "fi": "Kysy toiselta henkilöltä Vad heter du?."
+            },
+            "specific": {
+              "Hur mår du": {
+                "sv": "Det frågar hur de känner sig.",
+                "fi": "Se kysyy, miltä heistä tuntuu."
+              },
+              "Jag heter": {
+                "sv": "Det börjar din egen introduktion.",
+                "fi": "Siitä alkaa oma esittelysi."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.first-meetings.turn-to-a-partner": {
+          "[\"sv-vad-4fb92cc5\",\"vad\",\"what, in the name question\"]": {
+            "sv": "Vad, i namnet frågan",
+            "fi": "mitä, nimikysymyksessä"
+          },
+          "[\"sv-du-50c060fc\",\"du\",\"you, one person being addressed\"]": {
+            "sv": "du, en person som tilltalas",
+            "fi": "sinua, yhtä henkilöä puhutellaan"
+          },
+          "[\"phrase.ask-someones-name\",\"Vad heter du?\",\"What is your name?\"]": {
+            "sv": "Vad är ditt namn?",
+            "fi": "Mikä sinun nimesi on?"
+          }
+        },
+        "step.first-meetings.confirm-one-person": {
+          "[\"sv-ja-c9c9672b\",\"ja\",\"yes, confirming a detail\"]": {
+            "sv": "ja, bekräfta en detalj",
+            "fi": "Kyllä, vahvistan yksityiskohdan"
+          }
+        },
+        "step.first-meetings.feeling-well": {
+          "[\"sv-hur-70650dac\",\"hur\",\"how, in a wellbeing question\"]": {
+            "sv": "hur, i en välfärdsfråga",
+            "fi": "miten, hyvinvointikysymyksessä"
+          },
+          "[\"sv-ma-e2ad2cef\",\"mår\",\"to feel, when asking about wellbeing\"]": {
+            "sv": "att känna, när man frågar om välbefinnande",
+            "fi": "tuntea, kun kysyy hyvinvoinnista"
+          },
+          "[\"sv-bra-99a1758c\",\"bra\",\"fine, in a reply about wellbeing\"]": {
+            "sv": "bra, i ett svar om välbefinnande",
+            "fi": "hieno, vastauksessa hyvinvointiin"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.first-meetings.repair-a-name": {
+      "title": {
+        "sv": "Be om en upprepning eller stavning",
+        "fi": "Pyydä toistamista tai kirjoitustapaa"
+      },
+      "objective": {
+        "sv": "Sätt den saknade delen av ett namn på rätt bricka.",
+        "fi": "Laita nimen puuttuva osa oikeaan nimilappuun."
+      },
+      "completion": {
+        "sv": "Du övade på att fråga igen och använda en skriftlig stavning för att hitta rätt namn.",
+        "fi": "Harjoittelit kysymistä uudelleen ja oikean nimen löytämistä kirjallisella kirjoitustavalla."
+      },
+      "blocks": {
+        "step.first-meetings.catch-attention": {
+          "catch-attention": {
+            "text": {
+              "sv": "En klasskamrat börjar vända sig bort. **Ursäkta.** (ensamstående) får sin uppmärksamhet. **Igen** betyder på nytt. Efter ett missat namn, är **En gång till, tack** en vänlig begäran om ett annat försök. **Igen, tack** fungerar också som en kort snabb i ett utbyte som redan pågår.",
+              "fi": "Luokkatoveri alkaa kääntyä pois. **Ursäkta.** saa heidän huomionsa. **Igen** tarkoittaa uudelleen. Menetetyn nimen jälkeen **En gång till, tack** on ystävällinen pyyntö toiselle yrittäjälle. **Igen, tack** toimii myös lyhyenä hetkenä jo käynnissä olevassa vaihdossa."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "A classmate starts to turn away. **Ursäkta.** ( {{901}} ) gets their attention. **Igen** means {{902}} . After a missed name, **En gång till, tack** is a friendly request for another try. **Igen, tack** also works as a brief prompt in an exchange that is already under way.",
+                "sv": "En klasskamrat börjar vända sig bort. **Ursäkta.** ( {{901}} ) får sin uppmärksamhet. **Igen** betyder {{902}} . Efter ett missat namn, är **En gång till, tack** en vänlig begäran om ett nytt försök. **Igen, tack** fungerar också som en kort snabb i ett utbyte som redan pågår.",
+                "fi": "Luokkatoveri alkaa kääntyä pois. **Ursäkta.** ( {{901}} ) saa heidän huomionsa. **Igen** tarkoittaa {{902}} '. Menetetyn nimen jälkeen **En gång till, tack** on ystävällinen pyyntö toiselle yrittämiselle. **Igen, tack** toimii myös lyhyenä hetkenä käynnissä olevassa vaihdossa."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "Excuse me.",
+                  "fi": "Anteeksi."
+                },
+                "902": {
+                  "en": "again",
+                  "fi": "jälleen"
+                }
+              }
+            }
+          }
+        },
+        "step.first-meetings.repeat-or-spell": {
+          "repeat-or-spell": {
+            "text": {
+              "sv": "**En gång till, tack.** betyder \"en gång till, tack\". Använd den när den andra personen redan vet vad du missat. Om du vill ha bokstäverna, använd **Hur stavas det?** (en gång till) (en gång stavas det?). Lär dig stavningsfrågan som helhet.",
+              "fi": "**En gång till, tack.** tarkoittaa vielä kerran, ole hyvä. Käytä sitä, kun toinen henkilö jo tietää, mitä menetit. Jos haluat kirjaimet, käytä **Hur stavas det?** (miten se kirjoitetaan?) Opi oikeinkirjoituskysymys kokonaisuudessaan."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**En gång till, tack.** means {{901}} Use it when the other person already knows what you missed. If you want the letters, use **Hur stavas det?** ( {{902}} ). Learn the spelling question as a whole.",
+                "sv": "**En gång till, tack.** betyder {{901}} Använd den när den andra personen redan vet vad du missat. Om du vill ha bokstäverna, använd **Hur stavas det?** ( {{902}} ). Lär dig stavningsfrågan som helhet.",
+                "fi": "**En gång till, tack.** tarkoittaa {{901}} Käytä sitä, kun toinen henkilö jo tietää, mitä sinulta jäi huomaamatta. Jos haluat kirjaimet, käytä **Hur stavas det?** ( {{902}} )."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "One more time, please.",
+                  "fi": "Vielä kerran, kiitos."
+                },
+                "902": {
+                  "en": "How is it spelled?",
+                  "fi": "Miten se kirjoitetaan?"
+                }
+              }
+            }
+          }
+        },
+        "step.first-meetings.letter-by-letter": {
+          "letter-by-letter": {
+            "text": {
+              "sv": "Anteckningen visar **Ma...**. Två brickor läses **Maj** och **Maja**. Du frågar **Hur stavas det?** Svaret är **M-a-j**. Den sista bokstaven är j, så ge personen märket **Maj**.",
+              "fi": "Viestissä näkyy **Ma...**. Kaksi merkkiä luettiin **Maj** ja **Maja**. Kysyt **Hur stavas det?** Vastaus on **M-a-j**. Viimeinen kirjain on j, joten anna merkki henkilölle **Maj**."
+            }
+          }
+        },
+        "step.first-meetings.write-it-down": {
+          "write-it-down": {
+            "text": {
+              "sv": "Formulärrubriken är **Namn** ( på engelska). Under den frågar **Förnamn** efter förnamn och **Efternamn** efter efternamn. Om någon har en penna, kan du peka på hela begäran **Kan du skriva det?** (Kan du skriva ner det? ). **Skriva** betyder skriv.",
+              "fi": "Lomakkeen otsikko on **Namn** (Namn**). Sen alla **Förnamn** kysyy etunimeä ja **Efternamn** sukunimeä. Jos jollakulla on kynä, voit viitata koko pyyntöön **Kan du skriva det?** (Voitko kirjoittaa sen ylös?). **Skriva** tarkoittaa kirjoitusta."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "The form heading is **Namn** ( {{901}} ). Under it, **Förnamn** asks for the given name and **Efternamn** for the family name. If someone has a pen, you can point to the whole request **Kan du skriva det?** ( {{902}} ). **Skriva** means {{903}} .",
+                "sv": "Formulärrubriken är **Namn** ( {{901}} ). Under den ber **Förnamn** om förnamn och **Efternamn** om efternamn. Om någon har en penna, kan du peka på hela begäran **Kan du skriva det?** ( {{902}} ). **Skriva** betyder {{903}} .",
+                "fi": "Lomakkeen otsikko on **Namn** ( {{901}} ). Sen alla **Förnamn** kysyy sukunimeä ja **Efternamn** sukunimeä. Jos jollakulla on kynä, voit viitata koko pyyntöön **Kan du skriva det?** ( {{902}} ). **Skriva** tarkoittaa {{903}} ."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "Name",
+                  "fi": "Nimi"
+                },
+                "902": {
+                  "en": "Can you write it down?",
+                  "fi": "Voitko kirjoittaa sen ylös?"
+                },
+                "903": {
+                  "en": "write",
+                  "fi": "kirjoita"
+                }
+              }
+            }
+          }
+        },
+        "step.first-meetings.letters-on-a-badge": {
+          "letters-on-a-badge": {
+            "text": {
+              "sv": "Titta på **a**, **å** och **ä**. De är olika bokstäver. Följ stavningen en person ger dig. Du behöver bara bokstäverna i namnet framför dig.",
+              "fi": "Katso **a**, **å** ja **ä**. Ne ovat erilaisia kirjaimia. Noudata henkilön antamia kirjoitustapoja. Et tarvitse vain edessäsi olevassa nimessä olevia kirjaimia."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.first-meetings.open-at-reception": {
+          "instruction": {
+            "sv": "Du skriver en klasskamrats bricka. Använd den välbekanta treordsfrågan för att ställa sitt namn.",
+            "fi": "Kirjoitat luokkakaverin nimilappua. Käytä tuttua kolmen sanan kysymystä kysyäksesi heidän nimeään."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det inbjuder till ett namn som svar.",
+              "fi": "Se vaatii nimen vastaukseksi."
+            },
+            "other": {
+              "sv": "Fråga Vad heter du?",
+              "fi": "Kysy Vadilta heter du?"
+            },
+            "specific": {
+              "Jag heter": {
+                "sv": "Det skulle starta din egen introduktion.",
+                "fi": "Se aloittaisi oman esittelysi."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.family-field": {
+          "instruction": {
+            "sv": "Kortet ger namnet **Rita Lund** och berättar att Lund är släktnamnet. Fältet säger **Efternamn**. Vad går där?",
+            "fi": "Kortissa on nimi **Rita Lund** ja se kertoo, että Lund on sukunimi. Kentällä lukee **Efternamn**. Mitä siellä tapahtuu?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Lund går in i familjenamnsfältet.",
+              "fi": "Lund menee sukunimikentälle."
+            },
+            "specific": {
+              "a": {
+                "sv": "Rita är det förnamn som Efternamn vill ha.",
+                "fi": "Etunimi on Rita. Efternamn kysyy sukunimeä."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.recognise-the-pen-request": {
+          "instruction": {
+            "sv": "Nästa person skickar just denna begäran: **Kan du skriva det?** Vilken åtgärd begär de?",
+            "fi": "Seuraava henkilö lähettää juuri tämän pyynnön: **Kan du skriva det?** Mitä he pyytävät?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Skriva betyder att skriva.",
+              "fi": "Skriva tarkoittaa kirjoittamista."
+            },
+            "specific": {
+              "b": {
+                "sv": "En upprepning frågar efter namnet igen. Med skrift, personen vill ha det skriftligt.",
+                "fi": "Toistaja pyytää nimeä uudelleen. Skrivan kanssa henkilö haluaa sen kirjallisena."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.choose-a-repair": {
+          "instruction": {
+            "sv": "Matcha varje begäran med den typ av hjälp den uttryckligen ber om.",
+            "fi": "Massaa jokainen pyyntö sellaiseen apuun, jota se nimenomaisesti pyytää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En upprepning ger en annan chans. En stavning ger bokstäverna.",
+              "fi": "Toistaminen antaa uuden mahdollisuuden, kirjoitusasu antaa kirjaimet."
+            },
+            "notSure": {
+              "sv": "Titta på det här paret och fortsätt sen.",
+              "fi": "Katso tätä paria ja jatka sitten."
+            },
+            "specific": {
+              "a": {
+                "sv": "Den första begäran ber om en gång till.",
+                "fi": "Ensimmäinen pyyntö vaatii vielä kerran."
+              },
+              "b": {
+                "sv": "Den andra frågar efter stavningen.",
+                "fi": "Toinen kysyy kirjoitusasua."
+              },
+              "c": {
+                "sv": "Personen med pennan kan skriva ner det.",
+                "fi": "Kynän käyttäjä voi kirjoittaa sen ylös."
+              }
+            }
+          },
+          "pairs": {
+            "a": {
+              "feedback": {
+                "sv": "Den första begäran ber om en gång till.",
+                "fi": "Ensimmäinen pyyntö vaatii vielä kerran."
+              }
+            },
+            "b": {
+              "rightText": {
+                "sv": "Ge stavningen",
+                "fi": "Anna kirjoitusasu"
+              },
+              "feedback": {
+                "sv": "Den andra frågar efter stavningen.",
+                "fi": "Toinen kysyy kirjoitusasua."
+              }
+            },
+            "c": {
+              "feedback": {
+                "sv": "Personen med pennan kan skriva ner det.",
+                "fi": "Kynän käyttäjä voi kirjoittaa sen ylös."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.guide-the-spelling-request": {
+          "instruction": {
+            "sv": "Bygg frågan som frågar efter bokstäverna i namnet.",
+            "fi": "Laadi kysymys, jossa pyydetään nimen kirjaimia."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du har bett om stavningen.",
+              "fi": "Olet pyytänyt kirjoitustapaa."
+            },
+            "other": {
+              "sv": "Använd hela svängen Hur stavas det?",
+              "fi": "Käytä koko käännöstä Hur stavas det?"
+            }
+          }
+        },
+        "ex.first-meetings.stop-before-they-go": {
+          "instruction": {
+            "sv": "Någon är på väg att gå iväg. Skriv ett enda ord Ursäkta mig du lärt dig att få deras uppmärksamhet.",
+            "fi": "Joku on kävelemässä pois. Kirjoita yksi sana, jonka olet oppinut saamaan heidän huomionsa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nu kan du fråga efter de saknade detaljerna.",
+              "fi": "Nyt voit pyytää puuttuvaa yksityiskohtaa."
+            },
+            "other": {
+              "sv": "Uppmärksamhetsgettern är Ursäkta.",
+              "fi": "Ursäkta on huomionherättäjä."
+            },
+            "specific": {
+              "Tack": {
+                "sv": "Använd Ursäkta för att avbryta artigt.",
+                "fi": "Kiitokset tästä. Käytä Ursäktaa kohteliaasti keskeyttämiseen."
+              }
+            },
+            "near": {
+              "Ursakta": {
+                "sv": "Håll ä i ursäkta.",
+                "fi": "Pidä ä ursäktassa."
+              }
+            }
+          },
+          "cue": {
+            "english": "excuse me",
+            "finnish": "anteeksi",
+            "instructionEnglish": "Someone is about to walk away. Write the one-word the cue you learned to get their attention."
+          },
+          "cueInstruction": {
+            "sv": "Någon är på väg att gå. Använd det inlärda ordet för att få personens uppmärksamhet.",
+            "fi": "Joku on lähdössä. Kiinnitä hänen huomionsa sillä yhdellä sanalla, jonka opit."
+          }
+        },
+        "ex.first-meetings.repeat-the-missed-line": {
+          "instruction": {
+            "sv": "Värddatorn vet att du missade namnet. Skriv in den korta prompten “Again, please” med det enda ordet för “again”.",
+            "fi": "Isäntä tietää, että missasit nimen. Kirjoita lyhyt pikavihko “Again, please” yhdellä sanalla “again”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Igen frågar efter namnet igen.",
+              "fi": "Igen kysyy nimeä uudestaan."
+            },
+            "other": {
+              "sv": "Försök med Igen, tack.",
+              "fi": "Kokeile Igeniä, tack."
+            },
+            "otherValidForm": {
+              "En gång till tack": {
+                "sv": "Det kräver också en upprepning. Denna tur utövar det enda ordet igen.",
+                "fi": "Tämä vaatii myös toistamista, ja tämä vuoro käyttää ainoaa sanaa ign."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.first-meetings.ask-for-the-letters": {
+          "instruction": {
+            "sv": "Vid nästa skrivbord ser två märken stavningar möjliga. Använd frågan från denna lektion för att fråga hur namnet stavas.",
+            "fi": "Seuraavalla pöydällä kaksi nimilapun kirjoitustapaa näyttää mahdollisilta. Kysy tämän oppitunnin kysymyksellä, miten nimi kirjoitetaan."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Personen kan nu ge dig breven.",
+              "fi": "Henkilö voi nyt antaa kirjeet."
+            },
+            "other": {
+              "sv": "Använd Hur stavas det?",
+              "fi": "Käytä Hur stavas det?"
+            },
+            "specific": {
+              "Igen tack": {
+                "sv": "Det ber om en upprepning. Fråga efter bokstäverna med Hur stavas det?",
+                "fi": "Kysy kirjeistä Hur stavas det?"
+              },
+              "En gång till tack": {
+                "sv": "Det ber om en upprepning. Fråga efter bokstäverna med Hur stavas det?",
+                "fi": "Kysy kirjeistä Hur stavas det?"
+              }
+            }
+          }
+        },
+        "ex.first-meetings.hand-over-the-badge": {
+          "instruction": {
+            "sv": "Personen svarar skriftligen: **L-i-n-n**. Vilken bricka lämnar du över?",
+            "fi": "Henkilö vastaa kirjallisesti: **L-i-n-n**. Minkä nimilapun luovutat?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det stavas med två knappar, det är Linn.",
+              "fi": "Kirjoitus päättyy kahteen numeroon ja nimilappu on Linn."
+            },
+            "specific": {
+              "a": {
+                "sv": "Följ det skriftliga svaret hela vägen till den andra n.",
+                "fi": "Seuraa kirjallista vastausta aina toiseen n."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.thank-for-clarifying": {
+          "instruction": {
+            "sv": "De har hjälpt dig att avsluta brickan.",
+            "fi": "He ovat auttaneet sinua saamaan nimilapun valmiiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det erkänner hjälpen.",
+              "fi": "Se tunnustaa avun."
+            },
+            "other": {
+              "sv": "Använd Tack!",
+              "fi": "Käytä Tack!"
+            },
+            "specific": {
+              "Ursäkta": {
+                "sv": "Du har redan deras uppmärksamhet.",
+                "fi": "Sinulla on jo heidän huomionsa."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.first-meetings.catch-attention": {
+          "[\"sv-ursakta-d773693c\",\"ursäkta\",\"excuse me, to get attention politely\"]": {
+            "sv": "Ursäkta mig, för att få uppmärksamhet artigt",
+            "fi": "Anteeksi, saadakseni kohteliaasti huomiota"
+          },
+          "[\"sv-igen-1e1a515e\",\"igen\",\"again, asking for a repeat\"]": {
+            "sv": "igen, ber om en upprepning",
+            "fi": "pyytää taas toistamiseen"
+          }
+        },
+        "step.first-meetings.repeat-or-spell": {
+          "[\"phrase.request-a-repeat\",\"En gång till, tack\",\"One more time, please.\"]": {
+            "sv": "En gång till, tack.",
+            "fi": "Vielä kerran, kiitos."
+          },
+          "[\"phrase.ask-for-spelling\",\"Hur stavas det?\",\"How is it spelled?\"]": {
+            "sv": "Hur stavas det?",
+            "fi": "Miten se kirjoitetaan?"
+          }
+        },
+        "step.first-meetings.write-it-down": {
+          "[\"sv-efternamn-5da1abc2\",\"efternamn\",\"family name\"]": {
+            "sv": "Familjenamn",
+            "fi": "sukunimi"
+          },
+          "[\"sv-skriva-89844e17\",\"skriva\",\"to write down a name\"]": {
+            "sv": "att skriva ner ett namn",
+            "fi": "kirjoittaa nimi ylös"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.first-meetings.meet-a-new-partner": {
+      "title": {
+        "sv": "Träffa en ny partner",
+        "fi": "Tapaa uusi kumppani"
+      },
+      "objective": {
+        "sv": "Byt namn och återfinna en oklar detalj vid en ny registreringsdisk.",
+        "fi": "Vaihda nimiä ja selvitä epäselvä yksityiskohta uudessa rekisterissä."
+      },
+      "completion": {
+        "sv": "Du övade på ett skriftligt utbyte med en ny partner, inklusive en begäran om förtydligande.",
+        "fi": "Te harjoititte kirjallista vaihtoa uuden kumppanin kanssa, mukaan lukien selvityspyyntö."
+      },
+      "blocks": {
+        "step.first-meetings.change-partners": {
+          "change-partners": {
+            "text": {
+              "sv": "Du hjälper till vid ett registrerings bord. Först värma upp med en kollega. Då möter du en besökare vars namn tagg är ofullständig. Du kan pausa mellan de två mötena.",
+              "fi": "Ensin lämmität kollegan kanssa. Sitten tapaat vierailijan, jonka nimilappu on epätäydellinen. Voit pysähtyä kahden kokouksen väliin."
+            }
+          }
+        },
+        "step.first-meetings.read-the-desk": {
+          "read-the-desk": {
+            "text": {
+              "sv": "Skrivbordet säger **Välkommen!** I registreringsbladet står **Namn**, med plats för **Förnamn** och **Efternamn**. En besökare pekar på en penna och begäran **Kan du skriva det?** Du kan visa besökaren var du ska skriva.",
+              "fi": "Kirjoituspöydän mukaan **Välkommen!** Rekisterissä lukee **Namn**, jossa on välilyöntejä **Förnamn** ja **Efternamn**. Vierailija osoittaa kynään ja pyytää **Kan du skriva det?** Voit näyttää vierailijalle, mihin kirjoittaa."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.first-meetings.set-out-the-forms": {
+          "instruction": {
+            "sv": "Lägg de engelska guiderna bredvid rätt svenska etiketter på registreringsblanketten.",
+            "fi": "Laita englantilaiset oppaat rekisteröintilomakkeen oikeiden ruotsinkielisten merkkien viereen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Besökare kan nu hitta avsnittet för varje namn detalj.",
+              "fi": "Vierailijat voivat nyt löytää kunkin nimitietokohdan."
+            },
+            "notSure": {
+              "sv": "Titta på det här paret och fortsätt sen.",
+              "fi": "Katso tätä paria ja jatka sitten."
+            },
+            "specific": {
+              "a": {
+                "sv": "Efternamn är familjenamnet.",
+                "fi": "Efternamn on sukunimi."
+              },
+              "b": {
+                "sv": "Namn är den allmänna etiketten.",
+                "fi": "Namn on yleinen tuotemerkki."
+              },
+              "c": {
+                "sv": "Förnamn anger förnamn.",
+                "fi": "Förnamn täsmentää etunimen."
+              }
+            }
+          },
+          "pairs": {
+            "a": {
+              "rightText": {
+                "sv": "Familjenamn",
+                "fi": "Sukunimi"
+              },
+              "feedback": {
+                "sv": "Efternamn är familjenamnet.",
+                "fi": "Efternamn on sukunimi."
+              }
+            },
+            "b": {
+              "rightText": {
+                "sv": "Beteckning",
+                "fi": "Nimi"
+              },
+              "feedback": {
+                "sv": "Namn är den allmänna etiketten.",
+                "fi": "Namn on yleinen tuotemerkki."
+              }
+            },
+            "c": {
+              "rightText": {
+                "sv": "Förnamn",
+                "fi": "Etunimi"
+              },
+              "feedback": {
+                "sv": "Förnamn anger förnamn.",
+                "fi": "Förnamn täsmentää etunimen."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.before-the-desk-opens": {
+          "instruction": {
+            "sv": "Din kollega frågar **Hur mår du?** Ge den bekanta kort “fine” svar, med eller utan tack.",
+            "fi": "Kollegasi kysyy **Hur mår du?** Anna tutun lyhyt “fine” vastaus kiitoksin tai ilman."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du har svarat på frågan om välbefinnande.",
+              "fi": "Olet vastannut hyvinvointikysymykseen."
+            },
+            "other": {
+              "sv": "Du kan svara Bra, tack.",
+              "fi": "Voit vastata Bra, tack."
+            },
+            "specific": {
+              "Tack": {
+                "sv": "Säg hur du känner dig också.",
+                "fi": "Sano myös, miltä sinusta tuntuu."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.first-meetings.check-a-label": {
+          "instruction": {
+            "sv": "Namnet på ditt kuvert är korrekt. Använd ett ord ja för att bekräfta det.",
+            "fi": "Nimi kirjekuoressa on oikea. Vahvista se yhdellä sanalla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du har bekräftat rätt kuvert.",
+              "fi": "Olet vahvistanut oikean kirjekuoren."
+            },
+            "other": {
+              "sv": "Bekräftelseordet är Ja.",
+              "fi": "Vahvistussana on Ja."
+            }
+          },
+          "cue": {
+            "english": "yes",
+            "finnish": "kyllä",
+            "instructionEnglish": "The name on your envelope is correct. Use the one-word the cue to confirm it."
+          },
+          "cueInstruction": {
+            "sv": "Namnet på kuvertet stämmer. Bekräfta det med ett ord.",
+            "fi": "Kirjekuoressa on oikea nimi. Vahvista se yhdellä sanalla."
+          }
+        },
+        "ex.first-meetings.call-the-helper": {
+          "instruction": {
+            "sv": "Hjälparen passerar ditt skrivbord. Använd ett ord ursäkta mig för att få deras uppmärksamhet.",
+            "fi": "Auttaja ohittaa pöytäsi. Käytä yhdellä sanalla \"excuse me\" saadaksesi heidän huomionsa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hjälparen vet att du vill ha deras uppmärksamhet.",
+              "fi": "Auttaja tietää, että haluat heidän huomionsa."
+            },
+            "other": {
+              "sv": "Börja med Ursäkta.",
+              "fi": "Aloita Ursäktasta."
+            },
+            "specific": {
+              "Tack": {
+                "sv": "Använd tack efter att ha fått hjälp.",
+                "fi": "Käytä kiitosta saatuasi apua."
+              }
+            },
+            "near": {
+              "Ursakta": {
+                "sv": "Håll ä i ursäkta.",
+                "fi": "Pidä ä ursäktassa."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.workshop-welcome": {
+          "instruction": {
+            "sv": "Den första kväll workshop. En besökare anländer till ditt bord. Börja med ett ord \"hi\" från kursen.",
+            "fi": "Ensimmäinen iltatyöpaja. Vierailija saapuu pöytäänne. Aloita yhdellä sanalla kurssilta."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du har öppnat mötet.",
+              "fi": "Avasit tapaamisen."
+            },
+            "other": {
+              "sv": "Enordshälsningen du övade är Hej!",
+              "fi": "Harjoittelemasi yhden sanan tervehdys on Hej!"
+            },
+            "specific": {
+              "Hej då": {
+                "sv": "Besökaren kommer.",
+                "fi": "Vierailija saapuu."
+              }
+            }
+          },
+          "cue": {
+            "english": "hi",
+            "finnish": "hei",
+            "instructionEnglish": "The first evening workshop. A visitor arrives at your table. Start with the one-word the cue from the course."
+          },
+          "cueInstruction": {
+            "sv": "Det är första kvällsträffen. En besökare kommer fram till ditt bord. Börja med kursens hälsning på ett ord.",
+            "fi": "Ensimmäinen iltatapaaminen on alkamassa. Vieras saapuu pöytäsi luo. Aloita kurssilla opitulla yhden sanan tervehdyksellä."
+          }
+        },
+        "ex.first-meetings.workshop-your-badge": {
+          "instruction": {
+            "sv": "Din bricka läser ** Ida**. Besökaren frågar ditt namn. Ge ditt namn enbart eller i en kort introduktion.",
+            "fi": "Virkamerkissä lukee **Ida**. Vierailija kysyy nimeäsi. Anna nimilapussasi nimi yksin tai lyhyessä esittelyssä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Besökaren kan identifiera dig som Ida.",
+              "fi": "Vierailija voi tunnistaa sinut Idaksi."
+            },
+            "other": {
+              "sv": "Ett kort svar som Ida ger den information de behöver.",
+              "fi": "Idan kaltainen lyhyt vastaus antaa heille tarvitsemansa tiedot."
+            },
+            "specific": {
+              "Olle": {
+                "sv": "Kolla din egen bricka.",
+                "fi": "Tarkista oma nimilapussasi."
+              },
+              "Nils": {
+                "sv": "Kolla din egen bricka.",
+                "fi": "Tarkista oma nimilapussasi."
+              },
+              "Tove": {
+                "sv": "Kolla din egen bricka.",
+                "fi": "Tarkista oma nimilapussasi."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.workshop-ask-the-visitor": {
+          "instruction": {
+            "sv": "Be om besökarens namn med hjälp av hela frågan du övade.",
+            "fi": "Heidän virkamerkkinsä käännetään. Kysy vierailijan nimeä koko harjoittelemallasi kysymyksellä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det ber besökaren att ge sitt namn.",
+              "fi": "Se pyytää vierailijaa kertomaan nimensä."
+            },
+            "other": {
+              "sv": "Använd namnfrågan Vad heter du?",
+              "fi": "Käytä nimikysymystä Vad heter du?"
+            },
+            "specific": {
+              "Hur mår du": {
+                "sv": "Det frågar hur de känner sig.",
+                "fi": "Se kysyy, miltä heistä tuntuu."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.workshop-read-the-reply": {
+          "instruction": {
+            "sv": "Besökaren skriver **Jag heter Tove.** Vems förnamn tillhör besökarens kort?",
+            "fi": "Vierailija kirjoittaa **Jag heter Tove.** Kenen etunimi kuuluu vierailijakorttiin?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Författaren ger sitt eget namn, Tove.",
+              "fi": "Kirjoittaja kertoo oman nimensä, Tove."
+            },
+            "other": {
+              "sv": "Ida är din bricka, besökaren identifierar sig som Tove.",
+              "fi": "Ida on nimilapussasi, ja vierailija nimeää itsensä Toveksi."
+            },
+            "specific": {
+              "a": {
+                "sv": "Ida är din bricka, besökaren identifierar sig som Tove.",
+                "fi": "Ida on nimilapussasi, ja vierailija nimeää itsensä Toveksi."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.workshop-recover-the-detail": {
+          "instruction": {
+            "sv": "Två familjemärken läste **Hall** och **Hallin**. Endast **Hall...** är läsbar på besökarens anteckning. Använd en bekant begäran för att få namnet igen eller be om dess stavning.",
+            "fi": "Kaksi perhetunnusta luki **Hall** ja **Hall**. Vain **Hall...** on luettavissa vierailijaviestissä. Pyydä tutusti nimeä uudelleen tai pyydä sen kirjoitustapaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Din begäran talar om för den andra personen vad som skulle hjälpa.",
+              "fi": "Pyyntösi kertoo toiselle, mikä auttaisi."
+            },
+            "other": {
+              "sv": "Ett sätt att få den saknade detaljen är Hur stavas det?",
+              "fi": "Yksi tapa saada puuttuva yksityiskohta on Hur stavas det?"
+            },
+            "specific": {
+              "Ursäkta": {
+                "sv": "Du har deras uppmärksamhet, be om en upprepning eller stavningen.",
+                "fi": "Pyydä toistamista tai kirjoitustapaa."
+              },
+              "Tack": {
+                "sv": "Tacka dem innan du har detaljerna.",
+                "fi": "Kiitä heitä, ennen kuin kerrot yksityiskohdat."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.workshop-identify-the-person": {
+          "instruction": {
+            "sv": "Besökaren skickar den fullständiga stavningen **H-a-l-l-i-n**. Vilken bricka tillhör din besökare?",
+            "fi": "Vierailija lähettää koko kirjoitusasun **H-a-l-l-i-n**. Mikä nimilappu kuuluu vierailijallesi?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Följ stavningen genom finalen i och n. Beteckningen läser Hallin.",
+              "fi": "Seuraa kirjoitusta viimeisen I ja N. Virkamerkin lukee Hallin."
+            },
+            "other": {
+              "sv": "Hallen stannar för tidigt. Läs förtydligandet igen.",
+              "fi": "Hall pysähtyy liian aikaisin. Lue selvitys uudelleen."
+            },
+            "specific": {
+              "b": {
+                "sv": "Hallen stannar för tidigt. Läs förtydligandet igen.",
+                "fi": "Hall pysähtyy liian aikaisin. Lue selvitys uudelleen."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.workshop-leave-the-table": {
+          "instruction": {
+            "sv": "Besökaren har sin bricka. Ni har tackat varandra. Välj farväl när de går in i verkstaden.",
+            "fi": "Vierailijalla on virkamerkkinsä. Kiititte toisianne. Valitse hyvästit, kun he suuntaavat työpajaan."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hej då! avslutar detta möte.",
+              "fi": "Hej då! päättää kokouksen."
+            },
+            "other": {
+              "sv": "Tack tackar. Du väljer ett farväl nu.",
+              "fi": "Tack kiittää. Valitset nyt jäähyväiset."
+            },
+            "specific": {
+              "a": {
+                "sv": "Tack tackar. Du väljer ett farväl nu.",
+                "fi": "Tack kiittää. Valitset nyt jäähyväiset."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.library-welcome": {
+          "instruction": {
+            "sv": "En bibliotek konversation grupp. En besökare anländer till ditt bord. Börja med ett ord på vägen.",
+            "fi": "Kirjaston keskusteluryhmä. Vierailija saapuu pöytäänne. Aloita yhdellä sanalla kurssilta."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du har öppnat mötet.",
+              "fi": "Avasit tapaamisen."
+            },
+            "other": {
+              "sv": "Enordshälsningen du övade är Hej!",
+              "fi": "Harjoittelemasi yhden sanan tervehdys on Hej!"
+            },
+            "specific": {
+              "Hej då": {
+                "sv": "Besökaren kommer.",
+                "fi": "Vierailija saapuu."
+              }
+            }
+          },
+          "cue": {
+            "english": "hi",
+            "finnish": "hei",
+            "instructionEnglish": "A library conversation group. A visitor arrives at your table. Start with the one-word the cue from the course."
+          },
+          "cueInstruction": {
+            "sv": "Du är på bibliotekets samtalsträff. En besökare kommer fram till ditt bord. Börja med kursens hälsning på ett ord.",
+            "fi": "Olet kirjaston keskusteluryhmässä. Vieras saapuu pöytäsi luo. Aloita kurssilla opitulla yhden sanan tervehdyksellä."
+          }
+        },
+        "ex.first-meetings.library-your-badge": {
+          "instruction": {
+            "sv": "Din bricka läser **Olle**. Besökaren frågar ditt namn. Ge ditt namn enbart eller i en kort introduktion.",
+            "fi": "Virkamerkkisi lukee **Olle**. Vierailija kysyy nimeäsi. Anna nimilapussasi nimi yksin tai lyhyessä esittelyssä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Besökaren kan identifiera dig som Olle.",
+              "fi": "Vierailija voi tunnistaa sinut Olleksi."
+            },
+            "other": {
+              "sv": "Ett kort svar som Olle ger den information de behöver.",
+              "fi": "Ollen kaltainen lyhyt vastaus antaa tarvitsemansa tiedot."
+            },
+            "specific": {
+              "Ida": {
+                "sv": "Kolla din egen bricka.",
+                "fi": "Tarkista oma nimilapussasi."
+              },
+              "Nils": {
+                "sv": "Kolla din egen bricka.",
+                "fi": "Tarkista oma nimilapussasi."
+              },
+              "Tove": {
+                "sv": "Kolla din egen bricka.",
+                "fi": "Tarkista oma nimilapussasi."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.library-ask-the-visitor": {
+          "instruction": {
+            "sv": "Be om besökarens namn med hjälp av hela frågan du övade.",
+            "fi": "Heidän virkamerkkinsä käännetään. Kysy vierailijan nimeä koko harjoittelemallasi kysymyksellä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det ber besökaren att ge sitt namn.",
+              "fi": "Se pyytää vierailijaa kertomaan nimensä."
+            },
+            "other": {
+              "sv": "Använd namnfrågan Vad heter du?",
+              "fi": "Käytä nimikysymystä Vad heter du?"
+            },
+            "specific": {
+              "Hur mår du": {
+                "sv": "Det frågar hur de känner sig.",
+                "fi": "Se kysyy, miltä heistä tuntuu."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.library-read-the-reply": {
+          "instruction": {
+            "sv": "Besökaren skriver **Jag heter Nils.** Vems förnamn tillhör besökarens kort?",
+            "fi": "Vierailija kirjoittaa **Jag heter Nils.** Kenen etunimi kuuluu vierailijakorttiin?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Författaren ger sitt eget namn, Nils.",
+              "fi": "Kirjoittaja kertoo oman nimensä, Nils."
+            },
+            "other": {
+              "sv": "Olle är din bricka. Besökaren identifierar sig som Nils.",
+              "fi": "Olle on nimilapussasi, ja vierailija nimeää itsensä Nilsiksi."
+            },
+            "specific": {
+              "b": {
+                "sv": "Olle är din bricka. Besökaren identifierar sig som Nils.",
+                "fi": "Olle on nimilapussasi, ja vierailija nimeää itsensä Nilsiksi."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.library-recover-the-detail": {
+          "instruction": {
+            "sv": "Volontären skickar ett familjenamn men mitten av **L...nd** saknas. Listan har **Lind** och **Lund**. Be dem skicka namnet igen eller ge breven.",
+            "fi": "Vapaaehtoinen lähettää sukunimen, mutta keskimmäinen **L...nd** puuttuu. Listalla on **Lind** ja **Lund**. Pyydä heitä lähettämään nimi uudelleen tai antamaan kirjaimet."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Din begäran talar om för den andra personen vad som skulle hjälpa.",
+              "fi": "Pyyntösi kertoo toiselle, mikä auttaisi."
+            },
+            "other": {
+              "sv": "Ett sätt att få den saknade detaljen är Hur stavas det?",
+              "fi": "Yksi tapa saada puuttuva yksityiskohta on Hur stavas det?"
+            },
+            "specific": {
+              "Ursäkta": {
+                "sv": "Du har deras uppmärksamhet, be om en upprepning eller stavningen.",
+                "fi": "Pyydä toistamista tai kirjoitustapaa."
+              },
+              "Tack": {
+                "sv": "Tacka dem innan du har detaljerna.",
+                "fi": "Kiitä heitä, ennen kuin kerrot yksityiskohdat."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.library-identify-the-person": {
+          "instruction": {
+            "sv": "Volontären skickar ett tydligare meddelande: **Nils Lind**. Vilken bricka tillhör din besökare?",
+            "fi": "Vapaaehtoistyöntekijä lähettää selkeämmän viestin: **Nils Lind**. Mikä nimilappu kuuluu vierailijalle?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den saknade vokalen är jag.",
+              "fi": "Kadonnut vokaali on minä ja nimilappu lukee Lindiä."
+            },
+            "other": {
+              "sv": "Lund ändrar vokalen i namnet. Läs förtydligandet igen.",
+              "fi": "Lund vaihtaa vokaalin nimeen. Lue selvitys uudelleen."
+            },
+            "specific": {
+              "a": {
+                "sv": "Lund ändrar vokalen i namnet. Läs förtydligandet igen.",
+                "fi": "Lund vaihtaa vokaalin nimeen. Lue selvitys uudelleen."
+              }
+            }
+          }
+        },
+        "ex.first-meetings.library-leave-the-table": {
+          "instruction": {
+            "sv": "Besökaren har sin bricka. Ni har tackat varandra. Välj farväl när ni lämnar biblioteket bordet.",
+            "fi": "Vierailijalla on virkamerkkinsä. Kiititte toisianne. Valitse hyvästit poistuessasi kirjaston pöydältä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hej då! avslutar detta möte.",
+              "fi": "Hej då! päättää kokouksen."
+            },
+            "other": {
+              "sv": "Tack tackar. Du väljer ett farväl nu.",
+              "fi": "Tack kiittää. Valitset nyt jäähyväiset."
+            },
+            "specific": {
+              "b": {
+                "sv": "Tack tackar. Du väljer ett farväl nu.",
+                "fi": "Tack kiittää. Valitset nyt jäähyväiset."
+              }
+            }
+          }
+        }
+      },
+      "checkpoints": {
+        "step.first-meetings.register-a-new-partner": {
+          "heading": {
+            "sv": "Träffa en ny partner",
+            "fi": "Tapaa uusi kumppani"
+          },
+          "instruction": {
+            "sv": "En besökare har anlänt. Byt namn, sedan hjälpa dem att hitta rätt bricka. Du kommer att få nästa bit av information efter varje tur.",
+            "fi": "Vierailija on saapunut paikalle. Vaihda nimiä ja auta löytämään oikea nimilappu. Saat seuraavan tiedon jokaisen vuoron jälkeen."
+          },
+          "routes": {
+            "workshop": {
+              "sv": "Verkstad",
+              "fi": "Työryhmä"
+            },
+            "library": {
+              "sv": "Bibliotek",
+              "fi": "Kirjasto"
+            }
+          },
+          "facts": {
+            "ex.first-meetings.workshop-your-badge": {
+              "sv": "Din bricka · Ida",
+              "fi": "Virkamerkkisi · Ida"
+            },
+            "ex.first-meetings.workshop-read-the-reply": {
+              "sv": "Besökare · Tove",
+              "fi": "Vierailija · Tove"
+            },
+            "ex.first-meetings.library-your-badge": {
+              "sv": "Din bricka · Olle",
+              "fi": "Virkamerkkisi · Olle"
+            },
+            "ex.first-meetings.library-read-the-reply": {
+              "sv": "Besökare · Nils",
+              "fi": "Vierailija · Nils"
+            }
+          }
+        }
+      }
+    }
+  },
+  "references": {
+    "phrase.say-goodbye": {
+      "meaning": {
+        "sv": "Hejdå!",
+        "fi": "Hei sitten!"
+      }
+    },
+    "phrase.ask-how-someone-feels": {
+      "meaning": {
+        "sv": "Hur mår du?",
+        "fi": "Mitä kuuluu?"
+      }
+    },
+    "step.first-meetings.notice-length": {
+      "title": {
+        "sv": "Ljudlängd i tack",
+        "fi": "Äänen pituus tack"
+      }
+    },
+    "phrase.give-your-name": {
+      "meaning": {
+        "sv": "Mitt namn är...",
+        "fi": "Nimeni on..."
+      }
+    },
+    "phrase.ask-someones-name": {
+      "meaning": {
+        "sv": "Vad är ditt namn?",
+        "fi": "Mikä sinun nimesi on?"
+      }
+    },
+    "phrase.request-a-repeat": {
+      "meaning": {
+        "sv": "En gång till, tack.",
+        "fi": "Vielä kerran, kiitos."
+      }
+    },
+    "phrase.ask-for-spelling": {
+      "meaning": {
+        "sv": "Hur stavas det?",
+        "fi": "Miten se kirjoitetaan?"
+      }
+    },
+    "example.request-writing": {
+      "meaning": {
+        "sv": "Kan du skriva ner det?",
+        "fi": "Voitko kirjoittaa sen ylös?"
+      }
+    },
+    "capability.exchange-names-and-repair": {
+      "meaning": {
+        "sv": "Skriftligt möte",
+        "fi": "Kirjallinen kokous"
+      }
+    },
+    "step.first-meetings.stress-in-heter": {
+      "title": {
+        "sv": "Stress i heter",
+        "fi": "Stressiä heter:ssä"
+      }
+    },
+    "step.first-meetings.two-question-melodies": {
+      "title": {
+        "sv": "Två vänskapliga frågor",
+        "fi": "Kaksi ystävällistä kysymystä"
+      }
+    },
+    "step.first-meetings.letters-on-a-badge": {
+      "title": {
+        "sv": "Bokstäver på en namnbricka",
+        "fi": "Kirjeet nimikyltissä"
+      }
+    }
+  },
+  "unitTitle": {
+    "sv": "Hej!",
+    "fi": "Hei!"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Hallå!",
+      "fi": "Päivää!"
+    },
+    "body": {
+      "sv": "Enhet 1 klar. Du övade på att byta namn och be om förtydligande.",
+      "fi": "Yksikön numero 1, harjoititte nimien vaihtoa ja pyysitte selvitystä."
+    },
+    "fresh": {
+      "sv": "I detta skriftliga möte, bytte ni namn, bad om klargörande och hittade rätt bricka.",
+      "fi": "Tässä kirjallisessa kokouksessa vaihdoitte nimiä, pyysitte selvennystä ja löysitte oikean nimilapun."
+    },
+    "practice": {
+      "sv": "Du kan träna utbytet igen med olika namn.",
+      "fi": "Voit harjoitella vaihtoa uudelleen eri nimillä."
+    }
+  }
+}

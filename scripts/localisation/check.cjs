@@ -42,7 +42,9 @@ module.exports = { audit };
 if (require.main === module) {
   const issues = audit(path.resolve(__dirname, '../..'));
   const vocabulary = require('./vocabulary.cjs').checkVocabularyLocalisation();
+  const foundations = require('./foundations.cjs').checkFoundationsLocalisation();
+  for (const error of foundations) process.stderr.write(error + '\n');
   for (const error of vocabulary) process.stderr.write(error + '\n');
   for (const { file, line, value } of issues) process.stderr.write(`${file}:${line} ${value}\n`);
-  if (issues.length || vocabulary.length) process.exitCode = 1;
+  if (issues.length || vocabulary.length || foundations.length) process.exitCode = 1;
 }

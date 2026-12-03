@@ -463,7 +463,8 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "**En gata** is a street. **En adress** is an address. In **Storgatan 7**, *Storgatan* is the street name and *7* is the building number. **Entré B** means “entrance B”. A room inside the building is a further detail. On your guide’s slip, **Namn: Lo** identifies the person. At the next building a visitor card reads **nio (9)**. That number is supplied."
+              "text": "**En gata** is a street. **En adress** is an address. In **Storgatan 7**, *Storgatan* is the street name and *7* is the building number. **Entré B** means “entrance B”. A room inside the building is a further detail. On your guide’s slip, **Namn: Lo** identifies the person. At the next building a visitor card reads **nio (9)**. That number is supplied.",
+              "id": "read-the-address"
             }
           ],
           "encounters": [
@@ -489,7 +490,8 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "On this street, 2 is **två**, 3 is **tre**, and 4 is **fyra**. A written address usually has digits. If someone gives the number in words, you still need to find the same door."
+              "text": "On this street, 2 is **två**, 3 is **tre**, and 4 is **fyra**. A written address usually has digits. If someone gives the number in words, you still need to find the same door.",
+              "id": "three-door-numbers"
             }
           ],
           "encounters": [
@@ -515,7 +517,8 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "Two other building numbers are **sju** (7) and **tjugo** (20). For now, recognise them on someone else’s note."
+              "text": "Two other building numbers are **sju** (7) and **tjugo** (20). For now, recognise them on someone else’s note.",
+              "id": "two-more-entrances"
             }
           ],
           "encounters": [
@@ -564,7 +567,8 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "**Sju** and **tjugo** begin with different sounds. A recording can let you hear the sj-sound in the first and the tj-sound in the second. You can finish this address task by reading."
+              "text": "**Sju** and **tjugo** begin with different sounds. A recording can let you hear the sj-sound in the first and the tj-sound in the second. You can finish this address task by reading.",
+              "id": "two-initial-sounds"
             }
           ],
           "encounters": []
@@ -980,7 +984,8 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "**En tid** is a time, such as a time agreed for a visit. **När börjar du?** means “When do you start?” **När** asks *when*. **Börjar** tells you it is the start."
+              "text": "**En tid** is a time, such as a time agreed for a visit. **När börjar du?** means “When do you start?” **När** asks *when*. **Börjar** tells you it is the start.",
+              "id": "ask-for-a-start"
             }
           ],
           "encounters": [
@@ -1003,7 +1008,8 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "The morning rota shows **07.00 → Klockan sju** and **08.00 → Klockan åtta**. **Klockan** introduces the clock time. You read *sju* on a door. Now practise writing it for seven o’clock. A whole afternoon hour works the same way: 14.00 is **klockan två** when the afternoon is understood."
+              "text": "The morning rota shows **07.00 → Klockan sju** and **08.00 → Klockan åtta**. **Klockan** introduces the clock time. You read *sju* on a door. Now practise writing it for seven o’clock. A whole afternoon hour works the same way: 14.00 is **klockan två** when the afternoon is understood.",
+              "id": "give-the-whole-hour"
             }
           ],
           "encounters": [
@@ -1051,7 +1057,8 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "Morning clock **08.30**. **Halv nio** means halfway to nine, half an hour before it. Here **nio** means nine. At 08.30, nine is still ahead. You only need to understand this expression today. The optional **Clock lookup** shows two quarter hours if you need them."
+              "text": "Morning clock **08.30**. **Halv nio** means halfway to nine, half an hour before it. Here **nio** means nine. At 08.30, nine is still ahead. You only need to understand this expression today. The optional **Clock lookup** shows two quarter hours if you need them.",
+              "id": "read-a-half-hour"
             }
           ],
           "encounters": [
@@ -1502,7 +1509,8 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "**Jag jobbar hemma** means “I work at home”. **Hon jobbar hemma** says the same about her. **Hon läser hemma** means “She reads at home”. **En lektion** is a lesson. Someone can have a lesson at home, too. **Jag bor i Lund och jobbar hemma** tells you both where I live and where I work."
+              "text": "**Jag jobbar hemma** means “I work at home”. **Hon jobbar hemma** says the same about her. **Hon läser hemma** means “She reads at home”. **En lektion** is a lesson. Someone can have a lesson at home, too. **Jag bor i Lund och jobbar hemma** tells you both where I live and where I work.",
+              "id": "read-the-home-rota"
             }
           ],
           "encounters": [
@@ -1539,7 +1547,8 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "**Jag börjar klockan åtta.** “I start at eight.” Keep the person first in this diary line. **Hon börjar klockan sju.** “She starts at seven.” The verb stays **börjar**."
+              "text": "**Jag börjar klockan åtta.** “I start at eight.” Keep the person first in this diary line. **Hon börjar klockan sju.** “She starts at seven.” The verb stays **börjar**.",
+              "id": "start-with-the-person"
             }
           ],
           "encounters": [
@@ -1557,7 +1566,8 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "**En morgon** means “a morning”. **På morgonen** means “in the morning”. Learn that whole time group together. **Jag går till jobbet på morgonen** means “I walk to work in the morning”. In this walking message **går** means “walk”. Keep **till jobbet** (“to work”) supplied."
+              "text": "**En morgon** means “a morning”. **På morgonen** means “in the morning”. Learn that whole time group together. **Jag går till jobbet på morgonen** means “I walk to work in the morning”. In this walking message **går** means “walk”. Keep **till jobbet** (“to work”) supplied.",
+              "id": "walk-in-the-morning"
             }
           ],
           "encounters": [
@@ -1964,7 +1974,8 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "**Jag | börjar | klockan åtta.** “I start at eight.” On a timetable you can lead with the time: **Klockan åtta | börjar | jag.** The first group answers “when?” Both words fill one place. **Börjar**, the verb that tells what happens, comes next. Then comes **jag**, the person. The two lines give the same news. This pattern is called **V2**: the verb takes the second place in this kind of statement. Count the whole opening as one group, even when it has several words."
+              "text": "**Jag | börjar | klockan åtta.** “I start at eight.” On a timetable you can lead with the time: **Klockan åtta | börjar | jag.** The first group answers “when?” Both words fill one place. **Börjar**, the verb that tells what happens, comes next. Then comes **jag**, the person. The two lines give the same news. This pattern is called **V2**: the verb takes the second place in this kind of statement. Count the whole opening as one group, even when it has several words.",
+              "id": "time-takes-one-place"
             }
           ],
           "encounters": [
@@ -1989,7 +2000,8 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "**Nio** is 9. **Jag slutar klockan nio** means “I finish at nine”. **Jag börjar** gives the start and **jag slutar** gives the finish. A colleague writes **Jag slutar sent** (“I finish late”)."
+              "text": "**Nio** is 9. **Jag slutar klockan nio** means “I finish at nine”. **Jag börjar** gives the start and **jag slutar** gives the finish. A colleague writes **Jag slutar sent** (“I finish late”).",
+              "id": "start-versus-finish"
             }
           ],
           "encounters": [
@@ -2028,7 +2040,8 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "The same pattern works with the time group you met in the diary. **Jag jobbar på morgonen. → På morgonen | jobbar | jag.** “In the morning I work.” Keep **på morgonen** together. A walker writes **Klockan sju går jag till jobbet** (“At seven I walk to work”). You can pause here before writing a line of your own."
+              "text": "The same pattern works with the time group you met in the diary. **Jag jobbar på morgonen. → På morgonen | jobbar | jag.** “In the morning I work.” Keep **på morgonen** together. A walker writes **Klockan sju går jag till jobbet** (“At seven I walk to work”). You can pause here before writing a line of your own.",
+              "id": "a-morning-group"
             }
           ],
           "encounters": []
@@ -2443,7 +2456,8 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "**En dörr** is a door. **En port** here is the entrance to a building. **En plats** is a place or spot. The meeting spots on this site are numbered. **Fem** means 5. The site map uses **port** for the building entrance and **dörr** for a door inside."
+              "text": "**En dörr** is a door. **En port** here is the entrance to a building. **En plats** is a place or spot. The meeting spots on this site are numbered. **Fem** means 5. The site map uses **port** for the building entrance and **dörr** for a door inside.",
+              "id": "outside-the-building"
             }
           ],
           "encounters": [
@@ -2471,7 +2485,8 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "Your host points to the spot where you are standing: **Vänta här.** “Wait here.” **Jag väntar här** means “I’m waiting here”. Use **Vänta här** as a whole instruction. **Väntar** is supplied when you read the report."
+              "text": "Your host points to the spot where you are standing: **Vänta här.** “Wait here.” **Jag väntar här** means “I’m waiting here”. Use **Vänta här** as a whole instruction. **Väntar** is supplied when you read the report.",
+              "id": "an-instruction-at-the-door"
             }
           ],
           "encounters": [
@@ -2503,7 +2518,8 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "**Nyckeln ligger på bordet.** “The key is on the table.” **På** puts the key on a surface. For this meeting **bordet** (“the table”) is a supplied place label."
+              "text": "**Nyckeln ligger på bordet.** “The key is on the table.” **På** puts the key on a surface. For this meeting **bordet** (“the table”) is a supplied place label.",
+              "id": "where-is-the-key"
             }
           ],
           "encounters": [
@@ -2533,7 +2549,8 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "**Var är nyckeln? Den är här.** “Where is the key? It’s here.” **Den** points back to **en nyckel**. With a payment card, **ett kort**, read **Var är kortet? Det är här.** You already used **Det är en nyckel** to identify a new object. In the two replies here the object is already known."
+              "text": "**Var är nyckeln? Den är här.** “Where is the key? It’s here.” **Den** points back to **en nyckel**. With a payment card, **ett kort**, read **Var är kortet? Det är här.** You already used **Det är en nyckel** to identify a new object. In the two replies here the object is already known.",
+              "id": "point-back-to-the-key"
             }
           ],
           "encounters": []
@@ -3072,7 +3089,8 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "At a training centre a map labels **en gata** (a street), **en port** (a building entrance) and **en dörr** (a door). At the entrance the host points to spot 5: **Plats fem. Vänta här.** On the rota: **En lektion klockan två** (“a lesson at two”). A worker adds **Jag slutar sent** (“I finish late”)."
+              "text": "At a training centre a map labels **en gata** (a street), **en port** (a building entrance) and **en dörr** (a door). At the entrance the host points to spot 5: **Plats fem. Vänta här.** On the rota: **En lektion klockan två** (“a lesson at two”). A worker adds **Jag slutar sent** (“I finish late”).",
+              "id": "read-the-induction-board"
             }
           ],
           "encounters": []

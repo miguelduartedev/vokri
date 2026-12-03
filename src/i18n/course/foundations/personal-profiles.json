@@ -1,0 +1,1893 @@
+{
+  "editorialStatus": "needs_review",
+  "lessons": {
+    "lesson.personal-profiles.read-a-profile": {
+      "title": {
+        "sv": "Identifiera en klasskamrat från en profil",
+        "fi": "Tunnista luokkatoveri profiilista"
+      },
+      "objective": {
+        "sv": "Berätta för en annan volontär vem någon är och vad de gör.",
+        "fi": "Kerro toiselle vapaaehtoiselle, kuka joku on ja mitä hän tekee."
+      },
+      "completion": {
+        "sv": "Du tränade på att identifiera en person och ge sitt yrke.",
+        "fi": "Harjoittelit henkilön tunnistamista ja ammatin antamista."
+      },
+      "nextRetrieval": {
+        "sv": "Återanvänd talaren förändring i promenadgruppen och i 2.5 introduktionen.",
+        "fi": "Käytä puhujanvaihtoa uudelleen kävelyryhmässä ja 2.5. esittelyssä."
+      },
+      "blocks": {
+        "step.personal-profiles.names-and-work": {
+          "names-and-work": {
+            "text": {
+              "sv": "På workshopen skriver Sam **Jag är lärare.** och är lärare. och Sam använder sig av **han**. Du kan berätta för en kollega **Han är lärare.** Isa använder **hon** (-hon), hennes replik är **Hon är läkare.** -hon är läkare.",
+              "fi": "Työpajassa Sam kirjoittaa **Jag är lärare.** opettajaa. Sam käyttää **han**:a. Voit kertoa kollegallesi **Han är lärare.** Isa käyttää **hon**:tä. Hänen linjansa on **Hon är läkare.**, hän on lääkäri."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "At the workshop, Sam writes **Jag är lärare.** {{901}} Sam uses **han** ( {{902}} ). You can tell a colleague **Han är lärare.** Isa uses **hon** ( {{903}} ). Her line is **Hon är läkare.** {{904}}",
+                "sv": "Vid workshopen skriver Sam **Jag är lärare.** {{901}} Sam använder **han** ( {{902}} ). Du kan berätta för en kollega **Han är lärare.** Isa använder **hon** ( {{903}} ). Hennes linje är **Hon är läkare.** {{904}}",
+                "fi": "Työpajassa Sam kirjoittaa **Jag är lärare.** {{901}} Sam käyttää **han** ( {{902}} ). **Han är lärare.** Isa käyttää **hon** ( {{903}} ). Hänen rivinsä on **Hon är läkare.** {{904}}"
+              },
+              "counterparts": {
+                "901": {
+                  "en": "I’m a teacher.",
+                  "fi": "Olen opettaja."
+                },
+                "902": {
+                  "en": "he",
+                  "fi": "hän"
+                },
+                "903": {
+                  "en": "she",
+                  "fi": "hän"
+                },
+                "904": {
+                  "en": "She’s a doctor.",
+                  "fi": "Hän on lääkäri."
+                }
+              }
+            }
+          }
+        },
+        "step.personal-profiles.plain-job-label": {
+          "plain-job-label": {
+            "text": {
+              "sv": "För att ge någon jobb i detta mönster, använd **är** följt av jobbet själv: **Jag är lärare. Hon är lärare.** engelska använder på en lärare. I denna enkla svenska arbetsbeskrivning, säga **lärare** på egen hand.",
+              "fi": "Jos haluat antaa jollekin työpaikan tässä mallissa, käytä **är** ja sen jälkeen itse työtä: **Jag är lärare. Hon är lärare.** Englanti käyttää opettajaa täällä. Tässä yksinkertaisessa ruotsalaisessa työnkuvauksessa, sano **lärare** yksin."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "To give someone’s job in this pattern, use **är** followed by the job itself: **Jag är lärare. Hon är lärare.** English uses {{901}} here. In this simple Swedish job description, say **lärare** on its own.",
+                "sv": "För att ge någon jobb i detta mönster, använd **är** följt av jobbet själv: **Jag är lärare. Hon är lärare.** engelska använder {{901}} här. I denna enkla svenska jobbbeskrivning, säga **lärare** på egen hand.",
+                "fi": "Jos haluat antaa jonkun työn tässä mallissa, käytä **är** ja itse työn perässä seuraavaa: **Jag är lärare. Hon är lärare.** Englanti käyttää {{901}} täällä. Tässä yksinkertaisessa ruotsalaisessa työnkuvauksessa, sano **lärare** yksin."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "a teacher",
+                  "fi": "opettaja"
+                }
+              }
+            }
+          }
+        },
+        "step.personal-profiles.read-the-group-note": {
+          "read-the-group-note": {
+            "text": {
+              "sv": "**En vän** betyder en vän. Arrangören pekar på två personer på jobbet: **De jobbar.** och **De** är gruppen, och **jobbar** talar om för dig att de arbetar. Ett namn eller en sysselsättning av sig själv inte berätta vem som är någons vän.",
+              "fi": "**En vän** tarkoittaa ystävää. Järjestäjä osoittaa kaksi ihmistä töissä: **De jobbar.** He työskentelevät. **De** on ryhmä, ja **jobbar** kertoo, että he työskentelevät. Nimi tai ammatti itsessään ei kerro, kuka on joku ystävä."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**En vän** means {{901}} . The organiser points to two people at work: **De jobbar.** {{902}} **De** is the group, and **jobbar** tells you they work. A name or an occupation by itself doesn’t tell you who is someone’s friend.",
+                "sv": "**En vän** betyder {{901}} . Arrangören pekar på två personer på jobbet: **De jobbar.** {{902}} **De** är gruppen, och **jobbar** berättar att de arbetar. Ett namn eller en sysselsättning i sig inte berätta vem som är någons vän.",
+                "fi": "**En vän** tarkoittaa {{901}} . Järjestäjä osoittaa kaksi ihmistä työssään: **De jobbar.** {{902}} **De** on ryhmä, ja **jobbar** kertoo, että he työskentelevät. Nimi tai ammatti itsessään ei kerro, kuka on joku ystävä."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "a friend",
+                  "fi": "ystävä"
+                },
+                "902": {
+                  "en": "They’re working.",
+                  "fi": "He ovat töissä."
+                }
+              }
+            }
+          }
+        },
+        "step.personal-profiles.label-a-profile": {
+          "label-a-profile": {
+            "text": {
+              "sv": "Vid registreringen läser du **Namn** (engelsk namn). Nu gör du en profil för någon annan. Ovanför Eli Berg och skriv rubriken **Namn**. **Förnamn** frågar bara efter förnamn och **Efternamn** för efternamnet.",
+              "fi": "Rekisteröityessäsi luet **Namn** (Namn**). Nyt teet profiilia jollekulle toiselle. Kirjoita otsikon **Namn** yläpuolelle **Namn**. **Förnamn** kysyy vain etunimeä ja **Efternamn** sukunimeä."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "At registration you read **Namn** ({{901}}). Now you’re making a profile for someone else. Above “Eli Berg”, write the heading **Namn**. **Förnamn** asks just for the given name and **Efternamn** for the family name.",
+                "sv": "Vid registreringen står det **Namn** ({{901}}). Nu gör du en profil åt någon annan. Skriv **Namn** ovanför **Eli Berg**. **Förnamn** gäller bara förnamnet och **Efternamn** efternamnet.",
+                "fi": "Ilmoittautuessa näet otsikon **Namn** ({{901}}). Täytät nyt profiilia toiselle henkilölle. Kirjoita **Namn** nimen **Eli Berg** yläpuolelle. **Förnamn** tarkoittaa etunimeä ja **Efternamn** sukunimeä."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "Name",
+                  "fi": "Nimi"
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.personal-profiles.open-the-workshop": {
+          "instruction": {
+            "sv": "Din bricka läser **Eli**. Ge ditt eget namn med den fullständiga namnändringen från första mötet.",
+            "fi": "Virkamerkissä lukee **Eli**. Anna oma nimesi, jossa on koko nimikirjoitus ensimmäisestä tapaamisesta."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "De andra frivilliga vet nu ditt namn.",
+              "fi": "Muut vapaaehtoiset tietävät nyt nimesi."
+            },
+            "other": {
+              "sv": "Sätt **Jag heter** före Eli.",
+              "fi": "Laita **Jag heter** Elin edelle."
+            },
+            "otherValidForm": {
+              "Eli": {
+                "sv": "Den här repetitionen vill ha hela namnet.",
+                "fi": "Harjoituksissa pyydetään nimenmuutosta."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.which-volunteer": {
+          "instruction": {
+            "sv": "En introduktion säger **Jag är läkare** och en annan säger **Jag är lärare**. Vilken introduktion namnger en läkare?",
+            "fi": "Yhdessä johdannossa lukee **Jag är läkare** ja toisessa **Jag är lärare**. Missä johdannossa lääkäri nimetään?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "**Läkare** namnger läkaren.",
+              "fi": "**Läkare** nimeää lääkärin."
+            },
+            "specific": {
+              "a": {
+                "sv": "**Lärare** namnger läraren. Leta efter k i **läkare**.",
+                "fi": "**Lärare** nimeää opettajan. Etsi k kohdasta **läkare**."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.decode-a-note": {
+          "instruction": {
+            "sv": "Matcha varje markerad del av arrangörens not till dess betydelse.",
+            "fi": "Järjestäjän muistion jokainen korostettu osa täsmää sen merkitykseen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du kan identifiera ett förhållande och säga vad en grupp gör när du läser lappen.",
+              "fi": "Voit tunnistaa suhteen ja kertoa, mitä ryhmä tekee lukiessaan viestiä."
+            },
+            "notSure": {
+              "sv": "Granska betydelsen av de tre markerade posterna.",
+              "fi": "Arvostele kolmen korostetun merkinnän merkityksiä."
+            }
+          },
+          "pairs": {
+            "a": {
+              "rightText": {
+                "sv": "en vän",
+                "fi": "ystävä"
+              },
+              "feedback": {
+                "sv": "Etiketten identifierar en vän.",
+                "fi": "Etiketissä tunnistetaan ystävä."
+              },
+              "reveal": {
+                "sv": "**en vän** – en vän",
+                "fi": "**en vän** – ystävä"
+              }
+            },
+            "b": {
+              "feedback": {
+                "sv": "De pekar på folket.",
+                "fi": "De viittaa ihmisiin."
+              }
+            },
+            "c": {
+              "rightText": {
+                "sv": "arbete",
+                "fi": "Työt"
+              },
+              "feedback": {
+                "sv": "Jobbar berättar vad de gör.",
+                "fi": "Jobbar kertoo, mitä he tekevät."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.find-the-friend": {
+          "instruction": {
+            "sv": "På Tea på gästlistan, Lo är märkt **en vän** och Kim är märkt **läkare**. Vilken person har Tea uttryckligen introducerat som en vän?",
+            "fi": "Teaöösin vieraslistalla Lo on merkitty **en vän** ja Kim on merkitty **läkare**. Kuka henkilö Tea on nimenomaisesti esitellyt hänet ystävänä?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Te etiketter Lo **en vän**.",
+              "fi": "Teemerkit Lo **en vän**."
+            },
+            "specific": {
+              "a": {
+                "sv": "Kims etikett ger ett yrke. Det säger inte Kims relation till Tea.",
+                "fi": "Kimin levy-yhtiö antaa ammatin. Se ei kerro Kimin suhteesta Teaan."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.prepare-the-heading": {
+          "instruction": {
+            "sv": "Ett utrymme innehåller personens hela namn. Välj den allmänna rubriken.",
+            "fi": "Yhdessä tilassa on henkilön koko nimi. Valitse yleinen otsikko."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "**Namn** kan märka hela namnet.",
+              "fi": "**Namn** voi merkitä koko nimen."
+            },
+            "specific": {
+              "a": {
+                "sv": "Detta anger förnamnet.",
+                "fi": "Tämä määrittelee etunimen."
+              },
+              "c": {
+                "sv": "Här anges familjenamnet.",
+                "fi": "Tämä määrittää sukunimen."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.report-his-job": {
+          "instruction": {
+            "sv": "Sam använder honom. Berätta för en annan volontär om sitt yrke genom att använda ordet “he”.",
+            "fi": "Sam käyttää häntä hyväkseen. Kerro toiselle vapaaehtoiselle hänen ammatistaan sanalla “he”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Personen kommer först, sedan **är** och jobbet.",
+              "fi": "Henkilö tulee ensin, sitten **är** ja työ."
+            },
+            "other": {
+              "sv": "Använd **Han är lärare** för att rapportera sitt yrke.",
+              "fi": "Käytä **Han är lärare** ilmoittaaksesi hänen ammatistaan."
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.personal-profiles.change-the-speaker": {
+          "instruction": {
+            "sv": "Te använder sig av henne och undervisar. Börja med det svenska ordet för “she” och skriv den enkla meningen som ger henne jobb.",
+            "fi": "Tee käyttää häntä ja opettaa. Aloita ruotsin sanalla “she” ja kirjoita yksinkertainen lause, jossa hän antaa työnsä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du beskrev Tea med hjälp av pronomenet hon gav.",
+              "fi": "Kuvailit Teaa käyttäen hänen antamaansa pronominia."
+            },
+            "other": {
+              "sv": "Använd **Hon är lärare**.",
+              "fi": "Käytä **Hon är lärare**."
+            },
+            "specific": {
+              "Jag är lärare": {
+                "sv": "Det beskriver dig.",
+                "fi": "Se kuvaa sinua."
+              }
+            },
+            "otherValidForm": {
+              "Hon är en lärare": {
+                "sv": "Det identifierar en lärare. Öva den enkla jobbetiketten här.",
+                "fi": "Se tunnistaa opettajan."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.personal-profiles.make-a-fresh-label": {
+          "instruction": {
+            "sv": "Du förbereder ett nytt bidragskort. Ovanför “Mio Sand”, skriv den allmänna svenska rubriken “Name”.",
+            "fi": "Valmistelet uutta maksukorttia. Kirjoita otsikon “Mio Sand” alle yleinen ruotsinkielinen otsikko “Name”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Rubriken identifierar hela namnfältet.",
+              "fi": "Otsikko tunnistaa koko nimikentän."
+            },
+            "other": {
+              "sv": "Rubriken är **Namn**.",
+              "fi": "Yleisnimi on **Namn**."
+            },
+            "specific": {
+              "Förnamn": {
+                "sv": "Fältet innehåller också ett familjenamn.",
+                "fi": "Kentällä on myös sukunimi."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.personal-profiles.introduce-the-volunteer": {
+          "instruction": {
+            "sv": "Samordnaren behöver läraren. **Mio** (han) undervisar. **Liv** (hon) är läkare. Berätta för samordnaren lärarens namn, sedan hans jobb. Börja med det svenska ordet för “he”.",
+            "fi": "Koordinaattori tarvitsee opettajaa. **Mio** (hän) opettaa. **Liv** (hän) on lääkäri. Kerro koordinaattorille opettajan nimi, sitten hänen työnsä. Aloita ruotsin sanalla “he”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Samordnaren kan identifiera Mio och hans jobb.",
+              "fi": "Koordinaattori tunnistaa Mion ja hänen työnsä."
+            },
+            "specific": {
+              "Liv": {
+                "sv": "Liv är läkaren.",
+                "fi": "Liv on lääkäri."
+              },
+              "Han är lärare": {
+                "sv": "Det är rätt, ge honom hans namn också.",
+                "fi": "Työ on oikea, kerro myös hänen nimensä."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        }
+      },
+      "senses": {
+        "step.personal-profiles.names-and-work": {
+          "[\"sv-vara-a02d9458\",\"är\",\"to be, identifying a person or describing their state\"]": {
+            "sv": "vara, identifiera en person eller beskriva deras tillstånd",
+            "fi": "ollakseen, tunnistaakseen henkilön tai kuvatakseen hänen tilaansa"
+          },
+          "[\"sv-larare-dfe1faf3\",\"lärare\",\"teacher, as an occupation\"]": {
+            "sv": "lärare, som yrke",
+            "fi": "opettaja, ammattina"
+          },
+          "[\"sv-hon-080b381c\",\"hon\",\"she, the person described\"]": {
+            "sv": "hon, den person som beskrivs",
+            "fi": "hän, henkilö kuvaili"
+          },
+          "[\"sv-han-e9ef68b8\",\"han\",\"he, the person described\"]": {
+            "sv": "han, den person som beskrivs",
+            "fi": "hän, henkilö kuvaili"
+          },
+          "[\"sv-lakare-cd591a75\",\"läkare\",\"doctor, as an occupation\"]": {
+            "sv": "läkare, som yrke",
+            "fi": "lääkäri, miehityksenä"
+          }
+        },
+        "step.personal-profiles.plain-job-label": {
+          "[\"phrase.give-an-occupation\",\"Jag är lärare.\",\"I’m a teacher.\"]": {
+            "sv": "Jag är lärare.",
+            "fi": "Olen opettaja."
+          }
+        },
+        "step.personal-profiles.read-the-group-note": {
+          "[\"sv-van-2a3e2125\",\"en vän\",\"friend\"]": {
+            "sv": "vän",
+            "fi": "ystävä"
+          },
+          "[\"sv-de-ac9863ae\",\"de\",\"they, the people acting\"]": {
+            "sv": "de, folket som agerar",
+            "fi": "he, ihmiset toimivat"
+          },
+          "[\"sv-jobba-c1819b20\",\"jobbar\",\"to work, at one's job\"]": {
+            "sv": "för att arbeta, på sitt jobb",
+            "fi": "Töihin, omaan työhön"
+          }
+        },
+        "step.personal-profiles.label-a-profile": {
+          "[\"sv-namn-3fcf931a\",\"namn\",\"name on a badge or form\"]": {
+            "sv": "Namn på en bricka eller blankett",
+            "fi": "nimi nimilapussa tai lomakkeessa"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.personal-profiles.place-and-origin": {
+      "title": {
+        "sv": "Säg var du bor och var du kommer ifrån",
+        "fi": "Kerro, missä asut ja mistä tulet"
+      },
+      "objective": {
+        "sv": "Ge platsen detaljer en annan person behöver.",
+        "fi": "Anna paikka yksityiskohdille, joita toinen henkilö tarvitsee."
+      },
+      "completion": {
+        "sv": "Du övade på att hålla ett nuvarande hem och en ursprungsort åtskilda.",
+        "fi": "Harjoititte nykyisen kodin ja lähtöpaikan pitämistä erillään."
+      },
+      "nextRetrieval": {
+        "sv": "Använd hemlinjen för att ställa en fråga i 2.3, ge en adress i 4.1 och jämföra hem i 9.2.",
+        "fi": "Kysy kotipuhelimella kysymys kohdassa 2.3, anna osoite kohdassa 4.1 ja vertaa asuntoja kohdassa 9.2."
+      },
+      "blocks": {
+        "step.personal-profiles.two-place-fields": {
+          "two-place-fields": {
+            "text": {
+              "sv": "Idas introduktion till promenadgruppen har två linjer. **Jag bor i Lund.** och jag bor i Lund. ska **Jag kommer från Visby.** Jag kommer från Visby. ska ett aktuellt hem och en ursprungsort kan vara annorlunda. Kortet ger båda platserna.",
+              "fi": "Idaós introduction to the walking group is two lines. **Jag bor i Lund.** I live in Lund. **Jag kommer från Visby.** I kotoisin Visby. Nykyinen koti ja lähtöpaikka voi olla erilainen."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "Ida’s introduction to the walking group has two lines. **Jag bor i Lund.** {{901}} **Jag kommer från Visby.** {{902}} A current home and a place of origin can be different. The card gives both places.",
+                "sv": "Idas introduktion till promenadgruppen har två linjer. **Jag bor i Lund.** {{901}} **Jag kommer från Visby.** {{902}} Ett aktuellt hem och en ursprungsort kan vara olika. Kortet ger båda platserna.",
+                "fi": "Idasin esittely kävelyryhmälle on kaksi riviä. **Jag bor i Lund.** {{901}} **Jag kommer från Visby.** {{902}} Nykyinen koti ja lähtöpaikka voivat olla erilaisia."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "I live in Lund.",
+                  "fi": "Asun Lundissa."
+                },
+                "902": {
+                  "en": "I come from Visby.",
+                  "fi": "Olen kotoisin Visbystä."
+                }
+              }
+            }
+          }
+        },
+        "step.personal-profiles.place-of-speaking": {
+          "place-of-speaking": {
+            "text": {
+              "sv": "Kartnyckeln står **en stad** (en stad) och **ett land** (ett land). Idag träffas gruppen i Mora. En värd skriver **Jag bor här.** och jag bor här, men **Här** pekar på den plats där värden talar.",
+              "fi": "Kartta-avaimessa lukee **en stad** (kaupunki) ja **ett land** (maa). Tänään ryhmä kokoontuu Moraan. Isäntä kirjoittaa **Jag bor här.** I live täällä. **Här** osoittaa paikan, jossa isäntä puhuu."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "The map key says **en stad** ( {{901}} ) and **ett land** ( {{902}} ). Today the group meets in Mora. A host writes **Jag bor här.** {{903}} **Här** points to the place where the host is speaking.",
+                "sv": "Kartans nyckel lyder **en stad** ( {{901}} ) och **ett land** ( {{902}} ). Idag träffas gruppen i Mora. En värd skriver **Jag bor här.** {{903}} **Här** pekar på den plats där värden talar.",
+                "fi": "Kartta-avaimessa lukee **en stad** ( {{901}} ) ja **ett land** ( {{902}} ). Tänään ryhmä kokoontuu Morassa. Isäntä kirjoittaa **Jag bor här.** {{903}} **Här** viittaa paikkaan, jossa isäntä puhuu."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "a city",
+                  "fi": "kaupunki"
+                },
+                "902": {
+                  "en": "a country",
+                  "fi": "maa"
+                },
+                "903": {
+                  "en": "I live here.",
+                  "fi": "Asun täällä."
+                }
+              }
+            }
+          }
+        },
+        "step.personal-profiles.new-speaker-same-verb": {
+          "new-speaker-same-verb": {
+            "text": {
+              "sv": "**Jag bor i Lund. Hon bor i Lund. Vi bor i Lund.** **Vi** betyder \". Växla personen och behåll **bor**. Samma verk i **Jag kommer från Mora** och **Vi kommer från Mora**. Personordet talar om för dig vem som talar eller beskrivs.",
+              "fi": "**Jag bor i Lund. Hon bor i Lund. Vi bor i Lund.** **Vi** tarkoittaa \"me\". Vaihda henkilöä ja pidä **bor**. Sama toimii **Jag kommer från Mora** ja **Vi kommer från Mora**. Henkilön sana kertoo, kuka puhuu tai mitä kuvataan."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Jag bor i Lund. Hon bor i Lund. Vi bor i Lund.** **Vi** means {{901}} . Switch the person and keep **bor**. The same works in **Jag kommer från Mora** and **Vi kommer från Mora**. The person word tells you who is speaking or being described.",
+                "sv": "**Jag bor i Lund. Hon bor i Lund. Vi bor i Lund.** **Vi** betyder {{901}} . Byt person och behåll **bor**. Samma verk i **Jag kommer från Mora** och **Vi kommer från Mora**. Personordet talar om vem som talar eller beskrivs.",
+                "fi": "**Jag bor i Lund. Hon bor i Lund. Vi bor i Lund.** **Vi** tarkoittaa {{901}} . Vaihda henkilö ja pidä **bor**. Sama toimii **Jag kommer från Mora** ja **Vi kommer från Mora**."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "we",
+                  "fi": "me"
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.personal-profiles.read-the-route-card": {
+          "instruction": {
+            "sv": "Läs **Jag kommer från Lund. Jag bor i Visby.** Vilken stad ska gruppen använda för denna persons nuvarande hem?",
+            "fi": "Lue **Jag kommer från Lund. Jag bor i Visby.** Mitä kaupunkia ryhmän tulisi käyttää tämän henkilön nykyisessä kodissa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "**Bor i Visby** ger det aktuella hemmet.",
+              "fi": "**Bor i Visby** antaa nykyisen kodin."
+            },
+            "specific": {
+              "a": {
+                "sv": "Lund följer **kommer från**. Det är ursprunget på detta kort.",
+                "fi": "Lund seuraa **kommer från**. Tässä kortissa on lähtöpaikka."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.read-the-map-key": {
+          "instruction": {
+            "sv": "Matcha ordalydelsen med kartguiden. Ingen kartkunskap behövs.",
+            "fi": "Vastaa karttaoppaan muotoilua. Karttatietoja ei tarvita."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ett land och en stad namn typer av platser. **Här** pekar på talarens plats.",
+              "fi": "Maa ja kaupungin nimilajit. **Här** viittaa puhujan paikkaan."
+            },
+            "notSure": {
+              "sv": "Granska de tre platserna i kartnyckeln.",
+              "fi": "Tarkista kartta-avaimen kolme kohtaa."
+            }
+          },
+          "pairs": {
+            "a": {
+              "rightText": {
+                "sv": "ett land",
+                "fi": "maa"
+              },
+              "feedback": {
+                "sv": "Land nämner ett land.",
+                "fi": "Maa nimeää maan."
+              }
+            },
+            "b": {
+              "rightText": {
+                "sv": "här",
+                "fi": "täällä"
+              },
+              "feedback": {
+                "sv": "Här betyder här.",
+                "fi": "Här tarkoittaa tässä."
+              }
+            },
+            "c": {
+              "rightText": {
+                "sv": "en stad",
+                "fi": "kaupunki"
+              },
+              "feedback": {
+                "sv": "Stad nämner en stad.",
+                "fi": "Stad nimeää kaupungin."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.build-our-home": {
+          "instruction": {
+            "sv": "Du och en annan zombie bor i Mora.",
+            "fi": "Sinä ja toinen kävelijä asutte molemmat Morassa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "**Vi bor** inkluderar er båda.",
+              "fi": "**Vi bor** sisältää teidät molemmat."
+            },
+            "other": {
+              "sv": "Börja med **Vi bor**, lägg sedan till **i Mora**.",
+              "fi": "Aloita **Vi bor** ja lisää sitten **i Mora**."
+            }
+          }
+        },
+        "ex.personal-profiles.their-home-line": {
+          "instruction": {
+            "sv": "Starta från **Jag bor i Ystad.** Talaren använder henne. Rapportera sitt hem börjar med det svenska ordet för “she”. Behåll staden.",
+            "fi": "Aloita **Jag bor i Ystad.** stä. Ilmoita hänen kotinsa aluksi ruotsin sanalla “she”. Pidä kaupunki."
+          },
+          "preserve": {
+            "sv": "Behåll bor och Ystad.",
+            "fi": "Pidä bor ja Ystad."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Endast personen ändras. verbet förblir **bor**.",
+              "fi": "Vain ihminen muuttuu. Verbi pysyy **bor**."
+            },
+            "specific": {
+              "Jag bor i Ystad": {
+                "sv": "Det är fortfarande talarens egen replik.",
+                "fi": "Tämä on edelleen puhujakunnan oma linja."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.personal-profiles.where-is-here": {
+          "instruction": {
+            "sv": "Promenaden börjar i Sala. En värd i början skriver **Jag bor här. Jag kommer från Mora.** Var bor värden?",
+            "fi": "Kävely alkaa Salasta. Isäntä kirjoittaa alussa **Jag bor här. Jag kommer från Mora.** Missä isäntä asuu?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "**Här** betyder här, där värden talar: Sala.",
+              "fi": "**Här** tarkoittaa tässä, missä isäntä puhuu: Sala."
+            },
+            "specific": {
+              "a": {
+                "sv": "Mora är där den här personen kommer ifrån.",
+                "fi": "Mora on se, mistä tämä henkilö tulee."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.give-our-origin": {
+          "instruction": {
+            "sv": "Två vandrare skriver en lapp tillsammans. Båda kommer från Sala och bor nu i Lund. Ge bara sitt ursprung, börjar med “we”.",
+            "fi": "Kaksi kävelijää kirjoittaa yhdessä yhden viestin. Molemmat tulevat Salasta ja asuvat nyt Lundissa. Kerro vain heidän lähtönsä alkaen “we”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Noten talar om för gruppen varifrån båda vandrarna kommer.",
+              "fi": "Viesti kertoo ryhmälle, mistä molemmat kävelijät tulevat."
+            },
+            "specific": {
+              "Vi bor i Lund": {
+                "sv": "Det är deras hem.",
+                "fi": "Se on heidän kotinsa."
+              },
+              "Vi kommer från Lund": {
+                "sv": "Lund är deras hem på detta kort.",
+                "fi": "Lund on heidän kotinsa tällä kortilla."
+              }
+            },
+            "near": {
+              "Vi kommer fran Sala": {
+                "sv": "Behåll **å** i **från**.",
+                "fi": "Pidä **å** in **från**."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.personal-profiles.new-person-new-place": {
+          "instruction": {
+            "sv": "Du introducerar Bo (han). Ursprung: Visby. Nuvarande hem: Malmö. Ge en fullständig mening om var han bor. Använd hans namn eller “he”.",
+            "fi": "Esittele Bo (hän). Alkuperä: Visby. Nykyinen koti: Malmö. Anna täydellinen lause siitä, missä hän asuu. Käytä hänen nimeään tai “he”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Gruppen känner till hans nuvarande hem.",
+              "fi": "Ryhmä tuntee hänen nykyisen kotinsa."
+            },
+            "specific": {
+              "Han kommer från Visby": {
+                "sv": "Det ger upphovet.",
+                "fi": "Se tuo alkuperän."
+              },
+              "Han bor i Visby": {
+                "sv": "Det nuvarande hemmet är Malmö.",
+                "fi": "Nykyinen koti on Malmö."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.personal-profiles.tell-the-guide": {
+          "instruction": {
+            "sv": "Uma (hon) bor nu i Lund och kommer från Eslöv. Berätta för guiden Uma på ursprungsorten i full mening. Använd hennes namn eller “she”.",
+            "fi": "Uma (hän) asuu nyt Lundissa ja tulee Eslövistä. Kerro oppaalle Umaöön lähtöpaikka täydessä lauseessa. Käytä hänen nimeään tai “she”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Guiden kan fylla i ursprungsfältet separat från hemmafältet.",
+              "fi": "Oppaan voi täyttää kotikentästä erillään lähtökentällä."
+            },
+            "specific": {
+              "Hon bor i Lund": {
+                "sv": "Då är hon hemma.",
+                "fi": "Se antaa hänelle kodin."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        }
+      },
+      "senses": {
+        "step.personal-profiles.two-place-fields": {
+          "[\"sv-bo-fa2044ca\",\"bor\",\"to live in a place\"]": {
+            "sv": "att bo på en plats",
+            "fi": "asuakseen paikassa"
+          },
+          "[\"sv-i-8cdec221\",\"i\",\"in a town or country\"]": {
+            "sv": "i en stad eller ett land",
+            "fi": "kaupungissa tai maassa"
+          },
+          "[\"sv-komma-049d99ec\",\"kommer\",\"to come from a place of origin\"]": {
+            "sv": "att komma från en ursprungsort",
+            "fi": "tulla lähtöpaikasta"
+          },
+          "[\"sv-fran-01deced6\",\"från\",\"from a place of origin\"]": {
+            "sv": "från en ursprungsort",
+            "fi": "lähtöpaikasta"
+          },
+          "[\"phrase.give-a-home-town\",\"Jag bor i …\",\"I live in …\"]": {
+            "sv": "Jag bor i...",
+            "fi": "Asun..."
+          },
+          "[\"phrase.give-a-place-of-origin\",\"Jag kommer från …\",\"I come from …\"]": {
+            "sv": "Jag kommer från...",
+            "fi": "Olen kotoisin..."
+          }
+        },
+        "step.personal-profiles.place-of-speaking": {
+          "[\"sv-har-29eb189e\",\"här\",\"here, at this place\"]": {
+            "sv": "Här, på det här stället",
+            "fi": "täällä, tässä paikassa"
+          },
+          "[\"sv-land-a5e04983\",\"ett land\",\"country of origin\"]": {
+            "sv": "Ursprungsland",
+            "fi": "Alkuperämaa"
+          },
+          "[\"sv-stad-5bcbf886\",\"en stad\",\"town or city\"]": {
+            "sv": "Stad eller stad",
+            "fi": "kaupunki tai kaupunki"
+          }
+        },
+        "step.personal-profiles.new-speaker-same-verb": {
+          "[\"sv-vi-37a00f07\",\"vi\",\"we, including the speaker\"]": {
+            "sv": "vi, inklusive talaren",
+            "fi": "me, mukaan lukien puhuja"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.personal-profiles.ask-about-languages": {
+      "title": {
+        "sv": "Hitta någon som talar ett gemensamt språk",
+        "fi": "Etsi joku, joka puhuu yhteistä kieltä"
+      },
+      "objective": {
+        "sv": "Fråga en person om du delar ett språk.",
+        "fi": "Kysy henkilöltä, jaatteko kieltä."
+      },
+      "completion": {
+        "sv": "Du övade på att ställa en ja/nej-fråga och att be om en plats.",
+        "fi": "Harjoittelit kyllä/ei -kysymyksen esittämistä ja asunnon pyytämistä."
+      },
+      "nextRetrieval": {
+        "sv": "Använd dessa frågor i 2.5 och öppna ja/nej mönster med innehav i 3.2.",
+        "fi": "Käytä näitä kysymyksiä 2.5:ssä ja avaa uudelleen kyllä/ei-kuvio ja hallussapito 3.2:ssa."
+      },
+      "blocks": {
+        "step.personal-profiles.start-with-a-statement": {
+          "start-with-a-statement": {
+            "text": {
+              "sv": "Du frågar redan. **Vad heter du?** För ett namn. Vid ett konversationsbord vill du också hitta någon som talar ett språk du kan. Börja med ett uttalande om den personen och be dem sedan bekräfta det.",
+              "fi": "Kysyt jo nimeä **Vad heter du?**. Keskustelupöydässä haluat myös löytää jonkun, joka puhuu tuntemaasi kieltä. Aloita lausumalla henkilöstä ja pyydä häntä vahvistamaan se."
+            }
+          }
+        },
+        "step.personal-profiles.languages-at-the-table": {
+          "languages-at-the-table": {
+            "text": {
+              "sv": "**Ett språk** är ett språk. **Jag talar svenska.** - Jag talar svenska. **Jag talar engelska.** När jag talar engelska, så betyder Pratar** också att tala här. När jag talar till flera personer tillsammans, **ni** betyder och du: **Ni pratar svenska.** Enbart namn berättar ingenting om de språk en person talar.",
+              "fi": "**Ett språk** on kieli. **Jag talar svenska.** puhuu ruotsia. **Jag talar engelska.** puhuu englantia. **Pratar** tarkoittaa myös puhumista täällä. Puhuttaessa useita ihmisiä yhdessä, **ni** tarkoittaa: **Ni pratar svenska.** Yksistään nimet eivät kerro mitään kielistä, joita henkilö puhuu."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Ett språk** is a language. **Jag talar svenska.** {{901}} **Jag talar engelska.** {{902}} **Pratar** also means {{903}} here. When addressing several people together, **ni** means {{904}} : **Ni pratar svenska.** Names alone tell you nothing about the languages a person speaks.",
+                "sv": "**Ett språk** är ett språk. **Jag talar svenska.** {{901}} **Jag talar engelska.** {{902}} **Pratar** betyder också {{903}} här. När man vänder sig till flera personer tillsammans, **ni** betyder {{904}} : **Ni pratar svenska.** Namnen ensamma berättar ingenting om de språk en person talar.",
+                "fi": "**Ett språk** on kieli. **Jag talar svenska.** {{901}} **Jag talar engelska.** {{902}} **Pratar** tarkoittaa myös {{903}} täällä. Kun puhutaan useita ihmisiä yhdessä, **ni** tarkoittaa {{904}} : **Ni pratar svenska.** Yksistään nimet eivät kerro mitään kielistä, joita henkilö puhuu."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "I speak Swedish.",
+                  "fi": "Minä puhun ruotsia."
+                },
+                "902": {
+                  "en": "I speak English.",
+                  "fi": "Puhun englantia."
+                },
+                "903": {
+                  "en": "speak",
+                  "fi": "puhu"
+                },
+                "904": {
+                  "en": "you",
+                  "fi": "sinä"
+                }
+              }
+            }
+          }
+        },
+        "step.personal-profiles.two-direct-questions": {
+          "two-direct-questions": {
+            "text": {
+              "sv": "**Du talar svenska. → Talar du svenska?** För att be om ja eller nej, lägg till handlingen ordet **talar** före **du**. **Du bor i Lund. → Var bor du?** När staden själv saknas, börja med **var** ( och var), sedan **bor du**. Staden blir svaret.",
+              "fi": "**Du talar svenska. → Talar du svenska?** Voit kysyä kyllä tai ei, laita toimintasana **talar** ennen **du**. **Du bor i Lund. → Var bor du?** Kun kaupunki itse puuttuu, aloita **var** (jossa olet), sitten **bor du**. Kaupungista tulee vastaus."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Du talar svenska. → Talar du svenska?** To ask for yes or no, put the action word **talar** before **du**. **Du bor i Lund. → Var bor du?** When the town itself is missing, start with **var** ( {{901}} ), then **bor du**. The town becomes the answer.",
+                "sv": "**Du talar svenska. → Talar du svenska?** För att be om ja eller nej, sätt handlingsordet **talar** före **du**. **Du bor i Lund. → Var bor du?** När staden själv saknas, börja med **var** ( {{901}} ), sedan **bor du**. Staden blir svaret.",
+                "fi": "**Du talar svenska. → Talar du svenska?** Voit kysyä kyllä tai ei, laita toimintasana **talar** ennen **du**. **Du bor i Lund. → Var bor du?** Kun kaupunki itse puuttuu, aloita **var** ( {{901}} ), sitten **bor du**. Kaupungista tulee vastaus."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "where",
+                  "fi": "jossa"
+                }
+              }
+            }
+          }
+        },
+        "step.personal-profiles.stress-the-missing-detail": {
+          "stress-the-missing-detail": {
+            "text": {
+              "sv": "I **Talar du svenska?** kan språknamnet stå ut när det är den detalj du behöver. Ordordningen hjälper dig att se frågan även på en tyst skärm.",
+              "fi": "**Talar du svenska?** kielinimi voi erottautua, kun se on tarvitsemasi yksityiskohta. Sanajärjestys auttaa näkemään kysymyksen myös hiljaisella näytöllä."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.personal-profiles.read-the-table-sign": {
+          "instruction": {
+            "sv": "Matcha den markerade formuleringen med innebörden i denna inställning.",
+            "fi": "Vastaa korostettua muotoilua tässä yhteydessä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Gruppen, åtgärden och språkmärket innehåller olika uppgifter.",
+              "fi": "Ryhmässä, toiminnassa ja kielimerkissä on erilaisia tietoja."
+            },
+            "notSure": {
+              "sv": "Granska betydelsen av de tre markerade posterna.",
+              "fi": "Arvostele kolmen korostetun merkinnän merkityksiä."
+            }
+          },
+          "pairs": {
+            "a": {
+              "rightText": {
+                "sv": "ett språk",
+                "fi": "kieli"
+              },
+              "feedback": {
+                "sv": "Språk är språket.",
+                "fi": "Språk on kieli."
+              }
+            },
+            "b": {
+              "feedback": {
+                "sv": "Pratar ger verkan.",
+                "fi": "Pratar antaa periksi."
+              }
+            },
+            "c": {
+              "rightText": {
+                "sv": "du, den grupp som tillfrågas",
+                "fi": "Sinä, ryhmä jota käsitellään"
+              },
+              "feedback": {
+                "sv": "Ni riktar sig till gruppen.",
+                "fi": "Ni puhuu ryhmälle."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.what-answer-fits": {
+          "instruction": {
+            "sv": "Värden frågar **Var bor du?** Vilket svar ger den saknade detaljen?",
+            "fi": "Isäntä kysyy **Var bor du?** Mikä vastaus vastaa puuttuvaan yksityiskohtaan?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Lund fyller det saknade stället.",
+              "fi": "Lund täyttää kadonneen paikan."
+            },
+            "specific": {
+              "a": {
+                "sv": "Den här frågan ställer vilken stad.",
+                "fi": "Kyllä voi vahvistaa kaupungin nimeltä."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.turn-a-statement": {
+          "instruction": {
+            "sv": "Gör **Du talar svenska.** till en ja/nej-fråga. Behåll samma person, språk och verb.",
+            "fi": "Muuta **Du talar svenska.** kyllä/ei-kysymykseksi. Pidä sama henkilö, kieli ja verbi."
+          },
+          "preserve": {
+            "sv": "Behåll du, talar och svenska.",
+            "fi": "Keep du, talar ja in English."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Handlingen kommer inför personen i denna direkta fråga.",
+              "fi": "Toiminta tulee suoraan kysymyksen esittäjän eteen."
+            },
+            "specific": {
+              "Du talar svenska": {
+                "sv": "Det håller ordern.",
+                "fi": "Se pitää lausunnon voimassa."
+              }
+            },
+            "otherValidForm": {
+              "Pratar du svenska": {
+                "sv": "En användbar fråga. För denna förändring, behåll **talar**.",
+                "fi": "Hyödyllinen kysymys: Pidä **talar** tätä muutosta varten."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.ask-for-a-town": {
+          "instruction": {
+            "sv": "Du har en tom plats för någons stad. Bygg frågan som kommer att fylla den.",
+            "fi": "Sinulla on tyhjä tila jollekin kaupunginosalle. Rakenna kysymys, joka täyttää sen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Frågan inbjuder till en plats som sitt svar.",
+              "fi": "Kysymykseen on saatava vastaus."
+            },
+            "other": {
+              "sv": "Sätt **bor** mellan **Var** och **du**.",
+              "fi": "Laita **bor** **Var** ja **du** väliin."
+            }
+          }
+        },
+        "ex.personal-profiles.switch-the-language": {
+          "instruction": {
+            "sv": "Du talar engelska och vill hitta en partner. Fråga en person om de talar engelska. För denna tur, använd det talande verbet från modellen som börjar med t.",
+            "fi": "Puhutte englantia ja haluatte löytää kumppanin. Kysykää yhdeltä henkilöltä, puhuvatko he englantia. Käytä tässä käänteessä mallin puheverbiä, joka alkaa t:stä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du har ställt en ja/nej fråga om engelska.",
+              "fi": "Olet kysynyt kyllä/ei kysymystä englannista."
+            },
+            "specific": {
+              "Talar du svenska": {
+                "sv": "Det frågar om svenska.",
+                "fi": "Se kysyy ruotsista."
+              }
+            },
+            "otherValidForm": {
+              "Pratar du engelska": {
+                "sv": "Det fungerar vid bordet. Här öva **talar**.",
+                "fi": "Se toimii pöydässä. Harjoittele **talar**."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.find-a-swedish-speaker": {
+          "instruction": {
+            "sv": "Vid ett annat bord behöver du en svenskspråkig partner. Ställ en person en fullständig ja/nej-fråga om svenska.",
+            "fi": "Toisessa pöydässä tarvitset ruotsinkielisen kumppanin. Kysy joltakulta täysin kyllä/ei kysymystä ruotsista."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Deras svar kan berätta om svenskan kommer att fungera.",
+              "fi": "Heidän vastauksensa kertoo, toimiiko ruotsalainen."
+            },
+            "other": {
+              "sv": "Ett sätt är **Talar du svenska?**",
+              "fi": "Yksi tapa on **Talar du svenska?**"
+            },
+            "specific": {
+              "Talar du engelska": {
+                "sv": "Det frågar om engelska.",
+                "fi": "Se kysyy englantia."
+              },
+              "Var bor du": {
+                "sv": "Det frågar var personen bor.",
+                "fi": "Se kysyy, missä henkilö asuu."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.ask-the-partner-again": {
+          "instruction": {
+            "sv": "Svaret om engelska försvinner innan du kan läsa det. Använd en av dina välbekanta önskemål för en upprepning.",
+            "fi": "Englantia koskeva vastaus katoaa ennen kuin voit lukea sen. Käytä yhtä tuttua toistamispyyntöäsi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Din partner vet att ge svaret igen.",
+              "fi": "Parisi tietää antaa vastauksen uudelleen."
+            },
+            "specific": {
+              "Hur stavas det": {
+                "sv": "Det ber om stavning. Här behöver du hela svaret igen.",
+                "fi": "Se vaatii kirjoitusasua, ja tässä tarvitaan koko vastaus uudelleen."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.fill-the-town-gap": {
+          "instruction": {
+            "sv": "Den nya partnerns hemmaplan är fortfarande tom. Utan att namnge en stad, fråga var de bor. Adress en person.",
+            "fi": "Uuden kumppanin kotikenttä on yhä tyhjä, mutta ilman kaupungin nimeä kysy, missä he asuvat."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En plats kommer att svara på denna fråga.",
+              "fi": "Paikka vastaa tähän kysymykseen."
+            },
+            "specific": {
+              "Bor du i Lund": {
+                "sv": "Det kan bekräfta en stad.",
+                "fi": "Kenttä tarvitsee avoimen kysymyksen."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.personal-profiles.languages-at-the-table": {
+          "[\"sv-tala-0c761132\",\"talar\",\"to speak a language\"]": {
+            "sv": "att tala ett språk",
+            "fi": "kieleen puhuminen"
+          },
+          "[\"sv-svenska-a18e2802\",\"svenska\",\"Swedish, the language\"]": {
+            "sv": "Svenska, språket",
+            "fi": "ruotsi, kieli"
+          },
+          "[\"sv-engelska-c27983e0\",\"engelska\",\"English, the language\"]": {
+            "sv": "Engelska, språket",
+            "fi": "Englanti, kieli"
+          },
+          "[\"sv-sprak-af822762\",\"ett språk\",\"language\"]": {
+            "sv": "språk",
+            "fi": "kieli"
+          },
+          "[\"sv-prata-2282b2d0\",\"pratar\",\"to speak a language\"]": {
+            "sv": "att tala ett språk",
+            "fi": "kieleen puhuminen"
+          },
+          "[\"sv-ni-28fcfa64\",\"ni\",\"you, addressing several people\"]": {
+            "sv": "Du, tilltalar flera personer",
+            "fi": "sinä, puhuttelet useita ihmisiä"
+          }
+        },
+        "step.personal-profiles.two-direct-questions": {
+          "[\"sv-var-8c299951\",\"var\",\"where, asking for a location\"]": {
+            "sv": "där, fråga efter en plats",
+            "fi": "missä, pyydetään sijaintia"
+          },
+          "[\"grammar.direct-yes-no-question\",\"Du talar svenska. → Talar du svenska?\",\"Ask one person for confirmation.\"]": {
+            "sv": "Fråga en person om bekräftelse.",
+            "fi": "Kysy vahvistusta yhdeltä henkilöltä."
+          },
+          "[\"phrase.ask-where-someone-lives\",\"Var bor du?\",\"Where do you live?\"]": {
+            "sv": "Var bor du?",
+            "fi": "Missä asut?"
+          },
+          "[\"phrase.ask-about-a-language\",\"Talar du svenska?\",\"Do you speak Swedish?\"]": {
+            "sv": "Talar du svenska?",
+            "fi": "Puhutko ruotsia?"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.personal-profiles.correct-a-detail": {
+      "title": {
+        "sv": "Rätta en felaktig profil",
+        "fi": "Korjaa virheellinen profiili"
+      },
+      "objective": {
+        "sv": "Ge arrangören rätt stad efter en förväxling.",
+        "fi": "Anna järjestäjälle oikea kaupunki sekaannuksen jälkeen."
+      },
+      "completion": {
+        "sv": "Du övade på att avvisa en felaktig detalj och leverera dess ersättning.",
+        "fi": "Harjoititte väärän yksityiskohdan hylkäämistä ja sen korvaamista."
+      },
+      "nextRetrieval": {
+        "sv": "Rätta en annan persons kort i 2.5 och skilja saknade föremål i 3.4.",
+        "fi": "Korjaa toinen henkilökortti 2.5:ssä ja erota puuttuvat esineet 3.4:ssä."
+      },
+      "blocks": {
+        "step.personal-profiles.check-a-fact": {
+          "check-a-fact": {
+            "text": {
+              "sv": "En tryckt profil listar fel stad. **Ett fel** är ett misstag. ** Nej** ( och inte) avvisar ett anspråk. Efter att staden är fixad kan du bekräfta **Rätt!** ( och Correct! en).",
+              "fi": "Tulostettu profiili listaa väärän kaupungin. **Ett fel** on virhe. **Nej** (no) hylkää vaatimuksen. Kun kaupunki on korjattu, voit vahvistaa **Rätt!** (no Correct!)."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "A printed profile lists the wrong town. **Ett fel** is a mistake. **Nej** ( {{901}} ) rejects a claim. After the town is fixed you can confirm **Rätt!** ( {{902}} ).",
+                "sv": "En tryckt profil listar fel stad. **Ett fel** är ett misstag. **Nej** ( {{901}} ) avvisar ett anspråk. Efter att staden är fixad kan du bekräfta **Rätt!** ( {{902}} ).",
+                "fi": "Tulostettu profiili listaa väärän kaupungin. **Ett fel** on virhe. **Nej** ( {{901}} ) hylkää vaatimuksen. Kun kaupunki on korjattu, voit vahvistaa **Rätt!** ( {{902}} )."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "no",
+                  "fi": "ei"
+                },
+                "902": {
+                  "en": "Correct!",
+                  "fi": "Oikein!"
+                }
+              }
+            }
+          }
+        },
+        "step.personal-profiles.read-the-margin": {
+          "read-the-margin": {
+            "text": {
+              "sv": "På en annan profil betyder **Lo jobbar** och \"Lo arbetar\". **Lo är lärare** ger just det jobbet. Om bara den första raden är tillgänglig, lämna ockupationsfältet öppet.",
+              "fi": "Toisessa profiilissa **Lo jobbar** tarkoittaa \"Lo works\". **Lo är lärare** antaa tietyn tehtävän. Jos vain ensimmäinen rivi on käytettävissä, jätä ammattikenttä auki."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "On another profile, **Lo jobbar** means {{901}} . **Lo är lärare** gives the particular job. If only the first line is available, leave the occupation field open.",
+                "sv": "På en annan profil betyder **Lo jobbar** {{901}} . **Lo är lärare** ger just det jobbet. Om bara den första raden är tillgänglig, lämna ockupationsfältet öppet.",
+                "fi": "Toisessa profiilissa **Lo jobbar** tarkoittaa {{901}} . **Lo är lärare** antaa tietyn tehtävän. Jos vain ensimmäinen rivi on käytettävissä, jätä ammattikenttä auki."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "Lo works",
+                  "fi": "Lo toimii"
+                }
+              }
+            }
+          }
+        },
+        "step.personal-profiles.place-inte": {
+          "place-inte": {
+            "text": {
+              "sv": "**Jag bor i Lund. → Jag bor inte i Lund.** Använd **inte** för att inte göra. I dessa uttalanden, börja med personen, ge verbet som talar om vad de gör eller är, sedan lägga till **inte**. **Hon är inte lärare.** I varje exempel finns det bara ett verb.",
+              "fi": "**Jag bor i Lund. → Jag bor inte i Lund.** Käytä **inte** for not. Näissä lausunnoissa, aloita henkilöstä, anna verbi, joka kertoo mitä he tekevät tai ovat, sitten lisää **inte**. **Hon är inte lärare.** Jokaisessa esimerkissä on vain yksi verbi."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Jag bor i Lund. → Jag bor inte i Lund.** Use **inte** for {{901}} . In these statements, start with the person, give the verb that tells what they do or are, then add **inte**. **Hon är inte lärare.** In each example there is just one verb.",
+                "sv": "**Jag bor i Lund. → Jag bor inte i Lund.** Använd **inte** för {{901}} . I dessa uttalanden, börja med personen, ge verbet som talar om vad de gör eller är, sedan lägga till **inte**. **Hon är inte lärare.** I varje exempel finns det bara ett verb.",
+                "fi": "**Jag bor i Lund. → Jag bor inte i Lund.** Käytä **inte** {{901}} . Näissä lausumissa aloita henkilöstä, anna verbi, joka kertoo, mitä he tekevät tai ovat, ja lisää sitten **inte**. **Hon är inte lärare.** Jokaisessa esimerkissä on vain yksi verbi."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "not",
+                  "fi": "ei ole"
+                }
+              }
+            }
+          }
+        },
+        "step.personal-profiles.give-the-replacement": {
+          "give-the-replacement": {
+            "text": {
+              "sv": "Lista: Lund. Faktisk hem: Ystad. **Nej, jag bor inte i Lund. Jag bor i Ystad.** Den första meningen avvisar misstaget. Den andra ger staden att sätta på listan. När den korrigerade raden visas kan du säga **Ja, det är rätt.** (..Ja, det är korrekt.). Behandla den bekräftelsen som en hel vändning.",
+              "fi": "Lund. Varsinainen koti: Ystad. **Nej, jag bor inte i Lund. Jag bor i Ystad.** Ensimmäinen lause torjuu virheen. Toinen antaa kaupungin laittaa luetteloon. Kun korjattu rivi ilmestyy, voit sanoa **Ja, det är rätt.**' (Kyllä, että on oikein.) Kohtele tätä vahvistusta kokonaisuutena."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "List: Lund. Actual home: Ystad. **Nej, jag bor inte i Lund. Jag bor i Ystad.** The first sentence rejects the mistake. The second gives the town to put on the list. When the corrected line appears, you can say **Ja, det är rätt.** ( {{901}} ) Treat that confirmation as a whole turn.",
+                "sv": "Lista: Lund. Verkligt hem: Ystad. **Nej, jag bor inte i Lund. Jag bor i Ystad.** Den första meningen avvisar misstaget. Den andra ger staden att sätta upp på listan. När den korrigerade raden visas kan du säga **Ja, det är rätt.** ( {{901}} ) Behandla den bekräftelsen som en hel vändning.",
+                "fi": "Lund. Varsinainen koti: Ystad. **Nej, jag bor inte i Lund. Jag bor i Ystad.** Ensimmäinen lause torjuu virheen. Toinen antaa kaupungin laittaa listalle. Korjatun rivin ilmestyessä voit sanoa **Ja, det är rätt.** ( {{901}} ) Käsittele tätä vahvistusta kokonaisuutena."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "Yes, that’s correct.",
+                  "fi": "Kyllä, se pitää paikkansa."
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.personal-profiles.find-the-error": {
+          "instruction": {
+            "sv": "En anteckning märkt **ett fel** behöver kontrolleras. Personen skriver **Jag bor i Mora. Jag kommer från Sala.** Listan anger Sala som det nuvarande hemmet. Vad ska du ändra?",
+            "fi": "**ett fel** tarvitsee tarkistaa. Henkilö kirjoittaa **Jag bor i Mora. Jag kommer från Sala.** Lista antaa Salalle nykyisen kodin. Mitä sinun pitäisi muuttaa?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Hem till Mora",
+              "fi": "Kotiin Moraan"
+            },
+            "b": {
+              "sv": "Ursprunget till Mora",
+              "fi": "Moran alkuperä"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Misstaget är på hemmaplan.",
+              "fi": "Virhe on kotikentällä."
+            },
+            "notSure": {
+              "sv": "Hem till Mora",
+              "fi": "Kotiin Moraan"
+            },
+            "specific": {
+              "b": {
+                "sv": "Sala är redan ursprunget. **Bor i Mora** ger hemmet.",
+                "fi": "Sala on jo alkuisin. **Bor i Mora** antaa kodin."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.deny-the-old-town": {
+          "instruction": {
+            "sv": "Listan ger fel hem. Lägg ihop bitarna för att säga att du inte bor i Sala.",
+            "fi": "Lista antaa väärän kodin. Kokoa kappaleet yhteen ja sano, että et asu Salassa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "**Inte** följer **bor** i detta uttalande.",
+              "fi": "**Inte** seuraa **bor** tässä lausunnossa."
+            },
+            "other": {
+              "sv": "Säg **Jag bor**, Lägg till **inte**, sedan platsen.",
+              "fi": "Sano **Jag bor**, lisää **inte**, sitten paikka."
+            }
+          }
+        },
+        "ex.personal-profiles.deny-the-job": {
+          "instruction": {
+            "sv": "Talaren säger **Jag är lärare.** Ändra detta uttalande för att säga “I’ m inte en lärare. Behåll talaren och jobbet.",
+            "fi": "Puhuja sanoo: **Jag är lärare.** Muuta tätä ainoaa lausuntoa sanomalla: “I’ en ole opettaja. Pidä puhuja ja työpaikka."
+          },
+          "preserve": {
+            "sv": "Håll mig, är och lär.",
+            "fi": "Pidä jag, är ja lärare."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "**Är inte** avvisar ockupationen.",
+              "fi": "**Är inte** torjuu ammatin."
+            },
+            "specific": {
+              "Jag inte är lärare": {
+                "sv": "I detta uttalande sätta **är** före **inte**.",
+                "fi": "Tässä lausumassa **är** ennen **inte**."
+              },
+              "Nej": {
+                "sv": "Det avvisar ett påstående men gör inte den begärda meningen.",
+                "fi": "Tämä hylkää vaatimuksen, mutta ei esitä pyydettyä tuomiota."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.personal-profiles.repair-the-list": {
+          "instruction": {
+            "sv": "Du bor i Falun. Listan säger Umeå. Börja med “No”, säg i en hel mening att du inte bor i Umeå, sedan ger du ditt hem i en annan fullständig mening.",
+            "fi": "Asut Falunissa. Listan mukaan Uumaja. Aloita “No”, sano täydessä lauseessa, että et asu Uumajassa, ja anna sitten varsinainen kotisi kokonaan uudelleen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Expediten vet vilken post som ska tas bort och vad som ska skrivas.",
+              "fi": "Myyjä tietää, minkä merkinnän poistaa ja mitä kirjoittaa."
+            },
+            "specific": {
+              "Nej": {
+                "sv": "Du har förkastat det, ge båda städerna deras roller.",
+                "fi": "Olette torjuneet sen ja antaneet molemmille kaupungeille roolinsa."
+              },
+              "Jag bor i Falun": {
+                "sv": "Det är ett bra faktum. Lägg till det negativa om Umeå för denna uppgift.",
+                "fi": "Tosiasia on hyödyllinen. Lisää Uumajaan liittyvä negatiivinen asia tähän tehtävään."
+              },
+              "Jag bor i Umeå": {
+                "sv": "Det bekräftar misstaget.",
+                "fi": "Se vahvistaa virheen."
+              },
+              "Jag inte bor i Umeå": {
+                "sv": "Sätt **inte** efter **bor** här.",
+                "fi": "Laita **inte** **bor** jälkeen tähän."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.personal-profiles.confirm-the-edit": {
+          "instruction": {
+            "sv": "Expediten byter hem till Falun. Skriv det enda svenska ord du lärt dig för och rätt.",
+            "fi": "Myyjä vaihtaa kodin Faluniksi. Kirjoita yksi ruotsinkielinen sana, jonka olet oppinut korjaamaan."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Detta bekräftar den ändrade detaljen.",
+              "fi": "Tämä vahvistaa muutetun yksityiskohdan."
+            },
+            "near": {
+              "Ratt": {
+                "sv": "Behåll **ä** i **rätt**.",
+                "fi": "Pidä **ä** in **rätt**."
+              }
+            },
+            "otherValidForm": {
+              "Ja": {
+                "sv": "Det bekräftar det samtalsfullt. Denna etikett frågar efter rätt.",
+                "fi": "Tämä vahvistaa asian keskustelunhaluisesti. Tämä levy-yhtiö pyytää korjaamaan asian."
+              }
+            }
+          },
+          "cue": {
+            "english": "correct",
+            "finnish": "oikein",
+            "instructionEnglish": "The clerk changes the home to Falun. Write the single Swedish word you learned for the cue."
+          },
+          "cueInstruction": {
+            "sv": "Handläggaren ändrar bostadsorten till Falun. Skriv den svenska bekräftelsen med ett ord.",
+            "fi": "Virkailija vaihtaa asuinpaikaksi Falunin. Kirjoita opittu yhden sanan vahvistus ruotsiksi."
+          }
+        }
+      },
+      "senses": {
+        "step.personal-profiles.check-a-fact": {
+          "[\"sv-nej-0c6a1a70\",\"nej\",\"no, rejecting a detail\"]": {
+            "sv": "Nej, förkasta en detalj",
+            "fi": "ei, hylkään yksityiskohdan"
+          },
+          "[\"sv-ratt-9cf56b46\",\"rätt\",\"correct, of a profile detail\"]": {
+            "sv": "korrekt, med en profil detalj",
+            "fi": "oikea, profiilin yksityiskohta"
+          },
+          "[\"sv-fel-d468739d\",\"ett fel\",\"a mistake in a record\"]": {
+            "sv": "ett misstag i ett register",
+            "fi": "virhe ennätyksessä"
+          }
+        },
+        "step.personal-profiles.place-inte": {
+          "[\"sv-inte-5626e0a3\",\"inte\",\"not, negating a statement\"]": {
+            "sv": "inte, i syfte att förneka ett uttalande",
+            "fi": "ei, kieltäen lausunnon"
+          },
+          "[\"grammar.subject-first-negation\",\"Jag bor inte i Lund.\",\"Deny a claim in a subject-first statement with one verb.\"]": {
+            "sv": "Förneka ett påstående i ett ämnesförst uttalande med ett verb.",
+            "fi": "Kieltää väitteen aihekohtaisessa ensimmäisessä lausunnossa yhdellä verbillä."
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.personal-profiles.introduce-a-classmate": {
+      "title": {
+        "sv": "Presentera någon annan",
+        "fi": "Esittele joku toinen"
+      },
+      "objective": {
+        "sv": "Fråga om en saknad detalj och presentera personen korrekt.",
+        "fi": "Kysy kadonneesta yksityiskohdasta ja esittele henkilö tarkasti."
+      },
+      "completion": {
+        "sv": "Du övade på att presentera någon och korrigera arrangörens rekord.",
+        "fi": "Harjoittelit jonkun esittelyä ja järjestäjälevyn korjaamista."
+      },
+      "nextRetrieval": {
+        "sv": "Återanvänd namnet vänder i receptionen i 3.1 och presentera någon nära dig i 8.1.",
+        "fi": "Käytä nimeä uudelleen vastaanotolla 3.1 ja esittele läheisesi 8.1."
+      },
+      "blocks": {
+        "step.personal-profiles.two-workshop-tables": {
+          "two-workshop-tables": {
+            "text": {
+              "sv": "Du hjälper en ny grupp att lära känna varandra. En person kan berätta ett faktum i sina egna ord. När du vidarebefordrar det, använda deras namn eller deras angivna pronomen. Håll deras stad av ursprung separat från var de bor.",
+              "fi": "Autat uutta ryhmää tutustumaan toisiinsa. Henkilö voi kertoa sinulle asian omin sanoin. Kun annat sen eteenpäin, käytä hänen nimeään tai heidän ilmoittamaansa pronominia. Pidä heidän kotikaupunkinsa erillään siitä, missä he asuvat."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.personal-profiles.warm-up-at-the-door": {
+          "instruction": {
+            "sv": "En volontär hälsar dig med **Hej! Hur mår du?** Ge den korta “fine” svar du lärt dig, med tack om du vill.",
+            "fi": "Vapaaehtoinen tervehtii sinua **Hej! Hur mår du?** Anna oppimasi lyhyt “fine” vastaus kiitoksella, jos haluat."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du har svarat på välkomnandet.",
+              "fi": "Olet vastannut tervetuliaisiin."
+            },
+            "specific": {
+              "Tack": {
+                "sv": "Lägg till hur du känner.",
+                "fi": "Kiitokseksi lisää, miltä sinusta tuntuu."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.personal-profiles.read-a-group-profile": {
+          "instruction": {
+            "sv": "I skylten står det **ett språk** (ett språk). En medlem skriver **De pratar engelska** om två vänner. Vem refererar **de** till?",
+            "fi": "Kyltissä lukee **ett språk** (kieli). Jäsen kirjoittaa **De pratar engelska** kahdesta ystävästä. Keneen **de** viittaa?"
+          },
+          "choices": {
+            "a": {
+              "sv": "De två personer som beskrivs",
+              "fi": "Kuvatut kaksi ihmistä"
+            },
+            "b": {
+              "sv": "Den grupp som behandlas",
+              "fi": "Käsiteltävänä oleva ryhmä"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Författaren beskriver två andra personer.",
+              "fi": "Kirjoittaja kuvailee kahta muuta ihmistä."
+            },
+            "notSure": {
+              "sv": "De två personer som beskrivs",
+              "fi": "Kuvatut kaksi ihmistä"
+            },
+            "specific": {
+              "b": {
+                "sv": "**Ni** riktar sig till flera personer. Här syftar **de** på de personer som beskrivs.",
+                "fi": "**Ni** puhuu usealle ihmiselle. Tässä **de** viittaa kuvattuihin ihmisiin."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.make-the-heading": {
+          "instruction": {
+            "sv": "Sätt den svenska generalrubriken för namn ovanför nästa persons hela namn.",
+            "fi": "Aseta Ruotsin yleisnimi seuraavan henkilön kokonimen yläpuolelle."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Fältet kan ta personens namn.",
+              "fi": "Kenttä voi ottaa henkilön nimen."
+            },
+            "other": {
+              "sv": "Använd **Namn**.",
+              "fi": "Käytä **Namn**."
+            },
+            "specific": {
+              "Förnamn": {
+                "sv": "Det skulle begränsa fältet till ett givet namn.",
+                "fi": "Se rajoittaisi kentän tiettyyn nimeen."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.our-shared-town": {
+          "instruction": {
+            "sv": "Du och en volontär bor båda i Gävle. Berätta för arrangören var ni två bor, med start med “we”.",
+            "fi": "Sinä ja vapaaehtoinen asutte molemmat Gävlessä. Kertokaa järjestäjälle, missä asutte, alkaen “we”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Arrangören kan placera er båda i Gävlegruppen.",
+              "fi": "Järjestäjä voi laittaa teidät molemmat Gävle-ryhmään."
+            },
+            "specific": {
+              "Jag bor i Gävle": {
+                "sv": "Det står bara för en person.",
+                "fi": "Siinä on vain yksi henkilö."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.personal-profiles.approve-the-final-entry": {
+          "instruction": {
+            "sv": "Arrangören ändrar posten till Gävle. Skriv den korta svenska bekräftelsen som betyder \"korrekt\".",
+            "fi": "Järjestäjä muuttaa Gävleen. Kirjoita lyhyt ruotsalainen vahvistus, joka tarkoittaa korjausta."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Gruppposten är nu bekräftad.",
+              "fi": "Ryhmään kuuluminen on nyt vahvistettu."
+            },
+            "specific": {
+              "Nej": {
+                "sv": "Stan har rätt nu.",
+                "fi": "Kaupunki on nyt oikeassa."
+              }
+            },
+            "near": {
+              "Ratt": {
+                "sv": "Behåll **ä** i **rätt**.",
+                "fi": "Pidä **ä** in **rätt**."
+              }
+            }
+          },
+          "cue": {
+            "english": "correct",
+            "finnish": "oikein",
+            "instructionEnglish": "The organiser changes the entry to Gävle. Write the short Swedish confirmation meaning the cue."
+          },
+          "cueInstruction": {
+            "sv": "Arrangören ändrar uppgiften till Gävle. Skriv den korta svenska bekräftelsen i ledtråden.",
+            "fi": "Järjestäjä vaihtaa tiedoksi Gävlen. Kirjoita vihjeen mukainen lyhyt vahvistus ruotsiksi."
+          }
+        },
+        "ex.personal-profiles.studio-ask": {
+          "instruction": {
+            "sv": "En keramikstudio behöver en svenskspråkig partner. **Liv** (hon) undervisar och bor i Sala. Hennes språkfält är tomt. Ställ en fullständig fråga till Liv för att fastställa om hon talar svenska.",
+            "fi": "Keraamiastudio tarvitsee ruotsinkielisen kumppanin. **Liv** (hän) opettaa ja asuu Salassa. Hänen kielialansa on tyhjä. Kysy Liviltä täysi kysymys sen selvittämiseksi, puhuuko hän ruotsia."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Liv kan svara direkt på frågan.",
+              "fi": "Liv voi vastata kysymykseen suoraan."
+            },
+            "specific": {
+              "Var bor du": {
+                "sv": "Du har redan hennes hemstad.",
+                "fi": "Sinulla on jo hänen kotikaupunkinsa."
+              },
+              "Talar du engelska": {
+                "sv": "Gruppen behöver svenska.",
+                "fi": "Ryhmä tarvitsee ruotsia."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.studio-read": {
+          "instruction": {
+            "sv": "Liv svarar **Ja, jag talar svenska. Jag kommer från Lund.** Vilka två fakta kan du ange från detta svar?",
+            "fi": "Liv vastaa **Ja, jag talar svenska. Jag kommer från Lund.** Kumpaan kahteen faktaan voit vastata?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Talar svenska, kommer från Lund",
+              "fi": "Puhuu ruotsia, tulee Lundista"
+            },
+            "b": {
+              "sv": "Talar svenska, bor i Lund",
+              "fi": "Puhuu ruotsia, asuu Lundissa"
+            },
+            "c": {
+              "sv": "Talar engelska, kommer från Lund",
+              "fi": "Puhuu englantia, tulee Lundista"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Svaret ger ett språk och en ursprungsort.",
+              "fi": "Vastauksessa annetaan kieli ja lähtöpaikka."
+            },
+            "notSure": {
+              "sv": "Talar svenska, kommer från Lund",
+              "fi": "Puhuu ruotsia, tulee Lundista"
+            },
+            "specific": {
+              "b": {
+                "sv": "**Kommer från** ger upphov.",
+                "fi": "**Kommer från** antaa alkuperän."
+              },
+              "c": {
+                "sv": "**Svenska** är svenska.",
+                "fi": "**Svenska** on ruotsalainen."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.studio-introduce": {
+          "instruction": {
+            "sv": "Skicka den andra tabellen två meningar om Liv. Ge henne lärarjobb först, sedan språket hon bekräftade. Använd Livs namn först och antingen hennes namn eller “she” nästa.",
+            "fi": "Lähetä taulukkoon kaksi lausetta Livistä. Anna ensin opetustyö ja sitten kieli, jonka hän vahvisti. Käytä Livésin nimeä ensin ja joko hänen nimeään tai “she” seuraavaksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den andra tabellen kan identifiera Liv och använda svenska med henne.",
+              "fi": "Toinen pöytä tunnistaa Livin ja käyttää hänen kanssaan ruotsia."
+            },
+            "specific": {
+              "Jag är lärare": {
+                "sv": "Du ska presentera Liv.",
+                "fi": "Esittelet Livin."
+              },
+              "Engelska": {
+                "sv": "Liv bekräftade svenska.",
+                "fi": "Liv vahvisti ruotsalaisuuden."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.personal-profiles.studio-replace": {
+          "instruction": {
+            "sv": "Arrangören sätter **Lund** i Liv på hemmaplan. Hennes nuvarande hem är **Sala**. Rätta fältet med rätt stad, på egen hand eller i ett kort svar.",
+            "fi": "Järjestäjä laittaa **Lund**:n Livöösin kotikentälle. Hänen nykyinen kotinsa on **Sala**. Korjaa kenttä oikeassa kaupungissa, yksin tai lyhyen vastauksena."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Arrangören har ersättningsstaden.",
+              "fi": "Järjestäjällä on korvaava kaupunki."
+            },
+            "specific": {
+              "Nej": {
+                "sv": "Det avvisar inträdet. Ge staden arrangören att skriva.",
+                "fi": "Järjestäjän pitää kirjoittaa kaupungille."
+              },
+              "Lund": {
+                "sv": "Det var ursprunget.",
+                "fi": "Se oli alkuperä."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.studio-deny": {
+          "instruction": {
+            "sv": "Arrangören dubbelkollar det gamla hemmabidraget, Lund. Skriv en hel mening som uttryckligen säger att Liv inte bor där. Namn Lund och börja med Liv eller “she”.",
+            "fi": "Järjestäjä tarkistaa kaksi kertaa vanhan kotiinpääsyn, Lund. Kirjoita yksi täyslause, jossa sanotaan, että Liv ei asu siellä. Nimeä Lund ja aloita Liv tai “she”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det gamla hemmakravet avslås uttryckligen.",
+              "fi": "Vanhaa kotivaatimusta ei nimenomaisesti hyväksytä."
+            },
+            "specific": {
+              "Hon bor i Lund": {
+                "sv": "Detta bekräftar den gamla posten.",
+                "fi": "Tämä vahvistaa vanhan kirjauksen."
+              },
+              "Hon inte bor i Lund": {
+                "sv": "Sätt **inte** efter **bor** här.",
+                "fi": "Laita **inte** **bor** jälkeen tähän."
+              },
+              "Hon bor i Sala": {
+                "sv": "Den här svängen frågar efter det negativa med Lund.",
+                "fi": "Tämä on oikea koti, ja Lundin negatiivisuutta kysytään."
+              },
+              "Liv bor inte i Sala": {
+                "sv": "Negativt är på plats. Förneka det gamla hemmets entré om Lund.",
+                "fi": "Negatiivinen on paikallaan, kiellä vanha sisääntulo Lundista."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.personal-profiles.library-ask": {
+          "instruction": {
+            "sv": "Du introducerar volontärer på ett bibliotek. ** Amir** (han) är lärare och kommer från Falun. Hans nuvarande hem är okänt. Fråga Amir vilken stad han bor i. Använd en fullständig fråga.",
+            "fi": "Esittelit vapaaehtoisia kirjastossa. **Amir** (hän) on opettaja ja kotoisin Falunista. Hänen nykyinen kotinsa on tuntematon. Kysy Amirilta, missä kaupungissa hän asuu."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Svaret kommer att fylla det saknade hemmafältet.",
+              "fi": "Vastaus täyttää puuttuvan kotikentän."
+            },
+            "specific": {
+              "Var kommer du från": {
+                "sv": "Du vet redan hans ursprung.",
+                "fi": "Tiedät jo hänen alkuperänsä."
+              },
+              "Bor du i Falun": {
+                "sv": "Fråga efter staden utan att nämna en.",
+                "fi": "Kysykää kaupungilta nimeämättä."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.library-read": {
+          "instruction": {
+            "sv": "Amir skriver **Jag bor i Skara. Jag talar engelska.** Vilken anteckning registrerar exakt hans svar?",
+            "fi": "Amir kirjoittaa **Jag bor i Skara. Jag talar engelska.** Missä muistiinpanossa hän vastaa tarkasti?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Kommer från Skara, talar engelska",
+              "fi": "Tulee Skarasta, puhuu englantia"
+            },
+            "b": {
+              "sv": "Bor i Skara, talar engelska",
+              "fi": "Asuu Skarassa, puhuu englantia"
+            },
+            "c": {
+              "sv": "Bor i Skara, talar svenska",
+              "fi": "Asuu Skarassa, puhuu ruotsia"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du kan presentera hans hem och hans språk.",
+              "fi": "Voit esitellä hänen kotinsa ja kielen, jota hän puhuu."
+            },
+            "notSure": {
+              "sv": "Bor i Skara, talar engelska",
+              "fi": "Asuu Skarassa, puhuu englantia"
+            },
+            "specific": {
+              "a": {
+                "sv": "**Bor i** ger sitt hem.",
+                "fi": "**Bor i** antaa kotinsa."
+              },
+              "c": {
+                "sv": "**Engelska** betyder engelska.",
+                "fi": "**Engelska** tarkoittaa englantia."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.library-introduce": {
+          "instruction": {
+            "sv": "Introducera Amir till en kollega i två meningar. Ge sitt jobb först, sedan hemstaden han precis levererade. Använd hans namn först och antingen hans namn eller “he” nästa.",
+            "fi": "Esittele Amir kollegalle kahdessa lauseessa. Anna ensin hänen työpaikkansa, sitten kotikaupunki, jonka hän juuri toimitti. Käytä hänen nimeään ensin ja joko hänen nimeään tai “he” seuraavaksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Er kollega kan identifiera Amir och hans nuvarande hem.",
+              "fi": "Kollegasi voi tunnistaa Amirin ja hänen nykyisen kotinsa."
+            },
+            "specific": {
+              "Jag bor i Skara": {
+                "sv": "Det rapporterar ditt eget hem.",
+                "fi": "Se kertoo omasta kodistasi."
+              },
+              "Falun": {
+                "sv": "Det är hans ursprung.",
+                "fi": "Se on hänen alkuperänsä."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.personal-profiles.library-replace": {
+          "instruction": {
+            "sv": "Samordnaren går in i **Skara** som Amirs ursprung. Hans profil ger **Falun**. Ange korrigeringen, som platsnamn eller ett kort uttalande.",
+            "fi": "Koordinaattori tulee **Skaraan** Amiröösin alkuperänä. Hänen profiilinsa antaa **Falun**. Toimita korjaus paikannimenä tai lyhyenä ilmoituksena."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Samordnaren kan reparera ursprungsfältet.",
+              "fi": "Koordinaattori voi korjata lähtökentän."
+            },
+            "specific": {
+              "Nej": {
+                "sv": "Koordinatorn behöver en ersättare.",
+                "fi": "Koordinaattori tarvitsee korvaajaa."
+              },
+              "Skara": {
+                "sv": "Det är hans nuvarande hem.",
+                "fi": "Se on hänen nykyinen kotinsa."
+              }
+            }
+          }
+        },
+        "ex.personal-profiles.library-deny": {
+          "instruction": {
+            "sv": "Nu uttryckligen nekar den gamla ursprung posten i en full mening. Börja med Amir eller och namn Skara.",
+            "fi": "Nyt nimenomaisesti kiellät vanhan alkuperämerkinnän täydessä lauseessa. Aloita Amirista tai Skara-nimellä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det gamla ursprungskravet har uteslutits.",
+              "fi": "Vanhan alkuperän väite on suljettu pois."
+            },
+            "specific": {
+              "Han bor inte i Skara": {
+                "sv": "Det förnekar hans verkliga hem.",
+                "fi": "Se kieltää hänen oikean kotinsa."
+              },
+              "Han inte kommer från Skara": {
+                "sv": "Sätt **inte** efter **kommer**.",
+                "fi": "Laita **inte** **kommer** jälkeen."
+              },
+              "Han kommer från Skara": {
+                "sv": "Negationen saknas.",
+                "fi": "Kieltäytyminen puuttuu."
+              },
+              "Amir kommer inte från Falun": {
+                "sv": "Negativt är på plats. Förneka den gamla ursprungsingången om Skara.",
+                "fi": "Negatiivisuus on paikallaan. Kiellä vanha alkuperämerkintä Skarasta."
+              }
+            }
+          }
+        }
+      },
+      "checkpoints": {
+        "step.personal-profiles.introductions-between-tables": {
+          "heading": {
+            "sv": "Inledning mellan tabeller",
+            "fi": "Johdatukset taulukoiden välillä"
+          },
+          "instruction": {
+            "sv": "Först fråga om en saknad detalj. Läs svaret, presentera personen för någon ny, sedan hjälpa till att rätta till ett felaktigt faktum.",
+            "fi": "Kysy ensin puuttuvasta yksityiskohdasta, lue vastaus, esittele henkilö jollekulle uudelle ja auta korjaamaan erehdys."
+          },
+          "routes": {
+            "ceramics-studio": {
+              "sv": "Keramiska studion",
+              "fi": "Keraamisten aineiden studio"
+            },
+            "library-volunteers": {
+              "sv": "Biblioteksvolontärer",
+              "fi": "Kirjaston vapaaehtoiset"
+            }
+          },
+          "facts": {
+            "ex.personal-profiles.studio-ask": {
+              "sv": "Liv (hon) undervisar och bor i Sala.",
+              "fi": "Liv (hän) opettaa ja asuu Salassa."
+            },
+            "ex.personal-profiles.library-ask": {
+              "sv": "Amir (han) undervisar och kommer från Falun.",
+              "fi": "Amir (hän) opettaa ja tulee Falunista."
+            }
+          }
+        }
+      }
+    }
+  },
+  "references": {
+    "phrase.give-an-occupation": {
+      "meaning": {
+        "sv": "Jag är lärare.",
+        "fi": "Olen opettaja."
+      }
+    },
+    "phrase.give-a-home-town": {
+      "meaning": {
+        "sv": "Jag bor i...",
+        "fi": "Asun..."
+      }
+    },
+    "phrase.give-a-place-of-origin": {
+      "meaning": {
+        "sv": "Jag kommer från...",
+        "fi": "Olen kotoisin..."
+      }
+    },
+    "phrase.ask-about-a-language": {
+      "meaning": {
+        "sv": "Talar du svenska?",
+        "fi": "Puhutko ruotsia?"
+      }
+    },
+    "phrase.ask-where-someone-lives": {
+      "meaning": {
+        "sv": "Var bor du?",
+        "fi": "Missä asut?"
+      }
+    },
+    "grammar.direct-yes-no-question": {
+      "meaning": {
+        "sv": "Fråga en person om bekräftelse.",
+        "fi": "Kysy vahvistusta yhdeltä henkilöltä."
+      },
+      "title": {
+        "sv": "Ställa en direkt fråga",
+        "fi": "Suoran kysymyksen esittäminen"
+      }
+    },
+    "grammar.subject-first-negation": {
+      "meaning": {
+        "sv": "Förneka ett påstående i ett ämnesförst uttalande med ett verb.",
+        "fi": "Kieltää väitteen aihekohtaisessa ensimmäisessä lausunnossa yhdellä verbillä."
+      },
+      "title": {
+        "sv": "Använda inte efter verbet",
+        "fi": "Verbin perässä intea"
+      }
+    },
+    "capability.ask-and-correct-a-profile": {
+      "meaning": {
+        "sv": "Skriftligt profilutbyte",
+        "fi": "Kirjallisen profiilin vaihto"
+      }
+    },
+    "step.personal-profiles.stress-the-missing-detail": {
+      "title": {
+        "sv": "Stress på saknade detaljer",
+        "fi": "Puuttuvia yksityiskohtia koskeva stressi"
+      }
+    }
+  },
+  "unitTitle": {
+    "sv": "Vem är du?",
+    "fi": "Kuka olet?"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Vem är du?",
+      "fi": "Kuka sinä olet?"
+    },
+    "body": {
+      "sv": "Du övade på att be om en saknad detalj och korrigera en profil.",
+      "fi": "Harjoittelit puuttuvan yksityiskohdan pyytämistä ja profiilin korjaamista."
+    },
+    "fresh": {
+      "sv": "I detta skriftliga utbyte bad du om en personlig detalj och korrigerade arrangörens rekord.",
+      "fi": "Tässä kirjallisessa vaihdossa pyysit yksityiskohtaa ja korjasit järjestäjän levyä."
+    },
+    "practice": {
+      "sv": "Prova utbytet igen med en annan person.",
+      "fi": "Kokeile vaihtokauppaa uudelleen eri henkilön kanssa."
+    }
+  }
+}

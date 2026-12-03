@@ -8,7 +8,7 @@ import { extensionExit } from '../domain/course/extension';
 import { useLearning } from '../learning/provider';
 
 export function useLesson(language: LearningLanguage, lessonId?: string) {
-  const { t } = useLocale();
+  const { t, counterpart } = useLocale();
   const store = useLearning();
   useSyncExternalStore(store.subscribe, store.getRevision);
   const unit = lessonId ? resolveLesson(language, lessonId) : store.course.recommended(language);
@@ -35,7 +35,7 @@ export function useLesson(language: LearningLanguage, lessonId?: string) {
     practice: boolean | string = false,
   ) => {
     if (practice || !store.course.current(language, id))
-      store.course.begin(language, id, typeof practice === 'string' ? { stationId: practice } : { practice });
+      store.course.begin(language, id, typeof practice === 'string' ? { stationId: practice, counterpart } : { practice, counterpart });
     const route = {
       pathname: '/learn/[language]/[lessonId]' as const,
       params: { language, lessonId: id, caller },

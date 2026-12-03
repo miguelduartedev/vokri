@@ -237,9 +237,11 @@ export function MatchBoard({
   act,
   pendingPair,
   incorrect,
+  pairLabel,
 }: InteractionProps & {
   ex: Matching;
   pendingPair?: string;
+  pairLabel?: (id: string, field: 'leftText' | 'rightText') => string | undefined;
   incorrect?: { first: { side: 'left' | 'right'; id: string }; second: string | null };
 }) {
   const { t } = useLocale();
@@ -255,7 +257,8 @@ export function MatchBoard({
           <View key={side} style={{ flex: 1, gap: 6 }}>
             {page[side].map((id) => {
               const pair = ex.pairs.find((p) => p[side] === id)!;
-              const value = side === 'left' ? pair.leftText : pair.rightText;
+              const field = side === 'left' ? 'leftText' : 'rightText';
+              const value = pairLabel?.(pair.id, field) ?? pair[field];
               const selected = board.selected?.side === side && board.selected.id === id,
                 resolved = board.resolved.includes(pair.id);
               const mark = value.match(/\*\*(.+?)\*\*/)?.[1];
@@ -263,16 +266,18 @@ export function MatchBoard({
                 incorrect &&
                 (incorrect.first.side === side ? incorrect.first.id : incorrect.second) === id;
               const status = resolved
-                ? 'Matched'
+                ? pairLabel ? t('course.matchResolved') : 'Matched'
                 : missed
-                  ? 'Incorrect pair'
+                  ? pairLabel ? t('course.incorrectPair') : 'Incorrect pair'
                   : selected
-                    ? 'Selected'
+                    ? pairLabel ? t('course.matchSelected') : 'Selected'
                     : '';
+              const column = pairLabel ? t(side === 'left' ? 'course.matchLeft' : 'course.matchRight') : side;
+              const highlight = mark && (pairLabel ? t('course.matchHighlighted', { text: mark }) : 'highlighted ' + mark);
               return (
                 <MatchTileControl
                   key={id}
-                  label={[side, value.replace(/\*\*/g, ''), mark && 'highlighted ' + mark, status]
+                  label={[column, value.replace(/\*\*/g, ''), highlight, status]
                     .filter(Boolean).join(', ')}
                   selected={selected}
                   missed={missed}

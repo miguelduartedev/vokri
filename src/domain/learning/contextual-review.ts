@@ -109,6 +109,8 @@ export function contextualDisplayCue(
   prompt: ContextualPrompt,
   snapshot?: import('./flashcard-content').FlashcardSnapshot,
 ) {
+  if (prompt.languageId === 'sv' && snapshot?.contextual?.exerciseId === prompt.exercise.id)
+    return { text: snapshot.contextual.text, locale: snapshot.contextual.locale };
   return standaloneDictionaryCues.has(prompt.exercise.id) &&
     prompt.english === prompt.sense && snapshot?.target === prompt.form &&
     snapshot.locale !== 'en' && snapshot.locale !== prompt.languageId

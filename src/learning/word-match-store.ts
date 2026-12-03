@@ -233,8 +233,8 @@ export class WordMatchStore {
         const step = unit.lesson.steps.find(({ id }) => id === row.stepId);
         const forms = step ? introductionForms(unit, step).filter(({ target }) => target === row.target) : [];
         const exact = forms.some((entry) => entry.form === row.form && entry.sense === row.sense) &&
-          forms.every((entry) => entry.sense === row.sense);
-        const authored = exact && authoredEncounterSense(unit.unitId, row.lessonId, row.stepId, row.target, locale);
+          (unit.stageId === 'stage.a1-foundations' && languageId === 'sv' || forms.every((entry) => entry.sense === row.sense));
+        const authored = exact && authoredEncounterSense(unit.unitId, row.lessonId, row.stepId, row.target, locale, row.form, row.sense);
         // Even a word with the same spelling can have a narrower Course sense.
         add(pair, authored || undefined);
       }

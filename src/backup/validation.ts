@@ -135,13 +135,20 @@ export function inspectDatabase(
       JOIN session_cards c ON c.sessionId=r.sessionId AND c.pass='first' AND c.wordId=r.wordId AND c.direction=r.direction
       LEFT JOIN flashcard_snapshots first ON first.sessionId=c.sessionId AND first.pass=c.pass AND first.position=c.position
       WHERE r.pass='revisit' AND saved.content IS NOT first.content`);
+    reject(`SELECT 1 FROM flashcard_snapshots f JOIN session_cards c USING(sessionId,pass,position)
+      LEFT JOIN contextual_review x ON x.sessionId=f.sessionId AND x.position=f.position
+      WHERE json_type(f.content,'$.contextual') IS NOT NULL AND
+        (f.pass != 'first' OR c.wordId != 'sv-har-29eb189e' OR x.snapshot IS NULL OR
+         json_extract(x.snapshot, '$.exercise.id') != json_extract(f.content, '$.contextual.exerciseId'))`);
     for (const { content, languageId } of db.getEachSync<{ content: string; languageId: string }>(
       'SELECT f.content,c.languageId FROM flashcard_snapshots f JOIN session_cards c USING(sessionId,pass,position)',
     )) {
       try {
         const card = flashcardSnapshotSchema.parse(JSON.parse(content));
         if (card.locale === languageId || card.example?.locale === languageId ||
-            (card.locale === 'en' && card.example && card.example.locale !== 'en')) throw Error('Invalid cue locale');
+            (card.locale === 'en' && card.example && card.example.locale !== 'en') ||
+            (card.contextual && (languageId !== 'sv' || card.locale !== 'fi' ||
+              card.contextual.exerciseId !== 'ex.belongings.offer-at-the-door' || card.contextual.text !== 'tässä'))) throw Error('Invalid cue locale');
       } catch {
         throw new BackupError('The backup contains an invalid flashcard snapshot.');
       }

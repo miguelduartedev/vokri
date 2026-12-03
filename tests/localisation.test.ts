@@ -89,6 +89,12 @@ it('binds only canonical lesson, step, exercise and vocabulary IDs', () => {
       const copy = coursePresentation(unit, locale);
       expect(copy.title).toBe(locale === 'en' ? unit.lesson.title : overlay.title[locale]);
       for (const [id, exercise] of Object.entries(overlay.exercises)) {
+        if (language === 'sv') {
+          const presentation = copy.authored?.exercise(id);
+          expect(presentation?.instruction ?? unit.lesson.exercises.find((entry) => entry.id === id)?.prompt).toBeTruthy();
+          if (presentation?.cue) expect(presentation.cue.locale).toBe('en');
+          continue;
+        }
         const presentation = copy.exercise(id);
         if (locale === 'en') expect(presentation).toBeUndefined();
         else {

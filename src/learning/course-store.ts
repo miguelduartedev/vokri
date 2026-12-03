@@ -103,9 +103,16 @@ export class CourseStore {
       groups.every((unit) => unit.lessons.every(({ lesson }) => done.has(lesson.id)));
   }
 
-  foundationsEvidence(language: LearningLanguage) {
+  foundationsReport(language: LearningLanguage) {
     if (!this.foundationsComplete(language)) return [];
-    return summarizeWritingSamples(foundationsSamples[language], this.completionOutcomes(finalFoundationsLesson(language)));
+    const samples = foundationsSamples[language];
+    const outcomes = this.completionOutcomes(finalFoundationsLesson(language));
+    return summarizeWritingSamples(samples, outcomes).map((row, i) => ({
+      ...row, turn: samples[i].turn, modelOpened: outcomes.get(samples[i].turn)?.classification === 'not_sure',
+    }));
+  }
+  foundationsEvidence(language: LearningLanguage) {
+    return this.foundationsReport(language).map(({ label, detail }) => ({ label, detail }));
   }
 
   private completedStage(language: LearningLanguage, stageId: string,
@@ -308,7 +315,7 @@ export class CourseStore {
   begin(
     language: LearningLanguage,
     lessonId: string,
-    options: { restartId?: string; practice?: boolean; stationId?: string } = {},
+    options: { restartId?: string; practice?: boolean; stationId?: string; counterpart?: 'en' | 'sv' | 'fi' } = {},
   ) {
     return this.commit(() => {
       const unit = resolveLesson(language, lessonId),
@@ -377,6 +384,7 @@ export class CourseStore {
           route && final?.kind === 'checkpoint' && final.routes?.alternateInPractice
             ? true
             : undefined,
+          language === 'sv' && unit.stageId === 'stage.a1-foundations' && options.counterpart === 'fi' ? 'fi-v1' : undefined,
         );
       const { id } = this.db.getAllSync<{ id: string }>('SELECT lower(hex(randomblob(16))) id')[0];
       this.db.runSync(
@@ -615,6 +623,7 @@ export class CourseStore {
             cp.skipped,
             cp.variant,
             cp.practice,
+            cp.foundationsCounterpart,
           );
         } else {
           const acknowledged = [...cp.acknowledged, step.id];
@@ -637,6 +646,7 @@ export class CourseStore {
             cp = enterStep(
               lesson, next.id, 0, acknowledged, skipped,
               next.kind === 'checkpoint' && next.station ? cp.variant : undefined,
+              undefined, cp.foundationsCounterpart,
             );
             this.introduce(unit, a.id, a.revision, cp, now);
           }
