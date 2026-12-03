@@ -1,3 +1,4 @@
+import type { AppLocale } from '@/i18n/locale';
 import { authoredFeedbackFor, extensionReportLabel, foundationsReportLabel } from "@/i18n/authored-course";
 import { coursePresentation } from '@/i18n/education';
 import type { Translator } from '@/i18n/messages';
@@ -43,7 +44,7 @@ import { useLesson } from './use-lesson';
 
 type Caller = 'home' | 'course';
 function stepLabel(
-  { t, languageName }: Translator,
+  { t }: Translator,
   step: CourseUnit['lesson']['steps'][number],
   ex: Exercise | undefined,
   child: number,
@@ -54,9 +55,7 @@ function stepLabel(
   if (step.kind === 'exercise' && ex)
     return {
       multiple_choice: t('course.chooseAnAnswer'),
-      text_input: language === 'fi'
-        ? t('language.writeFinnish')
-        : t('language.learningPrompt', { language: languageName(language) }),
+      text_input: t(language === 'fi' ? 'language.writeFinnish' : 'language.writeSwedish'),
       token_build: t('course.buildTheSentence'),
       transform: t('course.changeTheSentence'),
       matching: t('course.matchThePairs'),
@@ -180,7 +179,7 @@ function Interaction({
     : cueSet && cueSet !== 'confidence-en-v1' ? 'fi' : 'en';
   // Older A2 attempts displayed a small set of non-Swedish choice labels in the UI language.
   const legacyA2Choices = unit.stageId === 'stage.a2-confidence' && !cueSet;
-  const authoredExercise = ex && presentation.authored?.exercise(ex.id, cueLocale, legacyA2Choices);
+  const authoredExercise = ex && presentation.authored?.exercise(ex.id, cueLocale, legacyA2Choices, cueSet === 'fi-v2');
   const cue = authoredExercise?.cue ?? ((ex?.cue?.text ?? visibleExercise?.cue)
     ? { text: ex?.cue?.text ?? visibleExercise?.cue, locale: 'en' as const } : undefined);
   const visibleCheckpoint = presentation.checkpoint(step.id);
@@ -644,10 +643,13 @@ function Interaction({
           {blocks?.map((b, i) => (
               <View key={'id' in b && typeof b.id === 'string' ? b.id : i} style={{ gap: 5 }}>
                 {b.context && <Type variant="caption">{b.context}</Type>}
-                <Type variant={b.kind === 'heading' || b.kind === 'example' ? 'title' : 'body'}>
+                <Type
+                  variant={b.kind === 'heading' || b.kind === 'example' ? 'title' : 'body'}
+                  accessibilityLanguage={b.kind === 'example' && !!b.translation ? unit.language : undefined}
+                >
                   {emphasis(b.text)}
                 </Type>
-                {b.translation && <Type color={colors.secondary}>{b.translation}</Type>}
+                {b.translation && <Type accessibilityLanguage={'translationLocale' in b ? b.translationLocale as AppLocale : 'en'} color={colors.secondary}>{b.translation}</Type>}
               </View>
             ))}
           {ex && (
@@ -673,7 +675,9 @@ function Interaction({
               {cue && (
                 <View style={{ gap: 4 }}>
                   <Type variant="caption">{t(cue.locale === 'sv' ? 'language.swedishCue' : cue.locale === 'fi' ? 'language.finnishCue' : 'language.englishCue')}</Type>
-                  <Type accessibilityLanguage={cue.locale}>{cue.text}</Type>
+                  <Type accessibilityLanguage={cue.locale}>
+                    {cue.text && authoredExercise?.inlineTargetLanguage ? emphasis(cue.text, authoredExercise.inlineTargetLanguage) : cue.text}
+                  </Type>
                 </View>
               )}
               {(authoredExercise?.hint ?? (authoredExercise && ex.hint) ?? visibleExercise?.hint) && !cp.pending && (

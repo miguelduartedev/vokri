@@ -313,7 +313,16 @@
               "fi": "Jos vain substantiivit ovat oikeassa, pidä ne merkityksinä ja näytä puuttuva artikkeli jokaiselle sairastuneelle."
             }
           },
-          "retainedEnglishCue": true
+          "retainedEnglishCue": true,
+          "cue": {
+            "english": "Three new pages need Swedish labels. In order, write “a sister”, “a family” and “a brother”, each with its article.",
+            "finnish": "Kolmelle uudelle sivulle tarvitaan ruotsinkieliset otsikot. Kirjoita järjestyksessä ”sisar”, ”perhe” ja ”veli”. Käytä jokaisen sanan kanssa sen epämääräistä artikkelia.",
+            "instructionEnglish": "Write your answer in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv svaret på svenska.",
+            "fi": "Kirjoita vastaus ruotsiksi."
+          }
         },
         "ex.people-close-to-me.complete-the-guestbook": {
           "instruction": {
@@ -330,7 +339,16 @@
               "fi": "En Bror kuuluu laskentalauseeseen. Min on jo tässä kuvatekstissä. Vaihdettu paikka voi säilyttää kirjoitusasun antamatta pyydettyä suhdetta."
             }
           },
-          "retainedEnglishCue": true
+          "retainedEnglishCue": true,
+          "cue": {
+            "english": "As guestbook editor, fill four different captions. Type just the missing nouns in order. The captions say “my brother”, “my family”, “my friend”, “my sister”.",
+            "finnish": "Täydennä vieraskirjan neljä kuvatekstiä. Kirjoita vain puuttuvat substantiivit järjestyksessä. Kuvatekstit tarkoittavat ”minun veljeni”, ”minun perheeni”, ”minun ystäväni” ja ”minun sisareni”.",
+            "instructionEnglish": "Write your answer in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv svaret på svenska.",
+            "fi": "Kirjoita vastaus ruotsiksi."
+          }
         },
         "ex.people-close-to-me.repair-the-missed-name": {
           "instruction": {
@@ -525,8 +543,8 @@
             "exampleGlosses": {
               "templates": {
                 "en": "The programme states that Bo uses **han**, Liv uses **hon**, and Bo and Liv are a pair of speakers. A narrator labels **hans partner** ( {{901}} ), **hennes syskon** ( {{902}} ), **deras vän** ( {{903}} ). Choose the source of the relationship from the narrator’s words. The badge key also reads **en partner**, **ett syskon**, **en sambo**.",
-                "sv": "Programmet anger att Bo använder **han**, Liv använder **hon**, och Bo och Liv är ett par högtalare. En berättaretiketter ** hans partner** ( {{901}} ), **hennes syskon** ( {{902}} ), **deras vän** ( {{903}} ). Välj källan till förhållandet från berättarens ord. Symbolnyckeln lyder också **en partner**, **ett syskon**, **en sambo**.",
-                "fi": "Ohjelmassa todetaan, että Bo käyttää **han**, Liv käyttää **hon**, ja Bo ja Liv ovat kaiuttimia. Lausujan nimilaput **hans partner** ( {{901}} ), **hennes syskon** ( {{902}} ), **deras vän** ( {{903}} ). Valitse suhteen lähde kertojan sanoista. Virkamerkkiavaimessa lukee myös **en partner**, **ett syskon**, **en sambo**."
+                "sv": "I programmet står att Bo använder **han** och Liv **hon**. Bo och Liv talar som ett par. Berättaren skriver **hans partner** ({{901}}), **hennes syskon** ({{902}}) och **deras vän** ({{903}}). Avgör vem relationen gäller med hjälp av berättarens ord. Teckenförklaringen visar **en partner**, **ett syskon**, **en sambo**.",
+                "fi": "Ohjelmassa lukee, että Bo käyttää pronominia **han** ja Liv pronominia **hon**. Bo ja Liv puhuvat parina. Kertoja kirjoittaa **hans partner** ({{901}}), **hennes syskon** ({{902}}) ja **deras vän** ({{903}}). Päättele kertojan sanoista, kehen ihmissuhde liittyy. Selitteessä lukee myös **en partner**, **ett syskon**, **en sambo**."
               },
               "counterparts": {
                 "901": {
@@ -760,7 +778,16 @@
               "fi": "Min barnet välittää yhteyden edelleen. Tähän etikettiin käytetään räpylää ja substantiivia. Mitt vän tarvitsee min, koska vän on en-sana."
             }
           },
-          "retainedEnglishCue": true
+          "retainedEnglishCue": true,
+          "cue": {
+            "english": "Speak as Mira. Ivo is your child. Lea is your friend. Write the two Swedish labels for Ivo and Lea in that order, beginning each with “my”.",
+            "finnish": "Puhu Mirana. Ivo on lapsesi ja Lea ystäväsi. Kirjoita ensin ruotsinkielinen nimilappu Ivolle ja sitten Lealle. Aloita kumpikin sanan ”minun” oikealla muodolla.",
+            "instructionEnglish": "Write your answer in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv svaret på svenska.",
+            "fi": "Kirjoita vastaus ruotsiksi."
+          }
         },
         "ex.people-close-to-me.address-the-other-host": {
           "instruction": {
@@ -802,7 +829,16 @@
               "fi": "Mitt-ladon merkinnät Elin. Min vänner pitää monikon substantiivina, mutta tarvitsee minaa."
             }
           },
-          "retainedEnglishCue": true
+          "retainedEnglishCue": true,
+          "cue": {
+            "english": "Speak as Vera. The diagram says “Vera → friends: Bo and Liv. Vera → child: Elin.” Label Bo and Liv together in Swedish from Vera’s viewpoint.",
+            "finnish": "Puhu Verana. Kaaviossa lukee ”Vera → ystävät: Bo ja Liv. Vera → lapsi: Elin.” Kirjoita Bolle ja Liville yhteinen nimilappu Veran näkökulmasta.",
+            "instructionEnglish": "Write your answer in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv svaret på svenska.",
+            "fi": "Kirjoita vastaus ruotsiksi."
+          }
         }
       },
       "senses": {
@@ -1094,7 +1130,16 @@
               "fi": "Mina tekee heistä puhujien ystäviä. Din pitää näkökulman, mutta sopii yhteen en-sanaan."
             }
           },
-          "retainedEnglishCue": true
+          "retainedEnglishCue": true,
+          "cue": {
+            "english": "You address Lo about Lo’s friends. The noun is supplied. Write only the missing “your” in **___ vänner**.",
+            "finnish": "Puhut Lolle hänen omista ystävistään. Substantiivi on annettu. Kirjoita vain puuttuva sanan ”sinun” muoto kohtaan **___ vänner**.",
+            "instructionEnglish": "Write your answer in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv svaret på svenska.",
+            "fi": "Kirjoita vastaus ruotsiksi."
+          }
         },
         "ex.people-close-to-me.read-the-group-note": {
           "instruction": {
@@ -1739,7 +1784,16 @@
               }
             }
           },
-          "retainedEnglishCue": true
+          "retainedEnglishCue": true,
+          "cue": {
+            "english": "As Tim, tell Ada who is holding the door for her. Use “I”, the present verb for help and the pronoun for your listener.",
+            "finnish": "Puhu Timinä. Kerro Adalle, kuka pitää ovea hänelle auki. Käytä minä-pronominia, verbin ”auttaa” preesensiä ja kuulijaan viittaavaa pronominia.",
+            "instructionEnglish": "Write your answer in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv svaret på svenska.",
+            "fi": "Kirjoita vastaus ruotsiksi."
+          }
         }
       },
       "checkpoints": {

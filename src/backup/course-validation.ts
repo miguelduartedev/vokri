@@ -73,6 +73,7 @@ export function inspectCourse(db: Reader) {
     if (cp.foundationsCounterpart) {
       const cueStage = {
         'fi-v1': 'stage.a1-foundations',
+        'fi-v2': 'stage.a1-foundations',
         'finnish-a1-sv-v1': 'stage.a1-foundations',
         'extension-fi-v1': 'stage.a1-everyday',
         'confidence-fi-v1': 'stage.a2-confidence',

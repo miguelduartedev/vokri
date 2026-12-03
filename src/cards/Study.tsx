@@ -269,7 +269,7 @@ export function Study({
     body = (
       <Surface>
         <Type variant="title">
-          {name} {contextual.length ? 'vocabulary review' : 'flashcards'}
+          {t(contextual.length ? 'cards.languageVocabularyReview' : 'cards.languageFlashcards', { language: name })}
         </Type>
         <Type>
           {t(contextual.length ? 'cards.attemptedCount' : review ? 'cards.ratingCount' : 'cards.studyCount',
@@ -453,7 +453,7 @@ export function Study({
     );
   } else if (card && contextCard) {
     const index = first.findIndex((entry) => entry.position === card.position);
-    counter = t('cards.contextualPosition', { count: index + 1, total: first.length });
+    counter = t('cards.position', { count: index + 1, total: first.length });
     stage = t('cards.contextualStage').toUpperCase();
     progress = (index + Number(!!contextCard.receipt)) / first.length;
     const contextualProps = {
@@ -488,7 +488,7 @@ export function Study({
     const index = (card.pass === 'first' ? first : revisits).findIndex(
       (c) => c.position === card.position,
     );
-    counter = index + 1 + ' of ' + total;
+    counter = t('cards.position', { count: index + 1, total });
     stage =
       card.pass === 'first'
         ? review
@@ -518,7 +518,7 @@ export function Study({
             {card.pass === 'first'
               ? review
                 ? card.firstPractice
-                  ? (t('cards.firstPractice') + " ") + card.direction.toUpperCase()
+                  ? t('cards.firstPracticeDirection', { direction: t(card.direction === 'recognition' ? 'cards.recognitionLabel' : 'cards.productionLabel') })
                   : t('cards.scheduledReview')
                 : t('cards.newWords')
               : t('cards.sameSessionRevisit')}

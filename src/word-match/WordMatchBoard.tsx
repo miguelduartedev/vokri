@@ -43,6 +43,7 @@ function LiveTile({
   value,
   label,
   showLabel,
+  textLanguage,
   height,
   selected,
   missed,
@@ -54,6 +55,7 @@ function LiveTile({
   value: string;
   label: string;
   showLabel: boolean;
+  textLanguage?: string;
   height: number;
   selected: boolean;
   missed: boolean;
@@ -80,7 +82,7 @@ function LiveTile({
         label={[
           label,
           value,
-          correct ? t('course.correct') : missed ? t('match.tryAnotherPair') : selected ? 'Selected' : '',
+          correct ? t('course.correct') : missed ? t('match.tryAnotherPair') : selected ? t('course.matchSelected') : '',
         ]
           .filter(Boolean)
           .join(', ')}
@@ -91,7 +93,7 @@ function LiveTile({
         onPress={onPress}
         style={{ height, borderRadius: 12, padding: 8 }}
       >
-        {value}
+        <Type accessibilityLanguage={textLanguage}>{value}</Type>
         {showLabel && <Type variant="caption">{'\n' + label}</Type>}
       </MatchTileControl>
     </Animated.View>
@@ -153,6 +155,7 @@ export function WordMatchBoard({
                   value={side === 'left' ? matchGloss(record) : record.target}
                   height={height + (mixed ? Math.ceil(fontScale * 18) : 0)}
                   showLabel={mixed && side === 'left'}
+                  textLanguage={side === 'right' ? round.languageId : record.personalRevision ? undefined : record.translation?.locale ?? 'en'}
                   selected={cp.selected?.side === side && cp.selected.slot === slot}
                   correct={correct}
                   missed={missed}

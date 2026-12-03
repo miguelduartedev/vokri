@@ -383,7 +383,7 @@ export class CourseStore {
             : current?.checkpoint.variant
           : undefined;
       const cueVersion = language === 'sv' && options.counterpart === 'fi'
-        ? unit.stageId === 'stage.a1-foundations' ? 'fi-v1'
+        ? unit.stageId === 'stage.a1-foundations' ? 'fi-v2'
           : unit.stageId === 'stage.a1-everyday' ? 'extension-fi-v1'
           : unit.stageId === 'stage.a2-confidence' ? 'confidence-fi-v1' : undefined
         : language === 'sv' && unit.stageId === 'stage.a2-confidence' && options.counterpart

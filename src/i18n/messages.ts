@@ -47,7 +47,8 @@ export const messages = {
   'settings.automatic': ['Automatic', 'Automatiskt', 'Automaattinen'],
   'settings.effectiveAutomatic': ['Automatic uses {language} for this course.', 'Automatiskt väljer {language} för den här kursen.', 'Tällä kurssilla automaattinen valinta on {language}.'],
   'settings.effectiveExplicit': ['Translation counterpart: {language}.', 'Översättningsspråk för kursen: {language}.', 'Kurssin käännöskieli: {language}.'],
-  'settings.counterpartAvailability': ['Both vocabulary catalogues have English and cross-language meanings. Some Course cues still use English. Active sessions keep their saved cues.', 'Båda ordlistorna har engelska betydelser och översättningar mellan svenska och finska. Vissa kursuppgifter använder engelska. Pågående övningar behåller sparade ledtrådar.', 'Molemmissa sanastoissa on englanninkieliset merkitykset sekä suomen ja ruotsin väliset käännökset. Osa kurssitehtävistä käyttää englantia. Käynnissä olevat harjoitukset säilyttävät tallennetut vihjeet.'],
+  'settings.sameLanguageCounterpart': ['English is used when the selected translation language matches the language you are learning.', 'Engelska används när det valda översättningsspråket är samma som studiespråket.', 'Käännöskieli on englanti, jos valitsemasi kieli on sama kuin opiskeltava kieli.'],
+  'settings.counterpartAvailability': ['Course and vocabulary translations are available offline. Your choice applies to new lessons and practice sessions. Active sessions keep their saved cues.', 'Kurs- och ordöversättningar fungerar utan internet. Ditt val gäller nya lektioner och övningar. Pågående övningar behåller sina sparade ledtrådar.', 'Kurssi- ja sanastokäännökset toimivat ilman internetyhteyttä. Valinta koskee uusia oppitunteja ja harjoituksia. Käynnissä olevan harjoituksen vihjeet säilyvät.'],
   'cards.writeDictionaryForm': ['Write the Finnish dictionary form.', 'Skriv den finska grundformen.', 'Kirjoita sanan suomenkielinen perusmuoto.'],
   'cards.authoredMeaning': ['Your meaning', 'Din betydelse', 'Oma merkitys'],
   'cards.savedCounterpart': ['Saved session language · {language}', 'Sparat språk för omgången · {language}', 'Harjoitukseen tallennettu kieli · {language}'],
@@ -268,7 +269,7 @@ export const messages = {
   'course.localSupported': ['with support', 'med stöd', 'tuettuna'],
   'language.writeFinnish': ['Write in Finnish', 'Skriv på finska', 'Kirjoita suomeksi'],
   'cards.contextualStage': ['Review · Written exercise', 'Repetition · Skrivuppgift', 'Kertaus · Kirjoitustehtävä'],
-  'cards.contextualPosition': ['{count} of {total}', '{count} av {total}', '{count}/{total}'],
+  'cards.position': ['{count} of {total}', '{count} av {total}', '{count}/{total}'],
   'language.writeSwedish': ['Write in Swedish', 'Skriv på svenska', 'Kirjoita ruotsiksi'],
   'course.continueWithHost': ['Continue with {host}', 'Fortsätt med {host}', 'Siirry viestiin ({host})'],
 } as const satisfies Record<string, Translations>;
