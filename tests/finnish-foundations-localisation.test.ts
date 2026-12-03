@@ -49,6 +49,16 @@ it('registers the original eight units, 46 lessons and scoped Finnish teaching t
   }
 });
 
+it('uses App Language for a Finnish grammar label even when the exercise counterpart is English', () => {
+  const unit = resolveLesson('fi', 'lesson.where-are-you.going-to');
+  const step = unit.lesson.steps.find(({ id }) => id.endsWith('.location-versus-destination'))!;
+  const entry = introductionForms(unit, step).find(({ target }) => target === 'grammar.location-vs-destination')!;
+  expect(authoredPresentation(unit, 'fi', 'en')?.sense(step.id, entry.target, entry.form, entry.sense))
+    .toBe('Sijainnista ja määränpäästä kysyminen');
+  expect(authoredPresentation(unit, 'en', 'sv')?.sense(step.id, entry.target, entry.form, entry.sense))
+    .toBe(entry.sense);
+});
+
 it('preserves the pilot cue, Finnish model and counterpart-specific example glosses', () => {
   const view = authoredPresentation(intro, 'fi', 'sv')!;
   expect(view.exercise(cueId, 'sv')?.cue).toEqual({ locale: 'sv', text: 'Jag är Aino' });

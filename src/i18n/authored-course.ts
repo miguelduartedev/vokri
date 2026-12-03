@@ -179,8 +179,14 @@ export function authoredPresentation(unit: CourseUnit, locale: AppLocale, counte
     blocks(stepId: string, blocks: TeachingBlock[]) {
       return blocks.map((block) => blockPresentation(block, lesson.blocks[stepId], locale, safeCounterpart));
     },
-    sense: (stepId: string, wordId: string, form?: string, sense?: string) => pick(safeCounterpart,
-      lesson.senses?.[stepId]?.[form && sense ? JSON.stringify([wordId, form, sense]) : wordId] ?? lesson.senses?.[stepId]?.[wordId]),
+    sense(stepId: string, wordId: string, form?: string, sense?: string) {
+      // Finnish concept copy explains the target form in the interface language.
+      if (unit.language === 'fi' && (wordId.startsWith('grammar.') || wordId.startsWith('spoken.')))
+        return pick(locale, source.references[wordId]?.meaning) ?? sense;
+      const senses = lesson.senses?.[stepId];
+      const key = form && sense ? JSON.stringify([wordId, form, sense]) : wordId;
+      return pick(safeCounterpart, senses?.[key] ?? senses?.[wordId]);
+    },
     exercise(id: string, cueLocale: AppLocale = 'en', legacyChoiceLabels = false) {
       const exercise = lesson.exercises[id];
       if (!exercise) return;
