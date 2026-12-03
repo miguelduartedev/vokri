@@ -31,13 +31,13 @@ def embedded_assets(app, root):
         print(f'{lang["languageId"]}: checked {len(rows)} embedded vocabulary IDs')
 
     curriculum = root / "src/content/course"
-    for language in ("fi", "sv"):
+    for language, expected_count in (("fi", 46), ("sv", 124)):
         lesson_ids = []
         for source in sorted(curriculum.glob(language + "-*.json")):
             package = json.loads(source.read_text())
             lessons = package["lessons"] if "lessons" in package else [package["lesson"]]
             lesson_ids.extend(lesson["id"] for lesson in lessons)
-        require(len(lesson_ids) == len(set(lesson_ids)) == 46, "unexpected " + language + " lesson inventory")
+        require(len(lesson_ids) == len(set(lesson_ids)) == expected_count, "unexpected " + language + " lesson inventory")
         for key in lesson_ids:
             require(any(key.encode(enc) in bundle for enc in ("utf-8", "utf-16le")),
                     "missing authored lesson " + key)
