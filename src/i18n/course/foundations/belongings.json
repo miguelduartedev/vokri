@@ -1,0 +1,2042 @@
+{
+  "editorialStatus": "needs_review",
+  "lessons": {
+    "lesson.belongings.identify-a-found-item": {
+      "title": {
+        "sv": "Identifiera ett objekt på skrivbordet",
+        "fi": "Tunnista esine pöydällä"
+      },
+      "objective": {
+        "sv": "Identifiera ett hittat objekt för nästa volontär.",
+        "fi": "Tunnista seuraavan vapaaehtoisen löytynyt esine."
+      },
+      "completion": {
+        "sv": "Du övade på att namnge en hittad vara med dess artikel och lämna över den.",
+        "fi": "Harjoittelit artikkelin kanssa löytyneen esineen nimeämistä ja sen luovuttamista."
+      },
+      "nextRetrieval": {
+        "sv": "Förklara vad du har i 3.2 och identifiera sedan samma objekt i 3.3.",
+        "fi": "Ilmoita, mitä sinulla on 3.2 kohdassa, sitten sama esine tunnistetaan uudelleen 3.3 kohdassa."
+      },
+      "blocks": {
+        "step.belongings.two-found-items": {
+          "two-found-items": {
+            "text": {
+              "sv": "Någon lämnar **en nyckel** (en nyckel till) och **ett kort** (ett betalkort) i receptionen. Lär dig varje litet ord tillsammans med objektets namn. Exemplarkortet är tomt och onumrerat.",
+              "fi": "Joku jättää **en nyckel** (avain) ja **ett kort** (maksukortti) vastaanotolle. Opi jokainen pieni sana yhdessä kohteen nimen kanssa. Esimerkkikortti on tyhjä ja numeroimaton."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "Someone leaves **en nyckel** ( {{901}} ) and **ett kort** ( {{902}} ) at reception. Learn each small word together with the object name. The example card is blank and unnumbered.",
+                "sv": "Någon lämnar **en nyckel** ( {{901}} ) och **ett kort** ( {{902}} ) i receptionen. Lär dig varje litet ord tillsammans med objektets namn. Exemplarkortet är tomt och onumrerat.",
+                "fi": "**en nyckel** ( {{901}} ) ja **ett kort** ( {{902}} ) jätetään vastaanotolle. Opettele jokainen pieni sana yhdessä kohteen nimen kanssa. Esimerkkikortti on tyhjä ja numeroimaton."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "a key",
+                  "fi": "avain"
+                },
+                "902": {
+                  "en": "a payment card",
+                  "fi": "maksukortti"
+                }
+              }
+            }
+          }
+        },
+        "step.belongings.identify-before-naming": {
+          "identify-before-naming": {
+            "text": {
+              "sv": "**Det är en nyckel.** Det är en nyckel... **Det är ett kort.** Det är ett kort.. Börja med **Det är** för att identifiera vad något är. Håll dessa två ord tillsammans för tillfället.",
+              "fi": "**Det är en nyckel.** on avain. **Det är ett kort.** on kortti.Alkaa **Det är**:sta\" tunnistaaksesi, mitä jokin on. Pidä nämä kaksi sanaa kasassa toistaiseksi."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Det är en nyckel.** {{901}} **Det är ett kort.** {{902}} Start with **Det är** to identify what something is. Keep those two words together for now.",
+                "sv": "**Det är en nyckel.** {{901}} **Det är ett kort.** {{902}} Börja med **Det är** för att identifiera vad något är. Håll ihop dessa två ord för tillfället.",
+                "fi": "**Det är en nyckel.** {{901}} **Det är ett kort.** {{902}} Aloita **Det är**:sta tunnistaaksesi, mitä se on. Pidä nämä kaksi sanaa kasassa toistaiseksi."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "It’s a key.",
+                  "fi": "Se on avain."
+                },
+                "902": {
+                  "en": "It’s a card.",
+                  "fi": "Se on kortti."
+                }
+              }
+            }
+          }
+        },
+        "step.belongings.article-and-item": {
+          "article-and-item": {
+            "text": {
+              "sv": "Svenska har två små ord för påse här: **en** och **ett**. Kom ihåg **en nyckel** som ett par och **ett kort** som ett par. När du träffar en annan substantiv, lära sig dess par också. Dess mening eller stavning kommer inte alltid att tala om för dig vilken du ska använda.",
+              "fi": "Ruotsilla on tässä kaksi pientä sanaa: **en** ja **ett**. Muista **en nyckel** parina ja **ett kort** parina. Kun tapaat toisen substantiivin, opettele myös sen pari."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "Swedish has two little words for {{901}} here: **en** and **ett**. Remember **en nyckel** as a pair and **ett kort** as a pair. When you meet another noun, learn its pair too. Its meaning or spelling won’t always tell you which to use.",
+                "sv": "Svenska har två små ord för {{901}} här: **en** och **ett**. Kom ihåg **en nyckel** som ett par och **ett kort** som ett par. När du träffar en annan substantiv, lära sig dess par också. Dess mening eller stavning kommer inte alltid att tala om för dig vilken du ska använda.",
+                "fi": "Ruotsalaisella on kaksi pientä sanaa {{901}} tässä: **en** ja **ett**. Muista **en nyckel** parina ja **ett kort** parina. Kun tapaat toisen substantiivin, opettele myös sen pari. Sen merkitys tai kirjoitusasu kertoo aina, mitä käyttää."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "a",
+                  "fi": "a"
+                }
+              }
+            }
+          }
+        },
+        "step.belongings.what-the-finder-has": {
+          "what-the-finder-has": {
+            "text": {
+              "sv": "Brickan har också **en penna** En sökare skriver: **Jag har en bok.** - Jag har en bok. **Har** Boketiketten finns för detta meddelande.",
+              "fi": "Tarjottimella on myös **en penna**, kynä. Löytäjä kirjoittaa **Jag har en bok.**, ja minulla on kirja. **Har** kertoo, mitä henkilöllä on. Kirjan etiketti on toimitettu tätä tiedotetta varten."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "The tray also has **en penna**, a pen. A finder writes **Jag har en bok.** {{901}} **Har** tells you what the person has. The book label is supplied for this note.",
+                "sv": "Brickan har också **en penna**, en penna. En sökare skriver **Jag har en bok.** {{901}} **Har** berättar vad personen har. Boketiketten levereras för denna anteckning.",
+                "fi": "Tarjottimessa on myös **en penna**, kynä. Löytäjä kirjoittaa **Jag har en bok.** {{901}} **Har** kertoo, mitä henkilöllä on. Kirjan etiketti on tässä muistiinpanossa."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "I have a book.",
+                  "fi": "Minulla on kirja."
+                }
+              }
+            }
+          }
+        },
+        "step.belongings.here-at-the-counter": {
+          "here-at-the-counter": {
+            "text": {
+              "sv": "I vandringsgruppen läser du **Jag bor här**. När du lämnar över något betyder **Här!** Här! ska du prova när du passerar nyckeln. Du kan också höra **Här är en nyckel** (. Här är en nyckel). Håll den längre svängen som ett medföljande exempel.",
+              "fi": "Kävelyryhmässä lukee **Jag bor här**. Kun luovutat jotain, **Här!** tarkoittaa Here! Kokeile sitä, kun ohitat avaimen. Voit myös kuulla **Här är en nyckel**' (Heres avain). Pidä pidempi käännös esimerkkinä."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "In the walking group you read **Jag bor här**. When handing something over, **Här!** means {{901}} Try it as you pass the key. You may also hear **Här är en nyckel** ( {{902}} ). Keep the longer turn as a supplied example.",
+                "sv": "I vandringsgruppen läser du **Jag bor här**. När du lämnar över något, betyder **Här!** {{901}} Prova det när du passerar nyckeln. Du kan också höra **Här är en nyckel** ( {{902}} ). Håll den längre svängen som ett tillhandahållet exempel.",
+                "fi": "Kävelyryhmässä lukee **Jag bor här**. Kun luovutat jotain, **Här!** tarkoittaa {{901}} Kokeile sitä, kun ohitat avaimen. Voit myös kuulla **Här är en nyckel** ( {{902}} ). Pidä pidempi kierros esimerkkinä."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "Here!",
+                  "fi": "Tässä!"
+                },
+                "902": {
+                  "en": "Here’s a key",
+                  "fi": "Tässä on avain"
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.belongings.meet-at-reception": {
+          "instruction": {
+            "sv": "Du är i tjänst på ett community center. En ny volontär anländer. Fråga deras namn med den välkända hela frågan.",
+            "fi": "Työskentelet yhteisökeskuksessa, ja paikalle tulee uusi vapaaehtoinen. Kysy heidän nimeään tutulla koko kysymyksellä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du kan nu skriva ett namn till volontären.",
+              "fi": "Voit nyt laittaa nimen vapaaehtoistyöntekijälle."
+            },
+            "specific": {
+              "Hur mår du": {
+                "sv": "Det frågar hur de känner sig.",
+                "fi": "Se kysyy, miltä heistä tuntuu."
+              }
+            }
+          }
+        },
+        "ex.belongings.read-the-finder-note": {
+          "instruction": {
+            "sv": "Hittaren skriver **Det är ett kort.** Vad ska mottagningen spela in?",
+            "fi": "Löytäjä kirjoittaa **Det är ett kort.** Mitä vastaanottoon pitäisi kirjata?"
+          },
+          "choices": {
+            "a": {
+              "sv": "En nyckel",
+              "fi": "Avain"
+            },
+            "b": {
+              "sv": "Ett betalkort",
+              "fi": "Maksukortti"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Här ** kort** namnger ett kort.",
+              "fi": "Tässä **kort** nimeää kortin."
+            },
+            "notSure": {
+              "sv": "Ett betalkort",
+              "fi": "Maksukortti"
+            },
+            "specific": {
+              "a": {
+                "sv": "En nyckel är **en nyckel**.",
+                "fi": "Avain on **en nyckel**."
+              }
+            }
+          }
+        },
+        "ex.belongings.who-has-the-card": {
+          "instruction": {
+            "sv": "Läs Los anmärkning: **Jag har ett kort.** Vad säger Lo egentligen skrivbordet?",
+            "fi": "Lue Loöösin tiedote: **Jag har ett kort.** Mitä Lo oikeastaan kertoo työpöydälle?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Lo har ett kort",
+              "fi": "Lolla on kortti"
+            },
+            "b": {
+              "sv": "Lo hittade ett kort",
+              "fi": "Lo löysi kortin"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "**Har** berättar att kortet är i Lo.",
+              "fi": "**Har** kertoo, että kortti on Loöösin hallussa."
+            },
+            "notSure": {
+              "sv": "Lo har ett kort",
+              "fi": "Lolla on kortti"
+            },
+            "specific": {
+              "b": {
+                "sv": "Kanske har de hittat den, men brevet säger bara vem som har den.",
+                "fi": "Lo on saattanut löytää sen, mutta viestissä kerrotaan vain kenellä se on."
+              }
+            }
+          }
+        },
+        "ex.belongings.pick-the-labelled-item": {
+          "instruction": {
+            "sv": "En finders slip säger **en penna**. Vilket objekt går med den slip?",
+            "fi": "Löytölipussa lukee **en penna**. Mikä esine on mukana?"
+          },
+          "choices": {
+            "a": {
+              "sv": "En penna",
+              "fi": "Kynä"
+            },
+            "b": {
+              "sv": "Ett betalkort",
+              "fi": "Maksukortti"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "**En penna** märker en penna.",
+              "fi": "**En penna** etiketissä on kynä."
+            },
+            "notSure": {
+              "sv": "En penna",
+              "fi": "Kynä"
+            },
+            "specific": {
+              "b": {
+                "sv": "Ett betalkort skulle vara **ett kort**.",
+                "fi": "Maksukortti olisi **ett kort**."
+              }
+            }
+          }
+        },
+        "ex.belongings.guide-the-handover": {
+          "instruction": {
+            "sv": "Din kollega sträcker sig mot dig. Vilken enordssväng erbjuder objektet här vid skrivbordet?",
+            "fi": "Mikä yksisanainen käännös tarjoaa esineen täällä työpöydälläsi?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "**Här!** kan åtfölja överlämnandet.",
+              "fi": "**Här!** voi olla mukana luovutuksessa."
+            },
+            "specific": {
+              "b": {
+                "sv": "**Tack** tack någon. Du erbjuder objektet själv.",
+                "fi": "**Tack** kiittää jotakuta. Tarjoat esineen itse."
+              }
+            }
+          }
+        },
+        "ex.belongings.identify-the-key": {
+          "instruction": {
+            "sv": "Bygg upp finders meddelande Det är en nyckel. Håll objektet och dess artikel tillsammans.",
+            "fi": "Rakenna löytäjän viesti. Pidä esine ja sen artikkeli koossa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Etiketten introducerar en nyckel.",
+              "fi": "Etiketissä on avain."
+            },
+            "other": {
+              "sv": "Börja med **Det är**, sedan använda hela etiketten **en nyckel**.",
+              "fi": "Aloita sanoilla **Det är** ja käytä sitten koko merkintää **en nyckel**."
+            }
+          },
+          "cue": {
+            "english": "It’s a key",
+            "finnish": "Se on avain.",
+            "instructionEnglish": "Build the finder’s message the cue. Keep the object and its article together."
+          },
+          "cueInstruction": {
+            "sv": "Bygg upphittarens meddelande. Håll ihop föremålets namn och artikel.",
+            "fi": "Muodosta löytäjän viesti. Pidä esineen nimi ja sen artikkeli yhdessä."
+          }
+        },
+        "ex.belongings.offer-at-the-door": {
+          "instruction": {
+            "sv": "Någon sträcker sig efter objektet i din hand. Erbjud det med det enda svenska ordet för påhere.",
+            "fi": "Joku tarttuu käteenne ja tarjoaa sitä yhdellä ruotsinkielisellä sanalla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du har lett dem till din hand.",
+              "fi": "Olet ohjannut ne käsiisi."
+            },
+            "specific": {
+              "Har": {
+                "sv": "**Har** betyder \"hava\". Behåll **ä** för här.",
+                "fi": "**Har** tarkoittaa, että on. Pidä **ä** tässä."
+              }
+            }
+          },
+          "cue": {
+            "english": "here",
+            "finnish": "tässä",
+            "instructionEnglish": "Someone reaches for the item in your hand. Offer it with the one Swedish word for the cue."
+          },
+          "cueInstruction": {
+            "sv": "Någon sträcker sig efter saken i din hand. Räck över den med ett enda ord på svenska.",
+            "fi": "Joku kurottaa kädessäsi olevaa esinettä kohti. Ojenna se ja sano vain yksi ruotsinkielinen sana."
+          }
+        },
+        "ex.belongings.label-the-spare": {
+          "instruction": {
+            "sv": "En reservnyckel kommer utan etikett. Skriv en nyckel på svenska, inklusive det lilla ordet för \"a\".",
+            "fi": "Vara-avain saapuu ilman etikettiä. Kirjoita ruotsinkielinen näppäin, mukaan lukien pieni sana."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det kompletta paret är **en nyckel**.",
+              "fi": "Täydellinen pari on **en nyckel**."
+            },
+            "specific": {
+              "Ett nyckel": {
+                "sv": "Substantivet har rätt. Dess lärda partner är **en**.",
+                "fi": "Sen opetettu kumppani on **en**."
+              },
+              "Nyckel": {
+                "sv": "Lägg till artikeln.",
+                "fi": "Lisää artikkeli."
+              }
+            }
+          },
+          "cue": {
+            "english": "a key",
+            "finnish": "avain",
+            "instructionEnglish": "A spare key arrives without a label. Write the cue in Swedish, including the little word for “a”."
+          },
+          "cueInstruction": {
+            "sv": "En reservnyckel saknar etikett. Skriv ledtråden på svenska med obestämd artikel.",
+            "fi": "Vara-avaimesta puuttuu nimilappu. Kirjoita vihjeen vastine ruotsiksi. Lisää epämääräinen artikkeli."
+          }
+        },
+        "ex.belongings.card-in-an-envelope": {
+          "instruction": {
+            "sv": "Inuti nästa kuvert finns ett betalkort. Identifiera det till en kollega med hela det är ett... på ett mönster.",
+            "fi": "Seuraavan kirjekuoren sisällä on maksukortti. Tunnista se kollegalle, jolla on koko kuvio."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du har infört en annan artikel med sin artikel.",
+              "fi": "Esittelit artikkelissaan eri esineen."
+            },
+            "specific": {
+              "Det är en kort": {
+                "sv": "För betalkortet, använd **ett kort**.",
+                "fi": "Käytä maksukorttia **ett kort**."
+              },
+              "Ett kort": {
+                "sv": "Etiketten har rätt. Öva hela identifieringssvängen.",
+                "fi": "Etiketti on oikea. Harjoittele koko tunnistusvuoroa."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.belongings.two-found-items": {
+          "[\"sv-en-13c1d083\",\"en\",\"a, with a common-gender count noun\"]": {
+            "sv": "a, med en gemensam-gender räkna substantiv",
+            "fi": "a, jolla on yhteinen sukupuolilaskenta"
+          },
+          "[\"sv-ett-23241a27\",\"ett\",\"a, with a neuter count noun\"]": {
+            "sv": "a, med en neutr räkna substantiv",
+            "fi": "a, jossa on neutrilaskentasana"
+          },
+          "[\"sv-nyckel-028224fb\",\"en nyckel\",\"key for a lock\"]": {
+            "sv": "nyckel till ett lås",
+            "fi": "Lukon avain"
+          },
+          "[\"sv-kort-e5983aeb\",\"ett kort\",\"card, specifically a payment card\"]": {
+            "sv": "kort, särskilt ett betalkort",
+            "fi": "kortti, erityisesti maksukortti"
+          }
+        },
+        "step.belongings.identify-before-naming": {
+          "[\"phrase.identify-an-item\",\"Det är en nyckel.\",\"It’s a key.\"]": {
+            "sv": "Det är en nyckel.",
+            "fi": "Se on avain."
+          }
+        },
+        "step.belongings.article-and-item": {
+          "[\"grammar.singular-article-pair\",\"en nyckel · ett kort\",\"Introducing one object\"]": {
+            "sv": "Införa ett objekt",
+            "fi": "Yhden esineen esittely"
+          }
+        },
+        "step.belongings.what-the-finder-has": {
+          "[\"sv-ha-bc2d586d\",\"har\",\"to have an item\"]": {
+            "sv": "för att ha en vara",
+            "fi": "Kohteen saaminen"
+          },
+          "[\"sv-penna-7ab83aed\",\"en penna\",\"writing pen\"]": {
+            "sv": "skrivpenna",
+            "fi": "kirjoituskynä"
+          }
+        },
+        "step.belongings.here-at-the-counter": {
+          "[\"sv-har-29eb189e\",\"här\",\"here, at this place\"]": {
+            "sv": "Här, på det här stället",
+            "fi": "täällä, tässä paikassa"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.belongings.declare-an-item": {
+      "title": {
+        "sv": "Berätta vad du har hittat",
+        "fi": "Kerro, mitä olet löytänyt"
+      },
+      "objective": {
+        "sv": "Säg till receptionen vad du har och fråga vad någon annan har.",
+        "fi": "Kerro vastaanotossa, mitä sinulla on, ja kysy, mitä toisella on."
+      },
+      "completion": {
+        "sv": "Du har övat att säga vad du har och fråga den andra personen.",
+        "fi": "Harjoittelit omasta tavarasta kertomista ja toiselta kysymistä."
+      },
+      "nextRetrieval": {
+        "sv": "Hämta har i förpackningschecklistan och inköpsbegäran i 5.3.",
+        "fi": "Hae har pakkausluettelosta ja ostospyynnöstä 5.3."
+      },
+      "blocks": {
+        "step.belongings.desk-and-room": {
+          "desk-and-room": {
+            "text": {
+              "sv": "Bibliotekets skrivbord märker en bok **en bok** och ett rum **ett rum**. **Ett kvitto** är kvittot du får för ett köp. **En mobiltelefon** är en mobiltelefon. Ett rumsetikett hör hemma på en golvguide. Boken kan gå i någons händer. Lär båda par för användning. För kvitto och telefon, hitta rätt objekt när du läser etiketten.",
+              "fi": "Kirjaston pöydällä on kirja **en bok** ja huone **ett rum**. **Ett kvitto** on kuitti, jonka saat ostoa varten. **En mobiltelefon** on matkapuhelin. Huoneeton etiketti kuuluu lattiaoppaaseen. Kirja voi mennä jonkun käsiin. Opi molemmat parit käytettäväksi. Kuitti ja puhelin, löydä oikea kohde, kun luet etiketin."
+            }
+          }
+        },
+        "step.belongings.declare-possession": {
+          "declare-possession": {
+            "text": {
+              "sv": "Du har läst **Jag har en bok.** Berätta nu för skrivbordet vad som finns i dina händer. **Jag har ett kort. Jag har en bok.** Använd **har** för have. Detta talar om för personalen vem som har föremålet. Det säger ingenting om hur du fick det.",
+              "fi": "Olet lukenut **Jag har en bok.** Nyt kertoa työpöytään mitä olet käsissäsi. **Jag har ett kort. Jag har en bok.** Käytä **har** for have. Tämä kertoo henkilökunnalle, jolla on kohde. Se ei kerro mitään siitä, miten sait sen."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "You’ve read **Jag har en bok.** Now tell the desk what’s in your hands. **Jag har ett kort. Jag har en bok.** Use **har** for {{901}} . This tells staff who has the item. It says nothing about how you got it.",
+                "sv": "Du har läst **Jag har en bok.** Berätta nu för skrivbordet vad du har i händerna. **Jag har ett kort. Jag har en bok.** Använd **har** för {{901}} . Detta talar om för personalen vem som har föremålet. Det säger ingenting om hur du fick det.",
+                "fi": "Olet lukenut **Jag har en bok.** Nyt kerrot työpöydälle, mitä sinulla on käsissäsi. **Jag har ett kort. Jag har en bok.** Käytä **har** varten {{901}} . Tämä kertoo henkilökunnalle, jolla on tuote. Se ei kerro mitään siitä, miten sait sen."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "have",
+                  "fi": "on"
+                }
+              }
+            }
+          }
+        },
+        "step.belongings.ask-the-holder": {
+          "ask-the-holder": {
+            "text": {
+              "sv": "**Du har ett kort. → Har du ett kort?** Ändra uttalande på att du har ett kort till frågan och du har ett kort?. **Har** kommer före **du**, precis som **talar** gjorde i språkfrågan.",
+              "fi": "**Du har ett kort. → Har du ett kort?** Vaihda lausunto \"Sinulla on kortti\" kysymykseen \"Onko sinulla kortti? **Har** tulee ennen **du**, aivan kuten **talar** kielikysymyksessä."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Du har ett kort. → Har du ett kort?** Change the statement {{901}} into the question {{902}} **Har** comes before **du**, just as **talar** did in the language question.",
+                "sv": "**Du har ett kort. → Har du ett kort?** Ändra uttalandet {{901}} till frågan {{902}} **Har** kommer före **du**, precis som **talar** gjorde i språkfrågan.",
+                "fi": "**Du har ett kort. → Har du ett kort?** Muutetaan lausunto {{901}} kysymykseksi {{902}} **Har** ennen **du**, kuten **talar** kielikysymyksessä."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "You have a card",
+                  "fi": "Sinulla on kortti"
+                },
+                "902": {
+                  "en": "Do you have a card?",
+                  "fi": "Onko sinulla korttia?"
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.belongings.sort-desk-labels": {
+          "instruction": {
+            "sv": "Para ihop bibliotekets etiketter med deras betydelser.",
+            "fi": "Yhdistä kirjaston nimilaput niiden merkityksiin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ett kvitto registrerar ett köp. Telefonen och rummet har olika etiketter.",
+              "fi": "Kuitti kirjaa ostoksen. Puhelimessa ja huoneessa on eri tarrat."
+            },
+            "notSure": {
+              "sv": "Du kan titta över det här och fortsätta.",
+              "fi": "Voit katsoa tämän läpi ja jatkaa."
+            }
+          },
+          "pairs": {
+            "a": {
+              "rightText": {
+                "sv": "ett kvitto",
+                "fi": "kuitti"
+              },
+              "feedback": {
+                "sv": "Välj inköpspost.",
+                "fi": "Valitse ostoslevy."
+              },
+              "reveal": {
+                "sv": "ett kvitto – ett kvitto",
+                "fi": "ett kvitto – kuitti"
+              }
+            },
+            "b": {
+              "rightText": {
+                "sv": "en mobiltelefon",
+                "fi": "kännykkä"
+              },
+              "feedback": {
+                "sv": "Välj enheten för samtal.",
+                "fi": "Valitse laite puheluille."
+              }
+            },
+            "c": {
+              "rightText": {
+                "sv": "ett rum",
+                "fi": "huone"
+              },
+              "feedback": {
+                "sv": "Välj rummet.",
+                "fi": "Valitse huone."
+              }
+            }
+          }
+        },
+        "ex.belongings.model-a-report": {
+          "instruction": {
+            "sv": "Du håller i en nyckel. Bygg så har jag en nyckel.",
+            "fi": "Sinulla on avain ja minulla on avain."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nu vet receptionen vem som har nyckeln.",
+              "fi": "Nyt vastaanotto tietää, kenellä on avain."
+            },
+            "other": {
+              "sv": "Börja med **Jag har**, sedan namnge objektet.",
+              "fi": "Aloita sanoilla **Jag har** ja nimeä sitten kohde."
+            }
+          },
+          "cue": {
+            "english": "I have a key",
+            "finnish": "Minulla on avain.",
+            "instructionEnglish": "You hold a key. Build the cue."
+          },
+          "cueInstruction": {
+            "sv": "Du håller i en nyckel. Bygg ledtrådens svenska motsvarighet.",
+            "fi": "Pidät kädessäsi avainta. Muodosta vihjeen vastine ruotsiksi."
+          }
+        },
+        "ex.belongings.book-in-your-hands": {
+          "instruction": {
+            "sv": "En löpare behöver veta vad du har med dig. Du håller i en bok. Skriv Skriv Jag har en bok på svenska.",
+            "fi": "Juoksijan on tiedettävä, mitä sinulla on mukanasi. Sinulla on kirja kädessäsi. Kirjoita minulle kirja ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "**Har** rapporterar innehav.",
+              "fi": "**Har**-ilmoitusten hallussapito."
+            },
+            "specific": {
+              "Jag är en bok": {
+                "sv": "**Är** identifierar något. Använd **har** för att säga vad du har.",
+                "fi": "**Är** tunnistaa jotain. Käytä **har** sanoaksesi, mitä sinulla on."
+              },
+              "En bok": {
+                "sv": "Skriv ner vem som har det.",
+                "fi": "Levy-yhtiö on oikeassa."
+              }
+            }
+          },
+          "cue": {
+            "english": "I have a book",
+            "finnish": "Minulla on kirja.",
+            "instructionEnglish": "A runner needs to know what you have with you. You’re holding a book. Write the cue in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Budbäraren behöver veta vad du har med dig. Du håller i en bok. Skriv ledtrådens motsvarighet på svenska.",
+            "fi": "Lähetin täytyy tietää, mitä sinulla on mukanasi. Pidät kädessäsi kirjaa. Kirjoita vihjeen vastine ruotsiksi."
+          },
+          "hint": {
+            "sv": "Tänk på vem som har saken.",
+            "fi": "Mieti, kenellä esine on."
+          }
+        },
+        "ex.belongings.ask-about-the-book": {
+          "instruction": {
+            "sv": "Gör om påståendet till en ja- eller nej-fråga. Behåll personen och föremålet. **Du har en bok.**",
+            "fi": "Muuta väite kyllä–ei-kysymykseksi. Säilytä henkilö ja esine. **Du har en bok.**"
+          },
+          "preserve": {
+            "sv": "Behåll samma person och bok.",
+            "fi": "Pidä sama henkilö ja kirjaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du har frågat vem som har boken genom att kolla med en person.",
+              "fi": "Kysyit, kenellä kirja on, kysymällä yhdeltä henkilöltä."
+            },
+            "specific": {
+              "Du har en bok": {
+                "sv": "Det här håller ordningen.",
+                "fi": "Tämä pitää kiinni lausunnon järjestyksestä."
+              }
+            }
+          }
+        },
+        "ex.belongings.label-the-room": {
+          "instruction": {
+            "sv": "Golvguiden behöver ett rum som svensk etikett. Ge artikeln och substantivet tillsammans.",
+            "fi": "Lattiaopas tarvitsee ruotsalaisen etiketin. Anna artikkeli ja substantiivi yhdessä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det här är rummets ordbokspar.",
+              "fi": "Tämä on huoneiden sanakirjapari."
+            },
+            "specific": {
+              "En rum": {
+                "sv": "Använd **ett** med **rum**.",
+                "fi": "Käytä **ett** kanssa **rum**."
+              }
+            }
+          },
+          "cue": {
+            "english": "a room",
+            "finnish": "huone",
+            "instructionEnglish": "The floor guide needs the cue as a Swedish label. Give the article and noun together."
+          },
+          "cueInstruction": {
+            "sv": "Skriv etiketten på svenska. Använd obestämd artikel och substantiv.",
+            "fi": "Kirjoita nimilappu ruotsiksi. Käytä epämääräistä artikkelia ja substantiivia."
+          }
+        },
+        "ex.belongings.check-the-last-holder": {
+          "instruction": {
+            "sv": "Ett kort saknas från skrivbordet. Fråga en volontär i en fullständig ja/nej fråga om de har ett betalkort.",
+            "fi": "Pöydältä puuttuu kortti. Kysy yhdeltä vapaaehtoiselta täysin kyllä/ei epäilystäkään siitä, onko heillä maksukorttia."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Volontären kan bekräfta om han eller hon har ett kort.",
+              "fi": "Vapaaehtoistyöntekijä voi vahvistaa, onko hänellä korttia."
+            },
+            "specific": {
+              "Jag har ett kort": {
+                "sv": "Det rapporterar din egen punkt.",
+                "fi": "Se kertoo omasta esineestäsi."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.belongings.desk-and-room": {
+          "[\"sv-bok-9992bfa7\",\"en bok\",\"book\"]": {
+            "sv": "bok",
+            "fi": "kirja"
+          },
+          "[\"sv-rum-2d8d4976\",\"ett rum\",\"room\"]": {
+            "sv": "rum",
+            "fi": "huone"
+          },
+          "[\"sv-kvitto-701ed8f2\",\"ett kvitto\",\"receipt for a purchase\"]": {
+            "sv": "kvitto för ett köp",
+            "fi": "ostokuitti"
+          },
+          "[\"sv-mobiltelefon-194fa773\",\"en mobiltelefon\",\"mobile phone\"]": {
+            "sv": "mobiltelefon",
+            "fi": "kännykkä"
+          }
+        },
+        "step.belongings.declare-possession": {
+          "[\"phrase.report-possession\",\"Jag har en bok.\",\"I have a book.\"]": {
+            "sv": "Jag har en bok.",
+            "fi": "Minulla on kirja."
+          },
+          "[\"sv-ha-bc2d586d\",\"har\",\"to have an item\"]": {
+            "sv": "för att ha en vara",
+            "fi": "Kohteen saaminen"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.belongings.refer-to-the-same-item": {
+      "title": {
+        "sv": "Berätta för någon var föremålet är",
+        "fi": "Kerro jollekulle, missä esine on"
+      },
+      "objective": {
+        "sv": "Ge platsen för ett föremål som någon redan känner till.",
+        "fi": "Kerro, missä esine on, josta joku jo tietää."
+      },
+      "completion": {
+        "sv": "Du övade på att introducera något en gång och hänvisade till det igen.",
+        "fi": "Harjoittelitte kerran jonkin esittelyä ja viittasitte siihen uudelleen."
+      },
+      "nextRetrieval": {
+        "sv": "Använd dessa kända substantiv för lappen som saknas i 3.4 och räknaren i 5.2.",
+        "fi": "Käytä näitä tunnettuja substantiivia kohdassa 3.4 ja laskuri kohdassa 5.2 mainitusta puuttuvasta huomautuksesta."
+      },
+      "blocks": {
+        "step.belongings.one-item-two-mentions": {
+          "one-item-two-mentions": {
+            "text": {
+              "sv": "Hittaren skriver **Jag har en nyckel. Nyckeln är här.** Först möter du en nyckel. Nästa mening talar om för dig var just den nyckeln är: \"Nyckeln är här.\"Det finns bara en nyckel i denna utväxling.",
+              "fi": "Löytäjä kirjoittaa **Jag har en nyckel. Nyckeln är här.** Ensin tapaat avaimen. Seuraava lause kertoo, missä juuri tämä avain on: Avain on tässä. Theres on vain yksi avain tässä vaihdossa."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "The finder writes **Jag har en nyckel. Nyckeln är här.** First you meet a key. The next sentence tells you where that very key is: {{901}} There’s only one key in this exchange.",
+                "sv": "Hittaren skriver **Jag har en nyckel. Nyckeln är här.** Först möter du en nyckel. Nästa mening talar om var just den nyckeln är: {{901}} Det finns bara en nyckel i denna utväxling.",
+                "fi": "Löytäjä kirjoittaa **Jag har en nyckel. Nyckeln är här.** Ensin tapaat avaimen. Seuraava lause kertoo, missä juuri tämä avain on: {{901}} Theres on vain yksi avain tässä vaihdossa."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "The key is here.",
+                  "fi": "Avain on tässä."
+                }
+              }
+            }
+          }
+        },
+        "step.belongings.key-and-card-again": {
+          "key-and-card-again": {
+            "text": {
+              "sv": "**en nyckel → nyckeln**. **ett kort → kortet**. Engelska sätter på före det kända objektet. I dessa svenska par, substantivet ändras i slutet. Släpp **en/ett** när du använder detta kända formulär på egen hand. Håll de två formerna av varje substantiv tillsammans.",
+              "fi": "**en nyckel → nyckeln**. **ett kort → kortet**. Englanninkielisessä kirjoituksessa sanotaan ennen tunnettua esinettä. Näissä ruotsinkielisissä pareissa substantiivi vaihtuu lopussa. Pudota **en/ett**, kun käytät tätä tunnettua muotoa yksin. Pidä molemmat substantiivin muodot koossa."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**en nyckel → nyckeln**. **ett kort → kortet**. English puts {{901}} before the known object. In these Swedish pairs, the noun changes at the end. Drop **en/ett** when you use this known form on its own. Keep the two forms of each noun together.",
+                "sv": "**en nyckel → nyckeln**. **ett kort → kortet**. Engelska sätter {{901}} före det kända objektet. I dessa svenska par, substantivet ändras i slutet. Släpp **en/ett** när du använder detta kända formulär på egen hand. Håll de två formerna av varje substantiv tillsammans.",
+                "fi": "**en nyckel → nyckeln**. **ett kort → kortet**. Englanti laittaa {{901}} ennen tunnettua kohdetta. Näissä ruotsalaispareissa substantiivi vaihtuu lopussa. Pudota **en/ett**, kun käytät tätä tunnettua lomaketta yksin. Pidä molemmat substantiivin muodot koossa."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "the",
+                  "fi": "a"
+                }
+              }
+            }
+          }
+        },
+        "step.belongings.two-desk-locations": {
+          "two-desk-locations": {
+            "text": {
+              "sv": "Två skrivbord växlar anteckningar. **Nyckeln ligger här.** och nyckeln är här. på **Kortet ligger där.** på kortet är där borta. på **Ligger** berättas var objektet ligger. **Ett bord** är en tabell. Talarens position bestämmer vilken plats som räknas som **här** eller **där**.",
+              "fi": "Kaksi kirjoituspöytää vaihtaa muistiinpanoja. **Nyckeln ligger här.** Avain on tässä. **Kortet ligger där.** Kortti on tuolla. **Ligger** kertoo, missä esine sijaitsee. **Ett bord** on taulukko. Puhuja päättää, mikä paikka on **här** tai **där**."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "Two desks exchange notes. **Nyckeln ligger här.** {{901}} **Kortet ligger där.** {{902}} **Ligger** tells where the object lies. **Ett bord** is a table. The speaker’s position decides which place counts as **här** or **där**.",
+                "sv": "Två skrivbord växlar anteckningar. **Nyckeln ligger här.** {{901}} **Kortet ligger där.** {{902}} **Ligger** berättar var objektet ligger. **Ett bord** är en tabell. Talarens position bestämmer vilken plats som räknas som **här** eller **där**.",
+                "fi": "Kaksi kirjoituspöytää vaihtavat muistiinpanoja. **Nyckeln ligger här.** {{901}} **Kortet ligger där.** {{902}} **Ligger** kertoo, missä esine sijaitsee. **Ett bord** on taulukko. Puhujan kanta päättää, mikä paikka on **här** tai **där**."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "The key is here.",
+                  "fi": "Avain on tässä."
+                },
+                "902": {
+                  "en": "The card is over there.",
+                  "fi": "Kortti on tuolla."
+                }
+              }
+            }
+          }
+        },
+        "step.belongings.notice-a-short-vowel": {
+          "notice-a-short-vowel": {
+            "text": {
+              "sv": "Ordet **tak** betyder \"toff\". Titta på **tak** och **tack** (tack). Lyssna på den olika vokalkvaliteten och längden i en framtida inspelning, och för de längre följande konsonant i **tack**. Dessa två ord är här för att märka, inte för att memorera en stavning regel.",
+              "fi": "Sana **tak** tarkoittaa \"rooföö\". Katso **tak** ja **tack** (kiitos). Kuuntele vokaalin eri laatua ja pituutta tulevassa nauhoituksessa ja pidemmän ajan seuraavaa konsonanttia **tack**. Nämä kaksi sanaa ovat täällä huomatakseen, ei muistellakseen kirjoitussääntöä."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "The word **tak** means {{901}} . Look at **tak** and **tack** ( {{902}} ). Listen for the different vowel quality and length in a future recording, and for the longer following consonant in **tack**. These two words are here to notice, not to memorise a spelling rule.",
+                "sv": "Ordet **tak** betyder {{901}} . Titta på **tak** och **tack** ( {{902}} ). Lyssna efter de olika vokalkvalitet och längd i en framtida inspelning, och för de längre följande konsonant i **tack**. Dessa två ord är här för att märka, inte för att memorera en stavning regel.",
+                "fi": "Sana **tak** tarkoittaa {{901}} . Katso **tak** ja **tack** ( {{902}} ). Kuuntele vokaalin eri laatua ja pituutta tulevassa nauhoituksessa ja pidemmän ajan seuraavaa konsonanttia kohdassa **tack**. Nämä kaksi sanaa ovat täällä huomataksesi, ei muistellaksesi kirjoitussääntöä."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "roof",
+                  "fi": "katto"
+                },
+                "902": {
+                  "en": "thanks",
+                  "fi": "Kiitos"
+                }
+              }
+            }
+          }
+        },
+        "step.belongings.book-and-room-again": {
+          "book-and-room-again": {
+            "text": {
+              "sv": "På biblioteket, **en bok → boken** (en bok → boken) och **ett rum → rummet** (en rum → rummet ). Observera extra **m** i **rummet**. Dessa är ytterligare två hela par att träna. Du kan pausa här innan du använder dem.",
+              "fi": "Kirjastossa **en bok → boken** (kirja → kirja →) ja **ett rum → rummet** (huone → huone). Huomaa ylimääräinen **m** in **rummet**. Nämä ovat kaksi kokonaista paria lisää harjoittelemaan. Voit pysähtyä tähän ennen kuin käytät niitä."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "At the library, **en bok → boken** ( {{901}} ) and **ett rum → rummet** ( {{902}} ). Notice the extra **m** in **rummet**. These are two more whole pairs to practise. You can pause here before using them.",
+                "sv": "På biblioteket, **en bok → boken** ( {{901}} ) och **ett rum → rummet** ( {{902}} ). Observera det extra **m** i **rummet**. Detta är ytterligare två hela par att träna. Du kan pausa här innan du använder dem.",
+                "fi": "Kirjastossa **en bok → boken** ( {{901}} ) ja **ett rum → rummet** ( {{902}} ). Huomaa ylimääräinen **m** in **rummet**. Nämä ovat vielä kaksi kokonaista paria harjoittelemaan. Voit pysähtyä tähän ennen kuin käytät niitä."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "a book → the book",
+                  "fi": "kirja → kirja"
+                },
+                "902": {
+                  "en": "a room → the room",
+                  "fi": "huone → huone"
+                }
+              }
+            }
+          }
+        },
+        "step.belongings.follow-the-little-word": {
+          "follow-the-little-word": {
+            "text": {
+              "sv": "Läs **En nyckel och ett kort** (en nyckel och ett kort, medföljande etikett). **Nyckeln? Den är här. Kortet? Det är där.** De korta orden pekar tillbaka: **den** till den kända nyckeln, **det** till det kända kortet. Jämför **Det är en nyckel** när du identifierar något för första gången. Du behöver bara följa hänvisningen här.",
+              "fi": "Lue **En nyckel och ett kort** (avain ja kortti, tarra). **Nyckeln? Den är här. Kortet? Det är där.** Lyhyet sanat viittaavat takaisin: **den** tunnettuun avaimeen, **det** tunnettuun korttiin. Vertaa **Det är en nyckel**, kun tunnistat jotain ensimmäistä kertaa. Sinun tarvitsee vain seurata viittausta täällä."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "Read **En nyckel och ett kort** ( {{901}} , supplied label). **Nyckeln? Den är här. Kortet? Det är där.** The short words point back: **den** to the known key, **det** to the known card. Compare **Det är en nyckel** when identifying something for the first time. You only need to follow the reference here.",
+                "sv": "Läs **En nyckel och ett kort** ( {{901}} , medföljande etikett). **Nyckeln? Den är här. Kortet? Det är där.** De korta orden pekar tillbaka: **den** till den kända nyckeln, **det** till det kända kortet. Jämför **Det är en nyckel** när du identifierar något för första gången. Du behöver bara följa hänvisningen här.",
+                "fi": "Lue **En nyckel och ett kort** ( {{901}} , mukana merkintä). **Nyckeln? Den är här. Kortet? Det är där.** Lyhyet sanat viittaavat takaisin: **den** tunnettuun avaimeen, **det** tunnettuun korttiin. Vertaa **Det är en nyckel**, kun tunnistat jotain ensimmäistä kertaa. Sinun tarvitsee vain seurata viittausta täällä."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "a key and a card",
+                  "fi": "avain ja kortti"
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.belongings.same-or-second": {
+          "instruction": {
+            "sv": "En anteckning säger **Jag har en nyckel. Nyckeln är här.** Hittar den andra raden nyckeln som redan nämnts eller introducerar en annan nyckel?",
+            "fi": "Viestissä lukee **Jag har en nyckel. Nyckeln är här.** Onko toinen rivi löytänyt jo mainitun avaimen tai ottanut käyttöön toisen avaimen?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Hitta samma nyckel",
+              "fi": "Etsi sama avain"
+            },
+            "b": {
+              "sv": "Presentera en annan nyckel",
+              "fi": "Ota käyttöön toinen avain"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "**Nyckeln** pekar tillbaka på nyckeln i första raden.",
+              "fi": "**Nyckeln** viittaa ensimmäisen rivin avaimeen."
+            },
+            "notSure": {
+              "sv": "Hitta samma nyckel",
+              "fi": "Etsi sama avain"
+            },
+            "specific": {
+              "b": {
+                "sv": "Inget i den andra raden introducerar en andra nyckel.",
+                "fi": "Mikään toisella rivillä ei tuo esiin toista avainta."
+              }
+            }
+          }
+        },
+        "ex.belongings.second-mention-card": {
+          "instruction": {
+            "sv": "Loggen säger redan **ett kort**. Ändra bara den etiketten till “the card” för nästa rad.",
+            "fi": "Lokikirjassa lukee jo **ett kort**. Vaihda vain merkintä “the card” seuraavalle riville."
+          },
+          "preserve": {
+            "sv": "Behåll samma betalkort.",
+            "fi": "Pidä sama maksukortti."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "**Kortet** hänvisar till det kortet igen.",
+              "fi": "**Kortet** viittaa taas tuohon korttiin."
+            },
+            "specific": {
+              "Kort": {
+                "sv": "Du behöver den kända formen.",
+                "fi": "Tarvitset tunnetun muodon."
+              },
+              "Ett kort": {
+                "sv": "Det är första-mention paret.",
+                "fi": "Tuo on ensimmäinen mentaalipari."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.belongings.locate-the-furniture": {
+          "instruction": {
+            "sv": "Accessguiden markerar ett ställe **ett rum** och ett objekt **ett bord**. Vilken svensk etikett passar till ett bord?",
+            "fi": "Kulkuneuvossa on yksi paikka **ett rum** ja yksi esine **ett bord**. Mikä ruotsalainen merkintä sopii taulukkoon?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "**Ett bord** identifierar tabellen.",
+              "fi": "Taulukossa **Ett bord** yksilöidään."
+            },
+            "specific": {
+              "a": {
+                "sv": "**Ett rum** märker ett rum.",
+                "fi": "**Ett rum** merkitsee huoneen."
+              }
+            }
+          }
+        },
+        "ex.belongings.direct-a-colleague": {
+          "instruction": {
+            "sv": "Nyckeln har redan loggats. Peka din kollega till sin plats där borta. Bygga på Nyckeln ligger där.",
+            "fi": "Avain on jo kirjautunut. Ohjaa kollegasi paikalleen tuonne."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Meddelandet identifierar den kända nyckeln och leder kollegan bort från denna plats.",
+              "fi": "Viestissä tunnistetaan tunnettu avain ja ohjataan kollega pois tästä paikasta."
+            },
+            "other": {
+              "sv": "Börja med den kända nyckeln, sedan **ligger där**.",
+              "fi": "Aloita tunnetulla avaimella, sitten **ligger där**."
+            }
+          },
+          "cue": {
+            "english": "The key lies there",
+            "finnish": "Avain on tuolla.",
+            "instructionEnglish": "The key has already been logged. Point your colleague to its place over there. Build the cue."
+          },
+          "cueInstruction": {
+            "sv": "Nyckeln finns redan i registret. Peka ut platsen där borta för din kollega. Bygg ledtrådens mening.",
+            "fi": "Avain on jo kirjattu luetteloon. Osoita kollegalle, missä avain on. Muodosta vihjeen mukainen lause."
+          }
+        },
+        "ex.belongings.second-mention-room": {
+          "instruction": {
+            "sv": "En lista introducerar **ett rum**. Dess nästa rubrik behöver “the room”. Skriv bara den kända formen.",
+            "fi": "Listauksessa esitellään **ett rum**. Sen seuraava otsikko tarvitsee “the room”. Kirjoita vain tunnettu lomake."
+          },
+          "preserve": {
+            "sv": "Behåll samma rum.",
+            "fi": "Pidä sama huone."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Listan gäller fortfarande samma rum.",
+              "fi": "Listaus koskee yhä samaa huonetta."
+            },
+            "specific": {
+              "Ett rum": {
+                "sv": "Det introducerar ett rum.",
+                "fi": "Se esittelee huoneen."
+              }
+            },
+            "near": {
+              "Rumet": {
+                "sv": "I **rummet**, skriv två m.",
+                "fi": "**rummetissa* kirjoita kaksi mööttiä."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.belongings.locate-the-returned-book": {
+          "instruction": {
+            "sv": "Boken redan i loggen är vid det andra skrivbordet. Börjar med substantivet, skriva på Boken är där borta.",
+            "fi": "Kirja on jo lokissa toisella pöydällä. Alkaa substantiivi, kirjoittaa kirja on tuolla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "**Boken** identifierar den loggade boken igen.",
+              "fi": "**Boken** tunnistaa kirjautuneen kirjan uudelleen."
+            },
+            "specific": {
+              "En bok ligger där": {
+                "sv": "Det introducerar en bok.",
+                "fi": "Se esittelee kirjan."
+              },
+              "Boken ligger här": {
+                "sv": "**Här** byter skrivbord.",
+                "fi": "**Här** vaihtaa työpöytää."
+              }
+            }
+          },
+          "cue": {
+            "english": "The book is over there.",
+            "finnish": "Kirja on tuolla.",
+            "instructionEnglish": "The book already in the log is at the other desk. Starting with the noun, write the cue"
+          },
+          "cueInstruction": {
+            "sv": "Boken i registret ligger vid den andra disken. Skriv ledtrådens mening och börja med substantivet.",
+            "fi": "Luetteloon merkitty kirja on toisella tiskillä. Kirjoita lause vihjeen mukaan. Aloita substantiivilla."
+          }
+        },
+        "ex.belongings.which-thing-is-there": {
+          "instruction": {
+            "sv": "En upphittare listar **en nyckel** och **ett kort**. Nästa meddelande säger **Det ligger där.** I denna not, vilken av de två sakerna ligger där borta?",
+            "fi": "Löytäjä listaa **en nyckel** ja **ett kort**. Seuraavassa viestissä lukee **Det ligger där.** tässä viestissä, kumpi näistä kahdesta asiasta on tuolla?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Nyckeln",
+              "fi": "Avain"
+            },
+            "b": {
+              "sv": "Betalningskortet",
+              "fi": "Maksukortti"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "**Det** hänvisar tillbaka till **ett kort**.",
+              "fi": "**Det** viittaa kohtaan **ett kort**."
+            },
+            "notSure": {
+              "sv": "Betalningskortet",
+              "fi": "Maksukortti"
+            },
+            "specific": {
+              "a": {
+                "sv": "För den kända nyckeln skulle det referensordet vara **den**. Här används meddelandet **det**.",
+                "fi": "\"Tunnetulle avaimelle viitteellinen sana olisi **den** Tässä viestissä käytetään **det**."
+              }
+            }
+          }
+        },
+        "ex.belongings.follow-den": {
+          "instruction": {
+            "sv": "En andra söklista **en nyckel** och **ett kort**. Uppföljningen är **Den ligger här.** Vilket objekt ska du samla här?",
+            "fi": "Toinen löytäjä listaa **en nyckel** ja **ett kort**. Seurannana on **Den ligger här.** Mitä sinun pitäisi kerätä täältä?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Nyckeln",
+              "fi": "Avain"
+            },
+            "b": {
+              "sv": "Betalningskortet",
+              "fi": "Maksukortti"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "**Den** väljer ett ord, nyckeln.",
+              "fi": "**Den** valitsee en-sanan, avaimen."
+            },
+            "notSure": {
+              "sv": "Nyckeln",
+              "fi": "Avain"
+            },
+            "specific": {
+              "b": {
+                "sv": "Det kända kortet skulle behöva hänvisa till **det** i denna utväxling.",
+                "fi": "Tunnettu kortti vaatisi tunnuksen **det** tässä vaihdossa."
+              }
+            }
+          }
+        },
+        "ex.belongings.label-two-known-entries": {
+          "instruction": {
+            "sv": "Kortet och rummet finns redan i loggen. Skriv de svenska etiketterna för “the card” och “the room”, i den ordningen. Separera dem med en radbrytning eller ett helt stopp. De tidigare svenska etiketterna är stängda.",
+            "fi": "Kortti ja huone ovat jo lokissa. Kirjoita ruotsalaiset etiketit “the card” ja “the room” siinä järjestyksessä. Erota ne linjan katkaisulla tai täydellä pysähdyksellä. Edelliset ruotsalaiset etiketit ovat kiinni."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Varje post pekar nu på ett objekt som redan finns på listan.",
+              "fi": "Jokainen merkintä viittaa nyt jo luetteloon merkittyyn kohtaan."
+            },
+            "other": {
+              "sv": "Ett kort eller ett rom introducerar ett nytt objekt. Använd kortet och rummet här. Behåll någon korrekt etikett.",
+              "fi": "Ett kort tai ett rommi esittelee uuden tuotteen. Käytä kortettia ja rummettia tässä."
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.belongings.tell-the-next-shift": {
+          "instruction": {
+            "sv": "Skiftloggen nämner redan en nyckel. Ange dess plats vid skrivbordet. Börja med “the key” och använd ordet “lies”.",
+            "fi": "Vuorolokissa mainitaan jo avain. Anna sen sijainti työpöydälläsi. Aloita “the key” ja käytä sanaa “lies”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nästa volontär kan hitta samma nyckel.",
+              "fi": "Seuraava vapaaehtoinen voi löytää saman avaimen."
+            },
+            "specific": {
+              "Nyckel ligger här": {
+                "sv": "Använd den kända formen **nyckeln**.",
+                "fi": "Käytä tunnettua lomaketta **nyckeln**."
+              },
+              "Nyckeln ligger där": {
+                "sv": "Det skickar bort dem från ditt skrivbord.",
+                "fi": "Se lähettää heidät pois pöydältäsi."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        }
+      },
+      "senses": {
+        "step.belongings.one-item-two-mentions": {
+          "[\"grammar.known-singular-reference\",\"en nyckel → nyckeln\",\"Naming the same object again\"]": {
+            "sv": "Namnge samma objekt igen",
+            "fi": "Saman esineen nimeäminen uudelleen"
+          }
+        },
+        "step.belongings.key-and-card-again": {
+          "[\"sv-nyckel-028224fb\",\"nyckeln\",\"key for a lock\"]": {
+            "sv": "nyckel till ett lås",
+            "fi": "Lukon avain"
+          },
+          "[\"sv-kort-e5983aeb\",\"kortet\",\"card, specifically a payment card\"]": {
+            "sv": "kort, särskilt ett betalkort",
+            "fi": "kortti, erityisesti maksukortti"
+          }
+        },
+        "step.belongings.two-desk-locations": {
+          "[\"sv-ligga-b5eedd0f\",\"ligger\",\"to lie or be located somewhere, of an object\"]": {
+            "sv": "att ligga eller ligga någonstans, av ett föremål",
+            "fi": "makaamaan tai olemaan jossain, esineestä"
+          },
+          "[\"sv-dar-3ed1da43\",\"där\",\"there, at that place\"]": {
+            "sv": "där, på det stället",
+            "fi": "Siellä, siinä paikassa"
+          },
+          "[\"sv-bord-139bb07e\",\"ett bord\",\"table where something was left\"]": {
+            "sv": "bord där något fanns kvar",
+            "fi": "pöytä, johon jotain jäi"
+          }
+        },
+        "step.belongings.book-and-room-again": {
+          "[\"sv-bok-9992bfa7\",\"boken\",\"book\"]": {
+            "sv": "bok",
+            "fi": "kirja"
+          },
+          "[\"sv-rum-2d8d4976\",\"rummet\",\"room\"]": {
+            "sv": "rum",
+            "fi": "huone"
+          }
+        },
+        "step.belongings.follow-the-little-word": {
+          "[\"grammar.follow-object-reference\",\"Kortet? Det ligger här.\",\"Following a reference to a known object\"]": {
+            "sv": "Efter en hänvisning till ett känt föremål",
+            "fi": "Viittaus tunnettuun esineeseen"
+          },
+          "[\"sv-det-7265d18b\",\"det\",\"it, referring back to a neuter thing\"]": {
+            "sv": "det, hänvisar tillbaka till en neutr sak",
+            "fi": "se, viitaten neutrijuttuun"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.belongings.explain-what-is-missing": {
+      "title": {
+        "sv": "Förklara vad som fortfarande saknas",
+        "fi": "Selitä, mitä vielä puuttuu"
+      },
+      "objective": {
+        "sv": "Berätta för nästa person vad som finns och vad som saknas.",
+        "fi": "Kerro seuraavalle henkilölle, mitä on läsnä ja mitä puuttuu."
+      },
+      "completion": {
+        "sv": "Du övade på att rapportera vad du har och vad du fortfarande behöver.",
+        "fi": "Harjoittelit kertomalla, mitä sinulla on ja mitä vielä tarvitset."
+      },
+      "nextRetrieval": {
+        "sv": "Skicka in en ändrad checklista i 3.5, och jämför sedan en plan och ett resultat i 7.4.",
+        "fi": "Jätä muutettu tarkistuslista 3.5:ssä, sitten kontrasti suunnitelmalle ja tulokselle 7.4."
+      },
+      "blocks": {
+        "step.belongings.inspect-the-kit": {
+          "inspect-the-kit": {
+            "text": {
+              "sv": "I slutet av en aktivitet kontrollerar du satsen. **En väska** är en påse. En checklista visar också **en penna** (en penna). En anteckning säger **Nyckeln är borta.** på att nyckeln saknas.. du kan rapportera **Jag saknar nyckeln.** och jag saknar nyckeln.. Här **saknar** handlar om ett objekt du behöver.",
+              "fi": "Aktiviteetin lopussa voit tarkistaa paketin. **En väska** on kassi. Tarkistuslistassa näkyy myös **en penna** (a pen\"). Viestissä lukee **Nyckeln är borta.** (Avain puuttuu.) Voit ilmoittaa **Jag saknar nyckeln.**' (Avain puuttuu)."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "At the end of an activity you check the kit. **En väska** is a bag. A checklist also shows **en penna** ( {{901}} ). A note says **Nyckeln är borta.** {{902}} You can report **Jag saknar nyckeln.** {{903}} Here **saknar** is about an item you need.",
+                "sv": "I slutet av en aktivitet du kontrollera kitet. **En väska** är en väska. En checklista visar också **en penna** ( {{901}} ). En anteckning säger **Nyckeln är borta.** {{902}} Du kan rapportera **Jag saknar nyckeln.** {{903}} Här **saknar** handlar om ett objekt du behöver.",
+                "fi": "Aktiviteetin lopussa voit tarkistaa paketin. **En väska** on laukku. Tarkistuslistassa näkyy myös **en penna** ( {{901}} ). Viestissä lukee **Nyckeln är borta.** {{902}} Voit raportoida **Jag saknar nyckeln.** {{903}} Tässä **saknar** on kyse tuotteesta, jota tarvitset."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "a pen",
+                  "fi": "kynä"
+                },
+                "902": {
+                  "en": "The key is missing.",
+                  "fi": "Avain puuttuu."
+                },
+                "903": {
+                  "en": "I’m missing the key.",
+                  "fi": "Avain puuttuu."
+                }
+              }
+            }
+          }
+        },
+        "step.belongings.two-kinds-of-link": {
+          "two-kinds-of-link": {
+            "text": {
+              "sv": "**Jag har kortet och nyckeln.** och jag har kortet och nyckeln.. **och** lägger till en annan artikel. **Jag har kortet, men jag har inte nyckeln.** och jag har kortet, men jag har inte nyckeln.,**Men** signalerar förändringen från vad som är närvarande till vad som saknas.",
+              "fi": "**Jag har kortet och nyckeln.** Minulla on kortti ja avain. **Och** lisää toisen kohdan. **Jag har kortet, men jag har inte nyckeln.** Minulla on kortti, mutta minulla ei ole avainta. **Men** viestii muutoksesta siitä, mitä puuttuu."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Jag har kortet och nyckeln.** {{901}} **Och** adds another item. **Jag har kortet, men jag har inte nyckeln.** {{902}} **Men** signals the change from what’s present to what’s missing.",
+                "sv": "**Jag har kortet och nyckeln.** {{901}} **Och** lägger till en annan punkt. **Jag har kortet, men jag har inte nyckeln.** {{902}} **Men** signalerar förändringen från vad som är närvarande till vad som saknas.",
+                "fi": "**Jag har kortet och nyckeln.** {{901}} **Och** lisää toisen kohdan. **Jag har kortet, men jag har inte nyckeln.** {{902}} **Miesten ** viestii muutoksesta siitä, mitä esittelee, mitä puuttuu."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "I have the card and the key.",
+                  "fi": "Minulla on kortti ja avain."
+                },
+                "902": {
+                  "en": "I have the card, but I don’t have the key.",
+                  "fi": "Minulla on kortti, mutta ei avainta."
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.belongings.interpret-the-kit-note": {
+          "instruction": {
+            "sv": "Förutom en väska märkt **en väska**, någon har skrivit **Kortet är borta.** Vad säger meddelandet dig?",
+            "fi": "Laukkuun on merkitty **en väska**, ja joku on kirjoittanut **Kortet är borta.** Mitä viestissä kerrotaan?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Väskan saknas.",
+              "fi": "Laukku puuttuu"
+            },
+            "b": {
+              "sv": "Kortet saknas",
+              "fi": "Kortti puuttuu"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "**Borta** beskriver kortet i denna not.",
+              "fi": "**Borta** kuvaa korttia tässä viestissä."
+            },
+            "notSure": {
+              "sv": "Kortet saknas",
+              "fi": "Kortti puuttuu"
+            },
+            "specific": {
+              "a": {
+                "sv": "Påsen är märkt, men **kortet** är vad meddelandet säger saknas.",
+                "fi": "Laukussa on merkintä, mutta **korteista** puuttuu ilmoitus."
+              }
+            }
+          }
+        },
+        "ex.belongings.follow-the-bag-label": {
+          "instruction": {
+            "sv": "Ett kit etikett läser **en väska**. Vilket objekt ska bära det?",
+            "fi": "Pakkausetiketissä lukee **en väska**. Minkä tuotteen pitäisi kantaa sitä?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Väskan",
+              "fi": "Laukku"
+            },
+            "b": {
+              "sv": "Skrivpennan",
+              "fi": "Kirjoituskynä"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Etiketten identifierar väskan.",
+              "fi": "Laukku tunnistetaan etiketissä."
+            },
+            "notSure": {
+              "sv": "Väskan",
+              "fi": "Laukku"
+            },
+            "specific": {
+              "b": {
+                "sv": "Pennan skulle ta etiketten **en penna**.",
+                "fi": "Kynässä olisi merkintä **en penna**."
+              }
+            }
+          }
+        },
+        "ex.belongings.read-the-contrast": {
+          "instruction": {
+            "sv": "I packsedeln står det **Jag har nyckeln, men jag har inte kortet.** Vilket föremål behöver du fortfarande leta efter?",
+            "fi": "Pakkauslapussa lukee **Jag har nyckeln, men jag har inte kortet.** Mitä tuotetta sinun on vielä etsittävä?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Kortet",
+              "fi": "Kortti"
+            },
+            "b": {
+              "sv": "Nyckeln",
+              "fi": "Avain"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Efter **men** berättar talaren att kortet saknas.",
+              "fi": "**miesten** jälkeen puhuja kertoo, että kortti puuttuu."
+            },
+            "notSure": {
+              "sv": "Kortet",
+              "fi": "Kortti"
+            },
+            "specific": {
+              "b": {
+                "sv": "Talaren har redan nyckeln.",
+                "fi": "Avain on jo puhujalla."
+              }
+            }
+          }
+        },
+        "ex.belongings.add-the-second-item": {
+          "instruction": {
+            "sv": "Båda kända objekt finns i satsen. Bygg en rapport som lägger till boken efter kortet.",
+            "fi": "Molemmat tunnetut esineet ovat pakkauksessa. Rakenna yksi raportti, joka lisää kirjan kortin jälkeen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "**Och** lägger boken till det du har.",
+              "fi": "**Och** lisää kirjan siihen, mitä sinulla on."
+            },
+            "other": {
+              "sv": "Anmäl kortet först som begärt, lägg sedan till **och boken**.",
+              "fi": "Ilmoita kortti ensin ja lisää sitten **och boken**."
+            }
+          }
+        },
+        "ex.belongings.record-two-items": {
+          "instruction": {
+            "sv": "Båda förväntade objekt är här. Skriva Jag har nyckeln och boken i en mening, gå med de två objektnamnen i den ordningen.",
+            "fi": "Molemmat odotetut kohteet ovat tässä.Kirjoita avain ja kirja yhdessä lauseessa, liittämällä kaksi kohdetta nimet tässä järjestyksessä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En rapport listar båda punkterna.",
+              "fi": "Yhdessä raportissa luetellaan molemmat asiat."
+            },
+            "otherValidForm": {
+              "Jag har nyckeln. Jag har boken": {
+                "sv": "Som kommunicerar båda fakta. För denna uppgift gå de två namnen med **och**.",
+                "fi": "Tämä viestii molempia faktoja. Tätä tehtävää varten yhdistä nämä kaksi nimeä **och**."
+              }
+            }
+          },
+          "cue": {
+            "english": "I have the key and the book",
+            "finnish": "Minulla on avain ja kirja.",
+            "instructionEnglish": "Both expected items are here. Write the cue in one sentence, joining the two object names in that order."
+          },
+          "cueInstruction": {
+            "sv": "Båda sakerna finns här. Skriv en mening enligt ledtråden. Nämn sakerna i samma ordning.",
+            "fi": "Molemmat esineet ovat täällä. Kirjoita yksi lause vihjeen mukaan ja mainitse esineet samassa järjestyksessä."
+          }
+        },
+        "ex.belongings.what-you-lack": {
+          "instruction": {
+            "sv": "Checklistan nämner redan ett kort. Skriv att jag saknar kortet och använder det enda svenska verbet för att sakna det.",
+            "fi": "Tarkistuslistassa mainitaan jo kortti. Kirjoita, että kortti puuttuu, käyttäen ruotsalaista verbiä sen puuttumisesta."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nästa person vet vilket objekt du fortfarande behöver.",
+              "fi": "Seuraava henkilö tietää, mitä tuotetta vielä tarvitset."
+            },
+            "specific": {
+              "Jag saknar ett kort": {
+                "sv": "Denna lista hänvisar till det kända kortet.",
+                "fi": "Tämä lista viittaa tunnettuun korttiin."
+              }
+            },
+            "otherValidForm": {
+              "Jag har inte kortet": {
+                "sv": "Det kommunicerar problemet. Här övar **saknar**.",
+                "fi": "Tässä harjoitellaan **saknar**."
+              }
+            }
+          },
+          "cue": {
+            "english": "I’m missing the card",
+            "finnish": "Minulta puuttuu kortti.",
+            "instructionEnglish": "The checklist already mentions a card. Write the cue, using the single Swedish verb for lacking it."
+          },
+          "cueInstruction": {
+            "sv": "Kortet finns redan med på listan. Skriv ledtrådens mening med det svenska verbet för att sakna något.",
+            "fi": "Kortti mainitaan jo luettelossa. Kirjoita vihjeen mukainen lause ja käytä ruotsin verbiä, joka ilmaisee, että jokin puuttuu."
+          }
+        },
+        "ex.belongings.contrast-the-checkmarks": {
+          "instruction": {
+            "sv": "Förväntade objekt: nyckel och kort. Endast nyckeln är i din hand. Börja med “I have the key” och använd det svenska ordet för “but” för att lägga till att du inte har kortet.",
+            "fi": "Odotetut esineet: avain ja kortti. Vain avain on kädessäsi. Aloita “I have the key” ja käytä ruotsinkielistä sanaa “but” lisätäksesi, että sinulla ei ole korttia."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "**Män** uppmärksammar det oväntade gapet.",
+              "fi": "**Miehet kiinnittävät huomiota odottamattomaan kuiluun."
+            },
+            "specific": {
+              "Jag har kortet men jag har inte nyckeln": {
+                "sv": "Nyckeln är närvarande, kortet saknas.",
+                "fi": "Avain on läsnä, kortti puuttuu."
+              }
+            },
+            "otherValidForm": {
+              "Jag har nyckeln. Jag har inte kortet": {
+                "sv": "Informationen är tydlig. För att utöva denna länk, koppla dem till **men**.",
+                "fi": "Tiedot ovat selvät. Voit käyttää tätä linkkiä yhdistämällä ne **miehiin**."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.belongings.leave-a-handover": {
+          "instruction": {
+            "sv": "Lämna en anteckning om två kända objekt. Du har boken och behöver fortfarande nyckeln. Säg både fakta i ett eller två korta uttalanden.",
+            "fi": "Jätä viesti kahdesta tunnetusta esineestä. Kirja on sinulla ja tarvitset yhä avaimen. Kerro molemmat faktat yhdessä tai kahdessa lyhyessä lausunnossa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Din kollega kan behålla boken och leta efter nyckeln.",
+              "fi": "Kollegasi voi pitää kirjan ja etsiä avaimen."
+            },
+            "other": {
+              "sv": "En tydlig anmärkning är **Jag har boken. Jag saknar nyckeln.**",
+              "fi": "Yksi selkeä huomautus on **Jag har boken. Jag saknar nyckeln.**"
+            },
+            "specific": {
+              "Jag har boken": {
+                "sv": "Kollegan behöver fortfarande veta vad som saknas.",
+                "fi": "Kollegan on vielä saatava tietää, mitä puuttuu."
+              },
+              "Jag har nyckeln. Jag saknar boken": {
+                "sv": "Kontrollera vilken vara som är i handen.",
+                "fi": "Tarkista, mikä esine on käsillä."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.belongings.inspect-the-kit": {
+          "[\"sv-sakna-a01009bb\",\"saknar\",\"to be missing an item one needs\"]": {
+            "sv": "för att missa ett objekt man behöver",
+            "fi": "Puuttuakseen johonkin tarvitsemaansa kohtaan"
+          },
+          "[\"sv-borta-0274f1b8\",\"borta\",\"missing, of a lost object\"]": {
+            "sv": "saknas, av ett förlorat föremål",
+            "fi": "kadonneesta esineestä kadonnut"
+          },
+          "[\"sv-vaska-2d8807de\",\"en väska\",\"bag\"]": {
+            "sv": "påse",
+            "fi": "laukku"
+          }
+        },
+        "step.belongings.two-kinds-of-link": {
+          "[\"sv-och-3c8810db\",\"och\",\"and, adding a detail\"]": {
+            "sv": "och, lägga till en detalj",
+            "fi": "ja lisään vielä yksityiskohdan"
+          },
+          "[\"sv-men-154f6e0c\",\"men\",\"but, contrasting two facts\"]": {
+            "sv": "men, kontrasterande två fakta",
+            "fi": "mutta kahden faktan vastakohta"
+          },
+          "[\"phrase.contrast-held-and-missing\",\"Jag har kortet, men jag har inte nyckeln.\",\"I have the card but I don’t have the key.\"]": {
+            "sv": "Jag har kortet men jag har inte nyckeln.",
+            "fi": "Minulla on kortti, mutta minulla ei ole avainta."
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.belongings.return-a-belonging": {
+      "title": {
+        "sv": "Lämna tillbaka en sak till ägaren",
+        "fi": "Palauta tavara omistajalleen"
+      },
+      "objective": {
+        "sv": "Rikta ett känt föremål till rätt kärande.",
+        "fi": "Ohjaa tunnettu esine oikealle hakijalle."
+      },
+      "completion": {
+        "sv": "Du övade på att lämna tillbaka en tillhörighet med hjälp av en skriftlig lapp och en reklamationslapp.",
+        "fi": "Harjoittelit tavaroiden palauttamista kirjallisella viestillä ja korvauslipulla."
+      },
+      "nextRetrieval": {
+        "sv": "Använd kända objekt för instruktioner i 4.5, demonstrativ i 5.2 och ägande i 8.2.",
+        "fi": "Käytä tunnettuja objekteja ohjeina 4.5:ssä, demonstraatioita 5.2:ssä ja omistus 8.2."
+      },
+      "blocks": {
+        "step.belongings.read-the-return-log": {
+          "read-the-return-log": {
+            "text": {
+              "sv": "I receptionen identifierar etiketterna **en väska** (en påse), **ett kvitto** (ett kvitto), **en mobiltelefon** (en mobiltelefon) och **ett bord** (en tabell) En anteckning lyder **Jag har ett kort. Det ligger här.** Den andra raden lokaliserar objektet från den första.",
+              "fi": "Vastaanotossa tunnisteet ovat **en väska** (pussi), **ett kvitto** (kuitti), **en mobiltelefon** (matkapuhelin) ja **ett bord** (taulukko). Toisessa rivissä lukee **Jag har ett kort. Det ligger här.**."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.belongings.read-the-phone-log": {
+          "instruction": {
+            "sv": "En rad lyder **En mobiltelefon: här.** En annan säger **Ett kvitto: borta.** Vilket objekt kan ägaren hämta här?",
+            "fi": "Yhdessä rivissä lukee **En mobiltelefon: här.** Toinen sanoo **Ett kvitto: borta.** Minkä tuotteen omistaja voi kerätä täältä?"
+          },
+          "choices": {
+            "a": {
+              "sv": "En mobiltelefon",
+              "fi": "Matkapuhelin"
+            },
+            "b": {
+              "sv": "Ett kvitto",
+              "fi": "Kuitti"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Telefonen är här, kvittot saknas.",
+              "fi": "Puhelin on täällä, kuitti on yhä kateissa."
+            },
+            "notSure": {
+              "sv": "En mobiltelefon",
+              "fi": "Matkapuhelin"
+            },
+            "specific": {
+              "b": {
+                "sv": "Kvittot är märkt **borta**.",
+                "fi": "Kuitti on merkitty **borta**."
+              }
+            }
+          }
+        },
+        "ex.belongings.check-with-the-holder": {
+          "instruction": {
+            "sv": "Gör **Du har boken.** till en ja/nej-fråga. Boken är redan känd för båda.",
+            "fi": "Muuta **Du har boken.** kyllä/ei-kysymykseksi. Kirja on jo molempien ihmisten tiedossa."
+          },
+          "preserve": {
+            "sv": "Behåll den kända boken.",
+            "fi": "Pidä tunnettu kirja."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du kan kolla vem som har boken.",
+              "fi": "Voit tarkistaa, kenellä se kirja on."
+            },
+            "specific": {
+              "Har du en bok": {
+                "sv": "Det frågar om en bok i allmänhet.",
+                "fi": "Se kysyy kirjasta yleensä."
+              }
+            }
+          }
+        },
+        "ex.belongings.send-a-checklist": {
+          "instruction": {
+            "sv": "Du har den kända boken och kortet. Nyckeln saknas. Ge en lista över de två sakerna du har, och säg sedan vad som saknas i samma eller en andra mening.",
+            "fi": "Sinulla on tunnettu kirja ja kortti. Avain puuttuu. Anna yksi lista kahdesta kappaleestasi ja kerro sitten, mitä samassa tai toisessa lauseessa puuttuu."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nästa volontär kan se vad han ska behålla och vad han ska leta efter.",
+              "fi": "Seuraava vapaaehtoinen voi katsoa, mitä pitää ja mitä etsiä."
+            },
+            "specific": {
+              "Jag har nyckeln och kortet. Jag saknar boken": {
+                "sv": "Nyckeln är det saknade objektet.",
+                "fi": "Avain on puuttuva esine."
+              }
+            }
+          }
+        },
+        "ex.belongings.locate-the-known-room": {
+          "instruction": {
+            "sv": "En kärande frågar om det rum du just har nämnt. Berätta för dem att rummet är där borta. Börja med det kända substantivet.",
+            "fi": "Hakija kysyy juuri mainitsemastasi huoneesta. Kerro heille, että huone on tuolla. Aloita tunnetusta substantiivista."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den sökande kan hitta samma rum.",
+              "fi": "Hakija voi löytää saman huoneen."
+            },
+            "specific": {
+              "Ett rum är där": {
+                "sv": "Gör det tidigare nämnda rummet identifierbart.",
+                "fi": "Tee aiemmin mainitusta huoneesta tunnistettavissa oleva."
+              }
+            },
+            "near": {
+              "Rumet är där": {
+                "sv": "Håll dubbel m i **rummet**.",
+                "fi": "Pidä kaksinkertainen m **rummetissa **."
+              }
+            }
+          },
+          "cue": {
+            "english": "The room is over there",
+            "finnish": "Huone on tuolla.",
+            "instructionEnglish": "A claimant asks about the room you have just mentioned. Tell them the cue. Begin with the known noun."
+          },
+          "cueInstruction": {
+            "sv": "En person frågar om rummet du nyss nämnde. Svara enligt ledtråden och börja med det redan kända substantivet.",
+            "fi": "Joku kysyy huoneesta, jonka juuri mainitsit. Vastaa vihjeen mukaan ja aloita tutulla substantiivilla."
+          }
+        },
+        "ex.belongings.thank-the-runner": {
+          "instruction": {
+            "sv": "En löpare tar med den saknade lappen och tackar dig innan du tar nästa fall.",
+            "fi": "Juoksija tuo puuttuvan viestin. Kiitä tuttua yhdellä sanalla ennen seuraavaa juttua."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du har erkänt hjälpen.",
+              "fi": "Olet tunnustanut avun."
+            },
+            "specific": {
+              "Hej": {
+                "sv": "Det öppnar ett möte. Tack löparen med **Tack!**",
+                "fi": "Tämä avaa kokouksen. Kiitä juoksijaa **Tack!**"
+              }
+            }
+          }
+        },
+        "ex.belongings.hall-log": {
+          "instruction": {
+            "sv": "I en konsertsal, en löpare ger dig en nyckel. Den andra skrivbordet har inte fått veta om det. Introducera det med den fullständiga. Det är en... på ett mönster.",
+            "fi": "Konserttisalissa juoksija antaa sinulle avaimen, josta ei ole kerrottu toiselle työpöydälle. Esittele se täydellä tavalla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det andra skrivbordet vet vad som har kommit.",
+              "fi": "Toinen pöytä tietää, mitä on saapunut."
+            },
+            "specific": {
+              "Det är ett nyckel": {
+                "sv": "Det är en nyckel. Artikeln är **en**.",
+                "fi": "Sen artikkeli on **en**."
+              },
+              "Nyckeln": {
+                "sv": "Det behandlar det som redan känt.",
+                "fi": "Se on jo tiedossa."
+              }
+            }
+          }
+        },
+        "ex.belongings.hall-locate": {
+          "instruction": {
+            "sv": "Löparen lämnar samma nyckel vid ditt skrivbord. Skriv en mening som berättar för en kollega. Nyckeln är här. Börja med det kända substantivet.",
+            "fi": "Juoksija jättää saman avaimen työpöydällesi. Kirjoita yksi lause, jossa kerrotaan kollegalle Avain on tässä. Aloita tunnetusta substantiivista."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Din kollega kan hitta nyckeln redan loggad.",
+              "fi": "Kollegasi voi paikantaa jo kirjautuneen avaimen."
+            },
+            "specific": {
+              "En nyckel är här": {
+                "sv": "Detta inför en nyckel igen.",
+                "fi": "Tämä tuo avaimen jälleen esiin."
+              },
+              "Nyckel är här": {
+                "sv": "Använd den kända formen.",
+                "fi": "Käytä tunnettua muotoa."
+              },
+              "Nyckeln är där": {
+                "sv": "Den kända blanketten stämmer, platsen är vid ditt skrivbord.",
+                "fi": "Tiedossa oleva lomake on oikea."
+              }
+            }
+          },
+          "cue": {
+            "english": "The key is here",
+            "finnish": "Avain on täällä.",
+            "instructionEnglish": "The runner leaves that same key at your desk. Write one sentence telling a colleague the cue. Start with the known noun."
+          },
+          "cueInstruction": {
+            "sv": "Budet lämnar samma nyckel vid din disk. Berätta det för en kollega i en mening enligt ledtråden. Börja med det redan kända substantivet.",
+            "fi": "Lähetti jättää saman avaimen tiskillesi. Kerro siitä kollegalle yhdellä lauseella vihjeen mukaan. Aloita tutulla substantiivilla."
+          }
+        },
+        "ex.belongings.hall-read": {
+          "instruction": {
+            "sv": "En andra volontär skriver **Jag har kortet, men jag har inte nyckeln.** Vilket föremål kan den volontären lämna över?",
+            "fi": "Toinen vapaaehtoinen kirjoittaa **Jag har kortet, men jag har inte nyckeln.** Minkä esineen tuo vapaaehtoinen voi luovuttaa?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Den loggade nyckeln",
+              "fi": "Kirjattu avain"
+            },
+            "b": {
+              "sv": "Betalningskortet",
+              "fi": "Maksukortti"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den andra volontären har kortet.",
+              "fi": "Toisella vapaaehtoisella on kortti."
+            },
+            "notSure": {
+              "sv": "Betalningskortet",
+              "fi": "Maksukortti"
+            },
+            "specific": {
+              "a": {
+                "sv": "**Inte** utesluter nyckeln.",
+                "fi": "**Inte** sulkee pois avaimen."
+              }
+            }
+          }
+        },
+        "ex.belongings.hall-owner": {
+          "instruction": {
+            "sv": "Ditt skrivbord måste returnera nyckeln. Två reklamationslappar nämner båda objekten. **Bo:** Jag har kortet. Jag Saknar nyckeln. **Liv:** Jag har nyckeln. Jag Saknar kortet. Vem behöver ditt objekt?",
+            "fi": "Jag saknar nyckeln. **Liv:** Jag har nyckeln. Jag saknar kortet. Kuka tarvitsee tuotettasi?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Bo har kortet och saknar nyckeln.",
+              "fi": "Bolla on kortti ja avain puuttuu."
+            },
+            "specific": {
+              "a": {
+                "sv": "Liv har redan nyckeln, båda meddelandena namnger den.",
+                "fi": "Livillä on jo avain. Molemmissa viesteissä on nimi. Katso, mitä jokaisesta puuttuu."
+              }
+            }
+          }
+        },
+        "ex.belongings.hall-availability": {
+          "instruction": {
+            "sv": "Berätta för koordinatorn vad **du** kan lämna över. Ditt skrivbord har den kända nyckeln och har inte det kända kortet. Ge både fakta, tillsammans eller separat.",
+            "fi": "Kerro koordinaattorille, mitä **voit luovuttaa. Työpöydälläsi on tunnettu avain, eikä siinä ole tunnettua korttia. Kerro molemmat faktat, joko yhdessä tai erikseen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ditt meddelande om överlämnande gör det tillgängliga objektet tydligt.",
+              "fi": "Luovutusviestisi tekee saatavilla olevan tuotteen selväksi."
+            },
+            "specific": {
+              "Jag har kortet": {
+                "sv": "Det är det andra skrivbordet.",
+                "fi": "Se on toinen pöytä."
+              },
+              "Jag har kortet. Jag saknar nyckeln": {
+                "sv": "Det är det andra skrivbordet.",
+                "fi": "Se on toinen pöytä."
+              },
+              "Jag saknar nyckeln och kortet": {
+                "sv": "Du har nyckeln.",
+                "fi": "Sinulla on avain."
+              }
+            }
+          }
+        },
+        "ex.belongings.pool-log": {
+          "instruction": {
+            "sv": "Vid en swimmingpool har ett annat skrivbord fått ett onumrerat betalkort. Introducera detta nya objekt till en koordinator med den fullständiga \"Det\" är ett... påfrestande mönster.",
+            "fi": "Uima-altaalla toinen pöytä on saanut numeroimattoman maksukortin. Esittele tämä uusi esine koordinaattorille, jolla on koko malli."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Samordnaren känner till objekttypen.",
+              "fi": "Koordinaattori tuntee kohteen tyypin."
+            },
+            "specific": {
+              "Det är en kort": {
+                "sv": "Kortet substantivet tar **ett**.",
+                "fi": "Kortin substantiivi on **ett**."
+              },
+              "Kortet": {
+                "sv": "Det behandlar det som redan känt.",
+                "fi": "Se on jo tiedossa."
+              }
+            }
+          }
+        },
+        "ex.belongings.pool-locate": {
+          "instruction": {
+            "sv": "Du är vid ingången. Det loggade kortet är där borta vid det andra skrivbordet. Skriv på Kortet är där borta. Börja med det kända substantivet.",
+            "fi": "Olet aulassa. Kirjattu kortti on tuolla toisella pöydällä. Kirjoita kortti on tuolla. Aloita tunnetusta substantiivista."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Meddelandet lokaliserar just det kortet från högtalaren.",
+              "fi": "Viesti paikallistaa kyseisen kortin pois puhujan luota."
+            },
+            "specific": {
+              "Ett kort är där": {
+                "sv": "Det introducerar ett kort igen.",
+                "fi": "Se tuo taas kortin."
+              },
+              "Kort är där": {
+                "sv": "Använd den kända formen.",
+                "fi": "Käytä tunnettua muotoa."
+              },
+              "Kortet är här": {
+                "sv": "Den kända formen är rätt. Platsen är det andra skrivbordet.",
+                "fi": "Sijainti on toinen pöytä."
+              }
+            }
+          },
+          "cue": {
+            "english": "The card is over there",
+            "finnish": "Kortti on tuolla.",
+            "instructionEnglish": "You are at the entrance. The logged card is over there at the other desk. Write the cue. Begin with the known noun."
+          },
+          "cueInstruction": {
+            "sv": "Du står vid ingången. Kortet finns vid den andra disken. Skriv ledtrådens mening och börja med det redan kända substantivet.",
+            "fi": "Olet sisäänkäynnillä. Luetteloon merkitty kortti on toisella tiskillä. Kirjoita lause vihjeen mukaan. Aloita tutulla substantiivilla."
+          }
+        },
+        "ex.belongings.pool-read": {
+          "instruction": {
+            "sv": "En volontär skriver **Jag har boken och nyckeln. Jag har inte kortet.** Vilket par kan du samla in från den volontären?",
+            "fi": "Vapaaehtoinen kirjoittaa **Jag har boken och nyckeln. Jag har inte kortet.** Mitä paria voisit kerätä siltä vapaaehtoiselta?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Nyckeln och boken",
+              "fi": "Avain ja kirja"
+            },
+            "b": {
+              "sv": "Nyckeln och kortet",
+              "fi": "Avain ja kortti"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Volontären har både boken och nyckeln.",
+              "fi": "Vapaaehtoisella on sekä kirja että avain."
+            },
+            "notSure": {
+              "sv": "Nyckeln och boken",
+              "fi": "Avain ja kirja"
+            },
+            "specific": {
+              "b": {
+                "sv": "Kortet är det objekt som volontären inte har.",
+                "fi": "Kortti on esine, jota vapaaehtoisella ei ole."
+              }
+            }
+          }
+        },
+        "ex.belongings.pool-owner": {
+          "instruction": {
+            "sv": "Vem ska gå till det andra skrivbordet för kortet? ** Mira:** Jag Saknar kortet. Jag har bokat. **Sam:** Jag Saknar boken. Jag har kortet. Båda nämner båda objekten.",
+            "fi": "Kenen pitäisi mennä toiselle pöydälle hakemaan korttia? **Mira:** Jag saknar kortet. Jag har boken. **Sam:** Jag saknar boken. Jag har kortet. Molemmat mainitsevat molemmat esineet."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Mira säger att kortet saknas, Sam har redan ett kort.",
+              "fi": "Miran mukaan kortti on kadonnut."
+            },
+            "specific": {
+              "b": {
+                "sv": "Sam frågar om boken. Följ **saknar** för att hitta det önskade objektet.",
+                "fi": "Sam kysyy kirjasta. Seuraa **saknaria** löytääksesi pyydetyn esineen."
+              }
+            }
+          }
+        },
+        "ex.belongings.pool-availability": {
+          "instruction": {
+            "sv": "Du tar nu över vid det andra skrivbordet. Du har det kända kortet och har inte den kända boken. Skicka både fakta i ett eller två uttalanden.",
+            "fi": "Nyt siirryt toiselle pöydälle. Sinulla on tunnettu kortti, eikä sinulla ole tunnettua kirjaa. Lähetä molemmat faktat yhdessä tai kahdessa lausunnossa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den skriftliga överlämningen kan leda varje kärande till rätt skrivbord.",
+              "fi": "Kirjallinen luovutus voi ohjata jokaisen hakijan oikeaan työpöytään."
+            },
+            "specific": {
+              "Jag har boken": {
+                "sv": "Du tog över skrivbordet med kortet.",
+                "fi": "Otitte postiluukun haltuunne."
+              },
+              "Jag har boken. Jag saknar kortet": {
+                "sv": "Du tog över skrivbordet med kortet.",
+                "fi": "Otitte postiluukun haltuunne."
+              },
+              "Jag saknar kortet": {
+                "sv": "Kortet finns nu vid ditt skrivbord.",
+                "fi": "Kortti on nyt pöydälläsi."
+              },
+              "Jag har inte kortet": {
+                "sv": "Kortet finns nu vid ditt skrivbord.",
+                "fi": "Kortti on nyt pöydälläsi."
+              }
+            }
+          }
+        }
+      },
+      "checkpoints": {
+        "step.belongings.return-to-the-claimant": {
+          "heading": {
+            "sv": "Återlämna objektet",
+            "fi": "Palauta kohde"
+          },
+          "instruction": {
+            "sv": "Två personer har lämnat meddelanden. Logga in ett nytt objekt, säg var det är, och använd deras svenska meddelanden för att avgöra vem som ska ta emot det.",
+            "fi": "Kaksi ihmistä on jättänyt viestejä. Kirjaa uusi kohde, kerro missä se on, ja käytä heidän ruotsalaisia viestejään päättääksesi, kuka sen saa."
+          },
+          "routes": {
+            "concert-hall": {
+              "sv": "Konsertsal",
+              "fi": "Konserttisali"
+            },
+            "swimming-pool": {
+              "sv": "Pool",
+              "fi": "Uima-allas"
+            }
+          }
+        }
+      }
+    }
+  },
+  "references": {
+    "phrase.identify-an-item": {
+      "meaning": {
+        "sv": "Det är en nyckel.",
+        "fi": "Se on avain."
+      }
+    },
+    "phrase.report-possession": {
+      "meaning": {
+        "sv": "Jag har en bok.",
+        "fi": "Minulla on kirja."
+      }
+    },
+    "phrase.contrast-held-and-missing": {
+      "meaning": {
+        "sv": "Jag har kortet men jag har inte nyckeln.",
+        "fi": "Minulla on kortti, mutta minulla ei ole avainta."
+      }
+    },
+    "grammar.singular-article-pair": {
+      "meaning": {
+        "sv": "Införa ett objekt",
+        "fi": "Yhden esineen esittely"
+      }
+    },
+    "grammar.known-singular-reference": {
+      "meaning": {
+        "sv": "Namnge samma objekt igen",
+        "fi": "Saman esineen nimeäminen uudelleen"
+      }
+    },
+    "grammar.follow-object-reference": {
+      "meaning": {
+        "sv": "Efter en hänvisning till ett känt föremål",
+        "fi": "Viittaus tunnettuun esineeseen"
+      }
+    },
+    "capability.introduce-and-reidentify-a-belonging": {
+      "meaning": {
+        "sv": "Ange den sökandes namn.",
+        "fi": "Merkitään kohde sen kantajalle."
+      }
+    },
+    "step.belongings.notice-a-short-vowel": {
+      "title": {
+        "sv": "Berätta för någon var föremålet är",
+        "fi": "Kerro jollekulle, missä esine on"
+      }
+    }
+  },
+  "unitTitle": {
+    "sv": "Personer och saker",
+    "fi": "Ihmiset ja tavarat"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Människor och saker",
+      "fi": "Ihmiset ja muut"
+    },
+    "body": {
+      "sv": "Du övade på att rapportera ett hittat föremål, lokalisera det och hitta personen som behöver det.",
+      "fi": "Harjoittelit löytyneen esineen ilmoittamista, sen löytämistä ja sitä tarvitsevan henkilön löytämistä."
+    },
+    "fresh": {
+      "sv": "I denna skriftliga överlämning introducerade du ett föremål och riktade samma objekt till den sökande.",
+      "fi": "Tässä kirjallisessa luovutuksessa esitit esineen ja ohjasit saman esineen kantajalleen."
+    },
+    "practice": {
+      "sv": "Öva på ett annat överlämnande med ett annat föremål.",
+      "fi": "Harjoittele toista luovutusta toisella esineellä."
+    }
+  }
+}

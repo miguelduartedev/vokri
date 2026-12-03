@@ -23,6 +23,7 @@ export const checkpointSchema = z.strictObject({
     })
     .optional(),
   variant: checkpointVariant.optional(),
+  foundationsCounterpart: z.literal('fi-v1').optional(),
   practice: z.literal(true).optional(),
   priceLookup: z.literal(true).optional(),
   disclosed: shortIds.optional(),
@@ -490,6 +491,7 @@ export function enterStep(
   skipped: string[] = [],
   variant?: Checkpoint['variant'],
   practice?: true,
+  foundationsCounterpart?: Checkpoint['foundationsCounterpart'],
 ): Checkpoint {
   const step = lesson.steps.find((s) => s.id === stepId)!;
   const route =
@@ -510,6 +512,7 @@ export function enterStep(
   };
   if (route) cp.variant = route;
   if (practice) cp.practice = true;
+  if (foundationsCounterpart) cp.foundationsCounterpart = foundationsCounterpart;
   if (step.kind === 'checkpoint' && (route || step.facts)) {
     cp.disclosed = (parallelRoute(step, route) ? step.parallel! : step.children).slice(0, child);
   }

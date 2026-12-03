@@ -35,3 +35,9 @@ The pilot covers the Finnish lesson `lesson.hello.i-am-you-are` and the Swedish 
 L03 supplies 2,000 Finnish meanings and translated examples for Swedish, and 2,000 Swedish meanings and translated examples for Finnish. All 550 canonical vocabulary notes have Swedish and Finnish versions. One overlay per catalogue replaces the former global pilot and authored vocabulary overlay precedence. Course-specific encounter prose still uses its own stable occurrence identity. The [machine-readable vocabulary coverage ledger](../curriculum/vocabulary/multilingual-coverage.json) records source revisions, editorial decisions and the prioritised review queue.
 
 Vocabulary translations are AI-assisted with targeted editorial corrections and structural validation. They remain marked `needs_review` and await independent bilingual review. The [L03 handoff](../handoff/unified-vokri/l03-multilingual-vocabulary.md) records verification and the L04–L05 boundary.
+
+## Swedish A1 Foundations presentation
+
+The [L04.1 handoff](../handoff/unified-vokri/l04-1-swedish-a1-foundations-localisation.md) documents presentation coverage for all 46 lessons. The authored overlay identifies lessons, reading blocks, exercises, checkpoint facts and report tasks by stable IDs. Scoped vocabulary additionally identifies the taught form and sense. Existing answer keys, scenario disclosure boundaries and stored learning evidence keep their original contracts.
+
+The optional Foundations checkpoint marker records the Finnish cue-set revision for a new attempt. A missing marker uses the original English counterpart. App Language changes directions and feedback without changing the saved cue. New scoped contextual Review cues are stored with their active Flashcard snapshot. Both are additive fields within SQLite v9 and backup envelope v5.

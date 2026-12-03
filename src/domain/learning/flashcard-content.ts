@@ -10,6 +10,7 @@ export const flashcardSnapshotSchema = z.strictObject({
   target: text,
   meaning: text,
   locale,
+  contextual: z.strictObject({ exerciseId: text, locale: z.literal('fi'), text }).optional(),
   example: z.strictObject({ target: text, meaning: text, locale }).optional(),
 });
 export type FlashcardSnapshot = z.infer<typeof flashcardSnapshotSchema>;

@@ -1,3 +1,5 @@
+import { resolveLesson } from '../domain/course';
+import { authoredFeedbackFor, authoredPresentation } from '../i18n/authored-course';
 import type { Translator } from '@/i18n/messages';
 import { useLocale } from '@/i18n/context';
 import type { ReactNode } from 'react';
@@ -82,10 +84,15 @@ export function ContextualCard({
   const writing = !receipt || (practising && !practice);
   const result = practice?.outcome ?? receipt?.outcome;
   const cue = contextualDisplayCue(prompt, snapshot);
+  const unit = prompt.languageId === 'sv' ? resolveLesson('sv', prompt.exercise.lessonId) : undefined;
+  const presentation = unit && authoredPresentation(unit, locale, 'en')?.exercise(prompt.exercise.id, cue?.locale);
+  const feedback = unit && result && authoredFeedbackFor(unit, prompt.exercise, {
+    outcome: result, raw: practice?.raw ?? receipt?.raw ?? null,
+  }, locale);
   return (
     <>
       <Type variant="title" accessibilityRole="header">
-        {cue ? t('cards.writeDictionaryForm') : emphasis(prompt.exercise.prompt)}
+        {unit && cue ? emphasis(presentation?.instruction ?? prompt.exercise.prompt) : cue ? t('cards.writeDictionaryForm') : emphasis(prompt.exercise.prompt)}
       </Type>
       {cue ? (
         <>
@@ -103,7 +110,7 @@ export function ContextualCard({
           <Type variant="label" accessibilityLiveRegion="polite">
             {practice ? t('cards.supportedPractice') : t('cards.objectiveFeedback')}
           </Type>
-          <Type>{emphasis(result.feedback)}</Type>
+          <Type>{emphasis(feedback ?? result.feedback)}</Type>
           {result.classification !== 'accepted' && <Type>{emphasis(result.model)}</Type>}
           {receipt?.next ? (
             <Type variant="caption">{t('cards.nextProductionReview') + " "}{localDueTime(receipt.next.dueAt, locale)}

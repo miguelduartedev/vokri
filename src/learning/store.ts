@@ -1,3 +1,5 @@
+import { authoredPresentation } from '../i18n/authored-course';
+import { resolveLesson } from '../domain/course';
 import { copyRevisitSnapshot, readFlashcardSnapshot, saveFlashcardSnapshot } from './flashcard-snapshots';
 import { freezeFlashcard } from '../domain/learning/flashcard-content';
 import type { AppLocale } from '../i18n/locale';
@@ -604,14 +606,19 @@ export class LearningStore {
           position,
           direction,
         );
-        if (this.flashcardSnapshotsEnabled) {
-          const item = getVocabularyItem({ languageId: language, wordId });
-          if (item) saveFlashcardSnapshot(this.db, id, { pass: 'first', position }, freezeFlashcard(item, counterpart));
-        }
-        if (this.contextualEnabled && mode === 'review_due') {
-          const ref = { languageId: language, wordId, direction };
-          const baseline = getReviewState(this.db, ref);
-          if (baseline && baseline.dueAt <= timestamp) freezeContextual(this.db, ref, id, position, baseline);
+        const ref = { languageId: language, wordId, direction };
+        const baseline = this.contextualEnabled && mode === 'review_due' ? getReviewState(this.db, ref) : undefined;
+        const prompt = baseline && baseline.dueAt <= timestamp
+          ? freezeContextual(this.db, ref, id, position, baseline) : undefined;
+        const item = this.flashcardSnapshotsEnabled && getVocabularyItem(ref);
+        if (item) {
+          const snapshot = freezeFlashcard(item, counterpart);
+          if (prompt?.languageId === 'sv' && snapshot.locale === 'fi') {
+            const unit = resolveLesson('sv', prompt.exercise.lessonId);
+            const cue = authoredPresentation(unit, 'en', 'en')?.exercise(prompt.exercise.id, 'fi')?.cue;
+            if (cue?.locale === 'fi') snapshot.contextual = { exerciseId: prompt.exercise.id, locale: cue.locale, text: cue.text };
+          }
+          saveFlashcardSnapshot(this.db, id, { pass: 'first', position }, snapshot);
         }
       });
     });

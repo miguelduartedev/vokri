@@ -1,10 +1,11 @@
 import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { inspectDatabase, schemaObjects } from '@/backup/validation';
 import { inspectContextualReview } from '@/backup/contextual-review-validation';
 import { courseLessons, reviewBank } from '@/domain/course';
 import type { LearningLanguage } from '@/domain/languages';
-import { contextualAdmissions, currentContextualPrompt } from '@/domain/learning/contextual-review';
+import { contextualAdmissions, contextualDisplayCue, currentContextualPrompt } from '@/domain/learning/contextual-review';
 import { hour, selectReview } from '@/domain/learning/review';
 import type { Direction } from '@/domain/learning/model';
 import { migrateLearning } from '@/learning/database';
@@ -262,4 +263,22 @@ it('grades the Swedish promotion independently, while leaving its Cards recognit
   expect(store.today('sv').dueWords).toBe(0);
   expect(db.getAllSync('SELECT rating FROM ratings')).toEqual([{ rating: 'Knew It' }, { rating: 'Knew It' }]);
   inspectContextualReview(db);
+});
+
+it('freezes the scoped Finnish handover cue for a new Swedish Review session', () => {
+  teach(sv);
+  ratedDirections('sv', [sv.wordId]);
+  store.startReview('sv', undefined, 'fi');
+  const batch = store.current('sv')!;
+  const card = store.cards(batch.id).find(({ direction }) => direction === 'production')!;
+  const saved = store.contextualReview(batch.id)[0].prompt;
+  const snapshot = store.flashcardSnapshot(batch.id, card);
+  expect(contextualDisplayCue(saved)).toBeUndefined();
+  expect(contextualDisplayCue(saved, snapshot)).toEqual({ locale: 'fi', text: 'tässä' });
+  db.closeSync();
+  open();
+  store.startReview('sv', undefined, 'en');
+  expect(store.current('sv')?.id).toBe(batch.id);
+  expect(contextualDisplayCue(saved, store.flashcardSnapshot(batch.id, card))).toEqual({ locale: 'fi', text: 'tässä' });
+  expect(() => inspectDatabase(db, schemaObjects(db))).not.toThrow();
 });

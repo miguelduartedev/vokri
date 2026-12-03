@@ -70,6 +70,7 @@ export function inspectCourse(db: Reader) {
         a.updatedAt >= 0,
     );
     const cp = checkpointSchema.parse(JSON.parse(a.checkpoint));
+    if (cp.foundationsCounterpart) check(a.languageId === 'sv' && unit.stageId === 'stage.a1-foundations');
     check(lesson.prerequisites.every((id) => previousCompletions.has(a.courseId + '/' + id)));
     const completionKey = a.courseId + '/' + a.lessonId;
     const currentStep = lesson.steps.find((step) => step.id === cp.stepId);

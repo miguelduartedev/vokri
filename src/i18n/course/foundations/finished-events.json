@@ -1,0 +1,2108 @@
+{
+  "editorialStatus": "needs_review",
+  "lessons": {
+    "lesson.finished-events.date-an-event": {
+      "title": {
+        "sv": "Placera en händelse i tiden",
+        "fi": "Kerro, milloin jokin tapahtui"
+      },
+      "objective": {
+        "sv": "Berätta för en vän vad som hände igår och vad som tillhör idag.",
+        "fi": "Kerro ystävälle, mitä eilen tapahtui ja mitä tänään tapahtui."
+      },
+      "completion": {
+        "sv": "Du övade på att dejta och beskrev ett färdigt skift.",
+        "fi": "Harjoittelit deittailua ja kuvaat tehtyä vuoroa."
+      },
+      "nextRetrieval": {
+        "sv": "Återanvänd jobbade i den ändrade planen. Lär dig tre andra tidigare former individuellt i 7.2.",
+        "fi": "Käytä jobbade uudelleen muutetussa suunnitelmassa. Opi kolme muutakin aiempaa muotoa erikseen 7.2."
+      },
+      "blocks": {
+        "step.finished-events.find-the-two-dates": {
+          "find-the-two-dates": {
+            "text": {
+              "sv": "I denna dagbok idag är **12 mars**. **Jag dag** betyder idag, den 12: e. **I går** betyder igår, den 11: e. **I förrgår** betyder i förrgår, den 10: e. **En dag** betyder en dag. Du kan också se **idag** och **igår**.",
+              "fi": "Tässä päiväkirjassa tänään on **12. maaliskuuta**. **I dag** tarkoittaa tänään 12. päivää. **I går** tarkoittaa eilistä, 11. päivää. **I förrgår** tarkoittaa toissapäivänä kymmenettä päivää. **En dag** tarkoittaa päivää. Voit myös katsoa **idagin** ja **igår**."
+            }
+          }
+        },
+        "step.finished-events.one-finished-shift": {
+          "one-finished-shift": {
+            "text": {
+              "sv": "Den 12 mars arbetar talaren nu: **Jag jobbar hemma i dag**. Skiftet den 11 mars är över: **Jag jobbade hemma i går**. I detta par blir *jobbar* **jobbade** för det förflutna. Denna tidigare form kallas också *preterite*. Lär paret med det skift den beskriver.",
+              "fi": "12. maaliskuuta puhuja työskentelee nyt: **Jag jobbar hemma i dag**. Vuoro 11. maaliskuuta on ohi: **Jag jobbade hemma i går**. Tässä parissa *jobbar* muuttuu **jobbade** menneeksi. Tätä aiempaa muotoa kutsutaan myös *preteriitiksi*. Opi pari sen kuvaileman vuoron kanssa."
+            }
+          }
+        },
+        "step.finished-events.yesterday-in-first-position": {
+          "yesterday-in-first-position": {
+            "text": {
+              "sv": "Arkivera raden under dess datum: **I dag | jobbar | jag hemma. I går | jobbade | jag hemma.** Varje tvåordsöppning tar en plats. verbet kommer nästa gång i endera tidsramen.",
+              "fi": "Arkistoi rivi päivämääränsä alle: **I dag | jobbar | jag hemma. I går | jobbade | jag hemma.** Jokainen kahden sanan avaus on yksi paikka. Verbi tulee seuraavaksi kummassa tahansa aikavälissä."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.finished-events.start-from-the-familiar-routine": {
+          "instruction": {
+            "sv": "Du brukar jobba hemma. Ge den välbekanta svenskan ett jobb hemma.",
+            "fi": "Yleensä työskentelet kotona. Anna tutulle ruotsalaiselle kotitöille koti-ilmoitus."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det ger dig den nuvarande rutinen du ska sätta upp i en kalender.",
+              "fi": "Tämä antaa nykyiselle rutiinille kalenterin."
+            },
+            "specific": {
+              "Jag ska jobba hemma": {
+                "sv": "Börja med den nuvarande rutinen.",
+                "fi": "Aloita nykyrutiineista."
+              }
+            }
+          },
+          "cue": {
+            "english": "I work at home",
+            "finnish": "Työskentelen kotona.",
+            "instructionEnglish": "You usually work at home. Give the familiar Swedish the cue statement."
+          },
+          "cueInstruction": {
+            "sv": "Du brukar jobba hemma. Skriv den välbekanta meningen på svenska enligt ledtråden.",
+            "fi": "Työskentelet yleensä kotona. Kirjoita tuttu lause ruotsiksi vihjeen mukaan."
+          }
+        },
+        "ex.finished-events.read-a-dated-caption": {
+          "instruction": {
+            "sv": "Dagboken är öppen den 12 mars. Ett foto är märkt **i förrgår**. Vilket datum ger det?",
+            "fi": "Päiväkirja on avoinna 12. maaliskuuta. Kuvassa on merkintä **i förrgår**. Mikä päivämäärä se antaa?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Den 10 mars antog kommissionen ett förslag till förordning om ändring av förordning (EEG) nr 4064/89 om den gemensamma organisationen av marknaden för bananer.",
+              "fi": "10. maaliskuuta"
+            },
+            "b": {
+              "sv": "Den 11 mars antog kommissionen ett förslag till beslut om att inleda förfarandet.",
+              "fi": "11. maaliskuuta"
+            },
+            "c": {
+              "sv": "Den 12 mars antog kommissionen ett förslag till förordning om ändring av förordning (EEG) nr 4064/89.",
+              "fi": "12. maaliskuuta"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Gå tillbaka två dagar från den 12:e.",
+              "fi": "Palaa kahden päivän päähän 12. päivä."
+            },
+            "notSure": {
+              "sv": "Den 10 mars antog kommissionen ett förslag till förordning om ändring av förordning (EEG) nr 4064/89 om den gemensamma organisationen av marknaden för bananer.",
+              "fi": "10. maaliskuuta"
+            },
+            "specific": {
+              "b": {
+                "sv": "Det var jag går.",
+                "fi": "Se oli går."
+              },
+              "c": {
+                "sv": "Det är jag.",
+                "fi": "Juuri noin."
+              }
+            }
+          }
+        },
+        "ex.finished-events.read-the-day-pass": {
+          "instruction": {
+            "sv": "Centret markerar ett pass **en dag**. Hur länge gäller det?",
+            "fi": "Keskus merkitsee kulkuluvan **en dag**. Kuinka kauan se on voimassa?"
+          },
+          "choices": {
+            "a": {
+              "sv": "En vecka",
+              "fi": "Viikko"
+            },
+            "b": {
+              "sv": "En dag.",
+              "fi": "Yksi päivä"
+            },
+            "c": {
+              "sv": "Endast en kväll",
+              "fi": "Vain yksi ilta"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En dag ger en dag för inträde.",
+              "fi": "En anna yhden päivän sisääntuloaikaa."
+            },
+            "notSure": {
+              "sv": "En dag.",
+              "fi": "Yksi päivä"
+            },
+            "specific": {
+              "a": {
+                "sv": "En vecka är längre.",
+                "fi": "Viikko on pidempi."
+              },
+              "c": {
+                "sv": "En kväll skulle ange en kväll.",
+                "fi": "En kväll tarkentaisi eräänä iltana."
+              }
+            }
+          }
+        },
+        "ex.finished-events.choose-the-finished-shift": {
+          "instruction": {
+            "sv": "Det är den 12 mars. Vilket meddelande rapporterar det avslutade skiftet den 11:e?",
+            "fi": "Mikä viesti raportoi 11. päivä valmistuneesta vuorosta?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Jobbade och i går placera arbetet på föregående dag.",
+              "fi": "Jobbade ja i går sijoittuvat edelliselle päivälle."
+            },
+            "specific": {
+              "a": {
+                "sv": "Det är dagens arbete.",
+                "fi": "Se on tämän päivän työtä."
+              },
+              "b": {
+                "sv": "Det är en avsikt för ikväll.",
+                "fi": "Se on tarkoitus tälle illalle."
+              }
+            }
+          }
+        },
+        "ex.finished-events.move-the-shift-back-a-day": {
+          "instruction": {
+            "sv": "Behåll talaren, aktiviteten och platsen. Ändra datumet från idag till igår och använd den nylärda tidigare formen. Håll personen först.",
+            "fi": "Pidä puhuja, aktiviteetti ja sijainti, vaihda päivämäärä tästä päivästä eiliseen ja käytä vastaopetettua aiempaa muotoa. Pidä henkilö ensin."
+          },
+          "preserve": {
+            "sv": "Behåll personen, arbetet och platsen.",
+            "fi": "Pidä henkilö, työ ja sijainti."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Både dagen och verbet har flyttat tillbaka.",
+              "fi": "Sekä päivä että verbi ovat siirtyneet takaisin."
+            },
+            "specific": {
+              "Jag jobbar hemma i går": {
+                "sv": "Dagen är korrekt. För detta färdiga skift använda jobbade.",
+                "fi": "Päivä on oikea. Tähän valmiiseen vuoroon jobbade."
+              },
+              "Jag jobbade hemma i dag": {
+                "sv": "verbet är förbi. Ändra dagen också.",
+                "fi": "Verbi on ohi, ja päiväkin muuttuu."
+              },
+              "Jag jobbar hemma igår": {
+                "sv": "Dagen är korrekt. För detta färdiga skift använda jobbade.",
+                "fi": "Päivä on oikea. Tähän valmiiseen vuoroon jobbade."
+              },
+              "Jag jobbade hemma idag": {
+                "sv": "verbet är förbi. Ändra dagen också.",
+                "fi": "Verbi on ohi, ja päiväkin muuttuu."
+              }
+            }
+          }
+        },
+        "ex.finished-events.write-todays-label": {
+          "instruction": {
+            "sv": "En kalenderruta markeras som den aktuella dagen. Ge den svenska etiketten betydelse idag.",
+            "fi": "Nykypäivänä korostuu kalenterin neliö. Anna ruotsalaiselle etiketille merkitys."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Detta identifierar den nuvarande dagen.",
+              "fi": "Tämä tunnistaa nykyisen päivän."
+            },
+            "specific": {
+              "I går": {
+                "sv": "Det skulle vara föregående dag.",
+                "fi": "Se olisi edellinen päivä."
+              },
+              "igår": {
+                "sv": "Det skulle vara föregående dag.",
+                "fi": "Se olisi edellinen päivä."
+              }
+            }
+          },
+          "cue": {
+            "english": "today",
+            "finnish": "tänään",
+            "instructionEnglish": "A calendar square is highlighted as the current day. Give the Swedish label meaning the cue."
+          },
+          "cueInstruction": {
+            "sv": "Dagens ruta är markerad i kalendern. Skriv den svenska etiketten enligt ledtråden.",
+            "fi": "Tämä päivä on merkitty kalenteriin. Kirjoita merkintä ruotsiksi vihjeen mukaan."
+          }
+        },
+        "ex.finished-events.send-a-colleagues-recap": {
+          "instruction": {
+            "sv": "Idag är den 8 maj. Livs färdiga hemskift är den 7 maj. Berätta för en vän. Hon arbetade hemma igår. Använd svenska ord för dagen.",
+            "fi": "Tänään on 8. toukokuuta. Livés on tehnyt kotivuoron 7. toukokuuta. Kerro ystävälle, että hän työskenteli kotona eilen. Käytä päivän ruotsinkielisiä sanoja."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Din vän vet vem som jobbade, var och vilken dag.",
+              "fi": "Ystäväsi tietää, kuka teki töitä, missä ja minä päivänä."
+            },
+            "specific": {
+              "Hon jobbar hemma i går": {
+                "sv": "Dagen är klar. Använd jobbade för det färdiga skiftet.",
+                "fi": "Päivä on selvä. Käytä loppuunmyytyä vuoroa jobbade."
+              },
+              "Jag jobbade": {
+                "sv": "Det förändrar arbetaren.",
+                "fi": "Se muuttaa työntekijää."
+              },
+              "Hon jobbar hemma igår": {
+                "sv": "Dagen är klar. Använd jobbade för det färdiga skiftet.",
+                "fi": "Päivä on selvä. Käytä loppuunmyytyä vuoroa jobbade."
+              }
+            }
+          },
+          "cue": {
+            "english": "She worked at home yesterday",
+            "finnish": "Hän työskenteli eilen kotona.",
+            "instructionEnglish": "Today is 8 May. Liv’s completed home shift is on 7 May. Tell a friend the cue. Use Swedish words for the day."
+          },
+          "cueInstruction": {
+            "sv": "I dag är det den 8 maj. Liv jobbade hemma den 7 maj, och passet är över. Skriv meddelandet i ledtråden. Skriv tidsordet på svenska.",
+            "fi": "Tänään on 8. toukokuuta. Liv työskenteli kotona 7. toukokuuta, ja vuoro on päättynyt. Kirjoita vihjeen mukainen viesti ruotsiksi ja käytä ruotsinkielistä ajan ilmausta."
+          }
+        },
+        "ex.finished-events.guide-the-dated-entry": {
+          "instruction": {
+            "sv": "Grupp arbetaren avslutade skift under igår. Tidsuttrycket rör sig som en bricka.",
+            "fi": "Työläisten ryhmä teki työvuoron eilen. Aikailmaisu liikkuu yhtenä laatana."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "[I går ] [ jobbade] [hon] håller det nya verbet intill datumet.",
+              "fi": "[I går ] [ jobbade ] [hon] pitää uuden verbin ajankohdan rinnalla."
+            },
+            "other": {
+              "sv": "I går hon jobbade → Efter hela datumgruppen, placera jobbade före hon.",
+              "fi": "I går hon jobbade → Aseta jobbade koko treffiryhmän jälkeen ennen hondia."
+            }
+          }
+        },
+        "ex.finished-events.date-your-own-evening-shift": {
+          "instruction": {
+            "sv": "Din personliga logg ger **i går · klockan sju** för igår kväll skift. Det var hemma. Fil bara det faktum att du arbetade hemma. Börja med **I går**.",
+            "fi": "Henkilökohtainen lokikirjasi antaa **i går · klockan sju** eiliselle iltavuorolle. Se oli kotona. Tiedosto vain siitä, että työskentelit kotona. Aloita **I går**."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den daterade posten registrerar det fullbordade arbetet.",
+              "fi": "Päivätty merkintä kirjaa valmistuneen teoksen."
+            },
+            "specific": {
+              "Jag jobbade hemma i går": {
+                "sv": "Det här ger händelsen exakt. Börja posten med datumet.",
+                "fi": "Tämä antaa tapahtuman tarkasti. Aloita tämä merkintä päivämäärällä."
+              },
+              "I går jag jobbade hemma": {
+                "sv": "Använd [I går ] [ jobbade] [jag].",
+                "fi": "Käytä [I går ] [ jobbade ] [jag]."
+              },
+              "Jag jobbade hemma igår": {
+                "sv": "Det här ger händelsen exakt. Börja posten med datumet.",
+                "fi": "Tämä antaa tapahtuman tarkasti. Aloita tämä merkintä päivämäärällä."
+              },
+              "igår jag jobbade hemma": {
+                "sv": "Använd [I går ] [ jobbade] [jag].",
+                "fi": "Käytä [I går ] [ jobbade ] [jag]."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.finished-events.find-the-two-dates": {
+          "[\"sv-igar-6772e224\",\"i går\",\"yesterday\"]": {
+            "sv": "igår",
+            "fi": "eilen"
+          },
+          "[\"sv-idag-dd2154a6\",\"i dag\",\"today\"]": {
+            "sv": "idag",
+            "fi": "tänään"
+          },
+          "[\"sv-forrgar-99545ba1\",\"i förrgår\",\"the day before yesterday\"]": {
+            "sv": "i förrgår",
+            "fi": "toissapäivänä"
+          },
+          "[\"sv-dag-a5baa8fe\",\"en dag\",\"day on a calendar\"]": {
+            "sv": "dag i en kalender",
+            "fi": "päivä kalenterissa"
+          }
+        },
+        "step.finished-events.one-finished-shift": {
+          "[\"grammar.report-a-completed-event\",\"Jag jobbar. / Jag jobbade.\",\"I work. / I worked.\"]": {
+            "sv": "Jag jobbar.",
+            "fi": "Olen töissä."
+          },
+          "[\"sv-jobba-c1819b20\",\"jobbade\",\"to work, at one's job\"]": {
+            "sv": "för att arbeta, på sitt jobb",
+            "fi": "Töihin, omaan työhön"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.finished-events.say-what-happened": {
+      "title": {
+        "sv": "Berätta vad som hände.",
+        "fi": "Kerro, mitä tapahtui"
+      },
+      "objective": {
+        "sv": "Fråga om gårdagen och svara med en exakt detalj om en färdig kväll.",
+        "fi": "Kysy eilisestä ja vastaa tarkalla yksityiskohdalla valmiista illasta."
+      },
+      "completion": {
+        "sv": "Du övade på att fråga vad som hände och svara med en tidigare form.",
+        "fi": "Harjoititte kysymistä ja vastaamista aiemmalla lomakkeella."
+      },
+      "nextRetrieval": {
+        "sv": "Använd såg och var för att separera en plan från ett resultat i 7.4–5. Scenkontrollen i Enhet 9 återgår till dessa verbpar.",
+        "fi": "Såg ja var erottavat suunnitelman tuloksesta 7.4.–5. Yksikön 9 näyttämötarkastus palaa näihin verbipareihin."
+      },
+      "blocks": {
+        "step.finished-events.ask-about-the-activity": {
+          "ask-about-the-activity": {
+            "text": {
+              "sv": "**Vad gör du nu?** betyder på vilket sätt gör du nu? (*nu* betyder \"nu\" här). **Vad gjorde du i går?** frågar och vad gjorde du igår? och lär dig **gör → gjorde** som ett par. Frågan har en handling, sedan personen: **Vad | gjorde | du …?**",
+              "fi": "**Vad gör du nu?** tarkoittaa \"mitä teet nyt?\" (*nu* tarkoittaa \"nyt\" täällä). **Vad gjorde du i går?** kysyy \"Mitä teit eilen?\" Opi **gör → gjorde** parina. Kysymyksessä on toimintaa, sitten henkilö: **Vad | gjorde | du …?**"
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Vad gör du nu?** means {{901}} (*nu* means {{902}} here). **Vad gjorde du i går?** asks {{903}} Learn **gör → gjorde** as a pair. The question has an action, then the person: **Vad | gjorde | du …?**",
+                "sv": "**Vad gör du nu?** betyder {{901}} (*nu betyder {{902}} här). **Vad gjorde du i går?** frågar {{903}} Lär **gör → gjorde** som ett par. Frågan har en handling, sedan personen: **Vad | gjorde | du …?**",
+                "fi": "**Vad gör du nu?** tarkoittaa {{901}} (*nu* tarkoittaa {{902}} tässä). **Vad gjorde du i går?** kysyy {{903}} Opi **gör → gjorde** parina. Kysymyksessä on toimintaa, sitten henkilö: **Vad | gjorde | du …?**"
+              },
+              "counterparts": {
+                "901": {
+                  "en": "What are you doing now?",
+                  "fi": "Mitä sinä nyt teet?"
+                },
+                "902": {
+                  "en": "now",
+                  "fi": "nyt"
+                },
+                "903": {
+                  "en": "What did you do yesterday?",
+                  "fi": "Mitä teit eilen?"
+                }
+              }
+            }
+          }
+        },
+        "step.finished-events.watching-now-or-then": {
+          "watching-now-or-then": {
+            "text": {
+              "sv": "En biograf stub är **en biljett**, en biljett. Ägande en berättar lite om vad som faktiskt hände. I ett live meddelande, **Jag ser en film** betyder att jag tittar på en film. Efteråt, **Jag såg en film** betyder \"Jag såg en film. Du använde *se* i en plan. Nu öva **ser → såg**. Stämpeln **en dag** betyder att biljetten är giltig för en dag.",
+              "fi": "Elokuvan kanta on **en biljett**, lippu. Omistaminen kertoo vain vähän siitä, mitä todellisuudessa tapahtui. Suorassa viestissä **Jag ser en film** tarkoittaa, että katsomme elokuvaa. Myöhemmin **Jag såg en film** tarkoittaa, että katsoin elokuvan. Käytit *se*:tä suunnitelmassa. Nyt harjoittelet **ser → såg**. Leima **en dag** tarkoittaa, että lippu on voimassa yhden päivän."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "A cinema stub is **en biljett**, a ticket. Owning one tells you little about what actually happened. In a live message, **Jag ser en film** means {{901}} . Afterwards, **Jag såg en film** means {{902}} . You used *se* in a plan. Now practise **ser → såg**. The stamp **en dag** means the ticket is valid for one day.",
+                "sv": "En filmstub är **en biljett**, en biljett. Att äga en berättar lite om vad som faktiskt hände. I ett livemeddelande betyder **Jag ser en film** {{901}} . Efteråt betyder **Jag såg en film** {{902}} . Du använde *se* i en plan. Nu öva **ser → såg**. Stämpeln **en dag** betyder att biljetten gäller för en dag.",
+                "fi": "Elokuvan kanta on **en biljett**, lippu. Omistaja kertoo vain vähän siitä, mitä todellisuudessa tapahtui. Suorassa viestissä **Jag ser en film** tarkoittaa {{901}} . Myöhemmin **Jag såg en film** tarkoittaa {{902}} . Käytit *se*:aa suunnitelmassa. Harjoittele nyt **ser → såg**. Leima **en dag** tarkoittaa, että lippu on voimassa yhden päivän."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "I’m watching a film",
+                  "fi": "Minä katson elokuvaa."
+                },
+                "902": {
+                  "en": "I watched a film",
+                  "fi": "Katsoin elokuvan"
+                }
+              }
+            }
+          }
+        },
+        "step.finished-events.at-home-now-or-then": {
+          "at-home-now-or-then": {
+            "text": {
+              "sv": "**Lo är hemma** betyder att och Lo är hemma. **Lo var hemma** betyder och \"Lo\" var hemma. Lär dig **är → var** för denna förändring. Läs **Var bor du?** som \"Vart bor du?\" Här *var* frågar efter en plats. I **Jag var hemma** samma stavning levererar det förflutna av *är*.",
+              "fi": "**Lo är hemma** tarkoittaa, että Lo on kotona. **Lo var hemma** tarkoittaa, että Lo oli kotonaan. Opi **är → var** tähän muutokseen. Lue **Var bor du?** missä asut? *var* kysyy paikkaa. **Jag var hemma** samassa kirjoitusasussa *är*."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Lo är hemma** means {{901}} . **Lo var hemma** means {{902}} . Learn **är → var** for this change. Read **Var bor du?** as {{903}} Here *var* asks for a place. In **Jag var hemma** the same spelling supplies the past of *är*.",
+                "sv": "**Lo är hemma** betyder {{901}} . **Lo var hemma** betyder {{902}} . Lär dig **är → var** för denna förändring. Läs **Var bor du?** som {{903}} Här *var* ber om en plats. I **Jag var hemma** samma stavning levererar det förflutna av *är*.",
+                "fi": "**Lo är hemma** tarkoittaa {{901}} . **Lo var hemma** tarkoittaa {{902}} . Opi **är → var** tähän muutokseen. Lue **Var bor du?** kuten {{903}} tässä *var* pyytää paikkaa. **Jag var hemma** tarkoittaa samaa kirjoitustapaa kuin *är*."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "Lo is at home",
+                  "fi": "Lo on kotona"
+                },
+                "902": {
+                  "en": "Lo was at home",
+                  "fi": "Lo oli kotona"
+                },
+                "903": {
+                  "en": "Where do you live?",
+                  "fi": "Missä asut?"
+                }
+              }
+            }
+          }
+        },
+        "step.finished-events.a-recent-event": {
+          "a-recent-event": {
+            "text": {
+              "sv": "**Jag såg en film nyss** betyder att jag såg en film just nu. **Nyss** uttrycker det strax före meddelandet. **I går kväll** betyder \"yesterday evening\". I denna tid uttryck använda **kväll** utan *en*.",
+              "fi": "**Jag såg en film nyss** tarkoittaa, että katsoin juuri elokuvan. **Nyss** esittää sen vähän ennen viestiä. **I går kväll** tarkoittaa eilisiltaa. Tässä ajassa ilmaus käyttää **kväll** ilman *en*."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Jag såg en film nyss** means {{901}} . **Nyss** puts it shortly before the message. **I går kväll** means {{902}} . In this time expression use **kväll** without *en*.",
+                "sv": "**Jag såg en film nyss** betyder {{901}} . **Nyss** uttrycker det strax före meddelandet. **I går kväll** betyder {{902}} . I denna tid används **kväll** utan *en*.",
+                "fi": "**Jag såg en film nyss** tarkoittaa {{901}} . **Nyss** esittää sen vähän ennen viestiä. **I går kväll** tarkoittaa {{902}} . Tässä ajassa käytetään **kväll** ilman *en*."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "I watched a film just now",
+                  "fi": "Katsoin juuri elokuvan."
+                },
+                "902": {
+                  "en": "yesterday evening",
+                  "fi": "Eilisiltana"
+                }
+              }
+            }
+          }
+        },
+        "step.finished-events.hear-a-finished-evening": {
+          "hear-a-finished-evening": {
+            "text": {
+              "sv": "När du senare hör **ser** och **såg**, lyssna på vokalen samt slutet av ordet. Med **gör** och **gjorde**, lyssna på rytmen i hela verbet. Du kan svara på dagboksfrågorna från de skriftliga fakta i dag.",
+              "fi": "Kun kuulet myöhemmin **ser** ja **såg**, kuuntele vokaalia sekä sanan loppua. **gör** ja **gjorde** kanssa kuuntele koko verbin rytmiä. Tänään voit vastata päiväkirjakysymyksiin kirjallisista tosiasioista."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.finished-events.understand-the-first-question": {
+          "instruction": {
+            "sv": "En vän texter **Vad gjorde du i går?** Vilken typ av svar skulle hjälpa?",
+            "fi": "Ystävän tekstit **Vad gjorde du i går?** Millainen vastaus auttaisi?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Ett förslag till morgondagen",
+              "fi": "Ehdotus huomiseksi"
+            },
+            "b": {
+              "sv": "Aktiviteten du gjorde igår.",
+              "fi": "Eilinen aktiviteettisi"
+            },
+            "c": {
+              "sv": "Din nuvarande adress",
+              "fi": "Nykyinen osoitteenne"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Gjorde frågar om den fullbordade aktiviteten.",
+              "fi": "Gjorde kysyy valmistuneesta toiminnasta."
+            },
+            "notSure": {
+              "sv": "Aktiviteten du gjorde igår.",
+              "fi": "Eilinen aktiviteettisi"
+            },
+            "specific": {
+              "a": {
+                "sv": "Det skulle vara en framtidsplan.",
+                "fi": "Se olisi tulevaisuuden suunnitelma."
+              },
+              "c": {
+                "sv": "En hemadress skulle svara på en annan fråga.",
+                "fi": "Kotiosoite vastaisi eri kysymykseen."
+              }
+            }
+          }
+        },
+        "ex.finished-events.ask-about-a-finished-day": {
+          "instruction": {
+            "sv": "Håll frågan ord och den andra personen. Ändra frågan om nu till en fråga om gårdagen. Här nu betyder nu Nu.",
+            "fi": "Pidä kysymyssana ja toinen henkilö. Muuta kysymys tästä eiliseen kysymykseen."
+          },
+          "preserve": {
+            "sv": "Fråga om samma person och aktivitet.",
+            "fi": "Kysy samaa henkilöä ja toimintaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Gjorde och jag går ställde frågan i det förflutna.",
+              "fi": "Gjorde ja minä går esitimme kysymyksen aiemmin."
+            },
+            "specific": {
+              "Vad gör du i går": {
+                "sv": "Du har ändrat tiden. Använd gjorde för att fråga om den avslutade dagen.",
+                "fi": "Olet vaihtanut aikaa. Kysy loppupäivästä gjordilla."
+              },
+              "Vad gör du igår": {
+                "sv": "Du har ändrat tiden. Använd gjorde för att fråga om den avslutade dagen.",
+                "fi": "Olet vaihtanut aikaa. Kysy loppupäivästä gjordilla."
+              }
+            }
+          }
+        },
+        "ex.finished-events.ask-what-is-happening": {
+          "instruction": {
+            "sv": "Din vän är online just nu. Fyll i den svenska frågan om deras nuvarande verksamhet: **Vad ___ du nu?**",
+            "fi": "Ystäväsi on verkossa juuri nyt. Täydennä Ruotsin kysymys heidän nykyisestä toiminnastaan: **Vad ___ du nu?**"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Gör frågar vad som händer nu.",
+              "fi": "Gör kysyy, mitä nyt tapahtuu."
+            },
+            "specific": {
+              "Gjorde": {
+                "sv": "Det skulle fråga vad de gjorde.",
+                "fi": "Se kysyisi, mitä he tekivät."
+              },
+              "Gor": {
+                "sv": "Behåll Ö.",
+                "fi": "Pidä ö."
+              }
+            }
+          }
+        },
+        "ex.finished-events.read-the-cinema-evidence": {
+          "instruction": {
+            "sv": "På ett bord finns **en biljett** och en väns meddelande **Jag såg en film**. Vad är på bordet, och vad visar att personen tittade på filmen?",
+            "fi": "Pöydällä on **en biljett** ja kaveriviesti **Jag såg en film**. Mitä pöydällä on, ja mikä vahvistaa, että henkilö katsoi elokuvan?"
+          },
+          "choices": {
+            "a": {
+              "sv": "En biljett som bevisar att de såg filmen.",
+              "fi": "Lippu, joka todistaa heidän katsoneen elokuvan."
+            },
+            "b": {
+              "sv": "En biljett, med den färdiga händelsen rapporterad av meddelandet",
+              "fi": "Lippu, jossa viestissä ilmoitettu tapahtuma"
+            },
+            "c": {
+              "sv": "En tidtabell, med den färdiga händelsen rapporterad av meddelandet",
+              "fi": "Aikataulu ja viestin raportoima loppuun käsitelty tapahtuma"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En biljett nämner en biljett. Såg rapporterar att han såg på som en händelse som hände.",
+              "fi": "En biljett nimeää lipun. Såg raportoi katsomisesta tapahtumana, joka tapahtui."
+            },
+            "notSure": {
+              "sv": "En biljett, med den färdiga händelsen rapporterad av meddelandet",
+              "fi": "Lippu, jossa viestissä ilmoitettu tapahtuma"
+            },
+            "specific": {
+              "a": {
+                "sv": "Du identifierade biljetten, den kan bli oanvänd.",
+                "fi": "Tunnistit lipun, se voi jäädä käyttämättä."
+              },
+              "c": {
+                "sv": "Meddelandet ger den färdiga händelsen. En biljett namn en biljett.",
+                "fi": "Viesti antaa valmiin tapahtuman. En biljett nimeää lipun."
+              }
+            }
+          }
+        },
+        "ex.finished-events.caption-a-live-screening": {
+          "instruction": {
+            "sv": "En vän frågar vad du gör medan filmen är på. Fyll i **Jag ___ en film** med den nuvarande formen av påse.",
+            "fi": "Ystävä kysyy, mitä olet tekemässä elokuvan aikana. Täydennä **Jag ___ en film** nykyisellä tavalla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ser ger aktiviteten pågående. Du kan stanna här innan du tittar på var någon var.",
+              "fi": "Voit pysähtyä tähän ennen kuin katsot, missä joku oli."
+            },
+            "specific": {
+              "Se": {
+                "sv": "Det är grundåtgärden i Ska se.",
+                "fi": "Tämä on ska se -tukikohdan toimintaa."
+              },
+              "Såg": {
+                "sv": "Det placerar det i det förflutna.",
+                "fi": "Se jättää sen menneisyyteen."
+              }
+            }
+          },
+          "cue": {
+            "english": "watch",
+            "finnish": "katsoa",
+            "instructionEnglish": "A friend asks what you are doing while the film is on. Complete **Jag ___ en film** with the present form of the cue."
+          },
+          "cueInstruction": {
+            "sv": "En vän frågar vad du gör medan filmen pågår. Fyll i **Jag ___ en film** med verbet i presens. Använd ledtråden.",
+            "fi": "Ystävä kysyy, mitä teet elokuvan aikana. Täydennä **Jag ___ en film** vihjeen verbin preesensmuodolla."
+          }
+        },
+        "ex.finished-events.separate-the-two-vars": {
+          "instruction": {
+            "sv": "Läs båda meddelandena i ordning: **Var bor du? Jag var hemma.** Vad gör var i varje?",
+            "fi": "Lue molemmat viestit järjestyksessä: **Var bor du? Jag var hemma.** Mitä var tekee kussakin?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Frågar var, sedan berättar var någon var",
+              "fi": "Kysyy missä, sitten kertoo missä joku oli"
+            },
+            "b": {
+              "sv": "Berättar var någon var båda gångerna",
+              "fi": "Kertoo, missä joku oli molemmilla kerroilla"
+            },
+            "c": {
+              "sv": "Frågar var båda gångerna",
+              "fi": "Kysyy kummaltakin kerralta:"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den första var frågar efter en plats. Den andra var levererar det förflutna av är.",
+              "fi": "Ensimmäinen var pyytää paikkaa, toinen var toimittaa ärin menneen."
+            },
+            "notSure": {
+              "sv": "Frågar var, sedan berättar var någon var",
+              "fi": "Kysyy missä, sitten kertoo missä joku oli"
+            },
+            "specific": {
+              "b": {
+                "sv": "Var bor du? frågar var någon bor.",
+                "fi": "Var bor du? kysyy, missä joku asuu."
+              },
+              "c": {
+                "sv": "Jag var hemma rapporterar en tidigare plats.",
+                "fi": "Jag var hemma raportoi aiemmasta sijainnista."
+              }
+            }
+          }
+        },
+        "ex.finished-events.tell-where-lo-was": {
+          "instruction": {
+            "sv": "Håll Lo och platsen. Ändra denna rapport till det förflutna, för gårdagens avslutade kväll.",
+            "fi": "Pidä Lo ja sijainti. Vaihda tämä raportti menneeseen, sillä eilisillat ovat päättyneet."
+          },
+          "preserve": {
+            "sv": "Håll Lo och platsen.",
+            "fi": "Pidä Lo ja paikka."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Var platser Lo hemma vid den tidigare tiden.",
+              "fi": "Var sijoittaa Lon kotiin aiemmin."
+            },
+            "specific": {
+              "Lo var bor": {
+                "sv": "Använd verbet var med platsen.",
+                "fi": "Käytä verbiä var sijainnissa."
+              },
+              "Lo är hemma": {
+                "sv": "Det visar nutiden.",
+                "fi": "Tämä kertoo nykyhetkestä."
+              }
+            }
+          }
+        },
+        "ex.finished-events.which-event-just-ended": {
+          "instruction": {
+            "sv": "En vän säger **Jag såg en film i går kväll**. En annan säger **Jag såg en film nyss**. Vem har just avslutat?",
+            "fi": "Yksi ystävä sanoo **Jag såg en film i går kväll**. Toinen sanoo **Jag såg en film nyss**. Kuka on vasta lopettanut?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Den första vännen",
+              "fi": "Ensimmäinen ystävä"
+            },
+            "b": {
+              "sv": "Den andra vännen",
+              "fi": "Toinen ystävä"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nyss placerar evenemanget strax före meddelandet.",
+              "fi": "Nyyss järjestää tapahtuman hieman ennen viestiä."
+            },
+            "notSure": {
+              "sv": "Den andra vännen",
+              "fi": "Toinen ystävä"
+            },
+            "specific": {
+              "a": {
+                "sv": "I går kväll placerar den igår kväll.",
+                "fi": "går kväll paikkasi sen eilen illalla."
+              }
+            }
+          }
+        },
+        "ex.finished-events.find-the-missing-time-word": {
+          "instruction": {
+            "sv": "Du vet att filmen var igår kväll. Avsluta tidsuttrycket **i går ___** med ordet för kväll.",
+            "fi": "Tiedät, että elokuva oli eilen illalla. Päätä aikasana **i går ___** sanalla illaksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "I går kväll ger delen av gårdagen.",
+              "fi": "I går kväll antaa eilisen osan."
+            },
+            "specific": {
+              "En kväll": {
+                "sv": "I detta uttryck använder man bara kväll.",
+                "fi": "Tässä ilmaisussa käytetään paljaalla kväll:llä."
+              }
+            }
+          }
+        },
+        "ex.finished-events.ask-the-projectionist": {
+          "instruction": {
+            "sv": "Det var igår, fråga projektorn vad de gjorde i går.",
+            "fi": "Kysy projisoijalta suoraan, mitä he tekivät eilen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nu kan de berätta vad de faktiskt gjorde.",
+              "fi": "He voivat nyt kertoa, mitä he todellisuudessa tekivät."
+            },
+            "specific": {
+              "Vad gör du nu": {
+                "sv": "Det frågar jag om nu.",
+                "fi": "Se kysyy nyt."
+              },
+              "Gjorde du": {
+                "sv": "Fråga efter aktiviteten med vad.",
+                "fi": "Kysy aktiviteettia vasikan kanssa."
+              }
+            }
+          }
+        },
+        "ex.finished-events.locate-the-absent-friend": {
+          "instruction": {
+            "sv": "Din vän Mira stannade hemma igår. Någon frågar var Mira var. Svara med hennes namn och ett komplett svenskt uttalande.",
+            "fi": "Ystäväsi Mira oli eilen kotona, ja joku kysyi, missä Mira oli. Vastaa hänen nimellään ja täydellisellä ruotsalaisella lausunnolla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Svaret lokaliserar Mira vid den aktuella tidpunkten.",
+              "fi": "Vastaus paikantaa Miran kyseisellä hetkellä."
+            },
+            "specific": {
+              "Var bor Mira": {
+                "sv": "Det frågar var hon bor.",
+                "fi": "Se kysyy, missä hän asuu."
+              },
+              "Mira är hemma": {
+                "sv": "Använd var för den färdiga kvällen.",
+                "fi": "Käytä loppuillan varia."
+              }
+            }
+          }
+        },
+        "ex.finished-events.reply-after-a-film": {
+          "instruction": {
+            "sv": "Idag är söndag. På lördag kväll såg du en film från början till slut. En vän frågar vad du gjorde. Svara i den första personen med den undervisade tidigare form för att titta.",
+            "fi": "Tänään on sunnuntai. Lauantai-iltana katsoit elokuvan alusta loppuun. Ystävä kysyy, mitä teit. Vastaa ensimmäisessä henkilössä opetettuun aiempaan muotoon katsomista varten."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ditt svar berättar för din vän vad som hände.",
+              "fi": "Vastauksesi kertoo ystävällesi, mitä tapahtui."
+            },
+            "specific": {
+              "Jag ska se en film": {
+                "sv": "Det ger en plan.",
+                "fi": "Siinä on suunnitelma."
+              },
+              "Jag ser en film": {
+                "sv": "För den färdiga screeningen, använd såg.",
+                "fi": "Valmis seulonta, käytä såg."
+              },
+              "Sag": {
+                "sv": "Håll å i såg.",
+                "fi": "Pidä å såg."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.finished-events.ask-about-the-activity": {
+          "[\"phrase.ask-what-someone-did\",\"Vad gjorde du i går?\",\"What did you do yesterday?\"]": {
+            "sv": "Vad gjorde du igår?",
+            "fi": "Mitä teit eilen?"
+          },
+          "[\"sv-gora-e132b6a9\",\"gör\",\"to do an activity\"]": {
+            "sv": "för att utföra en verksamhet",
+            "fi": "aktiviteettiin"
+          },
+          "[\"sv-gora-e132b6a9\",\"gjorde\",\"to do an activity\"]": {
+            "sv": "för att utföra en verksamhet",
+            "fi": "aktiviteettiin"
+          }
+        },
+        "step.finished-events.watching-now-or-then": {
+          "[\"sv-biljett-6072b47d\",\"en biljett\",\"ticket to an event\"]": {
+            "sv": "biljett till ett evenemang",
+            "fi": "lippu tapahtumaan"
+          },
+          "[\"sv-se-1741e600\",\"ser\",\"to see or watch a film\"]": {
+            "sv": "för att se eller se en film",
+            "fi": "elokuvan näkemiseen tai katsomiseen"
+          },
+          "[\"sv-se-1741e600\",\"såg\",\"to see or watch a film\"]": {
+            "sv": "för att se eller se en film",
+            "fi": "elokuvan näkemiseen tai katsomiseen"
+          }
+        },
+        "step.finished-events.at-home-now-or-then": {
+          "[\"grammar.locate-a-person-in-the-past\",\"Lo är hemma. / Lo var hemma.\",\"Lo is at home. / Lo was at home.\"]": {
+            "sv": "Lo är hemma.",
+            "fi": "Lo on kotona."
+          },
+          "[\"sv-vara-a02d9458\",\"var\",\"to be, identifying a person or describing their state\"]": {
+            "sv": "vara, identifiera en person eller beskriva deras tillstånd",
+            "fi": "ollakseen, tunnistaakseen henkilön tai kuvatakseen hänen tilaansa"
+          }
+        },
+        "step.finished-events.a-recent-event": {
+          "[\"sv-nyss-ee56e85a\",\"nyss\",\"just now, shortly before speaking\"]": {
+            "sv": "just nu, strax innan jag talar",
+            "fi": "juuri nyt, vähän ennen puhetta"
+          },
+          "[\"sv-kvall-156bfd99\",\"kväll\",\"evening\"]": {
+            "sv": "kväll",
+            "fi": "ilta"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.finished-events.describe-a-former-habit": {
+      "title": {
+        "sv": "Beskriv en tidigare rutin",
+        "fi": "Kuvaile entinen rutiini"
+      },
+      "objective": {
+        "sv": "Hjälp en gammal bekant att skilja ditt tidigare hem från det nuvarande.",
+        "fi": "Auta vanhaa tuttua erottamaan aiempi kotisi tai rutiinisi nykyisestä."
+      },
+      "completion": {
+        "sv": "Du tränade kontrastera ett tidigare hem eller rutin med nuet.",
+        "fi": "Harjoititte aiemman kodin tai rutiinin vertaamista nykyhetkeen."
+      },
+      "nextRetrieval": {
+        "sv": "Jämför den vanliga situationen med en engångsförändring på 7,5 och se över en profil före och efter i Enhet 9.",
+        "fi": "Vertaa tavallista tilannetta kertamuutokseen 7,5:ssä, ja tarkista sitten yksikön 9 profiili ennen ja jälkeen -profiili."
+      },
+      "blocks": {
+        "step.finished-events.then-and-now": {
+          "then-and-now": {
+            "text": {
+              "sv": "En vän har flyttat. **Förut** pekar på en tidigare period; **nu** betyder nu. **Jag bor i Lund** är det nuvarande hemmet. **Jag bodde i Gävle** ger ett tidigare hem. Lär dig **bor → bodde** med den plats det beskriver.",
+              "fi": "Ystävä on muuttanut. **Förut** viittaa aiempaan ajanjaksoon; **nu** tarkoittaa nykykotia. **Jag bor i Lund** on nykyinen koti. **Jag bodde i Gävle** antaa aikaisemman kodin. Opi **bor → bodde** kuvaamallaan paikalla."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "A friend has moved. **Förut** points to an earlier period; **nu** means {{901}} . **Jag bor i Lund** is the current home. **Jag bodde i Gävle** gives an earlier home. Learn **bor → bodde** with the place it describes.",
+                "sv": "En vän har flyttat. **Förut** pekar på en tidigare period; **nu** betyder {{901}} . **Jag bor i Lund** är det nuvarande hemmet. **Jag bodde i Gävle** ger ett tidigare hem. Lär dig **bor → bodde** med den plats den beskriver.",
+                "fi": "Ystävä on muuttanut. **Förut** viittaa aiempaan ajanjaksoon; **nu** tarkoittaa {{901}} . **Jag bor i Lund** on nykyinen koti. **Jag bodde i Gävle** antaa aikaisemman kodin. Opi **bor → bodde** kuvailemallaan paikalla."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "now",
+                  "fi": "nyt"
+                }
+              }
+            }
+          }
+        },
+        "step.finished-events.compare-two-homes": {
+          "compare-two-homes": {
+            "text": {
+              "sv": "**Förut bodde jag i Gävle. Nu bor jag i Lund.** Den första raden ser tillbaka; den andra placerar dig nu. Engelska kan säga “I used to live in Gävle”. På svenska, den tidigare perioden och det tidigare verbet fungerar tillsammans.",
+              "fi": "**Förut bodde jag i Gävle. Nu bor jag i Lund.** Ensimmäinen rivi katsoo taakseen, toinen sija nyt. Englanti voisi sanoa “I used to live in Gävle”. Ruotsalainen, aiempi aikakausi ja mennyt verbi toimivat yhdessä."
+            }
+          }
+        },
+        "step.finished-events.two-older-time-labels": {
+          "two-older-time-labels": {
+            "text": {
+              "sv": "**Tidigare jobbade jag ofta hemma** betyder att jag ofta arbetade hemma tidigare. **Förr bodde jag i Lund** betyder att jag bodde i Lund i det förflutna. Läs båda som ser tillbaka i dessa konton.",
+              "fi": "**Tidigare jobbade jag ofta hemma** tarkoittaa, että olen työskennellyt usein kotona aiemmin. **Förr bodde jag i Lund** tarkoittaa, että olen asunut Lundissa aiemmin. Lue molemmat muistellen näitä tilejä."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Tidigare jobbade jag ofta hemma** means {{901}} . **Förr bodde jag i Lund** means {{902}} . Read both as looking back in these accounts.",
+                "sv": "**Tidigare jobbade jag ofta hemma** betyder {{901}} . **Förr bodde jag i Lund** betyder {{902}} . Läs båda som ser tillbaka i dessa konton.",
+                "fi": "**Tidigare jobbade jag ofta hemma** tarkoittaa {{901}} . **Förr bodde jag i Lund** tarkoittaa {{902}} . Lue molemmat muistelemalla näitä tilejä."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "I often worked at home earlier",
+                  "fi": "Tein usein töitä kotona aiemmin"
+                },
+                "902": {
+                  "en": "I lived in Lund in the past",
+                  "fi": "Asuin Lundissa aiemmin"
+                }
+              }
+            }
+          }
+        },
+        "step.finished-events.give-an-old-routine": {
+          "give-an-old-routine": {
+            "text": {
+              "sv": "**Förut jobbade jag ofta på kvällen. Nu jobbar jag på morgonen.** Jag arbetade ofta på kvällen innan. Nu arbetar jag på morgonen. **Jag går till jobbet nu** Dagboksbilden är markerad. **en morgon** Det betyder en morgon.",
+              "fi": "**Förut jobbade jag ofta på kvällen. Nu jobbar jag på morgonen.** Työskentelin usein edellisenä iltana. Nyt työskentelen aamulla. Voit myös käyttää henkilöä ensin: **Jag går till jobbet nu** (kävelen nyt töihin). Päiväkirjassa on merkintä **en morgon** tarkoittaa aamuisin."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Förut jobbade jag ofta på kvällen. Nu jobbar jag på morgonen.** {{901}} You can also use the person first: **Jag går till jobbet nu** ( {{902}} ). The diary picture marked **en morgon** means {{903}} .",
+                "sv": "**Förut jobbade jag ofta på kvällen. Nu jobbar jag på morgonen.** {{901}} Du kan också använda personen först: **Jag går till jobbet nu** ( {{902}} ). Dagbok bilden märkt **en morgon** betyder {{903}} .",
+                "fi": "**Förut jobbade jag ofta på kvällen. Nu jobbar jag på morgonen.** {{901}} Voit myös käyttää henkilöä ensin: **Jag går till jobbet nu** ( {{902}} ). Päiväkirjan kuva, jossa on merkintä **en morgon**, tarkoittaa {{903}} ."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "I often worked in the evening before. Now I work in the morning.",
+                  "fi": "Työskentelin usein edellisenä iltana ja nyt aamulla."
+                },
+                "902": {
+                  "en": "I walk to work now",
+                  "fi": "Kävelen nyt töihin"
+                },
+                "903": {
+                  "en": "a morning",
+                  "fi": "aamupala"
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.finished-events.find-the-current-home": {
+          "instruction": {
+            "sv": "En vän skriver **Förut bodde jag i Lund. Nu bor jag i Gävle.** Vilken stad ska du besöka för att se dem hemma nu?",
+            "fi": "Ystävä kirjoittaa **Förut bodde jag i Lund. Nu bor jag i Gävle.** Mihin kaupunkiin sinun pitäisi nyt käydä katsomassa heitä kotona?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nu bor jag ger det nuvarande hemmet, Gävle.",
+              "fi": "Nu bor jag antaa nykyisen kodin, Gävle."
+            },
+            "specific": {
+              "a": {
+                "sv": "Förut bodde jag placerar Lund i den tidigare perioden.",
+                "fi": "Förut bodde jag sijoittuu Lundin tilalle aiemmalla kaudella."
+              }
+            }
+          }
+        },
+        "ex.finished-events.read-life-periods": {
+          "instruction": {
+            "sv": "Para ihop början av dessa bildtexter med den medföljande innebörden.",
+            "fi": "Liitä näiden kuvatekstien alkuosaan esitetty merkitys."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Tidsuttrycket och verbet tillsammans identifierar perioden.",
+              "fi": "Ajanilmaisu ja verbi yhdessä tunnistavat ajan."
+            },
+            "notSure": {
+              "sv": "A–y, b–z, c–x",
+              "fi": "a–y, b–z, c–x"
+            }
+          },
+          "pairs": {
+            "a": {
+              "rightText": {
+                "sv": "Jag bor här nu.",
+                "fi": "Asun nyt täällä"
+              },
+              "feedback": {
+                "sv": "nuvarande hem.",
+                "fi": "nykyinen koti."
+              }
+            },
+            "b": {
+              "rightText": {
+                "sv": "Jag har bott här i det förflutna.",
+                "fi": "Asuin täällä aiemmin"
+              },
+              "feedback": {
+                "sv": "tidigare hem.",
+                "fi": "entinen koti."
+              }
+            },
+            "c": {
+              "rightText": {
+                "sv": "Jag jobbade här tidigare.",
+                "fi": "Olin täällä aiemmin töissä."
+              },
+              "feedback": {
+                "sv": "tidigare arbete.",
+                "fi": "aiempia töitä."
+              }
+            }
+          }
+        },
+        "ex.finished-events.turn-a-current-address-into-history": {
+          "instruction": {
+            "sv": "Talaren har flyttat. Håll personen och staden. Skriv om uttalandet från Förut och rapportera deras tidigare hem.",
+            "fi": "Puhuja on muuttanut pois. Pidä henkilö ja kaupunki. Kirjoita Förutista alkava lausunto uudelleen ja ilmoita heidän entisestä kodistaan."
+          },
+          "preserve": {
+            "sv": "Behåll personen och platsen.",
+            "fi": "Pidä henkilö ja paikka."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Förut följs av bodde och sedan jag.",
+              "fi": "Förutia seuraa bodde ja sen jälkeen jag."
+            },
+            "specific": {
+              "Förut bor jag": {
+                "sv": "Använd den tidigare undervisningsformen bodde.",
+                "fi": "Käytä opetettua vanhaa muotoa."
+              },
+              "Förut jag bodde": {
+                "sv": "Behåll [Förut] [bodde] [jag].",
+                "fi": "Pidä [Förut] [bodde] [jag]."
+              }
+            }
+          }
+        },
+        "ex.finished-events.state-the-former-habit": {
+          "instruction": {
+            "sv": "Ge den tidigare arbets vanan med perioden först. Varje gång uttryck håller ihop.",
+            "fi": "Anna aikaisemmalle työtavalle ensin jakso. Joka kerta ilme pysyy kasassa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Förut sätter perioden och ofta ger frekvensen.",
+              "fi": "Förut määrää ajan ja ofta antaa taajuuden."
+            },
+            "other": {
+              "sv": "Placera jobbade efter Förut och sätta ofta efter jag i denna linje.",
+              "fi": "Aseta jobbade Förutin jälkeen ja laita tota jag:n jälkeen tähän riviin."
+            }
+          }
+        },
+        "ex.finished-events.give-the-old-work-location": {
+          "instruction": {
+            "sv": "Du arbetade ofta hemma under ditt tidigare arbete. Berätta det för din vän på svenska.",
+            "fi": "Olet työskennellyt usein kotona aiemman työsi aikana. Kerro se ystävällesi ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Din vän har det tidigare arbetsmönstret.",
+              "fi": "Ystävälläsi on aiempi työkuvio."
+            },
+            "specific": {
+              "Nu jobbar jag ofta hemma": {
+                "sv": "Det beskriver det nu.",
+                "fi": "Se kuvaa nyt tilannetta."
+              },
+              "Jag jobbade hemma": {
+                "sv": "Lägg ofta till för att ge frekvensen.",
+                "fi": "Lisää usein antaa taajuus."
+              }
+            }
+          }
+        },
+        "ex.finished-events.two-postcards-after-a-move": {
+          "instruction": {
+            "sv": "En tidigare granne frågar var du bodde tidigare och var du bor nu. Din gamla adress var i Umeå. Din nuvarande adress är i Lund. Svara i ett eller två svenska uttalanden med både period och plats tydligt.",
+            "fi": "Entinen naapuri kysyy, missä asuit aiemmin ja missä asut nyt. Vanha osoitteenne oli Uumajassa. Nykyinen osoitteenne on Lundissa. Vastaa yhdessä tai kahdessa ruotsalaisessa lausunnossa, joissa on sekä jakso että paikka."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Läsaren kan skilja den gamla adressen från det nuvarande hemmet.",
+              "fi": "Lukija voi erottaa vanhan osoitteen nykyisestä kodista."
+            },
+            "specific": {
+              "Förut bodde jag i Lund": {
+                "sv": "Lund är den nuvarande staden.",
+                "fi": "Lund on nykyinen kaupunki."
+              },
+              "Förut bor jag i Umeå": {
+                "sv": "Behåll den tidigare staden och använd bodde.",
+                "fi": "Pidä aikaisempi kaupunki ja käytä boddea."
+              },
+              "Only one city": {
+                "sv": "Lägg till den andra perioden.",
+                "fi": "Lisää toinen jakso."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.finished-events.then-and-now": {
+          "[\"sv-forut-f20aa53d\",\"förut\",\"before, at an earlier time in one's life\"]": {
+            "sv": "tidigare, vid en tidigare tidpunkt i ens liv",
+            "fi": "ennen, aiempaan aikaan elämässä"
+          },
+          "[\"sv-nu-7767d453\",\"nu\",\"now, at present\"]": {
+            "sv": "Nu, för närvarande",
+            "fi": "nyt, tällä hetkellä"
+          },
+          "[\"sv-bo-fa2044ca\",\"bodde\",\"to live in a place\"]": {
+            "sv": "att bo på en plats",
+            "fi": "asuakseen paikassa"
+          }
+        },
+        "step.finished-events.compare-two-homes": {
+          "[\"phrase.contrast-an-earlier-and-current-situation\",\"Förut bodde jag … Nu bor jag …\",\"I used to live … Now I live …\"]": {
+            "sv": "Jag brukade leva, nu lever jag...",
+            "fi": "Ennen asuin, nyt elän."
+          }
+        },
+        "step.finished-events.two-older-time-labels": {
+          "[\"sv-tidigare-ca8e9bab\",\"tidigare\",\"earlier than now\"]": {
+            "sv": "tidigare än nu",
+            "fi": "aiemmin kuin nyt"
+          },
+          "[\"sv-forr-c23719e2\",\"förr\",\"formerly, in the past\"]": {
+            "sv": "tidigare, tidigare",
+            "fi": "aiemmin, aiemmin"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.finished-events.explain-a-changed-plan": {
+      "title": {
+        "sv": "Förklara en ändring av planen",
+        "fi": "Selitä suunnitelmamuutos"
+      },
+      "objective": {
+        "sv": "Berätta för en vän vilken del av en utflykt som föll igenom och vad som hände istället.",
+        "fi": "Kerro ystävälle, mikä osa retkestä meni läpi ja mitä sen sijaan tapahtui."
+      },
+      "completion": {
+        "sv": "Du övade på att rätta till en gammal plan och säga vad som hände istället.",
+        "fi": "Harjoitit vanhan suunnitelman korjaamista ja sen sijaan sen kertomista, mitä tapahtui."
+      },
+      "nextRetrieval": {
+        "sv": "Använd den färdiga åtgärden för att svara på en daterad fråga i 7.5, även när den ursprungliga inbjudan fortfarande är synlig.",
+        "fi": "Vastaa valmiilla toimella päivättyyn kysymykseen 7.5:ssä silloinkin, kun alkuperäinen kutsu on vielä näkyvissä."
+      },
+      "blocks": {
+        "step.finished-events.when-the-plan-changes": {
+          "when-the-plan-changes": {
+            "text": {
+              "sv": "**En plan** är ett arrangemang som du har för avsikt att genomföra. Ett meddelande före fredag säger **Vi ska se en film på fredag**. Då frågar någon **Kan vi ändra tiden?** (. Kan vi ändra tiden?) **Ändra** betyder på nytt. Meddelandena berättar fortfarande bara vad folk planerade.",
+              "fi": "**En plan** on järjestely, jonka aiot toteuttaa. Viestissä ennen perjantaita lukee **Vi ska se en film på fredag**. Sitten joku kysyy **Kan vi ändra tiden?** (voimmeko muuttaa aikaa?) **Ändra** tarkoittaa muutosta. Viestit kertovat yhä vain siitä, mitä ihmiset suunnittelivat."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**En plan** is an arrangement you intend to carry out. A message before Friday says **Vi ska se en film på fredag**. Then someone asks **Kan vi ändra tiden?** ( {{901}} ). **Ändra** means {{902}} . The messages still tell us only what people were planning.",
+                "sv": "**En plan** är ett arrangemang du tänker genomföra. Ett meddelande före fredag säger **Vi ska se en film på fredag**. Då frågar någon **Kan vi ändra tiden?** ( {{901}} ). **Ändra** betyder {{902}} . Meddelandena berättar fortfarande bara vad folk planerade.",
+                "fi": "**En plan** on järjestely, jonka aiot toteuttaa. Viestissä ennen perjantaita lukee **Vi ska se en film på fredag**. Sitten joku kysyy **Kan vi ändra tiden?** ( {{901}} ). **Ändra** tarkoittaa {{902}} . Viestit kertovat yhä vain siitä, mitä ihmiset suunnittelivat."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "Can we change the time?",
+                  "fi": "Voimmeko vaihtaa aikaa?"
+                },
+                "902": {
+                  "en": "change",
+                  "fi": "muutos"
+                }
+              }
+            }
+          }
+        },
+        "step.finished-events.refer-to-the-planned-film": {
+          "refer-to-the-planned-film": {
+            "text": {
+              "sv": "**En film → filmen.** Först nämner någon en film; efteråt vet alla vilken film. **Vi såg filmen** betyder \"Vi såg filmen\". Du har använt *filmare* för mer än en; **filmen** är denna en känd film.",
+              "fi": "**En film → filmen.** Ensin mainitaan elokuva, sitten kaikki tietävät, mikä elokuva. **Vi såg filmen** tarkoittaa, että olemme nähneet elokuvan. Olet käyttänyt *filmer* useampaan kuin yhteen; **filmen** on yksi tunnettu elokuva."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**En film → filmen.** First someone mentions a film; afterwards everyone knows which film. **Vi såg filmen** means {{901}} . You have used *filmer* for more than one; **filmen** is this one known film.",
+                "sv": "**En film → filmen.** Först nämner någon en film; efteråt vet alla vilken film. **Vi såg filmen** betyder {{901}} . Du har använt *filmare* för mer än en; **filmen** är denna kända film.",
+                "fi": "**En film → filmen.** Ensin joku mainitsee elokuvan; jälkeenpäin kaikki tietävät, mikä elokuva. **Vi såg filmen** tarkoittaa {{901}} . Olet käyttänyt *filmeriä* useampaan kuin yhteen; **filmen** on yksi tunnettu elokuva."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "We saw the film",
+                  "fi": "Näimme elokuvan."
+                }
+              }
+            }
+          }
+        },
+        "step.finished-events.report-what-fell-through": {
+          "report-what-fell-through": {
+            "text": {
+              "sv": "Före fredag: **Vi ska se en film**. Efter fredag: **Vi såg inte filmen. Vi jobbade.** Vi såg inte filmen. Vi arbetade. vi arbetade. på en mening som började med *vi*, sätta **inte** efter det förflutna verbet, precis som du gjorde efter ett nuvarande verb.",
+              "fi": "Ennen perjantaita: **Vi ska se en film**. Perjantain jälkeen: **Vi såg inte filmen. Vi jobbade.** Me emme nähneet elokuvaa. Me työskentelimme. *vi*:sta alkavassa lauseessa **inte** menneen verbin jälkeen, aivan kuten teit nykyisen verbin jälkeen."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "Before Friday: **Vi ska se en film**. After Friday: **Vi såg inte filmen. Vi jobbade.** {{901}} In a sentence starting with *vi*, put **inte** after the past verb, just as you did after a present verb.",
+                "sv": "Före fredag: **Vi ska se en film**. Efter fredag: **Vi såg inte filmen. Vi jobbade.** {{901}} I en mening som börjar med *vi*, sätta **inte** efter det förflutna verbet, precis som du gjorde efter en nuvarande verb.",
+                "fi": "Ennen perjantaita: **Vi ska se en film**. Perjantain jälkeen: **Vi såg inte filmen. Vi jobbade.** {{901}} Lauseessa, joka alkaa *vi*, laita **inte** menneen verbin jälkeen, aivan kuten teit nykyisen verbin jälkeen."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "We didn’t see the film. We worked.",
+                  "fi": "Emme nähneet elokuvaa, teimme töitä."
+                }
+              }
+            }
+          }
+        },
+        "step.finished-events.meet-someone-instead": {
+          "meet-someone-instead": {
+            "text": {
+              "sv": "**Träffa** betyder att träffa någon. Ett medföljande aktuellt exempel är **Jag träffar Lo**. För ett färdigt möte, säg **Jag träffade Lo**. Om det hände istället för filmen, säg **Jag träffade Lo i stället**. Orden **i stället** berätta för läsaren detta var ersättningen. Du kan länka fakta: **Vi såg inte filmen, men vi träffade Lo.**",
+              "fi": "**Träffa** tarkoittaa \"meet someone\". Esitetty esimerkki on **Jag träffar Lo**. Lopullisessa kokouksessa sanotaan **Jag träffade Lo**. Jos näin tapahtui elokuvan sijaan, sano **Jag träffade Lo i stället**. Sanat **i stället** kertovat lukijalle, että tämä oli korvaaja. Voit yhdistää tosiasiat: **Vi såg inte filmen, men vi träffade Lo.**"
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Träffa** means {{901}} . A supplied present example is **Jag träffar Lo**. For a finished meeting, say **Jag träffade Lo**. If that happened instead of the film, say **Jag träffade Lo i stället**. The words **i stället** tell the reader this was the replacement. You can link the facts: **Vi såg inte filmen, men vi träffade Lo.**",
+                "sv": "**Träffa** betyder {{901}} . Ett medföljande aktuellt exempel är **Jag träffar Lo**. För ett färdigt möte, säg **Jag träffade Lo**. Om det hände istället för filmen, säg **Jag träffade Lo i stället**. Orden **i stället** berätta för läsaren att detta var ersättningen. Du kan länka fakta: **Vi såg inte filmen, men vi träffade Lo.**",
+                "fi": "**Träffa** tarkoittaa {{901}} . Esitetty esimerkki on **Jag träffar Lo**. Lopullisessa kokouksessa sanotaan **Jag träffade Lo**. Jos näin tapahtui elokuvan sijaan, sano **Jag träffade Lo i stället**. Sanat **i stället** kertovat lukijalle, että kyseessä oli korvaava tekijä. Voit yhdistää tosiasiat: **Vi såg inte filmen, men vi träffade Lo.**"
+              },
+              "counterparts": {
+                "901": {
+                  "en": "meet someone",
+                  "fi": "tapaa joku"
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.finished-events.read-a-change-request": {
+          "instruction": {
+            "sv": "Innan utflykten frågar en vän **Kan vi ändra tiden?** Vad vet du?",
+            "fi": "Ennen reissua ystävä kysyy **Kan vi ändra tiden?** Mitä tiedät?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Filmen ställdes in",
+              "fi": "Elokuva peruttiin"
+            },
+            "b": {
+              "sv": "Någon vill ändra tiden",
+              "fi": "Joku haluaa vaihtaa aikaa"
+            },
+            "c": {
+              "sv": "Alla har redan sett filmen",
+              "fi": "Kaikki näkivät jo elokuvan"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ändra Tidon är en begäran om att ändra tiden. Resultatet är fortfarande okänt.",
+              "fi": "Ändran vuorovesi on pyyntö ajan muuttamisesta. Tulos on vielä tuntematon."
+            },
+            "notSure": {
+              "sv": "Någon vill ändra tiden",
+              "fi": "Joku haluaa vaihtaa aikaa"
+            },
+            "specific": {
+              "a": {
+                "sv": "En begäran före utflykten avgör inte vad som hände.",
+                "fi": "Pyyntö ennen reissua ei ratkaise tapahtunutta."
+              },
+              "c": {
+                "sv": "En begäran före utflykten avgör inte vad som hände.",
+                "fi": "Pyyntö ennen reissua ei ratkaise tapahtunutta."
+              }
+            }
+          }
+        },
+        "ex.finished-events.make-the-film-known": {
+          "instruction": {
+            "sv": "Håll samma människor, action och avslutade händelse. Ändra på en film till film på båda talarna redan vet.",
+            "fi": "Pidä samat ihmiset, toiminta ja lopputapahtuma. Muuta elokuva elokuvaksi, jonka molemmat puhujat tietävät jo."
+          },
+          "preserve": {
+            "sv": "Behåll samma film.",
+            "fi": "Pidä sama filmi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Filmen pekar tillbaka på den specifika filmen.",
+              "fi": "Filmen viittaa tähän elokuvaan."
+            },
+            "specific": {
+              "Vi såg filmer": {
+                "sv": "Det skulle vara flera filmer.",
+                "fi": "Se olisi useita elokuvia."
+              },
+              "Vi såg film": {
+                "sv": "Använd filmen för den som redan nämnts.",
+                "fi": "Käytä filmiä jo mainittuun."
+              }
+            }
+          }
+        },
+        "ex.finished-events.deny-the-screening": {
+          "instruction": {
+            "sv": "Säg till din vän att du inte såg filmen.",
+            "fi": "Sano ystävällesi, ettet nähnyt sitä elokuvaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vi namnger människorna, såg ger tidigare tid och inte utesluter att se filmen.",
+              "fi": "Vi nimeää ihmiset, såg antaa menneille ajoille ja intelleille mahdollisuuden olla näkemättä elokuvaa."
+            },
+            "other": {
+              "sv": "Vi inte så filmen → Sätt inte efter så här.",
+              "fi": "Vi inte såg filmen → Put inte jälkeen såg täällä."
+            }
+          }
+        },
+        "ex.finished-events.identify-the-real-outing": {
+          "instruction": {
+            "sv": "Torsdagsplan: **Vi ska se en film på fredag.** Lördagsmeddelande: **Vi såg inte filmen. Vi träffade Lo i stället.** Vad hände egentligen på fredag?",
+            "fi": "Torstain suunnitelma: **Vi ska se en film på fredag.** lauantain viesti: **Vi såg inte filmen. Vi träffade Lo i stället.** Mitä perjantaina oikeastaan tapahtui?"
+          },
+          "choices": {
+            "a": {
+              "sv": "De tittade på filmen med Lo",
+              "fi": "He katsoivat elokuvan Lon kanssa."
+            },
+            "b": {
+              "sv": "De träffade Lo i stället för att se filmen.",
+              "fi": "He tapasivat Lon elokuvan sijaan"
+            },
+            "c": {
+              "sv": "De planerar bara att möta Lo senare",
+              "fi": "He aikovat tavata Lon vasta myöhemmin"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Träffade rapporterar mötet. Inte utesluter filmen.",
+              "fi": "Träffade raportoi tapaamisesta. Inte sulkee pois elokuvan."
+            },
+            "notSure": {
+              "sv": "De träffade Lo i stället för att se filmen.",
+              "fi": "He tapasivat Lon elokuvan sijaan"
+            },
+            "specific": {
+              "a": {
+                "sv": "Filmen är uttryckligen utesluten.",
+                "fi": "Elokuva on ehdottomasti poissuljettu."
+              },
+              "c": {
+                "sv": "Träffade rapporterar ett avslutat möte.",
+                "fi": "Träffade raportoi päättyneestä kokouksesta."
+              }
+            }
+          }
+        },
+        "ex.finished-events.replace-work-with-a-meeting": {
+          "instruction": {
+            "sv": "Håll igår, de två talarna och ersättningsbetydelsen. Ändra deras avslutade aktivitet från att arbeta till att träffa Sam. Använd träffade.",
+            "fi": "Jatka eilistä, kahta puhujaa ja korvaavaa merkitystä. Muuta heidän työnsä työstä Samin tapaamiseen. Käytä träffadea."
+          },
+          "preserve": {
+            "sv": "Behåll högtalarna.",
+            "fi": "Pidä kaiuttimet."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det nya resultatet är ett avslutat möte med Sam.",
+              "fi": "Uusi lopputulos on valmis tapaaminen Samin kanssa."
+            },
+            "specific": {
+              "Vi ska träffa Sam": {
+                "sv": "Det gör en ny plan.",
+                "fi": "Siinä on uusi suunnitelma."
+              },
+              "I går vi träffade": {
+                "sv": "Håll verbet intill öppningen.",
+                "fi": "Pidä verbi aukon vieressä."
+              },
+              "igår vi träffade": {
+                "sv": "Håll verbet intill öppningen.",
+                "fi": "Pidä verbi aukon vieressä."
+              }
+            }
+          }
+        },
+        "ex.finished-events.correct-a-rumour": {
+          "instruction": {
+            "sv": "Någon tror att du och Kim såg filmen du hade arrangerat att se. Berätta för dem Vi såg inte filmen. Börja med att namnge den kända filmen.",
+            "fi": "Joku luulee, että sinä ja Kim näitte elokuvan, jonka järjestitte nähtäväksi. Kerro heille, että emme nähneet elokuvaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du uteslöt den speciella screeningen med ett tidigare negativt.",
+              "fi": "Suljit esityksen pois aiemmalla negatiivilla."
+            },
+            "specific": {
+              "Vi inte såg filmen": {
+                "sv": "Vi fick inte....",
+                "fi": "Vi såg inte...."
+              },
+              "Vi såg inte en film": {
+                "sv": "Båda känner till filmen.",
+                "fi": "Molemmat tuntevat elokuvan."
+              }
+            }
+          },
+          "cue": {
+            "english": "We didn’t see the film",
+            "finnish": "Emme nähneet elokuvaa.",
+            "instructionEnglish": "Someone thinks you and Kim saw the film you had arranged to see. Tell them the cue. Start with “we” and name the known film."
+          },
+          "cueInstruction": {
+            "sv": "Någon tror att du och Kim såg filmen ni hade tänkt se. Rätta det enligt ledtråden. Börja med pronomenet för er båda och nämn filmen i bestämd form.",
+            "fi": "Joku luulee, että sinä ja Kim näitte elokuvan, jonka aioitte katsoa. Korjaa tieto vihjeen mukaan. Aloita teihin molempiin viittaavalla pronominilla ja käytä elokuvasta määräistä muotoa."
+          }
+        },
+        "ex.finished-events.tell-the-friend-what-replaced-it": {
+          "instruction": {
+            "sv": "Igår hade du planerat att titta på en film. I själva verket träffade du Mira istället. På svenska berätta för en vän vad du faktiskt gjorde, med uttrycket “instead”. En enda mening räcker.",
+            "fi": "Eilen olit suunnitellut katsovasi elokuvan. Itse asiassa tapasit Miran sen sijaan. Ruotsalainen kertoo ystävälle, mitä oikeasti teit, käyttäen ilmaisua “instead”. Yksi lause riittää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Din vän vet vad som ersatte utflykten.",
+              "fi": "Ystäväsi tietää, mikä korvasi retken."
+            },
+            "specific": {
+              "Jag ska träffa Mira": {
+                "sv": "Då återstår mötet i framtiden.",
+                "fi": "Se jättää tapaamisen jatkoon."
+              },
+              "Jag såg filmen": {
+                "sv": "Det upprepar den planerade verksamheten.",
+                "fi": "Tämä toistaa suunnitellun toiminnan."
+              },
+              "Jag träffade Mira": {
+                "sv": "Evenemanget fungerar. Lägg till i stollet för den önskade kontrasten.",
+                "fi": "Tapahtuma toimii. Lisää i stallet pyydettyyn kontrastiin."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.finished-events.reply-to-the-old-invitation": {
+          "instruction": {
+            "sv": "Torsdagens chatt säger att du och Noa planerar att se en film på fredag. Lördagens not säger att visningen föll igenom och ni båda arbetade. En vän frågar vad som hände. Skicka en korrigering på svenska. En eller två korta uttalanden fungerar.",
+            "fi": "Torstai-chatissa kerrotaan, että sinä ja Noa aiotte nähdä elokuvan perjantaina. Lauantain muistiinpanon mukaan esitys päättyi ja te molemmat työskentelitte. Ystävä kysyy, mitä tapahtui. Lähetä korjaus ruotsiksi. Yksi tai kaksi lyhyttä lausuntoa toimii."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Din vän vet att arbetet tog platsen för utflykten.",
+              "fi": "Ystäväsi tietää, että työ vei retkipaikan."
+            },
+            "specific": {
+              "Vi ska se en film": {
+                "sv": "Det upprepar den tidigare avsikten.",
+                "fi": "Tämä toistaa aiemman aikomuksen."
+              },
+              "Vi såg inte filmen alone": {
+                "sv": "Du uteslöt filmen, lägger till det du gjorde.",
+                "fi": "Elokuva on suljettu pois, ja teoksesi on lisätty."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.finished-events.when-the-plan-changes": {
+          "[\"sv-andra-53b2462b\",\"ändra\",\"to change a plan\"]": {
+            "sv": "ändra en plan",
+            "fi": "muuttaa suunnitelmaa"
+          },
+          "[\"sv-plan-432ec6b9\",\"en plan\",\"an intended arrangement\"]": {
+            "sv": "Ett planerat arrangemang",
+            "fi": "suunniteltu järjestely"
+          }
+        },
+        "step.finished-events.refer-to-the-planned-film": {
+          "[\"sv-film-a71ce3f1\",\"filmen\",\"film as an interest or a particular movie\"]": {
+            "sv": "film som ett intresse eller en viss film",
+            "fi": "elokuva kiinnostavana tai tietynlaisena elokuvana"
+          }
+        },
+        "step.finished-events.report-what-fell-through": {
+          "[\"grammar.negate-a-finished-event\",\"Jag såg inte filmen.\",\"I didn’t see the film.\"]": {
+            "sv": "Jag såg inte filmen.",
+            "fi": "En nähnyt elokuvaa."
+          }
+        },
+        "step.finished-events.meet-someone-instead": {
+          "[\"sv-istallet-e42092fc\",\"i stället\",\"instead of the original plan\"]": {
+            "sv": "istället för den ursprungliga planen",
+            "fi": "alkuperäisen suunnitelman sijaan"
+          },
+          "[\"sv-traffa-37fdfb29\",\"träffade\",\"to meet someone\"]": {
+            "sv": "för att träffa någon",
+            "fi": "Tapaamaan jotakuta"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.finished-events.send-a-dated-update": {
+      "title": {
+        "sv": "Skicka en uppdatering med datum",
+        "fi": "Lähetä viesti, jossa kerrot tapahtuman ajankohdan"
+      },
+      "objective": {
+        "sv": "Svara på en väns daterad fråga med den färdiga händelsen och skilja den från den vanliga rutinen.",
+        "fi": "Vastaa ystävälle päivättyyn kysymykseen valmiilla tapahtumalla ja erota se tavallisesta rutiinista."
+      },
+      "completion": {
+        "sv": "Du övade på att rapportera en färdig händelse och skilja den från en plan och en rutin.",
+        "fi": "Harjoititte valmiin tapahtuman ilmoittamista ja sen erottamista suunnitelmasta ja rutiinista."
+      },
+      "nextRetrieval": {
+        "sv": "Använd dessa skillnader när du introducerar familjemedlemmar i Enhet 8 och när du jämför nuvarande och tidigare profiler i Enhet 9.",
+        "fi": "Käytä näitä eroja esitellessään perheenjäseniä yksikössä 8 ja vertaillessasi nykyisiä ja menneitä profiileja yksikössä 9."
+      },
+      "blocks": {
+        "step.finished-events.read-a-friends-timeline": {
+          "read-a-friends-timeline": {
+            "text": {
+              "sv": "En fotosamling heter **En kväll i maj** (en kväll i maj) Lo märker en nyare bild **I förrgår kväll** (en kväll före gårdagen). En äldre chatt har **en plan** och **en biljett** (en plan och en biljett), och frågan **Kan vi ändra tiden?** Ett senare meddelande, **Jag träffade Liv nyss**, rapporterar ett möte nyligen.",
+              "fi": "Kuvakokoelman nimi on **En kväll i maj** (Toukokuun iltana). Lo kirjoittaa uudemman kuvan **I förrgår kväll** (edellisenä iltana) ja vanhemman chatin nimi on **en plan** ja **en biljett** (suunnitelma ja lippu) sekä kysymyksen **Kan vi ändra tiden?** Myöhemmin julkaistussa viestissä **Jag träffade Liv nyss** kerrotaan tuoreesta kokouksesta."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "A photo collection is called **En kväll i maj** ( {{901}} ). Lo labels a newer photo **I förrgår kväll** ( {{902}} ). An older chat has **en plan** and **en biljett** (a plan and a ticket), and the question **Kan vi ändra tiden?** A later message, **Jag träffade Liv nyss**, reports a recent meeting.",
+                "sv": "En fotosamling heter **En kväll i maj** ( {{901}} ). Lo märker en nyare bild **I förrgår kväll** ( {{902}} ). En äldre chatt har **en plan** och **en biljett** (en plan och en biljett), och frågan **Kan vi ändra tiden?** Ett senare meddelande, **Jag träffade Liv nyss**, rapporterar ett möte nyligen.",
+                "fi": "Kuvakokoelman nimi on **En kväll i maj** ( {{901}} ). Lo leimaa uudemman kuvan **I förrgår kväll** ( {{902}} ). Vanhemmalla chatilla on **en plan** ja **en biljett** (suunnitelma ja lippu), ja kysymys **Kan vi ändra tiden?** Myöhemmässä viestissä, **Jag träffade Liv nyss**, kerrotaan tuoreesta tapaamisesta."
+              },
+              "counterparts": {
+                "901": {
+                  "en": "An evening in May",
+                  "fi": "Ilta toukokuussa"
+                },
+                "902": {
+                  "en": "the evening before yesterday",
+                  "fi": "toissa iltana"
+                }
+              }
+            }
+          }
+        },
+        "step.finished-events.one-activity-three-times": {
+          "one-activity-three-times": {
+            "text": {
+              "sv": "Tre meddelanden från en vän som arbetar hemma. **Jag jobbar hemma. Jag ska jobba hemma. Jag jobbade hemma.**. Jag arbetar hemma. Jag planerar att arbeta hemma. Jag arbetade hemma.",
+              "fi": "Kolme viestiä kotona työskentelevältä ystävältä. **Jag jobbar hemma. Jag ska jobba hemma. Jag jobbade hemma.** Työskentelen kotona."
+            },
+            "exampleGlosses": {
+              "templates": {
+                "en": "Three messages from a friend who works at home. **Jag jobbar hemma. Jag ska jobba hemma. Jag jobbade hemma.** {{901}}",
+                "sv": "Tre meddelanden från en vän som arbetar hemma. **Jag jobbar hemma. Jag ska jobba hemma. Jag jobbade hemma.** {{901}}",
+                "fi": "Kolme viestiä kotona työskentelevältä ystävältä. **Jag jobbar hemma. Jag ska jobba hemma. Jag jobbade hemma.** {{901}}"
+              },
+              "counterparts": {
+                "901": {
+                  "en": "I work at home. I plan to work at home. I worked at home.",
+                  "fi": "Työskentelen kotona, aion tehdä töitä kotona ja kotona."
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.finished-events.give-a-short-home-history": {
+          "instruction": {
+            "sv": "Din vän minns ditt gamla hem i Visby. Säg att du bodde i Visby tidigare och bor i Lund nu.",
+            "fi": "Ystäväsi muistaa vanhan kotisi Visbyssä ja sanoo, että asuit aiemmin Visbyssä ja nyt Lundissa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "De två husen har sina egna tidsramar.",
+              "fi": "Molemmilla kodeilla on omat aikataulunsa."
+            },
+            "specific": {
+              "Both homes in the present": {
+                "sv": "Använd bodde för det tidigare hemmet och bor för den nuvarande.",
+                "fi": "Käytä boddea entiseen asuntoon ja bor nykyiseen."
+              }
+            }
+          }
+        },
+        "ex.finished-events.read-a-day-at-home": {
+          "instruction": {
+            "sv": "Livs meddelande säger **I dag är jag på jobbet. I går var jag hemma.** Här på jobbet betyder det \"på jobbet\". Var var Liv igår?",
+            "fi": "Livés-viestissä lukee **I dag är jag på jobbet. I går var jag hemma.** tässä på jobbet tarkoittaa työtä. Missä Liv oli eilen?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Hemma",
+              "fi": "Kotona"
+            },
+            "b": {
+              "sv": "På arbetsplatsen",
+              "fi": "Töissä"
+            },
+            "c": {
+              "sv": "På bion",
+              "fi": "Elokuvassa"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Var hemma beskriver igår.",
+              "fi": "Var hemma kuvailee eilistä."
+            },
+            "notSure": {
+              "sv": "Hemma",
+              "fi": "Kotona"
+            },
+            "specific": {
+              "b": {
+                "sv": "Arbetsplatsen tillhör idag.",
+                "fi": "Työpaikka kuuluu tälle päivälle."
+              },
+              "c": {
+                "sv": "Ingen visning visas i meddelandet.",
+                "fi": "Viestissä ei näy seulontaa."
+              }
+            }
+          }
+        },
+        "ex.finished-events.replace-the-expected-plan": {
+          "instruction": {
+            "sv": "Dina vänner tänkte gå ut och fråga vad du gjorde i stället för att gå ut.",
+            "fi": "Ystäväsi aikoivat mennä ulos ja kysyä, mitä teit sen sijaan, että olisit mennyt ulos. Kerro lyhyesti, että työskentelit sen sijaan."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ert svar ger den faktiska ersättningen.",
+              "fi": "Vastauksenne antaa varsinaisen sijaisen."
+            },
+            "specific": {
+              "Jag ska jobba": {
+                "sv": "Det säger en avsikt.",
+                "fi": "Siinä on tarkoitus."
+              },
+              "Jag jobbade": {
+                "sv": "Det ger åtgärden; lägg till i stollet för den begärda kontrasten.",
+                "fi": "Tämä antaa toimen; lisää i tället pyydettyyn kontrastiin."
+              }
+            }
+          }
+        },
+        "ex.finished-events.screening-pick-the-day": {
+          "instruction": {
+            "sv": "En vän texter **Vad gjorde du i går?** Vilken del av kalendern kan svara på frågan?",
+            "fi": "Ystävän tekstit **Vad gjorde du i går?** Mikä osa kalenterista voi vastata kysymykseen?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Den planerade utflykten den 14:e",
+              "fi": "Aiottu retki 14. päivä"
+            },
+            "b": {
+              "sv": "Den avslutade händelsen den 13:e",
+              "fi": "13. päivä päättynyt tapahtuma"
+            },
+            "c": {
+              "sv": "Det avslutade evenemanget den 14:e",
+              "fi": "14. päivä päättynyt tapahtuma"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Frågan den 15:e frågar vad som faktiskt hände den 14:e.",
+              "fi": "Kysymys 15. päivä kysyy, mitä 14. päivä todellisuudessa tapahtui."
+            },
+            "notSure": {
+              "sv": "Det avslutade evenemanget den 14:e",
+              "fi": "14. päivä päättynyt tapahtuma"
+            },
+            "specific": {
+              "a": {
+                "sv": "Rätt datum, men bara en avsikt.",
+                "fi": "Oikea päivä, mutta vain tarkoitus."
+              },
+              "b": {
+                "sv": "Det var för två dagar sen.",
+                "fi": "Siitä on kaksi päivää."
+              }
+            }
+          }
+        },
+        "ex.finished-events.screening-answer-the-friend": {
+          "instruction": {
+            "sv": "Svara som Elin till **Vad gjorde du i går?** Berätta för vännen vad som faktiskt hände. Igår är redan klar från frågan.",
+            "fi": "Vastaa Elinille **Vad gjorde du i går?** ja kerro ystävälle, mitä oikeasti tapahtui. Eilen kysymys on jo selvä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vännen får veta vad som hände dig och vem som var där.",
+              "fi": "Ystävä saa tietää, mitä sinulle tapahtui ja kuka oli paikalla."
+            },
+            "specific": {
+              "Jag såg en film": {
+                "sv": "Det var den tidigare utflykten eller den senare planen.",
+                "fi": "Se oli aiempi retki tai myöhempi suunnitelma."
+              },
+              "Jag ska träffa Lo": {
+                "sv": "Du menade mötet som redan hände.",
+                "fi": "Tarkoitit jo tapahtunutta tapaamista."
+              }
+            }
+          }
+        },
+        "ex.finished-events.screening-deny-the-plan": {
+          "instruction": {
+            "sv": "Vännen frågar om den specifika filmen som hade planerats den 14:e. Berätta för dem att du inte såg den. Ge ett kort tidigare svar. Du kan inkludera personen uttryckligen.",
+            "fi": "Ystävä kysyy 14. päivä suunnitellusta elokuvasta. Sano, ettet nähnyt sitä. Anna lyhyt vastaus. Voit ottaa henkilön mukaan."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ditt svar utesluter den planerade screeningen.",
+              "fi": "Vastauksesi sulkee pois suunnitellun seulonnan."
+            },
+            "specific": {
+              "Jag såg filmen": {
+                "sv": "Det bekräftar screeningen.",
+                "fi": "Se vahvistaa näytöksen."
+              },
+              "Jag inte såg filmen": {
+                "sv": "Håll inte efter det tidigare verbet i det lärda substantivmönstret.",
+                "fi": "Pidä kiinni menneen verbin jälkeen opetetussa substantiivimallissa."
+              },
+              "Jag såg inte film": {
+                "sv": "Förnekelsen är klar. Använd filmen när du hänvisar till den specifika filmen.",
+                "fi": "Kieltäytyminen on selvää. Käytä filmiä viitattaessa kyseiseen elokuvaan."
+              },
+              "Jag såg inte filmet": {
+                "sv": "Använd filmen för den specifika filmen.",
+                "fi": "Käytä filmiä juuri siihen elokuvaan."
+              }
+            }
+          }
+        },
+        "ex.finished-events.screening-give-the-routine": {
+          "instruction": {
+            "sv": "Nu frågar din vän vad du normalt gör på kvällarna. Ge din vanliga aktivitet och plats som ett svenskt uttalande.",
+            "fi": "Nyt ystäväsi kysyy, mitä normaalisti teet iltaisin. Anna ruotsalaisena lausuntona tavallinen aktiviteettisi ja sijaintisi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Rutinen fungerar hemma.",
+              "fi": "Rutiinit toimivat kotona."
+            },
+            "specific": {
+              "Jag jobbade hemma i går": {
+                "sv": "Det förändrar gårdagens verkliga händelse.",
+                "fi": "Se muuttaa eilistä todellista tapahtumaa."
+              },
+              "Jag träffade Lo": {
+                "sv": "Det var den exceptionella utflykten.",
+                "fi": "Se oli poikkeuksellinen retki."
+              },
+              "Jag jobbade hemma igår": {
+                "sv": "Det förändrar gårdagens verkliga händelse.",
+                "fi": "Se muuttaa eilistä todellista tapahtumaa."
+              }
+            }
+          }
+        },
+        "ex.finished-events.screening-date-the-recap": {
+          "instruction": {
+            "sv": "Nu fila din andra färdiga händelse, på den 13: e. Börja med den medföljande **I förrgår** ( “the day before yesterday” ). Skriv en hel rad som säger vad du såg.",
+            "fi": "Arkistoi nyt toinen valmis tapahtuma 13. päivä. Aloita oheisella **I förrgår** ( “the day before yesterday” ). Kirjoita koko rivi, jossa kerrot, mitä katselit."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "[Jag går] [såg] [jag] [en film] ger den tidigare visningen.",
+              "fi": "[I förrgår] [såg] [jag] [fi film] antaa aikaisemman esityksen."
+            },
+            "specific": {
+              "Jag såg en film i förrgår": {
+                "sv": "Evenemanget är rätt. Arkivera det under datumet.",
+                "fi": "Tapahtuma on oikea. Kirjaa se päivämäärän alle."
+              },
+              "I förrgår jag såg en film": {
+                "sv": "Håll ihop hela öppningen och sätt såg innan jag.",
+                "fi": "Pidä koko avaus kasassa ja laita såg ennen jag:ta."
+              },
+              "Träffade Lo": {
+                "sv": "Mötet var den 14:e.",
+                "fi": "Kokous oli 14. päivä."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.finished-events.free-evening-pick-the-day": {
+          "instruction": {
+            "sv": "Vännen frågar **Vad gjorde Mira i går?** Vilken skiva ska du använda?",
+            "fi": "Ystävä kysyy **Vad gjorde Mira i går?** Mitä levyä sinun pitäisi käyttää?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Den färdiga posten den 5: e",
+              "fi": "Lopullinen merkintä 5. päivä"
+            },
+            "b": {
+              "sv": "Planen den 5:e",
+              "fi": "Suunnitelma 5. päivä"
+            },
+            "c": {
+              "sv": "Den färdiga posten den 4: e",
+              "fi": "Neljäntenä vuorossa oleva lopullinen merkintä"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Från den 6:e, gårdagen är den 5:e. Använd den färdiga posten.",
+              "fi": "Eilinen on 6. päivästä alkaen viides."
+            },
+            "notSure": {
+              "sv": "Den färdiga posten den 5: e",
+              "fi": "Lopullinen merkintä 5. päivä"
+            },
+            "specific": {
+              "b": {
+                "sv": "Det visar vad som var tänkt.",
+                "fi": "Se kertoo, mitä oli tarkoitus."
+              },
+              "c": {
+                "sv": "Det hände i förrgår.",
+                "fi": "Tapahtuma tapahtui toissapäivänä."
+              }
+            }
+          }
+        },
+        "ex.finished-events.free-evening-answer-the-friend": {
+          "instruction": {
+            "sv": "Svara på **Vad gjorde Mira i går?** Säg vad Mira faktiskt gjorde. Du kan använda hennes namn, “she”, eller en kort chatt svar om ämnet är redan tydlig.",
+            "fi": "Vastaa osoitteeseen **Vad gjorde Mira i går?** Sano, mitä Mira todella teki. Voit käyttää hänen nimeään, “she” tai lyhyttä chat-vastausta, jos aihe on jo selvä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vännen kan identifiera Miras avslutade aktivitet.",
+              "fi": "Ystävä tunnistaa Miraöön päättyneen toiminnan."
+            },
+            "specific": {
+              "Hon träffade Sam": {
+                "sv": "Det var den gamla planen och en tidigare händelse.",
+                "fi": "Se oli vanha suunnitelma ja aiempi tapahtuma."
+              },
+              "Hon ska se en film": {
+                "sv": "Det här är en avsikt.",
+                "fi": "Tämä kertoo aikomuksesta."
+              },
+              "Jag såg en film": {
+                "sv": "Det förändrar personen.",
+                "fi": "Se muuttaa ihmistä."
+              }
+            }
+          },
+          "retainedEnglishCue": true
+        },
+        "ex.finished-events.free-evening-deny-the-meeting": {
+          "instruction": {
+            "sv": "Vännen antar att Mira träffade Sam den 5:e. Rätta det antagandet med en person-först tidigare mening namnge Sam.",
+            "fi": "Ystävä olettaa, että Mira tapasi Samin viidentenä päivänä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vännen kan utesluta det tilltänkta mötet.",
+              "fi": "Ystävä voi sulkea pois suunnitellun tapaamisen."
+            },
+            "specific": {
+              "Hon träffade Sam": {
+                "sv": "Detta bekräftar det felaktiga antagandet.",
+                "fi": "Tämä vahvistaa virheellisen oletuksen."
+              },
+              "Hon inte träffade Sam": {
+                "sv": "Lägg inte efter träffade när du börjar med honung.",
+                "fi": "Laita treffailun perään, kun aloitat honkalla."
+              },
+              "Hon träffade inte": {
+                "sv": "Förnekelsen är klar. Inkludera Sams namn i detta svar.",
+                "fi": "Kieltäminen on selvä. Lisää Samöön nimi tähän vastaukseen."
+              },
+              "Hon träffade inte Lo": {
+                "sv": "Namnge Sam, personen i den gamla planen.",
+                "fi": "Nimeä Sam, henkilö vanhassa suunnitelmassa."
+              }
+            }
+          }
+        },
+        "ex.finished-events.free-evening-give-the-routine": {
+          "instruction": {
+            "sv": "Vad brukar Mira göra hemma på kvällarna? Svara med sin vanliga verksamhet och dess läge.",
+            "fi": "Mitä Mira yleensä tekee kotona iltaisin? Vastaa tavallisella toiminnallaan ja sijainnillaan."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Läsaren kan skilja hennes hemläsning från den färdiga filmutflykten.",
+              "fi": "Lukija voi erottaa kotilukemisensa valmiista elokuvasta."
+            },
+            "specific": {
+              "Hon såg en film": {
+                "sv": "Det rapporterar en avslutad kväll.",
+                "fi": "Se kertoo yhdestä loppuillasta."
+              },
+              "Hon läser": {
+                "sv": "Lägg till där hon brukar läsa.",
+                "fi": "Lisää, missä hän yleensä lukee."
+              }
+            }
+          }
+        },
+        "ex.finished-events.free-evening-date-the-recap": {
+          "instruction": {
+            "sv": "Avsluta dagboken med Mira med ett möte den 4:e. Börja med den medföljande **I förrgår**. Inkludera Mira eller hon, vad hon gjorde och vem hon träffade.",
+            "fi": "Tee päiväkirja loppuun Miraöön 4. päivä järjestettävällä tapaamisella. Aloita tarjotusta **I förrgår**:sta."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "[JAG FÖRGÅR] [fräffade] [Mira] [Sam] ger det tidigare mötet.",
+              "fi": "[I förrgår] [träffade] [Mira] [Sam] pitää aiemman kokouksen."
+            },
+            "specific": {
+              "Hon träffade Sam i förrgår": {
+                "sv": "Händelsen är klar. Arkivera den under datumet.",
+                "fi": "Tapahtuma on selvä. Kirjaa se päivämäärän alle."
+              },
+              "I förrgår hon träffade Sam": {
+                "sv": "Sätt träffade före honung.",
+                "fi": "Laita träffade honnin edelle."
+              },
+              "Såg en film": {
+                "sv": "Det var den femte.",
+                "fi": "Se oli viides päivä."
+              }
+            }
+          }
+        }
+      },
+      "checkpoints": {
+        "step.finished-events.send-the-finished-update": {
+          "heading": {
+            "sv": "Skicka en daterad uppdatering",
+            "fi": "Lähetä päivitetty päivitys"
+          },
+          "instruction": {
+            "sv": "En gammal inbjudan finns fortfarande i chatten. Använd datumen och vad som faktiskt hände för att svara din vän. Du kan hänvisa till kalendern medan du skriver.",
+            "fi": "Vanha kutsu on yhä chatissa. Käytä päivämääriä ja mitä tapahtui vastataksesi ystävällesi. Voit viitata kalenteriin kirjoittaessasi."
+          },
+          "routes": {
+            "missed-screening": {
+              "sv": "Efter den missade screeningen",
+              "fi": "Menetetyn seulonnan jälkeen"
+            },
+            "free-evening": {
+              "sv": "Efter en ledig kväll",
+              "fi": "Vapaan illan jälkeen"
+            }
+          },
+          "facts": {
+            "ex.finished-events.screening-pick-the-day": {
+              "sv": "Det är 15 September. Du är Elin. Vanliga kvällar: du arbetar hemma. 13 September, avslutade: du tittade på en film. 14 September, plan: titta på en annan film på bio. 14 September, avslutade: visningen var inställd och du träffade Lo på caféet.",
+              "fi": "Se on 15. syyskuuta. Olet Elin. Tavallisimmat illat: olet kotona töissä. 13. syyskuuta, valmis: katsoit elokuvan. 14. syyskuuta, suunnitelma: katso toinen elokuva elokuvateatterissa. 14. syyskuuta, päättynyt: esitys peruttiin ja tapasit Lon kahvilassa."
+            },
+            "ex.finished-events.free-evening-pick-the-day": {
+              "sv": "Det är 6 december. Du berättar för en vän om Mira. Hennes vanliga kvällar: hon läser hemma. 4 december, avslutade: Mira träffade Sam. 5 december, plan: träffa Sam igen. 5 december, avslutade: Sam inställd och Mira tittade på en film. Den gamla planen är fortfarande på hennes kalender.",
+              "fi": "Tänään on 6. joulukuuta. Kerrot ystävälle Mirasta. Tavanomaiset illat: hän lukee kotona. 4. joulukuuta loppuun: Mira tapasi Samin. 5. joulukuuta, suunnitelma: tapaa Sam uudelleen. 5. joulukuuta, päättynyt: Sam peruutti ja Mira katsoi elokuvan. Vanha suunnitelma on yhä kalenterissa."
+            }
+          }
+        }
+      }
+    }
+  },
+  "references": {
+    "phrase.ask-what-someone-did": {
+      "meaning": {
+        "sv": "Vad gjorde du igår?",
+        "fi": "Mitä teit eilen?"
+      }
+    },
+    "phrase.contrast-an-earlier-and-current-situation": {
+      "meaning": {
+        "sv": "Jag brukade leva, nu lever jag...",
+        "fi": "Ennen asuin, nyt elän."
+      }
+    },
+    "grammar.report-a-completed-event": {
+      "meaning": {
+        "sv": "Jag jobbar.",
+        "fi": "Olen töissä."
+      }
+    },
+    "grammar.locate-a-person-in-the-past": {
+      "meaning": {
+        "sv": "Lo är hemma.",
+        "fi": "Lo on kotona."
+      }
+    },
+    "grammar.negate-a-finished-event": {
+      "meaning": {
+        "sv": "Jag såg inte filmen.",
+        "fi": "En nähnyt elokuvaa."
+      }
+    },
+    "capability.report-a-finished-event-and-routine": {
+      "meaning": {
+        "sv": "Beskriv en avslutad händelse och skilj den från en vanlig rutin.",
+        "fi": "Kuvaile valmis tapahtuma ja erota se tavallisesta rutiinista."
+      }
+    },
+    "step.finished-events.hear-a-finished-evening": {
+      "title": {
+        "sv": "Berätta vad som hände.",
+        "fi": "Kerro, mitä tapahtui"
+      }
+    }
+  },
+  "unitTitle": {
+    "sv": "Vad gjorde du?",
+    "fi": "Mitä teit?"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Vad har du gjort?",
+      "fi": "Mitä sinä teit?"
+    },
+    "body": {
+      "sv": "Du övade på att berätta för en vän vad som hände och vad som vanligtvis händer.",
+      "fi": "Harjoittelit kertomalla ystävälle, mitä tapahtui ja mitä yleensä tapahtui."
+    },
+    "fresh": {
+      "sv": "Du skilde en färdig händelse från en plan och en rutin i en skriftlig uppdatering.",
+      "fi": "Erotit valmiin tapahtuman suunnitelmasta ja rutiinista kirjallisessa päivityksessä."
+    },
+    "practice": {
+      "sv": "Prova en annan daterad uppdatering.",
+      "fi": "Kokeile eri päivällistä päivitystä."
+    },
+    "independentTurns": {
+      "past-denial": {
+        "sv": "Du skrev ett gammalt svar för att utesluta den gamla planen.",
+        "fi": "Kirjoitit kiihkeän vastauksen, jotta vanha suunnitelma ei olisi enää voimassa."
+      },
+      "date-first-recap": {
+        "sv": "Du använde datum-första ord order för att rapportera en tidigare händelse.",
+        "fi": "Ilmoitit aiemmasta tapahtumasta treffien ensimmäisellä sanalla."
+      }
+    }
+  }
+}

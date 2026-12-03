@@ -57,6 +57,7 @@ export function freezeContextual(db: LearningDatabase, ref: DirectionalRef, sess
     'INSERT INTO contextual_review(sessionId,position,snapshot,encounterAttempt,baseline) VALUES(?,?,?,?,?)',
     sessionId, position, JSON.stringify(prompt), encounter, JSON.stringify(reviewStateValue(baseline)),
   );
+  return prompt;
 }
 
 export function hasLaterCardsRating(db: LearningDatabase, ref: DirectionalRef, watermark: number, through?: number) {

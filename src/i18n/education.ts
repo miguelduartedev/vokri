@@ -155,14 +155,14 @@ export const courseOverlays: Readonly<Record<string, LessonOverlay>> = {
 
 export function coursePresentation(unit: CourseUnit, locale: AppLocale, counterpart: AppLocale = 'en') {
   const authored = authoredPresentation(unit, locale, counterpart);
-  const guide = locale === 'en' ? undefined : courseOverlays[unit.lesson.id];
+  const guide = locale === 'en' || authored?.foundations ? undefined : courseOverlays[unit.lesson.id];
   const localise = (copy: Localised | undefined) => locale === 'en' ? undefined : copy?.[locale];
   return {
     authored,
     title: authored?.title ?? localise(guide?.title) ?? unit.lesson.title,
     objective: authored?.objective ?? localise(guide?.objective) ?? unit.lesson.objective,
     completion: authored?.completion ?? localise(guide?.completion) ?? unit.lesson.completion.body,
-    completionHeading: localise(guide?.completionHeading) ?? unit.lesson.completion.heading,
+    completionHeading: authored?.completionHeading ?? localise(guide?.completionHeading) ?? unit.lesson.completion.heading,
     blocks(stepId: string) {
       const step = authored && unit.lesson.steps.find((entry) => entry.id === stepId);
       if (step && 'blocks' in step) return authored?.blocks(stepId, step.blocks);
