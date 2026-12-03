@@ -1,3 +1,4 @@
+import { authoredReference } from '@/i18n/authored-course';
 import { vocabularyPresentation } from '@/i18n/education';
 import { useLocale } from '@/i18n/context';
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
@@ -48,11 +49,11 @@ export function LibraryCategory() {
   return <Listing key={active + category} language={active} category={category} />;
 }
 function Listing({ language, category }: { language: LearningLanguage; category?: Category }) {
-  const { t, languageName, locale } = useLocale();
+  const { t, languageName, locale, counterpart } = useLocale();
   const [query, change] = useState('');
   const refs = useIndex(language),
     { colors } = useTheme(),
-    results = searchReferences(refs, query, category);
+    results = searchReferences(refs.map((ref) => authoredReference(ref, locale, counterpart)), query, category);
   const open = (r: Reference) => {
     Keyboard.dismiss();
     router.push(referenceRoute(language, r.category, r.id, category ? 'category' : 'search'));
@@ -173,7 +174,8 @@ function ScopedDetail({
   fromSearch: boolean;
 }) {
   const { t, languageName, locale, counterpart } = useLocale();
-  const ref = useIndex(language).find((r) => r.category === category && r.id === id);
+  const canonical = useIndex(language).find((r) => r.category === category && r.id === id);
+  const ref = canonical && authoredReference(canonical, locale, counterpart);
   const interact = useStudyActivity(
     language,
     ref ? 'library' : undefined,
@@ -246,7 +248,7 @@ function ScopedDetail({
       {item && (
         <ActionRow
           title={(t('course.view') + " ") + item.displayForm + (" " + t('course.inCards'))}
-          detail={item.english}
+          detail={local?.meaning ?? item.english}
           onPress={() =>
             router.push({
               pathname: '/cards/discover/word/[wordId]',

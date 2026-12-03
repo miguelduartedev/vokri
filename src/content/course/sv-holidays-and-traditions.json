@@ -1,0 +1,1782 @@
+{
+  "language": "sv",
+  "courseId": "course.sv",
+  "stageId": "stage.a2-confidence",
+  "unitId": "unit.shared-occasions",
+  "unitTitle": "Holidays and traditions",
+  "source": {
+    "manuscript": "docs/curriculum/swedish/authoring/unit-21-holidays-and-traditions-complete-specification.md",
+    "manuscriptRevision": "1.0",
+    "contentRevision": 1,
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri content. Sequence informed by V13A and the supplied Rivstart A1+A2 chapter 14 overview."
+  },
+  "vocabulary": [
+    {
+      "languageId": "sv",
+      "wordId": "sv-fest-e6885d4f",
+      "form": "en fest",
+      "sense": "party at a stated place and time",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en fest",
+          "sense": "party at a stated place and time",
+          "stepId": "step.shared-occasions.invitation-words",
+          "role": "production"
+        },
+        {
+          "form": "festen",
+          "sense": "party at a stated place and time",
+          "stepId": "step.shared-occasions.invitation-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-fira-94b758c5",
+      "form": "fira",
+      "sense": "celebrate an occasion",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "fira",
+          "sense": "celebrate an occasion",
+          "stepId": "step.shared-occasions.invitation-words",
+          "role": "production"
+        },
+        {
+          "form": "firar",
+          "sense": "celebrate an occasion",
+          "stepId": "step.shared-occasions.invitation-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-gast-30749bee",
+      "form": "en gäst",
+      "sense": "invited guest",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en gäst",
+          "sense": "invited guest",
+          "stepId": "step.shared-occasions.invitation-words",
+          "role": "production"
+        },
+        {
+          "form": "gäster",
+          "sense": "invited guest",
+          "stepId": "step.shared-occasions.invitation-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-tradition-228b469c",
+      "form": "en tradition",
+      "sense": "a custom in a particular group",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en tradition",
+          "sense": "a custom in a particular group",
+          "stepId": "step.shared-occasions.invitation-words",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-sommar-c490612a",
+      "form": "sommar",
+      "sense": "summer as a season",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "sommar",
+          "sense": "summer as a season",
+          "stepId": "step.shared-occasions.invitation-words",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-trevlig-e2ba95c1",
+      "form": "trevligt",
+      "sense": "pleasant social reaction",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "trevligt",
+          "sense": "pleasant social reaction",
+          "stepId": "step.shared-occasions.guest-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-middag-0cd34d4c",
+      "form": "en middag",
+      "sense": "evening meal",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en middag",
+          "sense": "evening meal",
+          "stepId": "step.shared-occasions.guest-words",
+          "role": "production"
+        },
+        {
+          "form": "middagen",
+          "sense": "evening meal",
+          "stepId": "step.shared-occasions.guest-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-bjuda-82ad215c",
+      "form": "bjuder",
+      "sense": "invite or offer in a host note",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "bjuder",
+          "sense": "invite or offer in a host note",
+          "stepId": "step.shared-occasions.guest-words",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-bruka-3218e0de",
+      "form": "brukar",
+      "sense": "describe a habit with a base verb",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "brukar",
+          "sense": "describe a habit with a base verb",
+          "stepId": "step.shared-occasions.venue-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-sjo-50f796ed",
+      "form": "en sjö",
+      "sense": "lake as a meeting landmark",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en sjö",
+          "sense": "lake as a meeting landmark",
+          "stepId": "step.shared-occasions.venue-words",
+          "role": "production"
+        },
+        {
+          "form": "sjön",
+          "sense": "lake as a meeting landmark",
+          "stepId": "step.shared-occasions.venue-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-stalle-a8132f78",
+      "form": "ett ställe",
+      "sense": "place referred to by a description",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "ett ställe",
+          "sense": "place referred to by a description",
+          "stepId": "step.shared-occasions.venue-words",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-saga-90296520",
+      "form": "säger",
+      "sense": "say or report a statement",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "säger",
+          "sense": "say or report a statement",
+          "stepId": "step.shared-occasions.reporting-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-beratta-40dc5125",
+      "form": "berätta",
+      "sense": "tell someone the facts",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "berätta",
+          "sense": "tell someone the facts",
+          "stepId": "step.shared-occasions.reporting-words",
+          "role": "production"
+        },
+        {
+          "form": "berättar",
+          "sense": "tell someone the facts",
+          "stepId": "step.shared-occasions.reporting-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-helg-cf41eab0",
+      "form": "en helg",
+      "sense": "weekend in a calendar message",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en helg",
+          "sense": "weekend in a calendar message",
+          "stepId": "step.shared-occasions.reporting-words",
+          "role": "recognition"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "grammar.shared-occasions.temporal-nar",
+      "expression": "när",
+      "english": "A postposed time clause with its own subject.",
+      "role": "production"
+    },
+    {
+      "id": "grammar.shared-occasions.subject-relative-som",
+      "expression": "som",
+      "english": "Som stands for the person described and is the subject of its clause.",
+      "role": "production"
+    },
+    {
+      "id": "grammar.shared-occasions.place-relative-dar",
+      "expression": "där",
+      "english": "A place followed by a clause that describes what happens there.",
+      "role": "production"
+    },
+    {
+      "id": "grammar.shared-occasions.reported-speaker",
+      "expression": "säger att",
+      "english": "Report the host’s statement with a clear subject and viewpoint.",
+      "role": "production"
+    }
+  ],
+  "phrases": [],
+  "reviewBank": [],
+  "participation": {},
+  "completion": {
+    "heading": "Holidays and traditions",
+    "body": "You read invitations, identified people and places, and passed on a host’s plan.",
+    "independentTurns": [
+      {
+        "turn": "occasion-room",
+        "dimension": "Venue",
+        "copy": "You identified the intended dinner venue from the two descriptions."
+      },
+      {
+        "turn": "occasion-relay",
+        "dimension": "Reported construction",
+        "copy": "You reported the host’s message from your own perspective."
+      },
+      {
+        "turn": "occasion-relative",
+        "dimension": "Place relative",
+        "copy": "You used a relative clause to describe a new place."
+      }
+    ]
+  },
+  "reuseVocabulary": [
+    "sv-ata-18777a45",
+    "sv-bo-fa2044ca",
+    "sv-borja-2d5d6de8",
+    "sv-da-4ce3ae6c",
+    "sv-dar-3ed1da43",
+    "sv-fore-691a47e7",
+    "sv-komma-049d99ec",
+    "sv-mat-f16218ff",
+    "sv-mote-44afa939",
+    "sv-nu-7767d453",
+    "sv-park-12a6c789",
+    "sv-som-10e400c7",
+    "sv-station-9b9cd418",
+    "sv-tillsammans-569a5f1d",
+    "sv-tro-9c29dee8",
+    "sv-tycka-627a647b",
+    "sv-vanta-c409e478"
+  ],
+  "reusePhrases": [],
+  "teachingFormExtensions": {
+    "sv-som-10e400c7": [
+      {
+        "form": "som",
+        "sense": "subject-relative referring to the noun being described",
+        "stepId": "step.shared-occasions.guest-words",
+        "role": "production"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "lesson.shared-occasions.read-an-invitation",
+      "title": "Read a host’s invitation",
+      "objective": "Find the planned occasion and tell a guest when something happens.",
+      "minutes": [
+        14,
+        14
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.work-history.write-a-handover"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You distinguished a usual activity from the plan for this occasion."
+      },
+      "steps": [
+        {
+          "id": "step.shared-occasions.invitation-words",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "invitation-glosses",
+              "kind": "text",
+              "text": "Inbjudan means invitation, gård here means courtyard, and stuga means cottage. Gästerna means the guests already mentioned. Tills means until."
+            },
+            {
+              "id": "party",
+              "kind": "example",
+              "text": "Vi firar tillsammans på lördag.",
+              "translation": "We’re celebrating together on Saturday."
+            },
+            {
+              "id": "guests",
+              "kind": "example",
+              "text": "Gästerna kommer vid tre.",
+              "translation": "The guests are arriving around three."
+            }
+          ],
+          "linked": [
+            "sv-fest-e6885d4f",
+            "sv-fira-94b758c5",
+            "sv-gast-30749bee",
+            "sv-tradition-228b469c",
+            "sv-sommar-c490612a"
+          ],
+          "encounters": [
+            "sv-fest-e6885d4f",
+            "sv-fira-94b758c5",
+            "sv-gast-30749bee",
+            "sv-tradition-228b469c",
+            "sv-sommar-c490612a"
+          ]
+        },
+        {
+          "id": "step.shared-occasions.host-plan",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.shared-occasions.host-plan"
+        },
+        {
+          "id": "step.shared-occasions.temporal-nar",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "direct-vs-temporal",
+              "kind": "text",
+              "text": "När börjar festen? asks for a time. In Vi äter när gästerna kommer, när connects the meal to their arrival. The time clause has its own subject and finite verb."
+            },
+            {
+              "id": "meal",
+              "kind": "example",
+              "text": "Vi äter när gästerna kommer.",
+              "translation": "We eat when the guests arrive."
+            }
+          ],
+          "linked": [
+            "grammar.shared-occasions.temporal-nar"
+          ],
+          "encounters": [
+            "grammar.shared-occasions.temporal-nar"
+          ]
+        },
+        {
+          "id": "step.shared-occasions.build-timing",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.shared-occasions.build-timing"
+        },
+        {
+          "id": "step.shared-occasions.tell-a-friend",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.shared-occasions.tell-a-friend"
+        },
+        {
+          "id": "step.shared-occasions.use-temporal-nar",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.shared-occasions.use-temporal-nar"
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "multiple_choice",
+          "id": "ex.shared-occasions.host-plan",
+          "lessonId": "lesson.shared-occasions.read-an-invitation",
+          "intent": "recognition",
+          "demand": "read Swedish source",
+          "prompt": "Which plan applies this year?",
+          "stimulus": "HEJ ALLA!\nVarje sommar brukar vi äta vid stugan, men i år firar vi på gården nära stationen. Festen är på lördag. Kom gärna vid två. Vi äter när gästerna kommer, så vi väntar tills alla är där. Efter maten ska vi gå till parken tillsammans. I fjol började vi med en promenad. I år börjar vi med maten. Jag har redan bokat gården. Skriv gärna till mig före fredag om du kan komma.\n/ Dani",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-fest-e6885d4f",
+            "sv-fira-94b758c5"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The courtyard is booked for this year. They walk to the park after eating.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "a": "The cottage is the usual location.",
+              "c": "They started with a walk last year."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Vi äter vid stugan."
+            },
+            {
+              "id": "b",
+              "text": "Vi äter på gården och går till parken efter maten."
+            },
+            {
+              "id": "c",
+              "text": "Vi börjar med en promenad till parken."
+            }
+          ]
+        },
+        {
+          "kind": "token_build",
+          "id": "ex.shared-occasions.build-timing",
+          "lessonId": "lesson.shared-occasions.read-an-invitation",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Tell a guest when the celebration starts.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Vi börjar när gästerna kommer."
+          ],
+          "linked": [
+            "sv-gast-30749bee",
+            "sv-borja-2d5d6de8"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "När links the start with the guests’ arrival.",
+            "notSure": "Vi börjar när gästerna kommer.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "när"
+            },
+            {
+              "id": "b",
+              "text": "Vi börjar"
+            },
+            {
+              "id": "c",
+              "text": "kommer"
+            },
+            {
+              "id": "d",
+              "text": "gästerna"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "a",
+              "d",
+              "c"
+            ]
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.shared-occasions.tell-a-friend",
+          "lessonId": "lesson.shared-occasions.read-an-invitation",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Sam is a guest. Ask Sam to arrive at three and say that you will eat at four. A short two-sentence message is enough.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Kom klockan tre. Vi äter klockan fyra.",
+            "Du kan komma klockan tre. Vi äter klockan fyra."
+          ],
+          "linked": [
+            "sv-gast-30749bee",
+            "sv-ata-18777a45"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Three is the arrival time and four is the meal time.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          }
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.shared-occasions.use-temporal-nar",
+          "lessonId": "lesson.shared-occasions.read-an-invitation",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Tell the guests that everyone will eat at Lo’s arrival. Link the events in one sentence with a time clause.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Alla äter när Lo kommer.",
+            "Vi äter när Lo kommer.",
+            "Vi ska äta när Lo kommer."
+          ],
+          "linked": [
+            "sv-ata-18777a45",
+            "sv-komma-049d99ec"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The clause gives Lo as the subject of kommer.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "Alla äter före Lo kommer.": "The events are linked by arrival, rather than a meal before it."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "temporal-nar-writing",
+          "capabilityDimension": "Temporal clause",
+          "dimensionsByAnswer": {
+            "alla äter när lo kommer": {
+              "Temporal clause": "demonstrated"
+            },
+            "vi äter när lo kommer": {
+              "Temporal clause": "demonstrated"
+            },
+            "vi ska äta när lo kommer": {
+              "Temporal clause": "demonstrated"
+            },
+            "alla äter före lo kommer": {
+              "Temporal clause": "difficulty"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesson.shared-occasions.describe-the-person",
+      "title": "Describe which guest you mean",
+      "objective": "Distinguish a guest by one relevant characteristic.",
+      "minutes": [
+        15,
+        15
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.shared-occasions.read-an-invitation"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You identified a guest and practised a subject-relative clause."
+      },
+      "steps": [
+        {
+          "id": "step.shared-occasions.guest-words",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "positive-reaction",
+              "kind": "example",
+              "text": "Vad trevligt! Vi ses före middagen.",
+              "translation": "How nice! See you before dinner."
+            },
+            {
+              "id": "invites",
+              "kind": "example",
+              "text": "Leo bjuder två gäster på middag.",
+              "translation": "Leo invites two guests to dinner."
+            }
+          ],
+          "linked": [
+            "sv-som-10e400c7",
+            "sv-trevlig-e2ba95c1",
+            "sv-middag-0cd34d4c",
+            "sv-bjuda-82ad215c"
+          ],
+          "encounters": [
+            "sv-som-10e400c7",
+            "sv-trevlig-e2ba95c1",
+            "sv-middag-0cd34d4c",
+            "sv-bjuda-82ad215c"
+          ],
+          "promotions": [
+            "sv-som-10e400c7"
+          ]
+        },
+        {
+          "id": "step.shared-occasions.recognise-the-guest",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.shared-occasions.recognise-the-guest"
+        },
+        {
+          "id": "step.shared-occasions.subject-relative-som",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "relative-subject",
+              "kind": "text",
+              "text": "Start with a noun, then add som and the verb that describes that person. In this pattern som already does the work of the subject."
+            },
+            {
+              "id": "guest-by-park",
+              "kind": "example",
+              "text": "Jag menar gästen som bor nära parken.",
+              "translation": "I mean the guest who lives near the park."
+            }
+          ],
+          "linked": [
+            "grammar.shared-occasions.subject-relative-som"
+          ],
+          "encounters": [
+            "grammar.shared-occasions.subject-relative-som"
+          ]
+        },
+        {
+          "id": "step.shared-occasions.build-relative-guest",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.shared-occasions.build-relative-guest"
+        },
+        {
+          "id": "step.shared-occasions.new-guest",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.shared-occasions.new-guest"
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "multiple_choice",
+          "id": "ex.shared-occasions.recognise-the-guest",
+          "lessonId": "lesson.shared-occasions.describe-the-person",
+          "intent": "recognition",
+          "demand": "read Swedish source",
+          "prompt": "Which guest can bring the key before dinner?",
+          "stimulus": "MIDDAG HOS LIV\nLiv bjuder några vänner på middag på fredag. Festen börjar klockan sex, men vi ska äta först klockan sju. Noa har nyckeln. Noa arbetar till klockan åtta och kommer direkt efter jobbet. Kim bor vid stationen och åker hemifrån klockan fem. Kim har också en nyckel och kan lämna den till Liv före middagen. Sam bor nära parken och kommer tidigt, men har ingen nyckel. Alla tre stannar till efter maten.",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-gast-30749bee",
+            "sv-middag-0cd34d4c"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Kim has a key and can arrive before dinner.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Noa"
+            },
+            {
+              "id": "b",
+              "text": "Kim"
+            },
+            {
+              "id": "c",
+              "text": "Sam"
+            }
+          ]
+        },
+        {
+          "kind": "token_build",
+          "id": "ex.shared-occasions.build-relative-guest",
+          "lessonId": "lesson.shared-occasions.describe-the-person",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Identify the guest who is waiting at the station.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag menar gästen som väntar vid stationen."
+          ],
+          "linked": [
+            "sv-som-10e400c7",
+            "sv-gast-30749bee",
+            "sv-station-9b9cd418"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Som is the subject of väntar.",
+            "notSure": "Jag menar gästen som väntar vid stationen.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "som"
+            },
+            {
+              "id": "b",
+              "text": "vid stationen"
+            },
+            {
+              "id": "c",
+              "text": "Jag menar gästen"
+            },
+            {
+              "id": "d",
+              "text": "väntar"
+            }
+          ],
+          "sequences": [
+            [
+              "c",
+              "a",
+              "d",
+              "b"
+            ]
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.shared-occasions.new-guest",
+          "lessonId": "lesson.shared-occasions.describe-the-person",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "A friend is looking for the guest who lives at the station. Describe that guest. Use gästen and a subject-relative clause.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag menar gästen som bor vid stationen.",
+            "Det är gästen som bor vid stationen.",
+            "Gästen som bor vid stationen."
+          ],
+          "linked": [
+            "sv-gast-30749bee",
+            "sv-som-10e400c7",
+            "sv-station-9b9cd418",
+            "sv-bo-fa2044ca"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The relative clause identifies the guest by where they live.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "Gästen som hon bor vid stationen.": "Use som as the subject here."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "identify-guest",
+          "capabilityDimension": "Subject relative",
+          "dimensionsByAnswer": {
+            "jag menar gästen som bor vid stationen": {
+              "Subject relative": "demonstrated"
+            },
+            "det är gästen som bor vid stationen": {
+              "Subject relative": "demonstrated"
+            },
+            "gästen som bor vid stationen": {
+              "Subject relative": "demonstrated"
+            },
+            "gästen som hon bor vid stationen": {
+              "Subject relative": "difficulty"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesson.shared-occasions.identify-a-meeting-place",
+      "title": "Identify the place in an invitation",
+      "objective": "Identify a venue by what people do there.",
+      "minutes": [
+        14,
+        14
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.shared-occasions.describe-the-person"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You contrasted static där with a relative clause describing a place."
+      },
+      "steps": [
+        {
+          "id": "step.shared-occasions.venue-words",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "lake",
+              "kind": "example",
+              "text": "Vi ses vid sjön.",
+              "translation": "See you by the lake."
+            },
+            {
+              "id": "habit",
+              "kind": "example",
+              "text": "Vi brukar äta inne.",
+              "translation": "We usually eat indoors."
+            }
+          ],
+          "linked": [
+            "sv-bruka-3218e0de",
+            "sv-sjo-50f796ed",
+            "sv-stalle-a8132f78"
+          ],
+          "encounters": [
+            "sv-bruka-3218e0de",
+            "sv-sjo-50f796ed",
+            "sv-stalle-a8132f78"
+          ]
+        },
+        {
+          "id": "step.shared-occasions.place-relative-dar",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "static",
+              "kind": "example",
+              "text": "Vi väntar där.",
+              "translation": "We wait there."
+            },
+            {
+              "id": "relative",
+              "kind": "example",
+              "text": "Det är rummet där vi brukar vänta.",
+              "translation": "It’s the room where we usually wait."
+            },
+            {
+              "id": "different-jobs",
+              "kind": "text",
+              "text": "The first där points to a place by itself. In the second example, the clause beginning with där describes rummet."
+            }
+          ],
+          "linked": [
+            "grammar.shared-occasions.place-relative-dar"
+          ],
+          "encounters": [
+            "grammar.shared-occasions.place-relative-dar"
+          ]
+        },
+        {
+          "id": "step.shared-occasions.read-venue-note",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.shared-occasions.read-venue-note"
+        },
+        {
+          "id": "step.shared-occasions.build-a-venue",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.shared-occasions.build-a-venue"
+        },
+        {
+          "id": "step.shared-occasions.changed-venue-message",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.shared-occasions.changed-venue-message"
+        },
+        {
+          "id": "step.shared-occasions.new-venue",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.shared-occasions.new-venue"
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "multiple_choice",
+          "id": "ex.shared-occasions.read-venue-note",
+          "lessonId": "lesson.shared-occasions.identify-a-meeting-place",
+          "intent": "recognition",
+          "demand": "read Swedish source",
+          "prompt": "Where do you go for the meal today?",
+          "stimulus": "GRUPPEN · ONSDAG\nVi brukar vara vid sjön, men i dag äter vi inne. Vid stationen finns två rum. Utanför det ena finns en blå dörr. Det är rummet där vi brukar vänta före våra möten. Det andra rummet ligger nära parken och har en grön dörr. Det är rummet där vi brukar äta. Lo åker hit från kontoret och väntar vid stationen till klockan fem. Efter maten går vi hem tillsammans.",
+          "hint": null,
+          "accepted": [
+            "c"
+          ],
+          "linked": [
+            "sv-sjo-50f796ed",
+            "sv-bruka-3218e0de",
+            "sv-ata-18777a45",
+            "sv-mote-44afa939"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The green door identifies the room used for eating.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Till sjön"
+            },
+            {
+              "id": "b",
+              "text": "Till rummet med den blå dörren"
+            },
+            {
+              "id": "c",
+              "text": "Till rummet med den gröna dörren"
+            }
+          ]
+        },
+        {
+          "kind": "token_build",
+          "id": "ex.shared-occasions.build-a-venue",
+          "lessonId": "lesson.shared-occasions.identify-a-meeting-place",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Describe the place where your group usually meets.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Det är stället där vi brukar ses."
+          ],
+          "linked": [
+            "sv-stalle-a8132f78",
+            "sv-bruka-3218e0de",
+            "sv-dar-3ed1da43"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The clause describes what the group usually does at that place.",
+            "notSure": "Det är stället där vi brukar ses.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "där"
+            },
+            {
+              "id": "b",
+              "text": "brukar ses"
+            },
+            {
+              "id": "c",
+              "text": "Det är stället"
+            },
+            {
+              "id": "d",
+              "text": "vi"
+            }
+          ],
+          "sequences": [
+            [
+              "c",
+              "a",
+              "d",
+              "b"
+            ]
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.shared-occasions.changed-venue-message",
+          "lessonId": "lesson.shared-occasions.identify-a-meeting-place",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Your friend has only read the earlier notice. Write two or three Swedish sentences giving the new meeting place, when to meet and why the old place does not work.",
+          "stimulus": "GÅRDAGENS MEDDELANDE\nVi brukar ses vid sjön före middagen. I går sa jag att vi skulle göra det i dag också. Då tänkte jag att vi kunde äta utomhus. Jag har redan hämtat maten.\n\nNYTT MEDDELANDE\nNu regnar det vid sjön. Klockan fem är alla lediga, så tiden passar fortfarande. Vi väntar utanför stationen och går därifrån till rummet vid parken tillsammans. Berätta om ändringen för Kim. Kim läste bara gårdagens meddelande och åker hemifrån direkt efter jobbet.",
+          "hint": "Utomhus means outdoors.",
+          "accepted": [
+            "Nu ses vi utanför stationen klockan fem. Vi kan inte ses vid sjön eftersom det regnar.",
+            "Vi skulle ses vid sjön, men det regnar. Vi ses utanför stationen klockan fem.",
+            "Det regnar vid sjön. Vi ses utanför stationen klockan fem i stället."
+          ],
+          "linked": [
+            "sv-sjo-50f796ed",
+            "sv-station-9b9cd418",
+            "sv-ata-18777a45",
+            "sv-bruka-3218e0de",
+            "sv-dar-3ed1da43"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The new message gives the station, five o’clock and the weather reason.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          }
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.shared-occasions.new-venue",
+          "lessonId": "lesson.shared-occasions.identify-a-meeting-place",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Tell a friend you are choosing the room where your group usually eats. Write a short Swedish sentence with a place-relative clause.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Jag väljer rummet där vi brukar äta.",
+            "Vi väljer rummet där vi brukar äta.",
+            "Jag vill välja rummet där vi brukar äta."
+          ],
+          "linked": [
+            "sv-bruka-3218e0de",
+            "sv-ata-18777a45",
+            "sv-dar-3ed1da43"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You identified the room by its usual activity.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "identify-venue",
+          "capabilityDimension": "Place relative",
+          "dimensionsByAnswer": {
+            "jag väljer rummet där vi brukar äta": {
+              "Place relative": "demonstrated"
+            },
+            "vi väljer rummet där vi brukar äta": {
+              "Place relative": "demonstrated"
+            },
+            "jag vill välja rummet där vi brukar äta": {
+              "Place relative": "demonstrated"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesson.shared-occasions.relay-the-hosts-words",
+      "title": "Pass on what the host said",
+      "objective": "Pass on event facts from the right speaker’s perspective.",
+      "minutes": [
+        16,
+        16
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.shared-occasions.identify-a-meeting-place"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised relaying a message as a guest."
+      },
+      "steps": [
+        {
+          "id": "step.shared-occasions.reporting-words",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "report",
+              "kind": "example",
+              "text": "Kan du berätta för Kim?",
+              "translation": "Can you tell Kim?"
+            }
+          ],
+          "linked": [
+            "sv-saga-90296520",
+            "sv-beratta-40dc5125",
+            "sv-helg-cf41eab0"
+          ],
+          "encounters": [
+            "sv-saga-90296520",
+            "sv-beratta-40dc5125",
+            "sv-helg-cf41eab0"
+          ]
+        },
+        {
+          "id": "step.shared-occasions.reported-speaker",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "perspective",
+              "kind": "text",
+              "text": "Lo wrote to Kim. You are Kim and are reporting to Sam. Jag in Lo’s message refers to Lo. In your report, say Lo or hon as appropriate. The statement concerns today’s plan."
+            },
+            {
+              "id": "original",
+              "kind": "example",
+              "text": "Lo skriver: ”Jag väntar vid sjön.”",
+              "translation": "Lo writes: “I’m waiting by the lake.”"
+            },
+            {
+              "id": "relayed",
+              "kind": "example",
+              "text": "Lo säger att hon väntar vid sjön.",
+              "translation": "Lo says she is waiting by the lake."
+            }
+          ],
+          "linked": [
+            "grammar.shared-occasions.reported-speaker"
+          ],
+          "encounters": [
+            "grammar.shared-occasions.reported-speaker"
+          ]
+        },
+        {
+          "id": "step.shared-occasions.perspective-reading",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.shared-occasions.perspective-reading"
+        },
+        {
+          "id": "step.shared-occasions.build-a-report",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.shared-occasions.build-a-report"
+        },
+        {
+          "id": "step.shared-occasions.report-another-host",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.shared-occasions.report-another-host"
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "multiple_choice",
+          "id": "ex.shared-occasions.perspective-reading",
+          "lessonId": "lesson.shared-occasions.relay-the-hosts-words",
+          "intent": "recognition",
+          "demand": "read Swedish source",
+          "prompt": "Who has the key now, and who will wait at the station?",
+          "stimulus": "TILL NOOR FRÅN ELLI\nI går lämnade jag nyckeln vid sjön. Lo hämtade den före jobbet och har den nu. Jag har redan berättat det för Kim. I eftermiddag väntar jag vid stationen eftersom jag inte kan komma till parken före fem. Lo åker till parken direkt efter jobbet.\n\nNOORS ANTECKNING\nJag ska berätta för Mira. Hon har inte fått Ellis meddelande och tror att båda väntar vid sjön. Jag ska säga var de väntar och vem som har nyckeln.",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [
+            "sv-beratta-40dc5125",
+            "sv-saga-90296520",
+            "sv-vanta-c409e478"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Lo collected the key. Jag in the first note is Elli.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Elli har nyckeln; Lo väntar vid stationen."
+            },
+            {
+              "id": "b",
+              "text": "Lo har nyckeln; Elli väntar vid stationen."
+            },
+            {
+              "id": "c",
+              "text": "Noor har nyckeln; Lo väntar vid stationen."
+            }
+          ]
+        },
+        {
+          "kind": "token_build",
+          "id": "ex.shared-occasions.build-a-report",
+          "lessonId": "lesson.shared-occasions.relay-the-hosts-words",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Tell Sam what Kim says about where Kim will wait.",
+          "stimulus": "KIM TILL DIG: Jag väntar vid parken.",
+          "hint": null,
+          "accepted": [
+            "Kim säger att Kim väntar vid parken."
+          ],
+          "linked": [
+            "sv-saga-90296520",
+            "sv-vanta-c409e478"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The name keeps the person waiting clear.",
+            "notSure": "Kim säger att Kim väntar vid parken.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "att"
+            },
+            {
+              "id": "b",
+              "text": "vid parken"
+            },
+            {
+              "id": "c",
+              "text": "Kim säger"
+            },
+            {
+              "id": "d",
+              "text": "Kim väntar"
+            }
+          ],
+          "sequences": [
+            [
+              "c",
+              "a",
+              "d",
+              "b"
+            ]
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.shared-occasions.report-another-host",
+          "lessonId": "lesson.shared-occasions.relay-the-hosts-words",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Mira writes to you. You are not at the venue. Tell Kai who will wait where and who has picked up the key.",
+          "stimulus": "MIRA: Jag väntar vid sjön. Kim har hämtat nyckeln.",
+          "hint": null,
+          "accepted": [
+            "Mira säger att hon väntar vid sjön. Kim har hämtat nyckeln.",
+            "Mira väntar vid sjön. Kim har hämtat nyckeln.",
+            "Mira säger att Mira väntar vid sjön och att Kim har hämtat nyckeln."
+          ],
+          "linked": [
+            "sv-saga-90296520",
+            "sv-beratta-40dc5125",
+            "sv-sjo-50f796ed"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The report keeps Mira as the person waiting and Kim as the person with the key.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesson.shared-occasions.relay-a-celebration-plan",
+      "title": "Relay a celebration plan",
+      "objective": "Identify the right venue and relay an exact detail.",
+      "minutes": [
+        16,
+        16
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.shared-occasions.relay-the-hosts-words"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You compared invitations and reported a host’s message."
+      },
+      "steps": [
+        {
+          "id": "step.shared-occasions.host-message-practice",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.shared-occasions.host-message-practice"
+        },
+        {
+          "id": "step.shared-occasions.celebration-checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Celebration plan",
+          "instruction": "Read the invitation, pass on the host’s message, then describe a different place.",
+          "linked": [],
+          "children": [
+            "ex.shared-occasions.occasion-primary-room",
+            "ex.shared-occasions.occasion-primary-relay",
+            "ex.shared-occasions.occasion-primary-relative"
+          ],
+          "parallel": [
+            "ex.shared-occasions.occasion-parallel-room",
+            "ex.shared-occasions.occasion-parallel-relay",
+            "ex.shared-occasions.occasion-parallel-relative"
+          ],
+          "routes": {
+            "primary": {
+              "id": "occasion-primary",
+              "label": "Lo’s dinner"
+            },
+            "parallel": {
+              "id": "occasion-parallel",
+              "label": "Mira’s dinner"
+            },
+            "alternateInPractice": true
+          },
+          "freshTurns": [
+            "occasion-room",
+            "occasion-relay",
+            "occasion-relative"
+          ],
+          "visitorRepairs": {
+            "ex.shared-occasions.occasion-primary-relay": {
+              "selectionId": "ex.shared-occasions.occasion-primary-room",
+              "person": "Lo",
+              "correction": "Use the dining room from the correction. The host’s waiting point is a separate detail."
+            },
+            "ex.shared-occasions.occasion-parallel-relay": {
+              "selectionId": "ex.shared-occasions.occasion-parallel-room",
+              "person": "Mira",
+              "correction": "Use the dining room from the correction. The host’s waiting point is a separate detail."
+            }
+          }
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "text_input",
+          "id": "ex.shared-occasions.host-message-practice",
+          "lessonId": "lesson.shared-occasions.relay-a-celebration-plan",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Alex has missed both messages. Write two to four Swedish sentences. Explain the change, pass on the meeting time and say who will bring the key. Choose how to organise the message.",
+          "stimulus": "VERAS INBJUDAN\nI maj firade vi vid sjön. På söndag ska vi fira i rummet där vi brukar äta vid stationen. Jag tänkte först att vi kunde ses utanför, men det blir kallt. Vi går in när alla har kommit.\n\nMEDDELANDE FRÅN VERA\nJag kan inte komma före fyra eftersom jag arbetar då. Vi ses inne klockan halv fem. Kim hämtar nyckeln på kontoret och ska komma direkt hit efter jobbet. Alex har bara läst den första inbjudan. Kan du berätta för Alex vad som gäller?",
+          "hint": null,
+          "accepted": [
+            "Vi ska fira inne vid stationen eftersom det blir kallt. Vera säger att vi ses inne klockan halv fem. Kim hämtar nyckeln och kommer direkt från kontoret."
+          ],
+          "linked": [
+            "sv-fira-94b758c5",
+            "sv-saga-90296520",
+            "sv-beratta-40dc5125",
+            "sv-bruka-3218e0de",
+            "sv-som-10e400c7"
+          ],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Compare your reply point by point.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "selfCheck": [
+            {
+              "id": "where",
+              "text": "Did I explain where we meet and why the plan changed?"
+            },
+            {
+              "id": "time",
+              "text": "Did I communicate half past four?"
+            },
+            {
+              "id": "key",
+              "text": "Is it clear that Kim brings the key?"
+            },
+            {
+              "id": "perspective",
+              "text": "Did I distinguish my own words from Vera’s information?"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "ex.shared-occasions.occasion-primary-room",
+          "lessonId": "lesson.shared-occasions.relay-a-celebration-plan",
+          "intent": "recognition",
+          "demand": "read Swedish source",
+          "prompt": "Which room is for the dinner?",
+          "stimulus": "LOS INBJUDAN\nVi äter middag på fredag i rummet där vi brukar äta. Vi går inte till rummet där vi brukar vänta. Titta på de två beskrivningarna först. Det är samma rum som vi brukar använda för maten.\n\nRUMMEN\nRummet vid parken: Här brukar vi äta.\nRummet vid stationen: Här brukar vi vänta.\n\nMEDDELANDE FRÅN LO\nJag väntar vid parken kl. 17.00.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Choose the room described as the group’s usual dining room.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "b": "The dining room is by the park."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "occasion-room",
+          "capabilityDimension": "Venue",
+          "dimensionsByAnswer": {
+            "a": {
+              "Venue": "demonstrated"
+            },
+            "b": {
+              "Venue": "difficulty"
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Rummet vid parken"
+            },
+            {
+              "id": "b",
+              "text": "Rummet vid stationen"
+            }
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.shared-occasions.occasion-primary-relay",
+          "lessonId": "lesson.shared-occasions.relay-a-celebration-plan",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "You are a friend of Lo. You are reporting to another guest and you will not be waiting there. Pass on who is waiting, where and when.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Lo säger att hon väntar vid parken klockan 17.00.",
+            "Lo säger att Lo väntar vid parken kl. 17.00.",
+            "Lo väntar vid parken klockan 17.00.",
+            "Lo väntar vid parken kl. 17.00.",
+            "Lo väntar vid parken."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Check the person, location and time separately. A direct factual relay can convey them.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "Jag väntar vid parken klockan 17.00.": "The location and time are right. The host is the person waiting."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "cue": {
+            "language": "en",
+            "text": "Message from Lo: Lo is waiting by the park at 17.00."
+          },
+          "capability": "occasion-relay",
+          "capabilityDimension": "Actor",
+          "dimensionsByAnswer": {
+            "lo säger att hon väntar vid parken klockan 17 00": {
+              "Actor": "demonstrated",
+              "Place": "demonstrated",
+              "Time": "demonstrated",
+              "Reported construction": "demonstrated"
+            },
+            "lo säger att lo väntar vid parken kl 17 00": {
+              "Actor": "demonstrated",
+              "Place": "demonstrated",
+              "Time": "demonstrated",
+              "Reported construction": "demonstrated"
+            },
+            "lo väntar vid parken klockan 17 00": {
+              "Actor": "demonstrated",
+              "Place": "demonstrated",
+              "Time": "demonstrated",
+              "Reported construction": "unverified"
+            },
+            "lo väntar vid parken kl 17 00": {
+              "Actor": "demonstrated",
+              "Place": "demonstrated",
+              "Time": "demonstrated",
+              "Reported construction": "unverified"
+            },
+            "lo väntar vid parken": {
+              "Actor": "demonstrated",
+              "Place": "demonstrated",
+              "Time": "unverified",
+              "Reported construction": "unverified"
+            },
+            "jag väntar vid parken klockan 17 00": {
+              "Actor": "difficulty",
+              "Place": "demonstrated",
+              "Time": "demonstrated",
+              "Reported construction": "unverified"
+            }
+          }
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.shared-occasions.occasion-primary-relative",
+          "lessonId": "lesson.shared-occasions.relay-a-celebration-plan",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "The place is a café where your group usually waits. Use ett kafé and a relative clause.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "ett kafé där vi brukar vänta",
+            "Det är ett kafé där vi brukar vänta.",
+            "Vi väljer ett kafé där vi brukar vänta.",
+            "ett kafé"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The noun identifies the place. The där-clause adds what the group usually does there.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "occasion-relative",
+          "capabilityDimension": "Place relative",
+          "dimensionsByAnswer": {
+            "ett kafé där vi brukar vänta": {
+              "Venue": "demonstrated",
+              "Place relative": "demonstrated"
+            },
+            "det är ett kafé där vi brukar vänta": {
+              "Venue": "demonstrated",
+              "Place relative": "demonstrated"
+            },
+            "vi väljer ett kafé där vi brukar vänta": {
+              "Venue": "demonstrated",
+              "Place relative": "demonstrated"
+            },
+            "ett kafé": {
+              "Venue": "demonstrated",
+              "Place relative": "unverified"
+            }
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "ex.shared-occasions.occasion-parallel-room",
+          "lessonId": "lesson.shared-occasions.relay-a-celebration-plan",
+          "intent": "recognition",
+          "demand": "read Swedish source",
+          "prompt": "Which room is for the dinner?",
+          "stimulus": "MIRAS INBJUDAN\nVi äter middag på lördag i rummet där vi brukar äta. Vi går inte till rummet där vi brukar vänta. Titta på de två beskrivningarna först. Det är samma rum som vi brukar använda för maten.\n\nRUMMEN\nRummet vid stationen: Här brukar vi äta.\nRummet vid parken: Här brukar vi vänta.\n\nMEDDELANDE FRÅN MIRA\nJag väntar vid stationen kl. 16.30.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Choose the room described as the group’s usual dining room.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "b": "The dining room is by the station."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "occasion-room",
+          "capabilityDimension": "Venue",
+          "dimensionsByAnswer": {
+            "a": {
+              "Venue": "demonstrated"
+            },
+            "b": {
+              "Venue": "difficulty"
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Rummet vid stationen"
+            },
+            {
+              "id": "b",
+              "text": "Rummet vid parken"
+            }
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.shared-occasions.occasion-parallel-relay",
+          "lessonId": "lesson.shared-occasions.relay-a-celebration-plan",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "You are a friend of Mira. You are reporting to another guest and you will not be waiting there. Pass on who is waiting, where and when.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Mira säger att hon väntar vid stationen klockan 16.30.",
+            "Mira säger att Mira väntar vid stationen kl. 16.30.",
+            "Mira väntar vid stationen klockan 16.30.",
+            "Mira väntar vid stationen kl. 16.30.",
+            "Mira väntar vid stationen."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Check the person, location and time separately. A direct factual relay can convey them.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "Jag väntar vid stationen klockan 16.30.": "The location and time are right. The host is the person waiting."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "cue": {
+            "language": "en",
+            "text": "Message from Mira: Mira is waiting by the station at 16.30."
+          },
+          "capability": "occasion-relay",
+          "capabilityDimension": "Actor",
+          "dimensionsByAnswer": {
+            "mira säger att hon väntar vid stationen klockan 16 30": {
+              "Actor": "demonstrated",
+              "Place": "demonstrated",
+              "Time": "demonstrated",
+              "Reported construction": "demonstrated"
+            },
+            "mira säger att mira väntar vid stationen kl 16 30": {
+              "Actor": "demonstrated",
+              "Place": "demonstrated",
+              "Time": "demonstrated",
+              "Reported construction": "demonstrated"
+            },
+            "mira väntar vid stationen klockan 16 30": {
+              "Actor": "demonstrated",
+              "Place": "demonstrated",
+              "Time": "demonstrated",
+              "Reported construction": "unverified"
+            },
+            "mira väntar vid stationen kl 16 30": {
+              "Actor": "demonstrated",
+              "Place": "demonstrated",
+              "Time": "demonstrated",
+              "Reported construction": "unverified"
+            },
+            "mira väntar vid stationen": {
+              "Actor": "demonstrated",
+              "Place": "demonstrated",
+              "Time": "unverified",
+              "Reported construction": "unverified"
+            },
+            "jag väntar vid stationen klockan 16 30": {
+              "Actor": "difficulty",
+              "Place": "demonstrated",
+              "Time": "demonstrated",
+              "Reported construction": "unverified"
+            }
+          }
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.shared-occasions.occasion-parallel-relative",
+          "lessonId": "lesson.shared-occasions.relay-a-celebration-plan",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "The place is a garden where your group usually meets. Use en trädgård and a relative clause.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "en trädgård där vi brukar ses",
+            "Det är en trädgård där vi brukar ses.",
+            "Vi väljer en trädgård där vi brukar ses.",
+            "en trädgård"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The noun identifies the place. The där-clause adds what the group usually does there.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "occasion-relative",
+          "capabilityDimension": "Place relative",
+          "dimensionsByAnswer": {
+            "en trädgård där vi brukar ses": {
+              "Venue": "demonstrated",
+              "Place relative": "demonstrated"
+            },
+            "det är en trädgård där vi brukar ses": {
+              "Venue": "demonstrated",
+              "Place relative": "demonstrated"
+            },
+            "vi väljer en trädgård där vi brukar ses": {
+              "Venue": "demonstrated",
+              "Place relative": "demonstrated"
+            },
+            "en trädgård": {
+              "Venue": "demonstrated",
+              "Place relative": "unverified"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

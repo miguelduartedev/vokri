@@ -1,3 +1,4 @@
+import { authoredProgress, unitTitle } from '@/i18n/authored-course';
 import { stageName } from '@/i18n/education';
 import { useLocale } from '@/i18n/context';
 import { router } from 'expo-router';
@@ -55,14 +56,15 @@ function EvidenceSection({
   );
 }
 function Progress({ language }: { language: LearningLanguage }) {
-  const { t, languageName } = useLocale();
+  const { t, languageName, locale } = useLocale();
   const store = useLearning();
   useSyncExternalStore(store.subscribe, store.getRevision);
   const unit = store.course.recommended(language),
     units = unitLessons(language, unit.unitId),
     done = store.course.completed(language),
     met = store.course.encounters(language),
-    { recent, revisit } = practicalProgress(language, store.course.responses(language));
+    { recent, revisit } = practicalProgress(language, store.course.responses(language),
+      (item, lesson, exercise, row) => authoredProgress(item, lesson, exercise, row, locale));
   return (
     <ReadingPage back={t('nav.course')} fallback="/course" onBack={() => router.dismissTo('/course')}>
       <View style={{ gap: 6 }}>
@@ -71,7 +73,7 @@ function Progress({ language }: { language: LearningLanguage }) {
         </Type>
         <Type variant="display" accessibilityRole="header">{t('common.yourProgress')}</Type>
         <Type>
-          {unit.unitTitle} · {t('course.lessonsCompleted', { count: units.filter((u) => done.has(u.lesson.id)).length, total: units.length })}</Type>
+          {unitTitle(unit, locale)} · {t('course.lessonsCompleted', { count: units.filter((u) => done.has(u.lesson.id)).length, total: units.length })}</Type>
       </View>
       <EvidenceSection
         heading={t('common.recentlyPractised')}

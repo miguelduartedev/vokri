@@ -1,3 +1,4 @@
+import { authoredFeedbackFor } from "@/i18n/authored-course";
 import { coursePresentation } from '@/i18n/education';
 import type { Translator } from '@/i18n/messages';
 import { useLocale } from '@/i18n/context';
@@ -168,15 +169,21 @@ function Interaction({
   const index = lesson.steps.findIndex((s) => s.id === cp.stepId),
     step = lesson.steps[index];
   const ex = exerciseAt(lesson, cp.stepId, cp.child, cp.variant);
-  const presentation = coursePresentation(unit, i18n.locale);
+  const presentation = coursePresentation(unit, i18n.locale, i18n.counterpart);
   const visibleExercise = ex && presentation.exercise(ex.id);
+  const authoredExercise = ex && presentation.authored?.exercise(ex.id);
   const visibleCheckpoint = presentation.checkpoint(step.id);
+  const authoredCheckpoint = presentation.authored?.checkpoint(step.id);
   const blocks = presentation.blocks(step.id) ?? ('blocks' in step ? step.blocks : undefined);
   const priceLookup = ex?.kind === 'multiple_choice' && ex.priceLookup
     ? unitCompletionCopy('sv', 'unit.daily-timetable').references?.find(({ title }) => title === 'Number lookup')
     : undefined;
   const response = ex && cp.pending ? course.latest(a, ex.id) : undefined;
   const outcome = response?.outcome;
+  const authoredFeedback = ex && response && authoredFeedbackFor(unit, ex, response, i18n.locale);
+  const displayedModel = outcome && ex?.kind === 'multiple_choice'
+    ? authoredExercise?.choice(ex.accepted[0]) ?? outcome.model
+    : outcome?.model;
   const purchaseBaskets = step.kind === 'checkpoint' ? step.purchaseBaskets : undefined;
   const nextBasket = Object.values(purchaseBaskets ?? {}).find((b) => b.orderExerciseId === ex?.id);
   const currentBasket = ex && purchaseBaskets?.[ex.id];
@@ -184,9 +191,10 @@ function Interaction({
   const nextVisitor = Object.values(visitorRepairs ?? {}).find((repair) => repair.selectionId === ex?.id);
   const currentVisitor = ex && visitorRepairs?.[ex.id];
   const replyId = step.kind === 'checkpoint' && ex ? step.repeatableReply?.[ex.id] : undefined;
-  const repeatedReply = replyId && lesson.exercises.find((e) => e.id === replyId)?.prompt;
+  const earlierReply = replyId && lesson.exercises.find((e) => e.id === replyId);
+  const repeatedReply = earlierReply && (presentation.authored ? earlierReply.stimulus : earlierReply.prompt);
   const correctedVisitor = currentVisitor && course.latest(a, currentVisitor.selectionId)?.outcome.classification !== 'accepted'
-    ? currentVisitor.correction : undefined;
+    ? authoredCheckpoint?.repair(ex!.id) ?? currentVisitor.correction : undefined;
   const correctedBasket =
     currentBasket &&
     course.latest(a, currentBasket.orderExerciseId)?.outcome.capability?.result !== 'demonstrated'
@@ -245,6 +253,7 @@ function Interaction({
     : foundationsDone ? course.foundationsEvidence(unit.language) : [];
   const stageLabel = extensionDone ? t('course.a1ExtensionComplete') : t('course.a1FoundationsComplete');
   const copy = unitCompletionCopy(unit.language, unit.unitId);
+  const authoredCompletion = presentation.authored?.unitCompletion;
 
   const fresh = unitDone && copy.fresh && course.freshCheckpoint(a);
   const separateTurns: NonNullable<typeof copy.independentTurns> =
@@ -308,7 +317,7 @@ function Interaction({
             variant="secondary"
             label={
               practiceAction ??
-              (t('course.practise') + " ") + nextPracticeRoute(step, cp.variant).label + (" " + t('course.checkpoint'))
+              t('course.practiseCheckpointRoute', { route: authoredCheckpoint?.route(nextPracticeRoute(step, cp.variant).id) ?? nextPracticeRoute(step, cp.variant).label })
             }
             onPress={() => save(() => open(caller, lesson.id, true, true))}
           />
@@ -347,7 +356,9 @@ function Interaction({
             : nextBasket && outcome?.capability?.result !== 'demonstrated'
               ? (t('common.continueWith') + " ") + nextBasket.basket
               : nextVisitor && outcome?.classification !== 'accepted'
-                ? (t('common.continueWith') + " ") + nextVisitor.person
+                ? presentation.authored
+                  ? t('course.continueWithHost', { host: nextVisitor.person })
+                  : (t('common.continueWith') + " ") + nextVisitor.person
                 : t('action.continue')
         }
         onPress={() => act({ type: 'continue' })}
@@ -469,16 +480,16 @@ function Interaction({
       {complete ? (
         <>
           <Type variant="eyebrow">
-            {stageDone ? stageLabel : unitDone ? (t('course.unit') + " ") + position.unit + ' COMPLETE' : t('course.lessonComplete')}
+            {stageDone ? stageLabel : unitDone ? t('course.unitComplete', { position: position.unit }).toUpperCase() : t('course.lessonComplete')}
           </Type>
           <Type variant="display" accessibilityRole="header">
-            {unitDone ? copy.heading : (presentation.completionHeading ?? presentation.title)}
+            {unitDone ? authoredCompletion?.heading ?? copy.heading : (presentation.completionHeading ?? presentation.title)}
           </Type>
           {(!unitDone || (!stageDone && copy.body !== lesson.completion.body)) && (
             <Type>{emphasis(presentation.completion)}</Type>
           )}
           {extensionDone && <Type>{t('course.youCompletedTheSwedishA1ExtensionWritten')}</Type>}
-          {unitDone && <Type>{copy.body}</Type>}
+          {unitDone && <Type>{authoredCompletion?.body ?? copy.body}</Type>}
           {stageDone && (
             <Surface>
               {extensionDone && <Type variant="label">{t('course.writtenExitReportFirstSitting')}</Type>}
@@ -497,7 +508,7 @@ function Interaction({
           )}
           {unitDone && separateTurns.map(({ turn, copy, dimension }) =>
             course.freshCheckpoint(a, turn, dimension) && (
-              <Type key={turn}>{copy}</Type>
+              <Type key={turn}>{authoredCompletion?.turn(turn) ?? copy}</Type>
             ),
           )}
           {!!summary?.forms.length && (
@@ -535,18 +546,21 @@ function Interaction({
       ) : (
         <>
           <Type variant="eyebrow" color={colors.secondary}>
-            {selfCheck ? t('course.independentWritingPractice') : stepLabel(i18n, step, ex, cp.child, unit.language).toUpperCase()}
+            {selfCheck ? t('course.independentWritingPractice') :
+              presentation.authored && step.kind === 'exercise' && ex?.kind === 'text_input'
+                ? t('language.writeSwedish').toUpperCase()
+                : stepLabel(i18n, step, ex, cp.child, unit.language).toUpperCase()}
           </Type>
           {step.kind === 'checkpoint' && (
             <View style={{ gap: 4 }}>
               <Type variant="section">
                 {cp.variant &&
-                  checkpointRoutes(step)[
+                  (authoredCheckpoint?.route(cp.variant) ?? checkpointRoutes(step)[
                     parallelRoute(step, cp.variant) ? 'parallel' : 'primary'
-                  ].label + ' · '}
-                {visibleCheckpoint?.heading ?? step.heading}
+                  ].label) + ' · '}
+                {authoredCheckpoint?.heading ?? visibleCheckpoint?.heading ?? step.heading}
               </Type>
-              <Type>{emphasis(visibleCheckpoint?.instruction ?? step.instruction)}</Type>
+              <Type>{emphasis(authoredCheckpoint?.instruction ?? visibleCheckpoint?.instruction ?? step.instruction)}</Type>
               {step.station && !cp.practice && (
                 <Type variant="caption">
                   {stationIndex < 0
@@ -573,7 +587,7 @@ function Interaction({
               return (
                 <View key={JSON.stringify([target, form, sense])} style={{ gap: 4 }}>
                   <Type variant="page">{form}</Type>
-                  <Type color={colors.secondary}>{sense}</Type>
+                  <Type color={colors.secondary}>{presentation.authored?.sense(step.id, target) ?? sense}</Type>
                 </View>
               );
             })}
@@ -591,7 +605,7 @@ function Interaction({
               {correctedVisitor && <Type>{correctedVisitor}</Type>}
               {correctedBasket && <Type>{correctedBasket}</Type>}
               <Type variant="title" accessibilityRole="header">
-                {emphasis(visibleExercise?.instruction ?? ex.prompt)}
+                {emphasis(authoredExercise?.instruction ?? visibleExercise?.instruction ?? ex.prompt)}
               </Type>
               {repeatedReply && (
                 <View style={{ gap: 6 }}>
@@ -603,14 +617,16 @@ function Interaction({
                   {reference === replyId && <Type>{emphasis(repeatedReply)}</Type>}
                 </View>
               )}
-              {visibleExercise?.cue && (
+              {(ex.cue?.text ?? visibleExercise?.cue) && (
                 <View style={{ gap: 4 }}>
                   <Type variant="caption">{t('language.englishCue')}</Type>
-                  <Type accessibilityLanguage="en">{visibleExercise.cue}</Type>
+                  <Type accessibilityLanguage="en">{ex.cue?.text ?? visibleExercise?.cue}</Type>
                 </View>
               )}
-              {visibleExercise?.hint && !cp.pending && <Type variant="caption">{visibleExercise.hint}</Type>}
-              {ex.stimulus && <Type variant="section">{emphasis(ex.stimulus)}</Type>}
+              {(authoredExercise?.hint ?? (authoredExercise && ex.hint) ?? visibleExercise?.hint) && !cp.pending && (
+                <Type variant="caption">{authoredExercise?.hint ?? visibleExercise?.hint}</Type>
+              )}
+              {ex.stimulus && <Type variant={presentation.authored ? "body" : "section"} accessibilityLanguage={presentation.authored ? unit.language : undefined}>{emphasis(ex.stimulus)}</Type>}
               {priceLookup && !cp.pending && (
                 <View style={{ gap: 6 }}>
                   <Button
@@ -641,7 +657,7 @@ function Interaction({
                       variant={response?.raw === id ? 'primary' : 'secondary'}
                       align="left"
                       disabled={cp.pending}
-                      label={choice.text.replace(/\*\*/g, '')}
+                      label={(authoredExercise?.choice(id) ?? choice.text).replace(/\*\*/g, '')}
                       accessibilityState={{ selected: response?.raw === id }}
                       onPress={() => act({ type: 'submit', raw: id })}
                     />
@@ -730,16 +746,21 @@ function Interaction({
                   <Type variant="label">{t('course.onePossibleMessage')}</Type>
                   <Type>{emphasis(outcome.model)}</Type>
                   <Type variant="label">{t('course.checkYourMessage')}</Type>
-                  {selfCheck.map((item) => <Type key={item}>{'• ' + item}</Type>)}
+                  {selfCheck.map((item) => (
+                    typeof item === 'string'
+                      ? <Type key={item}>{'• ' + item}</Type>
+                      : <Type key={item.id}>{'• ' + (authoredExercise?.checklist(item.id) ?? item.text)}</Type>
+                  ))}
                 </Surface>
               ) : <Surface>
                 <Type variant="section" accessibilityRole="header">
                   {feedbackTitle(t, outcome.classification, i18n.locale === 'en' ? lesson.participation : {})}
                 </Type>
-                <Type>{emphasis(outcome.feedback)}</Type>
-              {visibleExercise?.feedback && <Type>{visibleExercise.feedback}</Type>}
-                {outcome.classification !== 'accepted' && outcome.feedback !== outcome.model && (
-                  <Type variant="section">{emphasis(outcome.model)}</Type>
+                <Type>{emphasis(authoredFeedback ?? outcome.feedback)}</Type>
+                {visibleExercise?.feedback && <Type>{visibleExercise.feedback}</Type>}
+                {outcome.classification !== 'accepted' && displayedModel &&
+                  (authoredFeedback ?? outcome.feedback) !== displayedModel && (
+                    <Type variant="section">{emphasis(displayedModel)}</Type>
                 )}
                 {outcome.classification === 'not_sure' &&
                   lesson.participation.modelAcknowledgement && (

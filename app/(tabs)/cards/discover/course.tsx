@@ -1,3 +1,4 @@
+import { unitTitle } from '@/i18n/authored-course';
 import { useLocale } from '@/i18n/context';
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
 import { useState } from 'react';
@@ -37,7 +38,7 @@ function Words({
   unitId: string;
   fromCourse: boolean;
 }) {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   const store = useLearning(),
     { enrolled } = useInventory(language),
     { run, error } = useLearningAction(),
@@ -69,11 +70,11 @@ function Words({
         >
           <Type variant="label">{fromCourse ? t('course.backToCourse') : t('course.backToDiscover')}</Type>
         </Control>
-        <Type variant="eyebrow">{t('course.courseVocabulary') + " "}{unit.unitTitle.toUpperCase()}</Type>
+        <Type variant="eyebrow">{t('course.courseVocabulary') + " "}{unitTitle(unit, locale).toUpperCase()}</Type>
         <Type variant="page" accessibilityRole="header">{t('course.wordsFromYourCourse')}</Type>
         <Type>
-          {rows.length} {rows.length === 1 ? 'word' : 'words'}{" " + t('course.reachedIn') + " "}{unit.unitTitle}
-          {/[.!?]$/.test(unit.unitTitle) ? '' : '.'}
+          {rows.length} {rows.length === 1 ? 'word' : 'words'}{" " + t('course.reachedIn') + " "}{unitTitle(unit, locale)}
+          {/[.!?]$/.test(unitTitle(unit, locale)) ? '' : '.'}
         </Type>
         <SearchField query={query} change={change} label={t('course.searchCourseWords')} />
         {filtered.map(({ item, forms }) => (

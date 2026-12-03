@@ -59,7 +59,7 @@ it('uses native number and date formatting with an offline cardinal rule', () =>
 });
 
 it('binds only canonical lesson, step, exercise and vocabulary IDs', () => {
-  expect(courseLessons('sv')).toHaveLength(101);
+  expect(courseLessons('sv')).toHaveLength(112);
   expect(courseLessons('fi')).toHaveLength(46);
   expect(Object.keys(courseOverlays)).toHaveLength(2);
   for (const language of languages) {

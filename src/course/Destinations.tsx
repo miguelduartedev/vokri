@@ -1,3 +1,4 @@
+import { unitTitle } from '@/i18n/authored-course';
 import { useLocale } from '@/i18n/context';
 import { coursePresentation, stageName } from '@/i18n/education';
 import { reviewBatchSize } from '../domain/learning/review';
@@ -174,14 +175,14 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
                 : stageLabel
                   ? stageLabel
                   : attempt
-                  ? (t('course.unit') + " ") + lessonNumber(unit).unit + ' COMPLETE'
+                  ? t('course.unitComplete', { position: lessonNumber(unit).unit }).toUpperCase()
                   : done.size
                     ? t('course.nextLesson')
                     : t('course.firstLesson')}
         </Type>
         {showA2 && !preferCards && !preferDue && <Type color={colors.secondary}>{stageName(unit, t)}</Type>}
         <Type variant="page">
-          {attempt?.status === 'completed' && !preferCards && !preferDue ? unit.unitTitle : title}
+          {attempt?.status === 'completed' && !preferCards && !preferDue ? unitTitle(unit, locale) : title}
         </Type>
         <Type color={colors.secondary}>
           {preferCards
@@ -189,8 +190,8 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
             : preferDue
               ? name + (" " + t('course.vocabularyFromYourStudyQueue'))
               : attempt?.status === 'completed'
-                ? lesson.completion.body
-                : lesson.objective}
+                ? presentation.completion
+                : presentation.objective}
         </Type>
         <Button
           label={preferCards ? sessionLabel : preferDue ? reviewLabel : lessonLabel}
@@ -275,7 +276,7 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
             : t('course.unitPosition', { position: String(position.unit).padStart(2, '0') }).toUpperCase()}
         </Type>
         {hasExtension && <Type color={colors.secondary}>{stageName(unit, t)}</Type>}
-        <Type variant="page">{unit.unitTitle}</Type>
+        <Type variant="page">{unitTitle(unit, locale)}</Type>
         <Type>{stageLabel ? presentation.completion : presentation.objective}</Type>
         <Type variant="caption">{t('course.lessonPosition', { position: position.unit + '.' + position.lesson,
           title: presentation.title, minutes: [...new Set(unit.lesson.minutes)].join('–') })}</Type>
@@ -307,7 +308,7 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
             </View>
           )}
           <Type variant="eyebrow">
-            {group.unitTitle.toUpperCase()} ·{' '}
+            {unitTitle(group, locale).toUpperCase()} ·{' '}
             {t('course.lessonsCompleted', { count: group.lessons.filter((u) => done.has(u.lesson.id)).length, total: group.lessons.length }).toUpperCase()}</Type>
           {group.lessons.map((entry, i) => {
             const { lesson } = entry;
@@ -344,7 +345,7 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
           })}
           <ActionRow
             title={t('cards.courseVocabulary')}
-            detail={group.unitTitle}
+            detail={unitTitle(group, locale)}
             onPress={() => router.push(courseWordsRoute(language, group.unitId, 'course'))}
           />
         </View>

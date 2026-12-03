@@ -211,7 +211,16 @@ function describe(row: EvidenceRow, ex: Exercise) {
         : 'You completed the response ' + written + ' after feedback.';
   }
 }
-export function practicalProgress(language: LearningLanguage, rows: EvidenceRow[]) {
+export type ProgressPresentation = {
+  title: string;
+  description: string;
+  source: string;
+  prompt: string;
+  dimensions: string[];
+};
+type PresentEvidence = (item: ProgressPresentation, unit: ReturnType<typeof courseLessons>[number], exercise: Exercise, row: EvidenceRow) => ProgressPresentation;
+
+export function practicalProgress(language: LearningLanguage, rows: EvidenceRow[], present?: PresentEvidence) {
   // CourseStore supplies newest receipt first, breaking timestamp ties by insertion order.
   const recent = [],
     revisit = [];
@@ -266,11 +275,12 @@ export function practicalProgress(language: LearningLanguage, rows: EvidenceRow[
         .filter(Boolean)
         .join(' · '),
     };
-    recent.push(item);
+    const displayed = present ? { ...item, ...present(item, unit, ex, row) } : item;
+    recent.push(displayed);
     if (!settled.has(strand)) {
       settled.add(strand);
       if ((ex.kind !== 'text_input' || !ex.selfCheck) && (o.classification !== 'accepted' || o.assisted))
-        revisit.push(item);
+        revisit.push(displayed);
     }
   }
   return { recent, revisit };

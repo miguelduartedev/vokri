@@ -1,3 +1,4 @@
+import { unitTitle } from '@/i18n/authored-course';
 import { useLocale } from '@/i18n/context';
 import { router, useFocusEffect, useIsFocused } from 'expo-router';
 import {
@@ -85,7 +86,7 @@ function Setup({
   setConfig: (config: MatchConfig) => void;
   error: string;
 }) {
-  const { t, languageName, counterpart } = useLocale();
+  const { t, languageName, counterpart, locale } = useLocale();
   const learning = useLearning();
   const revision = useSyncExternalStore(learning.subscribe, learning.getRevision);
   const { source, unitId, size } = config;
@@ -141,7 +142,7 @@ function Setup({
             units.map((unit) => (
               <Choice
                 key={unit.unitId}
-                label={unit.unitTitle}
+                label={unitTitle(unit, locale)}
                 checked={unitId === unit.unitId}
                 onPress={() => setConfig({ ...config, unitId: unit.unitId })}
               />

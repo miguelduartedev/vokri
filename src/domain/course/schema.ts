@@ -43,9 +43,14 @@ export const checkpointVariant = z.enum([
   'shift-parallel',
   'handover-primary',
   'handover-parallel',
+  'occasion-primary',
+  'occasion-parallel',
+  'invite-primary',
+  'invite-parallel',
 ]);
 const namedRoute = z.object({ id: checkpointVariant, label: text });
 const block = z.object({
+  id: text.optional(),
   kind: z.enum(['heading', 'example', 'text']),
   text,
   translation: text.optional(),
@@ -114,6 +119,7 @@ const exercise = z.object({
   demand: text,
   difficulty: text.optional(),
   suppliedCue: z.literal(true).optional(),
+  cue: z.object({ language: z.literal('en'), text }).optional(),
   prompt: text,
   stimulus: text.nullable(),
   hint: text.nullable(),
@@ -157,7 +163,7 @@ export const exerciseSchema = z.discriminatedUnion('kind', [
   }),
   exercise.extend({
     kind: z.literal('text_input'),
-    selfCheck: ids.min(2).max(5).optional(),
+    selfCheck: z.array(z.union([text, z.object({ id: text, text })])).min(2).max(5).optional(),
     answerParts: z.object({
       separator: z.enum(['word', 'sentence']),
       slots: z.array(z.object({

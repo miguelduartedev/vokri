@@ -2230,7 +2230,7 @@ it('restores a revision-14 A2 course and a later self-assessed handover response
   const allTables = [...unrelated, ...courseTables];
   const before = inventory(db, allTables);
   const current = (await pick((await createBackup(prefs())).file.uri))!;
-  expect(current.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 15 } });
+  expect(current.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 16 } });
   await freshTarget(null);
   await restoreBackup(current, prefs());
   ({ db, store } = await learningConnection());
@@ -2241,3 +2241,37 @@ it('restores a revision-14 A2 course and a later self-assessed handover response
   expect(inventory(db, unrelated)).toEqual(expected);
   expect(store.course.extensionEvidence('sv')).toEqual(historicalA1);
 }, 20_000);
+
+it('restores multilingual invitation work with the reply still withheld', async () => {
+  let { db, store } = await learningConnection();
+  bilingualInventory(store);
+  const learnerTables = [...cardsTables, ...courseTables, 'contextual_review', 'word_match', 'study_time'];
+  const final = courseLessons('sv').at(-1)!;
+  for (const { lesson } of courseLessons('sv').slice(0, -1)) walkLesson(store.course, store.course.begin('sv', lesson.id));
+  const { lesson } = final;
+  const attempt = walkLesson(store.course, store.course.begin('sv', lesson.id),
+    ({ checkpoint }) => checkpoint.variant === 'invite-primary');
+  const prompt = exerciseAt(lesson, attempt.checkpoint.stepId, 0, attempt.checkpoint.variant)!;
+  const raw = 'Jag kan inte klockan ett eftersom jag arbetar då.\nPassar klockan fem?';
+  store.course.draft(attempt, raw);
+  store.course.act(store.course.current('sv', lesson.id)!, { type: 'submit', raw });
+  const pending = store.course.current('sv', lesson.id)!;
+  expect(pending.checkpoint).toMatchObject({ variant: 'invite-primary', child: 0, pending: true });
+  const state = inventory(db, learnerTables);
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify({
+    schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'dark', appLocale: 'fi', translationLanguage: 'en',
+  }));
+  const taken = (await pick((await createBackup(prefs())).file.uri))!;
+  expect(taken.header).toMatchObject({ version: 5, databaseVersion: 8, courseRevisions: { sv: 16 },
+    preferences: { appLocale: 'fi', translationLanguage: 'en' } });
+  await freshTarget(null);
+  await restoreBackup(taken, prefs());
+  ({ db, store } = await learningConnection());
+  expect(inventory(db, learnerTables)).toEqual(state);
+  expect(store.course.current('sv', lesson.id)).toEqual(pending);
+  expect(store.course.latest(pending, prompt.id)?.raw).toBe(raw);
+  store.course.act(pending, { type: 'continue' });
+  const { checkpoint } = store.course.current('sv', lesson.id)!;
+  expect(exerciseAt(lesson, checkpoint.stepId, checkpoint.child, checkpoint.variant)?.stimulus)
+    .toBe('Ja, 17.00 passar. Kan du ta med bröd?');
+}, 30_000);

@@ -21,7 +21,7 @@ export type Encounter = {
   sense: string;
 };
 type ReadingStep = Extract<CourseUnit['lesson']['steps'][number], { blocks: unknown }>;
-type Source = { lessonId: string; title: string; unit: string };
+type Source = { lessonId: string; title: string; unit: string; unitId?: string };
 export type Reference = {
   language: LearningLanguage;
   id: string;
@@ -31,6 +31,7 @@ export type Reference = {
   met: boolean;
   wordId?: string;
   role?: 'recognition' | 'production';
+  origin?: { lessonId: string; unitId: string; stepId: string };
   blocks: ReadingStep['blocks'];
   sources: Source[];
 };
@@ -102,6 +103,7 @@ export function referenceIndex(
       title: string,
       meaning: string,
       met: boolean,
+      stepId: string,
       blocks: ReadingStep['blocks'],
       wordId?: string,
       role?: Reference['role'],
@@ -117,13 +119,14 @@ export function referenceIndex(
           met,
           blocks: [],
           sources: [],
+          origin: { lessonId: lesson.id, unitId: unit.unitId, stepId },
           wordId,
           role,
         } as Reference);
       if (met && role) ref.role = role;
       ref.met ||= met;
       if (!ref.sources.some((s) => s.lessonId === lesson.id))
-        ref.sources.push({ lessonId: lesson.id, title: lesson.title, unit: unit.unitTitle });
+        ref.sources.push({ lessonId: lesson.id, title: lesson.title, unit: unit.unitTitle, unitId: unit.unitId });
       for (const block of blocks)
         if (!ref.blocks.some((b) => b.text === block.text && b.translation === block.translation))
           ref.blocks.push(block);
@@ -138,6 +141,7 @@ export function referenceIndex(
           titles[step.id] ?? lesson.title,
           '',
           readSteps.has(step.id),
+          step.id,
           step.blocks,
         );
       for (const { target, form, sense, role } of introductionForms(unit, step)) {
@@ -145,7 +149,7 @@ export function referenceIndex(
         const met = seen.has(JSON.stringify([lesson.id, step.id, key]));
         const word = unit.vocabulary.find((w) => w.wordId === target);
         if (word && met && role !== 'support' && getVocabularyItem(word))
-          add(key, 'vocabulary', form, sense, true, step.blocks, target, role);
+          add(key, 'vocabulary', form, sense, true, step.id, step.blocks, target, role);
         if (target.startsWith('grammar.'))
           add(
             target,
@@ -153,6 +157,7 @@ export function referenceIndex(
             titles[target] ?? form,
             form + ' · ' + sense,
             met,
+            step.id,
             grammarBlocks(unit, step, target),
           );
         if (target.startsWith('phrase.'))
@@ -162,6 +167,7 @@ export function referenceIndex(
             form,
             sense,
             met,
+            step.id,
             step.blocks,
             undefined,
             role === 'support' ? undefined : role,
@@ -176,7 +182,7 @@ export function referenceIndex(
     );
     for (const ref of refs.values())
       if (!ref.wordId && linked.has(ref.id) && !ref.sources.some((s) => s.lessonId === lesson.id))
-        ref.sources.push({ lessonId: lesson.id, title: lesson.title, unit: unit.unitTitle });
+        ref.sources.push({ lessonId: lesson.id, title: lesson.title, unit: unit.unitTitle, unitId: unit.unitId });
   }
   return [...refs.values()].sort((a, b) => Number(b.met) - Number(a.met));
 }
