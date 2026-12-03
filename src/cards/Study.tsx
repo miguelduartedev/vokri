@@ -453,8 +453,8 @@ export function Study({
     );
   } else if (card && contextCard) {
     const index = first.findIndex((entry) => entry.position === card.position);
-    counter = index + 1 + ' of ' + first.length;
-    stage = 'REVIEW · WRITTEN EXERCISE';
+    counter = t('cards.contextualPosition', { count: index + 1, total: first.length });
+    stage = t('cards.contextualStage').toUpperCase();
     progress = (index + Number(!!contextCard.receipt)) / first.length;
     const contextualProps = {
       occurrence: contextCard,

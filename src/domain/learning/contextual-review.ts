@@ -105,11 +105,27 @@ const standaloneDictionaryCues = new Set([
   'ex.food-and-quantities.food-you-use.recall-omena',
 ]);
 
+// Published cues are immutable because they are part of the backup validation contract.
+const scopedCounterpartCues = {
+  'ex.belongings.offer-at-the-door': { language: 'sv', locale: 'fi', text: 'tässä' },
+  'ex.daily-life.monday-thursday.write-monday': { language: 'fi', locale: 'sv', text: 'måndag' },
+  'ex.people-and-descriptions.people-close-to-you.write-ystava': {
+    language: 'fi', locale: 'sv', text: 'vän – ordet du tidigare kände igen i enhet 2, inte vardagsordet för kompis.',
+  },
+} as const;
+
+export function scopedContextualCue(exerciseId: string, language: string, locale: string) {
+  const cue = scopedCounterpartCues[exerciseId as keyof typeof scopedCounterpartCues];
+  if (cue?.language === language && cue.locale === locale) {
+    return { exerciseId, text: cue.text, locale: cue.locale };
+  }
+}
+
 export function contextualDisplayCue(
   prompt: ContextualPrompt,
   snapshot?: import('./flashcard-content').FlashcardSnapshot,
 ) {
-  if (prompt.languageId === 'sv' && snapshot?.contextual?.exerciseId === prompt.exercise.id)
+  if (snapshot?.contextual?.exerciseId === prompt.exercise.id)
     return { text: snapshot.contextual.text, locale: snapshot.contextual.locale };
   return standaloneDictionaryCues.has(prompt.exercise.id) &&
     prompt.english === prompt.sense && snapshot?.target === prompt.form &&

@@ -84,15 +84,16 @@ export function ContextualCard({
   const writing = !receipt || (practising && !practice);
   const result = practice?.outcome ?? receipt?.outcome;
   const cue = contextualDisplayCue(prompt, snapshot);
-  const unit = prompt.languageId === 'sv' ? resolveLesson('sv', prompt.exercise.lessonId) : undefined;
-  const presentation = unit && authoredPresentation(unit, locale, 'en')?.exercise(prompt.exercise.id, cue?.locale);
-  const feedback = unit && result && authoredFeedbackFor(unit, prompt.exercise, {
+  const unit = resolveLesson(prompt.languageId, prompt.exercise.lessonId);
+  const presentation = authoredPresentation(unit, locale, 'en')?.exercise(prompt.exercise.id, cue?.locale);
+  const instruction = cue && prompt.languageId === 'sv' ? presentation?.instruction : undefined;
+  const feedback = result && authoredFeedbackFor(unit, prompt.exercise, {
     outcome: result, raw: practice?.raw ?? receipt?.raw ?? null,
   }, locale);
   return (
     <>
       <Type variant="title" accessibilityRole="header">
-        {unit && cue ? emphasis(presentation?.instruction ?? prompt.exercise.prompt) : cue ? t('cards.writeDictionaryForm') : emphasis(prompt.exercise.prompt)}
+        {instruction ? emphasis(instruction) : cue ? t('cards.writeDictionaryForm') : emphasis(prompt.exercise.prompt)}
       </Type>
       {cue ? (
         <>

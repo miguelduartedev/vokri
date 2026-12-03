@@ -4,6 +4,8 @@ import { translator } from './messages';
 import type { CourseUnit } from '../domain/course/schema';
 import type { Reference } from '../domain/course/references';
 import type { AppLocale } from './locale';
+import type { LearningLanguage } from '../domain/languages';
+import { finnishFoundations, finnishFoundationsReport } from './course/finnish';
 import foodPreferences from './course/sv-food-and-preferences.json';
 import restaurantRequests from './course/sv-at-the-restaurant.json';
 import workingDay from './course/sv-work-and-professions.json';
@@ -32,23 +34,26 @@ import keepingInTouch from './course/extension/keeping-in-touch.json';
 
 type Copy = { sv: string; fi: string };
 type LocalCopy = Readonly<Record<string, Copy | undefined>>;
+type CounterpartCopy = Partial<Copy>;
+type CounterpartCopies = Readonly<Record<string, CounterpartCopy | undefined>>;
 type BlockCopy = { text?: Copy; translation?: Copy; context?: Copy;
   exampleGlosses?: {
     templates: Record<AppLocale, string>;
-    counterparts: Record<string, { en: string; fi: string }>;
+    counterparts: Record<string, { en: string; fi?: string; sv?: string }>;
   };
 };
 type ExerciseCopy = {
   instruction: Copy;
   hint?: Copy;
-  choices?: LocalCopy;
+  choices?: CounterpartCopies;
   legacyChoiceIds?: readonly string[];
-  stimulus?: Copy;
+  stimulus?: CounterpartCopy;
   preserve?: Copy;
   cueInstruction?: Copy;
+  instructionWithSwedishCounterpart?: string;
   retainedEnglishCue?: boolean;
-  cue?: { english: string; finnish: string; instructionEnglish: string };
-  pairs?: Record<string, { leftText?: Copy; rightText?: Copy; feedback?: Copy; confirmation?: Copy; reveal?: Copy }>;
+  cue?: { english: string; finnish?: string; swedish?: string; instructionEnglish: string };
+  pairs?: Record<string, { leftText?: CounterpartCopy; rightText?: CounterpartCopy; feedback?: Copy; confirmation?: Copy; reveal?: Copy }>;
   checklist?: LocalCopy;
   feedback: { correct?: Copy; notSure?: Copy; other?: Copy; specific?: LocalCopy; near?: LocalCopy; contains?: LocalCopy; otherValidForm?: LocalCopy };
 };
@@ -62,7 +67,7 @@ type LessonCopy = {
   blocks: Record<string, Record<string, BlockCopy>>;
   exercises: Record<string, ExerciseCopy>;
   checkpoints: Record<string, CheckpointCopy>;
-  senses?: Record<string, LocalCopy>;
+  senses?: Record<string, CounterpartCopies>;
 };
 type UnitCopy = {
   unitTitle: Copy;
@@ -98,6 +103,7 @@ const extensionUnits: Readonly<Record<string, UnitCopy | undefined>> = {
 
 export const authoredUnits: Readonly<Record<string, UnitCopy | undefined>> = {
   ...foundationsUnits,
+  ...finnishFoundations,
   ...extensionUnits,
   'unit.food-preferences': foodPreferences,
   'unit.restaurant-requests': restaurantRequests,
@@ -109,7 +115,7 @@ export const authoredUnits: Readonly<Record<string, UnitCopy | undefined>> = {
   'unit.study-and-work-plans': studyPlans,
 };
 
-const pick = (locale: AppLocale, copy?: Copy) => locale === 'en' ? undefined : copy?.[locale];
+const pick = (locale: AppLocale, copy?: CounterpartCopy) => locale === 'en' ? undefined : copy?.[locale];
 
 export function authoredEncounterSense(unitId: string, lessonId: string, stepId: string, wordId: string, locale: AppLocale, form?: string, sense?: string) {
   const senses = authoredUnits[unitId]?.lessons[lessonId]?.senses?.[stepId];
@@ -121,13 +127,11 @@ type TeachingBlock = Extract<CourseUnit['lesson']['steps'][number], { blocks: un
 function blockPresentation(block: TeachingBlock, copies: Record<string, BlockCopy> | undefined, locale: AppLocale, counterpart: AppLocale) {
   const local = block.id ? copies?.[block.id] : undefined;
   if (!local) return block;
-  // A Swedish example retains its original words. Only a distinct counterpart can translate it.
-  const translation = counterpart === 'fi' ? local.translation?.fi ?? block.translation : block.translation;
+  const translation = pick(counterpart, local.translation) ?? block.translation;
   const examples = local.exampleGlosses;
-  const glossLocale = counterpart === 'fi' ? 'fi' : 'en';
-  const text = examples && (locale !== 'en' || glossLocale !== 'en')
+  const text = examples && (locale !== 'en' || counterpart !== 'en')
     ? examples.templates[locale].replace(/\s*\{\{(\d+)\}\}\s*/gu, (_, id, offset, template: string) => {
-        const word = examples.counterparts[id]?.[glossLocale];
+        const word = examples.counterparts[id]?.[counterpart] ?? examples.counterparts[id]?.en;
         const left = offset > 0 && !/[(\s]/u.test(template[offset - 1]) ? ' ' : '';
         const end = offset + _.length;
         const right = end < template.length && !/[).,;:!?\s]/u.test(template[end]) ? ' ' : '';
@@ -153,8 +157,9 @@ export function authoredPresentation(unit: CourseUnit, locale: AppLocale, counte
   const source = authoredUnits[unit.unitId];
   const lesson = source?.lessons[unit.lesson.id];
   if (!source || !lesson) return;
+  const safeCounterpart = counterpart === unit.language ? 'en' : counterpart;
   return {
-    foundations: !!foundationsUnits[unit.unitId],
+    foundations: unit.language === 'fi' || !!foundationsUnits[unit.unitId],
     title: pick(locale, lesson.title),
     objective: pick(locale, lesson.objective),
     completion: pick(locale, lesson.completion),
@@ -172,28 +177,37 @@ export function authoredPresentation(unit: CourseUnit, locale: AppLocale, counte
       },
     },
     blocks(stepId: string, blocks: TeachingBlock[]) {
-      return blocks.map((block) => blockPresentation(block, lesson.blocks[stepId], locale, counterpart));
+      return blocks.map((block) => blockPresentation(block, lesson.blocks[stepId], locale, safeCounterpart));
     },
-    sense: (stepId: string, wordId: string, form?: string, sense?: string) => pick(counterpart,
-      lesson.senses?.[stepId]?.[form && sense ? JSON.stringify([wordId, form, sense]) : wordId] ?? lesson.senses?.[stepId]?.[wordId]),
+    sense(stepId: string, wordId: string, form?: string, sense?: string) {
+      // Finnish concept copy explains the target form in the interface language.
+      if (unit.language === 'fi' && (wordId.startsWith('grammar.') || wordId.startsWith('spoken.')))
+        return pick(locale, source.references[wordId]?.meaning) ?? sense;
+      const senses = lesson.senses?.[stepId];
+      const key = form && sense ? JSON.stringify([wordId, form, sense]) : wordId;
+      return pick(safeCounterpart, senses?.[key] ?? senses?.[wordId]);
+    },
     exercise(id: string, cueLocale: AppLocale = 'en', legacyChoiceLabels = false) {
       const exercise = lesson.exercises[id];
       if (!exercise) return;
+      const safeCue = cueLocale === unit.language ? 'en' : cueLocale;
+      const translatedCue = safeCue === 'fi' ? exercise.cue?.finnish
+        : safeCue === 'sv' ? exercise.cue?.swedish : undefined;
       return {
         instruction: exercise.cue
           ? pick(locale, exercise.cueInstruction) ?? exercise.cue.instructionEnglish
-          : pick(locale, exercise.instruction),
+          : pick(locale, exercise.instruction) ?? (safeCue === 'sv' ? exercise.instructionWithSwedishCounterpart : undefined),
         retainedEnglishCue: exercise.retainedEnglishCue,
-        cue: exercise.cue && { text: cueLocale === 'fi' ? exercise.cue.finnish : exercise.cue.english,
-          locale: cueLocale === 'fi' ? 'fi' as const : 'en' as const },
-        stimulus: pick(cueLocale, exercise.stimulus),
-        stimulusLocale: exercise.stimulus ? cueLocale : undefined,
+        cue: exercise.cue && { text: translatedCue ?? exercise.cue.english,
+          locale: translatedCue ? safeCue : 'en' as const },
+        stimulus: pick(safeCue, exercise.stimulus),
+        stimulusLocale: exercise.stimulus ? safeCue : undefined,
         preserve: pick(locale, exercise.preserve),
         pair: (id: string, field: 'leftText' | 'rightText' | 'feedback' | 'confirmation' | 'reveal') =>
-          pick(field === 'leftText' || field === 'rightText' ? cueLocale : locale, exercise.pairs?.[id]?.[field]),
+          pick(field === 'leftText' || field === 'rightText' ? safeCue : locale, exercise.pairs?.[id]?.[field]),
         hint: pick(locale, exercise.hint),
         choice: (id: string) => pick(
-          legacyChoiceLabels && exercise.legacyChoiceIds?.includes(id) ? locale : cueLocale,
+          legacyChoiceLabels && exercise.legacyChoiceIds?.includes(id) ? locale : safeCue,
           exercise.choices?.[id],
         ),
         checklist: (id: string) => pick(locale, exercise.checklist?.[id]),
@@ -224,14 +238,23 @@ export function authoredReference(ref: Reference, locale: AppLocale, counterpart
   const lesson = origin && unit?.lessons[origin.lessonId];
   if (!origin || !unit || !lesson) return ref;
   const copy = unit.references[ref.id];
+  const safeCounterpart = counterpart === ref.language ? 'en' : counterpart;
+  const meaningLocale = ref.language === 'fi' && ref.category === 'expressions' ? safeCounterpart : locale;
   const meaning = copy
-    ? pick(locale, copy.meaning)
-    : ref.wordId ? authoredEncounterSense(origin.unitId, origin.lessonId, origin.stepId, ref.wordId, counterpart, ref.title, ref.meaning) : undefined;
+    ? pick(meaningLocale, copy.meaning)
+    : ref.wordId ? authoredEncounterSense(origin.unitId, origin.lessonId, origin.stepId, ref.wordId, safeCounterpart, ref.title, ref.meaning) : undefined;
   return {
     ...ref,
     title: pick(locale, copy?.title) ?? ref.title,
     meaning: meaning ?? ref.meaning,
-    blocks: ref.blocks.map((block) => blockPresentation(block, lesson.blocks[origin.stepId], locale, counterpart)),
+    blocks: ref.blocks.map((block) => {
+      const current = lesson.blocks[origin.stepId];
+      const id = block.id;
+      const source = ref.language === 'fi' && id && !current?.[id]
+        ? Object.values(lesson.blocks).find((step) => Object.hasOwn(step, id))
+        : current;
+      return blockPresentation(block, source, locale, safeCounterpart);
+    }),
     sources: ref.sources.map((row) => ({
       ...row,
       title: authoredLessonTitle(row.lessonId, locale) ?? row.title,
@@ -337,8 +360,8 @@ export function authoredFeedbackFor(unit: CourseUnit, exercise: Exercise, row: P
 
 type ReportRow = { turn: string; dimension?: string; detail: string; label: string; modelOpened: boolean };
 
-export function foundationsReportLabel(locale: AppLocale, row: ReportRow) {
-  return writingReportLabel(locale, row, then_and_now.report);
+export function foundationsReportLabel(locale: AppLocale, row: ReportRow, language: LearningLanguage = 'sv') {
+  return writingReportLabel(locale, row, language === 'fi' ? finnishFoundationsReport : then_and_now.report);
 }
 
 export function extensionReportLabel(locale: AppLocale, row: ReportRow) {

@@ -252,6 +252,7 @@ export const messages = {
   'course.matchSelected': ['Selected', 'Vald', 'Valittu'],
   'course.matchResolved': ['Matched', 'Parat', 'Pari yhdistetty'],
   'course.englishCueInInstruction': ['The quoted cue is in English.', 'Den citerade ledtråden är på engelska.', 'Lainausmerkeissä oleva vihje on englanniksi.'],
+  'language.swedishCue': ['Swedish cue', 'Svensk ledtråd', 'Ruotsinkielinen vihje'],
   'language.finnishCue': ['Finnish cue', 'Finsk ledtråd', 'Suomenkielinen vihje'],
   'course.foundationWithSupport': ['With support', 'Med stöd', 'Tuen avulla'],
   'course.foundationUnderstood': ['Understood in writing', 'Förstod i skrift', 'Ymmärsi kirjoitettua tekstiä'],
@@ -265,6 +266,9 @@ export const messages = {
   'course.localResult.difficulty': ['needs practice', 'behöver övas', 'vaatii harjoittelua'],
   'course.localResult.unverified': ['unverified', 'ej bedömt', 'ei varmistettu'],
   'course.localSupported': ['with support', 'med stöd', 'tuettuna'],
+  'language.writeFinnish': ['Write in Finnish', 'Skriv på finska', 'Kirjoita suomeksi'],
+  'cards.contextualStage': ['Review · Written exercise', 'Repetition · Skrivuppgift', 'Kertaus · Kirjoitustehtävä'],
+  'cards.contextualPosition': ['{count} of {total}', '{count} av {total}', '{count}/{total}'],
   'language.writeSwedish': ['Write in Swedish', 'Skriv på svenska', 'Kirjoita ruotsiksi'],
   'course.continueWithHost': ['Continue with {host}', 'Fortsätt med {host}', 'Siirry viestiin ({host})'],
 } as const satisfies Record<string, Translations>;

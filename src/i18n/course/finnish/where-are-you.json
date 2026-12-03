@@ -1,0 +1,3975 @@
+{
+  "unitTitle": {
+    "sv": "Var är du?",
+    "fi": "Missä olet?"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Var är du?",
+      "fi": "Missä olet?"
+    },
+    "body": {
+      "sv": "Du övade på att fråga var något är, namnge platser, säga var du är, och prata om vart du ska. Du kan besöka de undervisade formulären i biblioteket.",
+      "fi": "Harjoittelit kysymistä, paikan nimeämistä, olinpaikan kertomista ja siitä, minne olet menossa. Voit käydä kirjastossa tutustumassa opetettuihin lomakkeisiin."
+    }
+  },
+  "lessons": {
+    "lesson.where-are-you.ask-where": {
+      "title": {
+        "sv": "Fråga var något finns",
+        "fi": "Kysy, missä jokin on"
+      },
+      "objective": {
+        "sv": "Fråga var något finns, skilj här från där och svara med bekanta verbformer.",
+        "fi": "Kysy, missä jokin on, erota täällä ja siellä toisistaan ja vastaa tutuilla verbimuodoilla."
+      },
+      "completion": {
+        "sv": "Du övade på att fråga **Missä se on?**, säga **Olen täällä**, och prata om något **siellä**. Nästa du har ll se hur finska kan säga \"i\" med ett ord slutar.",
+        "fi": "Harjoittelit kysymistä **Missä se on?**, sanoit **Olen täällä**, ja puhuit jostain **siellä**. Seuraavaksi ll, katso, miten suomalainen voi sanoa \"sananlopetuksella\"."
+      },
+      "completionHeading": {
+        "sv": "Frågar var.",
+        "fi": "Kysyin missä."
+      },
+      "blocks": {
+        "step.where-are-you.ask-where.opening": {
+          "text-a-small-question-that-helps-you-already-know-how-to-ask-about-people": {
+            "text": {
+              "sv": "**En liten fråga som hjälper.** Du vet redan hur man frågar om människor och saker. Nu fråga var något är, och säg om det är här eller där.",
+              "fi": "**Pieni kysymys, joka auttaa.** Tiedät jo, miten ihmisistä ja asioista voi kysyä. Kysy nyt, missä jokin on, ja sano, onko se siellä vai täällä."
+            }
+          }
+        },
+        "step.where-are-you.ask-where.where": {
+          "text-missa-where-use-it-for-location-not-where-someone-is-heading-you-may": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**missä** — {{0}} Use it for location, not where someone is heading. “You may have seen **Asun Suomessa**. That tells where you live; the question word for being somewhere is missä.”",
+                "sv": "**missä** — {{0}} Använd den för att lokalisera, inte dit någon är på väg.. du kanske har sett ** Asun Suomessa **. Det talar om var du bor; frågeordet för att vara någonstans är missä.",
+                "fi": "**missä** – {{0}} Käytä sitä sijaintiin, ei sinne, minne joku on menossa. ** Asun Suomessa **. Se kertoo, missä asut; kysymyssana jossain olemiselle on missä."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "where?",
+                  "sv": "var?"
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.ask-where.here-there": {
+          "text-taalla-here-near-the-speaker-s-location-siella-there-away-from-the-s": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**täällä** — {{0}} **siellä** — {{1}} “The speaker's position and the conversation matter, not just an English translation.”",
+                "sv": "**täällä** — {{0}} **siellä** — {{1}} och talarens ståndpunkt och samtalsämnet, inte bara en engelsk översättning.",
+                "fi": "**täällä** – {{0}} **siellä** – {{1}} – «Puhujan kanta ja keskustelu, ei vain englanninkielinen käännös."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "here, near the speaker's location.",
+                  "sv": "Här, nära högtalarens plats."
+                },
+                "1": {
+                  "en": "there, away from the speaker's location or at an established place.",
+                  "sv": "där, från talarens plats eller på en etablerad plats."
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.ask-where.where-question": {
+          "text-missa-se-on-where-is-it-the-word-se-was-introduced-in-unit-2-on-is-t": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Missä se on?** — {{0}} “The word **se** was introduced in Unit 2. **on** is the familiar ‘is’ form. The whole question is useful when looking for an item.”",
+                "sv": "**Missä se on?** — {{0}} och ordet ** se ** introducerades i enhet 2. **på** är den välkända formen. Hela frågan är användbar när man letar efter en vara...",
+                "fi": "**Missä se on?** – {{0}} Sana ** se ** otettiin käyttöön yksikössä 2. **on** on tuttu \"on\" -muoto. Koko kysymys on hyödyllinen, kun etsitään jotakin tuotetta."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "Where is it?",
+                  "sv": "Var är den?"
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.ask-where.location-replies": {
+          "text-olen-taalla-i-m-here-se-on-siella-it-is-there-these-are-short-comple": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Olen täällä.** — {{0}} **Se on siellä.** — {{1}} “These are short complete answers. You already know olen/on; the new part is saying where.”",
+                "sv": "**Olen täällä.** — {{0}} **Se on siellä.** — {{1}} och dessa är korta fullständiga svar. Du vet redan olen /on; den nya delen säger var.",
+                "fi": "**Olen täällä.** – {{0}} – **Se on siellä.** – {{1}} Nämä ovat lyhyitä täydellisiä vastauksia. Tiedät jo olen /on; uusi osa kertoo missä."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "I'm here.",
+                  "sv": "Jag är här."
+                },
+                "1": {
+                  "en": "It is there.",
+                  "sv": "Den är där."
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.ask-where.model": {
+          "text-looking-for-a-previously-mentioned-bag-missa-se-on-person-nearby-se": {
+            "text": {
+              "sv": "** Letar efter en tidigare nämnda påse:** “Missä se on?” **Person i närheten:** “Se on täällä.” ** Peka på en påse i ett annat rum:** “Se on siellä.”.Använd sammanhanget; ingen dold bild behövs.",
+              "fi": "**Etsimässä aiemmin mainittua laukkua:** “Missä se on?” ** Lähistöllä asuva henkilö:** “Se on täällä.” **Etsimässä laukkua toisessa huoneessa:** “Se on siellä.” Käytä kontekstia; piilokuvaa ei tarvita."
+            }
+          }
+        },
+        "step.where-are-you.ask-where.spoken-here-there": {
+          "text-in-casual-finnish-you-may-see-or-hear-taal-for-standard-taalla-and-s": {
+            "text": {
+              "sv": "På casual finska kan du se eller höra **tääl** för standard **täällä**, och **siel** för standard **siellä**. Erkänn dessa kortare varianter, men skriv standardformulären när du svarar.",
+              "fi": "Satunnaisessa suomen kielessä voit nähdä tai kuulla **tääl** standardia **täällä** ja **siel** standardia **siellä**. Tunnista nämä lyhyemmät versiot, mutta kirjoita vakiolomakkeet omiin vastauksiisi."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.where-are-you.ask-where.recognise-missa": {
+          "instruction": {
+            "sv": "Någon letar efter ett objekt. Vad frågar missä?",
+            "fi": "Joku etsii esinettä. Mitä missä kysyy?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Missä frågar om platsen.",
+              "fi": "Missä kysyy sijainnista."
+            },
+            "notSure": {
+              "sv": "Missä betyder var, fråga om plats.",
+              "fi": "Missä tarkoittaa missä, kysyen sijaintia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Vem? är kuka, en annan fråga.",
+                "fi": "Kuka? on kuka, eri kysymys."
+              },
+              "c": {
+                "sv": "Var skall man? är minne, introduceras senare. Missä frågar var något är.",
+                "fi": "Minne? on minne, joka esitellään myöhemmin. Missä kysyy, missä jokin on."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "Vilka då?"
+            },
+            "b": {
+              "sv": "Var är den?"
+            },
+            "c": {
+              "sv": "Vart ska jag?"
+            }
+          }
+        },
+        "ex.where-are-you.ask-where.select-taalla": {
+          "stimulus": {
+            "sv": "Du är här i samma rum."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Täällä avser här, där du är.",
+              "fi": "Täällä viittaa tähän, missä olet."
+            },
+            "notSure": {
+              "sv": "Använd täällä för här.",
+              "fi": "Käytä täällä tässä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Siellä avser där, bort från högtalaren eller på en annan plats.",
+                "fi": "Siellä viittaa sinne, pois puhujan luota tai johonkin muuhun paikkaan."
+              },
+              "b": {
+                "sv": "Nyt betyder nu, inte här.",
+                "fi": "Nyt tarkoittaa nyt, ei täällä."
+              }
+            }
+          },
+          "cue": {
+            "english": "You are standing in the same room as the speaker. Which word says ‘here’ from your position?",
+            "swedish": "Du står i samma rum som talaren. Vilket ord säger \"här från din position?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.where-are-you.ask-where.select-siella": {
+          "stimulus": {
+            "sv": "Ett föremål finns i ett annat rum, inte där du är."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Siellä betyder där på det andra stället.",
+              "fi": "Siellä tarkoittaa tuolla toisessa paikassa."
+            },
+            "notSure": {
+              "sv": "Använd siellä för där.",
+              "fi": "Käytä siellä tähän."
+            },
+            "specific": {
+              "b": {
+                "sv": "Täällä är här på högtalarens plats.",
+                "fi": "Täällä on täällä puhujan paikalla."
+              },
+              "c": {
+                "sv": "Missä frågar var något är; det är inte ett svar som betyder där.",
+                "fi": "Missä kysyy, missä jokin on; se ei ole vastaus, joka tarkoittaa siellä."
+              }
+            }
+          },
+          "cue": {
+            "english": "You are talking about an item in a different room. Which word says ‘there’?",
+            "swedish": "Du talar om ett föremål i ett annat rum. Vilket ord säger 'där?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.where-are-you.ask-where.question-meaning": {
+          "instruction": {
+            "sv": "Vad betyder Missä se på?",
+            "fi": "Mitä Missä se tarkoittaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Missä se på? frågar var den är.",
+              "fi": "Missä se on? kysyy, missä se on."
+            },
+            "notSure": {
+              "sv": "Det betyder att var är det?",
+              "fi": "Se tarkoittaa missä se on?"
+            },
+            "specific": {
+              "a": {
+                "sv": "Vad är det? är Mikä se på? i den undervisade distinktionen.",
+                "fi": "Mikä se on? onko Mikä se? opetetussa erossa."
+              },
+              "c": {
+                "sv": "Vem är det? använder kuka, inte missä.",
+                "fi": "Kuka se on? käyttää kuka, ei missä."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "Vad är det?"
+            },
+            "b": {
+              "sv": "Var är den?"
+            },
+            "c": {
+              "sv": "Vem är det?"
+            }
+          }
+        },
+        "ex.where-are-you.ask-where.replies-match": {
+          "stimulus": {
+            "sv": "Här och där från talarens synpunkt."
+          },
+          "instruction": {
+            "sv": "Matcha varje kort plats svar på dess betydelse.",
+            "fi": "Sopikaa yhteen kunkin lyhyen sijainnin kanssa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Olen täällä. säger att jag är här; Se på siellä. säger att det är där.",
+              "fi": "Olen täällä sanoo, että olen täällä; Se on siellä."
+            },
+            "notSure": {
+              "sv": "Olen täällä. = Jag är här; Se på siellä. = Det är där.",
+              "fi": "Olen täällä. = Olen tässä; Se on siellä. = Se on siellä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Olentäällä betyder att jag är här.",
+                "fi": "Olen täällä tarkoittaa, että olen tässä."
+              },
+              "b": {
+                "sv": "Se på siellä betyder att det finns där.",
+                "fi": "Se on siellä tarkoittaa, että se on olemassa."
+              }
+            }
+          },
+          "pairs": {
+            "olen-taalla": {
+              "feedback": {
+                "sv": "Olentäällä betyder att jag är här.",
+                "fi": "Olen täällä tarkoittaa, että olen tässä."
+              },
+              "confirmation": {
+                "sv": "Olen täällä. — Jag är här",
+                "fi": "Olen täällä. — Olen tässä"
+              },
+              "rightText": {
+                "sv": "Jag är här."
+              }
+            },
+            "se-on-siella": {
+              "feedback": {
+                "sv": "Se på siellä betyder att det finns där.",
+                "fi": "Se on siellä tarkoittaa, että se on olemassa."
+              },
+              "confirmation": {
+                "sv": "Se på siellä. — Den finns där",
+                "fi": "Se numerosta siellä."
+              },
+              "rightText": {
+                "sv": "Det är där."
+              }
+            }
+          }
+        },
+        "ex.where-are-you.ask-where.write-missa": {
+          "stimulus": {
+            "sv": "Var? (plats)"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Missä frågar var något är.",
+              "fi": "Missä kysyy, missä jokin on."
+            },
+            "near": {
+              "missa": {
+                "sv": "Skriv missä med ä, inte missa.",
+                "fi": "Kirjoita missä ja ä, älä missaa."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish location question word meaning where.",
+            "swedish": "Skriv det finska ortsfrågaordet som betyder var.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.ask-where.write-taalla": {
+          "stimulus": {
+            "sv": "här"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Täällä betyder här.",
+              "fi": "Täällä tarkoittaa tässä."
+            },
+            "other": {
+              "sv": "Formuläret är täällä, med två ä vokaler före ll.",
+              "fi": "Lomake on täällä, ja siinä on kaksi ä vokaalia ennen ll."
+            },
+            "near": {
+              "taalla": {
+                "sv": "Ordet är täällä, med ä och en lång vokal.",
+                "fi": "Sana on täällä, jossa on ä ja pitkä vokaali."
+              },
+              "tälä": {
+                "sv": "Skriv täällä, med två ä vokaler och ll.",
+                "fi": "Kirjoita täällä kahdella ä vokaalilla ja ll."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish word for here, at the speaker's location.",
+            "swedish": "Skriv det finska ordet för här, på talarens plats.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.ask-where.write-siella": {
+          "stimulus": {
+            "sv": "där"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Siellä betyder där.",
+              "fi": "Siellä tarkoittaa siellä."
+            },
+            "other": {
+              "sv": "Skriv siellä: dvs och en slutlig ä.",
+              "fi": "Kirjoita siellä: eli ja viimeinen ä."
+            },
+            "near": {
+              "siella": {
+                "sv": "Skriv siellä med ä.",
+                "fi": "Kirjoita siellä ä."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish word for there, at another place.",
+            "swedish": "Skriv det finska ordet för där, på en annan plats.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.ask-where.build-missa-se-on": {
+          "stimulus": {
+            "sv": "Använd varje token en gång."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Missä se på? är den fullständiga frågan.",
+              "fi": "Missä se on täydellinen kysymys."
+            },
+            "other": {
+              "sv": "Börja med Missä och placera se innan du börjar.",
+              "fi": "Aloita Missä ja aseta se ennen."
+            }
+          },
+          "cue": {
+            "english": "Put the supplied words in order to ask ‘Where is it?’",
+            "swedish": "Lägg till de medföljande orden för att fråga \"Var är det?",
+            "instructionEnglish": "Arrange the words."
+          },
+          "instruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          },
+          "cueInstruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          }
+        },
+        "ex.where-are-you.ask-where.checkpoint-location": {
+          "stimulus": {
+            "sv": "Föremålet är inte här, det är i ett annat rum."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Se på siellä. säger objektet är där.",
+              "fi": "Se on siellä. kohdan mukaan kohde on siellä."
+            },
+            "notSure": {
+              "sv": "Använd Se på siellä.",
+              "fi": "Käytä Se siellä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Se på täällä. skulle placera objektet här på talarens plats.",
+                "fi": "Se Aiheesta täällä Esityslistan kohta merkitään puhujan sijaintiin."
+              },
+              "c": {
+                "sv": "Olen täällä. säger var du är, inte var objektet är.",
+                "fi": "Olen täällä kertoo, missä olet, ei missä erä on."
+              }
+            }
+          },
+          "cue": {
+            "english": "You're in one room and someone asks where the already-mentioned item is. It is in another room. Choose a suitable reply.",
+            "swedish": "Du är i ett rum och någon frågar var det redan nämnda objektet är. Det är i ett annat rum. Välj ett lämpligt svar.",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.where-are-you.ask-where.checkpoint-im-here": {
+          "stimulus": {
+            "sv": "Jag är här."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Olen täällä. talar om för personen var du är.",
+              "fi": "Olen täällä kertoo henkilölle missä olet."
+            },
+            "other": {
+              "sv": "Skriv Olen täällä. Platsen ordet är täällä.",
+              "fi": "Kirjoita Olen täällä. Sijaintisana on täällä."
+            }
+          },
+          "cue": {
+            "english": "Reply to someone looking for you: ‘I'm here.’ Type the complete Finnish sentence.",
+            "swedish": "Svara till någon som söker dig: \"Jag är här.\" Skriv den fullständiga finska meningen.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.where-are-you.ask-where.checkpoint": {
+          "heading": {
+            "sv": "Hitta den.",
+            "fi": "Etsi se."
+          },
+          "instruction": {
+            "sv": "Välj en tydlig plats svar, sedan säga att du är här utan brickor.",
+            "fi": "Valitse selkeä sijaintivastaus ja sano, että olet täällä ilman laattoja."
+          }
+        }
+      },
+      "senses": {
+        "step.where-are-you.ask-where.where": {
+          "[\"vocab.missa\",\"missä\",\"where (location)\"]": {
+            "sv": "var (plats)"
+          }
+        },
+        "step.where-are-you.ask-where.here-there": {
+          "[\"vocab.taalla\",\"täällä\",\"here\"]": {
+            "sv": "här"
+          },
+          "[\"vocab.siella\",\"siellä\",\"there\"]": {
+            "sv": "där (plats)"
+          }
+        },
+        "step.where-are-you.ask-where.where-question": {
+          "[\"phrase.missa-se-on\",\"Missä se on?\",\"Where is it?\"]": {
+            "sv": "Var är den?"
+          }
+        },
+        "step.where-are-you.ask-where.location-replies": {
+          "[\"phrase.olen-taalla\",\"Olen täällä.\",\"I’m here.\"]": {
+            "sv": "Jag är här."
+          },
+          "[\"phrase.se-on-siella\",\"Se on siellä.\",\"It is there.\"]": {
+            "sv": "Den är där."
+          }
+        }
+      }
+    },
+    "lesson.where-are-you.saying-in": {
+      "title": {
+        "sv": "Uttryck för ”i”",
+        "fi": "Miten sanot ”jonkin sisällä”?"
+      },
+      "objective": {
+        "sv": "Känn igen och använd några inessivformer som du har övat.",
+        "fi": "Tunnista ja käytä muutamaa tuttua inessiivimuotoa."
+      },
+      "completion": {
+        "sv": "Du tränade **Olen talossa**, kände igen **huoneessa** i sitt sammanhang och arbetade med **-ssa** och **-ssä**. Nästa du har ll träffa fler vardagliga platser.",
+        "fi": "Harjoittelit **Olen talossa**, tunnustit **huoneessa** asiayhteydessä ja työskentelit **-ssa** ja **-ssä** kanssa. Seuraavaksi tapaat enemmän arjen paikkoja ll."
+      },
+      "completionHeading": {
+        "sv": "En plats inuti ett ord.",
+        "fi": "Paikka sanan sisällä."
+      },
+      "blocks": {
+        "step.where-are-you.saying-in.opening": {
+          "text-sometimes-in-is-at-the-end-english-often-uses-the-separate-word-in-f": {
+            "text": {
+              "sv": "**Ibland är \"i slutet\".** På engelska används ofta det separata ordet \"i i. Finska kan uttrycka denna betydelse into ett substantiv. Börja med bara några riktiga ord – inte ett komplett case-tabell.",
+              "fi": "**Joskus \"in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-and-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-in-englanti käyttää usein eri sanaa \"in-in-in. into Aloita vain muutamalla oikealla sanalla – ei täydellä tapaustaulukolla."
+            }
+          }
+        },
+        "step.where-are-you.saying-in.talo": {
+          "text-talo-house-building-talossa-in-the-house-in-this-example-talo-ssa-ta": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**talo** — {{0}} **talossa** — {{1}} “In this example, talo + ssa → talossa. The ending is called the *inessive*: it answers a ‘where?’ question.”",
+                "sv": "**talo** — {{0}} **talossa** — {{1}} på det här exemplet, talo + ssa → talossa. Slutet kallas för *issinessive*: det svarar på en \"whhere?\" fråga.",
+                "fi": "**talo** – {{0}} – **talossa** – {{1}} – tässä esimerkissä talo + ssa → talossa. Loppua kutsutaan *mielipiteeksi*: se vastaa \"missä?\" -kysymykseen."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "house/building.",
+                  "sv": "Hus/byggnad."
+                },
+                "1": {
+                  "en": "in the house.",
+                  "sv": "i huset."
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.saying-in.inessive": {
+          "text-a-useful-inessive-ending-ssa-ssa-for-our-simple-example-talo-talossa": {
+            "text": {
+              "sv": "**A useful inessive ending: -ssa / -ssä.** För vårt enkla exempel ** talo → talossa **, substantivstammen förblir bekant. Andra substantiv kan ändra sin stam: anta inte varje finskt substantiv är bara ordbok form + ssa.",
+              "fi": "**A useful inessive ending: -ssa / -ssä.** Yksinkertaisen esimerkkimme mukaan ** talo → talossa **, substantiivin kanta pysyy tutuna. Muut substantiivit voivat muuttaa kantansa: älä oleta, että jokainen suomalainen substantiivi on vain perusmuoto + ssa."
+            }
+          }
+        },
+        "step.where-are-you.saying-in.front-vowels": {
+          "text-why-two-endings-finnish-has-vowel-harmony-in-these-examples-talo-tal": {
+            "text": {
+              "sv": "**Varför två slut?** på finska har vokalharmoni. I dessa exempel, ** talo → talossa ** använder **-ssa**, medan *efterlevd, unscored* ord ** kylä ** (byn) blir **kylässä** (i byn) med **-ssä**. Du behöver bara märka skillnaden; du behöver inte böja kylä självständigt.",
+              "fi": "**Miksi kaksi loppua? ** Suomella on vokaaliharmonia. Näissä esimerkeissä ** talo → talossa ** käyttää **-ssa**, kun taas *sovitettu, pisteyttämätön* sana ** kylä ** muuttuu **kylässä** (\"kylässä\") **-ssä**. Sinun tarvitsee vain huomata ero, sinun ei tarvitse pukea kylä' itsenäisesti."
+            }
+          }
+        },
+        "step.where-are-you.saying-in.huone": {
+          "text-huone-room-huoneessa-in-the-room-here-the-case-form-has-huonee-befor": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**huone** — {{0}} **huoneessa** — {{1}} “Here the case form has **huonee-** before **-ssa**: huonee + ssa → huoneessa. Learn the whole form first. We are not teaching every stem rule now.”",
+                "sv": "**huone** — {{0}} **huoneessa** — {{1}}. Här har ärendeformuläret **huonee-** före **-ssa**: huonee + ssa → huoneessa. Lär dig hela blanketten först. Vi lär inte ut varje stamregel nu.",
+                "fi": "**huone** — {{0}} **huoneessa** — {{1}} Tässä jutussa on **huone-** ennen **-ssa**: huone + ssa → huoneessa Opi koko lomake ensin. Emme opeta nyt jokaista kantasääntöä."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "room.",
+                  "sv": "Rum."
+                },
+                "1": {
+                  "en": "in the room.",
+                  "sv": "I rummet."
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.saying-in.compare-locations": {
+          "text-olen-talossa-i-am-in-the-house-olen-huoneessa-i-am-in-the-room-both": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Olen talossa.** — {{0}} **Olen huoneessa.** — {{1}} “Both say where you are. The final noun forms are different, and both are correct.”",
+                "sv": "**Olen talossa.** — {{0}} **Olen huoneessa.** — {{1}} och båda säger var du är. De sista substantivformerna är olika, och båda är korrekta.",
+                "fi": "**Olen talossa.** - {{0}} - **Olen huoneessa.** - {{1}} - molemmat sanovat missä olet. Viimeiset substantiivit ovat erilaisia, ja molemmat ovat oikeassa."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "I am in the house.",
+                  "sv": "Jag är i huset."
+                },
+                "1": {
+                  "en": "I am in the room.",
+                  "sv": "Jag är i rummet."
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.saying-in.place-phrase": {
+          "text-olen-talossa-i-m-in-the-house-this-combines-your-familiar-olen-with": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Olen talossa.** — {{0}} “This combines your familiar **olen** with a location word. Learn the complete sentence and reuse the pattern with other *taught* locations later.”",
+                "sv": "**Olen talossa.** — {{0}} och detta kombinerar din välkända ** olen ** med ett platsord. Lär dig hela meningen och återanvända mönstret med andra *lärda* platser senare.",
+                "fi": "**Olen talossa.** – {{0}} Tämä yhdistää tutun ** olen ** sijaintisanan kanssa. Opi täydellinen lause ja käytä kuviota uudelleen muiden *opetettujen* sijaintien kanssa myöhemmin."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "I'm in the house.",
+                  "sv": "Jag är i huset."
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.where-are-you.saying-in.house-dictionary": {
+          "stimulus": {
+            "sv": "hus"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Talo avser ett hus eller en byggnad.",
+              "fi": "Talo tarkoittaa taloa tai rakennusta."
+            },
+            "notSure": {
+              "sv": "Med Talo avses hus/byggnad.",
+              "fi": "Talo tarkoittaa taloa/rakennusta."
+            },
+            "specific": {
+              "a": {
+                "sv": "Koti betyder hem, vilket inte alltid är detsamma som ett hus.",
+                "fi": "Koti tarkoittaa kotia, joka ei aina ole sama kuin talo."
+              },
+              "c": {
+                "sv": "Med Huone avses rum som introduceras senare.",
+                "fi": "Huone tarkoittaa tilaa, joka esitellään myöhemmin."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which Finnish word names a house or building?",
+            "swedish": "Vilket finskt ord namnger ett hus eller en byggnad?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.where-are-you.saying-in.talossa-meaning": {
+          "instruction": {
+            "sv": "Vad innebär talossa?",
+            "fi": "Mitä talossa tarkoittaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Talossa är en undervisad plats form: i huset.",
+              "fi": "Talossa on opetettu sijainti: talossa."
+            },
+            "notSure": {
+              "sv": "Talossa betyder i huset.",
+              "fi": "Talossa tarkoittaa talossa."
+            },
+            "specific": {
+              "b": {
+                "sv": "Talossa berättar var, inte en destination mot huset.",
+                "fi": "Talossa kertoo missä, ei määränpäässä kohti taloa."
+              },
+              "c": {
+                "sv": "Ordboken blanketten är talo. Talossa har platsen slutar.",
+                "fi": "Sanakirja on talo. Talossa päättyy."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "i huset"
+            },
+            "b": {
+              "sv": "till huset"
+            },
+            "c": {
+              "sv": "huset (ordboksform)"
+            }
+          }
+        },
+        "ex.where-are-you.saying-in.vowel-harmony-recognition": {
+          "stimulus": {
+            "sv": "Två exempel: talossa / kylässä. Kylä betyder by och är inte nytt produktionsvokal."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kylässä slutar i -ssä. Talossa slutar i -ssa.",
+              "fi": "Kylässä päättyy -ssä. Talossa päättyy -ssa."
+            },
+            "notSure": {
+              "sv": "Det främre vowel exemplet är kylässä.",
+              "fi": "Etunojan esimerkki on kylässä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Talossa har back-vowel slutet -ssa.",
+                "fi": "Talossa on back-weld-päätteinen -ssa."
+              },
+              "c": {
+                "sv": "Talo är lexikonet formulär utan det inessivändelsen.",
+                "fi": "Talo on perusmuoto, jossa ei ole välttelevää loppua."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which shown word uses the front-vowel inessive ending -ssä?",
+            "swedish": "Vilket visat ord använder frontvowelinessive end -ssä?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.where-are-you.saying-in.recognise-room": {
+          "stimulus": {
+            "sv": "rum"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Huone betyder plats.",
+              "fi": "Huone tarkoittaa tilaa."
+            },
+            "notSure": {
+              "sv": "Huone är plats.",
+              "fi": "Huone on tilaa."
+            },
+            "specific": {
+              "b": {
+                "sv": "Talo är hus, inte ett rum.",
+                "fi": "Talo on talo, ei huone."
+              },
+              "c": {
+                "sv": "Koti är hemma, inte specifikt ett rum.",
+                "fi": "Koti on koti, ei varsinaisesti huone."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which Finnish dictionary word means room?",
+            "swedish": "Vilket finländskt ordord betyder rum?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.where-are-you.saying-in.match-location-forms": {
+          "stimulus": {
+            "sv": "Varje par frågar var någon är."
+          },
+          "instruction": {
+            "sv": "Matcha de två undervisningsformerna med deras fullständiga betydelser.",
+            "fi": "Sovita kaksi opetettua sijaintikaavaketta niiden täydellisiin merkityksiin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Talossa betyder i ett hus, huoneessa betyder i ett rum.",
+              "fi": "Talossa tarkoittaa talossa; huoneessa tarkoittaa huoneessa."
+            },
+            "notSure": {
+              "sv": "talossa = i huset; huoneessa = i rummet.",
+              "fi": "talossa = talossa; huoneessa = huoneessa."
+            },
+            "specific": {
+              "talossa": {
+                "sv": "Talossa = i huset.",
+                "fi": "Talossa = talossa."
+              },
+              "huoneessa": {
+                "sv": "Huoneessa = i rummet.",
+                "fi": "Huoneessa = huoneessa."
+              }
+            }
+          },
+          "pairs": {
+            "talo": {
+              "feedback": {
+                "sv": "Talossa = i huset.",
+                "fi": "Talossa = talossa."
+              },
+              "confirmation": {
+                "sv": "talossa – i huset",
+                "fi": "talossa – talossa"
+              },
+              "rightText": {
+                "sv": "i huset"
+              }
+            },
+            "huone": {
+              "feedback": {
+                "sv": "Huoneessa = i rummet.",
+                "fi": "Huoneessa = huoneessa."
+              },
+              "confirmation": {
+                "sv": "huoneessa – i rummet",
+                "fi": "huoneessa – huoneessa"
+              },
+              "rightText": {
+                "sv": "i rummet"
+              }
+            }
+          }
+        },
+        "ex.where-are-you.saying-in.recall-talo": {
+          "stimulus": {
+            "sv": "hus (ordboksform)"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Talo betyder hus.",
+              "fi": "Talo tarkoittaa taloa."
+            },
+            "other": {
+              "sv": "Skriv talo; talossa är \"i husets form\".",
+              "fi": "Kirjoita talo; talossa on \"talon muodossa\"."
+            },
+            "near": {
+              "talossa": {
+                "sv": "Talossa är \"i huset\"; den begärda ordboken är talo.",
+                "fi": "Talossa on \"kotitalossa; pyydetty sanakirjalomake on talo."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary word for house.",
+            "swedish": "Skriv det finska ordet i grundform för hus.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.saying-in.recall-huone": {
+          "stimulus": {
+            "sv": "rum (ordboksform)"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Huone betyder plats.",
+              "fi": "Huone tarkoittaa tilaa."
+            },
+            "other": {
+              "sv": "Skriv huone; huoneessa är platsformuläret.",
+              "fi": "Kirjoita huone; huoneessa on sijaintilomake."
+            },
+            "near": {
+              "huoneessa": {
+                "sv": "Huoneessa är platsformuläret; det begärda ordordet är huone.",
+                "fi": "Huoneessa on sijaintikaavake, ja pyydetty sanakirjasana on huone."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary word for room.",
+            "swedish": "Skriv det finska ordlistan ordet för rum.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.saying-in.choose-huoneessa": {
+          "feedback": {
+            "correct": {
+              "sv": "Huoneessa använder den lärda huonee-stam plus -ssa.",
+              "fi": "Huoneessa käyttää opetettua huonekalua ja runkoa plus -ssa."
+            },
+            "notSure": {
+              "sv": "Använd huoneessa.",
+              "fi": "Käytä huoneessa."
+            },
+            "specific": {
+              "a": {
+                "sv": "Fallet form har en längre stam: huoneessa, inte huonessa.",
+                "fi": "Tapauslomakkeella on pidempi kanta: huoneessa, ei huonessa."
+              },
+              "c": {
+                "sv": "Detta ord lär form är huoneessa, med -ssa.",
+                "fi": "Tämän sanan opetettu lomake on huoneessa, with -ssa."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which is the correct taught Finnish form meaning ‘in the room’?",
+            "swedish": "Vilken är den korrekta finska formen som betyder \"i rummet\"?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.where-are-you.saying-in.build-olen-talossa": {
+          "stimulus": {
+            "sv": "Jag är i huset."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Olen talossa. använder ett lokaliseringsformulär efter olen.",
+              "fi": "Olen talossa. käyttää sijaintilomaketta olen jälkeen."
+            },
+            "other": {
+              "sv": "Placera Olen först, sedan talossa.",
+              "fi": "Paikka Olen ensin, sitten talossa."
+            }
+          },
+          "cue": {
+            "english": "Arrange the supplied words to say ‘I am in the house’.",
+            "swedish": "Ordna de medföljande orden för att säga \"Jag är i huset\".",
+            "instructionEnglish": "Arrange the words."
+          },
+          "instruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          },
+          "cueInstruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          }
+        },
+        "ex.where-are-you.saying-in.recognise-inessive-suffix": {
+          "instruction": {
+            "sv": "I den lärda formen talossa, vilken del förmedlar 'in på?",
+            "fi": "Opetetussa muodossa talossa, missä osassa lukee \"in\"?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Här -ssa markerar platsen \"i.",
+              "fi": "Täällä -ssa on paikka \"in-in-in-in-."
+            },
+            "notSure": {
+              "sv": "Slutet -ssa markerar denna inessiva plats.",
+              "fi": "Loppu on merkkinä tästä arkailevasta sijainnista."
+            },
+            "specific": {
+              "b": {
+                "sv": "Enbart Talo betyder hus. Slutet lägger till plats.",
+                "fi": "Talo tarkoittaa yksin taloa. Loppu lisää sijaintia."
+              },
+              "c": {
+                "sv": "Brevet t är en del av substantivet, inte platsen som slutar.",
+                "fi": "Kirjain t on osa substantiivia, ei sijaintia."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "slutet -ssa"
+            },
+            "b": {
+              "sv": "Hela ordet talo utan slut"
+            },
+            "c": {
+              "sv": "första bokstaven t"
+            }
+          }
+        },
+        "ex.where-are-you.saying-in.checkpoint-in-house": {
+          "stimulus": {
+            "sv": "Jag är i huset."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Olen talossa. säger var du är.",
+              "fi": "Olen talossa kertoo missä olet."
+            },
+            "near": {
+              "olen talo": {
+                "sv": "För att säga i huset, använd talossa, inte talo.",
+                "fi": "Voit sanoa talossa, että käytä talossa, ei talo."
+              }
+            }
+          },
+          "cue": {
+            "english": "Without tiles, type ‘I'm in the house’ in Finnish.",
+            "swedish": "Utan kakel, skriv \"Jag är i huset\" på finska.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.saying-in.checkpoint-room-form": {
+          "instruction": {
+            "sv": "Vad innebär huoneessa?",
+            "fi": "Mitä huoneessa tarkoittaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Huoneessa betyder i rummet.",
+              "fi": "Huoneessa tarkoittaa huoneessa."
+            },
+            "notSure": {
+              "sv": "Det betyder i rummet.",
+              "fi": "Se tarkoittaa huoneessa."
+            },
+            "specific": {
+              "a": {
+                "sv": "Formuläret huoneessa svarar var, inte var, var.",
+                "fi": "Lomakkeella huoneessa vastataan missä, ei minne."
+              },
+              "c": {
+                "sv": "Huone är rum; huoneessa lägger till en plats slutar.",
+                "fi": "Huone on tilaa, huoneessa lisää sijainnin."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "till rummet"
+            },
+            "b": {
+              "sv": "i rummet"
+            },
+            "c": {
+              "sv": "ett rum (ordboksform)"
+            }
+          }
+        }
+      },
+      "checkpoints": {
+        "step.where-are-you.saying-in.checkpoint": {
+          "heading": {
+            "sv": "Ett ord, ett ställe.",
+            "fi": "Yksi sana, yksi paikka."
+          },
+          "instruction": {
+            "sv": "Säg att du är i huset utan kakel, och sen identifiera rumsformen.",
+            "fi": "Sano, että olet talossa ilman laattoja ja tunnista huonekaavake."
+          }
+        }
+      },
+      "senses": {
+        "step.where-are-you.saying-in.talo": {
+          "[\"vocab.talo\",\"talo\",\"house or building\"]": {
+            "sv": "hus eller byggnad"
+          },
+          "[\"vocab.talo\",\"talossa\",\"in the house\"]": {
+            "sv": "i huset"
+          }
+        },
+        "step.where-are-you.saying-in.inessive": {
+          "[\"grammar.inessive-ssa-ssa\",\"talo → talossa\",\"Expressing “in” with a taught noun form\"]": {
+            "sv": "Uttrycka ”i” med en av de substantivformer du har övat"
+          }
+        },
+        "step.where-are-you.saying-in.front-vowels": {
+          "[\"grammar.vowel-harmony-location\",\"talossa · kylässä\",\"Noticing the two vowel-harmony endings\"]": {
+            "sv": "Lägg märke till de två ändelserna som följer vokalharmonin."
+          }
+        },
+        "step.where-are-you.saying-in.huone": {
+          "[\"vocab.huone\",\"huone\",\"room\"]": {
+            "sv": "rum"
+          },
+          "[\"vocab.huone\",\"huoneessa\",\"in the room\"]": {
+            "sv": "i rummet"
+          }
+        },
+        "step.where-are-you.saying-in.place-phrase": {
+          "[\"phrase.olen-talossa\",\"Olen talossa.\",\"I’m in the house.\"]": {
+            "sv": "Jag är i huset."
+          }
+        }
+      }
+    },
+    "lesson.where-are-you.common-places": {
+      "title": {
+        "sv": "Vanliga platser",
+        "fi": "Tavallisia paikkoja"
+      },
+      "objective": {
+        "sv": "Namnge åtta vanliga platser. Känn igen några platsformer och ord för möbler och arbetsplatser.",
+        "fi": "Nimeä kahdeksan tavallista paikkaa. Tunnista muutama sijaintia ilmaiseva muoto sekä huonekalu- ja työpaikkasanoja."
+      },
+      "completion": {
+        "sv": "Du övade på att namnge vardagliga platser, fråga **Missä vessa on?** och känna igen lokaliseringsformer som **kaupassa** och **asunnossa**.",
+        "fi": "Harjoittelit arkipaikkojen nimeämistä, kysyit **Missä vessa on?**, ja tunnistit esimerkiksi **kaupassa** ja **asunnossa**."
+      },
+      "completionHeading": {
+        "sv": "Varje dag.",
+        "fi": "Jokapäiväisiin paikkoihin."
+      },
+      "blocks": {
+        "step.where-are-you.common-places.opening": {
+          "text-places-you-might-actually-look-for-you-ll-meet-eight-useful-words-to": {
+            "text": {
+              "sv": "** Platser du faktiskt kan leta efter.** Du ' ll träffa åtta användbara ord idag. De är grupperade into mindre uppsättningar, så du kan stanna och komma tillbaka. Målet är att känna igen platser och namn dem, inte att gissa varje fall slutar.",
+              "fi": "**Paikat, joita saatat itse asiassa etsiä.** «You' ll tapaa tänään kahdeksan hyödyllistä sanaa. Ne on ryhmitelty into pienemmät sarjat, joten voit pysähtyä ja tulla takaisin. Tavoitteena on tunnistaa paikat ja nimetä ne, ei arvailla joka tapauksen loppumista."
+            }
+          }
+        },
+        "step.where-are-you.common-places.homes": {
+          "text-asunto-apartment-or-dwelling-paikka-place-spot-an-apartment-is-one-k": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**asunto** — {{0}} **paikka** — {{1}} “An apartment is one kind of place. You already know *talo* (house) and *huone* (room); keep these meanings distinct.”",
+                "sv": "**asunto** — {{0}} **paikka** — {{1}} och en lägenhet är ett slags plats. Du vet redan * talo * (hus) och * huone * (rum); hålla dessa betydelser distinkt.",
+                "fi": "**asunto** - {{0}} - **paikka** - {{1}} - «Asunto on yhdenlainen paikka. Tiedät jo * talo * (talo) ja * huone * (huone) - pitää nämä merkitykset erillään."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "apartment or dwelling.",
+                  "sv": "Lägenhet eller bostad."
+                },
+                "1": {
+                  "en": "place/spot.",
+                  "sv": "Plats/plats."
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.common-places.school-work": {
+          "text-koulu-school-tyo-work-job-these-are-not-interchangeable-olen-kouluss": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**koulu** — {{0}} **työ** — {{1}} “These are not interchangeable. **Olen koulussa.** means ‘I'm at school / in school.’ **Olen työssä.** is possible but doesn't always correspond to everyday ‘I'm at work’; the common fixed phrase is **Olen töissä.** Learn that separately later if you need it.”",
+                "sv": "**koulu** — {{0}} **työ** — {{1}} och dessa är inte utbytbara. ** Olen koulussa.** betyder \"Jag är i skolan / i skolan.**Olen työssä.** är möjligt, men inte t motsvarar alltid varje dag \"Jag är på jobbet\"; den gemensamma fasta frasen är **Olen töissä.** Lär dig det senare om du behöver det.",
+                "fi": "**koulu** - {{0}} - **työ** - {{1}} - «Nämä eivät ole keskenään vaihdettavissa. ** Olen koulussa. ** tarkoittaa, että olen koulussa / koulussa. **Olen työssä.** on mahdollista, mutta se vastaa t' aina jokapäiväistä \"Olen töissä; yhteinen kiinteä lause on **Olen töissä.** Opi se myöhemmin erikseen, jos tarvitset sitä."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "school.",
+                  "sv": "Skolan."
+                },
+                "1": {
+                  "en": "work/job.",
+                  "sv": "Arbete/jobb."
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.common-places.shops": {
+          "text-kauppa-shop-store-kahvila-cafe-ravintola-restaurant-a-store-is-a-sho": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**kauppa** — {{0}} **kahvila** — {{1}} **ravintola** — {{2}} “A store is a shop; a café is for coffee and similar refreshments; a restaurant is primarily for meals. These are practical categories, not rigid definitions.”",
+                "sv": "**kauppa** — {{0}} **kahvila** — {{1}} **ravintola** — {{2}} och en butik är en butik; ett café är för kaffe och liknande förfriskningar; en restaurang är främst för måltider. Detta är praktiska kategorier, inte stela definitioner.",
+                "fi": "**kauppa** – {{0}} – **kahvila** – {{1}} – **ravintola** – {{2}} kauppa on kauppa; kahvila on kahvia ja vastaavia virvokkeita varten; ravintola on pääasiassa aterioita varten. Nämä ovat käytännön kategorioita, eivät tiukkoja määritelmiä."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "shop/store.",
+                  "sv": "butik/affär."
+                },
+                "1": {
+                  "en": "café.",
+                  "sv": "Kafé."
+                },
+                "2": {
+                  "en": "restaurant.",
+                  "sv": "restaurang."
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.common-places.everyday-facility": {
+          "text-vessa-toilet-restroom-common-informal-everyday-word-you-can-ask-miss": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**vessa** — {{0}} “You can ask **Missä vessa on?** — {{1}} The word is natural in ordinary conversation; it is less formal than some alternatives.”",
+                "sv": "**vessa** — {{0}}. Du kan fråga **Missä vessa on?** — {{1}} Ordet är naturligt i vanliga samtal och mindre formellt än vissa andra uttryck.",
+                "fi": "**vessa** — {{0}}. Voit kysyä **Missä vessa on?** — {{1}} Sana on luonteva tavallisessa keskustelussa ja vähemmän muodollinen kuin jotkin muut ilmaukset."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "toilet/restroom, common informal everyday word.",
+                  "sv": "toalett/toalett, vanligt informellt vardagsord."
+                },
+                "1": {
+                  "en": "Where is the toilet?",
+                  "sv": "Var är toaletten?"
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.common-places.toilet-question": {
+          "text-missa-vessa-on-where-is-the-toilet-use-this-whole-question-when-aski": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Missä vessa on?** — {{0}} “Use this whole question when asking for the toilet. It combines missä with a place you now know.”",
+                "sv": "**Missä vessa on?** — {{0}} Använd hela denna fråga när du frågar efter toaletten. missä med en plats du nu vet.",
+                "fi": "**Missä vessa on?** – {{0}} Käytä koko kysymystä kysyttäessä WC:tä. Siinä yhdistyvät missä ja paikka, jonka nyt tunnet."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "Where is the toilet?",
+                  "sv": "Var är toaletten?"
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.common-places.location-forms": {
+          "text-olen-kaupassa-i-m-in-the-shop-olen-asunnossa-i-m-in-the-apartment-ol": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Olen kaupassa.** — {{0}} **Olen asunnossa.** — {{1}} **Olen kahvilassa.** — {{2}} “Notice: kauppa becomes kaupassa, asunto becomes asunnossa. The stem can change. Learn these complete forms instead of guessing arbitrary endings.”",
+                "sv": "**Olen kaupassa.** — {{0}} **Olen asunnossa.** — {{1}} **Olen kahvilassa.** — {{2}} “Notice: kauppa becomes kaupassa, asunto becomes asunnossa. The stem can change. Learn these complete forms instead of guessing arbitrary endings.”",
+                "fi": "**Olen kaupassa.** – {{0}} **Olen asunnossa.** – {{1}} **Olen kahvilassa.** – {{2}} “Notice: kauppa becomes kaupassa, asunto becomes asunnossa. The stem can change. Learn these complete forms instead of guessing arbitrary endings.”"
+              },
+              "counterparts": {
+                "0": {
+                  "en": "I'm in the shop.",
+                  "sv": "Jag är i affären."
+                },
+                "1": {
+                  "en": "I'm in the apartment.",
+                  "sv": "Jag är i lägenheten."
+                },
+                "2": {
+                  "en": "I'm in the café.",
+                  "sv": "Jag är på kaféet."
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.common-places.recognition-items": {
+          "text-poyta-table-tuoli-chair-ovi-door-tyopaikka-workplace-ruokakauppa-gro": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**pöytä** — {{0}} **tuoli** — {{1}} **ovi** — {{2}} **työpaikka** — {{3}} **ruokakauppa** — {{4}} “Recognise these, but you don't need to spell them in Finnish yet.”",
+                "sv": "**pöytä** — {{0}} **tuoli** — {{1}} **ovi** — {{2}} **työpaikka** — {{3}} **ruokakauppa** — {{4}} Jag ska lära mig, men det gör du inte. t måste stava dem på finska ännu.",
+                "fi": "**pöytä** — {{0}} **tuoli** — {{1}} **ovi** — {{2}} **työpaikka** — {{3}} **ruokakauppa** — {{4}} Tunnusta nämä, mutta et t Ne pitää tavata vielä suomeksi."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "table.",
+                  "sv": "Bordet."
+                },
+                "1": {
+                  "en": "chair.",
+                  "sv": "En stol."
+                },
+                "2": {
+                  "en": "door.",
+                  "sv": "Dörren."
+                },
+                "3": {
+                  "en": "workplace.",
+                  "sv": "Arbetsplats."
+                },
+                "4": {
+                  "en": "grocery shop.",
+                  "sv": "mataffär."
+                }
+              }
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.where-are-you.common-places.match-home-place": {
+          "stimulus": {
+            "sv": "Lägenhet och allmän plats."
+          },
+          "instruction": {
+            "sv": "Matcha de två substantiven med deras innebörd.",
+            "fi": "Vastaa kahta substantiivia niiden merkityksillä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Asunto är en lägenhet/bostad, paikka betyder plats/plats.",
+              "fi": "Asunto on asunto/asunto; paikka tarkoittaa paikkaa/paikkaa."
+            },
+            "specific": {
+              "asunto": {
+                "sv": "Asunto är lägenhet/bostad.",
+                "fi": "Asunto on asunto/asunto."
+              },
+              "paikka": {
+                "sv": "Paikka betyder plats.",
+                "fi": "Paikka tarkoittaa paikkaa."
+              }
+            }
+          },
+          "pairs": {
+            "asunto": {
+              "feedback": {
+                "sv": "Asunto är lägenhet/bostad.",
+                "fi": "Asunto on asunto/asunto."
+              },
+              "confirmation": {
+                "sv": "asunto – lägenhet/bostad",
+                "fi": "asunto – asunto / asunto"
+              },
+              "rightText": {
+                "sv": "Lägenhet / bostad"
+              }
+            },
+            "paikka": {
+              "feedback": {
+                "sv": "Paikka betyder plats.",
+                "fi": "Paikka tarkoittaa paikkaa."
+              },
+              "confirmation": {
+                "sv": "paikka – plats/plats",
+                "fi": "paikka – paikka / paikka"
+              },
+              "rightText": {
+                "sv": "plats/plats"
+              }
+            }
+          }
+        },
+        "ex.where-are-you.common-places.write-asunto": {
+          "stimulus": {
+            "sv": "Lägenhet / bostad"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Asunto avser en lägenhet eller bostad.",
+              "fi": "Asunto tarkoittaa asuntoa."
+            },
+            "other": {
+              "sv": "Skriv asunto; asunnossa är ett platsformulär.",
+              "fi": "Kirjoita asunto; asunnossa on sijaintilomake."
+            },
+            "near": {
+              "asunnossa": {
+                "sv": "Asunnossa är en plats form. Ordlistan ordet är asunto.",
+                "fi": "Asunnossa on paikkatieto. Sanakirja on asunto."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary word for apartment/dwelling.",
+            "swedish": "Skriv det finska ordordet för lägenhet/bostad.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.common-places.write-paikka": {
+          "stimulus": {
+            "sv": "plats/plats"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Med Paikka avses plats eller plats.",
+              "fi": "Paikka tarkoittaa paikkaa tai paikkaa."
+            },
+            "other": {
+              "sv": "Skriv paikka, med dubbla k.",
+              "fi": "Kirjoita paikka ja tuplasti k."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish word for place or spot.",
+            "swedish": "Skriv det finska ordet för plats eller plats.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.common-places.recognise-koulu": {
+          "instruction": {
+            "sv": "Vad innebär koulu?",
+            "fi": "Mitä koulu tarkoittaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Koulu betyder skola.",
+              "fi": "Koulu tarkoittaa koulua."
+            },
+            "notSure": {
+              "sv": "Koulu är skolan.",
+              "fi": "Koulu on koulu."
+            },
+            "specific": {
+              "a": {
+                "sv": "Arbetet är työ.",
+                "fi": "Työ on työ."
+              },
+              "c": {
+                "sv": "Butiken är kauppa.",
+                "fi": "Kauppa on kauppa."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "arbete"
+            },
+            "b": {
+              "sv": "skola"
+            },
+            "c": {
+              "sv": "butik"
+            }
+          }
+        },
+        "ex.where-are-you.common-places.recognise-tyo": {
+          "instruction": {
+            "sv": "Vad innebär työ?",
+            "fi": "Mitä työ tarkoittaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Med Työ avses arbete eller arbete.",
+              "fi": "Työ tarkoittaa työtä tai työtä."
+            },
+            "notSure": {
+              "sv": "Työ betyder arbete/jobb.",
+              "fi": "Työ tarkoittaa työtä/työtä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Koulu betyder skola.",
+                "fi": "Koulu tarkoittaa koulua."
+              },
+              "c": {
+                "sv": "Hem är koti, infördes senare.",
+                "fi": "Koti on koti, joka esitellään myöhemmin."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "skola"
+            },
+            "b": {
+              "sv": "arbete/jobb"
+            },
+            "c": {
+              "sv": "hemma"
+            }
+          }
+        },
+        "ex.where-are-you.common-places.write-koulu": {
+          "stimulus": {
+            "sv": "skola"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Koulu betyder skola.",
+              "fi": "Koulu tarkoittaa koulua."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary word for school.",
+            "swedish": "Skriv det finska ordordet för skolan.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.common-places.write-tyo": {
+          "stimulus": {
+            "sv": "arbete/jobb"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Työ betyder arbete/jobb.",
+              "fi": "Työ tarkoittaa työtä/työtä."
+            },
+            "near": {
+              "tyo": {
+                "sv": "Skriv työ med ö.",
+                "fi": "Kirjoita työ ö."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary word for work or job.",
+            "swedish": "Skriv det finska ordet i grundform för arbete eller jobb.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.common-places.recognise-kauppa": {
+          "stimulus": {
+            "sv": "En butik/affär."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Med Kauppa avses en butik.",
+              "fi": "Kauppa tarkoittaa kauppaa/kauppaa."
+            },
+            "notSure": {
+              "sv": "Ordet är kauppa.",
+              "fi": "Sana on kauppa."
+            },
+            "specific": {
+              "b": {
+                "sv": "Kahvila är ett café.",
+                "fi": "Kahvila on kahvila."
+              },
+              "c": {
+                "sv": "Ravintola är en restaurang.",
+                "fi": "Ravintola on ravintola."
+              }
+            }
+          },
+          "cue": {
+            "english": "You want to buy everyday items. Which Finnish noun names a shop/store?",
+            "swedish": "Du vill köpa vardagsartiklar. Vilka finska substantiv namn en butik / butik?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.where-are-you.common-places.match-everyday-places": {
+          "stimulus": {
+            "sv": "Tre oberoende kategorier."
+          },
+          "instruction": {
+            "sv": "Matcha de tre typerna av plats med deras betydelser.",
+            "fi": "Sopikaa kolmenlaiset paikat niiden merkityksiin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kauppa är en butik, kahvila ett café, ravintola en restaurang.",
+              "fi": "Kauppa on kauppa, kahvila kahvila, ravintola ravintola."
+            },
+            "specific": {
+              "kauppa": {
+                "sv": "Kauppa är butik.",
+                "fi": "Kauppa on kauppa."
+              },
+              "kahvila": {
+                "sv": "Kahvila är café.",
+                "fi": "Kahvila on kahvila."
+              },
+              "ravintola": {
+                "sv": "Ravintola är restaurang.",
+                "fi": "Ravintola on ravintola."
+              }
+            }
+          },
+          "pairs": {
+            "kauppa": {
+              "feedback": {
+                "sv": "Kauppa är butik.",
+                "fi": "Kauppa on kauppa."
+              },
+              "confirmation": {
+                "sv": "kauppa — butik/butik",
+                "fi": "kauppa – kauppa/kauppa"
+              },
+              "rightText": {
+                "sv": "butik/butik"
+              }
+            },
+            "kahvila": {
+              "feedback": {
+                "sv": "Kahvila är café.",
+                "fi": "Kahvila on kahvila."
+              },
+              "rightText": {
+                "sv": "Kafé"
+              }
+            },
+            "ravintola": {
+              "feedback": {
+                "sv": "Ravintola är restaurang.",
+                "fi": "Ravintola on ravintola."
+              },
+              "rightText": {
+                "sv": "restaurang"
+              }
+            }
+          }
+        },
+        "ex.where-are-you.common-places.write-kauppa": {
+          "stimulus": {
+            "sv": "butik"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Med Kauppa avses butik/butik.",
+              "fi": "Kauppa tarkoittaa myymälää."
+            },
+            "other": {
+              "sv": "Skriv kauppa, med pp.",
+              "fi": "Kirjoita kauppa ja pp."
+            },
+            "near": {
+              "kaupa": {
+                "sv": "Skriv kauppa, med pp.",
+                "fi": "Kirjoita kauppa ja pp."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary word for a shop/store.",
+            "swedish": "Skriv det finska ordordet för en butik/butik.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.common-places.write-kahvila": {
+          "stimulus": {
+            "sv": "Kafé"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Med Kahvila avses café.",
+              "fi": "Kahvila tarkoittaa kahvilaa."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish word for café.",
+            "swedish": "Skriv det finska ordet för café.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.common-places.write-ravintola": {
+          "stimulus": {
+            "sv": "restaurang"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ravintola betyder restaurang.",
+              "fi": "Ravintola tarkoittaa ravintolaa."
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish word for restaurant.",
+            "swedish": "Skriv det finska ordet för restaurang.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.common-places.recognise-vessa": {
+          "instruction": {
+            "sv": "Vad betyder vessa på vardagliga finska?",
+            "fi": "Mitä vessa tarkoittaa arjessa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vessa är en toalett/toalett i det dagliga talet.",
+              "fi": "Vessa tarkoittaa arkipuheen vessaa tai lepotilaa."
+            },
+            "notSure": {
+              "sv": "Med 'Vessa' avses toalett/toalett.",
+              "fi": "Vessa tarkoittaa wc:tä/käymälää."
+            },
+            "specific": {
+              "b": {
+                "sv": "Ett klassrum är en annan plats; vessa betyder toalett.",
+                "fi": "Luokkahuone on eri paikka; vessa tarkoittaa wc:tä."
+              },
+              "c": {
+                "sv": "En lägenhet är asunto.",
+                "fi": "Huoneisto on asunto."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "toalett / toalett"
+            },
+            "b": {
+              "sv": "klassrum"
+            },
+            "c": {
+              "sv": "Lägenhet"
+            }
+          }
+        },
+        "ex.where-are-you.common-places.write-vessa": {
+          "stimulus": {
+            "sv": "Toalett/toalett"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vessa är ett vardagligt finskt ord för toalett.",
+              "fi": "Vessa on jokapäiväinen suomalainen sana vessanpönttöön."
+            },
+            "other": {
+              "sv": "Skriv vessa, med ss.",
+              "fi": "Kirjoita vessa ss."
+            },
+            "near": {
+              "vesa": {
+                "sv": "Skriv vessa med ss.",
+                "fi": "Kirjoita vessa ss:llä."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the everyday Finnish word for toilet/restroom.",
+            "swedish": "Skriv det dagliga finska ordet för toalett/toalett.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.common-places.build-toilet-question": {
+          "stimulus": {
+            "sv": "Använd alla tre angivna ord."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Missä vessa on? är en naturlig daglig plats fråga.",
+              "fi": "Missä vessa on? on luonnollinen arkipaikkakysymys."
+            },
+            "other": {
+              "sv": "Börja med Missä, sedan vessa, sedan på.",
+              "fi": "Aloita Missä, sitten vessa, sitten eteenpäin."
+            }
+          },
+          "cue": {
+            "english": "Arrange the tiles to ask ‘Where is the toilet?’",
+            "swedish": "Ordna brickorna för att fråga \"Var är toaletten?\"",
+            "instructionEnglish": "Arrange the words."
+          },
+          "instruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          },
+          "cueInstruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          }
+        },
+        "ex.where-are-you.common-places.recognise-kaupassa": {
+          "feedback": {
+            "correct": {
+              "sv": "Kaupassa betyder i butiken; stjälken changes från kauppa.",
+              "fi": "Kaupassa tarkoittaa kaupassa, changes: n kanta kauppa."
+            },
+            "notSure": {
+              "sv": "Använd kaupassa.",
+              "fi": "Käytä kaupassa."
+            },
+            "specific": {
+              "a": {
+                "sv": "Den korrekta stammen ger kaupassa, inte kauppassa.",
+                "fi": "Oikea kanta antaa kaupassa, ei kaupassi."
+              },
+              "c": {
+                "sv": "Kauppa är grundformen, inte \"i butiksformuläret\".",
+                "fi": "Kauppa on perusmuoto, ei \"kauppamuodossa\"."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which is the correct taught Finnish word form meaning ‘in the shop’?",
+            "swedish": "Vilket är det korrekta finska ordets form som betyder \"i butiken\"?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.where-are-you.common-places.recognition-five": {
+          "stimulus": {
+            "sv": "Fem par, som presenteras i hanterbara rullbara satser, utan finsk typning."
+          },
+          "instruction": {
+            "sv": "Matcha de fem igenkännande orden med deras betydelser.",
+            "fi": "Vastaa viittä ainoaa tunnustavaa sanaa niiden merkityksillä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Dessa ord nämner bord, stol, dörr, arbetsplats och livsmedelsbutik.",
+              "fi": "Nämä sanat nimeävät pöydän, tuolin, oven, työpaikan ja ruokakaupan."
+            },
+            "notSure": {
+              "sv": "pöytä = tabell; tuoli = stol; ovi = dörr; työpaikka = arbetsplats; ruokakauppa = livsmedelsbutik.",
+              "fi": "pöytä = taulukko; tuoli = tuoli; ovi = ovi; työpaikka = työpaikka; ruokakauppa = ruokakauppa."
+            },
+            "specific": {
+              "pöytä": {
+                "sv": "Pöytä betyder tabell.",
+                "fi": "Pöytä tarkoittaa taulukkoa."
+              },
+              "tuoli": {
+                "sv": "Tuoli betyder stol.",
+                "fi": "Tuoli tarkoittaa tuolia."
+              },
+              "ovi": {
+                "sv": "Ovi betyder dörr.",
+                "fi": "Ovi tarkoittaa ovea."
+              },
+              "työpaikka": {
+                "sv": "Työpaikka är en arbetsplats.",
+                "fi": "Työpaikka on työpaikka."
+              },
+              "ruokakauppa": {
+                "sv": "Ruokakauppa är en livsmedelsbutik.",
+                "fi": "Ruokakauppa on ruokakauppa."
+              }
+            }
+          },
+          "pairs": {
+            "poyta": {
+              "feedback": {
+                "sv": "Pöytä betyder tabell.",
+                "fi": "Pöytä tarkoittaa taulukkoa."
+              },
+              "rightText": {
+                "sv": "Tabell"
+              }
+            },
+            "tuoli": {
+              "feedback": {
+                "sv": "Tuoli betyder stol.",
+                "fi": "Tuoli tarkoittaa tuolia."
+              },
+              "rightText": {
+                "sv": "stol"
+              }
+            },
+            "ovi": {
+              "feedback": {
+                "sv": "Ovi betyder dörr.",
+                "fi": "Ovi tarkoittaa ovea."
+              },
+              "rightText": {
+                "sv": "dörr"
+              }
+            },
+            "tyopaikka": {
+              "feedback": {
+                "sv": "Työpaikka är en arbetsplats.",
+                "fi": "Työpaikka on työpaikka."
+              },
+              "confirmation": {
+                "sv": "työpaikka – arbetsplatsen",
+                "fi": "työpaikka – työpaikka"
+              },
+              "rightText": {
+                "sv": "arbetsplats"
+              }
+            },
+            "ruokakauppa": {
+              "feedback": {
+                "sv": "Ruokakauppa är en livsmedelsbutik.",
+                "fi": "Ruokakauppa on ruokakauppa."
+              },
+              "confirmation": {
+                "sv": "ruokakauppa – livsmedelsbutik",
+                "fi": "ruokakauppa – ruokakauppa"
+              },
+              "rightText": {
+                "sv": "livsmedelsbutik"
+              }
+            }
+          }
+        },
+        "ex.where-are-you.common-places.checkpoint-restroom": {
+          "stimulus": {
+            "sv": "toalett / toalett"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Med 'Vessa' avses toalett/toalett.",
+              "fi": "Vessa tarkoittaa wc:tä/käymälää."
+            },
+            "other": {
+              "sv": "Skriv vessa, med ss.",
+              "fi": "Kirjoita vessa ss."
+            },
+            "near": {
+              "vesa": {
+                "sv": "Skriv vessa med ss.",
+                "fi": "Kirjoita vessa ss:llä."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the everyday Finnish word for toilet/restroom.",
+            "swedish": "Skriv det dagliga finska ordet för toalett/toalett.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.common-places.checkpoint-in-apartment": {
+          "feedback": {
+            "correct": {
+              "sv": "Olen asunnossa. är korrekt: asunto changes till asunno- i denna form.",
+              "fi": "Olen asunnossa on oikein: asunto changes tässä muodossa."
+            },
+            "specific": {
+              "a": {
+                "sv": "Formuläret är asunnossa, inte asuntossa.",
+                "fi": "Lomake on asunnossa, ei asussa."
+              },
+              "c": {
+                "sv": "Enbart Asunto är ordboken substantiv, inte \"i lägenheten\".",
+                "fi": "Yksistään Asunto on sanakirjan substantiivi, ei \"asunnossa\"."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which taught Finnish sentence means ‘I'm in the apartment’?",
+            "swedish": "Vilket lärde finska meningen betyder \"Jag är i lägenheten\"?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.where-are-you.common-places.checkpoint": {
+          "heading": {
+            "sv": "Användbara ställen.",
+            "fi": "Hyödyllisiä paikkoja."
+          },
+          "instruction": {
+            "sv": "Kom ihåg en vardag plats, sedan välja lämplig plats form.",
+            "fi": "Muista yksi arkipaikka ja valitse sitten sopiva paikkakaavake."
+          }
+        }
+      },
+      "senses": {
+        "step.where-are-you.common-places.homes": {
+          "[\"vocab.asunto\",\"asunto\",\"apartment or dwelling\"]": {
+            "sv": "Lägenhet eller bostad"
+          },
+          "[\"vocab.paikka\",\"paikka\",\"place or spot\"]": {
+            "sv": "en plats"
+          }
+        },
+        "step.where-are-you.common-places.school-work": {
+          "[\"vocab.koulu\",\"koulu\",\"school\"]": {
+            "sv": "skola"
+          },
+          "[\"vocab.koulu\",\"koulussa\",\"at school\"]": {
+            "sv": "i skolan"
+          },
+          "[\"vocab.tyo\",\"työ\",\"work or job\"]": {
+            "sv": "arbete / jobb"
+          }
+        },
+        "step.where-are-you.common-places.shops": {
+          "[\"vocab.kauppa\",\"kauppa\",\"shop or store\"]": {
+            "sv": "butik / affär"
+          },
+          "[\"vocab.kahvila\",\"kahvila\",\"café\"]": {
+            "sv": "ett kafé"
+          },
+          "[\"vocab.ravintola\",\"ravintola\",\"restaurant\"]": {
+            "sv": "restaurang"
+          }
+        },
+        "step.where-are-you.common-places.everyday-facility": {
+          "[\"vocab.vessa\",\"vessa\",\"toilet or restroom\"]": {
+            "sv": "en toalett"
+          }
+        },
+        "step.where-are-you.common-places.toilet-question": {
+          "[\"phrase.missa-vessa-on\",\"Missä vessa on?\",\"Where is the toilet?\"]": {
+            "sv": "Var är toaletten?"
+          }
+        },
+        "step.where-are-you.common-places.location-forms": {
+          "[\"vocab.asunto\",\"asunnossa\",\"in the apartment\"]": {
+            "sv": "i lägenheten"
+          },
+          "[\"vocab.kauppa\",\"kaupassa\",\"in the shop\"]": {
+            "sv": "i butiken"
+          },
+          "[\"vocab.kahvila\",\"kahvilassa\",\"in the café\"]": {
+            "sv": "på kaféet"
+          }
+        },
+        "step.where-are-you.common-places.recognition-items": {
+          "[\"vocab.poyta\",\"pöytä\",\"table\"]": {
+            "sv": "ett bord"
+          },
+          "[\"vocab.tuoli\",\"tuoli\",\"chair\"]": {
+            "sv": "stol"
+          },
+          "[\"vocab.ovi\",\"ovi\",\"door\"]": {
+            "sv": "dörr"
+          },
+          "[\"vocab.tyopaikka\",\"työpaikka\",\"workplace\"]": {
+            "sv": "arbetsplats"
+          },
+          "[\"vocab.ruokakauppa\",\"ruokakauppa\",\"grocery shop\"]": {
+            "sv": "livsmedelsbutik"
+          }
+        }
+      }
+    },
+    "lesson.where-are-you.going-to": {
+      "title": {
+        "sv": "Berätta vart du ska",
+        "fi": "Kerro, minne olet menossa"
+      },
+      "objective": {
+        "sv": "Fråga vart någon är på väg och nämn tre vanliga mål.",
+        "fi": "Kysy, minne joku on menossa, ja nimeä kolme tavallista määränpäätä."
+      },
+      "completion": {
+        "sv": "Du övade på att fråga **Minne menet?**, säga **Menen kotiin**, och erkänna **kauppaan** och **kouluun** som destinationer. Nästa du har ll öva säga att du redan är hemma.",
+        "fi": "Harjoittelit kysymistä **Minne menet?**, sanoit **Menen kotiin**, ja tunnustit **kauppaan** ja **kouluun** matkakohteiksi. Seuraavaksi ll harjoittelet sanoessasi, että olet jo kotona."
+      },
+      "completionHeading": {
+        "sv": "Frågar var man ska.",
+        "fi": "Kysyin, minne mennä."
+      },
+      "blocks": {
+        "step.where-are-you.going-to.opening": {
+          "text-a-place-or-a-destination-you-can-ask-where-something-is-now-ask-wher": {
+            "text": {
+              "sv": "**En plats eller en destination?** Du kan fråga var något är. Nu fråga var någon är på väg och nämna några destinationer. Formuläret som används för att gå någonstans kan vara annorlunda än formuläret för att vara där.",
+              "fi": "Voit kysyä, missä jotain on. Nyt kysyt, minne joku on menossa, ja nimeä muutama matkakohde.Jonnekin menoon käytetty lomake voi olla eri kuin missä lomake on."
+            }
+          }
+        },
+        "step.where-are-you.going-to.minne": {
+          "text-minne-where-to-where-asking-about-a-destination-compare-missa-olet-w": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**minne** — {{0}} / where, asking about a destination. “Compare **Missä olet?** (‘Where are you?’) with **Minne menet?** (‘Where are you going?’). The first asks about location; the second about movement.”",
+                "sv": "**minne** — {{0}} / var frågar du om en destination. på engelska. och jämför ** Missä olet?** (\"Vart är du?\") med **Minne menet?** (\"Vart är du på väg?\").",
+                "fi": "**minne** – {{0}} / missä, kysyen määränpäästä. ** Missä olet? ** (Missä olet?) kanssa **Minne menet?**' (Minne olet menossa?). Ensimmäinen kysyy sijaintia, toinen liikettä."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "where to?",
+                  "sv": "vart?"
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.going-to.question-chunk": {
+          "text-minne-menet-where-are-you-going-you-know-menna-menen-i-go-menet-is-t": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Minne menet?** — {{0}} “You know mennä → menen (‘I go’). **Menet** is the taught ‘you go’ form in this question. You only need this question, not a six-person verb table.”",
+                "sv": "**Minne menet?** — {{0}} Du känner igen mennä → menen, där menen betyder att jag är på väg. **Menet** är du-formen i frågan. Det räcker att lära sig frågan som helhet här.",
+                "fi": "**Minne menet?** — {{0}} Tunnet jo muodot mennä → menen. **Menet** on kysymyksen sinä-muoto. Tässä riittää, että opit kysymyksen kokonaisena."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "Where are you going?",
+                  "sv": "Vart är du på väg?"
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.going-to.location-versus-destination": {
+          "text-location-or-direction-use-missa-to-ask-where-someone-or-something-is": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Location or direction?** “Use **missä** to ask where someone or something is; use **minne** when movement toward a destination is the point. **Missä olet?** — {{0}} **Minne menet?** — {{1}} There is no rule that every English ‘where’ becomes missä.”",
+                "sv": "**Plats eller riktning?** Fråga med **missä** när det gäller var någon eller något befinner sig. Använd **minne** när du frågar om ett mål för rörelsen. **Missä olet?** — {{0}} **Minne menet?** — {{1}} Engelskans ”where” motsvarar inte alltid missä.",
+                "fi": "**Sijainti vai suunta?** Kysy sanalla **missä**, kun haluat tietää jonkun tai jonkin sijainnin. Kun kysyt liikkeen päämäärää, käytä sanaa **minne**. **Missä olet?** — {{0}} **Minne menet?** — {{1}} Englannin ”where” ei aina vastaa sanaa missä."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "Where are you?",
+                  "sv": "Var är du?"
+                },
+                "1": {
+                  "en": "Where are you going?",
+                  "sv": "Vart är du på väg?"
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.going-to.koti": {
+          "text-koti-home-the-dictionary-form-is-koti-for-the-destination-home-in-th": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**koti** — {{0}} “The dictionary form is koti. For the destination home in the taught sentence, use **kotiin**.”",
+                "sv": "**koti** — {{0}} på grundformen är koti. För destinationen hem i den lärda meningen, använd ** kotiin **.",
+                "fi": "**koti** – {{0}} Sanakirjan lomake on koti. Kohteen kotia opetetussa lauseessa käytetään ** kotiin **."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "home.",
+                  "sv": "Hemma."
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.going-to.home-destination": {
+          "text-menen-kotiin-i-m-going-home-kotiin-tells-the-destination-do-not-use": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Menen kotiin.** — {{0}} “Kotiin tells the destination. Do not use **koti** alone after menen in this taught sentence.”",
+                "sv": "**Menen kotiin.** — {{0}} och Kotiin talar om för destinationen. Använd inte ** koti ** ensam efter menen i denna lära.",
+                "fi": "**Menen kotiin.** – {{0}} Kotiin kertoo määränpään. Älä käytä ** koti ** yksin tämän opetetun lauseen menen jälkeen."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "I'm going home.",
+                  "sv": "Jag går hem."
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.going-to.other-destinations": {
+          "text-menen-kauppaan-i-m-going-to-the-shop-menen-kouluun-i-m-going-to-scho": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Menen kauppaan.** — {{0}} **Menen kouluun.** — {{1}} **Menen kotiin.** — {{2}} “These are three separately taught destination forms. Do not try to infer one universal ending for every noun.”",
+                "sv": "**Menen kauppaan.** — {{0}} **Menen kouluun.** — {{1}} **Menen kotiin.** — {{2}} och dessa är tre separat lärda destinationsformulär. Försök inte dra slutsatsen att varje substantiv har ett universellt slut.",
+                "fi": "**Menen kauppaan.** — {{0}} **Menen kouluun.** — {{1}} **Menen kotiin.** — {{2}} Nämä ovat kolme erikseen opetettua kohdelomaketta. Älä yritä päätellä yhtä universaalia loppua jokaiselle substantiiville."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "I'm going to the shop.",
+                  "sv": "Jag går till affären."
+                },
+                "1": {
+                  "en": "I'm going to school.",
+                  "sv": "Jag går till skolan."
+                },
+                "2": {
+                  "en": "I'm going home.",
+                  "sv": "Jag går hem."
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.going-to.destination-phrase": {
+          "text-menen-kauppaan-menen-kouluun-these-are-complete-useful-expressions-t": {
+            "text": {
+              "sv": "**Menen kauppaan. / Menen kouluun.** Dessa är fullständiga användbara uttryck. Formulären ** kauppaan ** och kouluun ** är fasta destinationer här; det allmänna analfabetiska systemet kommer senare.",
+              "fi": "**Menen kauppaan. / Menen kouluun.** Nämä ovat täysin hyödyllisiä ilmauksia. Lomakkeet kauppaan ** ja ** kouluun ** ovat täällä kiinteitä kohteita, yleinen illatiivinen järjestelmä tulee myöhemmin."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.where-are-you.going-to.minne-meaning": {
+          "instruction": {
+            "sv": "Vad begär minne i denna lektion?",
+            "fi": "Mitä minne kysyy tässä oppitunnilla?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Minne frågar om destination eller riktning.",
+              "fi": "Minne kysyy määränpäästä tai suunnasta."
+            },
+            "notSure": {
+              "sv": "Minne frågar vart / vart någon är på väg.",
+              "fi": "Minne kysyy, minne / minne joku on menossa."
+            },
+            "specific": {
+              "a": {
+                "sv": "Där något används missä.",
+                "fi": "Jossa jokin on käytössä missä."
+              },
+              "c": {
+                "sv": "Vad något är använder mikä.",
+                "fi": "Mitä jokin käyttää mikä."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "där något är"
+            },
+            "b": {
+              "sv": "Där någon ska"
+            },
+            "c": {
+              "sv": "vad något är"
+            }
+          }
+        },
+        "ex.where-are-you.going-to.choose-location-question": {
+          "stimulus": {
+            "sv": "Nuvarande plats"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Missä olet frågar var du är.",
+              "fi": "Missä olet kysyy, missä olet."
+            },
+            "notSure": {
+              "sv": "Använd Missä olet? för aktuell plats.",
+              "fi": "Käytä Missä olet? nykyiseen sijaintiin."
+            },
+            "specific": {
+              "a": {
+                "sv": "Minne menet? frågar vart du ska.",
+                "fi": "Minne menet kysyy, mihin olet menossa."
+              },
+              "c": {
+                "sv": "Mikä tämä på? frågar vad detta är.",
+                "fi": "Mikä tämä on? kysyy, mikä tämä on."
+              }
+            }
+          },
+          "cue": {
+            "english": "You want to know where a person is now, not where they are headed. Which taught question fits?",
+            "swedish": "Du vill veta var en person är nu, inte vart de är på väg.",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.where-are-you.going-to.recognise-koti": {
+          "instruction": {
+            "sv": "Vad innebär koti?",
+            "fi": "Mitä koti tarkoittaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Koti betyder hem, inte nödvändigtvis en särskild byggnad.",
+              "fi": "Koti tarkoittaa kotia, ei välttämättä tiettyä rakennusta."
+            },
+            "notSure": {
+              "sv": "Koti betyder \"hemma\".",
+              "fi": "Koti tarkoittaa kotia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Med Talo avses hus/byggnad.",
+                "fi": "Talo tarkoittaa taloa/rakennusta."
+              },
+              "c": {
+                "sv": "Huone betyder plats.",
+                "fi": "Huone tarkoittaa tilaa."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "hemma"
+            },
+            "b": {
+              "sv": "hus/byggnad"
+            },
+            "c": {
+              "sv": "rum"
+            }
+          }
+        },
+        "ex.where-are-you.going-to.meaning-kotiin": {
+          "instruction": {
+            "sv": "Vad innebär meningen Menen kotiin?",
+            "fi": "Mitä lause Menen tarkoittaa kotiin?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Menen kotiin betyder att jag åker hem.",
+              "fi": "Menen kotiin tarkoittaa, että lähden kotiin."
+            },
+            "notSure": {
+              "sv": "Menen kotiin betyder att jag åker hem.",
+              "fi": "Menen kotiin tarkoittaa, että lähden kotiin."
+            },
+            "specific": {
+              "a": {
+                "sv": "Att vara i skolan är ett läge uttalande; Menen kotiin. handlar om att resa hem.",
+                "fi": "Koulussa oleminen on paikkailmoitus; Menen kotiin on kotimatkaa."
+              },
+              "c": {
+                "sv": "Olen talossa. säger att jag är i huset; detta är rörelse mot hemmet.",
+                "fi": "Olen talossa sanoo, että olen talossa; tämä on liikettä kohti kotia."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "Jag är i skolan."
+            },
+            "b": {
+              "sv": "Jag går hem."
+            },
+            "c": {
+              "sv": "Jag är i huset."
+            }
+          }
+        },
+        "ex.where-are-you.going-to.match-destinations": {
+          "stimulus": {
+            "sv": "Alla tre är rörelse-till-former, inte stationära lokaliseringsformer."
+          },
+          "instruction": {
+            "sv": "Matcha de tre fullständiga destinationsformulären med deras platser.",
+            "fi": "Massaa kolme täyttä kohdelomaketta heidän paikkoihinsa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kotiin = hemåt; kauppaan = till butiken; kouluun = till skolan.",
+              "fi": "Kotiin = kotiin; kauppaan = kauppaan; kouluun = kouluun."
+            },
+            "notSure": {
+              "sv": "kotiin = hemåt; kauppaan = till en butik; kouluun = till skolan.",
+              "fi": "kotiin = kotiin; kauppaan = kauppaan; kouluun = kouluun."
+            },
+            "specific": {
+              "kotiin": {
+                "sv": "Kotiin betyder att man ska hem/gå hem.",
+                "fi": "Kotiin tarkoittaa kotiin menoa."
+              },
+              "kauppaan": {
+                "sv": "Kauppaan betyder för butiken.",
+                "fi": "Kauppaan tarkoittaa kaupassa."
+              },
+              "kouluun": {
+                "sv": "Kouluun betyder för skolan.",
+                "fi": "Kouluun tarkoittaa kouluun."
+              }
+            }
+          },
+          "pairs": {
+            "koti": {
+              "feedback": {
+                "sv": "Kotiin betyder att man ska hem/gå hem.",
+                "fi": "Kotiin tarkoittaa kotiin menoa."
+              },
+              "confirmation": {
+                "sv": "kotiin – mot hemmet / hemresa",
+                "fi": "kotiin – kohti kotia / kotiin meno"
+              },
+              "rightText": {
+                "sv": "mot hemmet / gå hem"
+              }
+            },
+            "kauppa": {
+              "feedback": {
+                "sv": "Kauppaan betyder för butiken.",
+                "fi": "Kauppaan tarkoittaa kaupassa."
+              },
+              "confirmation": {
+                "sv": "kauppaan – till butiken",
+                "fi": "kauppaan – kauppaan"
+              },
+              "rightText": {
+                "sv": "till butiken"
+              }
+            },
+            "koulu": {
+              "feedback": {
+                "sv": "Kouluun betyder för skolan.",
+                "fi": "Kouluun tarkoittaa kouluun."
+              },
+              "confirmation": {
+                "sv": "kouluun — till skolan",
+                "fi": "kouluun – kouluun"
+              },
+              "rightText": {
+                "sv": "till skolan"
+              }
+            }
+          }
+        },
+        "ex.where-are-you.going-to.write-minne": {
+          "stimulus": {
+            "sv": "Var till / destination"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Minne frågar efter en destination.",
+              "fi": "Minne kysyy määränpäätä."
+            },
+            "other": {
+              "sv": "Skriv minne, inte missä.",
+              "fi": "Kirjoita minne eikä missä."
+            },
+            "near": {
+              "missä": {
+                "sv": "Missä frågar var någon är, inte vart de är på väg.",
+                "fi": "Missä kysyy, missä joku on, ei minne hän on menossa."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish question word meaning ‘where to?’",
+            "swedish": "Skriv det finska frågeordet som betyder \"var ska man?\"",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.going-to.write-koti": {
+          "stimulus": {
+            "sv": "hem – grundformen"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Koti betyder \"hemma\".",
+              "fi": "Koti tarkoittaa kotia."
+            },
+            "other": {
+              "sv": "Skriv koti. Kotiin är en destinationsblankett.",
+              "fi": "Kirjoita koti. Kotiin on kohdelomake."
+            },
+            "near": {
+              "kotiin": {
+                "sv": "Kotiin är den gå-hem-form; ordboken ordet är koti.",
+                "fi": "Kotiin on kotikäynti, sanakirjan sana on koti."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish dictionary noun for home, not its destination form.",
+            "swedish": "Skriv det finska lexikonet substantiv för hemmet, inte dess destinationsform.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.going-to.build-home": {
+          "stimulus": {
+            "sv": "Jag åker hem."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Menen kotiin. ger destinationen hem.",
+              "fi": "Menen kotiin antaa määränpäälle kodin."
+            },
+            "other": {
+              "sv": "Använd Menen sedan kotiin.",
+              "fi": "Käytä Menen ja kotiin."
+            }
+          },
+          "cue": {
+            "english": "Build the taught sentence ‘I'm going home’.",
+            "swedish": "Bygg den lärda meningen \"Jag ska hem\".",
+            "instructionEnglish": "Arrange the words."
+          },
+          "instruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          },
+          "cueInstruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          }
+        },
+        "ex.where-are-you.going-to.choose-kauppaan": {
+          "stimulus": {
+            "sv": "Du är på väg mot affären."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Menen kauppaan. anger destinationen.",
+              "fi": "Menen kauppaan kertoo määränpään."
+            },
+            "specific": {
+              "a": {
+                "sv": "Kaupassa betyder i butiken, inte en destination efter menen.",
+                "fi": "Kaupassa tarkoittaa kaupassa, ei määränpäässä menen jälkeen."
+              },
+              "c": {
+                "sv": "Olen kaupassa. säger var du är, inte vart du är på väg.",
+                "fi": "Olen kaupassa kertoo, missä olet, ei minne olet menossa."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which complete taught sentence means ‘I'm going to the shop’?",
+            "swedish": "Vilket fullständigt lärd mening betyder \"Jag ska gå till butiken\"?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.where-are-you.going-to.recognise-kouluun": {
+          "instruction": {
+            "sv": "Vad betyder kouluun i Menen kouluun?",
+            "fi": "Mitä kouluun tarkoittaa Menen kouluun?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kouluun identifierar att gå i skolan.",
+              "fi": "Kouluun tunnistaa koulunkäynnin."
+            },
+            "notSure": {
+              "sv": "Kouluun = till skolan.",
+              "fi": "Kouluun = kouluun."
+            },
+            "specific": {
+              "b": {
+                "sv": "Koulussa betyder på/i skolan. Kouluun är en destination.",
+                "fi": "Koulussa tarkoittaa koulussa/koulussa. Kouluun on määränpää."
+              },
+              "c": {
+                "sv": "Från skolan använder en annan form som är \"t undervisas ännu.",
+                "fi": "Koulussa käytetään eri muotoa, jota opetetaan vielä t."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "till skolan"
+            },
+            "b": {
+              "sv": "i skolan"
+            },
+            "c": {
+              "sv": "från skolan"
+            }
+          }
+        },
+        "ex.where-are-you.going-to.checkpoint-question": {
+          "stimulus": {
+            "sv": "Vart är du på väg? (adress en person)"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Minne menet? frågar någon destination.",
+              "fi": "Minne menet kysyy jonkun määränpäätä."
+            },
+            "other": {
+              "sv": "Skriv Minne menet? Formuläret är menet för 'du går.",
+              "fi": "Kirjoita Minne menet? Lomake on menet « you go'."
+            },
+            "near": {
+              "minne menen": {
+                "sv": "Menen betyder att jag går; frågan till dig använder menet.",
+                "fi": "Menen tarkoittaa, että lähden; kysymys sinulle käyttää menet."
+              }
+            },
+            "contains": {
+              "menen": {
+                "sv": "Skriv Minne menet? Formuläret är menet för 'du går.",
+                "fi": "Kirjoita Minne menet? Lomake on menet « you go'."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the complete Finnish question ‘Where are you going?’",
+            "swedish": "Skriv hela den finska frågan \"Vart ska du?",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.going-to.checkpoint-going-home": {
+          "stimulus": {
+            "sv": "Jag åker hem."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Menen kotiin. heter hem som destination.",
+              "fi": "Menen kotiin. nimeää kotinsa määränpääksi."
+            },
+            "other": {
+              "sv": "Skriv Menen kotiin; använd inte grundformen koti här.",
+              "fi": "Kirjoita Menen kotiin; älä käytä sanakirjalomaketta koti tässä."
+            },
+            "near": {
+              "menen koti": {
+                "sv": "Destinationsformuläret är kotiin, inte ordboken koti.",
+                "fi": "Määränpäälomake on kotiin eikä sanakirjalomake koti."
+              }
+            },
+            "contains": {
+              "koti": {
+                "sv": "Skriv Menen kotiin; använd inte grundformen koti här.",
+                "fi": "Kirjoita Menen kotiin; älä käytä sanakirjalomaketta koti tässä."
+              }
+            }
+          },
+          "cue": {
+            "english": "Without tiles, type the Finnish sentence ‘I'm going home’.",
+            "swedish": "Utan brickor, skriv den finska meningen \"Jag ska hem\".",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.where-are-you.going-to.checkpoint": {
+          "heading": {
+            "sv": "Vart ska jag?",
+            "fi": "Minne mennään?"
+          },
+          "instruction": {
+            "sv": "Fråga vart någon är på väg och säg att du ska åka hem.",
+            "fi": "Kysy, minne joku on menossa ja sano, että olet menossa kotiin."
+          }
+        }
+      },
+      "senses": {
+        "step.where-are-you.going-to.minne": {
+          "[\"vocab.minne\",\"minne\",\"where to (destination)\"]": {
+            "sv": "vart (mål för rörelsen)"
+          }
+        },
+        "step.where-are-you.going-to.question-chunk": {
+          "[\"phrase.minne-menet\",\"Minne menet?\",\"Where are you going?\"]": {
+            "sv": "Vart är du på väg?"
+          }
+        },
+        "step.where-are-you.going-to.location-versus-destination": {
+          "[\"grammar.location-vs-destination\",\"Missä olet? · Minne menet?\",\"Asking about location and destination\"]": {
+            "sv": "Fråga om plats och destination"
+          }
+        },
+        "step.where-are-you.going-to.koti": {
+          "[\"vocab.koti\",\"koti\",\"home\"]": {
+            "sv": "ett hem"
+          },
+          "[\"vocab.koti\",\"kotiin\",\"going home\"]": {
+            "sv": "hemåt / på väg hem"
+          }
+        },
+        "step.where-are-you.going-to.home-destination": {
+          "[\"phrase.menen-kotiin\",\"Menen kotiin.\",\"I’m going home.\"]": {
+            "sv": "Jag är på väg hem."
+          }
+        },
+        "step.where-are-you.going-to.other-destinations": {
+          "[\"vocab.koulu\",\"kouluun\",\"to school\"]": {
+            "sv": "till skolan"
+          },
+          "[\"vocab.kauppa\",\"kauppaan\",\"to the shop\"]": {
+            "sv": "till butiken"
+          }
+        },
+        "step.where-are-you.going-to.destination-phrase": {
+          "[\"phrase.menen-taught-destination\",\"Menen kauppaan. / Menen kouluun.\",\"I’m going to the shop or to school.\"]": {
+            "sv": "Jag ska till affären eller till skolan."
+          }
+        }
+      }
+    },
+    "lesson.where-are-you.location-phrases": {
+      "title": {
+        "sv": "Användbara platsuttryck",
+        "fi": "Hyödyllisiä paikan ilmauksia"
+      },
+      "objective": {
+        "sv": "Säg att du är hemma, skilj plats från mål och berätta att en plats ligger nära.",
+        "fi": "Kerro olevasi kotona, erota sijainti määränpäästä ja kerro, että paikka on lähellä."
+      },
+      "completion": {
+        "sv": "Du tränade **Olen kotona**, **Menen kotiin**, och **Kauppa on lähellä**. Nästa du har ll sätta plats och målspråk tillsammans.",
+        "fi": "Harjoittelit **Olen kotona**, **Menen kotiin** ja **Kauppa on lähellä**. Seuraavaksi ll yhdistää sijainti- ja kohdekielen."
+      },
+      "completionHeading": {
+        "sv": "Hemma eller på väg?",
+        "fi": "Kotona vai matkalla?"
+      },
+      "blocks": {
+        "step.where-are-you.location-phrases.intro": {
+          "text-at-home-or-heading-home-a-small-difference-changes-the-direction-of": {
+            "text": {
+              "sv": "** Hemma, eller på väg hem?** på en liten skillnad changes i riktning mot en mening. Du 'll lära sig också hur man säger en plats är i närheten.",
+              "fi": "**Koti- tai kotimatkalla? ** Pieni ero changes lauseen suunnalla. Myös ll oppii sanomaan, että paikka on lähellä."
+            }
+          }
+        },
+        "step.where-are-you.location-phrases.home-contrast": {
+          "text-olen-kotona-i-m-at-home-menen-kotiin-i-m-going-home-kotona-is-a-spec": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Olen kotona.** — {{0}} **Menen kotiin.** — {{1}} “Kotona is a special everyday form for being at home. It is **not** an example of simply adding -ssa/-ssä to koti. Kotiin names a destination; the forms are not interchangeable.”",
+                "sv": "**Olen kotona.** — {{0}} **Menen kotiin.** — {{1}} Kotona är ett vanligt uttryck för att vara hemma och bildas på ett annat sätt än formerna på -ssa/-ssä. Kotiin anger däremot vart du är på väg.",
+                "fi": "**Olen kotona.** — {{0}} **Menen kotiin.** — {{1}} Kotona on tavallinen ilmaus kotona olemiselle. Se muodostetaan eri tavalla kuin -ssa/-ssä-muodot. Kotiin kertoo puolestaan liikkeen päämäärän."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "I'm at home.",
+                  "sv": "Jag är hemma."
+                },
+                "1": {
+                  "en": "I'm going home.",
+                  "sv": "Jag går hem."
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.location-phrases.nearby": {
+          "text-lahella-near-nearby-kauppa-on-lahella-the-shop-is-nearby-this-is-one": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**lähellä** — {{0}} “**Kauppa on lähellä.** — {{1}} This is one useful adverbial expression. You don't need the full -lla/-llä case system to use it.”",
+                "sv": "**lähellä** — {{0}}. **Kauppa on lähellä.** — {{1}} Det här är ett användbart adverb. Du behöver inte lära dig hela kasusmönstret för -lla/-llä för att använda det.",
+                "fi": "**lähellä** — {{0}}. **Kauppa on lähellä.** — {{1}} Tämä on hyödyllinen adverbi. Sitä varten ei tarvitse opetella kaikkia -lla/-llä-päätteen käyttötapoja."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "near, nearby.",
+                  "sv": "Nära, i närheten."
+                },
+                "1": {
+                  "en": "The shop is nearby.",
+                  "sv": "Butiken är i närheten."
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.location-phrases.nearby-phrase": {
+          "text-kauppa-on-lahella-the-shop-is-nearby-a-familiar-noun-plus-on-and-lah": {
+            "exampleGlosses": {
+              "templates": {
+                "en": "**Kauppa on lähellä.** — {{0}} “A familiar noun plus on and lähellä gives useful information without naming an exact address.”",
+                "sv": "**Kauppa on lähellä.** — {{0}} och en bekant substantiv plus på och lähellä ger användbar information utan att namnge en exakt adress.",
+                "fi": "**Kauppa on lähellä.** - {{0}} - \"Tunteva substantiivi plus on ja lähellä antaa hyödyllistä tietoa nimeämättä tarkkaa osoitetta."
+              },
+              "counterparts": {
+                "0": {
+                  "en": "The shop is nearby.",
+                  "sv": "Butiken är i närheten."
+                }
+              }
+            }
+          }
+        },
+        "step.where-are-you.location-phrases.examples": {
+          "text-on-the-phone-from-home-olen-kotona-leaving-for-home-menen-kotiin-tal": {
+            "text": {
+              "sv": "**På telefon hemifrån:** “Olen kotona.” **Levande för hemmet:** “Menen kotiin.” **Tala om butiken en kort bit bort:** “Kauppa on lähellä.” och kontrollera om talaren beskriver en plats eller en åtgärd mot en destination.",
+              "fi": "**Puhelin kotoa:** “Olen kotona.” **Lähtö kotoa:** “Menen kotiin.” **Puhelinliikkeestä puhuminen lyhyen matkan päässä:** “Kauppa on lähellä.” Tarkista, kuvaako puhuja sijaintia tai toimintaa kohti kohdetta."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.where-are-you.location-phrases.recognise-kotona": {
+          "instruction": {
+            "sv": "Vad betyder Olen kotona?",
+            "fi": "Mitä Olen kotona tarkoittaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Olen kotona. berättar för någon du är hemma.",
+              "fi": "Olen kotona kertoo jollekulle, että olet kotona."
+            },
+            "notSure": {
+              "sv": "Olen kotona betyder att jag är hemma.",
+              "fi": "Olen kotona Olen siis kotona."
+            },
+            "specific": {
+              "a": {
+                "sv": "Menen kotiin betyder att jag åker hem.",
+                "fi": "Menen kotiin tarkoittaa, että lähden kotiin."
+              },
+              "c": {
+                "sv": "Olen talossa betyder att jag är i huset. Kotona avser särskilt att vara hemma.",
+                "fi": "Olen talossa tarkoittaa, että olen talossa. Kotona tarkoittaa nimenomaan kotona olemista."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "Jag går hem."
+            },
+            "b": {
+              "sv": "Jag är hemma."
+            },
+            "c": {
+              "sv": "Jag är i ett hus, men inte nödvändigtvis hemma."
+            }
+          }
+        },
+        "ex.where-are-you.location-phrases.location-vs-destination": {
+          "stimulus": {
+            "sv": "Du är i ditt hem nu."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Olen kotona. är en plats uttalande.",
+              "fi": "Olen kotona on sijaintimerkintä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Menen kotiin. skulle innebära att åka hem, inte redan där.",
+                "fi": "Menen kotiin tarkoittaisi kotiin menoa, ei jo siellä."
+              },
+              "c": {
+                "sv": "Menen kouluun. går till skolan, en annan destination.",
+                "fi": "Menen kouluun on menossa kouluun, eri kohteeseen."
+              }
+            }
+          },
+          "cue": {
+            "english": "You are already home, not travelling. Which sentence tells the truth?",
+            "swedish": "Du är redan hemma, inte på resa.",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.where-are-you.location-phrases.recognise-lahella": {
+          "instruction": {
+            "sv": "Vad betyder lähellä i Kauppa på lähellä.?",
+            "fi": "Mitä lähellä tarkoittaa Kauppa kohdassa lähellä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Lähellä säger butiken är i närheten.",
+              "fi": "Lähellä kertoo kaupan olevan lähellä."
+            },
+            "notSure": {
+              "sv": "Lähellä betyder nära/nära.",
+              "fi": "Lähellä tarkoittaa lähi-/läheltä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Lähellä betyder inte långt bort.",
+                "fi": "Lähellä ei tarkoita kaukana."
+              },
+              "c": {
+                "sv": "Inne i butiken skulle kräva en annan fras, såsom kaupassa.",
+                "fi": "Kaupassa tarvittaisiin eri lause, kuten kaupassa."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "långt borta"
+            },
+            "b": {
+              "sv": "nära / nära"
+            },
+            "c": {
+              "sv": "inne i butiken"
+            }
+          }
+        },
+        "ex.where-are-you.location-phrases.write-lahella": {
+          "stimulus": {
+            "sv": "i närheten"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Lähellä betyder nära eller i närheten.",
+              "fi": "Lähellä tarkoittaa lähellä tai lähellä."
+            },
+            "other": {
+              "sv": "Skriv lähellä, med ä och dubbel l.",
+              "fi": "Kirjoita lähellä, jossa on ä ja « kaksinkertainen l »."
+            },
+            "near": {
+              "lahella": {
+                "sv": "Lähellä använder ä; inte ta bort prickarna.",
+                "fi": "Lähellä käyttää ä; älä poista pisteitä."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish word for nearby / near.",
+            "swedish": "Skriv det finska ordet för nära / nära.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.location-phrases.build-olen-kotona": {
+          "stimulus": {
+            "sv": "Jag är hemma."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Olen kotona. är den lärda hem-lokalisering uttryck.",
+              "fi": "Olen kotona on opetettu kodin sijainti-ilmaisu."
+            },
+            "other": {
+              "sv": "Använd Olen först, sedan kotona.",
+              "fi": "Käytä ensin Olen ja sitten kotona."
+            }
+          },
+          "cue": {
+            "english": "Arrange the two tiles to say ‘I'm at home’.",
+            "swedish": "Ordna de två plattorna för att säga \"Jag är hemma\".",
+            "instructionEnglish": "Arrange the words."
+          },
+          "instruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          },
+          "cueInstruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          }
+        },
+        "ex.where-are-you.location-phrases.write-nearby-shop": {
+          "stimulus": {
+            "sv": "Butiken är i närheten."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kauppa på lähellä. använder bekant kauppa och vidare med lähellä.",
+              "fi": "Kauppa on lähellä. Käyttää tuttua kauppa ja edelleen lähellä."
+            },
+            "other": {
+              "sv": "Skriv Kauppa på lähellä. Det sista ordet betyder i närheten.",
+              "fi": "Kirjoita Kauppa kohtaan lähellä. Viimeinen sana tarkoittaa lähellä."
+            },
+            "near": {
+              "kauppa on lahella": {
+                "sv": "Lähellä har ä; använd standard finsk stavning.",
+                "fi": "Lähellä on ä; käytä suomenkielistä vakiokirjoitusta."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the taught Finnish sentence ‘The shop is nearby’.",
+            "swedish": "Skriv den finska meningen: \"Shoppen ligger i närheten\".",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.location-phrases.location-vs-moving": {
+          "stimulus": {
+            "sv": "Var är du nu?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Olen kotona. svar var du är.",
+              "fi": "Olen kotona. vastaa, missä olet."
+            },
+            "specific": {
+              "a": {
+                "sv": "Menen kotiin. ger en destination medan du flyttar, inte din nuvarande plats.",
+                "fi": "Menen kotiin. antaa määränpään liikkuessaan, ei nykyistä sijaintiasi."
+              },
+              "c": {
+                "sv": "Minne menet? är i sig en fråga om någons destination.",
+                "fi": "Minne menet on itse kysymys jonkun määränpäästä."
+              }
+            }
+          },
+          "cue": {
+            "english": "Someone asks where you are now. You're at home. Which answer is appropriate?",
+            "swedish": "Någon frågar var du är nu, och du är hemma.",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.where-are-you.location-phrases.checkpoint-home": {
+          "stimulus": {
+            "sv": "Jag är hemma."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Olen kotona. är det korrekta dagliga uttrycket.",
+              "fi": "Olen kotona on oikea arki."
+            },
+            "other": {
+              "sv": "Skriv Olen kotona; skriv inte Olen kotiin.",
+              "fi": "Kirjoita Olen kotona; älä kirjoita Olen kotiin."
+            },
+            "near": {
+              "olen kotiin": {
+                "sv": "Kotiin betyder att åka hem; hemma är kotona.",
+                "fi": "Kotiin tarkoittaa kotiin menoa, kotona kotona."
+              }
+            },
+            "contains": {
+              "kotiin": {
+                "sv": "Skriv Olen kotona; skriv inte Olen kotiin.",
+                "fi": "Kirjoita Olen kotona; älä kirjoita Olen kotiin."
+              }
+            }
+          },
+          "cue": {
+            "english": "You are home. Type ‘I'm at home’ in Finnish.",
+            "swedish": "Du är hemma. Typ \"Jag är hemma\" på finska.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.location-phrases.checkpoint-nearby": {
+          "stimulus": {
+            "sv": "Butiken är inte nödvändigtvis där du är."
+          },
+          "feedback": {
+            "notSure": {
+              "sv": "Använd Kauppa på lähellä.",
+              "fi": "Käytä Kauppa lähellä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Olen kaupassa säger att jag är i butiken.",
+                "fi": "Olen kaupassa sanoo, että olen kaupassa."
+              },
+              "c": {
+                "sv": "Menen kauppaan. säger att jag går till butiken.",
+                "fi": "Menen kauppaan sanoo, että olen menossa kauppaan."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which sentence specifically tells someone that the shop is nearby?",
+            "swedish": "Vilken mening säger uttryckligen till någon att butiken är i närheten?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.where-are-you.location-phrases.checkpoint": {
+          "heading": {
+            "sv": "Hemma och i närheten.",
+            "fi": "Kotiin ja lähelle."
+          },
+          "instruction": {
+            "sv": "Svara om hemmet, välj sedan meningen om en butik i närheten.",
+            "fi": "Vastaa kotiin ja valitse sitten lause läheisestä kaupasta."
+          }
+        }
+      },
+      "senses": {
+        "step.where-are-you.location-phrases.home-contrast": {
+          "[\"phrase.olen-kotona\",\"Olen kotona.\",\"I’m at home.\"]": {
+            "sv": "Jag är hemma."
+          },
+          "[\"vocab.koti\",\"kotona\",\"at home\"]": {
+            "sv": "hemma"
+          }
+        },
+        "step.where-are-you.location-phrases.nearby": {
+          "[\"vocab.lahella\",\"lähellä\",\"nearby\"]": {
+            "sv": "i närheten"
+          }
+        },
+        "step.where-are-you.location-phrases.nearby-phrase": {
+          "[\"phrase.kauppa-on-lahella\",\"Kauppa on lähellä.\",\"The shop is nearby.\"]": {
+            "sv": "Butiken är i närheten."
+          }
+        }
+      }
+    },
+    "lesson.where-are-you.location-review": {
+      "title": {
+        "sv": "Repetera platsuttrycken",
+        "fi": "Kertaa paikan ilmauksia"
+      },
+      "objective": {
+        "sv": "Fråga var något finns, namnge vanliga platser och använd en inessivform. Skilj på var du är och vart du är på väg.",
+        "fi": "Kysy, missä jokin on, nimeä tavallisia paikkoja ja käytä inessiiviä. Erota sijainti liikkeen päämäärästä."
+      },
+      "completion": {
+        "sv": "Du övade på att fråga var något är, namnge platser, säga var du är, och prata om vart du ska. Du kan besöka de undervisade formulären i biblioteket.",
+        "fi": "Harjoittelit kysymistä, paikan nimeämistä, olinpaikan kertomista ja siitä, minne olet menossa. Voit käydä kirjastossa tutustumassa opetettuihin lomakkeisiin."
+      },
+      "completionHeading": {
+        "sv": "Var är du?",
+        "fi": "Missä olet?"
+      },
+      "blocks": {
+        "step.where-are-you.location-review.opening": {
+          "text-where-you-are-and-where-you-re-going-use-the-words-from-this-unit-in": {
+            "text": {
+              "sv": "** Var du befinner dig och vart du ska.** Använd orden från denna enhet i några praktiska situationer. Vissa frågor frågar efter en plats, andra frågar vart någon är på väg.",
+              "fi": "**Minne olet menossa ja minne olet menossa. ** Käytä tämän yksikön sanoja muutamassa käytännön tilanteessa. Jotkin kysymykset vaativat sijaintia, toiset kysyvät, mihin joku on menossa."
+            }
+          }
+        },
+        "step.where-are-you.location-review.quick-recap": {
+          "text-location-missa-se-on-where-is-it-destination-minne-menet-where-are-y": {
+            "text": {
+              "sv": "**Plats: ** Missä se - Var är den? Minne menet? — Vart är du på väg? Olen kotona ** Åka hem:** Menen kotiin Lyssna på frågans syfte, välj sedan en matchande form.",
+              "fi": "**Sijainti: ** Missä se on? - Missä se on? ** Määränpää: ** Minne menet? - Minne olet menossa? ** Kotiin: Olen kotona. ** Kotiin meno: ** Menen kotiin. Kuuntele kysymyksen tarkoitusta ja valitse sitten vastaava lomake."
+            }
+          }
+        },
+        "step.where-are-you.location-review.grammar-recap": {
+          "text-what-you-ve-learned-and-what-can-wait-ssa-ssa-can-express-in-talossa": {
+            "text": {
+              "sv": "** Vad du har lärt dig — och vad som kan vänta.** påssa/-ssä kan uttrycka \"in.: talossa, huoneessa. Andra substantiv kan ändra stjälkar, såsom kaupassa och asunnossa. Kotiin, kauppaan och kouluun är lärda destinationer. Kotona betyder hemma, och är inte en vanlig -ssa/-sä form................................................................................",
+              "fi": "**Mitä olet oppinut – ja mikä voi odottaa.** Voit ilmaista: talossa, huoneessa Muut substantiivit voivat muuttaa varret, kuten kaupassa sekä asunnossa. Kotiin, kauppaan sekä kouluun ovat oppineita kohteita. Kotona tarkoittaa kotona, eikä ole tavallinen -ssa/-ssä-muodossa."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.where-are-you.location-review.choose-question-for-place": {
+          "stimulus": {
+            "sv": "Nuvarande plats, inte destination."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Missä frågar var någon eller något är.",
+              "fi": "Missä kysyy, missä joku tai jokin on."
+            },
+            "notSure": {
+              "sv": "Använd missä.",
+              "fi": "Käytä missä."
+            },
+            "specific": {
+              "b": {
+                "sv": "Minne frågar om en destination eller rörelseriktning.",
+                "fi": "Minne kysyy määränpäästä tai liikkeen suunnasta."
+              },
+              "c": {
+                "sv": "Mikä frågar vad/vilket, inte var.",
+                "fi": "Mikä kysyy mitä/mitä, ei missä."
+              }
+            }
+          },
+          "cue": {
+            "english": "You want to know where someone is standing right now. Which word starts the location question?",
+            "swedish": "Du vill veta var någon står just nu.",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.where-are-you.location-review.recognise-in-form": {
+          "feedback": {
+            "correct": {
+              "sv": "Asunnossa är den lärda inessiva formen av asunto.",
+              "fi": "Asunnossa on asunto: n opettava muoto."
+            },
+            "notSure": {
+              "sv": "Använd asunnossa.",
+              "fi": "Käytä asunnossa."
+            },
+            "specific": {
+              "a": {
+                "sv": "Stallen changes: asunnossa, inte asuntossa.",
+                "fi": "Kanta changes: asunnossa, ei asussa."
+              },
+              "c": {
+                "sv": "Detta är en annan form och är inte den lärd \"i lägenhetens svar.",
+                "fi": "Tämä on eri muoto, eikä sitä opeteta \"asunnon vastauksessa\"."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which Finnish form is the correct taught expression for ‘in the apartment’?",
+            "swedish": "Vilken finsk form är det korrekta uttrycket för \"i lägenheten\"?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.where-are-you.location-review.place-category": {
+          "stimulus": {
+            "sv": "Kafé"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Med Kahvila avses café.",
+              "fi": "Kahvila tarkoittaa kahvilaa."
+            },
+            "notSure": {
+              "sv": "Använd kahvila.",
+              "fi": "Käytä kahvila."
+            },
+            "specific": {
+              "a": {
+                "sv": "Ravintola betyder restaurang.",
+                "fi": "Ravintola tarkoittaa ravintolaa."
+              },
+              "b": {
+                "sv": "Kauppa betyder butik.",
+                "fi": "Kauppa tarkoittaa ostoksia."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which Finnish word names a café, rather than a restaurant or a shop?",
+            "swedish": "Vilket finskt ord nämner ett café, snarare än en restaurang eller butik?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.where-are-you.location-review.where-is-it": {
+          "stimulus": {
+            "sv": "Det är i ett annat rum."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Se på siellä. säger objektet är där.",
+              "fi": "Se on siellä. kohdan mukaan kohde on siellä."
+            },
+            "notSure": {
+              "sv": "Använd Se på siellä.",
+              "fi": "Käytä Se siellä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Se på täällä. säger att det är här med högtalaren.",
+                "fi": "Se on täällä. Sanoo olevansa täällä puhujan kanssa."
+              },
+              "c": {
+                "sv": "Olen täällä betyder att jag är här, inte att objektet finns där.",
+                "fi": "Olen täällä tarkoittaa, että olen täällä, en sitä, että kohde olisi siellä."
+              }
+            }
+          },
+          "cue": {
+            "english": "You and a friend have already mentioned an item that is in another room. Which answer says ‘It's there’?",
+            "swedish": "Du och en vän har redan nämnt ett objekt som är i ett annat rum. Vilket svar säger \"Det är det?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.where-are-you.location-review.final-toilet-question": {
+          "stimulus": {
+            "sv": "Var är toaletten?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Missä vessa on? är en naturlig vardagsfråga.",
+              "fi": "Missä vessa on luonnollinen arkikysymys."
+            },
+            "other": {
+              "sv": "Använd Missä vessa på? Ordet missä frågar efter plats.",
+              "fi": "Käytä Missä vessa -sanaa? Sana missä kysyy sijaintia."
+            },
+            "near": {
+              "missä vesa on": {
+                "sv": "Skriv vessa med ss.",
+                "fi": "Kirjoita vessa ss:llä."
+              }
+            }
+          },
+          "cue": {
+            "english": "At a café, ask in everyday Finnish ‘Where is the toilet?’",
+            "swedish": "På ett café kan du fråga på finska varje dag \"Var är toaletten?\"",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.location-review.final-in-shop": {
+          "stimulus": {
+            "sv": "Jag är i affären."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Olen kaupassa. använder den lärda rätt butik plats formulär.",
+              "fi": "Olen kaupassa. käyttää opetettua oikeaa myymälän sijaintilomaketta."
+            },
+            "other": {
+              "sv": "Använd kaupassa, inte kauppa eller kauppassa.",
+              "fi": "Käytä kaupassa, älä kauppa tai kauppassaa."
+            },
+            "near": {
+              "olen kauppassa": {
+                "sv": "Den lärda butiken blanketten är kaupassa, med en p i platsen stammen.",
+                "fi": "Opetetussa myymälässä on lomake kaupassa, jossa on yksi p."
+              },
+              "olen kauppa": {
+                "sv": "Använd kaupassa för i butiken.",
+                "fi": "Käytä kaupassa kaupassa."
+              }
+            },
+            "contains": {
+              "kauppa": {
+                "sv": "Använd kaupassa, inte kauppa eller kauppassa.",
+                "fi": "Käytä kaupassa, älä kauppa tai kauppassaa."
+              },
+              "kauppassa": {
+                "sv": "Använd kaupassa, inte kauppa eller kauppassa.",
+                "fi": "Käytä kaupassa, älä kauppa tai kauppassaa."
+              }
+            }
+          },
+          "cue": {
+            "english": "Someone asks where you are. Say ‘I'm in the shop’ in Finnish.",
+            "swedish": "Någon frågar var du är. Säg \"Jag är i butiken\" på finska.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.location-review.final-talossa": {
+          "instruction": {
+            "sv": "Vad innebär talossa?",
+            "fi": "Mitä talossa tarkoittaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Talossa betyder i huset.",
+              "fi": "Talossa tarkoittaa talossa."
+            },
+            "notSure": {
+              "sv": "Talossa = i huset.",
+              "fi": "Talossa = talossa."
+            },
+            "specific": {
+              "a": {
+                "sv": "Talossa är en stationär isbildning här, inte en destination.",
+                "fi": "Talossa on tässä paikallaan oleva pakoileva muoto, ei määränpää."
+              },
+              "c": {
+                "sv": "Hem är koti; talossa avser att vara i ett hus.",
+                "fi": "Koti on koti; talossa tarkoittaa talossa olemista."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "till huset"
+            },
+            "b": {
+              "sv": "i huset"
+            },
+            "c": {
+              "sv": "hemma"
+            }
+          }
+        },
+        "ex.where-are-you.location-review.final-im-here": {
+          "stimulus": {
+            "sv": "Jag är här."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Olen täällä. berättar för någon var du befinner dig.",
+              "fi": "Olen täällä. kertoo jonkun sijaintisi."
+            },
+            "other": {
+              "sv": "Använd Olen täällä, inte siellä om du anger din egen plats här.",
+              "fi": "Käytä Olen täällä, älä siellä, jos ilmoitat oman sijaintisi täällä."
+            },
+            "near": {
+              "olen taalla": {
+                "sv": "Skriv täällä med ä.",
+                "fi": "Kirjoita täällä ä."
+              }
+            },
+            "contains": {
+              "siellä": {
+                "sv": "Använd Olen täällä, inte siellä om du anger din egen plats här.",
+                "fi": "Käytä Olen täällä, älä siellä, jos ilmoitat oman sijaintisi täällä."
+              }
+            }
+          },
+          "cue": {
+            "english": "Reply to someone looking for you: ‘I'm here’.",
+            "swedish": "Svara till någon som letar efter dig: \"Jag är här.",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.location-review.final-missa-minne": {
+          "stimulus": {
+            "sv": "Vart är du på väg?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Minne menet? frågar vart vännen är på väg.",
+              "fi": "Minne menet kysyy, mihin ystävä on menossa."
+            },
+            "specific": {
+              "a": {
+                "sv": "Missä se på? frågar var något är, inte vart någon är på väg.",
+                "fi": "Missä se on? kysyy, missä on jotain, ei mihin joku on matkalla."
+              },
+              "c": {
+                "sv": "Mikä tämä på? frågar vad detta är.",
+                "fi": "Mikä tämä on? kysyy, mikä tämä on."
+              }
+            }
+          },
+          "cue": {
+            "english": "A friend is leaving and you want to ask their destination. Which Finnish question is appropriate?",
+            "swedish": "En vän går och du vill fråga deras destination. Vilken finsk fråga är lämplig?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.where-are-you.location-review.final-home-contrast": {
+          "stimulus": {
+            "sv": "Du är hemma, inte på väg."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Olen kotona betyder att du är hemma.",
+              "fi": "Olen kotona tarkoittaa, että olet kotona."
+            },
+            "specific": {
+              "a": {
+                "sv": "Menen kotiin säger att du ska åka hem.",
+                "fi": "Menen kotiin kertoo, että olet lähdössä kotiin."
+              },
+              "c": {
+                "sv": "Menen kauppaan. säger att du ska till butiken.",
+                "fi": "Menen kauppaan sanoo, että olet menossa kauppaan."
+              }
+            }
+          },
+          "cue": {
+            "english": "You are already at home. Which sentence says that, rather than that you're going home?",
+            "swedish": "Vilken mening säger det, snarare än att du ska hem?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.where-are-you.location-review.final-destination": {
+          "stimulus": {
+            "sv": "Jag ska till skolan."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Menen kouluun. ger skolan som destination.",
+              "fi": "Menen kouluun antaa koululle määränpään."
+            },
+            "other": {
+              "sv": "Använd den lärda destinationsformuläret kouluun, inte koulussa.",
+              "fi": "Käytä opetettua kohdelomaketta kouluun, ei koulussa."
+            },
+            "near": {
+              "menen koulussa": {
+                "sv": "Koulussa är en plats formulär. En destination använder kouluun.",
+                "fi": "Koulussa on sijaintilomake. Matkakohteessa käytetään kouluun."
+              }
+            },
+            "contains": {
+              "koulussa": {
+                "sv": "Använd den lärda destinationsformuläret kouluun, inte koulussa.",
+                "fi": "Käytä opetettua kohdelomaketta kouluun, ei koulussa."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the Finnish sentence ‘I'm going to school’.",
+            "swedish": "Skriv den finska meningen \"Jag ska gå i skolan\".",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.location-review.final-vowel-harmony": {
+          "stimulus": {
+            "sv": "talo → talossa; kylä → kylässä ( kylä är ett outmärkt exempel)."
+          },
+          "feedback": {
+            "notSure": {
+              "sv": "Formuläret är kylässä.",
+              "fi": "Lomake on kylässä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Talossa använder -ssa, back-vowel slutet.",
+                "fi": "Talossa käyttää -ssaa, back-weld-päätettä."
+              },
+              "c": {
+                "sv": "Talo är ett lexikon formulär utan det inessivändelsen.",
+                "fi": "Talo on perusmuoto, jolla ei ole pakoilevaa loppua."
+              }
+            }
+          },
+          "cue": {
+            "english": "Which of the supplied examples uses the front-vowel inessive ending -ssä?",
+            "swedish": "Vilket av de medföljande exemplen använder frontvowelinessive end -ssä?",
+            "instructionEnglish": "Choose one answer."
+          },
+          "instruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          },
+          "cueInstruction": {
+            "sv": "Välj ett svar.",
+            "fi": "Valitse yksi vastaus."
+          }
+        },
+        "ex.where-are-you.location-review.final-nearby": {
+          "stimulus": {
+            "sv": "Butiken är i närheten."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kauppa på lähellä. säger butiken är nära.",
+              "fi": "Kauppa on lähellä. Kauppa on lähellä."
+            },
+            "other": {
+              "sv": "Använd Kauppa på lähellä; lähellä är det närliggande ordet.",
+              "fi": "Käytä Kauppa sanaa lähellä; lähellä on lähellä oleva sana."
+            },
+            "near": {
+              "kauppa on lahella": {
+                "sv": "Ordet lähellä har ä.",
+                "fi": "Sanassa lähellä on ä."
+              }
+            }
+          },
+          "cue": {
+            "english": "Type the taught sentence ‘The shop is nearby’.",
+            "swedish": "Skriv den lärda meningen \"Shoppen ligger i närheten\".",
+            "instructionEnglish": "Write your answer in Finnish."
+          },
+          "instruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ditt svar på finska.",
+            "fi": "Kirjoita vastauksesi suomeksi."
+          }
+        },
+        "ex.where-are-you.location-review.final-integrated": {
+          "stimulus": {
+            "sv": "Två klausuler om nuvarande position och nästa destination."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den första meningen anger platsen, den andra en destination.",
+              "fi": "Ensimmäisessä lauseessa mainitaan sijainti ja toisessa määränpää."
+            }
+          },
+          "cue": {
+            "english": "Build two sentences in the given order: ‘I'm at home. I'm going to the shop.’ Use both complete tiles.",
+            "swedish": "Bygg två meningar i den givna ordningen: \"Jag är hemma. Jag går till butiken. ska använda båda kompletta brickor.",
+            "instructionEnglish": "Arrange the words."
+          },
+          "instruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          },
+          "cueInstruction": {
+            "sv": "Ordna orden.",
+            "fi": "Järjestä sanat."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.where-are-you.location-review.full-check": {
+          "heading": {
+            "sv": "enhet 4 kontroll av kapaciteten.",
+            "fi": "Yksikkö 4 -valmiuden tarkistus."
+          },
+          "instruction": {
+            "sv": "Fråga var toaletten är, berätta för någon du är i en butik, känna igen huset form, säga att du är här, och skilja plats från destination. Varje fråga står på egen hand. En perfekt poäng är \" t krävs.",
+            "fi": "Kysy, missä WC on, kerro jollekin, että olet kaupassa, tunnista talokaavake, sano olevasi täällä ja erota sijainti määränpäästä. Jokainen kysymys seisoo omillaan. Täydellinen pistemäärä on t."
+          }
+        }
+      },
+      "senses": {}
+    }
+  },
+  "references": {
+    "grammar.inessive-ssa-ssa": {
+      "meaning": {
+        "sv": "Uttrycka ”i” med en av de substantivformer du har övat",
+        "fi": "Opetetun substantiivin avulla"
+      }
+    },
+    "grammar.vowel-harmony-location": {
+      "meaning": {
+        "sv": "Lägg märke till de två ändelserna som följer vokalharmonin.",
+        "fi": "Kahden vokaali-harmoniapäätteen huomaaminen"
+      }
+    },
+    "grammar.location-vs-destination": {
+      "meaning": {
+        "sv": "Fråga om plats och destination",
+        "fi": "Sijainnista ja määränpäästä kysyminen"
+      }
+    },
+    "spoken.taalla-taal": {
+      "meaning": {
+        "sv": "Känner igen den dagliga talad form.",
+        "fi": "Tunnista päivittäinen puhemuoto."
+      }
+    },
+    "spoken.siella-siel": {
+      "meaning": {
+        "sv": "Känner igen den dagliga talad form.",
+        "fi": "Tunnista päivittäinen puhemuoto."
+      }
+    },
+    "phrase.missa-se-on": {
+      "meaning": {
+        "sv": "Var är den?",
+        "fi": "Missä se on?"
+      }
+    },
+    "phrase.olen-taalla": {
+      "meaning": {
+        "sv": "Jag är här.",
+        "fi": "Olen tässä."
+      }
+    },
+    "phrase.se-on-siella": {
+      "meaning": {
+        "sv": "Den är där.",
+        "fi": "Se on siellä."
+      }
+    },
+    "phrase.olen-talossa": {
+      "meaning": {
+        "sv": "Jag är i huset.",
+        "fi": "Olen talossa."
+      }
+    },
+    "phrase.missa-vessa-on": {
+      "meaning": {
+        "sv": "Var är toaletten?",
+        "fi": "Missä vessa on?"
+      }
+    },
+    "phrase.minne-menet": {
+      "meaning": {
+        "sv": "Vart är du på väg?",
+        "fi": "Minne olet menossa?"
+      }
+    },
+    "phrase.menen-kotiin": {
+      "meaning": {
+        "sv": "Jag är på väg hem.",
+        "fi": "Menen kotiin."
+      }
+    },
+    "phrase.menen-taught-destination": {
+      "meaning": {
+        "sv": "Jag ska till affären eller till skolan.",
+        "fi": "Menen kauppaan tai kouluun."
+      }
+    },
+    "phrase.olen-kotona": {
+      "meaning": {
+        "sv": "Jag är hemma.",
+        "fi": "Olen kotona."
+      }
+    },
+    "phrase.kauppa-on-lahella": {
+      "meaning": {
+        "sv": "Butiken är i närheten.",
+        "fi": "Kauppa on lähellä."
+      }
+    },
+    "step.where-are-you.ask-where.spoken-here-there": {
+      "title": {
+        "sv": "Fråga var något är",
+        "fi": "Kysyen, missä on jotain"
+      }
+    }
+  }
+}
