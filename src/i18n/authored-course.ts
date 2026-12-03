@@ -5,6 +5,8 @@ import type { CourseUnit } from '../domain/course/schema';
 import type { Reference } from '../domain/course/references';
 import type { AppLocale } from './locale';
 import occasions from './course/sv-holidays-and-traditions.json';
+import studyPlans from './course/sv-study-and-work-plans.json';
+import smallTalk from './course/sv-small-talk-and-personal-belongings.json';
 import invitations from './course/sv-invitations-and-etiquette.json';
 
 type Copy = { sv: string; fi: string };
@@ -38,6 +40,8 @@ type UnitCopy = {
 export const authoredUnits: Readonly<Record<string, UnitCopy | undefined>> = {
   'unit.shared-occasions': occasions,
   'unit.invitation-replies': invitations,
+  'unit.small-talk': smallTalk,
+  'unit.study-and-work-plans': studyPlans,
 };
 
 export const authoredVocabulary = Object.assign({}, ...Object.values(authoredUnits).map((unit) => unit?.vocabulary)) as UnitCopy['vocabulary'];
@@ -131,6 +135,22 @@ export function authoredReference(ref: Reference, locale: AppLocale, counterpart
 
 const dimensionNames: LocalCopy = {
   Actor: { sv: 'Person', fi: 'Henkilö' },
+  Owner: { sv: 'Ägare', fi: 'Omistaja' },
+  Object: { sv: 'Sak', fi: 'Tavara' },
+  Number: { sv: 'Singular eller plural', fi: 'Yksikkö tai monikko' },
+  Reflexive: { sv: 'Reflexivt possessiv', fi: 'Refleksiivinen possessiivi' },
+  Agreement: { sv: 'Böjning', fi: 'Taivutus' },
+  Intention: { sv: 'Avsikt', fi: 'Aikomus' },
+  Schedule: { sv: 'Schema', fi: 'Aikataulu' },
+  Action: { sv: 'Handling', fi: 'Toimi' },
+  Date: { sv: 'Datum', fi: 'Päivämäärä' },
+  Feasibility: { sv: 'Genomförbarhet', fi: 'Toteutettavuus' },
+  Requirement: { sv: 'Krav', fi: 'Vaatimus' },
+  Optional: { sv: 'Frivillig uppgift', fi: 'Vapaaehtoinen tieto' },
+  Preference: { sv: 'Val', fi: 'Valinta' },
+  Task: { sv: 'Arbetsuppgift', fi: 'Työtehtävä' },
+  'Time question': { sv: 'Fråga om tid', fi: 'Aikaa koskeva kysymys' },
+  'Place question': { sv: 'Fråga om plats', fi: 'Paikkaa koskeva kysymys' },
   Place: { sv: 'Plats', fi: 'Paikka' },
   Time: { sv: 'Tid', fi: 'Aika' },
   Venue: { sv: 'Mötesplats', fi: 'Tapaamispaikka' },

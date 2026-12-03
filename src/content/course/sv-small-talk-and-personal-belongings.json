@@ -1,0 +1,1820 @@
+{
+  "language": "sv",
+  "courseId": "course.sv",
+  "stageId": "stage.a2-confidence",
+  "unitId": "unit.small-talk",
+  "unitTitle": "Small talk and personal belongings",
+  "source": {
+    "manuscript": "docs/curriculum/swedish/authoring/unit-23-small-talk-and-personal-belongings-complete-specification.md",
+    "manuscriptRevision": "1.0",
+    "contentRevision": 1,
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri content. Sequence informed by V13A and the supplied Rivstart A1+A2 chapters 15–16 overview."
+  },
+  "vocabulary": [
+    {
+      "languageId": "sv",
+      "wordId": "sv-uttala-cb352bab",
+      "form": "uttalar",
+      "sense": "pronounce a name",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "uttalar",
+          "sense": "pronounce a name",
+          "stepId": "step.small-talk.names",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-trivas-82f738a6",
+      "form": "trivs",
+      "sense": "feel at home in a place",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "trivs",
+          "sense": "feel at home in a place",
+          "stepId": "step.small-talk.names",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-kopp-28a3bcc6",
+      "form": "en kopp",
+      "sense": "cup, especially a known cup",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en kopp",
+          "sense": "cup, especially a known cup",
+          "stepId": "step.small-talk.shared-cups",
+          "role": "production"
+        },
+        {
+          "form": "koppen",
+          "sense": "cup, especially a known cup",
+          "stepId": "step.small-talk.shared-cups",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-flaska-1e1c68b4",
+      "form": "en flaska",
+      "sense": "bottle on a shelf or table",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "en flaska",
+          "sense": "bottle on a shelf or table",
+          "stepId": "step.small-talk.shared-cups",
+          "role": "production"
+        },
+        {
+          "form": "flaskan",
+          "sense": "bottle on a shelf or table",
+          "stepId": "step.small-talk.shared-cups",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-gemensam-8c56a7f6",
+      "form": "gemensam",
+      "sense": "shared by a group",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "gemensam",
+          "sense": "shared by a group",
+          "stepId": "step.small-talk.shared-cups",
+          "role": "recognition"
+        },
+        {
+          "form": "gemensamt",
+          "sense": "shared by a group",
+          "stepId": "step.small-talk.shared-cups",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-sin-045b8ecd",
+      "form": "sin",
+      "sense": "a third-person subject’s own object",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "sin",
+          "sense": "a third-person subject’s own object",
+          "stepId": "step.small-talk.owner-words",
+          "role": "production"
+        },
+        {
+          "form": "sitt",
+          "sense": "subject-owned neuter or plural thing",
+          "stepId": "step.small-talk.all-forms",
+          "role": "production"
+        },
+        {
+          "form": "sina",
+          "sense": "subject-owned neuter or plural thing",
+          "stepId": "step.small-talk.all-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-tillhora-97922940",
+      "form": "tillhör",
+      "sense": "belong to a named person",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "tillhör",
+          "sense": "belong to a named person",
+          "stepId": "step.small-talk.owner-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-agare-babdb44f",
+      "form": "en ägare",
+      "sense": "owner named on a note",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "en ägare",
+          "sense": "owner named on a note",
+          "stepId": "step.small-talk.owner-words",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "sv",
+      "wordId": "sv-hitta-0ef53e52",
+      "form": "hittar",
+      "sense": "find a misplaced item",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "hittar",
+          "sense": "find a misplaced item",
+          "stepId": "step.small-talk.all-forms",
+          "role": "production"
+        },
+        {
+          "form": "hittade",
+          "sense": "find a misplaced item",
+          "stepId": "step.small-talk.all-forms",
+          "role": "production"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "grammar.small-talk.independent-possessive",
+      "expression": "min · mitt · mina",
+      "english": "Agree with the understood noun.",
+      "role": "production"
+    },
+    {
+      "id": "grammar.small-talk.same-owner",
+      "expression": "sin · hennes",
+      "english": "Sin points to the subject of this clause.",
+      "role": "production"
+    },
+    {
+      "id": "grammar.small-talk.reflexive-agreement",
+      "expression": "sin · sitt · sina",
+      "english": "The subject establishes ownership. The object sets the form.",
+      "role": "production"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "phrase.small-talk.spelling",
+      "expression": "Hur stavar du ditt efternamn?",
+      "english": "Ask the person how they spell their family name.",
+      "role": "production"
+    }
+  ],
+  "reviewBank": [],
+  "participation": {},
+  "completion": {
+    "heading": "Small talk and personal belongings",
+    "body": "You checked a name, identified owners and arranged a handover.",
+    "independentTurns": []
+  },
+  "reuseVocabulary": [
+    "sv-bord-139bb07e",
+    "sv-deras-933b00c9",
+    "sv-din-c85aaa8e",
+    "sv-efternamn-5da1abc2",
+    "sv-fornamn-556ddc1e",
+    "sv-fraga-a163b863",
+    "sv-garna-ebded074",
+    "sv-glas-c0796a0e",
+    "sv-hamta-964083a9",
+    "sv-hans-592e505f",
+    "sv-hennes-8b4506ad",
+    "sv-jacka-efd722bb",
+    "sv-lamna-17ecbe03",
+    "sv-ligga-b5eedd0f",
+    "sv-min-330c2d50",
+    "sv-namn-3fcf931a",
+    "sv-nyckel-028224fb",
+    "sv-sta-aeb39022",
+    "sv-vaska-2d8807de",
+    "sv-veta-b2806ca2"
+  ],
+  "reusePhrases": [],
+  "teachingFormExtensions": {
+    "sv-fornamn-556ddc1e": [
+      {
+        "form": "förnamn",
+        "sense": "a person’s given name",
+        "stepId": "step.small-talk.names",
+        "role": "production"
+      },
+      {
+        "form": "förnamnet",
+        "sense": "a person’s given name",
+        "stepId": "step.small-talk.names",
+        "role": "production"
+      }
+    ],
+    "sv-efternamn-5da1abc2": [
+      {
+        "form": "efternamn",
+        "sense": "a person’s family name",
+        "stepId": "step.small-talk.names",
+        "role": "production"
+      },
+      {
+        "form": "efternamnet",
+        "sense": "a person’s family name",
+        "stepId": "step.small-talk.names",
+        "role": "production"
+      }
+    ],
+    "sv-min-330c2d50": [
+      {
+        "form": "min",
+        "sense": "independent possessive for an understood object",
+        "stepId": "step.small-talk.shared-cups",
+        "role": "production"
+      },
+      {
+        "form": "mitt",
+        "sense": "independent possessive for an understood object",
+        "stepId": "step.small-talk.shared-cups",
+        "role": "production"
+      },
+      {
+        "form": "mina",
+        "sense": "independent possessive for an understood object",
+        "stepId": "step.small-talk.shared-cups",
+        "role": "production"
+      }
+    ],
+    "sv-din-c85aaa8e": [
+      {
+        "form": "din",
+        "sense": "independent possessive for an understood object",
+        "stepId": "step.small-talk.shared-cups",
+        "role": "production"
+      },
+      {
+        "form": "ditt",
+        "sense": "independent possessive for an understood object",
+        "stepId": "step.small-talk.shared-cups",
+        "role": "production"
+      },
+      {
+        "form": "dina",
+        "sense": "independent possessive for an understood object",
+        "stepId": "step.small-talk.shared-cups",
+        "role": "production"
+      }
+    ],
+    "sv-hennes-8b4506ad": [
+      {
+        "form": "hennes",
+        "sense": "her, with an explicitly different owner",
+        "stepId": "step.small-talk.owner-words",
+        "role": "production"
+      }
+    ],
+    "sv-nyckel-028224fb": [
+      {
+        "form": "nycklar",
+        "sense": "plural group of keys",
+        "stepId": "step.small-talk.all-forms",
+        "role": "production"
+      }
+    ],
+    "sv-vaska-2d8807de": [
+      {
+        "form": "en väska",
+        "sense": "a bag to return",
+        "stepId": "step.small-talk.all-forms",
+        "role": "production"
+      },
+      {
+        "form": "väskan",
+        "sense": "a bag to return",
+        "stepId": "step.small-talk.all-forms",
+        "role": "production"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "lesson.small-talk.open-a-conversation",
+      "title": "Start a conversation and check a name",
+      "objective": "Ask for a missing spelling and read the reply.",
+      "minutes": [
+        14,
+        14
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.invitation-replies.send-an-invitation-reply"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised this exchange in writing."
+      },
+      "steps": [
+        {
+          "id": "step.small-talk.names",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "pronounce",
+              "kind": "example",
+              "text": "Hur uttalar du ditt förnamn? Jag vill gärna säga det rätt.",
+              "translation": "How do you pronounce your first name? I’d like to say it correctly."
+            }
+          ],
+          "linked": [
+            "sv-uttala-cb352bab",
+            "sv-fornamn-556ddc1e",
+            "sv-efternamn-5da1abc2",
+            "sv-trivas-82f738a6"
+          ],
+          "encounters": [
+            "sv-uttala-cb352bab",
+            "sv-fornamn-556ddc1e",
+            "sv-efternamn-5da1abc2",
+            "sv-trivas-82f738a6"
+          ],
+          "promotions": [
+            "sv-fornamn-556ddc1e",
+            "sv-efternamn-5da1abc2"
+          ]
+        },
+        {
+          "id": "step.small-talk.spelling",
+          "kind": "phrase_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "spell",
+              "kind": "example",
+              "text": "Hur stavar du ditt efternamn?",
+              "translation": "How do you spell your family name?"
+            },
+            {
+              "id": "written-awareness",
+              "kind": "text",
+              "text": "Stavar means spells. The person’s written reply gives the spelling. A name alone gives no reliable pronunciation information."
+            }
+          ],
+          "linked": [
+            "phrase.small-talk.spelling"
+          ],
+          "encounters": [
+            "phrase.small-talk.spelling"
+          ]
+        },
+        {
+          "id": "step.small-talk.name-gap",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.small-talk.name-gap"
+        },
+        {
+          "id": "step.small-talk.assemble-name-check",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.small-talk.assemble-name-check"
+        },
+        {
+          "id": "step.small-talk.spelling-exchange",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Check the name",
+          "instruction": "Ask for the missing detail first. Then read the written reply.",
+          "linked": [],
+          "children": [
+            "ex.small-talk.name-inquiry",
+            "ex.small-talk.name-reply"
+          ]
+        },
+        {
+          "id": "step.small-talk.ask-how-to-say",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.small-talk.ask-how-to-say"
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "multiple_choice",
+          "id": "ex.small-talk.name-gap",
+          "lessonId": "lesson.small-talk.open-a-conversation",
+          "intent": "recognition",
+          "demand": "read Swedish source",
+          "prompt": "What information is still missing?",
+          "stimulus": "VID FÖRSTA MÖTET\nKim är ny på kontoret och ska ordna en lista för nästa möte. På listan står ”Malin”. Kim har hört Malins efternamn, men vet inte hur det stavas. Malin har redan skrivit sitt förnamn på kortet. Kim behöver bara efternamnet till listan.\n\nLO: Trivs du här än så länge?\nKIM: Ja, det gör jag. Jag vill skriva namnen rätt innan jag skickar listan. Jag vet när nästa möte börjar, men jag måste fråga Malin om stavningen först.\nLO: Bra. Skicka listan till mig i eftermiddag.",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Kim needs the spelling of the family name.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "När nästa möte börjar"
+            },
+            {
+              "id": "b",
+              "text": "Hur Malins efternamn stavas"
+            },
+            {
+              "id": "c",
+              "text": "Vad Malin har för förnamn"
+            }
+          ]
+        },
+        {
+          "kind": "token_build",
+          "id": "ex.small-talk.assemble-name-check",
+          "lessonId": "lesson.small-talk.open-a-conversation",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Build a polite question about the spelling of the first name.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Hur stavar du ditt förnamn?"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Hur is followed by the finite verb stavar.",
+            "notSure": "Hur stavar du ditt förnamn?",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "du"
+            },
+            {
+              "id": "b",
+              "text": "Hur"
+            },
+            {
+              "id": "c",
+              "text": "ditt förnamn"
+            },
+            {
+              "id": "d",
+              "text": "stavar"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "d",
+              "a",
+              "c"
+            ]
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.small-talk.name-inquiry",
+          "lessonId": "lesson.small-talk.open-a-conversation",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "The new colleague’s given name is already on the card. Ask how the family name is spelled.",
+          "stimulus": "NAMNKORT\nFörnamn: Leo\nEfternamn: —",
+          "hint": null,
+          "accepted": [
+            "Hur stavar du ditt efternamn?",
+            "Kan du säga hur du stavar ditt efternamn?",
+            "Hur stavas ditt efternamn?"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You asked for the missing spelling.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "small-name-inquiry",
+          "capabilityDimension": "Inquiry",
+          "dimensionsByAnswer": {
+            "hur stavar du ditt efternamn": {
+              "Inquiry": "demonstrated"
+            },
+            "kan du säga hur du stavar ditt efternamn": {
+              "Inquiry": "demonstrated"
+            },
+            "hur stavas ditt efternamn": {
+              "Inquiry": "demonstrated"
+            }
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "ex.small-talk.name-reply",
+          "lessonId": "lesson.small-talk.open-a-conversation",
+          "intent": "recognition",
+          "demand": "read Swedish source",
+          "prompt": "Which spelling should go on the list?",
+          "stimulus": "LEO: Mitt efternamn skrivs Lindh, med h sist. Förnamnet är Leo.",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The final h is part of the name in this reply.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Lind"
+            },
+            {
+              "id": "b",
+              "text": "Lindh"
+            },
+            {
+              "id": "c",
+              "text": "Lihnd"
+            }
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.small-talk.ask-how-to-say",
+          "lessonId": "lesson.small-talk.open-a-conversation",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Ask Niki how to say the given name. Write a Swedish question.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Hur uttalar du ditt förnamn?",
+            "Hur uttalas ditt förnamn?",
+            "Hur säger du ditt förnamn?"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This is a written question about pronunciation.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesson.small-talk.say-which-one-is-yours",
+      "title": "Say which one is yours",
+      "objective": "Choose an independent possessive by the understood noun.",
+      "minutes": [
+        15,
+        15
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.small-talk.open-a-conversation"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised this exchange in writing."
+      },
+      "steps": [
+        {
+          "id": "step.small-talk.shared-cups",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "common-own",
+              "kind": "example",
+              "text": "Är det din kopp? Nej, min står här.",
+              "translation": "Is that your cup? No, mine is over here."
+            },
+            {
+              "id": "common-note",
+              "kind": "text",
+              "text": "With en kopp, use min or din. The same form works when the noun is understood."
+            }
+          ],
+          "linked": [
+            "sv-kopp-28a3bcc6",
+            "sv-flaska-1e1c68b4",
+            "sv-min-330c2d50",
+            "sv-din-c85aaa8e",
+            "sv-gemensam-8c56a7f6"
+          ],
+          "encounters": [
+            "sv-kopp-28a3bcc6",
+            "sv-flaska-1e1c68b4",
+            "sv-min-330c2d50",
+            "sv-din-c85aaa8e",
+            "sv-gemensam-8c56a7f6"
+          ]
+        },
+        {
+          "id": "step.small-talk.independent-possessive",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "neuter-own",
+              "kind": "example",
+              "text": "Är det ditt glas? Ja, mitt står vid fönstret.",
+              "translation": "Is that your glass? Yes, mine is by the window."
+            },
+            {
+              "id": "plural-own",
+              "kind": "example",
+              "text": "Är det dina nycklar? Nej, mina ligger där.",
+              "translation": "Are those your keys? No, mine are over there."
+            },
+            {
+              "id": "plural-note",
+              "kind": "text",
+              "text": "Use mitt or ditt for ett glas and mina or dina for several keys. Work out the noun first."
+            }
+          ],
+          "linked": [
+            "grammar.small-talk.independent-possessive"
+          ],
+          "encounters": [
+            "grammar.small-talk.independent-possessive"
+          ]
+        },
+        {
+          "id": "step.small-talk.shared-room-reading",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.small-talk.shared-room-reading"
+        },
+        {
+          "id": "step.small-talk.independent-neuter",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.small-talk.independent-neuter"
+        },
+        {
+          "id": "step.small-talk.build-plural-reference",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.small-talk.build-plural-reference"
+        },
+        {
+          "id": "step.small-talk.independent-common",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.small-talk.independent-common"
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "multiple_choice",
+          "id": "ex.small-talk.shared-room-reading",
+          "lessonId": "lesson.small-talk.say-which-one-is-yours",
+          "intent": "recognition",
+          "demand": "read Swedish source",
+          "prompt": "Which item is still missing from the shelf?",
+          "stimulus": "MEDDELANDE I DET GEMENSAMMA RUMMET\nPå morgonen lämnade Sam en blå kopp och ett glas på bordet. Koppen är Sams och glaset tillhör Kim. Sam har redan hämtat koppen. Kim flyttade sitt glas till hyllan före mötet. Noor skrev i går att en flaska stod bredvid glaset. Flaskan är Noors och ska också stå på hyllan. I dag finns bara glaset där. Nycklarna som låg på bordet är tillbaka i väskan. Kan du fråga Noor var flaskan är innan vi går hem?",
+          "hint": null,
+          "accepted": [
+            "c"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Kim’s glass is already on the shelf. Noor’s bottle is missing.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Kims glas"
+            },
+            {
+              "id": "b",
+              "text": "Sams kopp"
+            },
+            {
+              "id": "c",
+              "text": "Noors flaska"
+            }
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.small-talk.independent-neuter",
+          "lessonId": "lesson.small-talk.say-which-one-is-yours",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Someone asks about a glass (glas). Say yes, it is yours, without repeating the noun.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Ja, det är mitt.",
+            "Det är mitt.",
+            "Ja, mitt."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Mitt agrees with the understood ett glas.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "Ja, det är min.": "The owner is clear. Use mitt with glas."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          }
+        },
+        {
+          "kind": "token_build",
+          "id": "ex.small-talk.build-plural-reference",
+          "lessonId": "lesson.small-talk.say-which-one-is-yours",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Answer that your own keys are over there. Leave out the noun.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Mina ligger där."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Mina refers to the keys.",
+            "notSure": "Mina ligger där.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "ligger"
+            },
+            {
+              "id": "b",
+              "text": "där"
+            },
+            {
+              "id": "c",
+              "text": "Mina"
+            }
+          ],
+          "sequences": [
+            [
+              "c",
+              "a",
+              "b"
+            ]
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.small-talk.independent-common",
+          "lessonId": "lesson.small-talk.say-which-one-is-yours",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "A friend asks whether the cup on the table is yours. Answer that yours is here, leaving out the noun.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Min står här.",
+            "Nej, min står här.",
+            "Nej, min är här.",
+            "Min är här."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Min fits the known en-word.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesson.small-talk.distinguish-the-two-owners",
+      "title": "Tell whose object someone takes",
+      "objective": "Distinguish the acting person from the owner.",
+      "minutes": [
+        16,
+        16
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.small-talk.say-which-one-is-yours"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised this exchange in writing."
+      },
+      "steps": [
+        {
+          "id": "step.small-talk.owner-words",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "belongs",
+              "kind": "example",
+              "text": "Jackan tillhör Lo.",
+              "translation": "The jacket belongs to Lo."
+            }
+          ],
+          "linked": [
+            "sv-sin-045b8ecd",
+            "sv-hennes-8b4506ad",
+            "sv-tillhora-97922940",
+            "sv-agare-babdb44f"
+          ],
+          "encounters": [
+            "sv-sin-045b8ecd",
+            "sv-hennes-8b4506ad",
+            "sv-tillhora-97922940",
+            "sv-agare-babdb44f"
+          ],
+          "promotions": [
+            "sv-hennes-8b4506ad"
+          ]
+        },
+        {
+          "id": "step.small-talk.same-owner",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "own-jacket",
+              "kind": "example",
+              "text": "Mira hämtar sin jacka.",
+              "translation": "Mira picks up her own jacket."
+            },
+            {
+              "id": "other-owner",
+              "kind": "text",
+              "text": "Lo also owns a jacket. In the next example, hennes refers to Lo. Mira is still the person who picks it up."
+            },
+            {
+              "id": "other-jacket",
+              "kind": "example",
+              "text": "Mira hämtar hennes jacka.",
+              "translation": "Mira picks up Lo’s jacket."
+            }
+          ],
+          "linked": [
+            "grammar.small-talk.same-owner"
+          ],
+          "encounters": [
+            "grammar.small-talk.same-owner"
+          ]
+        },
+        {
+          "id": "step.small-talk.two-owners-reading",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.small-talk.two-owners-reading"
+        },
+        {
+          "id": "step.small-talk.whose-bottle",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.small-talk.whose-bottle"
+        },
+        {
+          "id": "step.small-talk.other-owner-probe",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.small-talk.other-owner-probe"
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "multiple_choice",
+          "id": "ex.small-talk.two-owners-reading",
+          "lessonId": "lesson.small-talk.distinguish-the-two-owners",
+          "intent": "recognition",
+          "demand": "read Swedish source",
+          "prompt": "Whose jacket will Mira take first?",
+          "stimulus": "LO TILL MIRA\nMin jacka är blå och din är grön. Jag väntar utanför eftersom jag är sen till mötet. Kan du hämta min jacka först? Din jacka kan hänga kvar tills du är färdig.\n\nMIRA TILL SAM\nLo äger den blå jackan. Jag tar hennes jacka till dörren nu och hämtar min egen efter mötet. På stolen finns också en svart jacka. Den tillhör Kim, som arbetar här i kväll. Lämna den på stolen så att Kim hittar den senare.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "First Mira takes Lo’s jacket. Mira is the actor and Lo is the owner.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Los blå jacka"
+            },
+            {
+              "id": "b",
+              "text": "Miras gröna jacka"
+            },
+            {
+              "id": "c",
+              "text": "Kims svarta jacka"
+            }
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.small-talk.whose-bottle",
+          "lessonId": "lesson.small-talk.distinguish-the-two-owners",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Mira picks up a bottle she owns. Write who takes it and whose it is. Choose your own wording.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Mira hämtar sin flaska.",
+            "Mira hämtar sin egen flaska.",
+            "Flaskan är Miras. Hon hämtar den.",
+            "Flaskan tillhör Mira och hon hämtar den."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The person who picks up the bottle also owns it.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "dimensionsByAnswer": {
+            "mira hämtar sin flaska": {
+              "Owner": "demonstrated",
+              "Reflexive": "demonstrated"
+            },
+            "mira hämtar sin egen flaska": {
+              "Owner": "demonstrated",
+              "Reflexive": "demonstrated"
+            },
+            "flaskan är miras hon hämtar den": {
+              "Owner": "demonstrated",
+              "Reflexive": "unverified"
+            }
+          }
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.small-talk.other-owner-probe",
+          "lessonId": "lesson.small-talk.distinguish-the-two-owners",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Lo owns the cup (koppen). Mira picks it up. Write a sentence with the possessive that refers to Lo.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Mira hämtar hennes kopp."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Hennes refers to Lo, who is not the subject.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "Mira hämtar sin kopp.": "Sin would make Mira the owner."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesson.small-talk.match-possession-to-the-object",
+      "title": "Match the possessive to the thing",
+      "objective": "Identify the owner and choose the ending for the item or group.",
+      "minutes": [
+        16,
+        16
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.small-talk.distinguish-the-two-owners"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised this exchange in writing."
+      },
+      "steps": [
+        {
+          "id": "step.small-talk.all-forms",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "found",
+              "kind": "example",
+              "text": "Jag hittade väskan vid bordet.",
+              "translation": "I found the bag by the table."
+            }
+          ],
+          "linked": [
+            "sv-sin-045b8ecd",
+            "sv-nyckel-028224fb",
+            "sv-vaska-2d8807de",
+            "sv-hitta-0ef53e52"
+          ],
+          "encounters": [
+            "sv-sin-045b8ecd",
+            "sv-nyckel-028224fb",
+            "sv-vaska-2d8807de",
+            "sv-hitta-0ef53e52"
+          ],
+          "promotions": [
+            "sv-vaska-2d8807de"
+          ]
+        },
+        {
+          "id": "step.small-talk.reflexive-agreement",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "own-glass",
+              "kind": "example",
+              "text": "Kim tar sitt glas.",
+              "translation": "Kim takes their own glass."
+            },
+            {
+              "id": "own-keys",
+              "kind": "example",
+              "text": "Lo hämtar sina nycklar.",
+              "translation": "Lo collects her own keys."
+            },
+            {
+              "id": "agreement-rule",
+              "kind": "text",
+              "text": "Use sin with en kopp, sitt with ett glas, and sina with plural nycklar. The ending follows the thing owned."
+            }
+          ],
+          "linked": [
+            "grammar.small-talk.reflexive-agreement"
+          ],
+          "encounters": [
+            "grammar.small-talk.reflexive-agreement"
+          ]
+        },
+        {
+          "id": "step.small-talk.handover-note",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.small-talk.handover-note"
+        },
+        {
+          "id": "step.small-talk.build-plural-owned",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.small-talk.build-plural-owned"
+        },
+        {
+          "id": "step.small-talk.fresh-neuter-owned",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.small-talk.fresh-neuter-owned"
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "multiple_choice",
+          "id": "ex.small-talk.handover-note",
+          "lessonId": "lesson.small-talk.match-possession-to-the-object",
+          "intent": "recognition",
+          "demand": "read Swedish source",
+          "prompt": "Which things will be returned to their owners before the meeting?",
+          "stimulus": "KVARLÄMNADE SAKER\nI går hittade vi ett glas, en väska och två nycklar i rummet där vi brukar äta. Lo har redan skrivit att väskan och nycklarna är hennes. Glaset tillhör Kim. Före mötet klockan två kan Lo komma förbi kontoret och hämta nycklarna. Väskan står kvar i rummet tills vi har ätit. Kim kan inte komma förrän efter mötet eftersom Kim arbetar vid stationen i dag. Lägg inte glaset i väskan. Ställ det på bordet så att Kim hittar det senare.",
+          "hint": null,
+          "accepted": [
+            "b"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Lo collects the keys before the meeting. The bag and glass are collected later.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Glaset och väskan"
+            },
+            {
+              "id": "b",
+              "text": "Nycklarna"
+            },
+            {
+              "id": "c",
+              "text": "Väskan och nycklarna"
+            }
+          ]
+        },
+        {
+          "kind": "token_build",
+          "id": "ex.small-talk.build-plural-owned",
+          "lessonId": "lesson.small-talk.match-possession-to-the-object",
+          "intent": "grammar",
+          "demand": "supplied construction",
+          "prompt": "Build the line saying that Sam collects their own keys.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Sam hämtar sina nycklar."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The keys are plural and belong to Sam.",
+            "notSure": "Sam hämtar sina nycklar.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "tokens": [
+            {
+              "id": "a",
+              "text": "nycklar"
+            },
+            {
+              "id": "b",
+              "text": "Sam"
+            },
+            {
+              "id": "c",
+              "text": "sina"
+            },
+            {
+              "id": "d",
+              "text": "hämtar"
+            }
+          ],
+          "sequences": [
+            [
+              "b",
+              "d",
+              "c",
+              "a"
+            ]
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.small-talk.fresh-neuter-owned",
+          "lessonId": "lesson.small-talk.match-possession-to-the-object",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Liv picks up a glass Liv owns. The noun glas is supplied. Write the handover with the reflexive possessive.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Liv hämtar sitt glas.",
+            "Liv hämtar sitt eget glas."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Sitt agrees with glas, and Liv is the owner.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "Liv hämtar sin glas.": "The owner and item are clear. Glas takes sitt."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "small-agreement",
+          "capabilityDimension": "Agreement",
+          "dimensionsByAnswer": {
+            "liv hämtar sitt glas": {
+              "Owner": "demonstrated",
+              "Object": "demonstrated",
+              "Number": "demonstrated",
+              "Agreement": "demonstrated"
+            },
+            "liv hämtar sin glas": {
+              "Owner": "demonstrated",
+              "Object": "demonstrated",
+              "Number": "demonstrated",
+              "Agreement": "difficulty"
+            },
+            "liv hämtar sitt eget glas": {
+              "Agreement": "demonstrated"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "lesson.small-talk.return-a-misplaced-object",
+      "title": "Return a misplaced object",
+      "objective": "Match the owner and item, ask for a missing place and relay the handover.",
+      "minutes": [
+        16,
+        16
+      ],
+      "revision": 1,
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.small-talk.match-possession-to-the-object"
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised this exchange in writing."
+      },
+      "steps": [
+        {
+          "id": "step.small-talk.shared-space-practice",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.small-talk.shared-space-practice"
+        },
+        {
+          "id": "step.small-talk.return-checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Return the object",
+          "instruction": "Identify the owner and item, then ask for the missing collection point.",
+          "linked": [],
+          "children": [
+            "ex.small-talk.belongings-primary-owner",
+            "ex.small-talk.belongings-primary-ask",
+            "ex.small-talk.belongings-primary-handover",
+            "ex.small-talk.belongings-primary-probe"
+          ],
+          "parallel": [
+            "ex.small-talk.belongings-parallel-owner",
+            "ex.small-talk.belongings-parallel-ask",
+            "ex.small-talk.belongings-parallel-handover",
+            "ex.small-talk.belongings-parallel-probe"
+          ],
+          "routes": {
+            "primary": {
+              "id": "belongings-primary",
+              "label": "Mira’s cup"
+            },
+            "parallel": {
+              "id": "belongings-parallel",
+              "label": "Noor’s glass"
+            },
+            "alternateInPractice": true
+          },
+          "freshTurns": [
+            "belongings-owner",
+            "belongings-where",
+            "belongings-handover",
+            "belongings-agreement"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "kind": "text_input",
+          "id": "ex.small-talk.shared-space-practice",
+          "lessonId": "lesson.small-talk.return-a-misplaced-object",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Write three to five Swedish sentences to Ren. Correct the earlier assumption, say where the item is now and explain when it can be collected. Ask for confirmation.",
+          "stimulus": "IGÅR · REN\nJag tror att den stora väskan vid stationen är min. Jag lämnade den där när jag åkte till mötet. Kan jag hämta den på förmiddagen?\n\nI DAG · SAM\nJag har redan jämfört lapparna. Den stora väskan vid stationen tillhör Kim. Rens lilla väska låg i rummet där vi brukar vänta. Jag hittade den bakom dörren och lämnade den på kontoret. Kontoret är stängt på förmiddagen eftersom vi har möte vid sjön. Det öppnar klockan två. Ren har inte läst det här meddelandet än. Fråga om det passar att hämta väskan efter två.",
+          "hint": null,
+          "accepted": [
+            "Den stora väskan vid stationen tillhör Kim. Din lilla väska ligger på kontoret. Kontoret öppnar klockan två eftersom vi har möte på förmiddagen. Kan du hämta väskan efter två?"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Compare your reply point by point.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "selfCheck": [
+            {
+              "id": "owner",
+              "text": "Did I distinguish the two owners?"
+            },
+            {
+              "id": "where",
+              "text": "Did I give the current location?"
+            },
+            {
+              "id": "when",
+              "text": "Did I explain when pickup works?"
+            },
+            {
+              "id": "reply",
+              "text": "Did I ask for confirmation?"
+            }
+          ]
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "ex.small-talk.belongings-primary-owner",
+          "lessonId": "lesson.small-talk.return-a-misplaced-object",
+          "intent": "recognition",
+          "demand": "read Swedish source",
+          "prompt": "Which owner is collecting which item?",
+          "stimulus": "Mira äger en blå kopp. Lo äger en vit kopp. Mira hämtar sin egen sak. Vi vet ännu inte var.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Use the stated owner and the item that belongs to that person.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "b": "Mira is collecting en blå kopp.",
+              "c": "The item is right. Mira is collecting it."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "belongings-owner",
+          "capabilityDimension": "Owner",
+          "dimensionsByAnswer": {
+            "a": {
+              "Owner": "demonstrated",
+              "Object": "demonstrated"
+            },
+            "b": {
+              "Owner": "demonstrated",
+              "Object": "difficulty"
+            },
+            "c": {
+              "Owner": "difficulty",
+              "Object": "demonstrated"
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Mira: en blå kopp"
+            },
+            {
+              "id": "b",
+              "text": "Mira: en vit kopp"
+            },
+            {
+              "id": "c",
+              "text": "Lo: en blå kopp"
+            }
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.small-talk.belongings-primary-ask",
+          "lessonId": "lesson.small-talk.return-a-misplaced-object",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Ask Mira where the item will be collected. The location is missing.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Var hämtar du din kopp?",
+            "Var hämtar du den?",
+            "Var ska du hämta den?",
+            "Var ska du hämta din kopp?",
+            "Var hämtar du din?"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You asked about the missing collection point.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "belongings-where",
+          "capabilityDimension": "Inquiry",
+          "dimensionsByAnswer": {
+            "var hämtar du din kopp": {
+              "Inquiry": "demonstrated"
+            },
+            "var hämtar du den": {
+              "Inquiry": "demonstrated"
+            },
+            "var ska du hämta den": {
+              "Inquiry": "demonstrated"
+            },
+            "var ska du hämta din kopp": {
+              "Inquiry": "demonstrated"
+            },
+            "var hämtar du din": {
+              "Inquiry": "demonstrated"
+            }
+          }
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.small-talk.belongings-primary-handover",
+          "lessonId": "lesson.small-talk.return-a-misplaced-object",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Read the owner’s reply. Tell a colleague who collects which item and where.",
+          "stimulus": "MIRA: Jag hämtar min kopp vid bordet.",
+          "hint": null,
+          "accepted": [
+            "Mira hämtar sin kopp vid bordet.",
+            "Mira hämtar sin egen kopp vid bordet.",
+            "Mira hämtar koppen vid bordet. Den är Miras."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The correct owner collects their own item at the stated place.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "Mira hämtar sin kopp på kontoret.": "The owner and item are clear. Check the collection point.",
+              "Mira hämtar sin kopp.": "The owner and item are clear. Check the collection point."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "cue": {
+            "language": "en",
+            "text": "Mira will collect their own cup by the table."
+          },
+          "capability": "belongings-handover",
+          "capabilityDimension": "Place",
+          "dimensionsByAnswer": {
+            "mira hämtar sin kopp vid bordet": {
+              "Owner": "demonstrated",
+              "Object": "demonstrated",
+              "Place": "demonstrated",
+              "Reflexive": "demonstrated"
+            },
+            "mira hämtar sin egen kopp vid bordet": {
+              "Owner": "demonstrated",
+              "Object": "demonstrated",
+              "Place": "demonstrated",
+              "Reflexive": "demonstrated"
+            },
+            "mira hämtar koppen vid bordet den är miras": {
+              "Owner": "demonstrated",
+              "Object": "demonstrated",
+              "Place": "demonstrated",
+              "Reflexive": "unverified"
+            },
+            "mira hämtar sin kopp på kontoret": {
+              "Owner": "demonstrated",
+              "Object": "demonstrated",
+              "Place": "difficulty",
+              "Reflexive": "demonstrated"
+            },
+            "mira hämtar sin kopp": {
+              "Owner": "demonstrated",
+              "Object": "demonstrated",
+              "Place": "difficulty",
+              "Reflexive": "demonstrated"
+            }
+          },
+          "dimensionSupport": [
+            {
+              "exerciseId": "ex.small-talk.belongings-primary-owner",
+              "dimensions": [
+                "Owner",
+                "Object"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.small-talk.belongings-primary-probe",
+          "lessonId": "lesson.small-talk.return-a-misplaced-object",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "On a fresh card: Dani will pick up their own keys (nycklar). Write one sentence with the reflexive possessive.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Dani hämtar sina nycklar.",
+            "Dani ska hämta sina nycklar."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The possessive follows the owned object and refers to the subject.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "belongings-agreement",
+          "capabilityDimension": "Agreement",
+          "dimensionsByAnswer": {
+            "dani hämtar sina nycklar": {
+              "Agreement": "demonstrated"
+            },
+            "dani ska hämta sina nycklar": {
+              "Agreement": "demonstrated"
+            }
+          }
+        },
+        {
+          "kind": "multiple_choice",
+          "id": "ex.small-talk.belongings-parallel-owner",
+          "lessonId": "lesson.small-talk.return-a-misplaced-object",
+          "intent": "recognition",
+          "demand": "read Swedish source",
+          "prompt": "Which owner is collecting which item?",
+          "stimulus": "Noor äger ett glas. Liv äger en flaska. Noor hämtar sin egen sak. Vi vet ännu inte var.",
+          "hint": null,
+          "accepted": [
+            "a"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Use the stated owner and the item that belongs to that person.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "b": "Noor is collecting ett glas.",
+              "c": "The item is right. Noor is collecting it."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "belongings-owner",
+          "capabilityDimension": "Owner",
+          "dimensionsByAnswer": {
+            "a": {
+              "Owner": "demonstrated",
+              "Object": "demonstrated"
+            },
+            "b": {
+              "Owner": "demonstrated",
+              "Object": "difficulty"
+            },
+            "c": {
+              "Owner": "difficulty",
+              "Object": "demonstrated"
+            }
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "Noor: ett glas"
+            },
+            {
+              "id": "b",
+              "text": "Noor: en flaska"
+            },
+            {
+              "id": "c",
+              "text": "Liv: ett glas"
+            }
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.small-talk.belongings-parallel-ask",
+          "lessonId": "lesson.small-talk.return-a-misplaced-object",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Ask Noor where the item will be collected. The location is missing.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Var hämtar du ditt glas?",
+            "Var hämtar du den?",
+            "Var ska du hämta det?",
+            "Var ska du hämta ditt glas?",
+            "Var hämtar du ditt?"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You asked about the missing collection point.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "belongings-where",
+          "capabilityDimension": "Inquiry",
+          "dimensionsByAnswer": {
+            "var hämtar du ditt glas": {
+              "Inquiry": "demonstrated"
+            },
+            "var hämtar du den": {
+              "Inquiry": "demonstrated"
+            },
+            "var ska du hämta det": {
+              "Inquiry": "demonstrated"
+            },
+            "var ska du hämta ditt glas": {
+              "Inquiry": "demonstrated"
+            },
+            "var hämtar du ditt": {
+              "Inquiry": "demonstrated"
+            }
+          }
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.small-talk.belongings-parallel-handover",
+          "lessonId": "lesson.small-talk.return-a-misplaced-object",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "Read the owner’s reply. Tell a colleague who collects which item and where.",
+          "stimulus": "NOOR: Jag hämtar mitt glas i rummet.",
+          "hint": null,
+          "accepted": [
+            "Noor hämtar sitt glas i rummet.",
+            "Noor hämtar sitt eget glas i rummet.",
+            "Noor hämtar glaset i rummet. Det är Noors."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The correct owner collects their own item at the stated place.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {
+              "Noor hämtar sitt glas på kontoret.": "The owner and item are clear. Check the collection point.",
+              "Noor hämtar sitt glas.": "The owner and item are clear. Check the collection point."
+            },
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "cue": {
+            "language": "en",
+            "text": "Noor will collect their own glass in the room."
+          },
+          "capability": "belongings-handover",
+          "capabilityDimension": "Place",
+          "dimensionsByAnswer": {
+            "noor hämtar sitt glas i rummet": {
+              "Owner": "demonstrated",
+              "Object": "demonstrated",
+              "Place": "demonstrated",
+              "Reflexive": "demonstrated"
+            },
+            "noor hämtar sitt eget glas i rummet": {
+              "Owner": "demonstrated",
+              "Object": "demonstrated",
+              "Place": "demonstrated",
+              "Reflexive": "demonstrated"
+            },
+            "noor hämtar glaset i rummet det är noors": {
+              "Owner": "demonstrated",
+              "Object": "demonstrated",
+              "Place": "demonstrated",
+              "Reflexive": "unverified"
+            },
+            "noor hämtar sitt glas på kontoret": {
+              "Owner": "demonstrated",
+              "Object": "demonstrated",
+              "Place": "difficulty",
+              "Reflexive": "demonstrated"
+            },
+            "noor hämtar sitt glas": {
+              "Owner": "demonstrated",
+              "Object": "demonstrated",
+              "Place": "difficulty",
+              "Reflexive": "demonstrated"
+            }
+          },
+          "dimensionSupport": [
+            {
+              "exerciseId": "ex.small-talk.belongings-parallel-owner",
+              "dimensions": [
+                "Owner",
+                "Object"
+              ]
+            }
+          ]
+        },
+        {
+          "kind": "text_input",
+          "id": "ex.small-talk.belongings-parallel-probe",
+          "lessonId": "lesson.small-talk.return-a-misplaced-object",
+          "intent": "recall",
+          "demand": "independent written response",
+          "prompt": "On a fresh card: Kim will collect a bag Kim owns (väska). Use a reflexive possessive.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Kim hämtar sin väska.",
+            "Kim ska hämta sin väska."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The possessive follows the owned object and refers to the subject.",
+            "notSure": "Compare with one possible response below.",
+            "specific": {},
+            "other": "This is outside the checked answers. Compare the model with the task and try again or continue."
+          },
+          "capability": "belongings-agreement",
+          "capabilityDimension": "Agreement",
+          "dimensionsByAnswer": {
+            "kim hämtar sin väska": {
+              "Agreement": "demonstrated"
+            },
+            "kim ska hämta sin väska": {
+              "Agreement": "demonstrated"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

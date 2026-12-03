@@ -47,6 +47,10 @@ export const checkpointVariant = z.enum([
   'occasion-parallel',
   'invite-primary',
   'invite-parallel',
+  'belongings-primary',
+  'belongings-parallel',
+  'a2-confidence-primary',
+  'a2-confidence-parallel',
 ]);
 const namedRoute = z.object({ id: checkpointVariant, label: text });
 const block = z.object({
@@ -409,7 +413,8 @@ export function validateUnit(unit: CourseUnit) {
       if (!!s.routes !== !!s.parallel || (s.routes && s.routes.primary.id === s.routes.parallel.id))
         throw Error('Invalid checkpoint routes');
       const stationRoute = unit.stageId === 'stage.a1-foundations' ? 'foundations'
-        : unit.stageId === 'stage.a1-everyday' ? 'extension' : undefined;
+        : unit.stageId === 'stage.a1-everyday' ? 'extension'
+        : unit.stageId === 'stage.a2-confidence' ? 'a2-confidence' : undefined;
       if (s.station && (!stationRoute || !s.parallel || !s.routes?.alternateInPractice ||
           s.routes.primary.id !== stationRoute + '-primary' || s.routes.parallel.id !== stationRoute + '-parallel'))
         throw Error('Invalid stage station routes');

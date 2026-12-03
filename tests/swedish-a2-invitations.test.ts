@@ -84,7 +84,7 @@ it.each(units)('encodes Unit %s from its complete manuscript and exact occurrenc
 
 it('keeps canonical Swedish learning material and has a complete stable presentation overlay for every lesson', () => {
   const materials: string[] = [];
-  for (const { unitId, lesson, ...rest } of courseLessons('sv').slice(101)) {
+  for (const { unitId, lesson, ...rest } of courseLessons('sv').slice(101, 112)) {
     const unit = { unitId, lesson, ...rest };
     const source = authoredUnits[unitId]!;
     const translations = source.lessons[lesson.id];
@@ -125,7 +125,7 @@ it('keeps canonical Swedish learning material and has a complete stable presenta
   }
   expect(materials.filter((material) => material.split(/\s+/).length >= 70)).toHaveLength(12);
   const cumulative = new Map<string, 'production' | 'recognition'>();
-  for (const unit of courseLessons('sv')) {
+  for (const unit of courseLessons('sv').slice(0, 112)) {
     for (const step of unit.lesson.steps) {
       for (const form of introductionForms(unit, step)) {
         if (form.target.startsWith('sv-') && form.role !== 'support' && cumulative.get(form.target) !== 'production')
@@ -165,7 +165,7 @@ it('completes both routes and preserves drafts, checkpoints, receipts, and unrel
     for (const { lesson } of all.slice(0, 101)) walkLesson(store.course, store.course.begin('sv', lesson.id));
     const a1 = store.course.extensionEvidence('sv');
     expect(store.course.recommended('sv').lesson.id).toBe(first);
-    for (const { lesson } of all.slice(101)) {
+    for (const { lesson } of all.slice(101, 112)) {
       expect(store.course.recommended('sv').lesson.id).toBe(lesson.id);
       const isInvitation = lesson.id === last;
       const isOccasion = lesson.id.endsWith('relay-a-celebration-plan');
@@ -223,10 +223,10 @@ it('completes both routes and preserves drafts, checkpoints, receipts, and unrel
         expect(inventory(db, ['course_completions'])).toEqual(receipts);
       }
     }
-    expect(courseUnits('sv')).toHaveLength(22);
+    expect(courseUnits('sv').slice(0, 22).at(-1)?.unitId).toBe('unit.invitation-replies');
     expect(store.course.completed('sv').size).toBe(112);
     expect(courseLessons('fi')).toHaveLength(46);
-    expect(courseLessons('sv').some(({ unitId }) => unitId === 'unit.small-talk' || unitId === 'unit.study-and-work-plans')).toBe(false);
+    expect(store.course.recommended('sv').lesson.id).toBe('lesson.small-talk.open-a-conversation');
     expect(store.course.extensionEvidence('sv')).toEqual(a1);
     expect(inventory(db, unrelated)).toEqual(baseline);
     expect(() => inspectDatabase(db, schemaObjects(db), 8)).not.toThrow();

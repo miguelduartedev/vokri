@@ -29,7 +29,10 @@ it('unlocks 2.1, promotes the existing name heading, and keeps read-ahead and sc
   );
   const grammar = refs().filter((r) => r.category === 'grammar');
   expect(grammar.filter((r) => /^grammar\.(shared-occasions|invitation-replies)\./.test(r.id))).toHaveLength(7);
-  expect(grammar.filter((r) => !/^grammar\.(choosing-goods|sharing-experiences|weather-and-dates|transport-choices|route-changes|shared-occasions|invitation-replies)\./.test(r.id))).toHaveLength(23);
+  const finalA2Grammar = grammar.filter((r) => /^grammar\.(small-talk|study-and-work-plans)\./.test(r.id));
+  expect(finalA2Grammar).toHaveLength(9);
+  expect(finalA2Grammar.every((r) => !r.met)).toBe(true);
+  expect(grammar.filter((r) => !/^grammar\.(choosing-goods|sharing-experiences|weather-and-dates|transport-choices|route-changes|shared-occasions|invitation-replies|small-talk|study-and-work-plans)\./.test(r.id))).toHaveLength(23);
   const extensionGrammar = refs().filter((r) => r.id.startsWith('grammar.choosing-goods.'));
   expect(extensionGrammar).toHaveLength(3);
   expect(extensionGrammar.every((r) => !r.met)).toBe(true);

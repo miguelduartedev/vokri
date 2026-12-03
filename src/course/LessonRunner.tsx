@@ -20,6 +20,8 @@ import {
   type Outcome,
 } from '../domain/course/interaction';
 import { extensionExit } from '../domain/course/extension';
+import { confidenceExit } from '../domain/course/confidence';
+import { confidenceReportCopy } from '../i18n/confidence-report';
 import type { CourseUnit } from '../domain/course/schema';
 import { useLearning } from '../learning/provider';
 import type { Attempt, CourseAction } from '../learning/course-store';
@@ -247,11 +249,12 @@ function Interaction({
   const foundationsDone = unitDone && unit.stageId === 'stage.a1-foundations' &&
     position.unit === unit.foundationsUnits && course.foundationsComplete(unit.language);
   const extensionDone = unitDone && lesson.id === extensionExit.lessonId && course.extensionComplete(unit.language);
-  const stageDone = foundationsDone || extensionDone;
+  const confidenceDone = unitDone && lesson.id === confidenceExit.lessonId && course.confidenceComplete(unit.language);
+  const stageDone = foundationsDone || extensionDone || confidenceDone;
   const stageEvidence = extensionDone
     ? course.extensionEvidence(unit.language)
     : foundationsDone ? course.foundationsEvidence(unit.language) : [];
-  const stageLabel = extensionDone ? t('course.a1ExtensionComplete') : t('course.a1FoundationsComplete');
+  const stageLabel = confidenceDone ? t('course.a2FoundationsComplete') : extensionDone ? t('course.a1ExtensionComplete') : t('course.a1FoundationsComplete');
   const copy = unitCompletionCopy(unit.language, unit.unitId);
   const authoredCompletion = presentation.authored?.unitCompletion;
 
@@ -274,7 +277,7 @@ function Interaction({
     ? scopedLines.map((_, index) => ({ label: (t('course.sentence') + " ") + (index + 1), value: drafts[index] ?? '' }))
     : [{ label: t('cards.yourAnswer'), value: draft }];
   const stations = lesson.steps.filter(isCheckpointStation);
-  const exitStations = stations.filter((station) => station.id !== extensionExit.opener);
+  const exitStations = stations.filter((station) => station.id !== extensionExit.opener && station.id !== confidenceExit.opener);
   const stationIndex = exitStations.findIndex((station) => station.id === step.id);
   const stationEnd = step.kind === 'checkpoint' && step.station && cp.pending && cp.child === step.children.length - 1;
   const finalPair = ex?.kind === 'matching' && cp.board?.resolved.length === ex.pairs.length;
@@ -395,7 +398,7 @@ function Interaction({
     (y: number) => scroller.current?.scrollTo({ y: Math.max(0, y - 16), animated: false }),
     [],
   );
-  const practice = step.kind === 'checkpoint' && (cp.practice || parallelRoute(step, cp.variant));
+  const practice = step.kind === 'checkpoint' && (cp.practice || (!step.station && parallelRoute(step, cp.variant)));
   const progressMax = practice ? step.parallel!.length : lesson.steps.length;
   const progress = practice ? cp.child : cp.acknowledged.length;
   return (
@@ -490,7 +493,28 @@ function Interaction({
           )}
           {extensionDone && <Type>{t('course.youCompletedTheSwedishA1ExtensionWritten')}</Type>}
           {unitDone && <Type>{authoredCompletion?.body ?? copy.body}</Type>}
-          {stageDone && (
+          {confidenceDone && (
+            <>
+              <Type>{t('course.a2WrittenPathComplete')}</Type>
+              <Surface>
+                <Type variant="label">{t('course.writtenExitReportFirstSitting')}</Type>
+                {course.confidenceEvidence(unit.language).map(({ id, status }) => {
+                  const { task, label, revisit } = confidenceReportCopy(i18n.locale, id, status);
+                  return (
+                    <View key={id} style={{ gap: 3 }}>
+                      <Type variant="label">{label}</Type>
+                      <Type>{task}</Type>
+                      {revisit && <Type variant="caption">{t('course.revisitWrittenTask')}</Type>}
+                    </View>
+                  );
+                })}
+                <Type variant="label">{t('course.notSampled')}</Type>
+                <Type>{t('course.listeningSpeakingPronunciationAndLaterRetention')}</Type>
+              </Surface>
+              <Type>{t('course.a2ExtensionLater')}</Type>
+            </>
+          )}
+          {(foundationsDone || extensionDone) && (
             <Surface>
               {extensionDone && <Type variant="label">{t('course.writtenExitReportFirstSitting')}</Type>}
               {stageEvidence.map(({ label, detail }) => (
@@ -518,11 +542,11 @@ function Interaction({
             </Surface>
           )}
           <Type color={colors.secondary}>{t('course.lesson') + " "}{position.unit}.{position.lesson} · {summary?.count}{" " + t('course.exercisesPractised')}</Type>
-  {unitDone && stations.map((station) => (
+  {unitDone && (confidenceDone ? exitStations : stations).map((station) => (
     <Button
       key={station.id}
       variant="secondary"
-      label={(t('course.practise') + " ") + station.heading}
+      label={t('course.practiseExitStation', { station: presentation.authored?.checkpoint(station.id)?.heading ?? station.heading })}
       onPress={() => save(() => open(caller, lesson.id, true, station.id))}
     />
   ))}
@@ -564,7 +588,7 @@ function Interaction({
               {step.station && !cp.practice && (
                 <Type variant="caption">
                   {stationIndex < 0
-                    ? t('course.unit16Checkpoint')
+                    ? t(step.id === confidenceExit.opener ? 'course.unit24Checkpoint' : 'course.unit16Checkpoint')
                     : t('course.stationProgress', { step: stationIndex + 1, total: exitStations.length,
                       completed: exitStations.filter((station) => cp.acknowledged.includes(station.id)).length })}
                 </Type>
