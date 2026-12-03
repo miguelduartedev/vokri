@@ -1,3 +1,4 @@
+import { learningStepWithoutPresentationIds } from './course-fixture';
 import { readFileSync } from 'node:fs';
 import { parse } from 'csv-parse/sync';
 import { courseLessons, introductionForms, unitLessons } from '@/domain/course';
@@ -33,7 +34,7 @@ it.each([
     expect(authored.shift()).toEqual(header);
     const used: string[] = [];
     for (const step of steps) {
-      expect(authored.shift()).toEqual(step);
+      expect(authored.shift()).toEqual(learningStepWithoutPresentationIds(step));
       const uses: string[] = step.exerciseId ? [step.exerciseId] : [...step.children ?? [], ...step.parallel ?? []];
       for (const id of uses) expect(authored.shift()).toEqual(exercises.find((e: { id: string }) => e.id === id));
       used.push(...uses);

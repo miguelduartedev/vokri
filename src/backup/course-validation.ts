@@ -70,7 +70,10 @@ export function inspectCourse(db: Reader) {
         a.updatedAt >= 0,
     );
     const cp = checkpointSchema.parse(JSON.parse(a.checkpoint));
-    if (cp.foundationsCounterpart) check(a.languageId === 'sv' && unit.stageId === 'stage.a1-foundations');
+    if (cp.foundationsCounterpart) {
+      const cueStage = cp.foundationsCounterpart === 'fi-v1' ? 'stage.a1-foundations' : 'stage.a1-everyday';
+      check(a.languageId === 'sv' && unit.stageId === cueStage);
+    }
     check(lesson.prerequisites.every((id) => previousCompletions.has(a.courseId + '/' + id)));
     const completionKey = a.courseId + '/' + a.lessonId;
     const currentStep = lesson.steps.find((step) => step.id === cp.stepId);

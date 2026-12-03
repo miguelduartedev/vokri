@@ -404,27 +404,32 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "An ad can put the item, size and price on separate lines. The size letter stays the same in Swedish. Read en with each of today’s three nouns."
+              "text": "An ad can put the item, size and price on separate lines. The size letter stays the same in Swedish. Read en with each of today’s three nouns.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "En jacka, storlek M.",
-              "translation": "A jacket, size M."
+              "translation": "A jacket, size M.",
+              "id": "example-en-jacka-storlek-m"
             },
             {
               "kind": "example",
               "text": "En stol kostar 80 kronor.",
-              "translation": "A chair costs 80 kronor."
+              "translation": "A chair costs 80 kronor.",
+              "id": "example-en-stol-kostar-80-kronor"
             },
             {
               "kind": "example",
               "text": "En blå skjorta. Färg: blå.",
-              "translation": "A blue shirt. Colour: blue."
+              "translation": "A blue shirt. Colour: blue.",
+              "id": "example-en-bla-skjorta-farg-bla"
             },
             {
               "kind": "example",
               "text": "Möbler: två stolar.",
-              "translation": "Furniture: two chairs."
+              "translation": "Furniture: two chairs.",
+              "id": "example-mobler-tva-stolar"
             }
           ],
           "linked": [
@@ -463,17 +468,20 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "Say what you are looking for, or ask directly about the item. These models are displayed for practice."
+              "text": "Say what you are looking for, or ask directly about the item. These models are displayed for practice.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "Jag söker en jacka i storlek M.",
-              "translation": "I’m looking for a size M jacket."
+              "translation": "I’m looking for a size M jacket.",
+              "id": "example-jag-soker-en-jacka-i-storlek-m"
             },
             {
               "kind": "example",
               "text": "Har du en stol?",
-              "translation": "Do you have a chair?"
+              "translation": "Do you have a chair?",
+              "id": "example-har-du-en-stol"
             }
           ],
           "linked": [
@@ -975,17 +983,20 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "Use finns for stock. Kvar means still left. Use någon with an en noun and något with an ett noun. The det in the stock frame is part of the construction."
+              "text": "Use finns for stock. Kvar means still left. Use någon with an en noun and något with an ett noun. The det in the stock frame is part of the construction.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "Finns det någon jacka kvar?",
-              "translation": "Is there a jacket left?"
+              "translation": "Is there a jacket left?",
+              "id": "example-finns-det-nagon-jacka-kvar"
             },
             {
               "kind": "example",
               "text": "Finns det något bord kvar?",
-              "translation": "Is there a table left?"
+              "translation": "Is there a table left?",
+              "id": "example-finns-det-nagot-bord-kvar"
             }
           ],
           "linked": [
@@ -1010,27 +1021,32 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "In this frame, ingen goes with an en noun and inga with a plural. Recognise inget before an ett noun. Stolar and säljer are reading targets here."
+              "text": "In this frame, ingen goes with an en noun and inga with a plural. Recognise inget before an ett noun. Stolar and säljer are reading targets here.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "Det finns ingen stol kvar.",
-              "translation": "There isn’t a chair left."
+              "translation": "There isn’t a chair left.",
+              "id": "example-det-finns-ingen-stol-kvar"
             },
             {
               "kind": "example",
               "text": "Det finns inga stolar kvar.",
-              "translation": "There aren’t any chairs left."
+              "translation": "There aren’t any chairs left.",
+              "id": "example-det-finns-inga-stolar-kvar"
             },
             {
               "kind": "example",
               "text": "Det finns inget bord kvar.",
-              "translation": "There isn’t a table left."
+              "translation": "There isn’t a table left.",
+              "id": "example-det-finns-inget-bord-kvar"
             },
             {
               "kind": "example",
               "text": "Jag säljer två stolar.",
-              "translation": "I’m selling two chairs."
+              "translation": "I’m selling two chairs.",
+              "id": "example-jag-saljer-tva-stolar"
             }
           ],
           "linked": [
@@ -1417,22 +1433,26 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "On first mention, use the indefinite plural after a number. For the same known group, use the definite plural. The noun bord has the same spelling with or without a number in the indefinite: ett bord, två bord."
+              "text": "On first mention, use the indefinite plural after a number. For the same known group, use the definite plural. The noun bord has the same spelling with or without a number in the indefinite: ett bord, två bord.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "Jag säljer två stolar. Är stolarna kvar?",
-              "translation": "I’m selling two chairs. Are the chairs still available?"
+              "translation": "I’m selling two chairs. Are the chairs still available?",
+              "id": "example-jag-saljer-tva-stolar-ar-stolarna-kvar"
             },
             {
               "kind": "example",
               "text": "Två jackor. Jackorna kostar 200 kronor.",
-              "translation": "Two jackets. The jackets cost 200 kronor."
+              "translation": "Two jackets. The jackets cost 200 kronor.",
+              "id": "example-tva-jackor-jackorna-kostar-200-kronor"
             },
             {
               "kind": "example",
               "text": "Ett bord, två bord. Borden kostar 100 kronor.",
-              "translation": "One table, two tables. The tables cost 100 kronor."
+              "translation": "One table, two tables. The tables cost 100 kronor.",
+              "id": "example-ett-bord-tva-bord-borden-kostar-100-kronor"
             }
           ],
           "linked": [
@@ -1922,32 +1942,38 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "Billig describes a low price and dyr a high one. Use the comparison form plus än for two items. Use the top or bottom form when you compare an item with the whole set. Stor changes its stem."
+              "text": "Billig describes a low price and dyr a high one. Use the comparison form plus än for two items. Use the top or bottom form when you compare an item with the whole set. Stor changes its stem.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "billig → billigare → billigast",
-              "translation": "cheap → cheaper → cheapest"
+              "translation": "cheap → cheaper → cheapest",
+              "id": "example-billig-billigare-billigast"
             },
             {
               "kind": "example",
               "text": "dyr → dyrare → dyrast",
-              "translation": "expensive → more expensive → most expensive"
+              "translation": "expensive → more expensive → most expensive",
+              "id": "example-dyr-dyrare-dyrast"
             },
             {
               "kind": "example",
               "text": "stor → större → störst",
-              "translation": "large → larger → largest"
+              "translation": "large → larger → largest",
+              "id": "example-stor-storre-storst"
             },
             {
               "kind": "example",
               "text": "Bord A är större än bord B.",
-              "translation": "Table A is bigger than table B."
+              "translation": "Table A is bigger than table B.",
+              "id": "example-bord-a-ar-storre-an-bord-b"
             },
             {
               "kind": "example",
               "text": "Jacka B är billigast.",
-              "translation": "Jacket B is cheapest."
+              "translation": "Jacket B is cheapest.",
+              "id": "example-jacka-b-ar-billigast"
             }
           ],
           "linked": [
@@ -2498,17 +2524,20 @@
           "blocks": [
             {
               "kind": "text",
-              "text": "First use the buyer’s budget and needs. Then ask the seller. A listing tells you what was advertised. Only the reply tells you what is still available."
+              "text": "First use the buyer’s budget and needs. Then ask the seller. A listing tells you what was advertised. Only the reply tells you what is still available.",
+              "id": "explanation"
             },
             {
               "kind": "example",
               "text": "Är borden kvar?",
-              "translation": "Are the tables still available?"
+              "translation": "Are the tables still available?",
+              "id": "example-ar-borden-kvar"
             },
             {
               "kind": "example",
               "text": "Bord B är billigare än bord A.",
-              "translation": "Table B is cheaper than table A."
+              "translation": "Table B is cheaper than table A.",
+              "id": "example-bord-b-ar-billigare-an-bord-a"
             }
           ],
           "linked": [

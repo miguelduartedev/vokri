@@ -18,6 +18,14 @@ import finished_events from './course/foundations/finished-events.json';
 import people_close_to_me from './course/foundations/people-close-to-me.json';
 import then_and_now from './course/foundations/then-and-now.json';
 
+import choosingGoods from './course/extension/choosing-goods.json';
+import sharingExperiences from './course/extension/sharing-experiences.json';
+import weatherAndDates from './course/extension/weather-and-dates.json';
+import transportChoices from './course/extension/transport-choices.json';
+import routeChanges from './course/extension/route-changes.json';
+import publicNotices from './course/extension/public-notices.json';
+import keepingInTouch from './course/extension/keeping-in-touch.json';
+
 type Copy = { sv: string; fi: string };
 type LocalCopy = Readonly<Record<string, Copy | undefined>>;
 type BlockCopy = { text?: Copy; translation?: Copy; context?: Copy;
@@ -39,7 +47,7 @@ type ExerciseCopy = {
   checklist?: LocalCopy;
   feedback: { correct?: Copy; notSure?: Copy; other?: Copy; specific?: LocalCopy; near?: LocalCopy; contains?: LocalCopy; otherValidForm?: LocalCopy };
 };
-type CheckpointCopy = { heading: Copy; instruction: Copy; routes?: LocalCopy; repairs?: LocalCopy; context?: LocalCopy; facts?: LocalCopy };
+type CheckpointCopy = { heading: Copy; instruction: Copy; routes?: LocalCopy; repairs?: LocalCopy; repairLabels?: LocalCopy; context?: LocalCopy; facts?: LocalCopy };
 type LessonCopy = {
   title: Copy;
   objective: Copy;
@@ -73,8 +81,19 @@ const foundationsUnits: Readonly<Record<string, UnitCopy | undefined>> = {
   'unit.then-and-now': then_and_now,
 };
 
+const extensionUnits: Readonly<Record<string, UnitCopy | undefined>> = {
+  'unit.choosing-goods': choosingGoods,
+  'unit.sharing-experiences': sharingExperiences,
+  'unit.weather-and-dates': weatherAndDates,
+  'unit.transport-choices': transportChoices,
+  'unit.route-changes': routeChanges,
+  'unit.public-notices': publicNotices,
+  'unit.keeping-in-touch': keepingInTouch,
+};
+
 export const authoredUnits: Readonly<Record<string, UnitCopy | undefined>> = {
   ...foundationsUnits,
+  ...extensionUnits,
   'unit.shared-occasions': occasions,
   'unit.invitation-replies': invitations,
   'unit.small-talk': smallTalk,
@@ -125,8 +144,10 @@ export function authoredPresentation(unit: CourseUnit, locale: AppLocale, counte
   const source = authoredUnits[unit.unitId];
   const lesson = source?.lessons[unit.lesson.id];
   if (!source || !lesson) return;
+  const scopedSwedishA1 = !!(foundationsUnits[unit.unitId] ?? extensionUnits[unit.unitId]);
   return {
     foundations: !!foundationsUnits[unit.unitId],
+    scopedSwedishA1,
     title: pick(locale, lesson.title),
     objective: pick(locale, lesson.objective),
     completion: pick(locale, lesson.completion),
@@ -158,12 +179,12 @@ export function authoredPresentation(unit: CourseUnit, locale: AppLocale, counte
         retainedEnglishCue: exercise.retainedEnglishCue,
         cue: exercise.cue && { text: cueLocale === 'fi' ? exercise.cue.finnish : exercise.cue.english,
           locale: cueLocale === 'fi' ? 'fi' as const : 'en' as const },
-        stimulus: pick(foundationsUnits[unit.unitId] ? cueLocale : locale, exercise.stimulus),
+        stimulus: pick(scopedSwedishA1 ? cueLocale : locale, exercise.stimulus),
         preserve: pick(locale, exercise.preserve),
         pair: (id: string, field: 'leftText' | 'rightText' | 'feedback' | 'confirmation' | 'reveal') =>
           pick(field === 'leftText' || field === 'rightText' ? cueLocale : locale, exercise.pairs?.[id]?.[field]),
         hint: pick(locale, exercise.hint),
-        choice: (id: string) => pick(foundationsUnits[unit.unitId] ? cueLocale : locale, exercise.choices?.[id]),
+        choice: (id: string) => pick(scopedSwedishA1 ? cueLocale : locale, exercise.choices?.[id]),
         checklist: (id: string) => pick(locale, exercise.checklist?.[id]),
         feedback(kind: keyof ExerciseCopy['feedback'], key?: string) {
           const field = exercise.feedback[kind];
@@ -178,6 +199,7 @@ export function authoredPresentation(unit: CourseUnit, locale: AppLocale, counte
         heading: pick(locale, checkpoint.heading), instruction: pick(locale, checkpoint.instruction),
         route: (route: string) => pick(locale, checkpoint.routes?.[route]),
         repair: (exercise: string) => pick(locale, checkpoint.repairs?.[exercise]),
+        repairLabel: (exercise: string) => pick(locale, checkpoint.repairLabels?.[exercise]),
         context: (variant: string, cueLocale: AppLocale) => pick(cueLocale, checkpoint.context?.[variant]),
         fact: (exercise: string, cueLocale: AppLocale) => pick(cueLocale, checkpoint.facts?.[exercise]),
       };
@@ -285,7 +307,7 @@ export function authoredFeedbackFor(unit: CourseUnit, exercise: Exercise, row: P
   const copy = presentation?.exercise(exercise.id);
   if (!copy) return;
   const { raw, outcome } = row;
-  if (presentation?.foundations) {
+  if (presentation?.scopedSwedishA1) {
     if (outcome.pair) {
       const pair = exercise.kind === 'matching' && exercise.pairs.find(({ id }) => id === outcome.pair?.id);
       if (pair) {
@@ -315,11 +337,19 @@ export function authoredFeedbackFor(unit: CourseUnit, exercise: Exercise, row: P
   return copy.feedback('other');
 }
 
-export function foundationsReportLabel(
-  locale: AppLocale, row: { turn: string; detail: string; label: string; modelOpened: boolean },
-) {
-  const { detail, label, turn, modelOpened } = row;
-  const translation = pick(locale, (then_and_now.report as LocalCopy)[turn]);
+type ReportRow = { turn: string; dimension?: string; detail: string; label: string; modelOpened: boolean };
+
+export function foundationsReportLabel(locale: AppLocale, row: ReportRow) {
+  return writingReportLabel(locale, row, then_and_now.report);
+}
+
+export function extensionReportLabel(locale: AppLocale, row: ReportRow) {
+  return writingReportLabel(locale, row, keepingInTouch.report);
+}
+
+function writingReportLabel(locale: AppLocale, row: ReportRow, report: LocalCopy) {
+  const { detail, label, turn, dimension, modelOpened } = row;
+  const translation = pick(locale, report[dimension ? turn + '/' + dimension : turn] ?? report[turn]);
   const { t } = translator(locale);
   const names: Record<string, string> = {
     'With support': t('course.foundationWithSupport'),

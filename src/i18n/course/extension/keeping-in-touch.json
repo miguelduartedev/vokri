@@ -1,0 +1,2205 @@
+{
+  "editorialStatus": "needs_review",
+  "lessons": {
+    "lesson.keeping-in-touch.identify-the-right-link": {
+      "title": {
+        "sv": "Hitta rätt länk i chatten",
+        "fi": "Tunnista oikea linkki chatissa"
+      },
+      "objective": {
+        "sv": "Se vilken länk eller fil någon skickade och be om att få länken igen.",
+        "fi": "Tunnista lähetetty linkki tai tiedosto ja pyydä lähettämään sama linkki uudelleen."
+      },
+      "completion": {
+        "sv": "Du övade på att tolka vilken länk en chatt hänvisar till och be om att få länken igen.",
+        "fi": "Harjoittelit tunnistamaan, mihin linkkiin chatviestissä viitataan, ja pyytämään saman linkin uudelleen."
+      },
+      "blocks": {
+        "step.keeping-in-touch.chat-items": {
+          "explanation": {
+            "text": {
+              "sv": "Använd **en länk** första gången du nämner länken och sedan **länken** om samma länk. **Ett meddelande** blir **meddelandet**. På samma sätt blir **en fil** till **filen**. **Klicka** är att trycka med musen eller på skärmen. **En sida** är en sida och **en skärm** är en bildskärm. Här är alla filer och länkar påhittade.",
+              "fi": "Käytä muotoa **en länk**, kun mainitset linkin ensimmäistä kertaa, ja muotoa **länken**, kun viittaat samaan linkkiin. **Ett meddelande** muuttuu muotoon **meddelandet**. Samoin **en fil** muuttuu muotoon **filen**. **Klicka** tarkoittaa napsauttamista, **en sida** sivua ja **en skärm** näyttöä. Kaikki linkit ja tiedostot ovat kuvitteellisia."
+            }
+          },
+          "example-jag-har-skickat-en-lank": {
+            "translation": {
+              "sv": "Jag har skickat en länk.",
+              "fi": "Olen lähettänyt linkin."
+            }
+          },
+          "example-kan-du-skicka-lanken-igen": {
+            "translation": {
+              "sv": "Kan du skicka länken igen?",
+              "fi": "Voitko lähettää linkin uudelleen?"
+            }
+          },
+          "example-jag-skickar-ett-meddelande": {
+            "translation": {
+              "sv": "Jag skickar ett meddelande.",
+              "fi": "Lähetän viestin."
+            }
+          },
+          "example-jag-har-skickat-filen": {
+            "translation": {
+              "sv": "Jag har skickat filen.",
+              "fi": "Olen lähettänyt tiedoston."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.keeping-in-touch.chat-match": {
+          "instruction": {
+            "sv": "Matcha chattetiketterna med deras innebörd.",
+            "fi": "Sopikaa chat-etiketit niiden merkityksiin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paren är lösta.",
+              "fi": "Parit on ratkaistu."
+            },
+            "notSure": {
+              "sv": "Matcha varje svenskt uttryck med dess innebörd.",
+              "fi": "Sopikaa yhteen jokaisen ruotsalaisen ilmaisun merkityksen kanssa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "pairs": {
+            "p0": {
+              "rightText": {
+                "sv": "en länk",
+                "fi": "linkki"
+              },
+              "feedback": {
+                "sv": "en länk — en länk",
+                "fi": "fi länk – a link"
+              },
+              "confirmation": {
+                "sv": "en länk — en länk",
+                "fi": "fi länk – a link"
+              }
+            },
+            "p1": {
+              "rightText": {
+                "sv": "ett meddelande",
+                "fi": "viesti"
+              },
+              "feedback": {
+                "sv": "ett meddelande – ett meddelande",
+                "fi": "ett meddelande – viesti"
+              },
+              "confirmation": {
+                "sv": "ett meddelande – ett meddelande",
+                "fi": "ett meddelande – viesti"
+              }
+            },
+            "p2": {
+              "rightText": {
+                "sv": "en fil",
+                "fi": "tiedosto"
+              },
+              "feedback": {
+                "sv": "en fil – en fil",
+                "fi": "en fil – tiedosto"
+              },
+              "confirmation": {
+                "sv": "en fil – en fil",
+                "fi": "en fil – tiedosto"
+              }
+            },
+            "p3": {
+              "rightText": {
+                "sv": "en skärm",
+                "fi": "näyttö"
+              },
+              "feedback": {
+                "sv": "en ögla – en skärm",
+                "fi": "en skärm – näyttö"
+              },
+              "confirmation": {
+                "sv": "en ögla – en skärm",
+                "fi": "en skärm – näyttö"
+              }
+            }
+          }
+        },
+        "ex.keeping-in-touch.chat-identify": {
+          "instruction": {
+            "sv": "Vilket föremål har Mira redan skickat?",
+            "fi": "Minkä esineen Mira on jo lähettänyt?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Länken till aktiviteten",
+              "fi": "Linkki tapahtumaan"
+            },
+            "b": {
+              "sv": "Schemafilen",
+              "fi": "Aikataulutiedosto"
+            },
+            "c": {
+              "sv": "Båda delarna",
+              "fi": "Molemmat"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Har skickat beskriver den länk hon har skickat. Skickar i väg hänvisar till en senare handling.",
+              "fi": "Har skickat kertoo lähettämästään linkistä. Skicker i kväll viittaa myöhempään toimintaan."
+            },
+            "notSure": {
+              "sv": "Har skickat beskriver den länk hon har skickat. Skickar i väg hänvisar till en senare handling.",
+              "fi": "Har skickat kertoo lähettämästään linkistä. Skicker i kväll viittaa myöhempään toimintaan."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Filen är planerad till i kväll.",
+                "fi": "Kansio on suunniteltu tälle illalle."
+              },
+              "c": {
+                "sv": "Bara länken har skickats.",
+                "fi": "Vain yhteys on lähetetty."
+              }
+            }
+          }
+        },
+        "ex.keeping-in-touch.chat-link-build": {
+          "instruction": {
+            "sv": "Sätt ihop en begäran om att skicka samma länk igen.",
+            "fi": "Kokoa pyyntö saman linkin lähettämisestä uudelleen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          }
+        },
+        "ex.keeping-in-touch.chat-form-link": {
+          "instruction": {
+            "sv": "Skriv “a link” på svenska.",
+            "fi": "Kirjoita “a link” ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Detta är den lärda formen för det angivna sammanhanget.",
+              "fi": "Tämä on opetettu tekstiyhteys."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "a link",
+            "finnish": "linkki",
+            "instructionEnglish": "Write the cue in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv uttrycket på svenska.",
+            "fi": "Kirjoita ilmaus ruotsiksi."
+          }
+        },
+        "ex.keeping-in-touch.chat-form-message": {
+          "instruction": {
+            "sv": "Skriv “the message already mentioned” på svenska.",
+            "fi": "Kirjoita “the message already mentioned” ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Detta är den lärda formen för det angivna sammanhanget.",
+              "fi": "Tämä on opetettu tekstiyhteys."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "the message already mentioned",
+            "finnish": "se jo mainittu viesti",
+            "instructionEnglish": "Write the cue in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv substantivet på svenska.",
+            "fi": "Kirjoita substantiivi ruotsiksi."
+          }
+        },
+        "ex.keeping-in-touch.chat-form-send": {
+          "instruction": {
+            "sv": "Skriv “sent, after the Swedish perfect auxiliary” på svenska.",
+            "fi": "Kirjoita “sent, after the Swedish perfect auxiliary” ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Detta är den lärda formen för det angivna sammanhanget.",
+              "fi": "Tämä on opetettu tekstiyhteys."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "sent, after the Swedish perfect auxiliary",
+            "finnish": "lähettänyt, ruotsin perfektin apuverbin jälkeen",
+            "instructionEnglish": "Write the cue in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv den svenska verbformen.",
+            "fi": "Kirjoita ruotsinkielinen verbimuoto."
+          }
+        },
+        "ex.keeping-in-touch.chat-repeat-request": {
+          "instruction": {
+            "sv": "Du och din vän har redan diskuterat en fil och en länk. Be din vän att skicka den kända länken igen på svenska.",
+            "fi": "Sinä ja ystäväsi olette jo keskustelleet yhdestä tiedostosta ja yhdestä linkistä. Pyydä ystävääsi lähettämään tunnettu linkki uudelleen ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Begäran och hänvisningen till den kända länken kontrolleras separat.",
+              "fi": "Pyyntö ja viittaus tiedossa olevaan linkkiin tarkistetaan erikseen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Kan du skicka filen igen?": {
+                "sv": "Du ber om en ändring. Fråga efter länken istället för filen.",
+                "fi": "Pyydä uudelleenlähetystä ja kysy mieluummin linkkiä kuin tiedostoa."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.keeping-in-touch.chat-items": {
+          "[\"sv-lank-51711983\",\"en länk\",\"digital link\"]": {
+            "sv": "länk",
+            "fi": "linkki"
+          },
+          "[\"sv-lank-51711983\",\"länken\",\"digital link\"]": {
+            "sv": "länk",
+            "fi": "linkki"
+          },
+          "[\"sv-skicka-2c3ddae7\",\"skicka\",\"to send\"]": {
+            "sv": "skicka",
+            "fi": "lähettää"
+          },
+          "[\"sv-skicka-2c3ddae7\",\"skickar\",\"to send\"]": {
+            "sv": "skicka",
+            "fi": "lähettää"
+          },
+          "[\"sv-skicka-2c3ddae7\",\"skickat\",\"to send\"]": {
+            "sv": "skickat, supinum av skicka",
+            "fi": "lähettänyt"
+          },
+          "[\"sv-meddelande-1705aee6\",\"ett meddelande\",\"message\"]": {
+            "sv": "meddelande",
+            "fi": "viesti"
+          },
+          "[\"sv-meddelande-1705aee6\",\"meddelandet\",\"message\"]": {
+            "sv": "meddelande",
+            "fi": "viesti"
+          },
+          "[\"sv-fil-d030d083\",\"en fil\",\"digital file\"]": {
+            "sv": "fil",
+            "fi": "tiedosto"
+          },
+          "[\"sv-fil-d030d083\",\"filen\",\"digital file\"]": {
+            "sv": "fil",
+            "fi": "tiedosto"
+          },
+          "[\"sv-klicka-22fe41e1\",\"klicka\",\"to click\"]": {
+            "sv": "klicka",
+            "fi": "klikata"
+          },
+          "[\"sv-sida-6947f7dc\",\"en sida\",\"page linked from a message\"]": {
+            "sv": "webbsida som länkas i ett meddelande",
+            "fi": "viestissä linkitetty sivu"
+          },
+          "[\"sv-skarm-7b447aea\",\"en skärm\",\"screen\"]": {
+            "sv": "skärm",
+            "fi": "näyttö"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.keeping-in-touch.agree-and-disagree": {
+      "title": {
+        "sv": "Håll med eller invänd i en chatt",
+        "fi": "Vastaa chatissa myöntävästi, eri mieltä tai epäröiden"
+      },
+      "objective": {
+        "sv": "Svara en vän genom att hålla med, uttrycka en annan önskan eller ge ett preliminärt besked.",
+        "fi": "Vastaa ystävälle: kerro, oletko samaa mieltä, toivotko jotakin muuta vai harkitsetko asiaa vielä."
+      },
+      "completion": {
+        "sv": "Du övade på att svara när någon säger vad de vill eller inte vill göra.",
+        "fi": "Harjoittelit vastaamaan, kun toinen kertoo, mitä hän haluaa tai ei halua tehdä."
+      },
+      "blocks": {
+        "step.keeping-in-touch.agreement-models": {
+          "explanation": {
+            "text": {
+              "sv": "Med **också** visar du att du håller med om ett positivt påstående. Använd **inte heller** eller **Inte jag heller** när du delar en negativ inställning. **Gärna** uttrycker att du vill tacka ja. **Absolut** kan ge ett tydligt ja. **Ett intresse** är något man är intresserad av.",
+              "fi": "Käytä sanaa **också**, kun olet samaa mieltä myönteisestä väitteestä. Käytä ilmauksia **inte heller** tai **Inte jag heller**, kun jaat kielteisen mielipiteen. **Gärna** ilmaisee halukkuutta ja **absolut** voi vahvistaa myöntävän vastauksen. **Ett intresse** tarkoittaa kiinnostuksenkohdetta."
+            }
+          },
+          "example-jag-vill-ocksa-ga-dit": {
+            "translation": {
+              "sv": "Jag vill också åka dit.",
+              "fi": "Minäkin haluan mennä sinne."
+            }
+          },
+          "example-jag-vill-inte-heller-ga-dit": {
+            "translation": {
+              "sv": "Jag vill inte heller åka dit.",
+              "fi": "En halua mennä sinnekään."
+            }
+          },
+          "example-inte-jag-heller": {
+            "translation": {
+              "sv": "Inte jag heller.",
+              "fi": "En minäkään."
+            }
+          },
+          "example-ja-garna": {
+            "translation": {
+              "sv": "Ja, jag skulle vilja!",
+              "fi": "Kyllä, haluaisin!"
+            }
+          },
+          "example-nej-tack-men-vi-kan-ses-pa-lordag": {
+            "translation": {
+              "sv": "Nej tack, men vi kan träffas på lördag.",
+              "fi": "Ei kiitos, mutta voimme tavata lauantaina."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.keeping-in-touch.agreement-retrieve-possessive": {
+          "instruction": {
+            "sv": "I en fiktiv chatt, skriv “my child”.",
+            "fi": "Fiktiivisessä chatissa kirjoita “my child”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Detta påminner om det välbekanta uttrycket i den angivna situationen.",
+              "fi": "Tämä palauttaa mieleen todetun tilanteen tutun ilmeen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "my child",
+            "finnish": "minun lapseni",
+            "instructionEnglish": "In a fictional chat, write the cue."
+          },
+          "cueInstruction": {
+            "sv": "Skriv uttrycket i en påhittad chatt på svenska.",
+            "fi": "Kirjoita ilmaus ruotsiksi kuvitteelliseen keskusteluun."
+          }
+        },
+        "ex.keeping-in-touch.agreement-retrieve-singular": {
+          "instruction": {
+            "sv": "Skriv “It’ s roliga om en enda aktivitet.",
+            "fi": "Kirjoita “It’:n hauskanpito yhdestä aktiviteetista."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Detta påminner om det välbekanta uttrycket i den angivna situationen.",
+              "fi": "Tämä palauttaa mieleen todetun tilanteen tutun ilmeen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "It’s fun",
+            "finnish": "Se on hauskaa.",
+            "instructionEnglish": "Write the cue about a single activity."
+          },
+          "cueInstruction": {
+            "sv": "Beskriv en enda aktivitet på svenska enligt ledtråden.",
+            "fi": "Kuvaile yhtä tekemistä ruotsiksi vihjeen mukaan."
+          }
+        },
+        "ex.keeping-in-touch.agreement-retrieve-plural": {
+          "instruction": {
+            "sv": "Skriv “They are happy” om två personer.",
+            "fi": "Kirjoita “They are happy” kahdesta ihmisestä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Detta påminner om det välbekanta uttrycket i den angivna situationen.",
+              "fi": "Tämä palauttaa mieleen todetun tilanteen tutun ilmeen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "They are happy",
+            "finnish": "He ovat iloisia.",
+            "instructionEnglish": "Write the cue about two people."
+          },
+          "cueInstruction": {
+            "sv": "Beskriv två personer på svenska enligt ledtråden.",
+            "fi": "Kuvaile kahta henkilöä ruotsiksi vihjeen mukaan."
+          }
+        },
+        "ex.keeping-in-touch.agreement-firmness": {
+          "instruction": {
+            "sv": "Hur fast är svaret?",
+            "fi": "Kuinka luja vastaus on?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kanske lämnar beslutet öppet.",
+              "fi": "Kanske jättää päätöksen avoimeksi."
+            },
+            "notSure": {
+              "sv": "Kanske lämnar beslutet öppet.",
+              "fi": "Kanske jättää päätöksen avoimeksi."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Kanske är inte ett företag ja.",
+                "fi": "Kanske ei ole tiukka kyllä."
+              },
+              "c": {
+                "sv": "Talaren har inte sagt nej.",
+                "fi": "Puhuja ei ole sanonut ei."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Liv: Kan vi ses på lördag?\nLo: Kanske. Jag svarar senare.",
+            "fi": "Liv: Kan vi ses på lördag?\nLo: Kanske. Jag svarar senare (vastaan myöhemmin)."
+          },
+          "choices": {
+            "a": {
+              "sv": "Bekräftat",
+              "fi": "Vahvistettu"
+            },
+            "b": {
+              "sv": "Preliminärt",
+              "fi": "Alustava"
+            },
+            "c": {
+              "sv": "Tackat nej",
+              "fi": "Kieltäytyi"
+            }
+          }
+        },
+        "ex.keeping-in-touch.agreement-negative-build": {
+          "instruction": {
+            "sv": "Kom överens med “I don’ t vill åka dit med hjälp av brickorna.",
+            "fi": "Hyväksy “I don’ t haluavat mennä sinne käyttäen laattoja."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "cue": {
+            "english": "I don’t want to go there",
+            "finnish": "En halua mennä sinne.",
+            "instructionEnglish": "Agree with the cue using the tiles."
+          },
+          "cueInstruction": {
+            "sv": "Bygg ett svar som håller med om det negativa påståendet.",
+            "fi": "Muodosta vastaus, jossa olet samaa mieltä kielteisen väitteen kanssa."
+          }
+        },
+        "ex.keeping-in-touch.agreement-negative": {
+          "instruction": {
+            "sv": "Din vän vill inte gå till parken. Du delar den preferensen. Berätta för dem på svenska.",
+            "fi": "Ystäväsi ei halua mennä puistoon."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Svaret kan dela preferensen. Avtalsuttrycket har separata bevis.",
+              "fi": "Vastaus voi jakaa mieltymyksen. Sopimusilmaisulla on erilliset todisteet."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Jag vill också gå dit.": {
+                "sv": "Din vän vill inte gå. Använd ett negativt svar för att dela denna preferens.",
+                "fi": "Ystäväsi ei halua mennä. Käytä kielteistä vastausta jakaaksesi tämän mieltymyksen."
+              }
+            }
+          }
+        },
+        "ex.keeping-in-touch.agreement-positive": {
+          "instruction": {
+            "sv": "Din vän vill träffas på söndag. Du vill också träffas. Svara positivt på svenska.",
+            "fi": "Ystäväsi haluaa tavata sunnuntaina. Sinäkin haluat tavata. Vastaa myöntävästi ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Svaren är eniga med den positiva planen.",
+              "fi": "Vastauksessa ollaan yhtä mieltä myönteisestä suunnitelmasta."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Inte jag heller.": {
+                "sv": "Din vän vill träffas.",
+                "fi": "Ystäväsi haluaa tavata."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.keeping-in-touch.agreement-models": {
+          "[\"sv-ocksa-ad47e469\",\"också\",\"too in positive agreement\"]": {
+            "sv": "också, när man håller med om något jakande",
+            "fi": "myös, kun ollaan samaa mieltä myönteisestä asiasta"
+          },
+          "[\"sv-heller-2496699e\",\"heller\",\"either in negative agreement\"]": {
+            "sv": "heller, när man håller med om något nekande",
+            "fi": "myöskään, kun ollaan samaa mieltä kielteisestä asiasta"
+          },
+          "[\"sv-garna-ebded074\",\"gärna\",\"willing agreement\"]": {
+            "sv": "gärna, för att svara ja",
+            "fi": "mielellään, kun suostutaan"
+          },
+          "[\"sv-absolut-1e001788\",\"absolut\",\"absolutely\"]": {
+            "sv": "absolut; visst",
+            "fi": "ehdottomasti; totta kai"
+          },
+          "[\"sv-intresse-f3598726\",\"ett intresse\",\"interest\"]": {
+            "sv": "intresse",
+            "fi": "kiinnostuksen kohde"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.keeping-in-touch.offer-an-alternative": {
+      "title": {
+        "sv": "Föreslå en plan som fungerar",
+        "fi": "Ehdota sopivaa suunnitelmaa"
+      },
+      "objective": {
+        "sv": "Uppmärksamma vad som inte fungerar och föreslå en tid som passar.",
+        "fi": "Tunnista, mikä alkuperäisessä suunnitelmassa ei onnistu, ja ehdota sopivaa aikaa."
+      },
+      "completion": {
+        "sv": "Du övade på att föreslå ett alternativ som passar någon annans schema.",
+        "fi": "Harjoittelit ehdottamaan vaihtoehtoa, joka sopii toisen aikatauluun."
+      },
+      "blocks": {
+        "step.keeping-in-touch.alternatives-models": {
+          "explanation": {
+            "text": {
+              "sv": "**Passar** säger om en tid fungerar för någon. **Hinner** säger om tiden räcker till. Med **eller** ger du ett alternativ. Ett förslag heter **ett förslag**. Använd **ändra** om att göra en ändring i planen. Presensformen är **ändrar**.",
+              "fi": "**Passar** kertoo, sopiiko aika jollekulle. **Hinner** kertoo, riittääkö aika. **Eller** ilmaisee vaihtoehdon, ja **ett förslag** tarkoittaa ehdotusta. **Ändra** tarkoittaa suunnitelman muuttamista. Preesensmuoto on **ändrar**."
+            }
+          },
+          "example-fredag-passar-inte": {
+            "translation": {
+              "sv": "Fredag passar inte.",
+              "fi": "Perjantai ei sovi."
+            }
+          },
+          "example-hinner-du-pa-lordag": {
+            "translation": {
+              "sv": "Har du tid på lördag?",
+              "fi": "Onko sinulla aikaa lauantaina?"
+            }
+          },
+          "example-fredag-eller-lordag": {
+            "translation": {
+              "sv": "Fredag eller lördag?",
+              "fi": "Perjantaina vai lauantaina?"
+            }
+          },
+          "example-kan-vi-andra-tiden": {
+            "translation": {
+              "sv": "Kan vi ändra tiden?",
+              "fi": "Voimmeko vaihtaa aikaa?"
+            }
+          },
+          "example-vi-andrar-tiden": {
+            "translation": {
+              "sv": "Vi ändrar tiden.",
+              "fi": "Muutamme aikaa."
+            }
+          },
+          "example-kan-vi-ses-pa-lordag-i-stallet": {
+            "translation": {
+              "sv": "Kan vi träffas på lördag istället?",
+              "fi": "Voimmeko tavata lauantaina sen sijaan?"
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.keeping-in-touch.alternatives-constraint": {
+          "instruction": {
+            "sv": "Vilket alternativ passar båda?",
+            "fi": "Kumpi vaihtoehto sopii molemmille?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Fredag kl. 16.00",
+              "fi": "Perjantai klo 16.00"
+            },
+            "b": {
+              "sv": "Lördag kl. 10.00",
+              "fi": "Lauantai klo 10.00"
+            },
+            "c": {
+              "sv": "Lördag kl. 19.00",
+              "fi": "Lauantai klo 19.00"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Båda kan göra lördag kl 19.00.",
+              "fi": "Molemmat pääsevät lauantaina klo 19.00."
+            },
+            "notSure": {
+              "sv": "Båda kan göra lördag kl 19.00.",
+              "fi": "Molemmat pääsevät lauantaina klo 19.00."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Noor har ingen tid på fredag.",
+                "fi": "Noorilla ei ole aikaa perjantaihin."
+              },
+              "b": {
+                "sv": "Kim är ledig efter 16.00 på lördag.",
+                "fi": "Kim on vapaalla lauantaina kello 16.00 jälkeen."
+              }
+            }
+          }
+        },
+        "ex.keeping-in-touch.alternatives-build": {
+          "instruction": {
+            "sv": "Erbjud det fungerande alternativet från ett annat samtal.",
+            "fi": "Tarjoa toimiva vaihtoehto erilaisesta keskustelusta."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          }
+        },
+        "ex.keeping-in-touch.alternatives-change": {
+          "instruction": {
+            "sv": "Skriv “We’ ändra tiden för att berätta för någon om förändringen nu.",
+            "fi": "Kirjoita “We’ ja vaihda aikaa kertoaksesi muutoksesta jollekulle nyt."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ändrar är den nuvarande formen.",
+              "fi": "Ändrar on nykymuoto."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "We’re changing the time",
+            "finnish": "Muutamme kellonaikaa.",
+            "instructionEnglish": "Write the cue to tell someone about the change now."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ett meddelande om ändringen som sker nu.",
+            "fi": "Kirjoita viesti nyt tehtävästä muutoksesta."
+          }
+        },
+        "ex.keeping-in-touch.alternatives-enough": {
+          "instruction": {
+            "sv": "Skriv “Do you have time at three?” med det lärda verbet för att få tillräckligt med tid.",
+            "fi": "Kirjoita “Do you have time at three?” opetetulla verbillä, jotta aikaa riittää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hinner frågar om det finns tillräckligt med tid.",
+              "fi": "Hinner kysyy, riittääkö aikaa."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "Do you have time at three?",
+            "finnish": "Ehditkö kolmelta?",
+            "instructionEnglish": "Write the cue using the taught verb for having enough time."
+          },
+          "cueInstruction": {
+            "sv": "Skriv frågan med det inlärda verbet för att ha tid.",
+            "fi": "Kirjoita kysymys ruotsiksi. Käytä verbiä, joka tarkoittaa ehtimistä."
+          }
+        },
+        "ex.keeping-in-touch.alternatives-write": {
+          "instruction": {
+            "sv": "Din vän kan inte träffas på fredag. Båda är lediga på lördag efter kl. 15.00, med alternativ kl. 14.00 och 17.00. Föreslå den rimliga tiden på svenska.",
+            "fi": "Ystäväsi ei voi tavata perjantaina. Olette vapaalla lauantaina kello 15.00 jälkeen, vaihtoehdot kello 14.00 ja 17.00. Ehdota mahdollista aikaa ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ett komplett alternativ ger dagen och den genomförbara tiden. Ett förslag är nästa steg mot ett avtal.",
+              "fi": "Täydellinen vaihtoehto antaa päivän ja käyttökelpoisen ajan. Ehdotus on seuraava askel kohti sopimusta."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Kan vi ses på lördag kl. 14.00?": {
+                "sv": "Lördag fungerar. 14.00 är innan ni båda är fria.",
+                "fi": "Lauantai toimii. Kello 14.00 on ennen kuin olette molemmat vapaita."
+              }
+            }
+          }
+        },
+        "ex.keeping-in-touch.alternatives-tentative": {
+          "instruction": {
+            "sv": "Har den andra personen bekräftat den nya planen?",
+            "fi": "Onko toinen henkilö vahvistanut uuden suunnitelman?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Ja",
+              "fi": "Kyllä"
+            },
+            "b": {
+              "sv": "Nej, svaret är preliminärt",
+              "fi": "Ei, vastaus on alustava"
+            },
+            "c": {
+              "sv": "Nej, personen tackade nej",
+              "fi": "Ei, henkilö kieltäytyi"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kanske lämnar beslutet öppet.",
+              "fi": "Kanske jättää päätöksen avoimeksi."
+            },
+            "notSure": {
+              "sv": "Kanske lämnar beslutet öppet.",
+              "fi": "Kanske jättää päätöksen avoimeksi."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Svaret innehåller inget bestämt ja.",
+                "fi": "Vastaus ei sisällä tiukkaa kyllä-vastausta."
+              },
+              "c": {
+                "sv": "Ett preliminärt svar är inte en vägran.",
+                "fi": "Alustava vastaus ei ole kieltäytyminen."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.keeping-in-touch.alternatives-models": {
+          "[\"sv-eller-afc8116c\",\"eller\",\"or\"]": {
+            "sv": "eller",
+            "fi": "tai"
+          },
+          "[\"sv-passa-70c8881c\",\"passar\",\"suit a schedule\"]": {
+            "sv": "passa tidsmässigt",
+            "fi": "sopia aikatauluun"
+          },
+          "[\"sv-hinna-172dc474\",\"hinner\",\"have enough time to make a plan\"]": {
+            "sv": "hinna göra något enligt planen",
+            "fi": "ehtiä tehdä jotakin suunniteltua"
+          },
+          "[\"sv-forslag-6e106d90\",\"ett förslag\",\"proposal; suggestion\"]": {
+            "sv": "förslag",
+            "fi": "ehdotus"
+          },
+          "[\"sv-andra-53b2462b\",\"ändra\",\"alter a plan\"]": {
+            "sv": "ändra en plan",
+            "fi": "muuttaa suunnitelmaa"
+          },
+          "[\"sv-andra-53b2462b\",\"ändrar\",\"alter a plan\"]": {
+            "sv": "ändra en plan",
+            "fi": "muuttaa suunnitelmaa"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.keeping-in-touch.confirm-a-change": {
+      "title": {
+        "sv": "Bekräfta ändringen för alla",
+        "fi": "Vahvista muutos kaikille"
+      },
+      "objective": {
+        "sv": "Meddela gruppen den nya tiden och platsen och avgör om ändringen har bekräftats.",
+        "fi": "Ilmoita ryhmälle uusi aika ja paikka ja päättele vastauksista, onko muutos vahvistettu."
+      },
+      "completion": {
+        "sv": "Du övade på att meddela en ändring och skilja bekräftade planer från preliminära svar.",
+        "fi": "Harjoittelit ilmoittamaan muutoksesta ja erottamaan vahvistetun suunnitelman alustavasta vastauksesta."
+      },
+      "blocks": {
+        "step.keeping-in-touch.group-models": {
+          "explanation": {
+            "text": {
+              "sv": "**En grupp** blir **gruppen** när alla vet vilken grupp det gäller. **En ändring** blir på samma sätt **ändringen**. **Svarar** är presens. Efter **kan** står grundformen **svara**. Känn igen **kontrollera** och **en mobil** när du läser.",
+              "fi": "**En grupp** muuttuu muotoon **gruppen**, kun kaikki tietävät, mikä ryhmä on kyseessä. Samalla tavalla **en ändring** muuttuu muotoon **ändringen**. **Svarar** on preesens. Verbin **kan** jälkeen käytetään perusmuotoa **svara**. Tunnista lukiessasi **kontrollera** (tarkistaa) ja **en mobil** (matkapuhelin)."
+            }
+          },
+          "example-vi-ses-vid-stationen-pa-lordag": {
+            "translation": {
+              "sv": "Vi träffas på stationen på lördag.",
+              "fi": "Tapaamme asemalla lauantaina."
+            }
+          },
+          "example-det-passar-mig": {
+            "translation": {
+              "sv": "Det passar mig.",
+              "fi": "Se sopii minulle."
+            }
+          },
+          "example-jag-skickar-ett-meddelande-till-gruppen": {
+            "translation": {
+              "sv": "Jag skickar ett meddelande till gruppen.",
+              "fi": "Lähetän viestin ryhmälle."
+            }
+          },
+          "example-kan-du-svara-i-kvall": {
+            "translation": {
+              "sv": "Kan du svara i kväll?",
+              "fi": "Voitko vastata tänä iltana?"
+            }
+          },
+          "example-de-svarar-i-kvall": {
+            "translation": {
+              "sv": "De kommer att svara i kväll.",
+              "fi": "He vastaavat tänä iltana."
+            }
+          },
+          "example-kontrollera-andringen-i-mobilen": {
+            "translation": {
+              "sv": "Kolla växeln på telefonen.",
+              "fi": "Tarkista puhelimesi vaihtorahat."
+            }
+          }
+        },
+        "step.keeping-in-touch.group-dom": {
+          "explanation": {
+            "text": {
+              "sv": "Frivillig övning i talspråk. I Sverige uttalas **de** (subjektsform) och **dem** (objektsform) ofta som **dom**. Du kan också se **dom** i en informell chatt. I standardskrift används **de** och **dem**. Här är **dom** ett pronomen.",
+              "fi": "Vapaaehtoinen huomio puhekielestä. Ruotsissa sekä subjektimuoto **de** että objektimuoto **dem** ääntyvät usein **dom**. Epämuodollisessa keskustelussa voit nähdä myös kirjoitusasun **dom**. Yleiskielisessä kirjoituksessa käytetään muotoja **de** ja **dem**. Tässä **dom** on pronomini."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.keeping-in-touch.group-pronouns": {
+          "instruction": {
+            "sv": "Vem får meddelandet i den andra raden?",
+            "fi": "Kuka vastaanottaa viestin toisella rivillä?"
+          },
+          "choices": {
+            "a": {
+              "sv": "De nya deltagarna",
+              "fi": "Uudet osallistujat"
+            },
+            "c": {
+              "sv": "Författaren",
+              "fi": "Kirjoittaja"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Dem avser de deltagare som tar emot meddelandet.",
+              "fi": "Dem viittaa viestin saaneisiin osallistujiin."
+            },
+            "notSure": {
+              "sv": "Dem avser de deltagare som tar emot meddelandet.",
+              "fi": "Dem viittaa viestin saaneisiin osallistujiin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Liv är avsändaren.",
+                "fi": "Liv on lähettäjä."
+              },
+              "c": {
+                "sv": "Mottagarna är deltagarna.",
+                "fi": "Vastaanottajat ovat osallistujia."
+              }
+            }
+          }
+        },
+        "ex.keeping-in-touch.group-reply-confirm": {
+          "instruction": {
+            "sv": "Vilket svar bekräftar den föreslagna tiden?",
+            "fi": "Mikä vastaus vahvistaa ehdotetun ajan?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det passar mig bekräftar tiden i detta svar.",
+              "fi": "Det passar mig vahvistaa ajan tässä vastauksessa."
+            },
+            "notSure": {
+              "sv": "Det passar mig bekräftar tiden i detta svar.",
+              "fi": "Det passar mig vahvistaa ajan tässä vastauksessa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Detta lämnar frågan öppen.",
+                "fi": "Tämä jättää kysymyksen avoimeksi."
+              },
+              "c": {
+                "sv": "Detta avvisar tiden.",
+                "fi": "Tämä torjuu ajan."
+              }
+            }
+          }
+        },
+        "ex.keeping-in-touch.group-confirm-build": {
+          "instruction": {
+            "sv": "Bygg tillkännagivandet “We’ kommer att mötas vid parken på fredag.",
+            "fi": "Rakenna ilmoitus “We’ ja tapaa puistossa perjantaina."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "cue": {
+            "english": "We’ll meet by the park on Friday",
+            "finnish": "Tapaamme perjantaina puiston luona.",
+            "instructionEnglish": "Build the announcement the cue."
+          },
+          "cueInstruction": {
+            "sv": "Bygg meddelandet till gruppen.",
+            "fi": "Muodosta viesti ryhmälle."
+          }
+        },
+        "ex.keeping-in-touch.group-retrieve-group": {
+          "instruction": {
+            "sv": "Skriv bara det svenska formuläret för “the group already mentioned”.",
+            "fi": "Kirjoita vain ruotsinkielinen lomake “the group already mentioned”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Formuläret passar in i sammanhanget.",
+              "fi": "Lomake sopii tähän asiayhteyteen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "the group already mentioned",
+            "finnish": "se jo mainittu ryhmä",
+            "instructionEnglish": "Write just the Swedish form for the cue."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara substantivet på svenska.",
+            "fi": "Kirjoita ruotsiksi vain substantiivi."
+          }
+        },
+        "ex.keeping-in-touch.group-retrieve-change": {
+          "instruction": {
+            "sv": "Skriv bara det svenska formuläret för “the change already mentioned”.",
+            "fi": "Kirjoita vain ruotsinkielinen lomake “the change already mentioned”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Formuläret passar in i sammanhanget.",
+              "fi": "Lomake sopii tähän asiayhteyteen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "the change already mentioned",
+            "finnish": "se jo mainittu muutos",
+            "instructionEnglish": "Write just the Swedish form for the cue."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara substantivet på svenska.",
+            "fi": "Kirjoita ruotsiksi vain substantiivi."
+          }
+        },
+        "ex.keeping-in-touch.group-retrieve-reply": {
+          "instruction": {
+            "sv": "Skriv bara verbformen som efterfrågas i ledtråden.",
+            "fi": "Kirjoita vain vihjeessä pyydetty ruotsin verbimuoto."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Formuläret passar in i sammanhanget.",
+              "fi": "Lomake sopii tähän asiayhteyteen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "Write just the Swedish form for “reply after “can””.",
+            "finnish": "Vastata voida-verbin jäljessä, kuten ilmauksessa ”voin vastata”.",
+            "instructionEnglish": "Use the cue to write only the Swedish verb form."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara verbformen som efterfrågas i ledtråden.",
+            "fi": "Kirjoita vain vihjeessä pyydetty ruotsin verbimuoto."
+          }
+        },
+        "ex.keeping-in-touch.group-write-change": {
+          "instruction": {
+            "sv": "Gruppen planerade ursprungligen att mötas vid parken på fredag. Ni har alla gått med på att träffas på stationen på lördag kl 14.00. Skicka den ändrade plats och tid på svenska.",
+            "fi": "Ryhmän piti alun perin tavata puistossa perjantaina. Olette kaikki sopineet tapaamisesta asemalle lauantaina kello 14.00. Lähettäkää vaihdettu paikka ja aika ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den nya platsen, dag och timme kontrolleras separat.",
+              "fi": "Uusi paikka, päivä ja tunti tarkastetaan erikseen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Vi ses vid parken på lördag kl. 14.00.": {
+                "sv": "Den nya dagen och tiden är rätt. Platsen ändrades till stationen.",
+                "fi": "Uusi päivä ja aika ovat kohdallaan. Paikka vaihtui asemalle."
+              },
+              "Vi ses vid stationen på fredag kl. 14.00.": {
+                "sv": "Den nya platsen och timmen är rätt. Dagen ändrades till lördag.",
+                "fi": "Uusi paikka ja tunti ovat kohdallaan. Päivä vaihtui lauantaiksi."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.keeping-in-touch.group-models": {
+          "[\"sv-grupp-dde02695\",\"en grupp\",\"group of chat participants\"]": {
+            "sv": "chattgrupp",
+            "fi": "chatryhmä"
+          },
+          "[\"sv-grupp-dde02695\",\"gruppen\",\"group of chat participants\"]": {
+            "sv": "chattgrupp",
+            "fi": "chatryhmä"
+          },
+          "[\"sv-svara-09b1ec84\",\"svarar\",\"reply to a message\"]": {
+            "sv": "svara på ett meddelande",
+            "fi": "vastata viestiin"
+          },
+          "[\"sv-svara-09b1ec84\",\"svara\",\"reply to a message\"]": {
+            "sv": "svara på ett meddelande",
+            "fi": "vastata viestiin"
+          },
+          "[\"sv-andring-680f1333\",\"en ändring\",\"change to an arrangement\"]": {
+            "sv": "ändring av det ni har planerat",
+            "fi": "muutos suunnitelmaan"
+          },
+          "[\"sv-andring-680f1333\",\"ändringen\",\"change to an arrangement\"]": {
+            "sv": "ändring av det ni har planerat",
+            "fi": "muutos suunnitelmaan"
+          },
+          "[\"sv-kontrollera-c3ee4eb3\",\"kontrollera\",\"to check; control\"]": {
+            "sv": "kontrollera",
+            "fi": "tarkistaa"
+          },
+          "[\"sv-mobil-368c84b8\",\"en mobil\",\"mobile phone\"]": {
+            "sv": "mobiltelefon",
+            "fi": "matkapuhelin"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.keeping-in-touch.settle-a-changed-plan": {
+      "title": {
+        "sv": "Kom överens om en ny plan",
+        "fi": "Sovi uudesta suunnitelmasta"
+      },
+      "objective": {
+        "sv": "Använd ett anslag, en tidtabell och en chatt för att planera ett besök och meddela de nya uppgifterna.",
+        "fi": "Suunnittele käynti ilmoituksen, aikataulun ja chatin avulla ja ilmoita muuttuneet tiedot."
+      },
+      "completion": {
+        "sv": "Du övade på att planera utifrån skriftlig information och meddela vad som gäller.",
+        "fi": "Harjoittelit tekemään suunnitelman kirjallisten tietojen perusteella ja kertomaan muutoksista."
+      },
+      "exercises": {
+        "ex.keeping-in-touch.exit-warmup": {
+          "instruction": {
+            "sv": "Fungerar den här planen med både platsen och tiden?",
+            "fi": "Sopiiko suunnitelma sekä paikan että ajan puolesta?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Ja, välj 11.30",
+              "fi": "Kyllä, klo 11.30"
+            },
+            "b": {
+              "sv": "Ja, välj 17.00",
+              "fi": "Kyllä, klo 17.00"
+            },
+            "c": {
+              "sv": "Ingen av tiderna fungerar",
+              "fi": "Kumpikaan aika ei sovi"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Aktiviteten 11.30 är under öppettiden.",
+              "fi": "Klo 11.30 alkava tapahtuma on aukioloaikana."
+            },
+            "notSure": {
+              "sv": "Aktiviteten 11.30 är under öppettiden.",
+              "fi": "Klo 11.30 alkava tapahtuma on aukioloaikana."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med exemplet.",
+              "fi": "Tarkista lähteen tiedot ja vertaa malliin."
+            },
+            "specific": {
+              "b": {
+                "sv": "Lokalen stänger 14.00.",
+                "fi": "Paikka suljetaan klo 14.00."
+              },
+              "c": {
+                "sv": "Aktiviteten 11.30 passar.",
+                "fi": "Klo 11.30 alkava tapahtuma sopii."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Övningsanslag · Aktivitet 11.30 eller 17.00.\nÖppet 10.00–14.00.",
+            "fi": "Harjoitusilmoitus · Aktivitet 11.30 eller 17.00.\nÖppet 10.00–14.00."
+          }
+        },
+        "ex.keeping-in-touch.exit-primary-opener-proposal": {
+          "instruction": {
+            "sv": "Föreslå aktiviteten på svenska. Ange en dag och en tid som fungerar.",
+            "fi": "Ehdota tekemistä ruotsiksi. Ilmoita sopiva päivä ja kellonaika."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Dagen och klockslaget i förslaget bedöms var för sig.",
+              "fi": "Ehdotettu päivä ja kellonaika arvioidaan erikseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med exemplet och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa malliin ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Kan vi ses på lördag kl. 15.00?": {
+                "sv": "Du har valt rätt dag. Välj ett klockslag som fungerar med villkoren.",
+                "fi": "Päivä on oikein. Käytä kellonaikaa, joka täyttää ehdot."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Vän: Fredag passar inte. Jag är ledig på lördag efter 15.00.\nEnda gratisaktiviteten: lördag kl. 16.00.",
+            "fi": "Ystävä: Fredag passar inte. Jag är ledig på lördag efter 15.00.\nAinoa ilmainen aktiviteetti: lauantaina klo 16.00."
+          }
+        },
+        "ex.keeping-in-touch.exit-primary-opener-reply": {
+          "instruction": {
+            "sv": "Är svaret ett klart besked eller preliminärt?",
+            "fi": "Onko vastaus varma vai alustava?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ja, gärna! betyder att vännen tackar ja till förslaget.",
+              "fi": "Ja, gärna! tarkoittaa, että ystävä hyväksyy ehdotuksen."
+            },
+            "notSure": {
+              "sv": "Ja, gärna! betyder att vännen tackar ja till förslaget.",
+              "fi": "Ja, gärna! tarkoittaa, että ystävä hyväksyy ehdotuksen."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med exemplet.",
+              "fi": "Tarkista lähteen tiedot ja vertaa malliin."
+            },
+            "specific": {
+              "b": {
+                "sv": "Ja, gärna! är ett tydligt ja.",
+                "fi": "Ja, gärna! on selvästi myöntävä vastaus."
+              },
+              "c": {
+                "sv": "Vännen tackar ja.",
+                "fi": "Ystävä suostuu."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "Bekräftat",
+              "fi": "Vahvistettu"
+            },
+            "b": {
+              "sv": "Preliminärt",
+              "fi": "Alustava"
+            },
+            "c": {
+              "sv": "Tackat nej",
+              "fi": "Kieltäytyi"
+            }
+          }
+        },
+        "ex.keeping-in-touch.exit-parallel-opener-proposal": {
+          "instruction": {
+            "sv": "Föreslå aktiviteten på svenska. Ange en dag och en tid som fungerar.",
+            "fi": "Ehdota tekemistä ruotsiksi. Ilmoita sopiva päivä ja kellonaika."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Dagen och klockslaget i förslaget bedöms var för sig.",
+              "fi": "Ehdotettu päivä ja kellonaika arvioidaan erikseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med exemplet och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa malliin ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Kan vi ses på fredag kl. 17.00?": {
+                "sv": "Du har valt rätt dag. Välj ett klockslag som fungerar med villkoren.",
+                "fi": "Päivä on oikein. Käytä kellonaikaa, joka täyttää ehdot."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Vän: Lördag passar inte. Jag är ledig på fredag efter 17.00.\nEnda alternativet som passar: fredag kl. 18.00.",
+            "fi": "Ystävä: Lördag passar inte. Jag är ledig på fredag efter 17.00.\nAinoa sopiva aktiviteetti: perjantaina klo 18.00."
+          }
+        },
+        "ex.keeping-in-touch.exit-parallel-opener-reply": {
+          "instruction": {
+            "sv": "Är svaret ett klart besked eller preliminärt?",
+            "fi": "Onko vastaus varma vai alustava?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kanske innebär att ni får vänta på vännen för ett besked.",
+              "fi": "Kanske jättää asian avoimeksi, kunnes ystävä vastaa uudelleen."
+            },
+            "notSure": {
+              "sv": "Kanske innebär att ni får vänta på vännen för ett besked.",
+              "fi": "Kanske jättää asian avoimeksi, kunnes ystävä vastaa uudelleen."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med exemplet.",
+              "fi": "Tarkista lähteen tiedot ja vertaa malliin."
+            },
+            "specific": {
+              "a": {
+                "sv": "Kanske visar att svaret är preliminärt.",
+                "fi": "Kanske tarkoittaa, että vastaus on alustava."
+              },
+              "c": {
+                "sv": "Personen har ännu inte sagt nej.",
+                "fi": "Henkilö ei ole vielä sanonut ei."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "Bekräftat",
+              "fi": "Vahvistettu"
+            },
+            "b": {
+              "sv": "Preliminärt",
+              "fi": "Alustava"
+            },
+            "c": {
+              "sv": "Tackat nej",
+              "fi": "Kieltäytyi"
+            }
+          }
+        },
+        "ex.keeping-in-touch.exit-primary-visit-select": {
+          "instruction": {
+            "sv": "Vilket evenemang passar din väns tider och budget?",
+            "fi": "Mikä tapahtuma sopii ystäväsi aikatauluun ja budjettiin?"
+          },
+          "choices": {
+            "c": {
+              "sv": "Ingetdera",
+              "fi": "Ei kumpikaan"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Gratisevenemanget passar både tiden och budgeten.",
+              "fi": "Maksuton tapahtuma sopii sekä aikatauluun että budjettiin."
+            },
+            "notSure": {
+              "sv": "Gratisevenemanget passar både tiden och budgeten.",
+              "fi": "Maksuton tapahtuma sopii sekä aikatauluun että budjettiin."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med exemplet.",
+              "fi": "Tarkista lähteen tiedot ja vertaa malliin."
+            },
+            "specific": {
+              "b": {
+                "sv": "12.00 är för tidigt och 50 kr överskrider gränsen på 25 kr.",
+                "fi": "12.00 on liian aikaisin, ja 50 kr ylittää 25 kr:n budjetin."
+              },
+              "c": {
+                "sv": "Alternativ A är gratis och passar inom tidsramen.",
+                "fi": "Vaihtoehto A on maksuton ja sopii aikatauluun."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Din vän kan efter kl. 13.00 och kan betala högst 25 kr.\nA · Klädbyte (byte av jackor) · 3 juni kl. 14.00. Gratis. Boka en plats. I rummet vid parken.\nB · 3 juni kl. 12.00. Kostar 50 kr. Ingen bokning.",
+            "fi": "Ystäväsi pääsee klo 13.00 jälkeen ja voi maksaa enintään 25 kr.\nA · Klädbyte (takkien vaihtotapahtuma) · 3 juni kl. 14.00. Gratis. Boka en plats. I rummet vid parken.\nB · 3 juni kl. 12.00. Kostar 50 kr. Ingen bokning."
+          }
+        },
+        "ex.keeping-in-touch.exit-primary-visit-rule": {
+          "instruction": {
+            "sv": "Vad måste ni göra före det besök som fungerar?",
+            "fi": "Mitä pitää tehdä ennen sopivaa käyntiä?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Boka en plats",
+              "fi": "Varaa paikka"
+            },
+            "c": {
+              "sv": "Gå dit utan bokning",
+              "fi": "Mene ilman varausta"
+            },
+            "b": {
+              "sv": "Betala 25 kr",
+              "fi": "Maksa 25 kr"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Boka en plats anger vad ni behöver göra för att få delta.",
+              "fi": "Boka en plats kertoo, mitä osallistuminen edellyttää."
+            },
+            "notSure": {
+              "sv": "Boka en plats anger vad ni behöver göra för att få delta.",
+              "fi": "Boka en plats kertoo, mitä osallistuminen edellyttää."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med exemplet.",
+              "fi": "Tarkista lähteen tiedot ja vertaa malliin."
+            },
+            "specific": {
+              "b": {
+                "sv": "Budgeten är 25 kr. Enligt anslaget är evenemanget som passar gratis.",
+                "fi": "Budjetti on 25 kr. Ilmoituksen mukaan sopiva tapahtuma on maksuton."
+              },
+              "c": {
+                "sv": "Aktiviteten är gratis och du måste ändå boka en plats.",
+                "fi": "Tapahtuma on maksuton, mutta paikka on silti varattava."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "A · Klädbyte (byte av jackor) · 3 juni kl. 14.00. Gratis. Boka en plats. I rummet vid parken.",
+            "fi": "A · Klädbyte (takkien vaihtotapahtuma) · 3 juni kl. 14.00. Gratis. Boka en plats. I rummet vid parken."
+          }
+        },
+        "ex.keeping-in-touch.exit-primary-visit-proposal": {
+          "instruction": {
+            "sv": "Skriv ett nytt meddelande på svenska där du föreslår evenemanget. Ange datum och tid.",
+            "fi": "Ehdota tapahtumaa uudessa ruotsinkielisessä viestissä. Ilmoita päivämäärä ja kellonaika."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Dagen och klockslaget i förslaget bedöms var för sig.",
+              "fi": "Ehdotettu päivä ja kellonaika arvioidaan erikseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med exemplet och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa malliin ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Kan vi ses 3 juni kl. 12.00?": {
+                "sv": "Du har valt rätt dag. Välj ett klockslag som fungerar med villkoren.",
+                "fi": "Päivä on oikein. Käytä kellonaikaa, joka täyttää ehdot."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Besök som passar · byte av jackor · 3 juni kl. 14.00.",
+            "fi": "Sopiva käynti · takkien vaihtotapahtuma · 3. kesäkuuta klo 14.00."
+          }
+        },
+        "ex.keeping-in-touch.exit-parallel-visit-select": {
+          "instruction": {
+            "sv": "Vilket evenemang passar din väns tider och budget?",
+            "fi": "Mikä tapahtuma sopii ystäväsi aikatauluun ja budjettiin?"
+          },
+          "choices": {
+            "c": {
+              "sv": "Ingetdera",
+              "fi": "Ei kumpikaan"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Gratisevenemanget passar både tiden och budgeten.",
+              "fi": "Maksuton tapahtuma sopii sekä aikatauluun että budjettiin."
+            },
+            "notSure": {
+              "sv": "Gratisevenemanget passar både tiden och budgeten.",
+              "fi": "Maksuton tapahtuma sopii sekä aikatauluun että budjettiin."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med exemplet.",
+              "fi": "Tarkista lähteen tiedot ja vertaa malliin."
+            },
+            "specific": {
+              "b": {
+                "sv": "18.00 är för sent och 50 kr överskrider gränsen på 25 kr.",
+                "fi": "18.00 on liian myöhään, ja 50 kr ylittää 25 kr:n budjetin."
+              },
+              "c": {
+                "sv": "Alternativ A är gratis och passar inom tidsramen.",
+                "fi": "Vaihtoehto A on maksuton ja sopii aikatauluun."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Din vän måste gå senast kl. 17.00 och kan betala högst 25 kr.\nA · Spelträff (träff för att spela) · 2 maj kl. 16.00. Gratis. Boka en plats. I rummet utanför stationen.\nB · 2 maj kl. 18.00. Kostar 50 kr.",
+            "fi": "Ystäväsi täytyy lähteä viimeistään klo 17.00, ja hän voi maksaa enintään 25 kr.\nA · Spelträff (pelitapaaminen) · 2 maj kl. 16.00. Gratis. Boka en plats. I rummet utanför stationen.\nB · 2 maj kl. 18.00. Kostar 50 kr."
+          }
+        },
+        "ex.keeping-in-touch.exit-parallel-visit-rule": {
+          "instruction": {
+            "sv": "Vad måste ni göra före det besök som fungerar?",
+            "fi": "Mitä pitää tehdä ennen sopivaa käyntiä?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Boka en plats",
+              "fi": "Varaa paikka"
+            },
+            "c": {
+              "sv": "Gå dit utan bokning",
+              "fi": "Mene ilman varausta"
+            },
+            "b": {
+              "sv": "Betala 25 kr",
+              "fi": "Maksa 25 kr"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Boka en plats anger vad ni behöver göra för att få delta.",
+              "fi": "Boka en plats kertoo, mitä osallistuminen edellyttää."
+            },
+            "notSure": {
+              "sv": "Boka en plats anger vad ni behöver göra för att få delta.",
+              "fi": "Boka en plats kertoo, mitä osallistuminen edellyttää."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med exemplet.",
+              "fi": "Tarkista lähteen tiedot ja vertaa malliin."
+            },
+            "specific": {
+              "b": {
+                "sv": "Budgeten är 25 kr. Enligt anslaget är evenemanget som passar gratis.",
+                "fi": "Budjetti on 25 kr. Ilmoituksen mukaan sopiva tapahtuma on maksuton."
+              },
+              "c": {
+                "sv": "Aktiviteten är gratis och du måste ändå boka en plats.",
+                "fi": "Tapahtuma on maksuton, mutta paikka on silti varattava."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "A · Spelträff (träff för att spela) · 2 maj kl. 16.00. Gratis. Boka en plats. I rummet utanför stationen.",
+            "fi": "A · Spelträff (pelitapaaminen) · 2 maj kl. 16.00. Gratis. Boka en plats. I rummet utanför stationen."
+          }
+        },
+        "ex.keeping-in-touch.exit-parallel-visit-proposal": {
+          "instruction": {
+            "sv": "Skriv ett nytt meddelande på svenska där du föreslår evenemanget. Ange datum och tid.",
+            "fi": "Ehdota tapahtumaa uudessa ruotsinkielisessä viestissä. Ilmoita päivämäärä ja kellonaika."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Dagen och klockslaget i förslaget bedöms var för sig.",
+              "fi": "Ehdotettu päivä ja kellonaika arvioidaan erikseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med exemplet och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa malliin ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Kan vi ses 2 maj kl. 18.00?": {
+                "sv": "Du har valt rätt dag. Välj ett klockslag som fungerar med villkoren.",
+                "fi": "Päivä on oikein. Käytä kellonaikaa, joka täyttää ehdot."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Besök som passar · spelträff · 2 maj kl. 16.00.",
+            "fi": "Sopiva käynti · pelitapaaminen · 2. toukokuuta klo 16.00."
+          }
+        },
+        "ex.keeping-in-touch.exit-primary-service": {
+          "instruction": {
+            "sv": "Vilken linje kommer fram i tid?",
+            "fi": "Millä linjalla pääset perille ajoissa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Linje 4 kommer fram 13.40.",
+              "fi": "Linja 4 saapuu klo 13.40."
+            },
+            "notSure": {
+              "sv": "Linje 4 kommer fram 13.40.",
+              "fi": "Linja 4 saapuu klo 13.40."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med exemplet.",
+              "fi": "Tarkista lähteen tiedot ja vertaa malliin."
+            },
+            "specific": {
+              "b": {
+                "sv": "Linje 7 kommer fram för sent, 14.10.",
+                "fi": "Linja 7 saapuu liian myöhään, klo 14.10."
+              },
+              "c": {
+                "sv": "Linje 4 kommer fram i tid.",
+                "fi": "Linja 4 saapuu ajoissa."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Framme vid parken före kl. 14.00.\nLinje 4 · Avgång 13.20 · Ankomst 13.40.\nLinje 7 · Avgång 13.35 · Ankomst 14.10.",
+            "fi": "Ole perillä puistossa ennen klo 14.00.\nLinje 4 · Avgång 13.20 · Ankomst 13.40.\nLinje 7 · Avgång 13.35 · Ankomst 14.10."
+          },
+          "choices": {
+            "c": {
+              "sv": "Ingetdera",
+              "fi": "Ei kumpikaan"
+            }
+          }
+        },
+        "ex.keeping-in-touch.exit-primary-meeting-question": {
+          "instruction": {
+            "sv": "Ni ska ses före evenemanget och mötesplatsen är okänd. Ställ en fråga på svenska för att ta reda på den.",
+            "fi": "Tapaatte ennen tapahtumaa. Et tiedä tapaamispaikkaa. Selvitä paikka kysymällä ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nu kan vännen berätta var ni ska ses.",
+              "fi": "Nyt ystävä voi kertoa tapaamispaikan."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med exemplet och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa malliin ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "När ska vi ses?": {
+                "sv": "Frågan gäller tiden. Fråga i stället efter platsen.",
+                "fi": "Kysyit aikaa. Kysy, missä tapaatte."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Du ska åka med linje 4. Din vän har ännu inte sagt var ni ska träffas före besöket.",
+            "fi": "Aiot kulkea linjalla 4. Ystäväsi ei ole kertonut, missä tapaatte ennen käyntiä."
+          }
+        },
+        "ex.keeping-in-touch.exit-primary-meeting-read": {
+          "instruction": {
+            "sv": "Var säger vännen att ni ska ses?",
+            "fi": "Missä ystäväsi mukaan tapaatte?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Vid busshållplatsen",
+              "fi": "Bussipysäkillä"
+            },
+            "b": {
+              "sv": "Utanför stationen",
+              "fi": "Aseman ulkopuolella"
+            },
+            "c": {
+              "sv": "Vid evenemangsrummet",
+              "fi": "Tapahtumatilan luona"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Uttrycket vid hållplatsen anger att ni ska ses vid själva hållplatsen.",
+              "fi": "Vid hållplatsen tarkoittaa pysäkin luona."
+            },
+            "notSure": {
+              "sv": "Uttrycket vid hållplatsen anger att ni ska ses vid själva hållplatsen.",
+              "fi": "Vid hållplatsen tarkoittaa pysäkin luona."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med exemplet.",
+              "fi": "Tarkista lähteen tiedot ja vertaa malliin."
+            },
+            "specific": {
+              "b": {
+                "sv": "Vännen anger hållplatsen i sitt svar.",
+                "fi": "Ystävä kertoo vastauksessaan, että tapaatte pysäkillä."
+              },
+              "c": {
+                "sv": "Mötesplatsen och lokalen för evenemanget är två olika platser.",
+                "fi": "Tapaamispaikka ja tapahtumatila ovat eri paikkoja."
+              }
+            }
+          }
+        },
+        "ex.keeping-in-touch.exit-parallel-service": {
+          "instruction": {
+            "sv": "Vilken linje kommer fram i tid?",
+            "fi": "Millä linjalla pääset perille ajoissa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Linje 2 kommer fram 15.45.",
+              "fi": "Linja 2 saapuu klo 15.45."
+            },
+            "notSure": {
+              "sv": "Linje 2 kommer fram 15.45.",
+              "fi": "Linja 2 saapuu klo 15.45."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med exemplet.",
+              "fi": "Tarkista lähteen tiedot ja vertaa malliin."
+            },
+            "specific": {
+              "b": {
+                "sv": "Linje 3 kommer fram för sent, 16.10.",
+                "fi": "Linja 3 saapuu liian myöhään, klo 16.10."
+              },
+              "c": {
+                "sv": "Linje 2 kommer fram i tid.",
+                "fi": "Linja 2 saapuu ajoissa."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Framme vid stationen före kl. 16.00.\nLinje 2 · Avgång 15.20 · Ankomst 15.45.\nLinje 3 · Avgång 15.40 · Ankomst 16.10.",
+            "fi": "Ole perillä asemalla ennen klo 16.00.\nLinje 2 · Avgång 15.20 · Ankomst 15.45.\nLinje 3 · Avgång 15.40 · Ankomst 16.10."
+          },
+          "choices": {
+            "c": {
+              "sv": "Ingetdera",
+              "fi": "Ei kumpikaan"
+            }
+          }
+        },
+        "ex.keeping-in-touch.exit-parallel-meeting-question": {
+          "instruction": {
+            "sv": "Ni ska ses före evenemanget och mötesplatsen är okänd. Ställ en fråga på svenska för att ta reda på den.",
+            "fi": "Tapaatte ennen tapahtumaa. Et tiedä tapaamispaikkaa. Selvitä paikka kysymällä ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nu kan vännen berätta var ni ska ses.",
+              "fi": "Nyt ystävä voi kertoa tapaamispaikan."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med exemplet och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa malliin ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "När ska vi ses?": {
+                "sv": "Frågan gäller tiden. Fråga i stället efter platsen.",
+                "fi": "Kysyit aikaa. Kysy, missä tapaatte."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Du ska åka med linje 2. Din vän har ännu inte sagt var ni ska träffas före besöket.",
+            "fi": "Aiot kulkea linjalla 2. Ystäväsi ei ole kertonut, missä tapaatte ennen käyntiä."
+          }
+        },
+        "ex.keeping-in-touch.exit-parallel-meeting-read": {
+          "instruction": {
+            "sv": "Var säger vännen att ni ska ses?",
+            "fi": "Missä ystäväsi mukaan tapaatte?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Vid busshållplatsen",
+              "fi": "Bussipysäkillä"
+            },
+            "b": {
+              "sv": "Utanför stationen",
+              "fi": "Aseman ulkopuolella"
+            },
+            "c": {
+              "sv": "Vid evenemangsrummet",
+              "fi": "Tapahtumatilan luona"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Utanför stationen anger att ni ska ses utomhus vid stationen.",
+              "fi": "Utanför stationen tarkoittaa aseman ulkopuolella."
+            },
+            "notSure": {
+              "sv": "Utanför stationen anger att ni ska ses utomhus vid stationen.",
+              "fi": "Utanför stationen tarkoittaa aseman ulkopuolella."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med exemplet.",
+              "fi": "Tarkista lähteen tiedot ja vertaa malliin."
+            },
+            "specific": {
+              "a": {
+                "sv": "I svaret står det att ni ska ses utanför stationen.",
+                "fi": "Vastauksen mukaan tapaatte aseman ulkopuolella."
+              },
+              "c": {
+                "sv": "Ni ses utanför stationen. Det är en annan plats än lokalen för evenemanget.",
+                "fi": "Tapaatte aseman ulkopuolella, eri paikassa kuin missä tapahtuma järjestetään."
+              }
+            }
+          }
+        },
+        "ex.keeping-in-touch.exit-primary-booking-update": {
+          "instruction": {
+            "sv": "Skriv två korta rader på svenska. Meddela först att bokningen är klar. Berätta sedan var och när ni ska ses.",
+            "fi": "Kirjoita kaksi lyhyttä riviä ruotsiksi. Kerro ensin, että varaus on tehty. Kerro sitten, missä ja milloin tapaatte."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Bokning, mötesplats och tid bedöms var för sig.",
+              "fi": "Varaus, tapaamispaikka ja kellonaika arvioidaan erikseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med exemplet och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa malliin ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Jag bokar en plats nu.": {
+                "sv": "Bokar … nu innebär att du håller på att boka. Säg att bokningen redan är klar.",
+                "fi": "Bokar … nu tarkoittaa, että varaus on vasta tekeillä. Kerro, että se on jo tehty."
+              },
+              "Vi ses utanför stationen kl. 13.45.": {
+                "sv": "Tiden stämmer. Ni ska ses vid hållplatsen.",
+                "fi": "Kellonaika on oikein. Tapaatte pysäkin luona."
+              },
+              "Vi ses vid hållplatsen kl. 13.50.": {
+                "sv": "Platsen stämmer. Ni kom överens om 13.45.",
+                "fi": "Paikka on oikein. Sovittu kellonaika on 13.45."
+              },
+              "Vi ses vid parken kl. 13.45.": {
+                "sv": "Tiden stämmer. Före besöket ses ni vid hållplatsen.",
+                "fi": "Kellonaika on oikein. Tapaatte ennen käyntiä pysäkin luona."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Bekräftat · bokningen är klar. Träff vid hållplatsen kl. 13.45.",
+            "fi": "Vahvistetut tiedot · varaus on tehty. Tavataan bussipysäkillä klo 13.45."
+          }
+        },
+        "ex.keeping-in-touch.exit-primary-time-first": {
+          "instruction": {
+            "sv": "Skriv ett separat meddelande på svenska om en annan person. Börja med hela tidsuttrycket.",
+            "fi": "Kirjoita toisesta henkilöstä erillinen viesti ruotsiksi. Aloita koko ajanilmauksella."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Uppgifterna och ordföljden med tiden först bedöms var för sig.",
+              "fi": "Tiedot ja ajanilmauksella alkavan lauseen sanajärjestys arvioidaan erikseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med exemplet och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa malliin ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Klockan 13.45 väntar Lo vid hållplatsen.": {
+                "sv": "Ordföljden stämmer. Använd den nya tiden 13.50.",
+                "fi": "Sanajärjestys on oikein. Käytä uutta kellonaikaa 13.50."
+              }
+            },
+            "near": {
+              "Klockan 13.50 Lo väntar vid hållplatsen.": {
+                "sv": "Sätt det böjda verbet direkt efter hela tidsuttrycket och därefter subjektet.",
+                "fi": "Sijoita taipuva verbi heti koko ajanilmauksen jälkeen ja vasta sitten subjekti."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Lo väntar vid hållplatsen kl. 13.50. Det tidigare gruppmötet har en annan tid.",
+            "fi": "Lo odottaa bussipysäkillä klo 13.50. Aiemmalla ryhmätapaamisella on eri kellonaika."
+          }
+        },
+        "ex.keeping-in-touch.exit-parallel-booking-update": {
+          "instruction": {
+            "sv": "Skriv två korta rader på svenska. Meddela först att bokningen är klar. Berätta sedan var och när ni ska ses.",
+            "fi": "Kirjoita kaksi lyhyttä riviä ruotsiksi. Kerro ensin, että varaus on tehty. Kerro sitten, missä ja milloin tapaatte."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Bokning, mötesplats och tid bedöms var för sig.",
+              "fi": "Varaus, tapaamispaikka ja kellonaika arvioidaan erikseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med exemplet och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa malliin ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Jag bokar en plats nu.": {
+                "sv": "Bokar … nu innebär att du håller på att boka. Säg att bokningen redan är klar.",
+                "fi": "Bokar … nu tarkoittaa, että varaus on vasta tekeillä. Kerro, että se on jo tehty."
+              },
+              "Vi ses vid hållplatsen kl. 15.50.": {
+                "sv": "Tiden stämmer. Ni ska ses utanför stationen.",
+                "fi": "Kellonaika on oikein. Tapaatte aseman ulkopuolella."
+              },
+              "Vi ses utanför stationen kl. 15.55.": {
+                "sv": "Platsen stämmer. Ni kom överens om 15.50.",
+                "fi": "Paikka on oikein. Sovittu kellonaika on 15.50."
+              },
+              "Vi ses i rummet kl. 15.50.": {
+                "sv": "Tiden stämmer. Före besöket ses ni utanför stationen.",
+                "fi": "Kellonaika on oikein. Tapaatte ennen käyntiä aseman ulkopuolella."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Bekräftat · bokningen är klar. Träff utanför stationen kl. 15.50.",
+            "fi": "Vahvistetut tiedot · varaus on tehty. Tavataan aseman ulkopuolella klo 15.50."
+          }
+        },
+        "ex.keeping-in-touch.exit-parallel-time-first": {
+          "instruction": {
+            "sv": "Skriv ett separat meddelande på svenska om en annan person. Börja med hela tidsuttrycket.",
+            "fi": "Kirjoita toisesta henkilöstä erillinen viesti ruotsiksi. Aloita koko ajanilmauksella."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Uppgifterna och ordföljden med tiden först bedöms var för sig.",
+              "fi": "Tiedot ja ajanilmauksella alkavan lauseen sanajärjestys arvioidaan erikseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med exemplet och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa malliin ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Klockan 15.50 väntar Liv utanför stationen.": {
+                "sv": "Ordföljden stämmer. Använd den nya tiden 15.55.",
+                "fi": "Sanajärjestys on oikein. Käytä uutta kellonaikaa 15.55."
+              }
+            },
+            "near": {
+              "Klockan 15.55 Liv väntar utanför stationen.": {
+                "sv": "Sätt det böjda verbet direkt efter hela tidsuttrycket och därefter subjektet.",
+                "fi": "Sijoita taipuva verbi heti koko ajanilmauksen jälkeen ja vasta sitten subjekti."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Liv väntar utanför stationen kl. 15.55. Det tidigare gruppmötet har en annan tid.",
+            "fi": "Liv odottaa aseman ulkopuolella klo 15.55. Aiemmalla ryhmätapaamisella on eri kellonaika."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.keeping-in-touch.extension-plan-change": {
+          "heading": {
+            "sv": "Föreslå ett alternativ i chatten",
+            "fi": "Ehdota vaihtoehtoa chatissa"
+          },
+          "instruction": {
+            "sv": "Föreslå tiden som fungerar. Läs din väns svar när det visas.",
+            "fi": "Ehdota sopivaa ajankohtaa. Lue ystäväsi vastaus, kun se tulee näkyviin."
+          },
+          "routes": {
+            "extension-primary": {
+              "sv": "Första varianten",
+              "fi": "Ensimmäinen versio"
+            },
+            "extension-parallel": {
+              "sv": "Alternativ variant",
+              "fi": "Vaihtoehtoinen versio"
+            }
+          },
+          "repairs": {
+            "ex.keeping-in-touch.exit-primary-opener-reply": {
+              "sv": "Svaret gäller förslaget om lördag kl. 16.00.",
+              "fi": "Vastaus koskee ehdotusta lauantaina klo 16.00."
+            },
+            "ex.keeping-in-touch.exit-parallel-opener-reply": {
+              "sv": "Svaret gäller förslaget om fredag kl. 18.00.",
+              "fi": "Vastaus koskee ehdotusta perjantaina klo 18.00."
+            }
+          },
+          "repairLabels": {
+            "ex.keeping-in-touch.exit-primary-opener-reply": {
+              "sv": "tiden som fungerar",
+              "fi": "sopivasta ajankohdasta"
+            },
+            "ex.keeping-in-touch.exit-parallel-opener-reply": {
+              "sv": "tiden som fungerar",
+              "fi": "sopivasta ajankohdasta"
+            }
+          },
+          "facts": {
+            "ex.keeping-in-touch.exit-primary-opener-proposal": {
+              "sv": "Vän: Ja, gärna!",
+              "fi": "Ystävä: Ja, gärna!"
+            },
+            "ex.keeping-in-touch.exit-parallel-opener-proposal": {
+              "sv": "Vän: Kanske, jag svarar i kväll.",
+              "fi": "Ystävä: Kanske, jag svarar i kväll."
+            }
+          }
+        },
+        "step.keeping-in-touch.extension-workable-visit": {
+          "heading": {
+            "sv": "Välj ett besök som fungerar",
+            "fi": "Valitse sopiva käynti"
+          },
+          "instruction": {
+            "sv": "Föreslå ett besök utifrån datum, budget och tillträdesvillkor.",
+            "fi": "Ehdota käyntiä päivämäärän, budjetin ja pääsyehtojen perusteella."
+          },
+          "routes": {
+            "extension-primary": {
+              "sv": "Första varianten",
+              "fi": "Ensimmäinen versio"
+            },
+            "extension-parallel": {
+              "sv": "Alternativ variant",
+              "fi": "Vaihtoehtoinen versio"
+            }
+          },
+          "repairs": {
+            "ex.keeping-in-touch.exit-primary-visit-rule": {
+              "sv": "Välj det kostnadsfria jackbytet den 3 juni kl. 14.00.",
+              "fi": "Valitse ilmainen takkivaihto 3. kesäkuuta klo 14.00."
+            },
+            "ex.keeping-in-touch.exit-parallel-visit-rule": {
+              "sv": "Välj den kostnadsfria spelträffen den 2 maj kl. 16.00.",
+              "fi": "Valitse ilmainen pelitapaaminen 2. toukokuuta klo 16.00."
+            }
+          },
+          "repairLabels": {
+            "ex.keeping-in-touch.exit-primary-visit-rule": {
+              "sv": "evenemang A",
+              "fi": "tapahtumasta A"
+            },
+            "ex.keeping-in-touch.exit-parallel-visit-rule": {
+              "sv": "evenemang A",
+              "fi": "tapahtumasta A"
+            }
+          }
+        },
+        "step.keeping-in-touch.extension-missing-meeting-point": {
+          "heading": {
+            "sv": "Välj rätt linje och fråga om mötesplatsen",
+            "fi": "Valitse sopiva linja ja kysy tapaamispaikkaa"
+          },
+          "instruction": {
+            "sv": "Välj en avgång och fråga var ni ska vänta. Läs svaret när det visas.",
+            "fi": "Valitse vuoro ja kysy, missä odotatte. Lue vastaus, kun se tulee näkyviin."
+          },
+          "routes": {
+            "extension-primary": {
+              "sv": "Första varianten",
+              "fi": "Ensimmäinen versio"
+            },
+            "extension-parallel": {
+              "sv": "Alternativ variant",
+              "fi": "Vaihtoehtoinen versio"
+            }
+          },
+          "repairs": {
+            "ex.keeping-in-touch.exit-primary-meeting-question": {
+              "sv": "Ta linje 4. Den är framme vid parken kl. 13.40.",
+              "fi": "Valitse linja 4. Se saapuu puiston luo klo 13.40."
+            },
+            "ex.keeping-in-touch.exit-parallel-meeting-question": {
+              "sv": "Ta linje 2. Den är framme vid stationen kl. 15.45.",
+              "fi": "Valitse linja 2. Se saapuu asemalle klo 15.45."
+            }
+          },
+          "repairLabels": {
+            "ex.keeping-in-touch.exit-primary-meeting-question": {
+              "sv": "linje 4",
+              "fi": "linjalla 4"
+            },
+            "ex.keeping-in-touch.exit-parallel-meeting-question": {
+              "sv": "linje 2",
+              "fi": "linjalla 2"
+            }
+          },
+          "facts": {
+            "ex.keeping-in-touch.exit-primary-meeting-question": {
+              "sv": "Vän: Vänta vid hållplatsen.",
+              "fi": "Ystävä: Vänta vid hållplatsen."
+            },
+            "ex.keeping-in-touch.exit-parallel-meeting-question": {
+              "sv": "Vän: Vänta utanför stationen.",
+              "fi": "Ystävä: Vänta utanför stationen."
+            }
+          }
+        },
+        "step.keeping-in-touch.extension-two-line-update": {
+          "heading": {
+            "sv": "Skicka två rader till gruppen",
+            "fi": "Lähetä ryhmälle kaksirivinen viesti"
+          },
+          "instruction": {
+            "sv": "Meddela bokningsläget och var och när ni ska ses. Använd sedan nya uppgifter i ordföljdsuppgiften.",
+            "fi": "Kerro varaustilanne sekä tapaamispaikka ja -aika. Tee sitten sanajärjestystehtävä uusien tietojen pohjalta."
+          },
+          "routes": {
+            "extension-primary": {
+              "sv": "Första varianten",
+              "fi": "Ensimmäinen versio"
+            },
+            "extension-parallel": {
+              "sv": "Alternativ variant",
+              "fi": "Vaihtoehtoinen versio"
+            }
+          }
+        }
+      },
+      "blocks": {}
+    }
+  },
+  "references": {
+    "step.keeping-in-touch.group-dom": {
+      "title": {
+        "sv": "De, dem och dom",
+        "fi": "De, dem ja dom"
+      }
+    }
+  },
+  "unitTitle": {
+    "sv": "Vänner och digital vardag",
+    "fi": "Ystävät ja digiarjen viestit"
+  },
+  "completion": {
+    "heading": {
+      "sv": "A1-fortsättningen i svenska är klar",
+      "fi": "Ruotsin A1-jatko on suoritettu"
+    },
+    "body": {
+      "sv": "Här ser du vad du visade under den skriftliga avslutningen.",
+      "fi": "Tästä näet, mitä osoitit kirjallisissa lopputehtävissä."
+    }
+  },
+  "report": {
+    "extension-visit-choice": {
+      "sv": "Välj ett besök som passar budgeten och tiden",
+      "fi": "Valitse budjettiin ja aikatauluun sopiva käynti"
+    },
+    "extension-visit-access": {
+      "sv": "Ta reda på vad som måste bokas",
+      "fi": "Selvitä varausvaatimus"
+    },
+    "extension-visit-proposal": {
+      "sv": "Föreslå en dag och en tid som fungerar",
+      "fi": "Ehdota sopivaa päivää ja kellonaikaa"
+    },
+    "extension-service": {
+      "sv": "Välj en linje som är framme i tid",
+      "fi": "Valitse ajoissa perille saapuva linja"
+    },
+    "extension-meeting-question": {
+      "sv": "Fråga efter mötesplatsen",
+      "fi": "Kysy puuttuva tapaamispaikka"
+    },
+    "extension-meeting-read": {
+      "sv": "Läs var ni ska ses före besöket",
+      "fi": "Lue, missä tapaatte ennen käyntiä"
+    },
+    "extension-booking-update/Booking": {
+      "sv": "Berätta att bokningen är klar",
+      "fi": "Kerro, että varaus on tehty"
+    },
+    "extension-booking-update/Place": {
+      "sv": "Förmedla den överenskomna mötesplatsen",
+      "fi": "Välitä sovittu tapaamispaikka"
+    },
+    "extension-booking-update/Time": {
+      "sv": "Förmedla den överenskomna mötestiden",
+      "fi": "Välitä sovittu tapaamisaika"
+    },
+    "extension-time-first/Time first": {
+      "sv": "Börja meningen med tiden och sätt verbet direkt efter",
+      "fi": "Aloita lause ajan ilmauksella ja sijoita verbi sen jälkeen"
+    }
+  }
+}

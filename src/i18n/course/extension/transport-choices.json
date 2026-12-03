@@ -1,0 +1,1754 @@
+{
+  "editorialStatus": "needs_review",
+  "lessons": {
+    "lesson.transport-choices.choose-transport": {
+      "title": {
+        "sv": "Välj hur du reser",
+        "fi": "Valitse kulkutapa"
+      },
+      "objective": {
+        "sv": "Berätta för en vän hur du och en annan person ska ta er fram.",
+        "fi": "Kerro ystävälle, miten sinä ja toinen henkilö aiotte kulkea."
+      },
+      "completion": {
+        "sv": "Du övade på att berätta om resor till fots, med buss och med tåg.",
+        "fi": "Harjoittelit kertomaan, kuljetaanko jalan, bussilla vai junalla."
+      },
+      "blocks": {
+        "step.transport-choices.transport-models": {
+          "explanation": {
+            "text": {
+              "sv": "Använd **gå** när du tar dig fram till fots och **åka** när du reser med ett fordon. **Åker** är presens. Efter **ska** använder du grundformen **åka** eller **gå**. I **åka buss** och **åka tåg** behövs ingen artikel. Som vanliga substantiv har **en buss** och **ett tåg** fortfarande artikel.",
+              "fi": "Käytä verbiä **gå**, kun menet jalan, ja verbiä **åka**, kun kuljet ajoneuvolla. **Åker** on preesens. Verbin **ska** jälkeen käytetään perusmuotoa **åka** tai **gå**. Ilmauksissa **åka buss** ja **åka tåg** ei ole artikkelia. Tavallisina substantiiveina **en buss** ja **ett tåg** käyttävät edelleen artikkelia."
+            }
+          },
+          "example-jag-gar-hem": {
+            "translation": {
+              "sv": "Jag går hem.",
+              "fi": "Kävelen kotiin."
+            }
+          },
+          "example-vi-aker-buss-till-centrum": {
+            "translation": {
+              "sv": "Vi ska med buss till centrum.",
+              "fi": "Menemme bussilla keskustaan."
+            }
+          },
+          "example-jag-ska-aka-buss": {
+            "translation": {
+              "sv": "Jag tar bussen.",
+              "fi": "Menen bussilla."
+            }
+          },
+          "example-en-buss-ett-tag-en-cykel": {
+            "translation": {
+              "sv": "En buss, ett tåg, en cykel.",
+              "fi": "Bussi, juna, pyörä."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.transport-choices.transport-choice": {
+          "instruction": {
+            "sv": "Vem ska gå till fots?",
+            "fi": "Kuka lähtee jalan?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Mira säger att hon går hem.",
+              "fi": "Mira kertoo kävelevänsä kotiin."
+            },
+            "notSure": {
+              "sv": "Mira säger att hon går hem.",
+              "fi": "Mira kertoo kävelevänsä kotiin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Liv planerar att resa med tåg.",
+                "fi": "Liv aikoo matkustaa junalla."
+              },
+              "c": {
+                "sv": "Noor planerar att resa med buss.",
+                "fi": "Noor aikoo matkustaa bussilla."
+              }
+            }
+          }
+        },
+        "ex.transport-choices.transport-words": {
+          "instruction": {
+            "sv": "Matcha fordonsetiketterna.",
+            "fi": "Täsmäävät ajoneuvon etiketteihin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paren är lösta.",
+              "fi": "Parit on ratkaistu."
+            },
+            "notSure": {
+              "sv": "Matcha varje svenskt uttryck med dess innebörd.",
+              "fi": "Sopikaa yhteen jokaisen ruotsalaisen ilmaisun merkityksen kanssa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "pairs": {
+            "p0": {
+              "rightText": {
+                "sv": "en buss",
+                "fi": "bussi"
+              },
+              "feedback": {
+                "sv": "en buss – en buss",
+                "fi": "Bussit – bussi"
+              },
+              "confirmation": {
+                "sv": "en buss – en buss",
+                "fi": "Bussit – bussi"
+              }
+            },
+            "p1": {
+              "rightText": {
+                "sv": "ett tåg",
+                "fi": "juna"
+              },
+              "feedback": {
+                "sv": "ett tåg – ett tåg",
+                "fi": "ett tåg – juna"
+              },
+              "confirmation": {
+                "sv": "ett tåg – ett tåg",
+                "fi": "ett tåg – juna"
+              }
+            },
+            "p2": {
+              "rightText": {
+                "sv": "en cykel",
+                "fi": "polkupyörä"
+              },
+              "feedback": {
+                "sv": "en cykel – en cykel",
+                "fi": "en cykel – pyörä"
+              },
+              "confirmation": {
+                "sv": "en cykel – en cykel",
+                "fi": "en cykel – pyörä"
+              }
+            }
+          }
+        },
+        "ex.transport-choices.transport-train-build": {
+          "instruction": {
+            "sv": "Bygga planen “I’ m som går med tåg till Lund.",
+            "fi": "Rakenna suunnitelma “I’ m junalla Lundöön."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "cue": {
+            "english": "I’m going by train to Lund",
+            "finnish": "Aion matkustaa junalla Lundiin.",
+            "instructionEnglish": "Build the plan the cue."
+          },
+          "cueInstruction": {
+            "sv": "Bygg meningen om din plan.",
+            "fi": "Muodosta aikomustasi kuvaava lause."
+          }
+        },
+        "ex.transport-choices.transport-bus-label": {
+          "instruction": {
+            "sv": "Skriv den vanliga svenska etiketten “a bus”, inklusive artikeln.",
+            "fi": "Kirjoita tavalliseen ruotsalaiseen etikettiin “a bus” mukaan lukien artikkeli."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den vanliga etiketten är en buss.",
+              "fi": "Tavallinen merkintä on busseissa."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "a bus",
+            "finnish": "bussi",
+            "instructionEnglish": "Write the ordinary Swedish label the cue, including the article."
+          },
+          "cueInstruction": {
+            "sv": "Skriv den vanliga svenska etiketten med obestämd artikel.",
+            "fi": "Kirjoita tavallinen nimilappu ruotsiksi. Lisää epämääräinen artikkeli."
+          }
+        },
+        "ex.transport-choices.transport-train-label": {
+          "instruction": {
+            "sv": "Skriv den vanliga svenska etiketten “a train”, inklusive artikeln.",
+            "fi": "Kirjoita tavalliseen ruotsalaiseen etikettiin “a train” mukaan lukien artikkeli."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den vanliga etiketten är ett tåg.",
+              "fi": "Tavallinen merkintä on ett tåg."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "a train",
+            "finnish": "juna",
+            "instructionEnglish": "Write the ordinary Swedish label the cue, including the article."
+          },
+          "cueInstruction": {
+            "sv": "Skriv den vanliga svenska etiketten med obestämd artikel.",
+            "fi": "Kirjoita tavallinen nimilappu ruotsiksi. Lisää epämääräinen artikkeli."
+          }
+        },
+        "ex.transport-choices.transport-foot-plan": {
+          "instruction": {
+            "sv": "Säg “I’ m kommer att gå hem.",
+            "fi": "Sano “I’ m menossa kävellä kotiin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Efter ska använda gå.",
+              "fi": "Skan käytön jälkeen gå."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "I’m going to walk home",
+            "finnish": "Aion kävellä kotiin.",
+            "instructionEnglish": "Say the cue."
+          },
+          "cueInstruction": {
+            "sv": "Säg vad du ska göra på svenska.",
+            "fi": "Kerro ruotsiksi, mitä aiot tehdä."
+          }
+        },
+        "ex.transport-choices.transport-plan": {
+          "instruction": {
+            "sv": "I morgon åker du med buss. Liv går hem. Meddelande en vän om **din egen** planerade resor.",
+            "fi": "Huomenna menet bussilla, Liv kävelee kotiin ja viestitä ystävälle omista ** suunnitelmistasi matkustaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Meddelandet ger dina egna transportmedel. Att ta bussen fungerar också i detta sammanhang.",
+              "fi": "Viesti antaa oman matkustusvälineen. Bussilla matkustaminen toimii myös tässä yhteydessä."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Liv ska åka buss.": {
+                "sv": "Berätta för din vän om din egen plan.",
+                "fi": "Kerro ystävällesi suunnitelmastasi."
+              },
+              "Jag ska gå hem.": {
+                "sv": "Din plan är att ta bussen.",
+                "fi": "Sinä olet matkustaja, ja sinun on tarkoitus mennä bussilla."
+              }
+            }
+          }
+        },
+        "ex.transport-choices.transport-present-verb": {
+          "instruction": {
+            "sv": "Du och din vän reser med buss nu. Skriv “We’ re går med buss med den nuvarande formen av åka.",
+            "fi": "Sinä ja ystäväsi matkustatte nyt bussilla. Kirjoittakaa “We’ ja jatkakaa linja-autolla nykyisellä åkalla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Åker är den nuvarande formen.",
+              "fi": "Åker on nykymuoto."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Vi åka buss.": {
+                "sv": "Använd åker för nuet här.",
+                "fi": "Käytä åkeria lahjaksi täällä."
+              }
+            }
+          },
+          "cue": {
+            "english": "We’re going by bus",
+            "finnish": "Kuljemme bussilla.",
+            "instructionEnglish": "You and your friend are travelling by bus now. Write the cue with the present form of åka."
+          },
+          "cueInstruction": {
+            "sv": "Du och din vän sitter på bussen just nu. Skriv meningen i presens med **åka**.",
+            "fi": "Sinä ja ystäväsi olette nyt bussissa. Kirjoita lause preesensissä ja käytä verbiä **åka**."
+          }
+        }
+      },
+      "senses": {
+        "step.transport-choices.transport-models": {
+          "[\"sv-aka-c256d1f5\",\"åka\",\"to go by transport; ride\"]": {
+            "sv": "åka med ett färdmedel",
+            "fi": "kulkea jollakin kulkuneuvolla"
+          },
+          "[\"sv-aka-c256d1f5\",\"åker\",\"to go by transport; ride\"]": {
+            "sv": "åka med ett färdmedel",
+            "fi": "kulkea jollakin kulkuneuvolla"
+          },
+          "[\"sv-buss-8c61d3e5\",\"en buss\",\"bus as means of transport or vehicle\"]": {
+            "sv": "buss som fordon eller färdmedel",
+            "fi": "bussi kulkuneuvona"
+          },
+          "[\"sv-buss-8c61d3e5\",\"buss\",\"bus as means of transport or vehicle\"]": {
+            "sv": "buss som fordon eller färdmedel",
+            "fi": "bussi kulkuneuvona"
+          },
+          "[\"sv-tag-bdb877a9\",\"ett tåg\",\"train as means of transport or vehicle\"]": {
+            "sv": "tåg som fordon eller färdmedel",
+            "fi": "juna kulkuneuvona"
+          },
+          "[\"sv-tag-bdb877a9\",\"tåg\",\"train as means of transport or vehicle\"]": {
+            "sv": "tåg som fordon eller färdmedel",
+            "fi": "juna kulkuneuvona"
+          },
+          "[\"sv-cykel-62138e74\",\"en cykel\",\"bicycle as means of transport\"]": {
+            "sv": "cykel som färdmedel",
+            "fi": "polkupyörä kulkuneuvona"
+          },
+          "[\"sv-ga-0dffbd99\",\"gå\",\"walk or go in a taught motion expression\"]": {
+            "sv": "gå till fots, eller bege sig i vissa uttryck",
+            "fi": "kävellä tai ilmauksissa mennä"
+          },
+          "[\"grammar.transport-choices.means\",\"gå till fots · åka buss\",\"Say who is travelling and how.\"]": {
+            "sv": "Berätta vem som reser och hur personen tar sig fram.",
+            "fi": "Kerro, kuka matkustaa ja millä kulkutavalla."
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.transport-choices.read-a-departure": {
+      "title": {
+        "sv": "Läs avgångstavlan",
+        "fi": "Lue lähtötaulua"
+      },
+      "objective": {
+        "sv": "Välj en avgång som kommer fram i tid och meddela när den går.",
+        "fi": "Valitse vuoro, joka saapuu ajoissa, ja kerro sen lähtöaika."
+      },
+      "completion": {
+        "sv": "Du övade på att läsa tidtabellens uppgifter om avgång och ankomst och meddela en avgångstid.",
+        "fi": "Harjoittelit lukemaan aikataulusta lähtö- ja saapumisajat ja ilmoittamaan lähtöajan."
+      },
+      "blocks": {
+        "step.transport-choices.departure-board": {
+          "explanation": {
+            "text": {
+              "sv": "**Avgång** är när färden börjar. **Ankomst** är när fordonet kommer fram. **Via** visar en plats på vägen. **En linje** är en numrerad förbindelse. När stationen redan är känd blir **en station** till **stationen**. Om skyltarna visar **fyran** betyder det här linje 4, och **perrong** är platsen där du stiger på tåget.",
+              "fi": "**Avgång** tarkoittaa lähtöä ja **ankomst** saapumista. **Via** kertoo, minkä paikan kautta kuljetaan. **En linje** tarkoittaa numeroitua linjaa. Kun asema on jo tiedossa, **en station** muuttuu muotoon **stationen**. Jos näet merkinnät **fyran** tai **perrong**, ne tarkoittavat tässä linjaa 4 ja junalaituria."
+            }
+          },
+          "example-linje-4-avgang-18-20-ankomst-18-50-via-lund": {
+            "translation": {
+              "sv": "Linje 4 · avgår 18.20 · anländer 18.50 · via Lund.",
+              "fi": "Linja 4 · lähtee 18.20 · saapuu 18.50 · Lundin kautta."
+            }
+          },
+          "example-avgangar-stationen": {
+            "translation": {
+              "sv": "Avgångar · stationen.",
+              "fi": "Lähtöjä · asemalle."
+            }
+          }
+        },
+        "step.transport-choices.scheduled-go": {
+          "explanation": {
+            "text": {
+              "sv": "I tidtabellen kan **bussen**, **tåget** eller **linje 4** vara subjekt till **går**. Då talar du om ett fordon som går eller avgår. En resenär kan säga **Jag ska åka** om sin plan. Tidtabellen visar inte om en person faktiskt gjorde resan.",
+              "fi": "Aikataulussa verbin **går** subjektina voi olla **bussen**, **tåget** tai **linje 4**. Silloin kyse on kulkevan vuoron lähdöstä tai reitistä. Matkustaja voi kertoa suunnitelmastaan sanomalla **Jag ska åka**. Aikataulu ei kerro, tekikö joku matkan."
+            }
+          },
+          "example-taget-gar-18-20-pa-fredag": {
+            "translation": {
+              "sv": "Tåget avgår kl. 18.20 på fredag.",
+              "fi": "Juna lähtee perjantaina kello 18.20."
+            }
+          },
+          "example-linje-4-gar-till-stationen": {
+            "translation": {
+              "sv": "Linje 4 går till stationen.",
+              "fi": "Linja 4 menee asemalle."
+            }
+          },
+          "example-jag-ska-aka-med-linje-4": {
+            "translation": {
+              "sv": "Jag ska ta linje 4.",
+              "fi": "Menen riville 4."
+            }
+          },
+          "example-bussen-gar-09-10-i-morgon": {
+            "translation": {
+              "sv": "Bussen går kl 09.10 i morgon.",
+              "fi": "Bussi lähtee huomenna kello 09.10."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.transport-choices.board-headings": {
+          "instruction": {
+            "sv": "Matcha styrelserubrikerna med deras funktioner.",
+            "fi": "Massaa hallituksen otsikot niiden tehtäviin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paren är lösta.",
+              "fi": "Parit on ratkaistu."
+            },
+            "notSure": {
+              "sv": "Matcha varje svenskt uttryck med dess innebörd.",
+              "fi": "Sopikaa yhteen jokaisen ruotsalaisen ilmaisun merkityksen kanssa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "pairs": {
+            "p0": {
+              "feedback": {
+                "sv": "Avgång — avgång",
+                "fi": "Avgång – lähtö"
+              },
+              "confirmation": {
+                "sv": "Avgång — avgång",
+                "fi": "Avgång – lähtö"
+              }
+            },
+            "p1": {
+              "feedback": {
+                "sv": "Ankomst – ankomst",
+                "fi": "Ankomst – Saapuminen"
+              },
+              "confirmation": {
+                "sv": "Ankomst – ankomst",
+                "fi": "Ankomst – Saapuminen"
+              }
+            },
+            "p2": {
+              "feedback": {
+                "sv": "Via – Mellanläge",
+                "fi": "Via – Väliaikainen sijainti"
+              },
+              "confirmation": {
+                "sv": "Via – Mellanläge",
+                "fi": "Via – Väliaikainen sijainti"
+              }
+            }
+          }
+        },
+        "ex.transport-choices.board-departure": {
+          "instruction": {
+            "sv": "När går linje 5?",
+            "fi": "Milloin rivi 5 lähtee?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Avgång är 15.10. Linjen når stationen kl 15.35.",
+              "fi": "Avgång on 15.10. Linja kulkee asemalle kello 15.35."
+            },
+            "notSure": {
+              "sv": "Avgång är 15.10. Linjen når stationen kl 15.35.",
+              "fi": "Avgång on 15.10. Linja kulkee asemalle kello 15.35."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "15.35 är ankomst, inte avresa.",
+                "fi": "15.35 on saapumisaika, ei lähtö."
+              },
+              "c": {
+                "sv": "15.45 ges inte för linje 5.",
+                "fi": "15.45 ei anneta riville 5."
+              }
+            }
+          }
+        },
+        "ex.transport-choices.board-choose": {
+          "instruction": {
+            "sv": "Du måste anlända kl. 16.00.",
+            "fi": "Sinun on saavuttava kello 16.00 mennessä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Linje 8 anländer 15.55.",
+              "fi": "Linja 8 saapuu kello 15.55."
+            },
+            "notSure": {
+              "sv": "Linje 8 anländer 15.55.",
+              "fi": "Linja 8 saapuu kello 15.55."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Linje 6 anländer efter 16.00.",
+                "fi": "Linja 6 saapuu kello 16.00 jälkeen."
+              },
+              "c": {
+                "sv": "Linje 8 uppfyller din deadline.",
+                "fi": "Linja 8 täyttää aikarajasi."
+              }
+            }
+          },
+          "choices": {
+            "c": {
+              "sv": "Ingetdera",
+              "fi": "Ei kumpikaan"
+            },
+            "a": {
+              "sv": "Linje 6",
+              "fi": "Linja 6"
+            },
+            "b": {
+              "sv": "Linje 8",
+              "fi": "Linja 8"
+            }
+          }
+        },
+        "ex.transport-choices.travel-actual": {
+          "instruction": {
+            "sv": "Vilken linje bekräftar att Noor faktiskt gjorde resan?",
+            "fi": "Mikä linja vahvistaa, että Noor todella pääsi matkalle?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Reste rapporterar om en tidigare resa.",
+              "fi": "Reste raportoi menneestä matkasta."
+            },
+            "notSure": {
+              "sv": "Reste rapporterar om en tidigare resa.",
+              "fi": "Reste raportoi menneestä matkasta."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Ett schema beskriver tjänsten.",
+                "fi": "Aikataulu kuvaa palvelua."
+              },
+              "b": {
+                "sv": "En avsikt är inte en reserekord.",
+                "fi": "Aikomus ei ole matkustusrekisteri."
+              }
+            }
+          }
+        },
+        "ex.transport-choices.board-build": {
+          "instruction": {
+            "sv": "Bygg ett schema uttalande för ett tåg som avgår kl 16.30.",
+            "fi": "Laadi aikatauluilmoitus kello 16.30 lähtevälle junalle."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          }
+        },
+        "ex.transport-choices.board-retrieve-station": {
+          "instruction": {
+            "sv": "Skriv “a station” som svensk etikett.",
+            "fi": "Kirjoita “a station” ruotsalaiseksi etiketiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Etiketten identifierar den avsedda rutten.",
+              "fi": "Merkinnässä yksilöidään suunniteltu reittiominaisuus."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "a station",
+            "finnish": "asema",
+            "instructionEnglish": "Write the cue as a Swedish label."
+          },
+          "cueInstruction": {
+            "sv": "Skriv etiketten på svenska.",
+            "fi": "Kirjoita nimilappu ruotsiksi."
+          }
+        },
+        "ex.transport-choices.board-retrieve-line": {
+          "instruction": {
+            "sv": "Skriv “a line” som svensk etikett.",
+            "fi": "Kirjoita “a line” ruotsalaiseksi etiketiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Etiketten identifierar den avsedda rutten.",
+              "fi": "Merkinnässä yksilöidään suunniteltu reittiominaisuus."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "a line",
+            "finnish": "linja",
+            "instructionEnglish": "Write the cue as a Swedish label."
+          },
+          "cueInstruction": {
+            "sv": "Skriv etiketten på svenska.",
+            "fi": "Kirjoita nimilappu ruotsiksi."
+          }
+        },
+        "ex.transport-choices.board-retrieve-train": {
+          "instruction": {
+            "sv": "Skriv “the train” som svensk etikett.",
+            "fi": "Kirjoita “the train” ruotsalaiseksi etiketiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Etiketten identifierar den avsedda rutten.",
+              "fi": "Merkinnässä yksilöidään suunniteltu reittiominaisuus."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "the train",
+            "finnish": "se juna",
+            "instructionEnglish": "Write the cue as a Swedish label."
+          },
+          "cueInstruction": {
+            "sv": "Skriv etiketten på svenska.",
+            "fi": "Kirjoita nimilappu ruotsiksi."
+          }
+        },
+        "ex.transport-choices.board-write-departure": {
+          "instruction": {
+            "sv": "Skriv ett svenskt uttalande om tjänstens schemalagda avgång. Använd tiden i siffror. Den här turen kontrollerar också schemalagd tjänst verb.",
+            "fi": "Kirjoita ruotsalainen ilmoitus palveluun suunnitellusta lähdöstä. Käytä aika lukuina. Tämä käännös tarkistaa myös aikataulupalvelun verbin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Klocktiden och formuläret för schemalagd tjänst kontrolleras separat.",
+              "fi": "Kellonaika ja aikataulun mukainen palvelumuoto tarkistetaan erikseen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Bussen går 09.15.": {
+                "sv": "Det är ankomsttid.",
+                "fi": "Se on saapumisaika, raportoi lähtö."
+              }
+            },
+            "near": {
+              "Bussen åker 08.45.": {
+                "sv": "Tiden är rätt. Använd går för tjänsten på detta forum.",
+                "fi": "Aika on oikea. Käytä går tämän laudan palvelua varten."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Trafik: Bussen\nAvgång: 08.45\nAnkomst: 09.15",
+            "fi": "Vuoro: Bussen\nLähtö: 08.45\nSaapuminen: 09.15"
+          }
+        }
+      },
+      "senses": {
+        "step.transport-choices.departure-board": {
+          "[\"sv-station-9b9cd418\",\"en station\",\"passenger station\"]": {
+            "sv": "station för resenärer",
+            "fi": "asema"
+          },
+          "[\"sv-station-9b9cd418\",\"stationen\",\"passenger station\"]": {
+            "sv": "station för resenärer",
+            "fi": "asema"
+          },
+          "[\"sv-linje-40af1323\",\"en linje\",\"numbered transit service\"]": {
+            "sv": "numrerad linje",
+            "fi": "numeroitu linja"
+          },
+          "[\"sv-avgang-dabaf45f\",\"avgång\",\"departure\"]": {
+            "sv": "avgång",
+            "fi": "lähtö"
+          },
+          "[\"sv-avgang-dabaf45f\",\"avgångar\",\"departure\"]": {
+            "sv": "avgångar",
+            "fi": "lähtövuorot"
+          },
+          "[\"sv-ankomst-b5c1e0bf\",\"ankomst\",\"arrival\"]": {
+            "sv": "ankomst",
+            "fi": "saapuminen"
+          },
+          "[\"sv-via-f5a87737\",\"via\",\"through a named intermediate stop\"]": {
+            "sv": "via en viss hållplats på vägen",
+            "fi": "nimetyn välipysäkin kautta"
+          }
+        },
+        "step.transport-choices.scheduled-go": {
+          "[\"sv-ga-0dffbd99\",\"går\",\"a service runs or departs\"]": {
+            "sv": "går enligt tidtabell, till exempel om buss eller tåg",
+            "fi": "vuoro kulkee tai lähtee aikataulun mukaan"
+          },
+          "[\"sv-buss-8c61d3e5\",\"bussen\",\"bus as means of transport or vehicle\"]": {
+            "sv": "buss som fordon eller färdmedel",
+            "fi": "bussi kulkuneuvona"
+          },
+          "[\"sv-tag-bdb877a9\",\"tåget\",\"train as means of transport or vehicle\"]": {
+            "sv": "tåg som fordon eller färdmedel",
+            "fi": "juna kulkuneuvona"
+          },
+          "[\"grammar.transport-choices.scheduled-service\",\"Bussen går 18.20.\",\"Use går for a service that is scheduled to depart.\"]": {
+            "sv": "Använd går om när en buss eller ett tåg avgår enligt tidtabellen.",
+            "fi": "Käytä verbiä går, kun kerrot bussin tai junan aikataulun mukaisen lähtöajan."
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.transport-choices.find-the-boarding-point": {
+      "title": {
+        "sv": "Hitta var du ska gå på",
+        "fi": "Selvitä, mistä pääset kyytiin"
+      },
+      "objective": {
+        "sv": "Berätta för en vän var ni ska vänta och be om en biljett.",
+        "fi": "Kerro ystävälle, missä odotatte, ja pyydä lippua."
+      },
+      "completion": {
+        "sv": "Du övade på att hitta rätt hållplats och be om en biljett.",
+        "fi": "Harjoittelit oikean pysäkin löytämistä ja lipun pyytämistä."
+      },
+      "blocks": {
+        "step.transport-choices.boarding-point": {
+          "explanation": {
+            "text": {
+              "sv": "**En hållplats** är ett stopp i kollektivtrafiken. **Stationen** betyder den station ni redan talar om. Använd **vid** för att ange en plats intill något eller vid en känd plats. I uppmaningen **gå på bussen** betyder uttrycket att stiga ombord.",
+              "fi": "**En hållplats** tarkoittaa joukkoliikenteen pysäkkiä. **Stationen** viittaa asemaan, joka on jo tiedossa. Käytä prepositiota **vid**, kun tarkoitat jonkin vieressä tai jonkin tutun paikan luona. Ohje **gå på bussen** tarkoittaa bussiin nousemista."
+            }
+          },
+          "example-vi-vantar-vid-hallplatsen": {
+            "translation": {
+              "sv": "Vi väntar vid hållplatsen.",
+              "fi": "Odotamme pysäkillä."
+            }
+          },
+          "example-ga-pa-bussen-vid-stationen": {
+            "translation": {
+              "sv": "Hoppa på bussen vid stationen.",
+              "fi": "Nouse linja-autoon asemalla."
+            }
+          },
+          "example-till-centrum": {
+            "translation": {
+              "sv": "Till centrum.",
+              "fi": "Kaupungin keskustaan."
+            }
+          }
+        },
+        "step.transport-choices.ticket-forms": {
+          "explanation": {
+            "text": {
+              "sv": "Du har mött ordet för biljett i lektionen om erfarenheter. Nu får du be om en biljett och sedan syfta tillbaka på samma biljett.",
+              "fi": "Lipun nimi tuli vastaan kokemuksia käsittelevässä oppitunnissa. Nyt harjoittelet pyytämään lippua ja viittaamaan sen jälkeen samaan lippuun."
+            }
+          },
+          "example-en-biljett-tack": {
+            "translation": {
+              "sv": "En biljett, tack.",
+              "fi": "Yksi lippu, kiitos."
+            }
+          },
+          "example-har-du-biljetten": {
+            "translation": {
+              "sv": "Har du biljetten?",
+              "fi": "Onko sinulla lippu?"
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.transport-choices.boarding-labels": {
+          "instruction": {
+            "sv": "Matcha boardingetiketterna med deras innebörd.",
+            "fi": "Massaustarrat vastaavat niiden merkityksiä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paren är lösta.",
+              "fi": "Parit on ratkaistu."
+            },
+            "notSure": {
+              "sv": "Matcha varje svenskt uttryck med dess innebörd.",
+              "fi": "Sopikaa yhteen jokaisen ruotsalaisen ilmaisun merkityksen kanssa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "pairs": {
+            "p0": {
+              "rightText": {
+                "sv": "stopp",
+                "fi": "pysäkki"
+              },
+              "feedback": {
+                "sv": "hållplatsen – stoppet",
+                "fi": "hållplatsen – pysähdyspaikka"
+              },
+              "confirmation": {
+                "sv": "hållplatsen – stoppet",
+                "fi": "hållplatsen – pysähdyspaikka"
+              }
+            },
+            "p1": {
+              "rightText": {
+                "sv": "stationen",
+                "fi": "asema"
+              },
+              "feedback": {
+                "sv": "station – stationen",
+                "fi": "stationen – asema"
+              },
+              "confirmation": {
+                "sv": "station – stationen",
+                "fi": "stationen – asema"
+              },
+              "reveal": {
+                "sv": "Stationen betyder stationen.",
+                "fi": "stationen tarkoittaa asemaa."
+              }
+            },
+            "p2": {
+              "feedback": {
+                "sv": "Centrum – centrum",
+                "fi": "keskusta – kaupungin keskusta"
+              },
+              "confirmation": {
+                "sv": "Centrum – centrum",
+                "fi": "keskusta – kaupungin keskusta"
+              }
+            }
+          }
+        },
+        "ex.transport-choices.boarding-follow": {
+          "instruction": {
+            "sv": "Var säger den här instruktionen åt dig att gå vidare?",
+            "fi": "Missä tämä ohje käskee sinua tulemaan toimeen?"
+          },
+          "choices": {
+            "a": {
+              "sv": "På stationen",
+              "fi": "Asemalla"
+            },
+            "b": {
+              "sv": "I stadens centrum",
+              "fi": "Kaupungin keskustassa"
+            },
+            "c": {
+              "sv": "Hemma hos dig",
+              "fi": "Sinun kotonasi"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vid station ger boardingpunkten.",
+              "fi": "Vid stationen antaa lähtöpisteen."
+            },
+            "notSure": {
+              "sv": "Vid station ger boardingpunkten.",
+              "fi": "Vid stationen antaa lähtöpisteen."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Enligt instruktionen är det station.",
+                "fi": "Ohjeissa lukee, että stationen."
+              },
+              "c": {
+                "sv": "Ingen hemort anges.",
+                "fi": "Kotipaikkaa ei kerrota."
+              }
+            }
+          }
+        },
+        "ex.transport-choices.boarding-build": {
+          "instruction": {
+            "sv": "Säg till en vän att gruppen väntar på stationen.",
+            "fi": "Sano ystävälle, että ryhmä odottaa asemalla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          }
+        },
+        "ex.transport-choices.boarding-meeting": {
+          "instruction": {
+            "sv": "Skriv ett meddelande till en vän på svenska.",
+            "fi": "Kirjoita ystävälle viesti ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det leder din vän till stoppet.",
+              "fi": "Se ohjaa ystäväsi pysäkille."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Vi väntar vid stationen.": {
+                "sv": "Stationen är fel mötesplats. Använd busshållplatsen.",
+                "fi": "Asema on väärä kohtaamispaikka."
+              }
+            }
+          },
+          "cue": {
+            "english": "You and your group will wait by the bus stop, away from the train station. Send a Swedish message to a friend.",
+            "finnish": "Ryhmäsi odottaa bussipysäkillä etäällä rautatieasemasta.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ett meddelande till en vän på svenska.",
+            "fi": "Kirjoita ystävälle viesti ruotsiksi."
+          }
+        },
+        "ex.transport-choices.ticket-known": {
+          "instruction": {
+            "sv": "Du har redan biljetten. Skriv “the ticket” som svensk etikett.",
+            "fi": "Sinulla on jo lippu. Kirjoita “the ticket” ruotsalaiseksi etiketiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Biljetten avser den kända biljetten.",
+              "fi": "Biljetten viittaa tunnettuun lippuun."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "the ticket",
+            "finnish": "se lippu",
+            "instructionEnglish": "You already have the ticket. Write the cue as a Swedish label."
+          },
+          "cueInstruction": {
+            "sv": "Du har redan fått den. Skriv etiketten på svenska.",
+            "fi": "Sinulla on jo lippu. Kirjoita nimilappu ruotsiksi."
+          }
+        },
+        "ex.transport-choices.ticket-request": {
+          "instruction": {
+            "sv": "Vid en annan disk, be om en biljett på svenska. En kort artig begäran fungerar.",
+            "fi": "Toisella tiskillä pyydetään lippua ruotsiksi. Lyhyt kohtelias pyyntö toimii."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Begäran identifierar en biljett.",
+              "fi": "Pyynnössä mainitaan yksi lippu."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Två biljetter, tack.": {
+                "sv": "Här är två, be om en biljett.",
+                "fi": "Tässä pyydetään kahta ja yksi lippu."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.transport-choices.boarding-point": {
+          "[\"sv-hallplats-6235c679\",\"en hållplats\",\"stop for public transport\"]": {
+            "sv": "hållplats",
+            "fi": "pysäkki"
+          },
+          "[\"sv-hallplats-6235c679\",\"hållplatsen\",\"stop for public transport\"]": {
+            "sv": "hållplats",
+            "fi": "pysäkki"
+          },
+          "[\"sv-vid-50b3735b\",\"vid\",\"next to a landmark or stop\"]": {
+            "sv": "vid eller intill ett landmärke eller en hållplats",
+            "fi": "maamerkin tai pysäkin luona"
+          },
+          "[\"sv-centrum-2b4c8492\",\"centrum\",\"town centre as a destination\"]": {
+            "sv": "stadens centrum som destination",
+            "fi": "kaupungin keskusta määränpäänä"
+          },
+          "[\"grammar.transport-choices.boarding\",\"Gå på bussen.\",\"Read an instruction to get on a bus.\"]": {
+            "sv": "Läs en instruktion om var du ska gå på bussen.",
+            "fi": "Lue ohje siitä, missä nouset bussiin."
+          }
+        },
+        "step.transport-choices.ticket-forms": {
+          "[\"sv-biljett-6072b47d\",\"en biljett\",\"ticket for travel\"]": {
+            "sv": "biljett",
+            "fi": "matkalippu"
+          },
+          "[\"sv-biljett-6072b47d\",\"biljetten\",\"ticket for travel\"]": {
+            "sv": "biljett",
+            "fi": "matkalippu"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.transport-choices.follow-an-alighting-instruction": {
+      "title": {
+        "sv": "Hitta var du ska gå av",
+        "fi": "Selvitä, missä jäät pois"
+      },
+      "objective": {
+        "sv": "Förklara var någon ska gå av eller byta linje.",
+        "fi": "Kerro, missä pitää jäädä pois tai vaihtaa linjaa."
+      },
+      "completion": {
+        "sv": "Du övade på att läsa och skriva korta instruktioner för att gå av eller byta linje.",
+        "fi": "Harjoittelit lukemaan ja kirjoittamaan lyhyitä ohjeita siitä, missä jäädään pois tai vaihdetaan linjaa."
+      },
+      "blocks": {
+        "step.transport-choices.alighting-models": {
+          "explanation": {
+            "text": {
+              "sv": "**Gå av** betyder att stiga av ett fordon. Med **byta till** anger du vilken förbindelse du byter till. Använd **byt** i en uppmaning. **Byter** beskriver ett byte och **stannar** berättar var fordonet stannar.",
+              "fi": "**Gå av** tarkoittaa ajoneuvosta pois jäämistä. **Byta till** kertoo, mille vuorolle vaihdetaan. Käytä ohjeessa käskymuotoa **byt**. **Byter** kertoo vaihdosta ja **stannar** kertoo, missä ajoneuvo pysähtyy."
+            }
+          },
+          "example-ga-av-vid-parken": {
+            "translation": {
+              "sv": "Gå av vid parken.",
+              "fi": "Mene pois puistosta."
+            }
+          },
+          "example-byt-till-linje-3-vid-stationen": {
+            "translation": {
+              "sv": "Byt till linje 3 vid stationen.",
+              "fi": "Vaihda linjalle 3 asemalla."
+            }
+          },
+          "example-bussen-stannar-vid-hallplatsen-vi-byter-till-linje-3": {
+            "translation": {
+              "sv": "Bussen stannar vid hållplatsen. Vi byter till linje 3.",
+              "fi": "Bussi pysähtyy pysäkillä, vaihdamme linjalle kolme."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.transport-choices.alight-reading": {
+          "instruction": {
+            "sv": "På vilket ställe byter man bussar?",
+            "fi": "Missä paikassa vaihdat bussia?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Vid hållplatsen i stan",
+              "fi": "Kaupungin pysäkillä"
+            },
+            "b": {
+              "sv": "På stationen",
+              "fi": "Asemalla"
+            },
+            "c": {
+              "sv": "Vid parken",
+              "fi": "Puiston luona"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Byt till linje 3 vid stationen ger transferplatsen.",
+              "fi": "Byt till linje 3 vid stationen antaa siirtopaikan."
+            },
+            "notSure": {
+              "sv": "Byt till linje 3 vid stationen ger transferplatsen.",
+              "fi": "Byt till linje 3 vid stationen antaa siirtopaikan."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Det är här du börjar.",
+                "fi": "Täältä sinä aloitat."
+              },
+              "c": {
+                "sv": "Det här är ditt sista stopp.",
+                "fi": "Tämä on viimeinen pysäkkisi."
+              }
+            }
+          }
+        },
+        "ex.transport-choices.alight-build": {
+          "instruction": {
+            "sv": "Bygga instruktionen “Get off by the park”.",
+            "fi": "Rakenna ohjetta “Get off by the park”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "cue": {
+            "english": "Get off by the park",
+            "finnish": "Jää pois puiston luona.",
+            "instructionEnglish": "Build the instruction the cue."
+          },
+          "cueInstruction": {
+            "sv": "Bygg uppmaningen på svenska.",
+            "fi": "Muodosta ruotsinkielinen ohje."
+          }
+        },
+        "ex.transport-choices.transfer-build": {
+          "instruction": {
+            "sv": "Säg åt en vän att byta till linje 6 på stationen.",
+            "fi": "Käske kaverin vaihtaa linjalle kuusi asemalla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          }
+        },
+        "ex.transport-choices.alight-fresh": {
+          "instruction": {
+            "sv": "Skriv en instruktion på svenska.",
+            "fi": "Kirjoita yksi ohje ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Instruktionen ger stationen. Endast den lärda verbgruppen visar gå av.",
+              "fi": "Opetus antaa aseman. Vain opetettu verbiryhmä näyttää gå av."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Gå på vid stationen.": {
+                "sv": "Stationen har rätt. Gå på ber dem att gå ombord.",
+                "fi": "Asema on oikeassa. Gå på pyytää heitä nousemaan kyytiin."
+              },
+              "Gå av vid hållplatsen.": {
+                "sv": "Det som begärs är stationen.",
+                "fi": "Pyydetty paikka on asema."
+              }
+            }
+          },
+          "cue": {
+            "english": "Your friend is on the bus. They need to get off at the station. Write one Swedish instruction.",
+            "finnish": "Ystäväsi on bussissa. Hänen pitää jäädä pois asemalla.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv en instruktion på svenska.",
+            "fi": "Kirjoita yksi ohje ruotsiksi."
+          }
+        },
+        "ex.transport-choices.transfer-write": {
+          "instruction": {
+            "sv": "Din egen grupp byter till rad 9. Skriv “We change to line 9” på svenska.",
+            "fi": "Oma ryhmä vaihtaa riville 9. Kirjoita ruotsiksi “We change to line 9”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Byter rapporterar överföringen.",
+              "fi": "Byter raportoi siirrosta."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "We change to line 9",
+            "finnish": "Vaihdamme linjalle 9.",
+            "instructionEnglish": "Your own group will change to line 9. Write the cue in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Din grupp ska byta till linje 9. Skriv beskedet på svenska.",
+            "fi": "Ryhmäsi vaihtaa linjalle 9. Kirjoita tieto ruotsiksi."
+          }
+        },
+        "ex.transport-choices.transfer-imperative": {
+          "instruction": {
+            "sv": "I ett nytt meddelande, berätta för någon “Change to line 8”.",
+            "fi": "Uudessa viestissä, kerro jollekulle “Change to line 8”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Byt är instruktionen.",
+              "fi": "Byt on ohje."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "Change to line 8",
+            "finnish": "Vaihda linjalle 8.",
+            "instructionEnglish": "In a new message, tell someone the cue."
+          },
+          "cueInstruction": {
+            "sv": "Skicka en ny uppmaning på svenska.",
+            "fi": "Kirjoita uusi toimintaohje ruotsiksi."
+          }
+        },
+        "ex.transport-choices.stops-write": {
+          "instruction": {
+            "sv": "Skriv “The bus stops at the station”.",
+            "fi": "Kirjoita “The bus stops at the station”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Stannar rapporterar var bussen stannar.",
+              "fi": "Stannar kertoo, missä bussi pysähtyy."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "The bus stops at the station",
+            "finnish": "Bussi pysähtyy asemalla.",
+            "instructionEnglish": "Write the cue."
+          },
+          "cueInstruction": {
+            "sv": "Skriv meningen på svenska.",
+            "fi": "Kirjoita lause ruotsiksi."
+          }
+        }
+      },
+      "senses": {
+        "step.transport-choices.alighting-models": {
+          "[\"sv-byta-31172993\",\"byt\",\"transfer to a different service\"]": {
+            "sv": "byta till en annan linje",
+            "fi": "vaihtaa toiseen vuoroon"
+          },
+          "[\"sv-byta-31172993\",\"byter\",\"transfer to a different service\"]": {
+            "sv": "byta till en annan linje",
+            "fi": "vaihtaa toiseen vuoroon"
+          },
+          "[\"sv-stanna-615ef7a2\",\"stannar\",\"stop during a journey\"]": {
+            "sv": "stanna under färden",
+            "fi": "pysähtyä matkan aikana"
+          },
+          "[\"sv-av-20055672\",\"av\",\"off as part of the read boarding contrast\"]": {
+            "sv": "av, i betydelsen att kliva av",
+            "fi": "pois ilmauksessa gå av eli jäädä pois kyydistä"
+          },
+          "[\"grammar.transport-choices.alighting\",\"Gå av vid stationen.\",\"Say where to get off or change services.\"]": {
+            "sv": "Berätta var någon ska gå av eller byta linje.",
+            "fi": "Kerro, missä jäädään pois tai vaihdetaan linjaa."
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.transport-choices.pick-a-journey": {
+      "title": {
+        "sv": "Välj en väg som tar dig fram i tid",
+        "fi": "Valitse ajoissa perille vievä reitti"
+      },
+      "objective": {
+        "sv": "Välj en avgång som passar och berätta vilken linje du tar och var du går av.",
+        "fi": "Valitse sopiva vuoro ja kerro, millä linjalla matkustat ja missä jäät pois."
+      },
+      "completion": {
+        "sv": "Du övade på att läsa en tidtabell och meddela linje och hållplats.",
+        "fi": "Harjoittelit aikataulun lukemista sekä linjan ja pysäkin ilmoittamista."
+      },
+      "exercises": {
+        "ex.transport-choices.journey-warm-up": {
+          "instruction": {
+            "sv": "Du måste anlända klockan 12.00. Vilken tjänst är i tid?",
+            "fi": "Sinun on saavuttava kello 12.00. Mikä palvelu on ajallaan?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Linje 8 anländer före lunch.",
+              "fi": "Linja 8 saapuu ennen puoltapäivää."
+            },
+            "notSure": {
+              "sv": "Linje 8 anländer före lunch.",
+              "fi": "Linja 8 saapuu ennen puoltapäivää."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "12.05 missar tidsfristen.",
+                "fi": "12.05 myöhästyy takarajasta."
+              },
+              "c": {
+                "sv": "Linje 8 anländer i tid.",
+                "fi": "Linja 8 saapuu ajoissa."
+              }
+            }
+          },
+          "choices": {
+            "c": {
+              "sv": "Ingetdera",
+              "fi": "Ei kumpikaan"
+            },
+            "a": {
+              "sv": "Linje 5",
+              "fi": "Linja 5"
+            },
+            "b": {
+              "sv": "Linje 8",
+              "fi": "Linja 8"
+            }
+          }
+        },
+        "ex.transport-choices.journey-warm-up-tell": {
+          "instruction": {
+            "sv": "Berätta om resplanen på svenska.",
+            "fi": "Kerro matkasuunnitelmasta ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "cue": {
+            "english": "Tell a friend you will take line 8.",
+            "finnish": "Kerro ystävälle aikovasi matkustaa linjalla 8.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Berätta om resplanen på svenska.",
+            "fi": "Kerro matkasuunnitelmasta ruotsiksi."
+          }
+        },
+        "ex.transport-choices.journey-primary-select": {
+          "instruction": {
+            "sv": "Du måste vara framme vid stationen 18.30.",
+            "fi": "Sinun täytyy ehtiä asemalle 18.30 mennessä. Mikä palvelu saapuu ajoissa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Linje 4 uppfyller deadline.",
+              "fi": "Linja 4 täyttää määräajan."
+            },
+            "notSure": {
+              "sv": "Linje 4 uppfyller deadline.",
+              "fi": "Linja 4 täyttää määräajan."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Linje 7 anländer efter deadline.",
+                "fi": "Linja 7 saapuu määräajan jälkeen."
+              },
+              "c": {
+                "sv": "Linje 4 anländer i tid.",
+                "fi": "Linja 4 saapuu ajoissa."
+              }
+            }
+          },
+          "choices": {
+            "c": {
+              "sv": "Ingetdera",
+              "fi": "Ei kumpikaan"
+            }
+          }
+        },
+        "ex.transport-choices.journey-primary-handover": {
+          "instruction": {
+            "sv": "Skriv en svensk uppdatering som ger den linje du ska ta och där du kommer av.",
+            "fi": "Kirjoita ruotsinkielinen päivitys, jossa kerrotaan linja, jonka otat ja missä pääset pois."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Raden, avljusstoppet och formulären kontrolleras separat.",
+              "fi": "Linja, sulku ja lomakkeet tarkastetaan erikseen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Jag åker med linje 7. Jag går av vid stationen.": {
+                "sv": "Stanna till höger.",
+                "fi": "Pysäytys on oikea."
+              },
+              "Jag åker med linje 4. Jag går av vid parken.": {
+                "sv": "Det är rätt linje, av vid stationen.",
+                "fi": "Linja on oikea, poistu asemalta."
+              },
+              "Jag åker med linje 4. Jag går på vid stationen.": {
+                "sv": "Linjen är rätt. Gå på är boardingaktionen.",
+                "fi": "Linja on oikea. Gå på on nousutapahtuma."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Vald resa · linje 4 · avstigning vid stationen.",
+            "fi": "Valittu reitti · linja 4 · jää pois asemalla."
+          }
+        },
+        "ex.transport-choices.journey-primary-arrival": {
+          "instruction": {
+            "sv": "När kommer linje 4 till stationen?",
+            "fi": "Milloin linja 4 saapuu asemalle?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ankomst ger planerad ankomst.",
+              "fi": "Ankomst antaa suunnitellun saapumisen."
+            },
+            "notSure": {
+              "sv": "Ankomst ger planerad ankomst.",
+              "fi": "Ankomst antaa suunnitellun saapumisen."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Avgång ger den tid tjänsten lämnar.",
+                "fi": "Avgång antaa ajan, jolloin palvelu lähtee."
+              },
+              "c": {
+                "sv": "Det är ankomsttiden för den andra linjen.",
+                "fi": "Se on toisen linjan saapumisaika."
+              }
+            }
+          }
+        },
+        "ex.transport-choices.journey-primary-departure": {
+          "instruction": {
+            "sv": "Skriv ett svenskt uttalande om tjänstens schemalagda avgång. Använd tiden i siffror. Den här turen kontrollerar också schemalagd tjänst verb.",
+            "fi": "Kirjoita ruotsalainen ilmoitus palveluun suunnitellusta lähdöstä. Käytä aika lukuina. Tämä käännös tarkistaa myös aikataulupalvelun verbin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Klocktiden och formuläret för schemalagd tjänst kontrolleras separat.",
+              "fi": "Kellonaika ja aikataulun mukainen palvelumuoto tarkistetaan erikseen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Linje 4 går 18.20.": {
+                "sv": "Det är ankomsttid.",
+                "fi": "Se on saapumisaika, raportoi lähtö."
+              }
+            },
+            "near": {
+              "Linje 4 åker 18.05.": {
+                "sv": "Tiden är rätt. Använd går för tjänsten på detta forum.",
+                "fi": "Aika on oikea. Käytä går tämän laudan palvelua varten."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Trafik: Linje 4\nAvgång: 18.05\nAnkomst: 18.20",
+            "fi": "Vuoro: Linje 4\nLähtö: 18.05\nSaapuminen: 18.20"
+          }
+        },
+        "ex.transport-choices.journey-parallel-select": {
+          "instruction": {
+            "sv": "Du måste nå parken kl. 10.00. Vilken tjänst anländer i tid?",
+            "fi": "Puistoon on päästävä kello 10 mennessä. Mikä palvelu saapuu ajoissa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Linje 2 uppfyller deadline.",
+              "fi": "Linja 2 täyttää määräajan."
+            },
+            "notSure": {
+              "sv": "Linje 2 uppfyller deadline.",
+              "fi": "Linja 2 täyttää määräajan."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Linje 3 anländer efter deadline.",
+                "fi": "Linja 3 saapuu määräajan jälkeen."
+              },
+              "c": {
+                "sv": "Linje 2 anländer i tid.",
+                "fi": "Linja 2 saapuu ajoissa."
+              }
+            }
+          },
+          "choices": {
+            "c": {
+              "sv": "Ingetdera",
+              "fi": "Ei kumpikaan"
+            }
+          }
+        },
+        "ex.transport-choices.journey-parallel-handover": {
+          "instruction": {
+            "sv": "Skriv en svensk uppdatering som ger den linje du ska ta och där du kommer av.",
+            "fi": "Kirjoita ruotsinkielinen päivitys, jossa kerrotaan linja, jonka otat ja missä pääset pois."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Raden, avljusstoppet och formulären kontrolleras separat.",
+              "fi": "Linja, sulku ja lomakkeet tarkastetaan erikseen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Jag åker med linje 3. Jag går av vid parken.": {
+                "sv": "Stoppet är höger.",
+                "fi": "Pysäytys on oikea."
+              },
+              "Jag åker med linje 2. Jag går av vid stationen.": {
+                "sv": "-Kör av vid parken.",
+                "fi": "Mene pois puistosta."
+              },
+              "Jag åker med linje 2. Jag går på vid parken.": {
+                "sv": "Linjen är rätt. Gå på är boardingaktionen.",
+                "fi": "Linja on oikea. Gå på on nousutapahtuma."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Vald resa · linje 2 · avstigning vid parken.",
+            "fi": "Valittu reitti · linja 2 · jää pois puiston luona."
+          }
+        },
+        "ex.transport-choices.journey-parallel-arrival": {
+          "instruction": {
+            "sv": "När ska linje 2 anlända till parken?",
+            "fi": "Milloin linja 2 saapuu puistoon?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ankomst ger planerad ankomst.",
+              "fi": "Ankomst antaa suunnitellun saapumisen."
+            },
+            "notSure": {
+              "sv": "Ankomst ger planerad ankomst.",
+              "fi": "Ankomst antaa suunnitellun saapumisen."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Avgång ger den tid tjänsten lämnar.",
+                "fi": "Avgång antaa ajan, jolloin palvelu lähtee."
+              },
+              "c": {
+                "sv": "Det är ankomsttiden för den andra linjen.",
+                "fi": "Se on toisen linjan saapumisaika."
+              }
+            }
+          }
+        },
+        "ex.transport-choices.journey-parallel-departure": {
+          "instruction": {
+            "sv": "Skriv ett svenskt uttalande om tjänstens schemalagda avgång. Använd tiden i siffror. Den här turen kontrollerar också schemalagd tjänst verb.",
+            "fi": "Kirjoita ruotsalainen ilmoitus palveluun suunnitellusta lähdöstä. Käytä aika lukuina. Tämä käännös tarkistaa myös aikataulupalvelun verbin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Klocktiden och formuläret för schemalagd tjänst kontrolleras separat.",
+              "fi": "Kellonaika ja aikataulun mukainen palvelumuoto tarkistetaan erikseen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Linje 2 går 09.55.": {
+                "sv": "Det är ankomsttid.",
+                "fi": "Se on saapumisaika, raportoi lähtö."
+              }
+            },
+            "near": {
+              "Linje 2 åker 09.40.": {
+                "sv": "Tiden är rätt. Använd går för tjänsten på detta forum.",
+                "fi": "Aika on oikea. Käytä går tämän laudan palvelua varten."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Trafik: Linje 2\nAvgång: 09.40\nAnkomst: 09.55",
+            "fi": "Vuoro: Linje 2\nLähtö: 09.40\nSaapuminen: 09.55"
+          }
+        }
+      },
+      "checkpoints": {
+        "step.transport-choices.transport-checkpoint": {
+          "heading": {
+            "sv": "Välj en avgång som passar",
+            "fi": "Valitse sopiva vuoro"
+          },
+          "instruction": {
+            "sv": "Välj en avgång som kommer fram i tid. Berätta var du ska gå av, läs av ankomsttiden och meddela avgångstiden.",
+            "fi": "Valitse ajoissa saapuva vuoro. Kerro, missä jäät pois, lue saapumisaika ja ilmoita lähtöaika."
+          },
+          "routes": {
+            "transport-primary": {
+              "sv": "Resa till stationen",
+              "fi": "Matka asemalle"
+            },
+            "transport-parallel": {
+              "sv": "Resa till parken",
+              "fi": "Matka puistoon"
+            }
+          },
+          "repairs": {
+            "ex.transport-choices.journey-primary-handover": {
+              "sv": "Ta linje 4. Den är framme vid stationen senast kl. 18.30.",
+              "fi": "Valitse linja 4. Se saapuu asemalle viimeistään klo 18.30."
+            },
+            "ex.transport-choices.journey-parallel-handover": {
+              "sv": "Ta linje 2. Den är framme vid parken senast kl. 10.00.",
+              "fi": "Valitse linja 2. Se saapuu puiston luo viimeistään klo 10.00."
+            }
+          },
+          "repairLabels": {
+            "ex.transport-choices.journey-primary-handover": {
+              "sv": "linje 4",
+              "fi": "linjalla 4"
+            },
+            "ex.transport-choices.journey-parallel-handover": {
+              "sv": "linje 2",
+              "fi": "linjalla 2"
+            }
+          }
+        }
+      },
+      "blocks": {}
+    }
+  },
+  "references": {
+    "grammar.transport-choices.means": {
+      "meaning": {
+        "sv": "Berätta vem som reser och hur personen tar sig fram.",
+        "fi": "Kerro, kuka matkustaa ja millä kulkutavalla."
+      }
+    },
+    "grammar.transport-choices.scheduled-service": {
+      "meaning": {
+        "sv": "Använd går om när en buss eller ett tåg avgår enligt tidtabellen.",
+        "fi": "Käytä verbiä går, kun kerrot bussin tai junan aikataulun mukaisen lähtöajan."
+      }
+    },
+    "grammar.transport-choices.boarding": {
+      "meaning": {
+        "sv": "Läs en instruktion om var du ska gå på bussen.",
+        "fi": "Lue ohje siitä, missä nouset bussiin."
+      }
+    },
+    "grammar.transport-choices.alighting": {
+      "meaning": {
+        "sv": "Berätta var någon ska gå av eller byta linje.",
+        "fi": "Kerro, missä jäädään pois tai vaihdetaan linjaa."
+      }
+    }
+  },
+  "unitTitle": {
+    "sv": "Att ta sig fram",
+    "fi": "Liikkuminen"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Att ta sig fram",
+      "fi": "Liikkuminen"
+    },
+    "body": {
+      "sv": "Du övade på att läsa en avgångstavla och meddela vilken resa som fungerar.",
+      "fi": "Harjoittelit lähtötaulun tulkitsemista ja sopivasta reitistä kertomista."
+    },
+    "fresh": {
+      "sv": "Du valde en genomförbar linje och passerade på dess avlysande stopp självständigt.",
+      "fi": "Valitsit toteuttamiskelpoisen linjan ja läpäisit sen valaistuksen itsenäisesti."
+    },
+    "independentTurns": {
+      "timetable-service-message": {
+        "sv": "Du använde formuläret för avresa.",
+        "fi": "Käytit reittipalvelulomaketta lähtöön."
+      }
+    }
+  }
+}

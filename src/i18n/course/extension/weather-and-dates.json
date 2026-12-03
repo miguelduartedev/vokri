@@ -1,0 +1,1981 @@
+{
+  "editorialStatus": "needs_review",
+  "lessons": {
+    "lesson.weather-and-dates.read-a-forecast": {
+      "title": {
+        "sv": "Läs en kort väderprognos",
+        "fi": "Lue lyhyt sääennuste"
+      },
+      "objective": {
+        "sv": "Välj en dag som passar med hjälp av en kort väderprognos.",
+        "fi": "Valitse sopiva päivä lyhyen sääennusteen avulla."
+      },
+      "completion": {
+        "sv": "Du övade på att läsa en prognos och skriva korta meningar om vädret.",
+        "fi": "Harjoittelit sääennusteen lukemista ja lyhyiden säälauseiden kirjoittamista."
+      },
+      "blocks": {
+        "step.weather-and-dates.forecast-labels": {
+          "explanation": {
+            "text": {
+              "sv": "Prognoser använder ofta korta ord. **Regn** är nederbörd och **sol** betyder här solsken. Både **väder** och **vädret** syftar på väderförhållanden.",
+              "fi": "Sääennusteissa käytetään usein lyhyitä merkintöjä. **Regn** tarkoittaa sadetta ja **sol** auringonpaistetta. Sekä **väder** että **vädret** viittaavat säähän."
+            }
+          },
+          "example-vader-fredag-regn-lordag-sol": {
+            "translation": {
+              "sv": "Väder · Fredag: regn. Lördag: solsken.",
+              "fi": "Sää · Perjantai: sade. Lauantai: auringonpaiste."
+            }
+          },
+          "example-vadret-pa-fredag": {
+            "translation": {
+              "sv": "Vädret på fredag.",
+              "fi": "Perjantain sää."
+            }
+          }
+        },
+        "step.weather-and-dates.weather-sentences": {
+          "explanation": {
+            "text": {
+              "sv": "I de här vädermeningarna är **det** subjekt. Använd **varmt** eller **kallt** i mönstret **Det är …**. I det givna exemplet berättar **blir** hur vädret kommer att vara.",
+              "fi": "Näiden sääilmausten subjektina on **det**. Käytä rakenteessa **Det är …** muotoa **varmt** tai **kallt**. Annetussa esimerkissä **blir** kertoo, millaista säästä tulee."
+            }
+          },
+          "example-det-ar-kallt-pa-fredag": {
+            "translation": {
+              "sv": "Det är kallt på fredag.",
+              "fi": "Perjantaina on kylmä."
+            }
+          },
+          "example-pa-lordag-blir-det-varmt": {
+            "translation": {
+              "sv": "Det blir varmt på lördag.",
+              "fi": "Lauantaina on lämmintä."
+            }
+          },
+          "example-det-ar-varmt-pa-lordag": {
+            "translation": {
+              "sv": "Det är varmt på lördag.",
+              "fi": "Lauantaina on lämmin."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.weather-and-dates.forecast-activity": {
+          "instruction": {
+            "sv": "Båda dagarna är gratis. Gruppen vill ha solsken för utomhusmålning. Vilken dag passar dem?",
+            "fi": "Molemmat päivät ovat ilmaisia. Ryhmä haluaa auringonpaistetta ulkomaalausta varten. Mikä päivä sopii heille?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Fredag",
+              "fi": "Perjantai"
+            },
+            "b": {
+              "sv": "Lördag",
+              "fi": "Lauantai"
+            },
+            "c": {
+              "sv": "Båda dagarna går bra",
+              "fi": "Kumpi tahansa päivä"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Lördag är den soliga dagen.",
+              "fi": "Lauantai on aurinkoinen päivä."
+            },
+            "notSure": {
+              "sv": "Lördag är den soliga dagen.",
+              "fi": "Lauantai on aurinkoinen päivä."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Regn betyder regn.",
+                "fi": "Regn tarkoittaa sadetta."
+              },
+              "c": {
+                "sv": "Prognosen ger sol på bara en dag.",
+                "fi": "Ennuste antaa aurinkoa vain yhtenä päivänä."
+              }
+            }
+          }
+        },
+        "ex.weather-and-dates.forecast-gloss": {
+          "instruction": {
+            "sv": "Vilket väder bör denna besökare förbereda sig för?",
+            "fi": "Mihin säähän vierailijan tulisi varautua?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det Regnar betyder att det regnar.",
+              "fi": "Det regnar tarkoittaa, että sataa."
+            },
+            "notSure": {
+              "sv": "Det Regnar betyder att det regnar.",
+              "fi": "Det regnar tarkoittaa, että sataa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Den delade glansen identifierar regn.",
+                "fi": "Yhteinen kiilto tunnistaa sateen."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Det regnar.",
+            "fi": "Det regnar. (Sataa.)"
+          },
+          "choices": {
+            "a": {
+              "sv": "Regn",
+              "fi": "Sade"
+            },
+            "b": {
+              "sv": "Sol",
+              "fi": "Aurinkoinen sää"
+            }
+          }
+        },
+        "ex.weather-and-dates.forecast-words": {
+          "instruction": {
+            "sv": "Matcha prognosetiketterna med deras innebörd.",
+            "fi": "Vastaa ennusteiden tarroja niiden merkityksiin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paren är lösta.",
+              "fi": "Parit on ratkaistu."
+            },
+            "notSure": {
+              "sv": "Matcha varje svenskt uttryck med dess innebörd.",
+              "fi": "Sopikaa yhteen jokaisen ruotsalaisen ilmaisun merkityksen kanssa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "pairs": {
+            "p0": {
+              "feedback": {
+                "sv": "Regn – regn",
+                "fi": "regn – sade"
+              },
+              "confirmation": {
+                "sv": "Regn – regn",
+                "fi": "regn – sade"
+              }
+            },
+            "p1": {
+              "feedback": {
+                "sv": "sol – solsken",
+                "fi": "sol – auringonpaiste"
+              },
+              "confirmation": {
+                "sv": "sol – solsken",
+                "fi": "sol – auringonpaiste"
+              }
+            },
+            "p2": {
+              "feedback": {
+                "sv": "Kallt – kallt",
+                "fi": "Kallt – kylmä"
+              },
+              "confirmation": {
+                "sv": "Kallt – kallt",
+                "fi": "Kallt – kylmä"
+              }
+            },
+            "p3": {
+              "feedback": {
+                "sv": "Varmt – varmt",
+                "fi": "Varmt – lämmin"
+              },
+              "confirmation": {
+                "sv": "Varmt – varmt",
+                "fi": "Varmt – lämmin"
+              }
+            }
+          }
+        },
+        "ex.weather-and-dates.forecast-build": {
+          "instruction": {
+            "sv": "Bygg väderredovisningen “It’ är varm på fredag.",
+            "fi": "Rakenna säätiedote “It’ lämpimäksi perjantaina."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "cue": {
+            "english": "It’s warm on Friday",
+            "finnish": "Perjantaina on lämmintä.",
+            "instructionEnglish": "Build the weather statement the cue."
+          },
+          "cueInstruction": {
+            "sv": "Bygg vädermeningen på svenska.",
+            "fi": "Muodosta ruotsinkielinen lause säästä."
+          }
+        },
+        "ex.weather-and-dates.forecast-label-regn": {
+          "instruction": {
+            "sv": "Skriv väderordet på svenska utan artikel.",
+            "fi": "Kirjoita sääsana ruotsiksi ilman artikkelia."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Detta är den prognostiserade etiketten.",
+              "fi": "Tämä on ennustemerkintä."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "From a new English forecast: rain. Write the Swedish weather label, without an article.",
+            "finnish": "Sade.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv väderordet på svenska utan artikel.",
+            "fi": "Kirjoita sääsana ruotsiksi ilman artikkelia."
+          }
+        },
+        "ex.weather-and-dates.forecast-label-sol": {
+          "instruction": {
+            "sv": "Från en ny engelsk prognos: solsken. Skriv det svenska vädermärket, utan artikel.",
+            "fi": "Englannin uudesta ennusteesta: auringonpaiste. Kirjoita Ruotsin säämerkki ilman artikkelia."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Detta är den prognostiserade etiketten.",
+              "fi": "Tämä on ennustemerkintä."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          }
+        },
+        "ex.weather-and-dates.forecast-write-warm": {
+          "instruction": {
+            "sv": "Berätta för en vän om vädret på svenska.",
+            "fi": "Kerro ystävälle säästä ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det visar rätt väder med hjälp av det och den lärda formen.",
+              "fi": "Siinä kerrotaan oikeasta säästä käyttäen detiä ja opetettua lomaketta."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Det är varm på fredag.": {
+                "sv": "Använd varmt efter Det är för vädret.",
+                "fi": "Käytä sään mukaan varmt det är:n jälkeen."
+              }
+            }
+          },
+          "cue": {
+            "english": "Tell a friend it is warm on Friday. The earlier forecasts are closed.",
+            "finnish": "Perjantaina on lämmintä.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Berätta för en vän om vädret på svenska.",
+            "fi": "Kerro ystävälle säästä ruotsiksi."
+          }
+        },
+        "ex.weather-and-dates.forecast-write-cold": {
+          "instruction": {
+            "sv": "Berätta för en vän om vädret på svenska.",
+            "fi": "Kerro ystävälle säästä ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det visar rätt väder med hjälp av det och den lärda formen.",
+              "fi": "Siinä kerrotaan oikeasta säästä käyttäen detiä ja opetettua lomaketta."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Det är kall på fredag.": {
+                "sv": "Använd kallt efter Det är för vädret.",
+                "fi": "Käytä kallt jälkeen Det är sään."
+              }
+            }
+          },
+          "cue": {
+            "english": "Tell a friend it is cold on Friday. The earlier forecasts are closed.",
+            "finnish": "Perjantaina on kylmää.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Berätta för en vän om vädret på svenska.",
+            "fi": "Kerro ystävälle säästä ruotsiksi."
+          }
+        }
+      },
+      "senses": {
+        "step.weather-and-dates.forecast-labels": {
+          "[\"sv-regn-91cffd9c\",\"regn\",\"rain in a forecast\"]": {
+            "sv": "regn i prognosen",
+            "fi": "sadetta sääennusteessa"
+          },
+          "[\"sv-sol-fe751b17\",\"sol\",\"sun or sunshine in a forecast\"]": {
+            "sv": "sol eller solsken i prognosen",
+            "fi": "aurinkoista säätä ennusteessa"
+          },
+          "[\"sv-vader-49d35b3e\",\"väder\",\"weather conditions\"]": {
+            "sv": "väder",
+            "fi": "sää"
+          },
+          "[\"sv-vader-49d35b3e\",\"vädret\",\"weather conditions\"]": {
+            "sv": "väder",
+            "fi": "sää"
+          }
+        },
+        "step.weather-and-dates.weather-sentences": {
+          "[\"sv-varm-7fc557fa\",\"varmt\",\"warm weather\"]": {
+            "sv": "varmt väder",
+            "fi": "lämmintä"
+          },
+          "[\"sv-kall-4b38a27a\",\"kallt\",\"cold weather\"]": {
+            "sv": "kallt väder",
+            "fi": "kylmää"
+          },
+          "[\"grammar.weather-and-dates.weather-det\",\"Det är varmt.\",\"Talk about the weather with det and the supplied neuter form.\"]": {
+            "sv": "Använd det som subjekt och den givna neutrumformen när du beskriver vädret.",
+            "fi": "Käytä säätä kuvatessasi subjektina det-sanaa ja adjektiivista annettua ett-muotoa."
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.weather-and-dates.read-and-write-a-date": {
+      "title": {
+        "sv": "Meddela rätt datum",
+        "fi": "Ilmoita oikea päivämäärä"
+      },
+      "objective": {
+        "sv": "Läs schemat och meddela det nya datumet.",
+        "fi": "Lue aikataulu ja ilmoita uusi päivämäärä."
+      },
+      "completion": {
+        "sv": "Du övade på att läsa datum och skriva ordningstal och månadsnamn.",
+        "fi": "Harjoittelit päivämäärien lukemista sekä järjestyslukujen ja kuukausien nimien kirjoittamista."
+      },
+      "blocks": {
+        "step.weather-and-dates.date-ordinals": {
+          "explanation": {
+            "text": {
+              "sv": "Använd rätt ordningstal för dagen i månaden. Dagens kalender har dag 1, 2 eller 3. På en etikett betyder **Nästa** nästa tid eller tillfälle.",
+              "fi": "Kerro kuukauden päivä järjestysluvulla. Tämän harjoituksen kalenterissa on päivä 1, 2 tai 3. Merkinnän **Nästa** tarkoittaa seuraavaa aikaa tai tapahtumaa."
+            }
+          },
+          "example-den-forsta": {
+            "translation": {
+              "sv": "den första",
+              "fi": "ensimmäinen"
+            }
+          },
+          "example-den-andra": {
+            "translation": {
+              "sv": "den andra",
+              "fi": "toinen"
+            }
+          },
+          "example-den-tredje": {
+            "translation": {
+              "sv": "den tredje",
+              "fi": "kolmas"
+            }
+          },
+          "example-nasta-tid": {
+            "translation": {
+              "sv": "Nästa gång",
+              "fi": "Seuraavalla kerralla"
+            }
+          }
+        },
+        "step.weather-and-dates.date-months": {
+          "explanation": {
+            "text": {
+              "sv": "Lägg nu till månaden. **Den** + ordningstal + månad anger en viss dag. **I** tillsammans med månaden kan ange en längre period. Månader skrivs normalt med liten begynnelsebokstav i datum.",
+              "fi": "Lisää nyt kuukausi. Rakenne **den** + järjestysluku + kuukausi ilmaisee tietyn päivän. Kuukauden edellä **i** voi ilmaista väljemmän ajanjakson. Kuukausien nimet kirjoitetaan tällaisissa päivämäärissä yleensä pienellä alkukirjaimella."
+            }
+          },
+          "example-vi-ses-den-tredje-juni": {
+            "translation": {
+              "sv": "Vi ska träffas den tredje juni.",
+              "fi": "Kokous pidetään kesäkuun kolmantena päivänä."
+            }
+          },
+          "example-jag-var-dar-i-maj": {
+            "translation": {
+              "sv": "Jag var där i maj.",
+              "fi": "Olin siellä toukokuussa."
+            }
+          },
+          "example-nasta-tid-den-andra-maj": {
+            "translation": {
+              "sv": "Nästa gång: den andra maj.",
+              "fi": "Seuraava kerta: toukokuun toinen."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.weather-and-dates.date-ordinal-pairs": {
+          "instruction": {
+            "sv": "Matcha kalenderorden till dagtalen.",
+            "fi": "Täsmää kalenterin sanoihin päivän numeroihin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paren är lösta.",
+              "fi": "Parit on ratkaistu."
+            },
+            "notSure": {
+              "sv": "Matcha varje svenskt uttryck med dess innebörd.",
+              "fi": "Sopikaa yhteen jokaisen ruotsalaisen ilmaisun merkityksen kanssa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "pairs": {
+            "p0": {
+              "feedback": {
+                "sv": "första – dag 1",
+                "fi": "första – päivä 1"
+              },
+              "confirmation": {
+                "sv": "första – dag 1",
+                "fi": "första – päivä 1"
+              }
+            },
+            "p1": {
+              "feedback": {
+                "sv": "Andra – dag 2",
+                "fi": "Andra – päivä 2"
+              },
+              "confirmation": {
+                "sv": "Andra – dag 2",
+                "fi": "Andra – päivä 2"
+              }
+            },
+            "p2": {
+              "feedback": {
+                "sv": "Tredje – dag 3",
+                "fi": "tredje – päivä 3"
+              },
+              "confirmation": {
+                "sv": "Tredje – dag 3",
+                "fi": "tredje – päivä 3"
+              }
+            }
+          }
+        },
+        "ex.weather-and-dates.date-interpret": {
+          "instruction": {
+            "sv": "Vilken kalenderpost matchar meddelandet?",
+            "fi": "Mikä kalenteri on sama kuin ilmoitus?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Dag 3 · maj",
+              "fi": "Päivä 3 · Toukokuu"
+            },
+            "b": {
+              "sv": "Dag 3 · juni",
+              "fi": "Päivä 3 · Kesäkuu"
+            },
+            "c": {
+              "sv": "Dag 6 · mars",
+              "fi": "Päivä 6 · Maaliskuu"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den tredje juni ger dag 3 i juni.",
+              "fi": "Den tredje juni antaa kolmannen päivän kesäkuussa."
+            },
+            "notSure": {
+              "sv": "Den tredje juni ger dag 3 i juni.",
+              "fi": "Den tredje juni antaa kolmannen päivän kesäkuussa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Juni betyder juni.",
+                "fi": "Juni tarkoittaa Junea."
+              },
+              "c": {
+                "sv": "Tredje är ordinal här. Juni är juni.",
+                "fi": "Tredje on tässä juhlassa, Juni on kesäkuussa."
+              }
+            }
+          }
+        },
+        "ex.weather-and-dates.date-clock-refresh": {
+          "instruction": {
+            "sv": "- Båda möteen är på morgonen.",
+            "fi": "Kummat tapaamiset ovat aamulla?"
+          },
+          "choices": {
+            "a": {
+              "sv": "08.00 och 08.30",
+              "fi": "08.00 ja 08.30"
+            },
+            "b": {
+              "sv": "08.00 och 09.30",
+              "fi": "08.00 ja 09.30"
+            },
+            "c": {
+              "sv": "08.00 och 09.00",
+              "fi": "08.00 ja 09.00"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Halv nio är en halvtimme före nio.",
+              "fi": "Halv nio on puoli tuntia ennen yhdeksää."
+            },
+            "notSure": {
+              "sv": "Halv nio är en halvtimme före nio.",
+              "fi": "Halv nio on puoli tuntia ennen yhdeksää."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Halv nio är före nio.",
+                "fi": "Halv nio on ennen yhdeksää."
+              },
+              "c": {
+                "sv": "Den andra posten är en halvtimme.",
+                "fi": "Toinen merkintä on puoli tuntia."
+              }
+            }
+          }
+        },
+        "ex.weather-and-dates.date-build": {
+          "instruction": {
+            "sv": "Bygg upp tidsbeställningssvaret “We’ på mötet den första maj.",
+            "fi": "Rakenna nimitysvastaus “We’ toukokuun ensimmäisenä päivänä pidettävään kokoukseen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "cue": {
+            "english": "We’re meeting on the first of May",
+            "finnish": "Tapaamme toukokuun ensimmäisenä päivänä.",
+            "instructionEnglish": "Build the appointment reply the cue."
+          },
+          "cueInstruction": {
+            "sv": "Bygg svaret om mötesdagen.",
+            "fi": "Muodosta tapaamispäivää koskeva vastaus."
+          }
+        },
+        "ex.weather-and-dates.date-report": {
+          "instruction": {
+            "sv": "Skriv datum. Ett numeriskt datum i ordning dag/månad fungerar. Om du stavar till det, använd svenska.",
+            "fi": "Kirjoita ajanvarauspäivä. Päivä-/kuukausitilauksen numeropäivä toimii. Jos kirjoittelet sen ääneen, käytä ruotsia."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Dag och månad identifierar mötet. Endast en stavad ordinal visar ordinalformen.",
+              "fi": "Päivä ja kuukausi tunnistavat tapaamisen. Vain tavallisissa merkeissä näkyy muodollinen muoto."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "3/6": {
+                "sv": "Månaden har rätt.",
+                "fi": "Kuukausi on oikea. Tarkista päivänumero."
+              },
+              "2 maj": {
+                "sv": "Kolla månadens namn.",
+                "fi": "Päivä on oikea. Tarkista kuukauden nimi."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Kalenderpost · dag 2 · juni",
+            "fi": "Kalenterimerkintä · päivä 2 · kesäkuu"
+          }
+        },
+        "ex.weather-and-dates.date-ordinal-första": {
+          "instruction": {
+            "sv": "Skriv bara svenska ordinal för dag 1. Inga datum eller siffror i detta svar.",
+            "fi": "Kirjoita vain ruotsalainen päiväkirja 1. Ei päiväystä tai numeroa tähän vastaukseen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Första är ordinal för dag 1.",
+              "fi": "Första on päivän ensimmäinen päivä."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          }
+        },
+        "ex.weather-and-dates.date-ordinal-andra": {
+          "instruction": {
+            "sv": "Skriv bara svenska ordinal för dag 2. Inga datum eller siffror i detta svar.",
+            "fi": "Kirjoita vain ruotsalainen päiväkirja 2. Ei päiväystä tai numeroa tähän vastaukseen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Andra är ordinal för dag 2.",
+              "fi": "Andra on toinen päivä."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          }
+        },
+        "ex.weather-and-dates.date-ordinal-tredje": {
+          "instruction": {
+            "sv": "Skriv bara svenska ordinal för dag 3. Inga datum eller siffror i detta svar.",
+            "fi": "Kirjoita vain ruotsalainen päiväkirja 3. Päiväys tai numerot tähän vastaukseen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Tredje är ordinal för dag 3.",
+              "fi": "Tredje on kolmas päivä."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          }
+        },
+        "ex.weather-and-dates.date-month-maj": {
+          "instruction": {
+            "sv": "Skriv månadens namn på svenska.",
+            "fi": "Kirjoita kuukauden nimi ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det är det svenska månadens namn.",
+              "fi": "Se on Ruotsin kuukauden nimi."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "Write the Swedish month name for May.",
+            "finnish": "Toukokuu.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv månadens namn på svenska.",
+            "fi": "Kirjoita kuukauden nimi ruotsiksi."
+          }
+        },
+        "ex.weather-and-dates.date-month-juni": {
+          "instruction": {
+            "sv": "Skriv månadens namn på svenska.",
+            "fi": "Kirjoita kuukauden nimi ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det är det svenska månadens namn.",
+              "fi": "Se on Ruotsin kuukauden nimi."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "Write the Swedish month name for June.",
+            "finnish": "Kesäkuu.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv månadens namn på svenska.",
+            "fi": "Kirjoita kuukauden nimi ruotsiksi."
+          }
+        }
+      },
+      "senses": {
+        "step.weather-and-dates.date-ordinals": {
+          "[\"sv-forsta-46c0c34c\",\"första\",\"first\"]": {
+            "sv": "första",
+            "fi": "ensimmäinen"
+          },
+          "[\"sv-andra-90b0d7a4\",\"andra\",\"second day as ordinal\"]": {
+            "sv": "andra dagen",
+            "fi": "toinen järjestyslukuna"
+          },
+          "[\"sv-tredje-aa59847b\",\"tredje\",\"third\"]": {
+            "sv": "tredje",
+            "fi": "kolmas"
+          },
+          "[\"sv-nasta-ceef0b50\",\"nästa\",\"next day as calendar label\"]": {
+            "sv": "nästa dag i kalendern",
+            "fi": "seuraava päivä kalenterissa"
+          }
+        },
+        "step.weather-and-dates.date-months": {
+          "[\"sv-maj-55efad41\",\"maj\",\"May as a month name\"]": {
+            "sv": "maj",
+            "fi": "toukokuu"
+          },
+          "[\"sv-juni-05a81aa2\",\"juni\",\"June as a month name\"]": {
+            "sv": "juni",
+            "fi": "kesäkuu"
+          },
+          "[\"grammar.weather-and-dates.calendar-date\",\"den tredje juni\",\"Use den with an ordinal and month for a specific date.\"]": {
+            "sv": "Ange ett datum med den, ett ordningstal och månadens namn.",
+            "fi": "Ilmaise tarkka päivämäärä rakenteella den + järjestysluku + kuukauden nimi."
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.weather-and-dates.tell-where-you-are": {
+      "title": {
+        "sv": "Berätta var du är",
+        "fi": "Kerro, missä olet"
+      },
+      "objective": {
+        "sv": "Beskriv var någon befinner sig utifrån den angivna personens perspektiv.",
+        "fi": "Kerro, missä joku on, annetun henkilön näkökulmasta."
+      },
+      "completion": {
+        "sv": "Du övade på att berätta var någon befinner sig eller väntar.",
+        "fi": "Harjoittelit kertomaan, missä joku on tai odottaa."
+      },
+      "blocks": {
+        "step.weather-and-dates.static-map": {
+          "explanation": {
+            "text": {
+              "sv": "Utgå från de former du redan känner till. **Här** betyder vid den som talar, **där** på en annan plats och **hemma** i hemmet. **Inne** och **ute** anger om någon är inomhus eller utomhus. **Väntar** är presens.",
+              "fi": "Aloita tutuista muodoista. **Här** tarkoittaa puhujan luona, **där** toisessa paikassa ja **hemma** kotona. **Inne** ja **ute** kertovat, onko joku sisällä vai ulkona. **Väntar** tarkoittaa preesensissä, että joku odottaa."
+            }
+          },
+          "example-jag-ar-inne": {
+            "translation": {
+              "sv": "Jag är inne.",
+              "fi": "Olen sisällä."
+            }
+          },
+          "example-jag-ar-ute": {
+            "translation": {
+              "sv": "Jag är utanför.",
+              "fi": "Olen ulkona."
+            }
+          },
+          "example-lo-vantar-dar": {
+            "translation": {
+              "sv": "Han väntar där.",
+              "fi": "Lo odottaa siellä."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.weather-and-dates.static-referent": {
+          "instruction": {
+            "sv": "Mira pekar till hallen och skriver det här meddelandet.",
+            "fi": "Mira osoittaa aulaan ja kirjoittaa viestin."
+          },
+          "choices": {
+            "a": {
+              "sv": "Vid ingången med dig",
+              "fi": "Sisäänkäynnillä kanssasi"
+            },
+            "b": {
+              "sv": "Vid hallen",
+              "fi": "Salin luona"
+            },
+            "c": {
+              "sv": "Hemma",
+              "fi": "Kotona"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Där pekar på hallen i detta meddelande.",
+              "fi": "Där viittaa halliin tässä viestissä."
+            },
+            "notSure": {
+              "sv": "Där pekar på hallen i detta meddelande.",
+              "fi": "Där viittaa halliin tässä viestissä."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Mira pekar på en annan plats.",
+                "fi": "Mira osoittaa toiseen paikkaan."
+              },
+              "c": {
+                "sv": "Hemma skulle säga hemma.",
+                "fi": "Hemma sanoisi kotona."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Här: ingången. Där: salen.\nMira: Lo väntar där.",
+            "fi": "Här: sisäänkäynti. Där: sali.\nMira: Lo väntar där."
+          }
+        },
+        "ex.weather-and-dates.static-labels": {
+          "instruction": {
+            "sv": "Matcha statiska meddelanden med platserna.",
+            "fi": "Soveltuu staattisten viestien ja sijaintien välillä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paren är lösta.",
+              "fi": "Parit on ratkaistu."
+            },
+            "notSure": {
+              "sv": "Matcha varje svenskt uttryck med dess innebörd.",
+              "fi": "Sopikaa yhteen jokaisen ruotsalaisen ilmaisun merkityksen kanssa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "pairs": {
+            "p0": {
+              "feedback": {
+                "sv": "Jag är ute. — Utanför.",
+                "fi": "Jag är ute. – Ulkona"
+              },
+              "confirmation": {
+                "sv": "Jag är ute. — Utanför.",
+                "fi": "Jag är ute. – Ulkona"
+              }
+            },
+            "p1": {
+              "feedback": {
+                "sv": "Jag är inne. — Inuti",
+                "fi": "Jag är inne. – Sisällä"
+              },
+              "confirmation": {
+                "sv": "Jag är inne. — Inuti",
+                "fi": "Jag är inne. – Sisällä"
+              }
+            },
+            "p2": {
+              "rightText": {
+                "sv": "Hemma",
+                "fi": "Kotona"
+              },
+              "feedback": {
+                "sv": "Jag är hemma. — Hemma",
+                "fi": "Jag är hemma. – Kotona"
+              },
+              "confirmation": {
+                "sv": "Jag är hemma. — Hemma",
+                "fi": "Jag är hemma. – Kotona"
+              }
+            }
+          }
+        },
+        "ex.weather-and-dates.static-wait-build": {
+          "instruction": {
+            "sv": "Säg att Liv väntar här, där du är.",
+            "fi": "Sano, että Liv odottaa täällä, missä olet."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          }
+        },
+        "ex.weather-and-dates.static-write-outside": {
+          "instruction": {
+            "sv": "En vän frågar var du är. Säg på svenska “I am outside”.",
+            "fi": "Ystävä kysyy, missä olet. Sano ruotsiksi “I am outside”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ditt meddelande ger en statisk position.",
+              "fi": "Viestisi antaa staattisen sijainnin."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "I am outside",
+            "finnish": "Olen ulkona.",
+            "instructionEnglish": "A friend asks where you are. Say in Swedish the cue."
+          },
+          "cueInstruction": {
+            "sv": "Din vän undrar var du är. Svara på svenska.",
+            "fi": "Ystäväsi kysyy, missä olet. Vastaa ruotsiksi."
+          }
+        },
+        "ex.weather-and-dates.static-write-inside": {
+          "instruction": {
+            "sv": "En vän frågar var du är. Säg på svenska “I am inside”.",
+            "fi": "Ystävä kysyy, missä olet. Sano ruotsiksi “I am inside”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ditt meddelande ger en statisk position.",
+              "fi": "Viestisi antaa staattisen sijainnin."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "I am inside",
+            "finnish": "Olen sisällä.",
+            "instructionEnglish": "A friend asks where you are. Say in Swedish the cue."
+          },
+          "cueInstruction": {
+            "sv": "Din vän undrar var du är. Svara på svenska.",
+            "fi": "Ystäväsi kysyy, missä olet. Vastaa ruotsiksi."
+          }
+        },
+        "ex.weather-and-dates.static-wait-write": {
+          "instruction": {
+            "sv": "Du är vid ingången. Noor har inte kommit. Berätta för dem “I’ m väntar här.",
+            "fi": "Olet sisäänkäynnin vieressä. Noor ei ole saapunut. Kerro heille, että “I’ m odottaa täällä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Väntar ger den aktuella åtgärden och här pekar på din plats.",
+              "fi": "Väntar antaa ajankohtaiset tiedot ja här pistettä sijainnistasi."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "I’m waiting here",
+            "finnish": "Odotan täällä.",
+            "instructionEnglish": "You are beside the entrance. Noor has not arrived. Tell them the cue."
+          },
+          "cueInstruction": {
+            "sv": "Du står vid ingången. Noor har inte kommit. Skriv svaret i ledtråden.",
+            "fi": "Olet sisäänkäynnin luona. Noor ei ole saapunut. Kirjoita vihjeen mukainen viesti ruotsiksi."
+          }
+        }
+      },
+      "senses": {
+        "step.weather-and-dates.static-map": {
+          "[\"sv-inne-03a2139a\",\"inne\",\"located inside\"]": {
+            "sv": "inne på en plats",
+            "fi": "sisällä"
+          },
+          "[\"sv-ute-1ea126c6\",\"ute\",\"located outside\"]": {
+            "sv": "ute på en plats",
+            "fi": "ulkona"
+          },
+          "[\"sv-vanta-c409e478\",\"väntar\",\"wait at the meeting place\"]": {
+            "sv": "vänta vid mötesplatsen",
+            "fi": "odottaa tapaamispaikalla"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.weather-and-dates.tell-where-you-are-going": {
+      "title": {
+        "sv": "Säg vart du är på väg",
+        "fi": "Kerro, minne olet menossa"
+      },
+      "objective": {
+        "sv": "Berätta vart någon är på väg utifrån en given persons perspektiv.",
+        "fi": "Kerro ystävälle, minne joku on menossa, annetun henkilön näkökulmasta."
+      },
+      "completion": {
+        "sv": "Du övade på att välja olika ord beroende på om någon är på en plats eller på väg dit.",
+        "fi": "Harjoittelit valitsemaan eri ilmauksia sen mukaan, onko henkilö jo paikassa vai matkalla sinne."
+      },
+      "blocks": {
+        "step.weather-and-dates.endpoints": {
+          "explanation": {
+            "text": {
+              "sv": "Titta först på var personerna befinner sig. Använd **här**, **där** eller **hemma** om läget. Använd **hit** för rörelse mot talaren, **dit** för rörelse mot en annan plats och **hem** för rörelse mot hemmet.",
+              "fi": "Katso ensin, missä ihmiset ovat. Käytä sijainnista sanoja **här**, **där** tai **hemma**. Liikkeestä puhujan luo käytetään sanaa **hit**, muualle sanaa **dit** ja kotiin sanaa **hem**."
+            }
+          },
+          "example-you-are-at-the-community-room-noor-is-at-the-station-kan-du-komm": {
+            "translation": {
+              "sv": "Kan du komma hit, till sällskapsrummet?",
+              "fi": "Voitko tulla tänne, yhteisön huoneeseen?"
+            }
+          },
+          "example-you-are-at-the-station-noor-is-at-the-community-room-jag-kommer": {
+            "translation": {
+              "sv": "Jag kommer dit, till samhällsrummet.",
+              "fi": "Tulen sinne, yhdyskuntahuoneeseen."
+            }
+          },
+          "example-jag-ar-hemma-vi-gar-hem-nu": {
+            "translation": {
+              "sv": "Jag är hemma, vi ska hem nu.",
+              "fi": "Olen kotona ja lähdemme nyt kotiin."
+            }
+          }
+        },
+        "step.weather-and-dates.endpoint-reference": {
+          "explanation": {
+            "text": {
+              "sv": "Känn igen de här rörelseorden när du läser en instruktion. Jämför gärna med **ute** och **inne**, som beskriver var någon är.",
+              "fi": "Tunnista nämä liikesuunnan sanat kirjoitetusta ohjeesta. Vertaa niitä sanoihin **ute** ja **inne**, jotka kertovat, missä joku on."
+            }
+          },
+          "example-ga-in": {
+            "translation": {
+              "sv": "Gå in! Gå in!",
+              "fi": "Mene sisälle!"
+            }
+          },
+          "example-ga-ut": {
+            "translation": {
+              "sv": "Gå ut härifrån!",
+              "fi": "Mene ulos!"
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.weather-and-dates.endpoint-map": {
+          "instruction": {
+            "sv": "Matcha varje ruttbeskrivning med destinationsordet.",
+            "fi": "Soveltuu reittien kuvaukseen kohdesanan kanssa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paren är lösta.",
+              "fi": "Parit on ratkaistu."
+            },
+            "notSure": {
+              "sv": "Matcha varje svenskt uttryck med dess innebörd.",
+              "fi": "Sopikaa yhteen jokaisen ruotsalaisen ilmaisun merkityksen kanssa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "pairs": {
+            "p0": {
+              "leftText": {
+                "sv": "Mot den plats där talaren är nu",
+                "fi": "Kohti paikkaa, jossa puhuja on nyt"
+              },
+              "feedback": {
+                "sv": "Mot den plats där talaren är nu — tryck",
+                "fi": "Kohti paikkaa, jossa puhuja on nyt – iske"
+              },
+              "confirmation": {
+                "sv": "Mot den plats där talaren är nu — tryck",
+                "fi": "Kohti paikkaa, jossa puhuja on nyt – iske"
+              },
+              "reveal": {
+                "sv": "Mot den plats där talaren är nu innebär slag.",
+                "fi": "Kohti paikkaa, jossa kaiutin on nyt, tarkoittaa osumaa."
+              }
+            },
+            "p1": {
+              "leftText": {
+                "sv": "Mot den andra platsen talaren nämner",
+                "fi": "Kohti toista paikkaa, jonka puhuja mainitsee"
+              },
+              "feedback": {
+                "sv": "Mot den andra platsen talaren nämner — dit",
+                "fi": "Kohti toista paikkaa, jonka puhuja mainitsee: dit"
+              },
+              "confirmation": {
+                "sv": "Mot den andra platsen talaren nämner — dit",
+                "fi": "Kohti toista paikkaa, jonka puhuja mainitsee: dit"
+              },
+              "reveal": {
+                "sv": "Mot den andra platsen talaren nämner betyder dit.",
+                "fi": "Toiseen paikkaan päin puhujan mainitsema tarkoittaa dit."
+              }
+            },
+            "p2": {
+              "leftText": {
+                "sv": "Mot hemmet",
+                "fi": "Kotiin"
+              },
+              "feedback": {
+                "sv": "Mot hemmet — fåll",
+                "fi": "Kohti kotia – helma"
+              },
+              "confirmation": {
+                "sv": "Mot hemmet — fåll",
+                "fi": "Kohti kotia – helma"
+              },
+              "reveal": {
+                "sv": "Mot hemmet betyder fåll.",
+                "fi": "Kotiin päin tarkoittaa helmaa."
+              }
+            }
+          }
+        },
+        "ex.weather-and-dates.endpoint-read": {
+          "instruction": {
+            "sv": "Du är i hallen. Gruppen utanför ser meddelandet **Gå in!** Vad säger det dem att göra?",
+            "fi": "Olet käytävällä. Ryhmä näkee viestin **Gå in!** Mitä se käskee heitä tekemään?"
+          },
+          "choices": {
+            "c": {
+              "sv": "Gå hem",
+              "fi": "Mene kotiin"
+            },
+            "a": {
+              "sv": "Gå in",
+              "fi": "Mene sisälle"
+            },
+            "b": {
+              "sv": "Vänta utomhus",
+              "fi": "Odota ulkona"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "In ger riktningen mot insidan.",
+              "fi": "In antaa suunnan kohti sisäpuolta."
+            },
+            "notSure": {
+              "sv": "In ger riktningen mot insidan.",
+              "fi": "In antaa suunnan kohti sisäpuolta."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Detta är en riktning att röra sig.",
+                "fi": "Tämä on suunta liikkua."
+              },
+              "c": {
+                "sv": "Hem är vägen hem.",
+                "fi": "Hem on suuntana kotiin."
+              }
+            }
+          }
+        },
+        "ex.weather-and-dates.endpoint-change": {
+          "instruction": {
+            "sv": "Budskapet är **Jag är hemma**. Ändra det till att säga “I’ m gå hem nu.",
+            "fi": "Viesti on **Jag är hemma**. Vaihda se sanomaan “I’ ja mene nyt kotiin."
+          },
+          "preserve": {
+            "sv": "Jag...",
+            "fi": "Jag..."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Rörelsen mot hemmet tar fåll.",
+              "fi": "Liikkuminen kohti kotia vie helmat."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "near": {
+              "Jag går hemma nu.": {
+                "sv": "Använd fållen för att beskriva hemfärden.",
+                "fi": "Käytä helmaa kuvaamaan kotiin menoa."
+              }
+            }
+          },
+          "cue": {
+            "english": "I’m going home now",
+            "finnish": "Menen nyt kotiin.",
+            "instructionEnglish": "The message is **Jag är hemma**. Change it to say the cue."
+          },
+          "cueInstruction": {
+            "sv": "Ändra **Jag är hemma** så att meddelandet uttrycker rörelse enligt ledtråden.",
+            "fi": "Muuta viestiä **Jag är hemma** niin, että se ilmaisee liikkumista vihjeen mukaan."
+          }
+        },
+        "ex.weather-and-dates.endpoint-visit": {
+          "instruction": {
+            "sv": "Skriv till din vän på svenska.",
+            "fi": "Kirjoita ystävällesi ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Uppdateringen ger rätt destination. En namngiven plats kan kommunicera det utan att visa din.",
+              "fi": "Päivitys antaa oikean kohteen. Nimetty paikka voi viestiä sen näyttämättä dit."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Jag kommer hit.": {
+                "sv": "Du är på stationen, men destinationen är gemenskapsrummet. Använd dit.",
+                "fi": "Olet asemalla, mutta määränpäänä on yhteishuone."
+              }
+            },
+            "near": {
+              "Jag kommer där.": {
+                "sv": "Referensen är förståelig. Använd dit för förflyttning mot den platsen.",
+                "fi": "Referenssi on ymmärrettävä. Käytä ditiä liikkuaksesi kohti sitä paikkaa."
+              }
+            }
+          },
+          "cue": {
+            "english": "You are at the station. Your friend is in the community room. Tell your friend you are coming there.",
+            "finnish": "Olet asemalla ja ystäväsi on kerhotilassa. Kerro, että olet tulossa sinne.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv till din vän på svenska.",
+            "fi": "Kirjoita ystävällesi ruotsiksi."
+          }
+        },
+        "ex.weather-and-dates.endpoint-write-hit": {
+          "instruction": {
+            "sv": "Du är på ett annat rum. Fråga Noor “Can you come here?”",
+            "fi": "Olet eri huoneessa. Kysy Noorilta “Can you come here?”"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Använd destinationsordet när det rör sig.",
+              "fi": "Käytä määränpää-sanaa, kun on liikettä."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Kan du komma här?": {
+                "sv": "Det är en statisk form. Välj träff för destinationen.",
+                "fi": "Se on staattinen muoto. Valitse kohde."
+              }
+            }
+          },
+          "cue": {
+            "english": "Can you come here?",
+            "finnish": "Voitko tulla tänne?",
+            "instructionEnglish": "You are at a different room. Ask Noor the cue"
+          },
+          "cueInstruction": {
+            "sv": "Du är i ett annat rum. Ställ frågan till Noor på svenska.",
+            "fi": "Olet toisessa huoneessa. Esitä Noorille vihjeen kysymys ruotsiksi."
+          }
+        },
+        "ex.weather-and-dates.endpoint-write-hem": {
+          "instruction": {
+            "sv": "Du och din vän lämnar stationen. Säg “We’ går hem nu.",
+            "fi": "Sinä ja ystäväsi lähdette asemalta. Sano “We’ ja palaatte nyt kotiin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Använd destinationsordet när det rör sig.",
+              "fi": "Käytä määränpää-sanaa, kun on liikettä."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Vi går hemma nu.": {
+                "sv": "Det är en statisk form. Välj fåll för destinationen.",
+                "fi": "Se on staattinen muoto. Valitse helma määränpäähän."
+              }
+            }
+          },
+          "cue": {
+            "english": "We’re going home now",
+            "finnish": "Menemme nyt kotiin.",
+            "instructionEnglish": "You and your friend are leaving the station. Say the cue."
+          },
+          "cueInstruction": {
+            "sv": "Du och din vän lämnar stationen. Skriv meddelandet på svenska.",
+            "fi": "Sinä ja ystäväsi lähdette asemalta. Kirjoita viesti ruotsiksi."
+          }
+        }
+      },
+      "senses": {
+        "step.weather-and-dates.endpoints": {
+          "[\"sv-hit-22be2294\",\"hit\",\"toward the speaker’s reference point\"]": {
+            "sv": "hit, mot den plats som talaren utgår från",
+            "fi": "tänne, kohti puhujan tarkoittamaa paikkaa"
+          },
+          "[\"sv-dit-55d485c4\",\"dit\",\"toward another place\"]": {
+            "sv": "dit, till en annan plats",
+            "fi": "sinne, kohti toista paikkaa"
+          },
+          "[\"sv-hem-baadb5df\",\"hem\",\"going home\"]": {
+            "sv": "hem, på väg till bostaden",
+            "fi": "kotiin"
+          },
+          "[\"grammar.weather-and-dates.destination\",\"här → hit\",\"Choose the word for the destination when there is movement.\"]": {
+            "sv": "Använd riktningsformen när någon rör sig mot en plats.",
+            "fi": "Käytä suuntaa ilmaisevaa muotoa, kun joku liikkuu kohti paikkaa."
+          }
+        },
+        "step.weather-and-dates.endpoint-reference": {
+          "[\"sv-in-c4be1427\",\"in\",\"toward the inside\"]": {
+            "sv": "in, mot insidan",
+            "fi": "sisään"
+          },
+          "[\"sv-ut-bdca74e3\",\"ut\",\"toward the outside\"]": {
+            "sv": "ut, mot utsidan",
+            "fi": "ulos"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.weather-and-dates.move-a-meeting": {
+      "title": {
+        "sv": "Flytta en träff på grund av vädret",
+        "fi": "Siirrä tapaamista sään takia"
+      },
+      "objective": {
+        "sv": "Utgå från prognosen och när ni kan ses för att föreslå ny dag och plats.",
+        "fi": "Ehdota uutta päivää ja paikkaa sään ja yhteisen vapaan ajan perusteella."
+      },
+      "completion": {
+        "sv": "Du övade på att flytta en träff och tydligt ange var ni är eller vart ni ska.",
+        "fi": "Harjoittelit tapaamisen siirtämistä ja kertomaan selvästi, missä olette tai minne menette."
+      },
+      "blocks": {
+        "step.weather-and-dates.reschedule-example": {
+          "explanation": {
+            "text": {
+              "sv": "Berätta först om vädret om det hjälper mottagaren att förstå ändringen. Ge sedan det nya datumet och platsen i en annan mening.",
+              "fi": "Kerro säästä ensin, jos se auttaa ymmärtämään muutoksen syyn. Kerro uusi päivä ja paikka toisessa lauseessa."
+            }
+          },
+          "example-det-ar-kallt-i-maj-vi-ses-inne-den-tredje-juni": {
+            "translation": {
+              "sv": "Det är kallt i maj. Vi träffas inne den tredje juni.",
+              "fi": "Toukokuussa on kylmä. Tapaamme sisällä kesäkuun kolmantena päivänä."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.weather-and-dates.reschedule-practice": {
+          "instruction": {
+            "sv": "Båda kan träffas vid båda tillfällena. Aktiviteten behöver solsken. Vilken plats fungerar?",
+            "fi": "Kummatkin voivat tavata milloin tahansa. Aktiviteetti tarvitsee auringonpaistetta."
+          },
+          "choices": {
+            "a": {
+              "sv": "1 maj kl. 11.00",
+              "fi": "1. toukokuuta klo 11.00"
+            },
+            "b": {
+              "sv": "2 maj kl. 11.00",
+              "fi": "2. toukokuuta klo 11.00"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den andra prognosen ger solsken.",
+              "fi": "Toinen ennuste antaa auringonpaistetta."
+            },
+            "notSure": {
+              "sv": "Den andra prognosen ger solsken.",
+              "fi": "Toinen ennuste antaa auringonpaistetta."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Regn betyder regn.",
+                "fi": "Regn tarkoittaa sadetta."
+              }
+            }
+          }
+        },
+        "ex.weather-and-dates.meeting-primary-read": {
+          "instruction": {
+            "sv": "Vad ger prognosen för den ursprungliga utomhusplanen?",
+            "fi": "Mitä ennuste kertoo alkuperäisestä ulkoilusuunnitelmasta?"
+          },
+          "choices": {
+            "c": {
+              "sv": "Varmt och torrt",
+              "fi": "Lämmintä ja kuivaa"
+            },
+            "a": {
+              "sv": "Regn",
+              "fi": "Sade"
+            },
+            "b": {
+              "sv": "Kallt väder",
+              "fi": "Kylmä sää"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Regn betyder regn.",
+              "fi": "Regn tarkoittaa sadetta."
+            },
+            "notSure": {
+              "sv": "Regn betyder regn.",
+              "fi": "Regn tarkoittaa sadetta."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Etiketten rapporterar regn.",
+                "fi": "Etiketissä kerrotaan sateesta."
+              },
+              "c": {
+                "sv": "Prognosen ger inte torrt väder.",
+                "fi": "Ennuste ei anna kuivaa säätä."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Lektion utomhus · 1 juni kl. 18.00 · prognos: regn",
+            "fi": "Oppitunti ulkona · 1. kesäkuuta klo 18.00 · ennuste: regn"
+          }
+        },
+        "ex.weather-and-dates.meeting-primary-choose": {
+          "instruction": {
+            "sv": "Vilket alternativ passar prognosen och båda kalendrarna?",
+            "fi": "Mikä vaihtoehto sopii ennusteeseen ja kumpaankin kalenteriin?"
+          },
+          "choices": {
+            "a": {
+              "sv": "1 juni · 18.00 · inomhus",
+              "fi": "1. kesäkuuta · 18.00 · sisätiloissa"
+            },
+            "b": {
+              "sv": "2 juni · 18.00 · vid parken",
+              "fi": "2. kesäkuuta · 18.00 · puiston luona"
+            },
+            "c": {
+              "sv": "2 juni · 17.00 · vid parken",
+              "fi": "2. kesäkuuta · 17.00 · puiston luona"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Gruppen kan sammanträda i parken den 2 juni kl. 18.00.",
+              "fi": "Ryhmä voi kokoontua puistossa 2. kesäkuuta kello 18.00."
+            },
+            "notSure": {
+              "sv": "Gruppen kan sammanträda i parken den 2 juni kl. 18.00.",
+              "fi": "Ryhmä voi kokoontua puistossa 2. kesäkuuta kello 18.00."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Indoor-alternativet på dag 1 är inte tillgängligt.",
+                "fi": "Sisäilmavaihtoehtoa ei ole saatavilla ensimmäisenä päivänä."
+              },
+              "c": {
+                "sv": "Båda är gratis kl. 18.00, inte kl. 17.00.",
+                "fi": "Molemmat ovat vapaita kello 18.00, ei kello 17.00."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "1 juni · regn · ingen lokal inomhus\n2 juni · sol · båda kan bara kl. 18.00",
+            "fi": "1. kesäkuuta · regn · sisätilaa ei ole saatavilla\n2. kesäkuuta · sol · molemmille sopii vain klo 18.00"
+          }
+        },
+        "ex.weather-and-dates.meeting-primary-confirm": {
+          "instruction": {
+            "sv": "Skicka ett kort svenskt meddelande med det reviderade datum och mötesplats. Tiden är redan överenskommen. Du kan skriva datumet i dag/månad siffror.",
+            "fi": "Lähetä lyhyt ruotsinkielinen viesti, jossa on tarkistettu päivämäärä ja kokouspaikka. Aika on jo sovittu. Päivän ja kuukauden luvut voit kirjoittaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Datum och plats kontrolleras separat. Siffran anger datum när dagen och månaden är klar.",
+              "fi": "Päiväys ja paikka tarkistetaan erikseen. Digit kertovat päivämäärän, jolloin päivä ja kuukausi ovat selvillä."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Vi ses vid parken den första juni.": {
+                "sv": "Plats och månad är rätt. Kontrollera överenskommen dag.",
+                "fi": "Paikka ja kuukausi ovat oikeassa. Tarkista sovittu päivä."
+              },
+              "Vi ses vid parken den andra maj.": {
+                "sv": "Dag och plats är rätt. Kontrollera den överenskomna månaden.",
+                "fi": "Päivä ja paikka ovat kohdallaan. Tarkista sovittu kuukausi."
+              },
+              "Vi ses inne den andra juni.": {
+                "sv": "Gruppen träffas utanför.",
+                "fi": "Päiväys on oikea, ryhmä kokoontuu ulkona."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Överenskommet · 2 juni kl. 18.00 (kväll) · träff vid parken.",
+            "fi": "Sovittu tapaaminen · 2. kesäkuuta klo 18.00 (illalla) · tavataan puiston luona."
+          }
+        },
+        "ex.weather-and-dates.meeting-primary-ordinal": {
+          "instruction": {
+            "sv": "På en annan kalender, ge bara den svenska ordinalen för dag 1. Skriv ett ord, inte en figur.",
+            "fi": "Eri kalenterissa, anna vain ruotsalainen päiväkirja 1. Kirjoita sana, ei luku."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det är ordagrant för den nya dagen.",
+              "fi": "Tämä on uuden päivän tavallinen sana."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          }
+        },
+        "ex.weather-and-dates.meeting-primary-static": {
+          "instruction": {
+            "sv": "Nytt meddelande: du är redan hemma. Säg “I’ m hemma.",
+            "fi": "Uusi viesti: olet jo kotona. Sano “I’ m kotona."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hemma beskriver var du är.",
+              "fi": "Hemma kuvailee, missä olet."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Jag är hem.": {
+                "sv": "Använd hemma för en plats.",
+                "fi": "Käytä hemmaa sijaintina."
+              }
+            }
+          },
+          "cue": {
+            "english": "I’m at home",
+            "finnish": "Olen kotona.",
+            "instructionEnglish": "New message: you are already at home. Say the cue."
+          },
+          "cueInstruction": {
+            "sv": "Nytt meddelande: du är redan hemma. Skriv var du är på svenska.",
+            "fi": "Uusi viesti: olet jo kotona. Kirjoita ruotsiksi, missä olet."
+          }
+        },
+        "ex.weather-and-dates.meeting-primary-motion": {
+          "instruction": {
+            "sv": "Skriv till Liv på svenska.",
+            "fi": "Kirjoita Liville ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Svaret anger den avsedda destinationen. Endast dit visar det begärda riktningsordet.",
+              "fi": "Vastaus antaa aiotun määränpään. Vain ditissä on pyydetty suuntasana."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Jag kommer hit.": {
+                "sv": "Din destination är parken, bort från din nuvarande plats.",
+                "fi": "Kohteesi on puisto, pois nykyisestä paikastasi."
+              }
+            },
+            "near": {
+              "Jag kommer där.": {
+                "sv": "Använd dit med rörelse mot den andra platsen.",
+                "fi": "Käytä ditiä, jossa liikut toiseen paikkaan."
+              }
+            }
+          },
+          "cue": {
+            "english": "New message: you are at the hall. Liv is at the park. Tell Liv you are coming there.",
+            "finnish": "Olet salilla, ja Liv on puistossa. Kerro Liville, että olet tulossa sinne.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv till Liv på svenska.",
+            "fi": "Kirjoita Liville ruotsiksi."
+          }
+        },
+        "ex.weather-and-dates.meeting-parallel-read": {
+          "instruction": {
+            "sv": "Vad ger prognosen för den ursprungliga utomhusplanen?",
+            "fi": "Mitä ennuste kertoo alkuperäisestä ulkoilusuunnitelmasta?"
+          },
+          "choices": {
+            "c": {
+              "sv": "Varmt och torrt",
+              "fi": "Lämmintä ja kuivaa"
+            },
+            "a": {
+              "sv": "Regn",
+              "fi": "Sade"
+            },
+            "b": {
+              "sv": "Kallt väder",
+              "fi": "Kylmä sää"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kallt betyder kallt väder.",
+              "fi": "Kallt tarkoittaa kylmää säätä."
+            },
+            "notSure": {
+              "sv": "Kallt betyder kallt väder.",
+              "fi": "Kallt tarkoittaa kylmää säätä."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Kallt beskriver temperaturen.",
+                "fi": "Kallt kuvaa lämpötilaa."
+              },
+              "c": {
+                "sv": "Varmt betyder varmt, enligt prognosen.",
+                "fi": "Varmt tarkoittaa lämmintä."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Promenad · 2 maj kl. 14.00 · prognos: kallt",
+            "fi": "Kävely · 2. toukokuuta klo 14.00 · ennuste: kallt"
+          }
+        },
+        "ex.weather-and-dates.meeting-parallel-choose": {
+          "instruction": {
+            "sv": "Vilket alternativ passar prognosen och båda kalendrarna?",
+            "fi": "Mikä vaihtoehto sopii ennusteeseen ja kumpaankin kalenteriin?"
+          },
+          "choices": {
+            "a": {
+              "sv": "1 maj · 14.00 · utomhus",
+              "fi": "1. toukokuuta · 14.00 · ulkona"
+            },
+            "b": {
+              "sv": "2 maj · 14.00 · utomhus",
+              "fi": "2. toukokuuta · 14.00 · ulkona"
+            },
+            "c": {
+              "sv": "3 maj · 14.00 · utomhus",
+              "fi": "3. toukokuuta · 14.00 · ulkona"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Båda är gratis den 3 maj kl 14.00. Prognosen är varm.",
+              "fi": "Molemmat ovat ilmaisia 3. toukokuuta kello 14.00. Ennuste on lämmin."
+            },
+            "notSure": {
+              "sv": "Båda är gratis den 3 maj kl 14.00. Prognosen är varm.",
+              "fi": "Molemmat ovat ilmaisia 3. toukokuuta kello 14.00. Ennuste on lämmin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Detta datum är också för kallt för promenaden.",
+                "fi": "Nämä treffit ovat myös liian kylmät kävelylle."
+              },
+              "b": {
+                "sv": "Det här är den ursprungliga kallvädersluckan.",
+                "fi": "Tämä on alkuperäinen kylmäsään paikka."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "1 maj · kallt · båda är lediga\n2 maj kl. 14.00 · kallt\n3 maj kl. 14.00 · varmt · båda är lediga",
+            "fi": "1. toukokuuta · kallt · molemmat ovat vapaita\n2. toukokuuta klo 14.00 · kallt\n3. toukokuuta klo 14.00 · varmt · molemmat ovat vapaita"
+          }
+        },
+        "ex.weather-and-dates.meeting-parallel-confirm": {
+          "instruction": {
+            "sv": "Skicka ett kort svenskt meddelande med det reviderade datum och mötesplats. Tiden är redan överenskommen. Du kan skriva datumet i dag/månad siffror.",
+            "fi": "Lähetä lyhyt ruotsinkielinen viesti, jossa on tarkistettu päivämäärä ja kokouspaikka. Aika on jo sovittu. Päivän ja kuukauden luvut voit kirjoittaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Datum och plats kontrolleras separat. Siffran anger datum när dagen och månaden är klar.",
+              "fi": "Päiväys ja paikka tarkistetaan erikseen. Digit kertovat päivämäärän, jolloin päivä ja kuukausi ovat selvillä."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Vi ses ute den andra maj.": {
+                "sv": "Plats och månad är rätt. Kontrollera överenskommen dag.",
+                "fi": "Paikka ja kuukausi ovat oikeassa. Tarkista sovittu päivä."
+              },
+              "Vi ses ute den tredje juni.": {
+                "sv": "Dag och plats är rätt. Kontrollera den överenskomna månaden.",
+                "fi": "Päivä ja paikka ovat kohdallaan. Tarkista sovittu kuukausi."
+              },
+              "Vi ses inne den tredje maj.": {
+                "sv": "Gruppen träffas utanför.",
+                "fi": "Päiväys on oikea, ryhmä kokoontuu ulkona."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Överenskommet · 3 maj kl. 14.00 (eftermiddag) · träff utanför samlingslokalen, framför ingången.",
+            "fi": "Sovittu tapaaminen · 3. toukokuuta klo 14.00 (iltapäivällä) · tavataan ulkona kokoontumistilan edessä."
+          }
+        },
+        "ex.weather-and-dates.meeting-parallel-ordinal": {
+          "instruction": {
+            "sv": "På en annan kalender, ge bara den svenska ordinalen för dag 2. Skriv ett ord, inte en siffra.",
+            "fi": "Eri kalenterissa, anna vain ruotsalainen päivä 2. päivä, kirjoita sana, älä luku."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det är ordagrant för den nya dagen.",
+              "fi": "Tämä on uuden päivän tavallinen sana."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          }
+        },
+        "ex.weather-and-dates.meeting-parallel-static": {
+          "instruction": {
+            "sv": "Nytt meddelande: besöket är över och du är redan inne i hallen. Säg “I’ m inuti.",
+            "fi": "Uusi viesti: vierailu on ohi ja olet jo sisällä hallissa. Sano “I’ m sisällä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Inne beskriver var du är.",
+              "fi": "Inne kertoo, missä olet."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Jag är in.": {
+                "sv": "Använd inne för en plats.",
+                "fi": "Käytä Inneä sijaintiin."
+              }
+            }
+          },
+          "cue": {
+            "english": "I’m inside",
+            "finnish": "Olen sisällä.",
+            "instructionEnglish": "New message: the visit is over and you are already inside the hall. Say the cue."
+          },
+          "cueInstruction": {
+            "sv": "Nytt meddelande: besöket är slut och du är redan inne i hallen. Skriv var du är på svenska.",
+            "fi": "Uusi viesti: käynti on päättynyt ja olet jo hallissa sisällä. Kirjoita ruotsiksi, missä olet."
+          }
+        },
+        "ex.weather-and-dates.meeting-parallel-motion": {
+          "instruction": {
+            "sv": "Nytt meddelande: du är i hallen. Liv är i parken. Fråga Liv “Can you come here?” så de kommer till din hall.",
+            "fi": "Uusi viesti: olet hallilla. Liv on puistossa. Kysy Liviltä “Can you come here?”, niin he tulevat halliisi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Budskapet leder Liv till din plats.",
+              "fi": "Viesti ohjaa Livin kotiisi."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Kan du komma dit?": {
+                "sv": "Du är redan på den plats Liv behöver komma till. Använd hit.",
+                "fi": "Olet jo paikassa, johon Livin on tultava."
+              }
+            },
+            "near": {
+              "Kan du komma här?": {
+                "sv": "Använd hit för förflyttning mot din plats.",
+                "fi": "Käytä osumaa, kun liikut kohti sijaintiasi."
+              }
+            }
+          },
+          "cue": {
+            "english": "Can you come here?",
+            "finnish": "Voitko tulla tänne?",
+            "instructionEnglish": "New message: you are at the hall. Liv is at the park. Ask Liv the cue so they come to your hall."
+          },
+          "cueInstruction": {
+            "sv": "Du är i hallen. Liv är i parken. Ställ frågan så att Liv kommer till din hall.",
+            "fi": "Olet hallissa. Liv on puistossa. Esitä kysymys niin, että Liv tulee luoksesi halliin."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.weather-and-dates.weather-checkpoint": {
+          "heading": {
+            "sv": "Flytta en träff",
+            "fi": "Siirrä tapaamista"
+          },
+          "instruction": {
+            "sv": "Välj en plan som fungerar och bekräfta sedan datum och plats. Utgå från nya uppgifter i de sista uppgifterna.",
+            "fi": "Valitse sopiva suunnitelma ja vahvista päivämäärä ja paikka. Tee lopun tehtävät uusien tietojen pohjalta."
+          },
+          "routes": {
+            "weather-primary": {
+              "sv": "Lektion utomhus",
+              "fi": "Ulkoilmatunti"
+            },
+            "weather-parallel": {
+              "sv": "Promenad",
+              "fi": "Kävely"
+            }
+          },
+          "repairs": {
+            "ex.weather-and-dates.meeting-primary-confirm": {
+              "sv": "Fortsätt med planen som fungerar: 2 juni kl. 18.00.",
+              "fi": "Jatka toteuttamiskelpoisesta suunnitelmasta: 2. kesäkuuta klo 18.00."
+            },
+            "ex.weather-and-dates.meeting-parallel-confirm": {
+              "sv": "Fortsätt med planen som fungerar: 3 maj kl. 14.00.",
+              "fi": "Jatka toteuttamiskelpoisesta suunnitelmasta: 3. toukokuuta klo 14.00."
+            }
+          },
+          "repairLabels": {
+            "ex.weather-and-dates.meeting-primary-confirm": {
+              "sv": "2 juni",
+              "fi": "2. kesäkuuta"
+            },
+            "ex.weather-and-dates.meeting-parallel-confirm": {
+              "sv": "3 maj",
+              "fi": "3. toukokuuta"
+            }
+          }
+        }
+      }
+    }
+  },
+  "references": {
+    "grammar.weather-and-dates.weather-det": {
+      "meaning": {
+        "sv": "Använd det som subjekt och den givna neutrumformen när du beskriver vädret.",
+        "fi": "Käytä säätä kuvatessasi subjektina det-sanaa ja adjektiivista annettua ett-muotoa."
+      }
+    },
+    "grammar.weather-and-dates.calendar-date": {
+      "meaning": {
+        "sv": "Ange ett datum med den, ett ordningstal och månadens namn.",
+        "fi": "Ilmaise tarkka päivämäärä rakenteella den + järjestysluku + kuukauden nimi."
+      }
+    },
+    "grammar.weather-and-dates.destination": {
+      "meaning": {
+        "sv": "Använd riktningsformen när någon rör sig mot en plats.",
+        "fi": "Käytä suuntaa ilmaisevaa muotoa, kun joku liikkuu kohti paikkaa."
+      }
+    }
+  },
+  "unitTitle": {
+    "sv": "Väder och datum",
+    "fi": "Sää ja päivämäärät"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Väder och datum",
+      "fi": "Sää ja päivämäärät"
+    },
+    "body": {
+      "sv": "Du övade på att ändra en plan med hjälp av väderprognoser, datum och platser.",
+      "fi": "Harjoittelit muuttamaan suunnitelmaa sääennusteen, päivämäärien ja paikkatietojen perusteella."
+    },
+    "fresh": {
+      "sv": "Du läser prognosen, väljer en genomförbar förändring och självständigt skickat den nya datum och plats.",
+      "fi": "Luit ennusteen, valitsit mahdollisen muutoksen ja lähetit uuden päivämäärän ja paikan itsenäisesti."
+    },
+    "independentTurns": {
+      "rescheduling-ordinal": {
+        "sv": "Du skrev en ordinal för ett annat datum.",
+        "fi": "Kirjoitit tavan eri treffeille."
+      },
+      "rescheduling-direction": {
+        "sv": "Du använde det riktade ordet från den angivna synpunkten.",
+        "fi": "Käytitte suusanaa esitetystä näkökulmasta."
+      }
+    },
+    "references": {
+      "Other dates and months": {
+        "title": {
+          "sv": "Andra datum och månader",
+          "fi": "Muita päivämääriä ja kuukausia"
+        }
+      }
+    }
+  }
+}

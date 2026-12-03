@@ -166,9 +166,18 @@ export class CourseStore {
     return !!this.completedExtension(language);
   }
 
-  extensionEvidence(language: LearningLanguage) {
+  extensionReport(language: LearningLanguage) {
     const exit = this.completedExtension(language);
-    return exit ? summarizeWritingSamples(extensionSamples, this.completionOutcomes(exit)) : [];
+    if (!exit) return [];
+    const outcomes = this.completionOutcomes(exit);
+    return summarizeWritingSamples(extensionSamples, outcomes).map((row, i) => {
+      const { turn, dimension } = extensionSamples[i];
+      return { ...row, turn, dimension, modelOpened: outcomes.get(turn)?.classification === 'not_sure' };
+    });
+  }
+
+  extensionEvidence(language: LearningLanguage) {
+    return this.extensionReport(language).map(({ label, detail }) => ({ label, detail }));
   }
 
   private completionOutcomes(unit: CourseUnit, exercises?: ReadonlySet<string>) {
@@ -373,6 +382,10 @@ export class CourseStore {
             ? nextPracticeRoute(final, priorVariant).id
             : current?.checkpoint.variant
           : undefined;
+      const cueVersion = language === 'sv' && options.counterpart === 'fi'
+        ? unit.stageId === 'stage.a1-foundations' ? 'fi-v1'
+          : unit.stageId === 'stage.a1-everyday' ? 'extension-fi-v1' : undefined
+        : undefined;
       const now = this.now(),
         cp = enterStep(
           unit.lesson,
@@ -384,7 +397,7 @@ export class CourseStore {
           route && final?.kind === 'checkpoint' && final.routes?.alternateInPractice
             ? true
             : undefined,
-          language === 'sv' && unit.stageId === 'stage.a1-foundations' && options.counterpart === 'fi' ? 'fi-v1' : undefined,
+          cueVersion,
         );
       const { id } = this.db.getAllSync<{ id: string }>('SELECT lower(hex(randomblob(16))) id')[0];
       this.db.runSync(

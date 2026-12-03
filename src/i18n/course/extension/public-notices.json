@@ -1,0 +1,1407 @@
+{
+  "editorialStatus": "needs_review",
+  "lessons": {
+    "lesson.public-notices.read-a-notice": {
+      "title": {
+        "sv": "Ta reda på vad anslaget gäller",
+        "fi": "Selvitä, mitä ilmoitus koskee"
+      },
+      "objective": {
+        "sv": "Ta reda på vad anslaget gäller, vem det riktar sig till och var aktiviteten äger rum.",
+        "fi": "Selvitä, mitä ilmoitus koskee, kenelle se on tarkoitettu ja missä toiminta järjestetään."
+      },
+      "completion": {
+        "sv": "Du övade på att läsa ett anslag och berätta vart någon ska gå.",
+        "fi": "Harjoittelit lukemaan ilmoituksen ja kertomaan, minne pitää mennä."
+      },
+      "blocks": {
+        "step.public-notices.notice-labels": {
+          "explanation": {
+            "text": {
+              "sv": "Anslag börjar ofta med en kort rubrik. **En kommun** är en lokal förvaltning och **information** ger detaljer. **Gäller** säger vem eller vilken tid anslaget avser. **En aktivitet** nämner något för första gången och **aktiviteten** syftar på samma sak. Använd **öppet** med **ett center**. **Centret** är den bestämda formen.",
+              "fi": "Julkinen ilmoitus alkaa usein lyhyellä otsikolla. **En kommun** on kunta ja **information** kertoo tarkempia tietoja. **Gäller** kertoo, ketä tai mitä ajankohtaa ilmoitus koskee. **En aktivitet** esittelee toiminnan ja **aktiviteten** viittaa samaan toimintaan. Käytä muotoa **öppet** sanan **ett center** kanssa. **Centret** on keskuksen määräinen muoto."
+            }
+          },
+          "example-ny-aktivitet-pa-fredag": {
+            "translation": {
+              "sv": "Ny aktivitet på fredag.",
+              "fi": "Uusia aktiviteetteja perjantaina."
+            }
+          },
+          "example-aktiviteten-ar-vid-parken": {
+            "translation": {
+              "sv": "Aktiviteten är vid parken.",
+              "fi": "Toiminta on puiston vieressä."
+            }
+          },
+          "example-centret-ar-oppet-pa-fredag": {
+            "translation": {
+              "sv": "Centret är öppet på fredag.",
+              "fi": "Keskus on avoinna perjantaina."
+            }
+          },
+          "example-information-fran-kommunen-det-har-galler-grupp-a": {
+            "translation": {
+              "sv": "Information från kommunen. Detta gäller för grupp A.",
+              "fi": "Kunnalta saatua tietoa. Tämä koskee A-ryhmää."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.public-notices.notice-heading-match": {
+          "instruction": {
+            "sv": "Matcha varje rubrik med den typ av information den ger.",
+            "fi": "Täsmäävät kunkin suuntaan sen antamaan tietoon."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paren är lösta.",
+              "fi": "Parit on ratkaistu."
+            },
+            "notSure": {
+              "sv": "Matcha varje svenskt uttryck med dess innebörd.",
+              "fi": "Sopikaa yhteen jokaisen ruotsalaisen ilmaisun merkityksen kanssa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "pairs": {
+            "p0": {
+              "rightText": {
+                "sv": "När du ska gå in",
+                "fi": "Milloin mennä sisään"
+              },
+              "feedback": {
+                "sv": "Öppna på fredag — När du ska gå in",
+                "fi": "Öppet på fredag – Milloin mennä sisään"
+              },
+              "confirmation": {
+                "sv": "Öppna på fredag — När du ska gå in",
+                "fi": "Öppet på fredag – Milloin mennä sisään"
+              }
+            },
+            "p1": {
+              "leftText": {
+                "sv": "Information för grupp A",
+                "fi": "Tietopalvelu A"
+              },
+              "rightText": {
+                "sv": "Vem meddelandet är till för",
+                "fi": "Kenelle viesti on tarkoitettu"
+              },
+              "feedback": {
+                "sv": "Information för grupp A — Vem meddelandet är till för",
+                "fi": "Tiedottaja A – kenelle viesti on tarkoitettu"
+              },
+              "confirmation": {
+                "sv": "Information för grupp A — Vem meddelandet är till för",
+                "fi": "Tiedottaja A – kenelle viesti on tarkoitettu"
+              },
+              "reveal": {
+                "sv": "Information för grupp A betyder Vem meddelandet är till för.",
+                "fi": "Tietoför grupp A tarkoittaa, kenelle viesti on tarkoitettu."
+              }
+            },
+            "p2": {
+              "rightText": {
+                "sv": "Vad som händer",
+                "fi": "Mitä on tapahtumassa"
+              },
+              "feedback": {
+                "sv": "Ny aktivitet vid parken — Vad som händer",
+                "fi": "Ny aktivivitet vid Parken – Mitä tapahtuu"
+              },
+              "confirmation": {
+                "sv": "Ny aktivitet vid parken — Vad som händer",
+                "fi": "Ny aktivivitet vid Parken – Mitä tapahtuu"
+              },
+              "reveal": {
+                "sv": "Ny aktivitet vid parken betyder Vad som händer.",
+                "fi": "Ny aktivivitet vid Parken tarkoittaa, mitä tapahtuu."
+              }
+            }
+          }
+        },
+        "ex.public-notices.notice-purpose": {
+          "instruction": {
+            "sv": "Vad är fredagsmeddelandet till för?",
+            "fi": "Mikä on perjantain ilmoitus?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Informera besökare om en aktivitet",
+              "fi": "Kertoa kävijöille tapahtumasta"
+            },
+            "b": {
+              "sv": "Meddela att en buss är sen",
+              "fi": "Ilmoittaa myöhästyvästä bussista"
+            },
+            "c": {
+              "sv": "Berätta om ett avslutat besök",
+              "fi": "Kertoa toteutuneesta käynnistä"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Meddelandet annonserar en kommande aktivitet.",
+              "fi": "Ilmoitus mainostaa tulevaa toimintaa."
+            },
+            "notSure": {
+              "sv": "Meddelandet annonserar en kommande aktivitet.",
+              "fi": "Ilmoitus mainostaa tulevaa toimintaa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Ingen busstrafik nämns.",
+                "fi": "Bussiliikennettä ei mainita."
+              },
+              "c": {
+                "sv": "Meddelandet säger att folk ska komma på fredag.",
+                "fi": "Ilmoitus kertoo, että ihmiset tulevat perjantaina."
+              }
+            }
+          }
+        },
+        "ex.public-notices.notice-audience": {
+          "instruction": {
+            "sv": "Vem är fredagsaktiviteten till för?",
+            "fi": "Kenelle perjantai on varattu?"
+          },
+          "choices": {
+            "b": {
+              "sv": "Grupp A",
+              "fi": "A-ryhmä"
+            },
+            "c": {
+              "sv": "Alla som kommer till något av tillfällena",
+              "fi": "Kaikki kumman tahansa tilaisuuden osallistujat"
+            },
+            "a": {
+              "sv": "Grupp B",
+              "fi": "Ryhmä B"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Gäller grupp B identifierar fredagsgruppen.",
+              "fi": "Gäller-grupp B tunnistaa perjantairyhmän."
+            },
+            "notSure": {
+              "sv": "Gäller grupp B identifierar fredagsgruppen.",
+              "fi": "Gäller-grupp B tunnistaa perjantairyhmän."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Grupp A sammanträder på lördag.",
+                "fi": "A-lohko kokoontuu lauantaina."
+              },
+              "c": {
+                "sv": "Meddelandet tilldelar varje grupp sin egen dag.",
+                "fi": "Ilmoituksessa kullekin ryhmälle annetaan oma päivänsä."
+              }
+            }
+          }
+        },
+        "ex.public-notices.notice-venue": {
+          "instruction": {
+            "sv": "Vart ska fredagsgruppen ta vägen?",
+            "fi": "Minne perjantairyhmän pitäisi mennä?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Rummet vid parken",
+              "fi": "Huone puiston vieressä"
+            },
+            "b": {
+              "sv": "Stationen",
+              "fi": "Asema"
+            },
+            "c": {
+              "sv": "Utanför centret",
+              "fi": "Keskuksen ulkopuolella"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Rummet vid parken är platsen.",
+              "fi": "Tapahtumapaikkana on Rummet vid Parken."
+            },
+            "notSure": {
+              "sv": "Rummet vid parken är platsen.",
+              "fi": "Tapahtumapaikkana on Rummet vid Parken."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Här står rummet vid parken.",
+                "fi": "Tässä ilmoituksessa nimetään puiston vieressä oleva huone."
+              },
+              "c": {
+                "sv": "Centrets öppningstid ändrar inte den angivna platsen.",
+                "fi": "Keskustan aukioloaika ei muuta ilmoitettua tapahtumapaikkaa."
+              }
+            }
+          }
+        },
+        "ex.public-notices.notice-location-build": {
+          "instruction": {
+            "sv": "Använd brickorna för att berätta för en besökare att aktiviteten är nära stationen.",
+            "fi": "Käytä laattoja kertoaksesi vierailijalle, että aktiviteetti on lähellä asemaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          }
+        },
+        "ex.public-notices.notice-open-word": {
+          "instruction": {
+            "sv": "Skriv bara det svenska ordet för “open” i en skylt om ett ett centrum.",
+            "fi": "Kirjoita vain ruotsinkielinen sana “open” ett keskuksesta kertovaan kylttiin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Öppet passar mitt här.",
+              "fi": "Öppet sopii keskelle."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "open",
+            "finnish": "avoinna",
+            "instructionEnglish": "Write just the Swedish word for the cue in a sign about an ett center."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara det svenska ordet i ledtråden. Skylten gäller ett center.",
+            "fi": "Kirjoita vain ruotsin sana, joka ilmoittaa kyltissä, että keskus on avoinna."
+          }
+        },
+        "ex.public-notices.notice-send-location": {
+          "instruction": {
+            "sv": "Skriv till besökaren på svenska och berätta var aktiviteten äger rum. Anslaget visas inte.",
+            "fi": "Kerro kävijälle ruotsiksi, missä tapahtuma järjestetään. Ilmoitus on piilotettu."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Svaret identifierar rummet vid parken.",
+              "fi": "Vastauksessa tunnistetaan puiston vieressä oleva huone."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Aktiviteten är i rummet vid stationen.": {
+                "sv": "Rummet är vid parken.",
+                "fi": "Huone on puiston vieressä."
+              }
+            }
+          },
+          "cue": {
+            "english": "A different activity is in the room by the park. Tell the visitor where the activity is in Swedish. The notice itself is closed.",
+            "finnish": "Toinen tapahtuma on puiston vieressä sijaitsevassa huoneessa.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv till besökaren på svenska och berätta var aktiviteten äger rum. Anslaget visas inte.",
+            "fi": "Kerro kävijälle ruotsiksi, missä tapahtuma järjestetään. Ilmoitus on piilotettu."
+          }
+        }
+      },
+      "senses": {
+        "step.public-notices.notice-labels": {
+          "[\"sv-aktivitet-fe48f96a\",\"en aktivitet\",\"activity\"]": {
+            "sv": "aktivitet",
+            "fi": "toiminta; tapahtuma"
+          },
+          "[\"sv-aktivitet-fe48f96a\",\"aktiviteten\",\"activity\"]": {
+            "sv": "aktivitet",
+            "fi": "toiminta; tapahtuma"
+          },
+          "[\"sv-oppen-b42e3db0\",\"öppet\",\"open to visitors\"]": {
+            "sv": "öppet för besökare",
+            "fi": "avoinna kävijöille"
+          },
+          "[\"sv-kommun-69390f34\",\"en kommun\",\"municipality\"]": {
+            "sv": "kommun",
+            "fi": "kunta"
+          },
+          "[\"sv-information-835c3cad\",\"information\",\"information\"]": {
+            "sv": "information",
+            "fi": "tietoa"
+          },
+          "[\"sv-galla-63c27e9c\",\"gäller\",\"apply to a stated group or time\"]": {
+            "sv": "gälla en viss grupp eller tid",
+            "fi": "koskea tiettyä ryhmää tai ajankohtaa"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.public-notices.check-hours-and-restrictions": {
+      "title": {
+        "sv": "Kontrollera öppettider och villkor",
+        "fi": "Tarkista aukioloajat ja ehdot"
+      },
+      "objective": {
+        "sv": "Avgör om ett besök fungerar utifrån öppettider, pris och bokningsvillkor.",
+        "fi": "Selvitä aukioloaikojen, hinnan ja varausehtojen perusteella, onnistuuko käynti."
+      },
+      "completion": {
+        "sv": "Du övade på att hålla isär öppettider, pris och tillträdesvillkor innan du skrev en påminnelse.",
+        "fi": "Harjoittelit erottamaan aukioloajat, hinnan ja pääsyehdot ennen muistutuksen kirjoittamista."
+      },
+      "blocks": {
+        "step.public-notices.opening-times": {
+          "explanation": {
+            "text": {
+              "sv": "**Öppnar** anger när dörrarna öppnas och **stänger** när de stängs. Däremellan är det **öppet**. **Gratis** betyder att det inte kostar något. Läs reglerna för tillträde separat. **Anmälan** betyder att man registrerar sig. Här behöver du bara känna igen ordet.",
+              "fi": "**Öppnar** kertoo, milloin ovet avataan, ja **stänger**, milloin ne suljetaan. Niiden välissä on **öppet**, eli avoinna. **Gratis** tarkoittaa, ettei osallistuminen maksa. Tarkista osallistumisen ehdot erikseen. **Anmälan** tarkoittaa ilmoittautumista. Tässä riittää, että tunnistat sanan."
+            }
+          },
+          "example-centret-oppnar-klockan-nio": {
+            "translation": {
+              "sv": "Centret öppnar klockan nio.",
+              "fi": "Keskus aukeaa yhdeksältä."
+            }
+          },
+          "example-pa-fredag-stanger-det-klockan-fyra": {
+            "translation": {
+              "sv": "På fredag stänger den klockan fyra.",
+              "fi": "Perjantaina se sulkeutuu neljältä."
+            }
+          },
+          "example-det-ar-gratis-en-regel-anmalan-kravs": {
+            "translation": {
+              "sv": "Det är gratis. En regel: registrering krävs.",
+              "fi": "Se on ilmainen. Yksi sääntö: rekisteröinti vaaditaan."
+            }
+          },
+          "example-regler-for-besokare": {
+            "translation": {
+              "sv": "Regler för besökare.",
+              "fi": "Vieraiden säännöt."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.public-notices.hours-window": {
+          "instruction": {
+            "sv": "Vilken ankomsttid är inom öppettiderna?",
+            "fi": "Mikä saapumisaika on aukioloaikojen sisällä?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "15.00 är inom de angivna onsdag timmarna.",
+              "fi": "Kello 15.00 on ilmoitettujen keskiviikkotuntien sisällä."
+            },
+            "notSure": {
+              "sv": "15.00 är inom de angivna onsdag timmarna.",
+              "fi": "Kello 15.00 on ilmoitettujen keskiviikkotuntien sisällä."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Centret öppnar klockan 12.00.",
+                "fi": "Keskus aukeaa kello 12.00."
+              },
+              "c": {
+                "sv": "Centret stänger klockan 16.00.",
+                "fi": "Keskus suljetaan kello 16.00."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Onsdag 3 juni · Aktivitet 15.00 · Gratis\nAnmälan krävs.\nÖppettider onsdag · Öppnar 12.00 · Stänger 16.00",
+            "fi": "Onsdag 3 juni · Aktivitet 15.00 · Gratis\nAnmälan krävs (ilmoittautuminen vaaditaan).\nÖppettider onsdag · Öppnar 12.00 · Stänger 16.00"
+          }
+        },
+        "ex.public-notices.hours-cost": {
+          "instruction": {
+            "sv": "Hur mycket är inträdet?",
+            "fi": "Paljonko sisäänpääsy maksaa?"
+          },
+          "choices": {
+            "c": {
+              "sv": "Det står inte i anslaget",
+              "fi": "Ilmoituksessa ei kerrota"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Avgiftsfri avgift.",
+              "fi": "Gratis tarkoittaa maksutonta."
+            },
+            "notSure": {
+              "sv": "Avgiftsfri avgift.",
+              "fi": "Gratis tarkoittaa maksutonta."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "15.00 är rätt tid, inte priset.",
+                "fi": "Kello 15.00 on aika, ei hinta."
+              },
+              "c": {
+                "sv": "Gratis besvarar prisfrågan.",
+                "fi": "Gratis vastaa hintakysymykseen."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Onsdag 3 juni · Aktivitet 15.00 · Gratis\nAnmälan krävs.\nÖppettider onsdag · Öppnar 12.00 · Stänger 16.00",
+            "fi": "Onsdag 3 juni · Aktivitet 15.00 · Gratis\nAnmälan krävs (ilmoittautuminen vaaditaan).\nÖppettider onsdag · Öppnar 12.00 · Stänger 16.00"
+          }
+        },
+        "ex.public-notices.hours-rule": {
+          "instruction": {
+            "sv": "Du har inte registrerat dig.",
+            "fi": "Et ole ilmoittautunut."
+          },
+          "choices": {
+            "a": {
+              "sv": "Ja, för det är gratis",
+              "fi": "Kyllä, koska se on ilmaista"
+            },
+            "b": {
+              "sv": "Nej, du måste anmäla dig",
+              "fi": "Ei, ilmoittautuminen on pakollista"
+            },
+            "c": {
+              "sv": "Ja, när det öppnas",
+              "fi": "Kyllä, kun se aukeaa"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Besöket är gratis och kräver fortfarande registrering.",
+              "fi": "Vierailu on ilmainen ja vaatii silti rekisteröitymisen."
+            },
+            "notSure": {
+              "sv": "Besöket är gratis och kräver fortfarande registrering.",
+              "fi": "Vierailu on ilmainen ja vaatii silti rekisteröitymisen."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Gratis handlar om kostnad. Kontrollera anmälan separat.",
+                "fi": "Gratis maksaa. Tarkista anmälan erikseen."
+              },
+              "c": {
+                "sv": "Ankomst under öppettider uppfyller inte registreringsregeln.",
+                "fi": "Saapuminen aukioloaikoihin ei täytä rekisteröintisääntöä."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Onsdag 3 juni · Aktivitet 15.00 · Gratis\nAnmälan krävs.\nÖppettider onsdag · Öppnar 12.00 · Stänger 16.00",
+            "fi": "Onsdag 3 juni · Aktivitet 15.00 · Gratis\nAnmälan krävs (ilmoittautuminen vaaditaan).\nÖppettider onsdag · Öppnar 12.00 · Stänger 16.00"
+          }
+        },
+        "ex.public-notices.hours-build": {
+          "instruction": {
+            "sv": "Säg till en vän att centret stänger klockan fem.",
+            "fi": "Kerro ystävälle, että keskus suljetaan viideltä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          }
+        },
+        "ex.public-notices.hours-reminder": {
+          "instruction": {
+            "sv": "Ett annat rum stänger klockan 16.00. Skicka en svensk påminnelse. Inställningen är tydlig för din vän.",
+            "fi": "Eri yhteisöhuone sulkeutuu kello 16.00. Lähetä ruotsalainen muistutus. Olosuhteet ovat selvät ystävällesi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det här ger stängningstiden. verbet stänger kontrolleras separat.",
+              "fi": "Tämä antaa sulkemisajan. Verbi Stänger tarkastetaan erikseen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Det öppnar klockan fyra.": {
+                "sv": "Fyra är stängningstiden. Öppnar betyder öppna.",
+                "fi": "Neljä on sulkemisaika. Öppnar tarkoittaa avaamista."
+              },
+              "Det stänger klockan fem.": {
+                "sv": "Det avslutande verbet passar, rummet stängs klockan fyra.",
+                "fi": "Loppuverbi sopii yhteen, huone sulkeutuu neljältä."
+              }
+            }
+          }
+        },
+        "ex.public-notices.hours-opening": {
+          "instruction": {
+            "sv": "Supply just det svenska verbet som betyder “opens” för ett timkort.",
+            "fi": "Toimita vain ruotsinkielinen verbi, joka tarkoittaa “opens” tuntikortilla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Detta är det nuvarande verbet som används på timkortet.",
+              "fi": "Tämä on tuntikortissa käytetty nykyjännitteinen verbi."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "opens",
+            "finnish": "avautuu",
+            "instructionEnglish": "Supply just the Swedish verb meaning the cue for an hours card."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara verbet på öppettidsskylten.",
+            "fi": "Kirjoita aukiolokylttiin vain vihjeen verbi ruotsiksi."
+          }
+        },
+        "ex.public-notices.hours-closing": {
+          "instruction": {
+            "sv": "Supply just det svenska verbet som betyder “closes” för ett timkort.",
+            "fi": "Toimita vain ruotsinkielinen verbi, joka tarkoittaa “closes” tuntikortilla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Detta är det nuvarande verbet som används på timkortet.",
+              "fi": "Tämä on tuntikortissa käytetty nykyjännitteinen verbi."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "closes",
+            "finnish": "sulkeutuu",
+            "instructionEnglish": "Supply just the Swedish verb meaning the cue for an hours card."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara verbet på öppettidsskylten.",
+            "fi": "Kirjoita aukiolokylttiin vain vihjeen verbi ruotsiksi."
+          }
+        }
+      },
+      "senses": {
+        "step.public-notices.opening-times": {
+          "[\"sv-oppna-4da4c309\",\"öppnar\",\"open to visitors at a stated hour\"]": {
+            "sv": "öppna för besökare vid ett visst klockslag",
+            "fi": "avautua kävijöille tiettyyn aikaan"
+          },
+          "[\"sv-stanga-506e9663\",\"stänger\",\"close at a stated hour\"]": {
+            "sv": "stänga vid ett visst klockslag",
+            "fi": "sulkeutua tiettyyn aikaan"
+          },
+          "[\"sv-gratis-51eb7ce0\",\"gratis\",\"free of charge\"]": {
+            "sv": "gratis; kostnadsfritt",
+            "fi": "maksuton; ilmaiseksi"
+          },
+          "[\"sv-regel-762fa328\",\"en regel\",\"rule\"]": {
+            "sv": "regel",
+            "fi": "sääntö"
+          },
+          "[\"sv-regel-762fa328\",\"regler\",\"rule\"]": {
+            "sv": "regler",
+            "fi": "säännöt"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.public-notices.compare-two-visits": {
+      "title": {
+        "sv": "Jämför två möjliga besök",
+        "fi": "Vertaa kahta mahdollista käyntiä"
+      },
+      "objective": {
+        "sv": "Rekommendera ett besök och fråga hur ni kan boka en plats.",
+        "fi": "Suosittele sopivaa käyntiä ja kysy paikan varaamisesta."
+      },
+      "completion": {
+        "sv": "Du övade på att välja ett besök, fråga om bokning och meddela att den är klar.",
+        "fi": "Harjoittelit sopivan käynnin valitsemista, varauksesta kysymistä ja tehdystä varauksesta ilmoittamista."
+      },
+      "blocks": {
+        "step.public-notices.booking-forms": {
+          "explanation": {
+            "text": {
+              "sv": "**Boka** är att reservera något. Efter **kan** använder du **boka**, i presens **bokar**. **Har bokat** anger att bokningen är klar. **En plats** är en plats på evenemanget, och **platsen** syftar på den plats ni redan talat om. Känn igen **en visning** och **en kostnad** när du läser.",
+              "fi": "**Boka** tarkoittaa varaamista. Verbin **kan** jälkeen käytetään muotoa **boka**, preesensissä **bokar**. **Har bokat** kertoo, että varaus on tehty. **En plats** on paikka tapahtumassa. **Platsen** viittaa jo mainittuun paikkaan. Tunnista lukiessasi **en visning** (näytös) ja **en kostnad** (kustannus)."
+            }
+          },
+          "example-visning-b-ar-billigare-an-visning-a": {
+            "translation": {
+              "sv": "Att visa B är billigare än att visa A.",
+              "fi": "B:n näyttäminen on halvempaa kuin A:n."
+            }
+          },
+          "example-vi-kan-boka-en-plats": {
+            "translation": {
+              "sv": "Vi kan boka ett ställe.",
+              "fi": "Voimme varata paikan."
+            }
+          },
+          "example-jag-har-bokat-en-plats": {
+            "translation": {
+              "sv": "Jag har bokat ett ställe.",
+              "fi": "Olen varannut paikan."
+            }
+          },
+          "example-jag-bokar-en-plats-nu": {
+            "translation": {
+              "sv": "Jag bokar en plats nu.",
+              "fi": "Varaan paikan nyt."
+            }
+          },
+          "example-platsen-ar-bokad": {
+            "translation": {
+              "sv": "Stället är bokat.",
+              "fi": "Paikka on varattu."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.public-notices.booking-choose": {
+          "instruction": {
+            "sv": "Liv är gratis den 3 juni och kan betala 25 kr. Vilket besök passar?",
+            "fi": "Liv on vapaa 3. kesäkuuta ja voi maksaa 25 kr. Kumpi vierailu sopii?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Visning A",
+              "fi": "Esittely A"
+            },
+            "b": {
+              "sv": "Visning B",
+              "fi": "Esittely B"
+            },
+            "c": {
+              "sv": "Inget av besöken",
+              "fi": "Ei kumpikaan käynti"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Visar B är den 3 juni och kostar 20 kr.",
+              "fi": "B:n näyttäminen on 3. kesäkuuta ja maksaa 20 kr."
+            },
+            "notSure": {
+              "sv": "Visar B är den 3 juni och kostar 20 kr.",
+              "fi": "B:n näyttäminen on 3. kesäkuuta ja maksaa 20 kr."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "A är den 1 juni och är över Livs gräns.",
+                "fi": "A on 1. kesäkuuta ja ylittää Livésin rajan."
+              },
+              "c": {
+                "sv": "B uppfyller båda kraven.",
+                "fi": "B täyttää molemmat rajoitukset."
+              }
+            }
+          }
+        },
+        "ex.public-notices.booking-compare-build": {
+          "instruction": {
+            "sv": "Ordna en kort jämförelse av de två priserna.",
+            "fi": "Järjestä lyhyt vertailu näistä kahdesta hinnasta."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          }
+        },
+        "ex.public-notices.booking-recommend": {
+          "instruction": {
+            "sv": "Din vän är ledig den 3 maj. Den 3 maj är besöket gratis. Den 2 maj kostar det 35 kr. Föreslå det genomförbara datumet och säg att det är gratis. Två korta meningar arbete.",
+            "fi": "Uusi listaus faktoja. Ystäväsi on vapaa 3. toukokuuta. 3. toukokuuta vierailu on ilmainen. 2. toukokuuta se maksaa 35 kr. Ehdota mahdollista ajankohtaa ja sano, että se on ilmainen. Kaksi lyhyttä lausetta toimii."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Datum och orsak kontrolleras separat.",
+              "fi": "Päiväys ja syy tarkistetaan erikseen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Vi ses 2 maj. Det är gratis.": {
+                "sv": "Det fria besöket är den 3 maj.",
+                "fi": "Vapaa vierailu on 3. toukokuuta."
+              },
+              "Vi ses 3 maj. Det kostar 35 kronor.": {
+                "sv": "Den dagen är gratis.",
+                "fi": "Päiväys on oikea ja vapaa."
+              }
+            }
+          }
+        },
+        "ex.public-notices.booking-question": {
+          "instruction": {
+            "sv": "Vid ett annat evenemang, fråga arrangören om du kan boka en plats.",
+            "fi": "Kysy eri tapahtumassa järjestäjältä, voitko varata paikan."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Frågan ställer en reservation.",
+              "fi": "Kysymys vaatii varauksen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          }
+        },
+        "ex.public-notices.booking-status": {
+          "instruction": {
+            "sv": "Din bokning för ett annat besök är komplett. Skriv en svensk statusuppdatering med den perfekta konstruktionen.",
+            "fi": "Varauksenne eri vierailulle on täydellinen. Kirjoita ruotsalaisen tilannepäivitys täydellisellä rakenteella."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Harbokat rapporterar den avslutade åtgärden.",
+              "fi": "Har Bokat kertoo valmistuneesta toiminnasta."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Jag bokar en plats.": {
+                "sv": "Bokar säger att du bokar den. Rapportera att det redan är gjort.",
+                "fi": "Bokar sanoo, että olet varannut sen."
+              }
+            }
+          }
+        },
+        "ex.public-notices.booking-comparative": {
+          "instruction": {
+            "sv": "Skriv prisjämförelsen på svenska. Beteckna besöken med bokstäverna.",
+            "fi": "Kirjoita hintavertailu ruotsiksi. Käytä käynneistä kirjaimia."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Billigare än uttrycker jämförelsen i angiven riktning.",
+              "fi": "Billigare än ilmaisee vertailun ilmoitettuun suuntaan."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "B är billigare än A.": {
+                "sv": "Jämförelseformuläret passar. A är det billigare besöket.",
+                "fi": "Vertailukaavake sopii. A on halvempi vierailu."
+              }
+            }
+          },
+          "cue": {
+            "english": "Visit A costs 22 kr. Visit B costs 40 kr. Write that visit A is cheaper than B. Use letters for the visits.",
+            "finnish": "Käynti A maksaa 22 kr ja käynti B 40 kr. Käynti A on halvempi kuin B.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv prisjämförelsen på svenska. Beteckna besöken med bokstäverna.",
+            "fi": "Kirjoita hintavertailu ruotsiksi. Käytä käynneistä kirjaimia."
+          }
+        }
+      },
+      "senses": {
+        "step.public-notices.booking-forms": {
+          "[\"sv-boka-f9fb0615\",\"boka\",\"reserve a place\"]": {
+            "sv": "boka en plats",
+            "fi": "varata paikka"
+          },
+          "[\"sv-boka-f9fb0615\",\"bokar\",\"reserve a place\"]": {
+            "sv": "boka en plats",
+            "fi": "varata paikka"
+          },
+          "[\"sv-boka-f9fb0615\",\"bokat\",\"reserve a place\"]": {
+            "sv": "bokat, supinum av boka",
+            "fi": "varannut"
+          },
+          "[\"sv-plats-892c130e\",\"en plats\",\"spot at an activity or meeting\"]": {
+            "sv": "plats för en deltagare",
+            "fi": "osallistujan paikka"
+          },
+          "[\"sv-plats-892c130e\",\"platsen\",\"spot at an activity or meeting\"]": {
+            "sv": "plats för en deltagare",
+            "fi": "osallistujan paikka"
+          },
+          "[\"sv-visning-b12f04f0\",\"en visning\",\"showing or viewing event\"]": {
+            "sv": "visning",
+            "fi": "esittelytilaisuus; näytös"
+          },
+          "[\"sv-kostnad-b95edb33\",\"en kostnad\",\"cost of admission\"]": {
+            "sv": "inträdeskostnad",
+            "fi": "sisäänpääsymaksu"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.public-notices.plan-a-visit": {
+      "title": {
+        "sv": "Planera ett besök med hjälp av ett anslag",
+        "fi": "Suunnittele käynti ilmoituksen avulla"
+      },
+      "objective": {
+        "sv": "Läs anslaget och öppettiderna. Meddela när ni kan gå och vad som behöver göras före besöket.",
+        "fi": "Lue ilmoitus ja aukioloajat. Kerro, milloin voitte mennä ja mitä pitää tehdä ennen käyntiä."
+      },
+      "completion": {
+        "sv": "Du övade på att välja ett besök som fungerar och meddela vilka villkor som gäller.",
+        "fi": "Harjoittelit valitsemaan sopivan käynnin ja kertomaan sen ehdoista."
+      },
+      "exercises": {
+        "ex.public-notices.notice-warmup": {
+          "instruction": {
+            "sv": "Två texter för samma plats stämmer överens. När kan du delta i aktiviteten?",
+            "fi": "Samaa tapahtumapaikkaa varten on kaksi viestiä. Milloin voit osallistua tapahtumaan?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Klockan 11.00",
+              "fi": "Kello 11.00"
+            },
+            "b": {
+              "sv": "Klockan 13.00.",
+              "fi": "Kello 13.00"
+            },
+            "c": {
+              "sv": "Klockan 16.00.",
+              "fi": "Kello 16.00"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Aktiviteten är kl 13.00 och lokalen är öppen.",
+              "fi": "Aktiviteetti on kello 13.00 ja tapahtumapaikka on auki."
+            },
+            "notSure": {
+              "sv": "Aktiviteten är kl 13.00 och lokalen är öppen.",
+              "fi": "Aktiviteetti on kello 13.00 ja tapahtumapaikka on auki."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Rummet öppnas kl. 12.00.",
+                "fi": "Huone aukeaa kello 12.00."
+              },
+              "c": {
+                "sv": "Lokalen stänger kl 15.00.",
+                "fi": "Paikka sulkeutuu kello 15.00."
+              }
+            }
+          }
+        },
+        "ex.public-notices.visit-primary-select": {
+          "instruction": {
+            "sv": "Vilket besök kan gå vidare?",
+            "fi": "Kumpi vierailu voi mennä eteenpäin?"
+          },
+          "choices": {
+            "a": {
+              "sv": "2 juni kl. 13.00",
+              "fi": "2.6. klo 13.00"
+            },
+            "b": {
+              "sv": "1 juni",
+              "fi": "1. kesäkuuta"
+            },
+            "c": {
+              "sv": "Ingetdera",
+              "fi": "Ei kumpikaan"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "2 juni kl 13.00 passar in på tid och plats.",
+              "fi": "2. kesäkuuta kello 13.00 sopii treeneihin ja areenaan."
+            },
+            "notSure": {
+              "sv": "2 juni kl 13.00 passar in på tid och plats.",
+              "fi": "2. kesäkuuta kello 13.00 sopii treeneihin ja areenaan."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Rummet är inte tillgängligt den 1 juni.",
+                "fi": "Huonetta ei ole saatavilla 1. kesäkuuta."
+              },
+              "c": {
+                "sv": "Den 2 juni kl. 13.00 är möjlig.",
+                "fi": "Kesäkuun 2. päivä kello 13.00 on mahdollista."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "GRATIS BESÖK · 2 juni kl. 13.00. Boka en plats.\nÖPPET 2 juni · 12.00–16.00.\n1 juni · Rummet är inte tillgängligt.",
+            "fi": "GRATIS BESÖK · 2 juni kl. 13.00. Boka en plats.\nÖPPET 2 juni · 12.00–16.00.\n1 juni · Rummet är inte tillgängligt (tila ei ole käytettävissä)."
+          }
+        },
+        "ex.public-notices.visit-primary-hours": {
+          "instruction": {
+            "sv": "Vid vilken tid stänger den här platsen på dagen för det praktiska besöket?",
+            "fi": "Mihin aikaan tämä paikka päättyy toimivan vierailun päivänä?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Lokalen stänger kl 16.00.",
+              "fi": "Paikka sulkeutuu kello 16.00."
+            },
+            "notSure": {
+              "sv": "Lokalen stänger kl 16.00.",
+              "fi": "Paikka sulkeutuu kello 16.00."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Det är öppningstiden.",
+                "fi": "Se on avausaika."
+              },
+              "c": {
+                "sv": "13.00 är besökstiden.",
+                "fi": "13.00 on vierailuaika."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "GRATIS BESÖK · 2 juni kl. 13.00. Boka en plats.\nÖPPET 2 juni · 12.00–16.00.\n1 juni · Rummet är inte tillgängligt.",
+            "fi": "GRATIS BESÖK · 2 juni kl. 13.00. Boka en plats.\nÖPPET 2 juni · 12.00–16.00.\n1 juni · Rummet är inte tillgängligt (tila ei ole käytettävissä)."
+          }
+        },
+        "ex.public-notices.visit-primary-cost": {
+          "instruction": {
+            "sv": "Vad kommer detta möjliga besök att kosta?",
+            "fi": "Mitä tämä mahdollinen vierailu maksaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Enligt meddelandet är det gratis.",
+              "fi": "Ilmoituksen mukaan se on ilmaista."
+            },
+            "notSure": {
+              "sv": "Enligt meddelandet är det gratis.",
+              "fi": "Ilmoituksen mukaan se on ilmaista."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Gratis är 0 kr.",
+                "fi": "Gratis on 0 kr."
+              },
+              "c": {
+                "sv": "Det här besöket är gratis.",
+                "fi": "Vierailu on ilmainen."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "GRATIS BESÖK · 2 juni kl. 13.00. Boka en plats.\nÖPPET 2 juni · 12.00–16.00.\n1 juni · Rummet är inte tillgängligt.",
+            "fi": "GRATIS BESÖK · 2 juni kl. 13.00. Boka en plats.\nÖPPET 2 juni · 12.00–16.00.\n1 juni · Rummet är inte tillgängligt (tila ei ole käytettävissä)."
+          }
+        },
+        "ex.public-notices.visit-primary-rule": {
+          "instruction": {
+            "sv": "Vad behöver du göra innan detta besök?",
+            "fi": "Mitä sinun pitää tehdä ennen tätä vierailua?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Boka en plats",
+              "fi": "Varaa paikka"
+            },
+            "b": {
+              "sv": "Betala innan du bokar",
+              "fi": "Maksa ennen kuin varaat"
+            },
+            "c": {
+              "sv": "Gå in utan bokning",
+              "fi": "Mene sisään ilman varausta"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Boka en plats säger åt dig att boka en plats.",
+              "fi": "Boka en plats kehottaa varaamaan paikan."
+            },
+            "notSure": {
+              "sv": "Boka en plats säger åt dig att boka en plats.",
+              "fi": "Boka en plats kehottaa varaamaan paikan."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Meddelandet kräver en bokning och ger ingen regel om förskottsbetalning.",
+                "fi": "Ilmoitus edellyttää varausta eikä anna ennakkosääntöä."
+              },
+              "c": {
+                "sv": "Meddelandet kräver en bokning.",
+                "fi": "Ilmoitus vaatii varauksen."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "GRATIS BESÖK · 2 juni kl. 13.00. Boka en plats.\nÖPPET 2 juni · 12.00–16.00.\n1 juni · Rummet är inte tillgängligt.",
+            "fi": "GRATIS BESÖK · 2 juni kl. 13.00. Boka en plats.\nÖPPET 2 juni · 12.00–16.00.\n1 juni · Rummet är inte tillgängligt (tila ei ole käytettävissä)."
+          }
+        },
+        "ex.public-notices.visit-primary-message": {
+          "instruction": {
+            "sv": "Skicka en kort svensk bekräftelse till din vän. Inkludera datum, tid och bokning åtgärd. Två korta meningar arbete.",
+            "fi": "Lähetä ystävällesi lyhyt ruotsalainen vahvistus, johon sisältyy päivämäärä, aika ja varaus. Kaksi lyhyttä lausetta."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Datum, tid och bokningsåtgärden kontrolleras separat.",
+              "fi": "Päiväys, kellonaika ja varaustoimet tarkistetaan erikseen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Vi ses 1 juni kl. 13.00. Jag bokar en plats.": {
+                "sv": "Boka rätt, bekräfta 2 juni kl 13.00.",
+                "fi": "Varaus on oikea. Vahvista 2. kesäkuuta kello 13.00."
+              },
+              "Vi ses 2 juni kl. 13.00. Vi behöver inte boka.": {
+                "sv": "Kortet är rätt. Bokning krävs.",
+                "fi": "Reitti on oikea. Varaus vaaditaan."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Överenskommet besök · 2 juni kl. 13.00. Boka en plats innan du går dit. Fri entré.",
+            "fi": "Sovittu käynti · 2. kesäkuuta klo 13.00. Varaa paikka etukäteen. Ilmainen sisäänpääsy."
+          }
+        },
+        "ex.public-notices.visit-parallel-select": {
+          "instruction": {
+            "sv": "Du kan betala upp till 40 kr och måste stanna i det tillåtna området. Vilket besök kan gå vidare?",
+            "fi": "Voit maksaa jopa 40 kr, ja sinun on pysyttävä sallitulla alueella. Kumpi vierailu voi tapahtua?"
+          },
+          "choices": {
+            "a": {
+              "sv": "3 maj kl. 14.00",
+              "fi": "3.5. klo 14.00"
+            },
+            "b": {
+              "sv": "3 maj kl. 16.00",
+              "fi": "3.5. klo 16.00"
+            },
+            "c": {
+              "sv": "Ingetdera",
+              "fi": "Ei kumpikaan"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "3 Maj kl 14.00 passar timmar och plats.",
+              "fi": "Toukokuun 3. päivä kello 14.00 sopii treeneihin ja areenaan."
+            },
+            "notSure": {
+              "sv": "3 Maj kl 14.00 passar timmar och plats.",
+              "fi": "Toukokuun 3. päivä kello 14.00 sopii treeneihin ja areenaan."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Alternativet 16.00 ligger utanför det tillåtna området och efter att detta centrum stängs.",
+                "fi": "16.00 vaihtoehto on sallitun alueen ulkopuolella ja keskustan sulkeutumisen jälkeen."
+              },
+              "c": {
+                "sv": "3 maj kl. 14.00 är möjligt.",
+                "fi": "Toukokuun 3. päivä kello 14.00 on mahdollista."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "VISNING · 3 maj kl. 14.00 · 30 kr. Boka en plats.\nCentret stänger kl. 15.00.\n16.00 · Visning på annan plats (utanför det tillåtna området).",
+            "fi": "VISNING · 3 maj kl. 14.00 · 30 kr. Boka en plats.\nCentret stänger kl. 15.00.\n16.00 · Visning på annan plats (toinen paikka sallitun alueen ulkopuolella)."
+          }
+        },
+        "ex.public-notices.visit-parallel-hours": {
+          "instruction": {
+            "sv": "Vid vilken tid stänger den här platsen på dagen för det praktiska besöket?",
+            "fi": "Mihin aikaan tämä paikka päättyy toimivan vierailun päivänä?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Lokalen stänger kl 15.00.",
+              "fi": "Paikka sulkeutuu kello 15.00."
+            },
+            "notSure": {
+              "sv": "Lokalen stänger kl 15.00.",
+              "fi": "Paikka sulkeutuu kello 15.00."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "14.00 är visningstiden.",
+                "fi": "Kello 14.00 on näytösaika."
+              },
+              "c": {
+                "sv": "16.00 är alternativet som visas på en annan plats.",
+                "fi": "16.00 on vaihtoehtoinen esitys toisella areenalla."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "VISNING · 3 maj kl. 14.00 · 30 kr. Boka en plats.\nCentret stänger kl. 15.00.\n16.00 · Visning på annan plats (utanför det tillåtna området).",
+            "fi": "VISNING · 3 maj kl. 14.00 · 30 kr. Boka en plats.\nCentret stänger kl. 15.00.\n16.00 · Visning på annan plats (toinen paikka sallitun alueen ulkopuolella)."
+          }
+        },
+        "ex.public-notices.visit-parallel-cost": {
+          "instruction": {
+            "sv": "Vad kommer detta möjliga besök att kosta?",
+            "fi": "Mitä tämä mahdollinen vierailu maksaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "I meddelandet står det 30 kr. Din gräns på 40 kr skiljer sig från priset.",
+              "fi": "Ilmoituksessa lukee 30 kr. 40 kr:n rajasi poikkeaa hinnasta."
+            },
+            "notSure": {
+              "sv": "I meddelandet står det 30 kr. Din gräns på 40 kr skiljer sig från priset.",
+              "fi": "Ilmoituksessa lukee 30 kr. 40 kr:n rajasi poikkeaa hinnasta."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Utställningen kostar 30 kr.",
+                "fi": "Näytös maksaa 30 kr."
+              },
+              "c": {
+                "sv": "40 kr är din budget, inte kostnaden.",
+                "fi": "40 kr on budjettisi, ei hinta."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "VISNING · 3 maj kl. 14.00 · 30 kr. Boka en plats.\nCentret stänger kl. 15.00.\n16.00 · Visning på annan plats (utanför det tillåtna området).",
+            "fi": "VISNING · 3 maj kl. 14.00 · 30 kr. Boka en plats.\nCentret stänger kl. 15.00.\n16.00 · Visning på annan plats (toinen paikka sallitun alueen ulkopuolella)."
+          }
+        },
+        "ex.public-notices.visit-parallel-rule": {
+          "instruction": {
+            "sv": "Vad behöver du göra innan detta besök?",
+            "fi": "Mitä sinun pitää tehdä ennen tätä vierailua?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Boka en plats",
+              "fi": "Varaa paikka"
+            },
+            "b": {
+              "sv": "Betala innan du bokar",
+              "fi": "Maksa ennen kuin varaat"
+            },
+            "c": {
+              "sv": "Gå in utan bokning",
+              "fi": "Mene sisään ilman varausta"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Boka en plats säger åt dig att boka en plats.",
+              "fi": "Boka en plats kehottaa varaamaan paikan."
+            },
+            "notSure": {
+              "sv": "Boka en plats säger åt dig att boka en plats.",
+              "fi": "Boka en plats kehottaa varaamaan paikan."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Meddelandet kräver en bokning och ger ingen regel om förskottsbetalning.",
+                "fi": "Ilmoitus edellyttää varausta eikä anna ennakkosääntöä."
+              },
+              "c": {
+                "sv": "Meddelandet kräver en bokning.",
+                "fi": "Ilmoitus vaatii varauksen."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "VISNING · 3 maj kl. 14.00 · 30 kr. Boka en plats.\nCentret stänger kl. 15.00.\n16.00 · Visning på annan plats (utanför det tillåtna området).",
+            "fi": "VISNING · 3 maj kl. 14.00 · 30 kr. Boka en plats.\nCentret stänger kl. 15.00.\n16.00 · Visning på annan plats (toinen paikka sallitun alueen ulkopuolella)."
+          }
+        },
+        "ex.public-notices.visit-parallel-message": {
+          "instruction": {
+            "sv": "Skicka en kort svensk bekräftelse till din vän. Inkludera datum, tid och bokning åtgärd. Två korta meningar arbete.",
+            "fi": "Lähetä ystävällesi lyhyt ruotsalainen vahvistus, johon sisältyy päivämäärä, aika ja varaus. Kaksi lyhyttä lausetta."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Datum, tid och bokningsåtgärden kontrolleras separat.",
+              "fi": "Päiväys, kellonaika ja varaustoimet tarkistetaan erikseen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Vi ses 3 maj kl. 16.00. Jag bokar en plats.": {
+                "sv": "Boka rätt. Bekräfta 3 maj kl 14.00.",
+                "fi": "Varaus on oikea. Vahvista 3. toukokuuta kello 14.00."
+              },
+              "Vi ses 3 maj kl. 14.00. Vi behöver inte boka.": {
+                "sv": "Kortet är rätt. Bokning krävs.",
+                "fi": "Reitti on oikea. Varaus vaaditaan."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Överenskommet besök · 3 maj kl. 14.00. Boka en plats innan du går dit. Entré: 30 kr.",
+            "fi": "Sovittu käynti · 3. toukokuuta klo 14.00. Varaa paikka etukäteen. Sisäänpääsy maksaa 30 kr."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.public-notices.notice-checkpoint": {
+          "heading": {
+            "sv": "Planera ett besök med hjälp av ett anslag",
+            "fi": "Suunnittele käynti ilmoituksen avulla"
+          },
+          "instruction": {
+            "sv": "Läs anslaget tillsammans med öppettiderna. Meddela sedan din vän vad du har kommit fram till.",
+            "fi": "Lue ilmoitus ja aukioloajat. Kerro sitten ystävällesi, mitä päätit."
+          },
+          "routes": {
+            "notice-primary": {
+              "sv": "Gratis besök i juni",
+              "fi": "Maksuton käynti kesäkuussa"
+            },
+            "notice-parallel": {
+              "sv": "Visning i maj",
+              "fi": "Esittely toukokuussa"
+            }
+          },
+          "repairs": {
+            "ex.public-notices.visit-primary-hours": {
+              "sv": "Välj besöket den 2 juni kl. 13.00. Det passar både öppettiderna och platsen.",
+              "fi": "Valitse käynti 2. kesäkuuta klo 13.00. Se sopii aukioloaikoihin ja järjestetään oikeassa paikassa."
+            },
+            "ex.public-notices.visit-parallel-hours": {
+              "sv": "Välj besöket den 3 maj kl. 14.00. Det passar både öppettiderna och platsen.",
+              "fi": "Valitse käynti 3. toukokuuta klo 14.00. Se sopii aukioloaikoihin ja järjestetään oikeassa paikassa."
+            }
+          },
+          "repairLabels": {
+            "ex.public-notices.visit-primary-hours": {
+              "sv": "besöket 2 juni kl. 13.00",
+              "fi": "2. kesäkuuta klo 13.00 järjestettävästä käynnistä"
+            },
+            "ex.public-notices.visit-parallel-hours": {
+              "sv": "besöket 3 maj kl. 14.00",
+              "fi": "3. toukokuuta klo 14.00 järjestettävästä käynnistä"
+            }
+          }
+        }
+      },
+      "blocks": {}
+    }
+  },
+  "unitTitle": {
+    "sv": "Vardagsanslag i Sverige",
+    "fi": "Arjen ilmoitukset Ruotsissa"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Vardagsanslag i Sverige",
+      "fi": "Arjen ilmoitukset Ruotsissa"
+    },
+    "body": {
+      "sv": "Du övade på att använda anslag och öppettider för att planera ett besök.",
+      "fi": "Harjoittelit suunnittelemaan käynnin ilmoitusten ja aukioloaikojen perusteella."
+    },
+    "fresh": {
+      "sv": "Du valde ett möjligt besök, tolkade dess kostnad och åtkomstregel, och skickade en skriftlig bekräftelse.",
+      "fi": "Valitsit toteuttamiskelpoisen vierailun, tulkitsit sen kustannus- ja kulusääntöä ja lähetit kirjallisen vahvistuksen."
+    }
+  },
+  "references": {}
+}

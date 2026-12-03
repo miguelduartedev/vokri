@@ -1,3 +1,4 @@
+import { learningStepWithoutPresentationIds } from './course-fixture';
 import { readFileSync, mkdtempSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -33,7 +34,7 @@ it('keeps the original bilingual Foundations inventory and validates every autho
   for (const { steps, exercises, ...header } of lessons) {
     expect(authored.shift()).toEqual(header);
     for (const step of steps) {
-      expect(authored.shift()).toEqual(step);
+      expect(authored.shift()).toEqual(learningStepWithoutPresentationIds(step));
       const uses = 'exerciseId' in step ? [step.exerciseId] :
         'children' in step ? [...(step.children ?? []), ...(step.parallel ?? [])] : [];
       for (const id of uses) expect(authored.shift()).toEqual(exercises.find((e) => e.id === id));

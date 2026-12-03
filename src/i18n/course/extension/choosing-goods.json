@@ -1,0 +1,1923 @@
+{
+  "editorialStatus": "needs_review",
+  "lessons": {
+    "lesson.choosing-goods.read-a-listing": {
+      "title": {
+        "sv": "Läs en annons om begagnade varor",
+        "fi": "Lue käytetyn tavaran myynti-ilmoitus"
+      },
+      "objective": {
+        "sv": "Välj en jacka i köparens storlek och fråga säljaren om den.",
+        "fi": "Valitse ostajalle sopivan kokoinen takki ja kysy siitä myyjältä."
+      },
+      "completion": {
+        "sv": "Du övade på att läsa storlekar och fråga om en vara i en annons.",
+        "fi": "Harjoittelit kokomerkintöjen lukemista ja ilmoituksessa mainitusta tavarasta kysymistä."
+      },
+      "blocks": {
+        "step.choosing-goods.listing-labels": {
+          "explanation": {
+            "text": {
+              "sv": "I en annons kan varan, storleken och priset stå på olika rader. Storleksbokstaven är densamma på svenska. Läs artikel och substantiv tillsammans för dagens tre **en**-ord.",
+              "fi": "Ilmoituksessa tuote, koko ja hinta voivat olla eri riveillä. Kokoa ilmaiseva kirjain pysyy samana ruotsiksi. Lue tämän oppitunnin kolme substantiivia yhdessä **en**-artikkelin kanssa."
+            }
+          },
+          "example-en-jacka-storlek-m": {
+            "translation": {
+              "sv": "En jacka, storlek M.",
+              "fi": "Takki, koko M."
+            }
+          },
+          "example-en-stol-kostar-80-kronor": {
+            "translation": {
+              "sv": "En stol kostar 80 kronor.",
+              "fi": "Tuoli maksaa 80 kruunua."
+            }
+          },
+          "example-en-bla-skjorta-farg-bla": {
+            "translation": {
+              "sv": "En blå skjorta.",
+              "fi": "Sininen paita."
+            }
+          },
+          "example-mobler-tva-stolar": {
+            "translation": {
+              "sv": "Möbler: två stolar.",
+              "fi": "Huonekalut: kaksi tuolia."
+            }
+          }
+        },
+        "step.choosing-goods.listing-inquiry": {
+          "explanation": {
+            "text": {
+              "sv": "Berätta vad du söker eller fråga direkt om varan. Här ser du meningar du kan öva med.",
+              "fi": "Kerro, mitä etsit, tai kysy suoraan tuotteesta. Näet mallilauseet harjoittelua varten."
+            }
+          },
+          "example-jag-soker-en-jacka-i-storlek-m": {
+            "translation": {
+              "sv": "Jag letar efter en storlek M jacka.",
+              "fi": "Etsin kokoista M-takkia."
+            }
+          },
+          "example-har-du-en-stol": {
+            "translation": {
+              "sv": "Har du en stol?",
+              "fi": "Onko sinulla tuolia?"
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.choosing-goods.listing-size": {
+          "instruction": {
+            "sv": "- Du behöver en M-jacka.",
+            "fi": "Tarvitset koko M-takin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "B har både en jacka och storlek M.",
+              "fi": "B:llä on sekä takki että koko M."
+            },
+            "notSure": {
+              "sv": "B har både en jacka och storlek M.",
+              "fi": "B:llä on sekä takki että koko M."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "A är en jacka, men dess storlek är S.",
+                "fi": "A on takki, mutta sen koko on S."
+              },
+              "c": {
+                "sv": "C är storlek M, men en skjorta är en skjorta.",
+                "fi": "C on koko M, mutta skjorta on paita."
+              }
+            }
+          }
+        },
+        "ex.choosing-goods.ad-label-match": {
+          "instruction": {
+            "sv": "Matcha de svenska annonsetiketterna med deras innebörd.",
+            "fi": "Sopikaa ruotsalaisten mainosten etiketit niiden merkityksiin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paren är lösta.",
+              "fi": "Parit on ratkaistu."
+            },
+            "notSure": {
+              "sv": "Matcha varje svenskt uttryck med dess innebörd.",
+              "fi": "Sopikaa yhteen jokaisen ruotsalaisen ilmaisun merkityksen kanssa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "pairs": {
+            "p0": {
+              "feedback": {
+                "sv": "Möbler – möbler",
+                "fi": "Möbler – huonekalut"
+              },
+              "confirmation": {
+                "sv": "Möbler – möbler",
+                "fi": "Möbler – huonekalut"
+              }
+            },
+            "p1": {
+              "rightText": {
+                "sv": "en tröja",
+                "fi": "paita"
+              },
+              "feedback": {
+                "sv": "en skjorta – en skjorta",
+                "fi": "en skjorta – paita"
+              },
+              "confirmation": {
+                "sv": "en skjorta – en skjorta",
+                "fi": "en skjorta – paita"
+              }
+            },
+            "p2": {
+              "rightText": {
+                "sv": "en färg",
+                "fi": "väri"
+              },
+              "feedback": {
+                "sv": "en färg – en färg",
+                "fi": "en färg – väri"
+              },
+              "confirmation": {
+                "sv": "en färg – en färg",
+                "fi": "en färg – väri"
+              }
+            },
+            "p3": {
+              "rightText": {
+                "sv": "en storlek",
+                "fi": "kookas"
+              },
+              "feedback": {
+                "sv": "en storlek – en storlek",
+                "fi": "en storlek – koko"
+              },
+              "confirmation": {
+                "sv": "en storlek – en storlek",
+                "fi": "en storlek – koko"
+              }
+            }
+          }
+        },
+        "ex.choosing-goods.listing-chair-build": {
+          "instruction": {
+            "sv": "Bygg en kort fråga och fråga om säljaren har en stol.",
+            "fi": "Esitä lyhyt kysymys, jossa kysytään, onko myyjällä tuoli."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          }
+        },
+        "ex.choosing-goods.listing-number-fyra": {
+          "instruction": {
+            "sv": "Skriv det svenska talordet för 4.",
+            "fi": "Kirjoita ruotsinkielinen numerosana neljälle."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det är det skrivna talordet.",
+              "fi": "Tämä on kirjoitettu numerosana."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          }
+        },
+        "ex.choosing-goods.listing-number-fem": {
+          "instruction": {
+            "sv": "Skriv det svenska talordet för 5.",
+            "fi": "Kirjoita ruotsinkielisellä numerosanalla 5."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det är det skrivna talordet.",
+              "fi": "Tämä on kirjoitettu numerosana."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          }
+        },
+        "ex.choosing-goods.listing-number-nio": {
+          "instruction": {
+            "sv": "Skriv det svenska talordet för 9.",
+            "fi": "Kirjoita ruotsalainen numerosana 9:ään."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det är det skrivna talordet.",
+              "fi": "Tämä on kirjoitettu numerosana."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          }
+        },
+        "ex.choosing-goods.listing-retrieve-jacka": {
+          "instruction": {
+            "sv": "Skriv “a jacket” som en svensk etikett med sin artikel.",
+            "fi": "Kirjoita “a jacket” ruotsalaiseksi etiketiksi artikkelillaan."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Etiketten är en Jacka.",
+              "fi": "Levy-yhtiö on en Jacka."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "jacka": {
+                "sv": "Lägg till artikeln: en schaka.",
+                "fi": "Lisää artikkeli: en jacka."
+              }
+            }
+          },
+          "cue": {
+            "english": "a jacket",
+            "finnish": "takki",
+            "instructionEnglish": "Write the cue as a Swedish label with its article."
+          },
+          "cueInstruction": {
+            "sv": "Skriv varans svenska etikett med obestämd artikel.",
+            "fi": "Kirjoita tuotteen nimilappu ruotsiksi. Lisää epämääräinen artikkeli."
+          }
+        },
+        "ex.choosing-goods.listing-retrieve-storlek": {
+          "instruction": {
+            "sv": "Skriv “a size” som en svensk etikett med sin artikel.",
+            "fi": "Kirjoita “a size” ruotsalaiseksi etiketiksi artikkelillaan."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Etiketten är en storlek.",
+              "fi": "Etiketin nimi on en storlek."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "storlek": {
+                "sv": "Lägg till artikeln: en storlek.",
+                "fi": "Lisää artikkeli: en storlek."
+              }
+            }
+          },
+          "cue": {
+            "english": "a size",
+            "finnish": "koko",
+            "instructionEnglish": "Write the cue as a Swedish label with its article."
+          },
+          "cueInstruction": {
+            "sv": "Skriv den svenska etiketten med obestämd artikel.",
+            "fi": "Kirjoita nimilappu ruotsiksi. Lisää epämääräinen artikkeli."
+          }
+        },
+        "ex.choosing-goods.listing-retrieve-stol": {
+          "instruction": {
+            "sv": "Skriv “a chair” som en svensk etikett med sin artikel.",
+            "fi": "Kirjoita “a chair” ruotsalaiseksi etiketiksi artikkelillaan."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Etiketten är en stol.",
+              "fi": "Etiketti on stol."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "stol": {
+                "sv": "Lägg till artikeln: en stol.",
+                "fi": "Lisää artikkeli: en stol."
+              }
+            }
+          },
+          "cue": {
+            "english": "a chair",
+            "finnish": "tuoli",
+            "instructionEnglish": "Write the cue as a Swedish label with its article."
+          },
+          "cueInstruction": {
+            "sv": "Skriv varans svenska etikett med obestämd artikel.",
+            "fi": "Kirjoita tuotteen nimilappu ruotsiksi. Lisää epämääräinen artikkeli."
+          }
+        },
+        "ex.choosing-goods.listing-write": {
+          "instruction": {
+            "sv": "Annonsens rubrik och språkmodell är stängda. Fråga säljaren om de har en jacka i storlek S. En kort svensk fråga räcker.",
+            "fi": "Mainosotsikko ja kielimalli ovat kiinni. Kysy myyjältä, onko heillä S-kokoinen takki. Lyhyt ruotsinkielinen kysymys riittää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En fullständig förfrågan anger både jackan och storlek S. Om du utelämnade storleken, din fråga fastställer objektet endast.",
+              "fi": "Täydellisessä kyselyssä määritellään sekä takki että koko S. Jos koko jätetään pois, kysymyksessäsi on vain kohde."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Har du en jacka i storlek M?": {
+                "sv": "Fråga efter S istället för M.",
+                "fi": "Kysy mieluummin S:tä kuin M:ää."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.choosing-goods.listing-labels": {
+          "[\"sv-jacka-efd722bb\",\"en jacka\",\"jacket garment\"]": {
+            "sv": "jacka",
+            "fi": "takki"
+          },
+          "[\"sv-storlek-9350f82d\",\"en storlek\",\"clothing size\"]": {
+            "sv": "klädstorlek",
+            "fi": "vaatekoko"
+          },
+          "[\"sv-stol-3e80be8a\",\"en stol\",\"chair for sale\"]": {
+            "sv": "stol i en annons",
+            "fi": "tuoli"
+          },
+          "[\"sv-mobel-8148cb68\",\"möbler\",\"piece of furniture\"]": {
+            "sv": "möbler, till exempel stolar och bord",
+            "fi": "huonekaluja"
+          },
+          "[\"sv-skjorta-b7947cd0\",\"en skjorta\",\"shirt\"]": {
+            "sv": "skjorta",
+            "fi": "kauluspaita"
+          },
+          "[\"sv-farg-e55cc44f\",\"en färg\",\"colour\"]": {
+            "sv": "färg",
+            "fi": "väri"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.choosing-goods.check-stock": {
+      "title": {
+        "sv": "Fråga om en vara finns kvar",
+        "fi": "Tarkista, onko tavaraa jäljellä"
+      },
+      "objective": {
+        "sv": "Fråga om en vara finns kvar och berätta när den är slut.",
+        "fi": "Kysy, onko tavaraa jäljellä, ja kerro, kun se on loppu."
+      },
+      "completion": {
+        "sv": "Du övade på att fråga om en vara finns kvar.",
+        "fi": "Harjoittelit kysymään, onko tavaraa vielä jäljellä."
+      },
+      "blocks": {
+        "step.choosing-goods.stock-common": {
+          "explanation": {
+            "text": {
+              "sv": "Använd **finns** när du frågar om något finns att få tag på. **Kvar** betyder att något fortfarande finns. Använd **någon** med ett en-ord och **något** med ett ett-ord. **Det** ingår i uttrycket.",
+              "fi": "Kysy saatavuudesta verbillä **finns**. **Kvar** kertoo, että jotakin on vielä jäljellä. Käytä **någon**-muotoa en-sanan ja **något**-muotoa ett-sanan kanssa. **Det** kuuluu tähän rakenteeseen."
+            }
+          },
+          "example-finns-det-nagon-jacka-kvar": {
+            "translation": {
+              "sv": "Finns det en jacka kvar?",
+              "fi": "Onko takkia jäljellä?"
+            }
+          },
+          "example-finns-det-nagot-bord-kvar": {
+            "translation": {
+              "sv": "Finns det ett bord kvar?",
+              "fi": "Onko pöytää jäljellä?"
+            }
+          }
+        },
+        "step.choosing-goods.stock-zero": {
+          "explanation": {
+            "text": {
+              "sv": "I den här konstruktionen används **ingen** med ett en-ord och **inga** med plural. Känn igen **inget** före ett ett-ord. Här övar du på att känna igen **stolar** och **säljer** när du läser.",
+              "fi": "Tässä rakenteessa **ingen** liittyy en-sanaan ja **inga** monikkoon. Tunnista **inget** ett-sanan edellä. Tässä vaiheessa harjoittelet tunnistamaan sanat **stolar** ja **säljer** lukiessasi."
+            }
+          },
+          "example-det-finns-ingen-stol-kvar": {
+            "translation": {
+              "sv": "Det finns ingen stol kvar.",
+              "fi": "Tuolia ei ole jäljellä."
+            }
+          },
+          "example-det-finns-inga-stolar-kvar": {
+            "translation": {
+              "sv": "Det finns inga stolar kvar.",
+              "fi": "Tuoleja ei ole jäljellä."
+            }
+          },
+          "example-det-finns-inget-bord-kvar": {
+            "translation": {
+              "sv": "Det finns inget bord kvar.",
+              "fi": "Pöytää ei ole jäljellä."
+            }
+          },
+          "example-jag-saljer-tva-stolar": {
+            "translation": {
+              "sv": "Jag säljer två stolar.",
+              "fi": "Myyn kahta tuolia."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.choosing-goods.stock-read": {
+          "instruction": {
+            "sv": "Vilken säljare säger att det inte finns några bord kvar?",
+            "fi": "Kuka myyjä sanoo, ettei pöytiä ole jäljellä?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Inget bord kvar betyder inget bord kvar.",
+              "fi": "Inget bord kvar tarkoittaa, ettei pöytää ole jäljellä."
+            },
+            "notSure": {
+              "sv": "Inget bord kvar betyder inget bord kvar.",
+              "fi": "Inget bord kvar tarkoittaa, ettei pöytää ole jäljellä."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Detta frågar om det finns ett bord kvar.",
+                "fi": "Tässä kysytään, onko pöytää jäljellä."
+              },
+              "c": {
+                "sv": "Det här annonserar stolar.",
+                "fi": "Tämä mainostaa tuoleja."
+              }
+            }
+          }
+        },
+        "ex.choosing-goods.stock-build": {
+          "instruction": {
+            "sv": "Bygg aktiefrågan om ett bord.",
+            "fi": "Laadi osakekysymys pöydästä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          }
+        },
+        "ex.choosing-goods.stock-swap": {
+          "instruction": {
+            "sv": "Behåll frågan om lager. Använd den medföljande artikeln **en jacka** i stället för **ett bord**.",
+            "fi": "Pidä varastokysymys yllä. Käytä toimitettua kohtaa **en jacka** **ett bord** sijasta."
+          },
+          "preserve": {
+            "sv": "Finns det... kvar?",
+            "fi": "Finns' det... kvar?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Någon håller med en Jacka.",
+              "fi": "Någon on samaa mieltä en jackan kanssa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "Finns det något jacka kvar?": {
+                "sv": "Använd någon med en substantivjacka.",
+                "fi": "Käytä en substantiivia någon en substantiivilla jacka."
+              }
+            }
+          }
+        },
+        "ex.choosing-goods.stock-chair-question": {
+          "instruction": {
+            "sv": "Fråga en säljare om det finns en stol kvar. Använd aktiefrågan du lärt dig.",
+            "fi": "Kysy myyjältä, onko tuolia jäljellä. Käytä oppimaasi osakekysymystä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Säljaren kan identifiera din aktiefråga. Bestämaren visas när du använder någon med Stol.",
+              "fi": "Myyjä voi tunnistaa osakkeesi. Määrittäjä näkyy, kun käytät stolia någon."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Finns det något stol kvar?": {
+                "sv": "Frågan är klar. Använd någon med en substantiv som stanol.",
+                "fi": "Kysymys on selvä. Käytä någon en substantiivia kuten stol."
+              }
+            }
+          }
+        },
+        "ex.choosing-goods.stock-neuter-probe": {
+          "instruction": {
+            "sv": "Fråga om det finns ett bord kvar. För denna korta grammatikkontroll använd det svenska ordet för “any” med rätt kön. Det substantiv som ska användas är **bord**.",
+            "fi": "Kysy, onko jäljellä taulukkoa. Lyhyessä kielioppitarkastuksessa käytetään ruotsinkielistä sanaa “any”, jossa on oikea sukupuoli. Käytettävä substantiivi on **bord**."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Något håller med ett bord.",
+              "fi": "Något on samaa mieltä ett bordin kanssa."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Finns det någon bord kvar?": {
+                "sv": "Använd något med ett substantivet.",
+                "fi": "Käytä någotia ett substantiivin kanssa."
+              }
+            }
+          },
+          "cue": {
+            "english": "any",
+            "finnish": "yhtään (yksi kappale)",
+            "instructionEnglish": "Ask whether there is a table left. For this short grammar check use the Swedish word for the cue with the correct gender. The noun to use is **bord**."
+          },
+          "cueInstruction": {
+            "sv": "Fråga om det finns ett bord kvar. Använd rätt form av frågans bestämningsord. Använd substantivet **bord**.",
+            "fi": "Kysy, onko yhtään pöytää jäljellä. Käytä kysymyksessä substantiivin sukuun sopivaa määritesanaa. Käytä substantiivia **bord**."
+          }
+        },
+        "ex.choosing-goods.stock-singular-zero": {
+          "instruction": {
+            "sv": "Rapport “There isn’ t en jacka kvar med hjälp av noll-stock bestämning för den singular objekt.",
+            "fi": "Raportti “There isn’ t takki vasemmalle käyttäen nollakantamäärittäjää yksittäisessä erässä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ingen håller med en Jacka.",
+              "fi": "Ingen on samaa mieltä en Jackan kanssa."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Det finns inget jacka kvar.": {
+                "sv": "Använd ingen med en substantivjacka.",
+                "fi": "Käytä ingeniä en substantiivin kanssa."
+              }
+            }
+          },
+          "cue": {
+            "english": "There isn’t a jacket left",
+            "finnish": "Yhtään takkia ei ole jäljellä.",
+            "instructionEnglish": "Report the cue using the zero-stock determiner for the singular item."
+          },
+          "cueInstruction": {
+            "sv": "Skriv beskedet på svenska. Använd bestämningsordet för att inget finns kvar i singular.",
+            "fi": "Kirjoita tieto ruotsiksi. Käytä yksiköllistä määritesanaa, joka ilmaisee, ettei tuotetta ole jäljellä."
+          }
+        },
+        "ex.choosing-goods.stock-zero-chairs": {
+          "instruction": {
+            "sv": "En vän frågar om stolarna. Du hör att ingen finns kvar. Ge ett kort svenskt statusmeddelande. Du kan utelämna substantivet eftersom båda känner till föremålet.",
+            "fi": "Ystävä kysyy tuoleista ja kuulee, ettei yhtään ole jäljellä. Anna lyhyt ruotsalaisten tilanneviesti. Voit jättää pois substantiivin, koska molemmat tuntevat kohteen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Statusen är noll lager. Inga är plural bestämma när det visas.",
+              "fi": "Tilanne on nolla. Inga on monikon määrittäjä, kun se ilmestyy."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Ja, det finns några kvar.": {
+                "sv": "Ett ja svar ändrar status. Inga stolar finns kvar.",
+                "fi": "Kyllä-vastaus muuttaa tilanteen. Tuoleja ei ole jäljellä."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.choosing-goods.stock-common": {
+          "[\"sv-finnas-a002bfb6\",\"finns\",\"be available or in stock\"]": {
+            "sv": "finns att få eller att köpa",
+            "fi": "on saatavilla tai varastossa"
+          },
+          "[\"sv-nagon-8e6666f8\",\"någon\",\"some or any as a determiner with count noun\"]": {
+            "sv": "någon eller något före ett substantiv som går att räkna",
+            "fi": "jokin tai yhtään, kun puhutaan laskettavista tavaroista"
+          },
+          "[\"sv-nagon-8e6666f8\",\"något\",\"some or any as a determiner with count noun\"]": {
+            "sv": "någon eller något före ett substantiv som går att räkna",
+            "fi": "jokin tai yhtään, kun puhutaan laskettavista tavaroista"
+          },
+          "[\"sv-kvar-bd1d9070\",\"kvar\",\"remaining in stock\"]": {
+            "sv": "kvar för försäljning",
+            "fi": "jäljellä"
+          },
+          "[\"grammar.choosing-goods.stock\",\"Finns det någon … kvar?\",\"Ask about stock. Match the determiner to the item or group.\"]": {
+            "sv": "Fråga om en vara finns kvar. Anpassa ord som någon och ingen efter substantivets genus och antal.",
+            "fi": "Kysy, onko tavaraa jäljellä. Valitse esimerkiksi någon tai ingen substantiivin suvun ja luvun mukaan."
+          }
+        },
+        "step.choosing-goods.stock-zero": {
+          "[\"sv-ingen-ac9a2a29\",\"ingen\",\"no or none for zero stock\"]": {
+            "sv": "ingen, inget eller inga när inget finns kvar",
+            "fi": "ei yhtään tai ei lainkaan"
+          },
+          "[\"sv-ingen-ac9a2a29\",\"inga\",\"no or none for zero stock\"]": {
+            "sv": "ingen, inget eller inga när inget finns kvar",
+            "fi": "ei yhtään tai ei lainkaan"
+          },
+          "[\"sv-ingen-ac9a2a29\",\"inget\",\"no or none for zero stock\"]": {
+            "sv": "ingen, inget eller inga när inget finns kvar",
+            "fi": "ei yhtään tai ei lainkaan"
+          },
+          "[\"sv-stol-3e80be8a\",\"stolar\",\"chair for sale\"]": {
+            "sv": "stolar",
+            "fi": "tuoleja; tuolit"
+          },
+          "[\"sv-salja-d7bc5c77\",\"säljer\",\"sell an item\"]": {
+            "sv": "sälja en vara",
+            "fi": "myydä tavaraa"
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.choosing-goods.name-the-set": {
+      "title": {
+        "sv": "Fråga om stolarna i annonsen",
+        "fi": "Viittaa ilmoituksessa mainittuihin tuoleihin"
+      },
+      "objective": {
+        "sv": "Gör det tydligt att du menar samma saker som säljaren nämnde i annonsen.",
+        "fi": "Tee selväksi, että tarkoitat samoja tavaroita, jotka myyjä mainitsi ilmoituksessa."
+      },
+      "completion": {
+        "sv": "Du övade på att tala om saker som redan har nämnts.",
+        "fi": "Harjoittelit viittaamaan aiemmin mainittuihin tavaroihin."
+      },
+      "blocks": {
+        "step.choosing-goods.known-set": {
+          "explanation": {
+            "text": {
+              "sv": "Vid första omnämnandet använder du obestämd plural efter talet. När du syftar på samma kända grupp använder du bestämd plural. **Bord** har samma form i obestämd singular och plural: **ett bord**, **två bord**.",
+              "fi": "Kun ryhmä mainitaan ensimmäistä kertaa, käytä lukusanan jälkeen epämääräistä monikkoa. Kun viittaat samaan, jo tunnettuun ryhmään, käytä määräistä monikkoa. Sanan **bord** epämääräinen yksikkö ja monikko ovat samanmuotoiset: **ett bord**, **två bord**."
+            }
+          },
+          "example-jag-saljer-tva-stolar-ar-stolarna-kvar": {
+            "translation": {
+              "sv": "Jag säljer två stolar.",
+              "fi": "Myyn kahta tuolia. Onko tuoleja vielä tarjolla?"
+            }
+          },
+          "example-tva-jackor-jackorna-kostar-200-kronor": {
+            "translation": {
+              "sv": "Två jackor kostar 200 kronor.",
+              "fi": "Kaksi takkia maksaa 200 kruunua."
+            }
+          },
+          "example-ett-bord-tva-bord-borden-kostar-100-kronor": {
+            "translation": {
+              "sv": "Ett bord, två bord, borden kostar 100 kronor.",
+              "fi": "Pöydät maksavat 100 kruunua."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.choosing-goods.set-referent": {
+          "instruction": {
+            "sv": "Säljare: “Jag säljer två jackor och tre stolar.” Köpare: “Är jackorna kvar?” Vilken grupp handlar frågan om?",
+            "fi": "Myyjä: “Jag säljer två jackor och tre stolar.” Ostaja: “Är jackorna kvar?” Mistä ryhmästä on kysymys?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Två jackor",
+              "fi": "Kaksi takkia"
+            },
+            "b": {
+              "sv": "Tre stolar",
+              "fi": "Kolme tuolia"
+            },
+            "c": {
+              "sv": "Alla produkter",
+              "fi": "Kaikki kohteet"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Jackorna hänvisar till de två redan nämnda jackorna.",
+              "fi": "Jackorna viittaa kahteen jo mainittuun takkiin."
+            },
+            "notSure": {
+              "sv": "Jackorna hänvisar till de två redan nämnda jackorna.",
+              "fi": "Jackorna viittaa kahteen jo mainittuun takkiin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Stolarna skulle identifiera de kända stolarna.",
+                "fi": "Stolarna tunnistaisi tunnetut tuolit."
+              },
+              "c": {
+                "sv": "Köparen nämner endast en grupp.",
+                "fi": "Ostaja nimeää vain yhden ryhmän."
+              }
+            }
+          }
+        },
+        "ex.choosing-goods.set-pairs": {
+          "instruction": {
+            "sv": "Matcha varje första omnämnande med frasen för samma kända grupp.",
+            "fi": "Massaa jokainen ensimmäinen maininta saman tunnetun ryhmän lauseen kanssa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paren är lösta.",
+              "fi": "Parit on ratkaistu."
+            },
+            "notSure": {
+              "sv": "Matcha varje svenskt uttryck med dess innebörd.",
+              "fi": "Sopikaa yhteen jokaisen ruotsalaisen ilmaisun merkityksen kanssa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "pairs": {
+            "p0": {
+              "feedback": {
+                "sv": "två stolar — stolarna",
+                "fi": "två stolar — stolarna"
+              },
+              "confirmation": {
+                "sv": "två stolar — stolarna",
+                "fi": "två stolar — stolarna"
+              }
+            },
+            "p1": {
+              "feedback": {
+                "sv": "två kofta – kistor",
+                "fi": "två jandor – jakorna"
+              },
+              "confirmation": {
+                "sv": "två kofta – kistor",
+                "fi": "två jandor – jakorna"
+              }
+            },
+            "p2": {
+              "feedback": {
+                "sv": "Två borde – borden",
+                "fi": "två bord – borden"
+              },
+              "confirmation": {
+                "sv": "Två borde – borden",
+                "fi": "två bord – borden"
+              }
+            }
+          }
+        },
+        "ex.choosing-goods.set-rewrite": {
+          "instruction": {
+            "sv": "Säljaren skrev **Jag säljer två bord**. De två tabellerna är nu kända för er båda. Fråga om de lämnas genom att fylla i **Är … kvar?**",
+            "fi": "Myyjä kirjoitti **Jag säljer två bord**. Molemmat taulukot ovat nyt tiedossanne. Kysy, onko ne jätetty täyttämällä **Är … kvar?**"
+          },
+          "preserve": {
+            "sv": "Är...var?",
+            "fi": "Är... Kvar?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Borden pekar på de tabeller som redan införts.",
+              "fi": "Borden viittaa jo käyttöön otettuihin taulukoihin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "Är bord kvar?": {
+                "sv": "Använd borden för dessa redan kända tabeller.",
+                "fi": "Käytä bordenia jo tiedossa oleviin pöytiin."
+              }
+            }
+          }
+        },
+        "ex.choosing-goods.set-first-stol": {
+          "instruction": {
+            "sv": "Skriv bara det svenska substantivet för “chairs on first mention, without a number”.",
+            "fi": "Kirjoita vain ruotsinkielinen substantiivi “chairs on first mention, without a number”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Använd stolar vid första omnämnandet.",
+              "fi": "Käytä ensimmäisen maininnan yhteydessä stolaria."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "stolarna": {
+                "sv": "Det är den kända pluralen.",
+                "fi": "Se on tunnettu monikko. Anna ensimmäinen mentaatiomuoto."
+              }
+            }
+          },
+          "cue": {
+            "english": "chairs on first mention, without a number",
+            "finnish": "tuolit mainitaan ensimmäistä kertaa, lukumäärää ei kerrota",
+            "instructionEnglish": "Write just the Swedish noun for the cue."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara substantivet i den form som ledtråden beskriver.",
+            "fi": "Kirjoita vain vihjeen mukainen substantiivimuoto."
+          }
+        },
+        "ex.choosing-goods.set-first-jacka": {
+          "instruction": {
+            "sv": "Skriv bara det svenska substantivet för “jackets on first mention, without a number”.",
+            "fi": "Kirjoita vain ruotsinkielinen substantiivi “jackets on first mention, without a number”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Använd knekt vid första omnämnandet.",
+              "fi": "Käytä Jackoria ensimmäisessä maininnassa."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "jackorna": {
+                "sv": "Det är den kända pluralen.",
+                "fi": "Se on tunnettu monikko. Anna ensimmäinen mentaatiomuoto."
+              }
+            }
+          },
+          "cue": {
+            "english": "jackets on first mention, without a number",
+            "finnish": "takit mainitaan ensimmäistä kertaa, lukumäärää ei kerrota",
+            "instructionEnglish": "Write just the Swedish noun for the cue."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara substantivet i den form som ledtråden beskriver.",
+            "fi": "Kirjoita vain vihjeen mukainen substantiivimuoto."
+          }
+        },
+        "ex.choosing-goods.set-first-bord": {
+          "instruction": {
+            "sv": "Skriv bara det svenska substantivet för “tables on first mention, without a number”.",
+            "fi": "Kirjoita vain ruotsinkielinen substantiivi “tables on first mention, without a number”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Använd ordet vid första omnämnandet.",
+              "fi": "Käytä bordia ensimmäisessä maininnassa."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "borden": {
+                "sv": "Det är den kända pluralen.",
+                "fi": "Se on tunnettu monikko. Anna ensimmäinen mentaatiomuoto."
+              }
+            }
+          },
+          "cue": {
+            "english": "tables on first mention, without a number",
+            "finnish": "pöydät mainitaan ensimmäistä kertaa, lukumäärää ei kerrota",
+            "instructionEnglish": "Write just the Swedish noun for the cue."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara substantivet i den form som ledtråden beskriver.",
+            "fi": "Kirjoita vain vihjeen mukainen substantiivimuoto."
+          }
+        },
+        "ex.choosing-goods.set-known-stol": {
+          "instruction": {
+            "sv": "En ny lagerblad hänvisar till objekt som redan diskuterats. Skriv bara “the chairs” på svenska.",
+            "fi": "Uusi pörssitiedote viittaa jo käsiteltyihin kohteisiin. Kirjoita vain “the chairs” ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Stolarna identifierar den kända gruppen.",
+              "fi": "Stolarna tunnistaa tunnetun ryhmän."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "stolar": {
+                "sv": "Den formen introducerar en grupp. Använd den kända plural här.",
+                "fi": "Lomake esittelee ryhmän. Käytä tunnettua monikkoa tässä."
+              }
+            }
+          },
+          "cue": {
+            "english": "the chairs",
+            "finnish": "ne tuolit",
+            "instructionEnglish": "A new stock sheet refers to items already discussed. Write just the cue in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Det nya lagersaldot gäller saker ni redan talat om. Skriv bara substantivet på svenska.",
+            "fi": "Uudessa varastolistassa viitataan jo mainittuihin esineisiin. Kirjoita ruotsiksi vain substantiivi."
+          }
+        },
+        "ex.choosing-goods.set-known-jacka": {
+          "instruction": {
+            "sv": "En ny lagerblad hänvisar till objekt som redan diskuterats. Skriv bara “the jackets” på svenska.",
+            "fi": "Uusi pörssitiedote viittaa jo käsiteltyihin kohteisiin. Kirjoita vain “the jackets” ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Jackorna identifierar den kända gruppen.",
+              "fi": "Jackorna tunnistaa tunnetun ryhmän."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "jackor": {
+                "sv": "Den formen introducerar en grupp. Använd den kända plural här.",
+                "fi": "Lomake esittelee ryhmän. Käytä tunnettua monikkoa tässä."
+              }
+            }
+          },
+          "cue": {
+            "english": "the jackets",
+            "finnish": "ne takit",
+            "instructionEnglish": "A new stock sheet refers to items already discussed. Write just the cue in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Det nya lagersaldot gäller saker ni redan talat om. Skriv bara substantivet på svenska.",
+            "fi": "Uudessa varastolistassa viitataan jo mainittuihin esineisiin. Kirjoita ruotsiksi vain substantiivi."
+          }
+        },
+        "ex.choosing-goods.set-known-bord": {
+          "instruction": {
+            "sv": "En ny lagerblad hänvisar till objekt som redan diskuterats. Skriv bara “the tables” på svenska.",
+            "fi": "Uusi pörssitiedote viittaa jo käsiteltyihin kohteisiin. Kirjoita vain “the tables” ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Borden identifierar den kända gruppen.",
+              "fi": "Borden tunnistaa tunnetun ryhmän."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "bord": {
+                "sv": "Den formen introducerar en grupp. Använd den kända plural här.",
+                "fi": "Lomake esittelee ryhmän. Käytä tunnettua monikkoa tässä."
+              }
+            }
+          },
+          "cue": {
+            "english": "the tables",
+            "finnish": "ne pöydät",
+            "instructionEnglish": "A new stock sheet refers to items already discussed. Write just the cue in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Det nya lagersaldot gäller saker ni redan talat om. Skriv bara substantivet på svenska.",
+            "fi": "Uudessa varastolistassa viitataan jo mainittuihin esineisiin. Kirjoita ruotsiksi vain substantiivi."
+          }
+        },
+        "ex.choosing-goods.set-new-jacket": {
+          "instruction": {
+            "sv": "En säljare listade två jackor igår. Fråga om dessa jackor är fortfarande tillgängliga.",
+            "fi": "Myyjä listasi eilen kaksi takkia ja kysyi, onko niitä vielä saatavilla. Lista on suljettu."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Säljaren kan förstå utredningen. Jackorna visar den kända pluralen när den används.",
+              "fi": "Myyjä ymmärtää kyselyn. Jackorna näyttää tunnetun monikon, kun sitä käytetään."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Är jackor kvar?": {
+                "sv": "Posten är klar. Använd domkorna när du frågar om den uppsättning du båda känner till.",
+                "fi": "Käyttäkää jakornaa, kun kysytte sarjoista, jotka tunnette."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.choosing-goods.known-set": {
+          "[\"sv-stol-3e80be8a\",\"stolar\",\"chair for sale\"]": {
+            "sv": "stolar",
+            "fi": "tuoleja; tuolit"
+          },
+          "[\"sv-stol-3e80be8a\",\"stolarna\",\"chair for sale\"]": {
+            "sv": "de redan nämnda stolarna",
+            "fi": "ne aiemmin mainitut tuolit"
+          },
+          "[\"sv-jacka-efd722bb\",\"jackor\",\"jacket garment\"]": {
+            "sv": "jackor",
+            "fi": "takkeja; takit"
+          },
+          "[\"sv-jacka-efd722bb\",\"jackorna\",\"jacket garment\"]": {
+            "sv": "de redan nämnda jackorna",
+            "fi": "ne aiemmin mainitut takit"
+          },
+          "[\"sv-bord-139bb07e\",\"ett bord\",\"furniture item, table\"]": {
+            "sv": "bord som möbel",
+            "fi": "pöytä"
+          },
+          "[\"sv-bord-139bb07e\",\"bord\",\"furniture item, table\"]": {
+            "sv": "bord i obestämd plural",
+            "fi": "pöytiä; pöydät"
+          },
+          "[\"sv-bord-139bb07e\",\"borden\",\"furniture item, table\"]": {
+            "sv": "de redan nämnda borden",
+            "fi": "ne aiemmin mainitut pöydät"
+          },
+          "[\"grammar.choosing-goods.known-plural\",\"stolar → stolarna\",\"Introduce a group, then refer back to the same group.\"]": {
+            "sv": "Nämn sakerna först. Använd sedan bestämd plural när båda vet vilka saker det gäller.",
+            "fi": "Mainitse tavarat ensin. Kun molemmat tietävät, mitä tavaroita tarkoitat, käytä monikon määräistä muotoa."
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.choosing-goods.compare-prices-and-size": {
+      "title": {
+        "sv": "Jämför pris och storlek",
+        "fi": "Vertaa hintaa ja kokoa"
+      },
+      "objective": {
+        "sv": "Rekommendera en vara utifrån priset eller storleken.",
+        "fi": "Suosittele tavaraa hinnan tai koon perusteella."
+      },
+      "completion": {
+        "sv": "Du övade på att jämföra priser och storlekar och hitta den billigaste varan.",
+        "fi": "Harjoittelit hintojen ja kokojen vertailua sekä halvimman tavaran löytämistä."
+      },
+      "blocks": {
+        "step.choosing-goods.comparison-forms": {
+          "explanation": {
+            "text": {
+              "sv": "**Billig** beskriver ett lågt pris och **dyr** ett högt. När du jämför två saker använder du komparativ följd av **än**. När en sak jämförs med hela gruppen använder du superlativ. **Stor** får en annan stam vid jämförelse.",
+              "fi": "**Billig** kuvaa halpaa ja **dyr** kallista hintaa. Kun vertaat kahta asiaa, käytä komparatiivia ja sanaa **än**. Kun vertaat yhtä tuotetta koko ryhmään, käytä superlatiivia. Sanan **stor** vartalo muuttuu vertailumuodoissa."
+            }
+          },
+          "example-billig-billigare-billigast": {
+            "translation": {
+              "sv": "billigt → billigare → billigaste",
+              "fi": "halpa → halvempi → halvin"
+            }
+          },
+          "example-dyr-dyrare-dyrast": {
+            "translation": {
+              "sv": "dyrt → dyrare → dyraste",
+              "fi": "kalliimpi → kalliimpi → kallein"
+            }
+          },
+          "example-stor-storre-storst": {
+            "translation": {
+              "sv": "stora → större → största",
+              "fi": "suuri → suurempi → suurin"
+            }
+          },
+          "example-bord-a-ar-storre-an-bord-b": {
+            "translation": {
+              "sv": "Tabell A är större än tabell B.",
+              "fi": "Pöytä A on suurempi kuin pöytä B."
+            }
+          },
+          "example-jacka-b-ar-billigast": {
+            "translation": {
+              "sv": "Jacket B är billigast.",
+              "fi": "Takki B on halvin."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.choosing-goods.compare-read-size": {
+          "instruction": {
+            "sv": "Vilket bord är större? Använd storleksraden, inte priset.",
+            "fi": "Mikä pöytä on suurempi? Käytä kokoriviä, ei hintaa."
+          },
+          "choices": {
+            "c": {
+              "sv": "Båda är av samma storlek",
+              "fi": "Molemmat ovat samankokoisia"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "A är bredare i den givna tabellen.",
+              "fi": "A on laajempi annetussa taulukossa."
+            },
+            "notSure": {
+              "sv": "A är bredare i den givna tabellen.",
+              "fi": "A on laajempi annetussa taulukossa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "B är billigare, men det är smalare.",
+                "fi": "B on halvempaa, mutta kapeampaa."
+              },
+              "c": {
+                "sv": "A är 90 cm brett och B 70 cm brett.",
+                "fi": "A on 90 cm leveä ja B 70 cm leveä."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Bord A · bredd 90 cm · 140 kr\nBord B · bredd 70 cm · 100 kr",
+            "fi": "Bord A · leveys 90 cm · 140 kr\nBord B · leveys 70 cm · 100 kr"
+          }
+        },
+        "ex.choosing-goods.compare-read-price": {
+          "instruction": {
+            "sv": "Säljaren skriver **nio kronor**. Vilket belopp ger det?",
+            "fi": "Myyjä kirjoittaa **nio kronor**. Paljonko se antaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nio kronor ger 9 kr.",
+              "fi": "Nio kruunu antaa 9 kr:aa."
+            },
+            "notSure": {
+              "sv": "Nio kronor ger 9 kr.",
+              "fi": "Nio kruunu antaa 9 kr:aa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "19 är nitton.",
+                "fi": "19 on nitton."
+              },
+              "c": {
+                "sv": "90 är nittio.",
+                "fi": "90 on nittio."
+              }
+            }
+          }
+        },
+        "ex.choosing-goods.compare-build": {
+          "instruction": {
+            "sv": "Säg till någon att stol A är billigare än stol B.",
+            "fi": "Sano jollekin, että A on halvempi kuin B."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          }
+        },
+        "ex.choosing-goods.compare-minimum": {
+          "instruction": {
+            "sv": "Vilken jacka är billigast?",
+            "fi": "Mikä listattu takki on halvin?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "C har det lägsta priset i denna uppsättning.",
+              "fi": "C:n hinta on alhaisin tässä sarjassa."
+            },
+            "notSure": {
+              "sv": "C har det lägsta priset i denna uppsättning.",
+              "fi": "C:n hinta on alhaisin tässä sarjassa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "A kostar mer än C.",
+                "fi": "A maksaa enemmän kuin C."
+              },
+              "b": {
+                "sv": "B är det dyraste.",
+                "fi": "B on kallein."
+              }
+            }
+          }
+        },
+        "ex.choosing-goods.compare-two-chairs": {
+          "instruction": {
+            "sv": "Jämför priserna. Skriv en svensk mening om **Stol A** jämfört med **stol B**.",
+            "fi": "Vertaa hintoja. Kirjoita ruotsalainen lause **Stol A**:stä verrattuna **Stol B**:ään."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den lärda adjektivkonstruktionen har sitt eget formresultat.",
+              "fi": "Määrävertailu on oikea. Opetulla adjektiivisella rakenteella on oma muotonsa."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Stol A är dyrare än stol B": {
+                "sv": "Jämförelsen bildas korrekt, men den vänder priserna.",
+                "fi": "Vertailu muodostuu oikein, mutta se kääntää hinnat päinvastaiseksi."
+              }
+            },
+            "near": {
+              "Stol A är billig än stol B": {
+                "sv": "Prisriktningen är förståelig. Innan man använder billigare.",
+                "fi": "Hintasuunta on ymmärrettävä, ennen kuin käytät billigarea."
+              }
+            }
+          }
+        },
+        "ex.choosing-goods.compare-costlier-chair": {
+          "instruction": {
+            "sv": "Jämför priserna. Skriv en svensk mening om **Stol B** jämfört med **stol C**.",
+            "fi": "Vertaa hintoja. Kirjoita ruotsalainen lause **Stol B**:stä verrattuna **Stol C**:ään."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den lärda adjektivkonstruktionen har sitt eget formresultat.",
+              "fi": "Määrävertailu on oikea. Opetulla adjektiivisella rakenteella on oma muotonsa."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Stol B är billigare än stol C": {
+                "sv": "Jämförelsen bildas korrekt, men den vänder priserna.",
+                "fi": "Vertailu muodostuu oikein, mutta se kääntää hinnat päinvastaiseksi."
+              }
+            },
+            "near": {
+              "Stol B är dyr än stol C": {
+                "sv": "Prisriktningen är förståelig. Innan man använder dynare.",
+                "fi": "Hintasuunta on ymmärrettävä, ennen kuin käytät dynaamista."
+              }
+            }
+          }
+        },
+        "ex.choosing-goods.compare-largest": {
+          "instruction": {
+            "sv": "Vilken tabell är störst? Skriv en mening med den svenska formen för “largest”. Borden har samma djup.",
+            "fi": "Mikä taulukko on suurin? Kirjoita yksi lause ruotsinkielisellä lomakkeella “largest”. Taulukoissa on sama syvyys."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Störst från stor är den översta formen. C har den största bredden.",
+              "fi": "Korkein muoto on shortista kotoisin oleva Störst. C:n leveys on suurin."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Bord A är störst.": {
+                "sv": "Formuläret är rätt, men C är bredast.",
+                "fi": "Lomake on oikea, mutta C on leveämpi."
+              },
+              "Bord B är störst.": {
+                "sv": "Formuläret är rätt, men C är bredast.",
+                "fi": "Lomake on oikea, mutta C on leveämpi."
+              }
+            }
+          },
+          "cue": {
+            "english": "largest",
+            "finnish": "suurin",
+            "instructionEnglish": "Which table is largest? Write one sentence with the Swedish form for the cue. The tables have the same depth."
+          },
+          "cueInstruction": {
+            "sv": "Vilket bord har det största breddmåttet? Skriv en svensk mening med adjektivet i superlativ. Borden är lika djupa.",
+            "fi": "Mikä pöytä on suurin? Kirjoita ruotsiksi yksi lause, jossa käytät adjektiivin superlatiivia. Pöydät ovat yhtä syviä."
+          },
+          "stimulus": {
+            "sv": "Bord A · bredd 95 cm\nBord B · bredd 90 cm\nBord C · bredd 110 cm",
+            "fi": "Bord A · leveys 95 cm\nBord B · leveys 90 cm\nBord C · leveys 110 cm"
+          }
+        },
+        "ex.choosing-goods.compare-bigger": {
+          "instruction": {
+            "sv": "Säg tabell B är större än tabell A med hjälp av det jämförande adjektivet.",
+            "fi": "Sano, että taulukko B on suurempi kuin taulukko A käyttäen vertailevaa adjektiivia."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Större är en jämförelse av stor.",
+              "fi": "Större on rotkon vertailukohde."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Bord B är stor än bord A.": {
+                "sv": "Använd större än en för att jämföra de två tabellerna.",
+                "fi": "Vertaa näitä kahta taulukkoa Större än:n avulla."
+              }
+            }
+          }
+        },
+        "ex.choosing-goods.compare-cheapest": {
+          "instruction": {
+            "sv": "Skriv vilken jacka som är billigast. Använd den svenska toppformen av prisadjektivet.",
+            "fi": "Kirjoita, mikä takki on halvin. Käytä ruotsalaista hinta-adjektiivin huippumuotoa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En kostnad minst. Billigast beskriver det billigaste alternativet.",
+              "fi": "Se on halvin vaihtoehto. Billigastin mukaan halvin vaihtoehto."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Jacka C är billigast.": {
+                "sv": "Formuläret stämmer, men A har det lägsta priset.",
+                "fi": "Lomake on oikea, mutta A:lla on halvin hinta."
+              }
+            }
+          }
+        },
+        "ex.choosing-goods.compare-most-expensive": {
+          "instruction": {
+            "sv": "Vilken av de tre stolarna är dyraste? Använd den svenska toppformen av prisadjektivet.",
+            "fi": "Kumpi kolmesta tuolista on kallein? Käytä ruotsalaista hinta-adjektiivin huippumuotoa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "C kostar mest. Dyrast är den översta formen av dyn.",
+              "fi": "C maksaa eniten. Dyrast on Dyr:n huippumuoto."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Stol C är dyr.": {
+                "sv": "Varan är rätt. Använd dynast när det kostar mest.",
+                "fi": "Käytä dyrastia, kun se maksaa eniten."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.choosing-goods.comparison-forms": {
+          "[\"sv-billig-e594ee8d\",\"billig\",\"lower purchase price\"]": {
+            "sv": "billig i en prisjämförelse",
+            "fi": "halpa"
+          },
+          "[\"sv-billig-e594ee8d\",\"billigare\",\"lower purchase price\"]": {
+            "sv": "billigare än något annat",
+            "fi": "halvempi"
+          },
+          "[\"sv-billig-e594ee8d\",\"billigast\",\"lower purchase price\"]": {
+            "sv": "det lägsta priset av alla",
+            "fi": "halvin"
+          },
+          "[\"sv-dyr-21759d6f\",\"dyr\",\"higher purchase price\"]": {
+            "sv": "dyr i en prisjämförelse",
+            "fi": "kallis"
+          },
+          "[\"sv-dyr-21759d6f\",\"dyrare\",\"higher purchase price\"]": {
+            "sv": "dyrare än något annat",
+            "fi": "kalliimpi"
+          },
+          "[\"sv-dyr-21759d6f\",\"dyrast\",\"higher purchase price\"]": {
+            "sv": "det högsta priset av alla",
+            "fi": "kallein"
+          },
+          "[\"sv-stor-25e3d254\",\"stor\",\"physical size of an item\"]": {
+            "sv": "stor till måtten",
+            "fi": "suuri"
+          },
+          "[\"sv-stor-25e3d254\",\"större\",\"physical size of an item\"]": {
+            "sv": "större till måtten",
+            "fi": "suurempi"
+          },
+          "[\"sv-stor-25e3d254\",\"störst\",\"physical size of an item\"]": {
+            "sv": "den största i gruppen",
+            "fi": "suurin"
+          },
+          "[\"grammar.choosing-goods.comparison\",\"billigare än\",\"Compare two items or identify one at the top or bottom of a set.\"]": {
+            "sv": "Jämför två saker eller säg vilken som till exempel är billigast i en grupp.",
+            "fi": "Vertaa kahta asiaa tai kerro, mikä ryhmästä on esimerkiksi halvin."
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.choosing-goods.choose-a-listing": {
+      "title": {
+        "sv": "Välj en annons och kontakta säljaren",
+        "fi": "Valitse ilmoitus ja ota yhteyttä myyjään"
+      },
+      "objective": {
+        "sv": "Välj en annons utifrån pris, storlek eller antal och kontakta säljaren.",
+        "fi": "Valitse ilmoitus hinnan, koon tai määrän perusteella ja ota yhteyttä myyjään."
+      },
+      "completion": {
+        "sv": "Du övade på att välja en annons och kontakta säljaren. Samtalet slutar med säljarens besked om varan.",
+        "fi": "Harjoittelit ilmoituksen valitsemista ja yhteydenottoa myyjään. Keskustelu päättyy myyjän vastaukseen tavaran saatavuudesta."
+      },
+      "blocks": {
+        "step.choosing-goods.seller-preparation": {
+          "explanation": {
+            "text": {
+              "sv": "Utgå först från köparens behov och budget. Fråga sedan säljaren. Annonsen visar vad som erbjöds. Svaret berättar vad som finns kvar.",
+              "fi": "Ota ensin huomioon ostajan tarpeet ja budjetti. Kysy sitten myyjältä. Ilmoituksesta selviää, mitä oli tarjolla. Myyjän vastauksesta selviää, mitä on vielä jäljellä."
+            }
+          },
+          "example-ar-borden-kvar": {
+            "translation": {
+              "sv": "Är borden fortfarande tillgängliga?",
+              "fi": "Onko pöytiä vielä saatavilla?"
+            }
+          },
+          "example-bord-b-ar-billigare-an-bord-a": {
+            "translation": {
+              "sv": "Tabell B är billigare än tabell A.",
+              "fi": "Taulukko B on halvempi kuin taulukko A."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.choosing-goods.seller-practice": {
+          "instruction": {
+            "sv": "Båda delarna innehåller två bord. Din gräns är 200 kr. Vilken listning kan du fråga om?",
+            "fi": "Kummassakin erässä on kaksi taulukkoa. Rajasi on 200 kr. Mistä listauksesta voit kysyä?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "B uppfyller den angivna budgeten.",
+              "fi": "B täyttää ilmoitetun talousarvion."
+            },
+            "notSure": {
+              "sv": "B uppfyller den angivna budgeten.",
+              "fi": "B täyttää ilmoitetun talousarvion."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "A överskrider gränsen.",
+                "fi": "A ylittää rajan."
+              },
+              "c": {
+                "sv": "B ligger under gränsen.",
+                "fi": "B on rajan alapuolella."
+              }
+            }
+          },
+          "choices": {
+            "c": {
+              "sv": "Ingetdera",
+              "fi": "Ei kumpikaan"
+            }
+          }
+        },
+        "ex.choosing-goods.seller-practice-compare": {
+          "instruction": {
+            "sv": "Jämför tabell B med tabell A med de tillämpade priserna.",
+            "fi": "Verratkaa taulukkoa B taulukkoon A."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "stimulus": {
+            "sv": "Bord B · 180 kr\nBord A · 210 kr",
+            "fi": "Pöytä B · 180 kr\nPöytä A · 210 kr"
+          }
+        },
+        "ex.choosing-goods.seller-primary-choose": {
+          "instruction": {
+            "sv": "Vilken fullständig notering uppfyller båda köparens krav?",
+            "fi": "Mikä täydellinen listaus täyttää molemmat ostajan vaatimukset?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "A erbjuder två stolar inom 160 kr.",
+              "fi": "A tarjoaa kaksi tuolia 160 kr:n sisällä."
+            },
+            "notSure": {
+              "sv": "A erbjuder två stolar inom 160 kr.",
+              "fi": "A tarjoaa kaksi tuolia 160 kr:n sisällä."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "B kostar 180 kr. Setet kan inte delas.",
+                "fi": "B maksaa 180 kr. Sarjaa ei voi jakaa."
+              },
+              "c": {
+                "sv": "C ligger inom budgeten men innehåller bara en ordförande.",
+                "fi": "C on budjetissa, mutta siinä on vain yksi puheenjohtaja."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Två stolar behövs · högst 160 kr totalt · varje parti säljs i sin helhet.",
+            "fi": "Tarvitset kaksi tuolia · enintään 160 kr yhteensä · kukin erä myydään kokonaisena."
+          }
+        },
+        "ex.choosing-goods.seller-primary-ask": {
+          "instruction": {
+            "sv": "Skriv ett svenskt meddelande och fråga om de två annonserade stolarna fortfarande finns tillgängliga.",
+            "fi": "Kirjoita ruotsinkieliseen viestiin, jossa kysytään, ovatko kaksi mainostettua tuolia yhä saatavilla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ditt meddelande frågar om tillgänglighet. Formulärobservationen återspeglar formuleringen du gav.",
+              "fi": "Viestissäsi kysytään saatavuudesta. Lomakehavainto heijastaa toimittamaasi sanamuotoa."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Är stolar kvar?": {
+                "sv": "Säljaren kan förstå din fråga i detta sammanhang. Använd Stolarna till de kända stolarna.",
+                "fi": "Myyjä ymmärtää kysymyksesi tässä yhteydessä. Käytä stolarnaa tunnetuille tuoleille."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Annons A · två stolar · 140 kr",
+            "fi": "Ilmoitus A · kaksi tuolia · 140 kr"
+          }
+        },
+        "ex.choosing-goods.seller-primary-reply": {
+          "instruction": {
+            "sv": "Vad kan du dra för slutsats av denna säljares svar?",
+            "fi": "Mitä voit päätellä tästä myyjän vastauksesta?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Stolarna är fortfarande tillgängliga. Svaret överlåter inte äganderätten.",
+              "fi": "Tuolit ovat yhä saatavilla. Vastaus ei siirrä omistusta."
+            },
+            "notSure": {
+              "sv": "Stolarna är fortfarande tillgängliga. Svaret överlåter inte äganderätten.",
+              "fi": "Tuolit ovat yhä saatavilla. Vastaus ei siirrä omistusta."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Finns kvar är fortfarande tillgängligt.",
+                "fi": "Finns kvar tarkoittaa yhä saatavilla."
+              },
+              "c": {
+                "sv": "Säljaren svarade endast på tillgänglighetsfrågan.",
+                "fi": "Myyjä vastasi vain saatavuuskysymykseen."
+              }
+            }
+          },
+          "choices": {
+            "a": {
+              "sv": "Finns kvar",
+              "fi": "Vielä saatavilla"
+            },
+            "b": {
+              "sv": "Redan sålt",
+              "fi": "Myyty jo"
+            },
+            "c": {
+              "sv": "Köpet är klart",
+              "fi": "Kauppa on tehty"
+            }
+          }
+        },
+        "ex.choosing-goods.seller-primary-compare": {
+          "instruction": {
+            "sv": "Jämför priserna. Skriv en svensk mening om **Bord D** jämfört med **bord E**.",
+            "fi": "Vertaa hintoja. Kirjoita ruotsalainen lause **Bord D**:stä verrattuna **bord E**:ään."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den lärda adjektivkonstruktionen har sitt eget formresultat.",
+              "fi": "Määrävertailu on oikea. Opetulla adjektiivisella rakenteella on oma muotonsa."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Bord D är dyrare än bord E": {
+                "sv": "Jämförelsen bildas korrekt, men den vänder priserna.",
+                "fi": "Vertailu muodostuu oikein, mutta se kääntää hinnat päinvastaiseksi."
+              }
+            },
+            "near": {
+              "Bord D är billig än bord E": {
+                "sv": "Prisriktningen är förståelig. Innan man använder billigare.",
+                "fi": "Hintasuunta on ymmärrettävä, ennen kuin käytät billigarea."
+              }
+            }
+          }
+        },
+        "ex.choosing-goods.seller-parallel-choose": {
+          "instruction": {
+            "sv": "Vilken fullständig notering uppfyller båda köparens krav?",
+            "fi": "Mikä täydellinen listaus täyttää molemmat ostajan vaatimukset?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En listar en storlek M jacka inom 250 kr.",
+              "fi": "A listaa 250 kr:n kokoisen M-takin."
+            },
+            "notSure": {
+              "sv": "En listar en storlek M jacka inom 250 kr.",
+              "fi": "A listaa 250 kr:n kokoisen M-takin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "B har rätt storlek men kostar mer än 250 kr.",
+                "fi": "B on oikean kokoinen, mutta maksaa yli 250 kr."
+              },
+              "c": {
+                "sv": "C ligger inom budgeten men är storlek L.",
+                "fi": "C on budjetin mukainen, mutta se on koko L."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "En jacka i storlek M behövs · högst 250 kr.",
+            "fi": "Tarvitset M-koon takin · enintään 250 kr."
+          }
+        },
+        "ex.choosing-goods.seller-parallel-ask": {
+          "instruction": {
+            "sv": "Skriv ett svenskt meddelande och fråga om den annonserade storlek M-jackan fortfarande finns tillgänglig.",
+            "fi": "Kirjoita ruotsalaisviesti, jossa kysytään, onko mainostettu koko M-takki yhä saatavilla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ditt meddelande frågar om tillgänglighet. Formulärobservationen återspeglar formuleringen du gav.",
+              "fi": "Viestissäsi kysytään saatavuudesta. Lomakehavainto heijastaa toimittamaasi sanamuotoa."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Finns jackan i storlek L kvar?": {
+                "sv": "Du frågar om en jacka, men en listar storlek M.",
+                "fi": "Kysyt takista, mutta A listaa koon M."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Annons A · jacka i storlek M · 230 kr",
+            "fi": "Ilmoitus A · M-koon takki · 230 kr"
+          }
+        },
+        "ex.choosing-goods.seller-parallel-reply": {
+          "instruction": {
+            "sv": "Vad kan du dra för slutsats av denna säljares svar?",
+            "fi": "Mitä voit päätellä tästä myyjän vastauksesta?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Såld betyder såld. Jackan är inte längre tillgänglig.",
+              "fi": "Såld tarkoittaa myytyä, eikä takkia ole enää saatavilla."
+            },
+            "notSure": {
+              "sv": "Såld betyder såld. Jackan är inte längre tillgänglig.",
+              "fi": "Såld tarkoittaa myytyä, eikä takkia ole enää saatavilla."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Redan såld betyder redan sålt.",
+                "fi": "Redan såld tarkoittaa jo myytyä."
+              },
+              "c": {
+                "sv": "Säljaren säger att varan är borta.",
+                "fi": "Myyjän mukaan tavara on kadonnut."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Jackan är redan såld.\nredan = redan · såld = den har köpts",
+            "fi": "Jackan är redan såld.\nredan = jo · såld = myyty"
+          },
+          "choices": {
+            "a": {
+              "sv": "Finns kvar",
+              "fi": "Vielä saatavilla"
+            },
+            "b": {
+              "sv": "Redan sålt",
+              "fi": "Myyty jo"
+            },
+            "c": {
+              "sv": "Köpet är klart",
+              "fi": "Kauppa on tehty"
+            }
+          }
+        },
+        "ex.choosing-goods.seller-parallel-compare": {
+          "instruction": {
+            "sv": "Jämför priserna. Skriv en svensk mening om **Stol E** jämfört med **stol F**.",
+            "fi": "Vertaa hintoja. Kirjoita ruotsalainen lause **Stol E** verrattuna **Stol F**:ään."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den lärda adjektivkonstruktionen har sitt eget formresultat.",
+              "fi": "Määrävertailu on oikea. Opetulla adjektiivisella rakenteella on oma muotonsa."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Stol E är billigare än stol F": {
+                "sv": "Jämförelsen bildas korrekt, men den vänder priserna.",
+                "fi": "Vertailu muodostuu oikein, mutta se kääntää hinnat päinvastaiseksi."
+              }
+            },
+            "near": {
+              "Stol E är dyr än stol F": {
+                "sv": "Prisriktningen är förståelig. Innan man använder dynare.",
+                "fi": "Hintasuunta on ymmärrettävä, ennen kuin käytät dynaamista."
+              }
+            }
+          }
+        }
+      },
+      "checkpoints": {
+        "step.choosing-goods.seller-checkpoint": {
+          "heading": {
+            "sv": "Kontakta en säljare",
+            "fi": "Ota yhteyttä myyjään"
+          },
+          "instruction": {
+            "sv": "Välj en annons, ställ en fråga till säljaren och tolka svaret. Jämför sedan två nya priser.",
+            "fi": "Valitse ilmoitus, kysy myyjältä ja tulkitse vastaus. Vertaa sitten kahta uutta hintaa."
+          },
+          "routes": {
+            "listing-primary": {
+              "sv": "Två stolar i en annons",
+              "fi": "Tuolierä"
+            },
+            "listing-parallel": {
+              "sv": "En jacka i en annons",
+              "fi": "Takki-ilmoitus"
+            }
+          },
+          "repairs": {
+            "ex.choosing-goods.seller-primary-ask": {
+              "sv": "Köparen behöver två stolar för högst 160 kr. Fortsätt med annons A, hela partiet på två stolar för 140 kr.",
+              "fi": "Ostaja tarvitsee kaksi tuolia ja voi maksaa enintään 160 kr. Jatka ilmoituksesta A: kahden tuolin erä maksaa 140 kr."
+            },
+            "ex.choosing-goods.seller-parallel-ask": {
+              "sv": "Köparen behöver storlek M för högst 250 kr. Fortsätt med annons A, jackan i storlek M för 230 kr.",
+              "fi": "Ostaja tarvitsee M-koon takin ja voi maksaa enintään 250 kr. Jatka ilmoituksesta A: M-koon takki maksaa 230 kr."
+            }
+          },
+          "repairLabels": {
+            "ex.choosing-goods.seller-primary-ask": {
+              "sv": "annons A",
+              "fi": "ilmoituksesta A"
+            },
+            "ex.choosing-goods.seller-parallel-ask": {
+              "sv": "annons A",
+              "fi": "ilmoituksesta A"
+            }
+          }
+        }
+      }
+    }
+  },
+  "references": {
+    "grammar.choosing-goods.stock": {
+      "meaning": {
+        "sv": "Fråga om en vara finns kvar. Anpassa ord som någon och ingen efter substantivets genus och antal.",
+        "fi": "Kysy, onko tavaraa jäljellä. Valitse esimerkiksi någon tai ingen substantiivin suvun ja luvun mukaan."
+      }
+    },
+    "grammar.choosing-goods.known-plural": {
+      "meaning": {
+        "sv": "Nämn sakerna först. Använd sedan bestämd plural när båda vet vilka saker det gäller.",
+        "fi": "Mainitse tavarat ensin. Kun molemmat tietävät, mitä tavaroita tarkoitat, käytä monikon määräistä muotoa."
+      }
+    },
+    "grammar.choosing-goods.comparison": {
+      "meaning": {
+        "sv": "Jämför två saker eller säg vilken som till exempel är billigast i en grupp.",
+        "fi": "Vertaa kahta asiaa tai kerro, mikä ryhmästä on esimerkiksi halvin."
+      }
+    }
+  },
+  "unitTitle": {
+    "sv": "Handla och jämföra",
+    "fi": "Ostokset ja vertailu"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Handla och jämföra",
+      "fi": "Ostokset ja vertailu"
+    },
+    "body": {
+      "sv": "Du övade på att läsa annonser, fråga om en vara finns kvar och jämföra varor.",
+      "fi": "Harjoittelit ilmoitusten lukemista, saatavuuden tarkistamista ja tavaroiden vertailua."
+    },
+    "fresh": {
+      "sv": "Du valde en lista som passar köparens behov och skrev en tillgänglighetsfråga självständigt.",
+      "fi": "Valitsit listauksen, joka vastaa ostajan tarpeita, ja kirjoitit saatavuuskysymyksen itsenäisesti."
+    },
+    "independentTurns": {
+      "seller-reply": {
+        "sv": "Du tolkade säljarens svar självständigt.",
+        "fi": "Tulkitsit myyjän vastauksen itsenäisesti."
+      },
+      "price-comparison": {
+        "sv": "Du kommunicerade prisjämförelsen självständigt.",
+        "fi": "Ilmoititte hintavertailusta itsenäisesti."
+      }
+    }
+  }
+}

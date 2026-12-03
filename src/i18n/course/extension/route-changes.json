@@ -1,0 +1,1910 @@
+{
+  "editorialStatus": "needs_review",
+  "lessons": {
+    "lesson.route-changes.locate-a-landmark": {
+      "title": {
+        "sv": "Ange ett landmärke",
+        "fi": "Kerro maamerkki"
+      },
+      "objective": {
+        "sv": "Beskriv var någon eller ett rum finns i förhållande till ett landmärke. Börja meningen med platsen.",
+        "fi": "Kerro, missä henkilö tai huone on maamerkkiin nähden. Aloita lause paikalla."
+      },
+      "completion": {
+        "sv": "Du övade på att beskriva var någon eller något finns och att börja meningen med hela platsuttrycket.",
+        "fi": "Harjoittelit sijainnin kuvaamista ja lauseen aloittamista koko paikanilmauksella."
+      },
+      "blocks": {
+        "step.route-changes.landmark-words": {
+          "explanation": {
+            "text": {
+              "sv": "Vägen och parken är hållpunkterna. Med **nära** säger du att något ligger i närheten och med **utanför** att något är på utsidan. Känn igen **bakom** och **framför** när du läser.",
+              "fi": "Tie ja puisto ovat maamerkkejä. **Nära** tarkoittaa lähellä ja **utanför** ulkopuolella. Tunnista lukiessasi **bakom** (takana) ja **framför** (edessä)."
+            }
+          },
+          "example-en-park-parken-en-vag-vagen": {
+            "translation": {
+              "sv": "En park → parken. En väg → vägen.",
+              "fi": "Puisto → Puisto. Tie → Tie."
+            }
+          },
+          "example-rummet-ligger-nara-parken": {
+            "translation": {
+              "sv": "Rummet är nära parken.",
+              "fi": "Huone on lähellä puistoa."
+            }
+          },
+          "example-cykeln-star-bakom-stationen-bussen-star-framfor-stationen": {
+            "translation": {
+              "sv": "Cykeln är bakom stationen. Bussen är framför stationen.",
+              "fi": "Polkupyörä on aseman takana ja bussi aseman edessä."
+            }
+          }
+        },
+        "step.route-changes.landmark-v2": {
+          "explanation": {
+            "text": {
+              "sv": "Du vet redan vad som händer när tiden står först. Hela platsuttrycket kan också stå först. Då kommer det böjda verbet därefter och sedan subjektet i de här påståendena.",
+              "fi": "Tiedät jo, mitä tapahtuu, kun ajan ilmaus on ensimmäisenä. Myös koko paikan ilmaus voi olla ensimmäisenä. Näissä väitelauseissa persoonamuotoinen verbi tulee heti sen jälkeen ja subjekti verbin jälkeen."
+            }
+          },
+          "example-liv-vantar-utanfor-stationen": {
+            "translation": {
+              "sv": "Liv väntar utanför stationen.",
+              "fi": "Liv odottaa aseman ulkopuolella."
+            }
+          },
+          "example-utanfor-stationen-vantar-liv": {
+            "translation": {
+              "sv": "Utanför stationen väntar Liv.",
+              "fi": "Aseman ulkopuolella Liv odottaa."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.route-changes.landmark-map": {
+          "instruction": {
+            "sv": "Matcha de skrivna etiketterna med deras positioner.",
+            "fi": "Sovita kirjalliset etiketit heidän asemiinsa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paren är lösta.",
+              "fi": "Parit on ratkaistu."
+            },
+            "notSure": {
+              "sv": "Matcha varje svenskt uttryck med dess innebörd.",
+              "fi": "Sopikaa yhteen jokaisen ruotsalaisen ilmaisun merkityksen kanssa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "pairs": {
+            "p0": {
+              "rightText": {
+                "sv": "bakom stationen",
+                "fi": "aseman takana"
+              },
+              "feedback": {
+                "sv": "Bakom station — bakom stationen",
+                "fi": "bakom stationen – aseman takana"
+              },
+              "confirmation": {
+                "sv": "Bakom station — bakom stationen",
+                "fi": "bakom stationen – aseman takana"
+              },
+              "reveal": {
+                "sv": "Bakom Stationen betyder bakom stationen.",
+                "fi": "bakom stationen tarkoittaa aseman takana."
+              }
+            },
+            "p1": {
+              "rightText": {
+                "sv": "framför stationen",
+                "fi": "aseman edessä"
+              },
+              "feedback": {
+                "sv": "framför stationen — framför stationen",
+                "fi": "framför stationen – aseman edessä"
+              },
+              "confirmation": {
+                "sv": "framför stationen — framför stationen",
+                "fi": "framför stationen – aseman edessä"
+              },
+              "reveal": {
+                "sv": "framför stationen betyder framför stationen.",
+                "fi": "framför stationen tarkoittaa aseman edessä."
+              }
+            },
+            "p2": {
+              "rightText": {
+                "sv": "nära parken",
+                "fi": "lähellä puistoa"
+              },
+              "feedback": {
+                "sv": "nära parken – nära parken",
+                "fi": "nära parken – puiston lähellä"
+              },
+              "confirmation": {
+                "sv": "nära parken – nära parken",
+                "fi": "nära parken – puiston lähellä"
+              },
+              "reveal": {
+                "sv": "nära parken betyder nära parken.",
+                "fi": "nära parken tarkoittaa lähellä puistoa."
+              }
+            }
+          }
+        },
+        "ex.route-changes.landmark-read": {
+          "instruction": {
+            "sv": "Vilken plats identifierar meddelandet för rummet?",
+            "fi": "Missä paikassa viesti tunnistaa huoneen?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Vid ingången till stationen",
+              "fi": "Aseman sisäänkäynnin luona"
+            },
+            "b": {
+              "sv": "Nära parken",
+              "fi": "Puiston lähellä"
+            },
+            "c": {
+              "sv": "Vid busshållplatsen",
+              "fi": "Bussipysäkillä"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Nära parken ger positionen.",
+              "fi": "Närvä Parken antaa asetelman."
+            },
+            "notSure": {
+              "sv": "Nära parken ger positionen.",
+              "fi": "Närvä Parken antaa asetelman."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Det här är ett annat landmärke.",
+                "fi": "Tämä on eri maamerkki."
+              },
+              "c": {
+                "sv": "Meddelandet använder inte innehållsplatsen.",
+                "fi": "Viestissä ei käytetä hållplatsenia."
+              }
+            }
+          }
+        },
+        "ex.route-changes.landmark-build": {
+          "instruction": {
+            "sv": "Börja med den fullständiga platsen “near the park”. Säg att rummet är här, i förhållande till den platsen.",
+            "fi": "Aloita koko sijainnista “near the park”. Sano, että huone on tässä suhteessa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "cue": {
+            "english": "near the park",
+            "finnish": "puiston lähellä",
+            "instructionEnglish": "Begin with the full location the cue. Say the room is here, relative to that location."
+          },
+          "cueInstruction": {
+            "sv": "Börja med hela platsuttrycket. Säg att rummet ligger här i förhållande till den platsen.",
+            "fi": "Aloita koko paikan ilmauksella. Kerro, että huone on täällä suhteessa siihen paikkaan."
+          }
+        },
+        "ex.route-changes.landmark-park": {
+          "instruction": {
+            "sv": "Skriv “a park” som svensk etikett.",
+            "fi": "Kirjoita “a park” ruotsalaiseksi etiketiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Substantivet tar en.",
+              "fi": "Substantiivi alkaa."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "a park",
+            "finnish": "puisto",
+            "instructionEnglish": "Write the cue as a Swedish label."
+          },
+          "cueInstruction": {
+            "sv": "Skriv etiketten på svenska.",
+            "fi": "Kirjoita nimilappu ruotsiksi."
+          }
+        },
+        "ex.route-changes.landmark-road": {
+          "instruction": {
+            "sv": "Skriv “the road” som svensk etikett.",
+            "fi": "Kirjoita “the road” ruotsalaiseksi etiketiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vägen identifierar den kända vägen.",
+              "fi": "Vägen tunnistaa tunnetun tien."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "the road",
+            "finnish": "se tie",
+            "instructionEnglish": "Write the cue as a Swedish label."
+          },
+          "cueInstruction": {
+            "sv": "Skriv etiketten på svenska.",
+            "fi": "Kirjoita nimilappu ruotsiksi."
+          }
+        },
+        "ex.route-changes.landmark-message": {
+          "instruction": {
+            "sv": "Skriv ett meddelande till besökaren. Båda vanliga ordföljderna fungerar.",
+            "fi": "Kirjoita kävijälle viesti. Kumpikin tavallinen sanajärjestys käy."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Bara första meningen visar första ordningen.",
+              "fi": "Asema on oikea, mutta vain ensimmäinen paikka -lause osoittaa paikka - ensimmäinen -järjestystä."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Utanför stationen Mira väntar.": {
+                "sv": "Sätt väntar före Mira efter hela platsgruppen.",
+                "fi": "Asema on selvä. Laita väntar Miran eteen koko paikkaryhmän jälkeen."
+              }
+            }
+          },
+          "cue": {
+            "english": "Text a visitor that Mira is waiting outside by the station. Either normal statement order works.",
+            "finnish": "Mira odottaa ulkona aseman luona.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ett meddelande till besökaren. Båda vanliga ordföljderna fungerar.",
+            "fi": "Kirjoita kävijälle viesti. Kumpikin tavallinen sanajärjestys käy."
+          }
+        },
+        "ex.route-changes.landmark-place-first": {
+          "instruction": {
+            "sv": "Skriv på svenska. Inled med hela platsuttrycket.",
+            "fi": "Kirjoita ruotsiksi. Aloita koko paikanilmauksella."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det finita verbet följer den fullständiga platsgruppen.",
+              "fi": "Rajallinen verbi seuraa kokonaista paikkaryhmää."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Noor väntar vid hållplatsen.": {
+                "sv": "Den här sonden ber dig börja med platsen.",
+                "fi": "Tämä luotain pyytää sinua aloittamaan sijainnista."
+              }
+            },
+            "near": {
+              "Vid hållplatsen Noor väntar.": {
+                "sv": "Håll ihop platsgruppen och lägg verbet nästa gång.",
+                "fi": "Pidä sijaintiryhmä koossa ja laita verbi seuraavaksi."
+              }
+            }
+          },
+          "cue": {
+            "english": "Noor is waiting by the stop. Write a Swedish message beginning with the complete place group.",
+            "finnish": "Noor odottaa pysäkin luona.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv på svenska. Inled med hela platsuttrycket.",
+            "fi": "Kirjoita ruotsiksi. Aloita koko paikanilmauksella."
+          }
+        }
+      },
+      "senses": {
+        "step.route-changes.landmark-words": {
+          "[\"sv-park-12a6c789\",\"en park\",\"park\"]": {
+            "sv": "park",
+            "fi": "puisto"
+          },
+          "[\"sv-park-12a6c789\",\"parken\",\"park\"]": {
+            "sv": "park",
+            "fi": "puisto"
+          },
+          "[\"sv-vag-4542b4d9\",\"en väg\",\"road for directions\"]": {
+            "sv": "väg som nämns i en väganvisning",
+            "fi": "tie reittiohjeessa"
+          },
+          "[\"sv-vag-4542b4d9\",\"vägen\",\"road for directions\"]": {
+            "sv": "väg som nämns i en väganvisning",
+            "fi": "tie reittiohjeessa"
+          },
+          "[\"sv-utanfor-7a0410a9\",\"utanför\",\"outside\"]": {
+            "sv": "utanför en plats",
+            "fi": "ulkopuolella; edustalla"
+          },
+          "[\"sv-nara-d81f58e7\",\"nära\",\"near; close\"]": {
+            "sv": "nära; intill",
+            "fi": "lähellä"
+          },
+          "[\"sv-bakom-01ce1c32\",\"bakom\",\"behind\"]": {
+            "sv": "bakom",
+            "fi": "takana"
+          },
+          "[\"sv-framfor-aac59d62\",\"framför\",\"in front of\"]": {
+            "sv": "framför",
+            "fi": "edessä"
+          }
+        },
+        "step.route-changes.landmark-v2": {
+          "[\"grammar.route-changes.place-first\",\"Utanför stationen väntar Liv.\",\"Keep the location together. Follow the initial group with the finite verb and then the subject.\"]": {
+            "sv": "Håll ihop hela platsuttrycket. Sätt sedan det böjda verbet och därefter subjektet.",
+            "fi": "Pidä koko paikanilmaus yhdessä. Sijoita sen jälkeen taipuva verbi ja vasta sitten subjekti."
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.route-changes.ask-for-directions": {
+      "title": {
+        "sv": "Fråga efter vägen",
+        "fi": "Kysy reittiä"
+      },
+      "objective": {
+        "sv": "Fråga hur du tar dig från en given startpunkt till rätt plats.",
+        "fi": "Kysy, miten pääset annetusta lähtöpaikasta oikeaan kohteeseen."
+      },
+      "completion": {
+        "sv": "Du övade på att ställa en direkt fråga om vägen och läsa svaret.",
+        "fi": "Harjoittelit reitin kysymistä suoralla kysymyksellä ja vastauksen lukemista."
+      },
+      "blocks": {
+        "step.route-changes.direction-questions": {
+          "explanation": {
+            "text": {
+              "sv": "Med **Var ligger …?** frågar du var platsen ligger. Med **Hur kommer jag till …?** frågar du hur du tar dig dit. **Till** anger målet. För en sväng använder du **till höger** eller **till vänster**. **Förbi** betyder att passera en hållpunkt i det skrivna svaret.",
+              "fi": "Kysy paikan sijaintia ilmauksella **Var ligger …?** ja reittiä ilmauksella **Hur kommer jag till …?**. Prepositio **till** ilmaisee määränpään. Käännöksissä käytetään ilmauksia **till höger** ja **till vänster**. Kirjallisessa vastauksessa **förbi** tarkoittaa maamerkin ohi kulkemista."
+            }
+          },
+          "example-var-ligger-stationen": {
+            "translation": {
+              "sv": "Var är stationen?",
+              "fi": "Missä asema on?"
+            }
+          },
+          "example-hur-kommer-jag-till-parken": {
+            "translation": {
+              "sv": "Hur kommer jag till parken?",
+              "fi": "Miten pääsen puistoon?"
+            }
+          },
+          "example-var-ska-vi-vanta": {
+            "translation": {
+              "sv": "Var ska vi vänta?",
+              "fi": "Missä meidän pitäisi odottaa?"
+            }
+          },
+          "example-ga-forbi-parken-ga-till-vanster": {
+            "translation": {
+              "sv": "Gå förbi parken och gå till vänster.",
+              "fi": "Mene puiston ohi ja vasemmalle."
+            }
+          },
+          "example-till-hoger": {
+            "translation": {
+              "sv": "Till höger.",
+              "fi": "Oikealle."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.route-changes.direction-purpose": {
+          "instruction": {
+            "sv": "Du vet var parken finns på kartan.",
+            "fi": "Mikä kysymys kysyy, miten puistoon pääsee täältä?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Hur kommer jag till...? frågar efter en rutt.",
+              "fi": "Hur kommer jag, kunnes...? kysyy reittiä."
+            },
+            "notSure": {
+              "sv": "Hur kommer jag till...? frågar efter en rutt.",
+              "fi": "Hur kommer jag, kunnes...? kysyy reittiä."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Detta frågar efter platsen.",
+                "fi": "Tämä kysyy sijaintia."
+              },
+              "c": {
+                "sv": "Detta kräver en väntande punkt.",
+                "fi": "Tämä edellyttää odotuspaikkaa."
+              }
+            }
+          }
+        },
+        "ex.route-changes.direction-question-build": {
+          "instruction": {
+            "sv": "Bygg frågan “How do I get to the station?”",
+            "fi": "Rakenna kysymys “How do I get to the station?”"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "cue": {
+            "english": "How do I get to the station?",
+            "finnish": "Miten pääsen asemalle?",
+            "instructionEnglish": "Build the question the cue"
+          },
+          "cueInstruction": {
+            "sv": "Bygg frågan på svenska.",
+            "fi": "Muodosta kysymys ruotsiksi."
+          }
+        },
+        "ex.route-changes.direction-right": {
+          "instruction": {
+            "sv": "Skriv bara det svenska ordet för “right” som en riktning.",
+            "fi": "Kirjoita ohjeeksi vain ruotsin sana “right”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Höger är den högra riktningen.",
+              "fi": "Höger on oikea suunta."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "right",
+            "finnish": "oikea (suunta)",
+            "instructionEnglish": "Write just the Swedish word for the cue as a direction."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara det svenska ordet för riktningen.",
+            "fi": "Kirjoita vain suuntaa tarkoittava ruotsin sana."
+          }
+        },
+        "ex.route-changes.direction-left": {
+          "instruction": {
+            "sv": "Skriv bara det svenska ordet för “left” som en riktning.",
+            "fi": "Kirjoita ohjeeksi vain ruotsin sana “left”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vänster är vänsterriktningen.",
+              "fi": "Vänster on vasenkätinen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "left",
+            "finnish": "vasen (suunta)",
+            "instructionEnglish": "Write just the Swedish word for the cue as a direction."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara det svenska ordet för riktningen.",
+            "fi": "Kirjoita vain suuntaa tarkoittava ruotsin sana."
+          }
+        },
+        "ex.route-changes.direction-ask": {
+          "instruction": {
+            "sv": "Du är vid stationen. Fråga en lokal på svenska hur man tar sig till busshållplatsen.",
+            "fi": "Kysy ruotsinkieliseltä paikalliselta, miten bussipysäkille pääsee."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Frågan lokaliserar det planerade stoppet. En direkt ruttkonstruktion har separata bevis.",
+              "fi": "Kysymys paikantaa aiotun pysäkin. Suoralla reittirakentamisella on erilliset todisteet."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Hur kommer jag till parken?": {
+                "sv": "Detta ber om en rutt, men destinationen bör vara busshållplatsen.",
+                "fi": "Tämä edellyttää reittiä, mutta määränpäänä pitäisi olla bussipysäkki."
+              }
+            }
+          }
+        },
+        "ex.route-changes.direction-reply": {
+          "instruction": {
+            "sv": "På vilken sida är stoppet efter att du passerat parken?",
+            "fi": "Kummalla puolella pysähdys on, kun ohitat puiston?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Till vänster",
+              "fi": "Vasemmalla"
+            },
+            "b": {
+              "sv": "Till höger",
+              "fi": "Oikealla"
+            },
+            "c": {
+              "sv": "Bakom stationen",
+              "fi": "Aseman takana"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Till höger ger höger sida.",
+              "fi": "Oikean laidan antaa Höger."
+            },
+            "notSure": {
+              "sv": "Till höger ger höger sida.",
+              "fi": "Oikean laidan antaa Höger."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Till vänster skulle betyda till vänster.",
+                "fi": "Kunnes vänster tarkoittaa vasemmalla."
+              },
+              "c": {
+                "sv": "I svaret namnges höger sida efter parken.",
+                "fi": "Vastauksessa nimetään puiston oikea puoli."
+              }
+            }
+          }
+        }
+      },
+      "senses": {
+        "step.route-changes.direction-questions": {
+          "[\"sv-till-518f20df\",\"till\",\"toward a stated destination\"]": {
+            "sv": "till ett angivet mål",
+            "fi": "kohti annettua määränpäätä; johonkin"
+          },
+          "[\"sv-hoger-65c28044\",\"höger\",\"right-hand direction\"]": {
+            "sv": "åt höger",
+            "fi": "oikealle"
+          },
+          "[\"sv-vanster-1fa0825f\",\"vänster\",\"left-hand direction\"]": {
+            "sv": "åt vänster",
+            "fi": "vasemmalle"
+          },
+          "[\"sv-forbi-1ed43aba\",\"förbi\",\"past a landmark\"]": {
+            "sv": "förbi ett landmärke",
+            "fi": "maamerkin ohi"
+          },
+          "[\"grammar.route-changes.route-question\",\"Hur kommer jag till …?\",\"Ask for the route from here to a destination.\"]": {
+            "sv": "Fråga hur du tar dig härifrån till en viss plats.",
+            "fi": "Kysy, miten pääset täältä tiettyyn paikkaan."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.route-changes.direction-exchange": {
+          "heading": {
+            "sv": "Fråga någon om vägen",
+            "fi": "Kysy reittiä paikalliselta"
+          },
+          "instruction": {
+            "sv": "Fråga efter vägen. Läs svaret när du har gått igenom din fråga eller modellfrågan.",
+            "fi": "Kysy reittiä. Lue vastaus, kun olet käynyt läpi kysymyksesi tai mallin."
+          },
+          "facts": {
+            "ex.route-changes.direction-ask": {
+              "sv": "Person på plats: Gå förbi parken. Hållplatsen ligger till höger.",
+              "fi": "Paikallinen: Gå förbi parken. Hållplatsen ligger till höger."
+            }
+          }
+        }
+      }
+    },
+    "lesson.route-changes.follow-two-directions": {
+      "title": {
+        "sv": "Följ två skriftliga väganvisningar",
+        "fi": "Noudata kahta kirjallista reittiohjetta"
+      },
+      "objective": {
+        "sv": "Följ två väganvisningar i rätt ordning och skriv åt vilket håll man ska svänga vid landmärket.",
+        "fi": "Noudata kahta reittiohjetta oikeassa järjestyksessä ja kirjoita, mihin suuntaan maamerkin kohdalla käännytään."
+      },
+      "completion": {
+        "sv": "Du övade på att följa och skriva väganvisningar i två steg i rätt ordning.",
+        "fi": "Harjoittelit noudattamaan ja kirjoittamaan kaksivaiheisen reittiohjeen oikeassa järjestyksessä."
+      },
+      "blocks": {
+        "step.route-changes.route-order": {
+          "explanation": {
+            "text": {
+              "sv": "**Rakt fram** betyder rakt åt det håll du tittar. **Gatan** är den gata ni redan tänker på. Känn igen **över** för att passera över något och **mellan** för läget mellan två saker.",
+              "fi": "**Rakt fram** tarkoittaa suoraan eteenpäin. **Gatan** on katu, joka on jo tiedossa. Tunnista **över**, kun kuljetaan jonkin yli, ja **mellan**, kun jokin on kahden asian välissä."
+            }
+          },
+          "example-ga-rakt-fram-ga-sedan-till-vanster-vid-parken": {
+            "translation": {
+              "sv": "Gå till vänster i parken.",
+              "fi": "Mene suoraan eteenpäin ja vasemmalle puistoon."
+            }
+          },
+          "example-ga-over-gatan": {
+            "translation": {
+              "sv": "Korsa gatan.",
+              "fi": "Ylitä katu."
+            }
+          },
+          "example-hallplatsen-ligger-mellan-stationen-och-parken": {
+            "translation": {
+              "sv": "Stoppet är mellan stationen och parken.",
+              "fi": "Pysähtyminen on aseman ja puiston välissä."
+            }
+          }
+        },
+        "step.route-changes.route-spoken-note": {
+          "explanation": {
+            "text": {
+              "sv": "I samtal kan du höra **sen** där det i en skriftlig instruktion står **sedan**, alltså ”därefter”. Det är ett annat bruk av **sen** än när någon är försenad.",
+              "fi": "Puheessa saatat kuulla sanan **sen** siinä missä kirjallisessa ohjeessa on **sedan**, eli ”sitten”. Tämä eroaa käytöstä, jossa **sen** kuvaa myöhässä olevaa henkilöä."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.route-changes.route-order-read": {
+          "instruction": {
+            "sv": "Vilken order matchar de skrivna instruktionerna?",
+            "fi": "Mikä tilaus vastaa kirjallisia ohjeita?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Rakt till parken, sväng sedan vänster",
+              "fi": "Suoraan puistoon, sitten vasemmalle"
+            },
+            "b": {
+              "sv": "Sväng vänster, gå sedan rakt till parken",
+              "fi": "Käänny vasemmalle ja mene suoraan puistoon"
+            },
+            "c": {
+              "sv": "Rakt till stationen, sen höger",
+              "fi": "Suoraan asemalle, sitten oikealle"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Rakt först, sen vänster vid parken.",
+              "fi": "Ensin suoraan ja sitten vasemmalle puistoon."
+            },
+            "notSure": {
+              "sv": "Rakt först, sen vänster vid parken.",
+              "fi": "Ensin suoraan ja sitten vasemmalle puistoon."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Sedan ger den andra åtgärden, turen.",
+                "fi": "Sedan antaa toisen vuoron, vuoron."
+              },
+              "c": {
+                "sv": "Landmärket är parken och svängen är vänster.",
+                "fi": "Maamerkkinä on puisto ja vuoro on vasemmalla."
+              }
+            }
+          }
+        },
+        "ex.route-changes.route-crossing": {
+          "instruction": {
+            "sv": "Vilken instruktion säger att korsa gatan?",
+            "fi": "Missä ohjeessa käsketään ylittää katu?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Övergatan betyder tvärs över gatan.",
+              "fi": "Över gatan tarkoittaa kadun toisella puolella."
+            },
+            "notSure": {
+              "sv": "Övergatan betyder tvärs över gatan.",
+              "fi": "Över gatan tarkoittaa kadun toisella puolella."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Det här säger att gå förbi parken.",
+                "fi": "Tässä lukee, että pitää mennä puiston ohi."
+              },
+              "c": {
+                "sv": "Detta ger en väntande punkt.",
+                "fi": "Tämä antaa odotuspisteen."
+              }
+            }
+          }
+        },
+        "ex.route-changes.route-chunks": {
+          "instruction": {
+            "sv": "Ordna de två hela instruktionerna: först gå direkt till stationen, sedan sväng höger.",
+            "fi": "Järjestä kaksi kokonaista ohjetta: mene ensin suoraan asemalle ja käänny sitten oikealle."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Gå direkt till stationen först.",
+              "fi": "Mene ensin suoraan asemalle ja käänny toiseksi."
+            }
+          }
+        },
+        "ex.route-changes.route-street": {
+          "instruction": {
+            "sv": "En skylt hänvisar till samma gata som du redan läst om. Skriv “the street” som en svensk etikett.",
+            "fi": "Kyltti viittaa samaan katuun, josta olet jo lukenut. Kirjoita ruotsinkieliseksi etiketiksi “the street”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Gatan identifierar gatan som redan nämnts.",
+              "fi": "Gatan tunnistaa jo mainitun kadun."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "the street",
+            "finnish": "se katu",
+            "instructionEnglish": "A sign refers to the same street you already read about. Write the cue as a Swedish label."
+          },
+          "cueInstruction": {
+            "sv": "Skylten gäller samma gata som du redan har läst om. Skriv etiketten på svenska.",
+            "fi": "Kyltissä viitataan samaan katuun, josta jo luit. Kirjoita nimilappu ruotsiksi."
+          }
+        },
+        "ex.route-changes.route-address": {
+          "instruction": {
+            "sv": "Den engelska skivan behöver ett svenskt bolag för “an address”. Inkludera artikeln.",
+            "fi": "Englanninkielinen levy tarvitsee ruotsalaisen tunnuksen “an address”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Adressen anger gatu- och nummerinformationen.",
+              "fi": "Käyntiosoitteessa on katu- ja numerotiedot."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "an address",
+            "finnish": "osoite",
+            "instructionEnglish": "The English record needs a Swedish label for the cue. Include the article."
+          },
+          "cueInstruction": {
+            "sv": "Skriv den svenska etiketten med artikel.",
+            "fi": "Kirjoita nimilappu ruotsiksi. Lisää artikkeli."
+          }
+        },
+        "ex.route-changes.route-straight-write": {
+          "instruction": {
+            "sv": "Skriv “Go straight ahead” på svenska.",
+            "fi": "Kirjoita “Go straight ahead” ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Rakt from ger riktningen.",
+              "fi": "Rakt fram antaa suunnan."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "Go straight ahead",
+            "finnish": "Mene suoraan eteenpäin.",
+            "instructionEnglish": "Write the cue in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv uppmaningen på svenska.",
+            "fi": "Kirjoita ohje ruotsiksi."
+          }
+        },
+        "ex.route-changes.route-new-turn": {
+          "instruction": {
+            "sv": "Skriv väganvisningen på svenska.",
+            "fi": "Kirjoita reittiohje ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det ger tur och landmärke.",
+              "fi": "Se antaa vuoron ja virstanpylvään."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Gå till höger vid hållplatsen.": {
+                "sv": "Landmärket är höger, men sväng vänster.",
+                "fi": "Maamerkki on oikea, mutta käänny vasemmalle."
+              },
+              "Gå till vänster vid stationen.": {
+                "sv": "Sväng vänster vid hållplatsen, inte stationen.",
+                "fi": "Kääntykää vasemmalle pysäkiltä, ei asemalta."
+              }
+            }
+          },
+          "cue": {
+            "english": "The friend has reached the stop. Tell them to go left at the stop in Swedish.",
+            "finnish": "Ystävä on pysäkillä. Hänen pitää kääntyä vasemmalle sen kohdalla.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv väganvisningen på svenska.",
+            "fi": "Kirjoita reittiohje ruotsiksi."
+          }
+        }
+      },
+      "senses": {
+        "step.route-changes.route-order": {
+          "[\"sv-rakt-ff3e3911\",\"rakt\",\"straight; directly\"]": {
+            "sv": "rakt",
+            "fi": "suoraan"
+          },
+          "[\"sv-fram-10e3abd6\",\"fram\",\"ahead in rakt fram\"]": {
+            "sv": "fram i uttrycket rakt fram",
+            "fi": "eteenpäin ilmauksessa rakt fram"
+          },
+          "[\"sv-over-7c328f79\",\"över\",\"over; above\"]": {
+            "sv": "över, till exempel över en gata",
+            "fi": "yli, esimerkiksi kadun yli"
+          },
+          "[\"sv-mellan-871cae5e\",\"mellan\",\"between\"]": {
+            "sv": "mellan",
+            "fi": "välissä"
+          },
+          "[\"sv-gata-183cc4d0\",\"gatan\",\"street\"]": {
+            "sv": "gata",
+            "fi": "katu"
+          },
+          "[\"grammar.route-changes.ordered-directions\",\"Gå rakt fram. Gå sedan till vänster.\",\"Indicate the order of two route instructions.\"]": {
+            "sv": "Visa i vilken ordning de två väganvisningarna ska följas.",
+            "fi": "Ilmaise, missä järjestyksessä kahta reittiohjetta noudatetaan."
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.route-changes.send-a-delay": {
+      "title": {
+        "sv": "Meddela att du blir sen",
+        "fi": "Ilmoita myöhästymisestä"
+      },
+      "objective": {
+        "sv": "Berätta när du kommer fram och skilj tiden som är kvar från tiden som något varar.",
+        "fi": "Kerro, milloin saavut, ja erota saapumiseen jäljellä oleva aika toiminnan kestosta."
+      },
+      "completion": {
+        "sv": "Du övade på att meddela en försening och skilja tidsuttryck med om från dem med i.",
+        "fi": "Harjoittelit ilmoittamaan myöhästymisestä ja erottamaan om- ja i-sanalla muodostetut ajanilmaukset."
+      },
+      "blocks": {
+        "step.route-changes.delay-words": {
+          "explanation": {
+            "text": {
+              "sv": "**En minut** är en enda minut. För flera minuter använder du **minuter**. **En försening** är att något blir senare än väntat. Här kallas den som är försenad för **sen**. Känn igen **en timme** när du läser.",
+              "fi": "**En minut** tarkoittaa yhtä minuuttia. Kun minuutteja on useita, käytetään muotoa **minuter**. **En försening** tarkoittaa viivästystä. Tässä **sen** kuvaa myöhässä olevaa henkilöä. Tunnista lukiessasi **en timme**, yksi tunti."
+            }
+          },
+          "example-en-minut-tio-minuter-en-timme": {
+            "translation": {
+              "sv": "En minut, tio minuter, en timme.",
+              "fi": "Yksi minuutti, kymmenen minuuttia, yksi tunti."
+            }
+          },
+          "example-en-forsening-jag-ar-sen": {
+            "translation": {
+              "sv": "Jag är sen.",
+              "fi": "Olen myöhässä."
+            }
+          }
+        },
+        "step.route-changes.delay-intervals": {
+          "explanation": {
+            "text": {
+              "sv": "I de här meddelandena svarar **om** på frågan hur lång tid det är kvar till något. **I** svarar på frågan hur länge något pågår. Tidsuttrycken fyller olika funktioner.",
+              "fi": "Näissä viesteissä **om** kertoo, kuinka pitkän ajan kuluttua jotakin tapahtuu. **I** kertoo, kuinka kauan toiminta kestää. Ajan ilmauksilla on eri tehtävät."
+            }
+          },
+          "example-jag-kommer-om-tio-minuter": {
+            "translation": {
+              "sv": "Jag kommer om tio minuter.",
+              "fi": "Saavun kymmenessä minuutissa."
+            }
+          },
+          "example-jag-vantar-har-i-tio-minuter": {
+            "translation": {
+              "sv": "Jag väntar här i tio minuter.",
+              "fi": "Odotan täällä kymmenen minuuttia."
+            }
+          }
+        },
+        "step.route-changes.delay-necessity": {
+          "explanation": {
+            "text": {
+              "sv": "Efter **måste** står verbet i grundform. Säg vad du behöver göra innan du kan komma fram.",
+              "fi": "Verbin **måste** jälkeen käytetään verbin perusmuotoa. Kerro, mitä sinun on tehtävä ennen kuin pääset perille."
+            }
+          },
+          "example-jag-maste-byta-buss": {
+            "translation": {
+              "sv": "Jag måste byta bussar.",
+              "fi": "Minun pitää vaihtaa bussia."
+            }
+          },
+          "example-jag-ar-sen-men-jag-kommer": {
+            "translation": {
+              "sv": "Jag är sen, men kommer.",
+              "fi": "Olen myöhässä, mutta olen tulossa."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.route-changes.delay-phrases": {
+          "instruction": {
+            "sv": "Matcha meddelandet med vad tidsuttrycket säger dig.",
+            "fi": "Sovita viesti siihen, mitä aika-ilmaisu kertoo."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Paren är lösta.",
+              "fi": "Parit on ratkaistu."
+            },
+            "notSure": {
+              "sv": "Matcha varje svenskt uttryck med dess innebörd.",
+              "fi": "Sopikaa yhteen jokaisen ruotsalaisen ilmaisun merkityksen kanssa."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "pairs": {
+            "p0": {
+              "rightText": {
+                "sv": "Om tio minuter.",
+                "fi": "kymmenen minuutin päästä"
+              },
+              "feedback": {
+                "sv": "Om tio minuter – tio minuter från nu",
+                "fi": "om tio miner – kymmenen minuutin päästä"
+              },
+              "confirmation": {
+                "sv": "Om tio minuter – tio minuter från nu",
+                "fi": "om tio miner – kymmenen minuutin päästä"
+              },
+              "reveal": {
+                "sv": "Om tio minuter betyder det tio minuter.",
+                "fi": "om tio miner tarkoittaa kymmenen minuutin päästä."
+              }
+            },
+            "p1": {
+              "feedback": {
+                "sv": "I tio minuter – tio minuter",
+                "fi": "i tio miner – kymmenen minuuttia"
+              },
+              "confirmation": {
+                "sv": "I tio minuter – tio minuter",
+                "fi": "i tio miner – kymmenen minuuttia"
+              }
+            },
+            "p2": {
+              "rightText": {
+                "sv": "en timme",
+                "fi": "tunti"
+              },
+              "feedback": {
+                "sv": "en timme – en timme",
+                "fi": "En timme – tunti"
+              },
+              "confirmation": {
+                "sv": "en timme – en timme",
+                "fi": "En timme – tunti"
+              }
+            }
+          }
+        },
+        "ex.route-changes.delay-distinguish": {
+          "instruction": {
+            "sv": "Vilket meddelande säger när någon kommer att vara där?",
+            "fi": "Mikä viesti kertoo, milloin joku tulee paikalle?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Om tio minuter ger tid till ankomst.",
+              "fi": "Om tio miner antaa aikaa saapumiseen."
+            },
+            "notSure": {
+              "sv": "Om tio minuter ger tid till ankomst.",
+              "fi": "Om tio miner antaa aikaa saapumiseen."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "a": {
+                "sv": "Detta ger varaktighet.",
+                "fi": "Tämä antaa keston."
+              },
+              "c": {
+                "sv": "Det står inte när.",
+                "fi": "Tässä ei kerrota, milloin."
+              }
+            }
+          }
+        },
+        "ex.route-changes.delay-build": {
+          "instruction": {
+            "sv": "Bygg “I have to go by bus”.",
+            "fi": "Rakentaa “I have to go by bus”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            }
+          },
+          "cue": {
+            "english": "I have to go by bus",
+            "finnish": "Minun täytyy kulkea bussilla.",
+            "instructionEnglish": "Build the cue."
+          },
+          "cueInstruction": {
+            "sv": "Bygg meningen på svenska.",
+            "fi": "Muodosta lause ruotsiksi."
+          }
+        },
+        "ex.route-changes.delay-necessity-write": {
+          "instruction": {
+            "sv": "Berätta om den nya resplanen på svenska.",
+            "fi": "Kerro uudesta matkasuunnitelmasta ruotsiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Efter måste använd bas verbet.",
+              "fi": "Måsten jälkeen käytä pohjaverbiä."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Jag måste åker tåg.": {
+                "sv": "Använd åka, basformen, efter måste.",
+                "fi": "Käytä åkaa, pohjaa, måsten jälkeen."
+              }
+            }
+          },
+          "cue": {
+            "english": "The bus is cancelled. Tell someone you have to go by train.",
+            "finnish": "Bussi on peruttu. Sinun täytyy matkustaa junalla.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Berätta om den nya resplanen på svenska.",
+            "fi": "Kerro uudesta matkasuunnitelmasta ruotsiksi."
+          }
+        },
+        "ex.route-changes.delay-delay-label": {
+          "instruction": {
+            "sv": "Skriv “a delay” som en svensk etikett.",
+            "fi": "Kirjoita “a delay” ruotsalaiseksi ilmoitusmerkiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En försening är en förskingring.",
+              "fi": "Viivästyminen on enförend."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "a delay",
+            "finnish": "viivästys",
+            "instructionEnglish": "Write the cue as a Swedish notice label."
+          },
+          "cueInstruction": {
+            "sv": "Skriv en svensk etikett till meddelandet.",
+            "fi": "Kirjoita ilmoitukselle ruotsinkielinen otsikko."
+          }
+        },
+        "ex.route-changes.delay-late-write": {
+          "instruction": {
+            "sv": "Berätta för en vän “I am late”.",
+            "fi": "Kerro ystävälle “I am late”."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Sen beskriver en sen ankomst hit.",
+              "fi": "Sen kuvaa myöhästynyttä saapumista tänne."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "I am late",
+            "finnish": "Olen myöhässä.",
+            "instructionEnglish": "Tell a friend the cue."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ett meddelande till en vän på svenska.",
+            "fi": "Kirjoita viesti ystävälle ruotsiksi."
+          }
+        },
+        "ex.route-changes.delay-minute-label": {
+          "instruction": {
+            "sv": "Skriv “one minute” som svensk etikett.",
+            "fi": "Kirjoita “one minute” ruotsalaiseksi etiketiksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En minut ger en minut.",
+              "fi": "En minut antaa minuutin."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            }
+          },
+          "cue": {
+            "english": "one minute",
+            "finnish": "yksi minuutti",
+            "instructionEnglish": "Write the cue as a Swedish label."
+          },
+          "cueInstruction": {
+            "sv": "Skriv uttrycket på svenska.",
+            "fi": "Kirjoita ilmaus ruotsiksi."
+          }
+        },
+        "ex.route-changes.delay-message": {
+          "instruction": {
+            "sv": "Det är 14.20. Du anländer om tio minuter. Berätta för gruppen när du kommer och säga att vänta på stationen.",
+            "fi": "Kello on 14.20. Saavut kymmenessä minuutissa. Kerro ryhmälle, milloin tulet ja käsket odottaa asemalla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ankomsttid och väntetid kontrolleras separat.",
+              "fi": "Saapumisaika ja odotuspaikka tarkastetaan erikseen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "Jag kommer i tio minuter. Vänta vid stationen.": {
+                "sv": "Väntepunkten är rätt. Använd om för tid till ankomsten.",
+                "fi": "Odotuspiste on oikea. Käytä om-aikaa saapumiseen asti."
+              }
+            }
+          }
+        },
+        "ex.route-changes.delay-time-until": {
+          "instruction": {
+            "sv": "För en annan händelse, skriv bara den svenska tidsfrasen “in 5 minutes from now”. Använd det svenska talordet.",
+            "fi": "Eri tapahtumaan kirjoita vain ruotsinkielinen aikalause “in 5 minutes from now”. Käytä ruotsinkielistä numerosanaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Om markerar tiden fram till det kommande ögonblicket.",
+              "fi": "Om merkitsee aikaa tulevaan hetkeen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "i fem minuter": {
+                "sv": "Mängden är rätt. Använd om för tid tills det händer.",
+                "fi": "Määrä on oikea. Käytä om aikaa, kunnes se tapahtuu."
+              }
+            }
+          },
+          "cue": {
+            "english": "in 5 minutes from now",
+            "finnish": "viiden minuutin kuluttua",
+            "instructionEnglish": "For a different event, write only the Swedish time phrase the cue. Use the Swedish number word."
+          },
+          "cueInstruction": {
+            "sv": "Det gäller en annan händelse. Skriv bara tidsuttrycket. Skriv talet med bokstäver.",
+            "fi": "Kyse on toisesta tapahtumasta. Kirjoita vain ajan ilmaus ruotsiksi. Kirjoita luku kirjaimin."
+          }
+        },
+        "ex.route-changes.delay-duration": {
+          "instruction": {
+            "sv": "Skriv bara tidsfrasen “for two minutes”, vilket ger väntetiden.",
+            "fi": "Kirjoita vain aikalause “for two minutes”, jolloin odotusaika tulee täyteen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Jag märker hur länge väntan varar.",
+              "fi": "Merkitsen, kuinka kauan odotus kestää."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "om två minuter": {
+                "sv": "Om ger tid till en händelse. Här ger längden på väntan.",
+                "fi": "Om antaa aikaa tapahtumaan, ja tässä on odotusajan pituus."
+              }
+            }
+          },
+          "cue": {
+            "english": "for two minutes",
+            "finnish": "kahden minuutin ajan",
+            "instructionEnglish": "Write only the time phrase the cue, giving the waiting duration."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara tidsuttrycket som anger hur länge väntan varar.",
+            "fi": "Kirjoita vain ajan ilmaus, joka kertoo odotuksen keston."
+          }
+        }
+      },
+      "senses": {
+        "step.route-changes.delay-words": {
+          "[\"sv-minut-e48172d3\",\"en minut\",\"minute\"]": {
+            "sv": "minut",
+            "fi": "minuutti"
+          },
+          "[\"sv-minut-e48172d3\",\"minuter\",\"minute\"]": {
+            "sv": "minuter",
+            "fi": "minuutit"
+          },
+          "[\"sv-forsening-73f7d3b9\",\"en försening\",\"delay\"]": {
+            "sv": "försening",
+            "fi": "viivästys"
+          },
+          "[\"sv-sen-49ddd8d0\",\"sen\",\"late for an arrival\"]": {
+            "sv": "sen till ett avtalat möte",
+            "fi": "myöhässä sovitusta ajasta"
+          },
+          "[\"sv-timme-99a2d810\",\"en timme\",\"hour\"]": {
+            "sv": "timme",
+            "fi": "tunti"
+          }
+        },
+        "step.route-changes.delay-intervals": {
+          "[\"grammar.route-changes.time-interval\",\"om tio minuter · i tio minuter\",\"Distinguish time until an event from its duration.\"]": {
+            "sv": "Skilj tid fram till något från tiden som något varar.",
+            "fi": "Erota tapahtumaan jäljellä oleva aika sen kestosta."
+          }
+        },
+        "step.route-changes.delay-necessity": {
+          "[\"sv-maste-b4c4ef7e\",\"måste\",\"have to before base verb\"]": {
+            "sv": "måste före infinitiv",
+            "fi": "täytyy. Sen jälkeen käytetään infinitiiviä."
+          },
+          "[\"grammar.route-changes.necessity\",\"Jag måste byta buss.\",\"Use the base verb after måste.\"]": {
+            "sv": "Använd infinitiv utan att efter måste.",
+            "fi": "Käytä måste-verbin jälkeen infinitiiviä ilman att-sanaa."
+          }
+        }
+      },
+      "checkpoints": {}
+    },
+    "lesson.route-changes.guide-someone-to-the-meeting": {
+      "title": {
+        "sv": "Visa vägen till den nya mötesplatsen",
+        "fi": "Opasta uuteen tapaamispaikkaan"
+      },
+      "objective": {
+        "sv": "Meddela var din vän ska svänga och vänta och när du kommer fram.",
+        "fi": "Kerro, missä ystäväsi kääntyy ja odottaa ja milloin saavut."
+      },
+      "completion": {
+        "sv": "Du övade på att visa vägen till en ny mötesplats.",
+        "fi": "Harjoittelit opastamaan uuteen tapaamispaikkaan."
+      },
+      "exercises": {
+        "ex.route-changes.delay-warm-up": {
+          "instruction": {
+            "sv": "Besökaren kan vänta utanför salen. Vilket meddelande ger en ny ankomsttid och talar om för dem var de ska vänta?",
+            "fi": "Vierailija voi odottaa käytävän ulkopuolella. Mikä viesti antaa uuden saapumisajan ja kertoo, missä odottaa?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Vänta utanför hallen. Jag kommer 08.50.",
+              "fi": "Odota salin ulkopuolella. Tulen kello 08.50."
+            },
+            "b": {
+              "sv": "Jag kommer kl. 08.50.",
+              "fi": "Tulen kello 08.50."
+            },
+            "c": {
+              "sv": "Hallen är stängd.",
+              "fi": "Sali on suljettu."
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det första svaret ger båda nödvändiga fakta.",
+              "fi": "Ensimmäinen vastaus kertoo molemmat tarvittavat tosiasiat."
+            },
+            "notSure": {
+              "sv": "Det första svaret ger båda nödvändiga fakta.",
+              "fi": "Ensimmäinen vastaus kertoo molemmat tarvittavat tosiasiat."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Detta uppdaterar tiden bara.",
+                "fi": "Tämä päivittää vain ajan."
+              },
+              "c": {
+                "sv": "Det ger varken ankomsten eller väntetiden.",
+                "fi": "Se ei anna saapumista eikä odotuspaikkaa."
+              }
+            }
+          }
+        },
+        "ex.route-changes.meeting-route-primary-read": {
+          "instruction": {
+            "sv": "Vilken sekvens följer resplanen?",
+            "fi": "Mikä sarja seuraa reittiä?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Rakt till parken, sen höger",
+              "fi": "Suoraan puistoon, sitten oikealle"
+            },
+            "b": {
+              "sv": "Sväng höger och fortsätt sedan rakt till parken",
+              "fi": "Käänny oikealle ja jatka sitten suoraan puistoon"
+            },
+            "c": {
+              "sv": "Rakt till parken, sedan vänster",
+              "fi": "Suoraan puistoon, sitten vasemmalle"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Gå rakt först, svängen kommer vid landmärket.",
+              "fi": "Kääntykää ensin suoraan ja kääntykää maamerkille."
+            },
+            "notSure": {
+              "sv": "Gå rakt först, svängen kommer vid landmärket.",
+              "fi": "Kääntykää ensin suoraan ja kääntykää maamerkille."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Vridningen kommer efter att ha nått landmärket.",
+                "fi": "Kääntymä tulee saavutettuaan maamerkin."
+              },
+              "c": {
+                "sv": "Landmärket är rätt, svängen höger.",
+                "fi": "Maamerkki on oikea, kääntyminen oikea."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Påhittad färdväg · start: stationen\n1. Fortsätt rakt fram till parken.\n2. Sväng höger där.\n3. Vänta utanför hallen.",
+            "fi": "Kuvitteellinen reitti · lähtöpaikka: asema\n1. Jatka suoraan puistoon.\n2. Käänny siellä oikealle.\n3. Odota hallin ulkopuolella."
+          }
+        },
+        "ex.route-changes.meeting-route-primary-turn": {
+          "instruction": {
+            "sv": "Skriv den avgörande vändningen och dess landmärke i ett kort svenskt budskap.",
+            "fi": "Kirjoita ratkaiseva käänne ja sen virstanpylväs lyhyeen ruotsalaisviestiin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vridningen och landmärket kontrolleras separat.",
+              "fi": "Kääntyminen ja maamerkki tarkastetaan erikseen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Gå till vänster vid parken.": {
+                "sv": "Landmärket är till höger.",
+                "fi": "Maamerkki on oikea."
+              },
+              "Gå till höger vid stationen.": {
+                "sv": "Sväng höger och ge parken som landmärke.",
+                "fi": "Kääntykää oikealle, antakaa puisto maamerkiksi."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Sväng höger vid parken.",
+            "fi": "Käänny oikealle puiston kohdalla."
+          }
+        },
+        "ex.route-changes.meeting-route-primary-update": {
+          "instruction": {
+            "sv": "Skicka den reviderade ankomsttiden. Siffror eller en exakt tid-tills fras arbete.",
+            "fi": "Lähetä muokattu saapumisaika. Luvut tai tarkka aika, kunnes lause toimii."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En klocktid anger ankomsten. Mellanslagsformuläret kontrolleras separat.",
+              "fi": "Kellonaika antaa saapumisen. Välimuoto tarkistetaan erikseen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Jag kommer 18.30.": {
+                "sv": "Du gav den aktuella tiden, skicka den reviderade ankomsten.",
+                "fi": "Annoit nykyhetken. Lähetä tarkistettu saapumisaika."
+              }
+            },
+            "near": {
+              "Jag kommer i tio minuter.": {
+                "sv": "Använd om för att säga när du kommer.",
+                "fi": "Käytä om sanoaksesi, milloin tulet."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Klockan är 18.30 · ny ankomst 18.40 (tio minuter från nu).",
+            "fi": "Kello on 18.30 · uusi saapumisaika on 18.40 (kymmenen minuutin kuluttua)."
+          }
+        },
+        "ex.route-changes.meeting-route-primary-wait": {
+          "instruction": {
+            "sv": "Säg åt samma vän var han ska vänta.",
+            "fi": "Kerro samalle ystävälle, missä odottaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Väntan är rätt.",
+              "fi": "Odotuspaikka on oikea."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Vänta vid hållplatsen.": {
+                "sv": "Kolla väntetiden i den här resplanen.",
+                "fi": "Tarkista odotuspaikka tästä matkasuunnitelmasta."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Överenskommen väntplats: utanför hallen.",
+            "fi": "Sovittu odotuspaikka: hallin ulkopuolella (halli on ruotsiksi hallen)."
+          }
+        },
+        "ex.route-changes.meeting-route-primary-interval": {
+          "instruction": {
+            "sv": "För en annan händelse, skriv bara den svenska tidsfrasen “in 2 minutes from now”. Använd det svenska talordet.",
+            "fi": "Eri tapahtumaan kirjoita vain ruotsinkielinen aikalause “in 2 minutes from now”. Käytä ruotsinkielistä numerosanaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Om markerar tiden fram till det kommande ögonblicket.",
+              "fi": "Om merkitsee aikaa tulevaan hetkeen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "i två minuter": {
+                "sv": "Mängden är rätt. Använd om för tid tills det händer.",
+                "fi": "Määrä on oikea. Käytä om aikaa, kunnes se tapahtuu."
+              }
+            }
+          },
+          "cue": {
+            "english": "in 2 minutes from now",
+            "finnish": "kahden minuutin kuluttua",
+            "instructionEnglish": "For a different event, write only the Swedish time phrase the cue. Use the Swedish number word."
+          },
+          "cueInstruction": {
+            "sv": "Det gäller en annan händelse. Skriv bara tidsuttrycket. Skriv talet med bokstäver.",
+            "fi": "Kyse on toisesta tapahtumasta. Kirjoita vain ajan ilmaus ruotsiksi. Kirjoita luku kirjaimin."
+          }
+        },
+        "ex.route-changes.meeting-route-primary-place-first": {
+          "instruction": {
+            "sv": "Skriv på svenska. Inled med hela platsuttrycket.",
+            "fi": "Kirjoita ruotsiksi. Aloita koko paikanilmauksella."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det finita verbet följer den fullständiga platsgruppen.",
+              "fi": "Rajallinen verbi seuraa kokonaista paikkaryhmää."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Liv väntar vid hållplatsen.": {
+                "sv": "Den här sonden ber dig börja med platsen.",
+                "fi": "Tämä luotain pyytää sinua aloittamaan sijainnista."
+              }
+            },
+            "near": {
+              "Vid hållplatsen Liv väntar.": {
+                "sv": "Håll ihop platsgruppen och lägg verbet nästa gång.",
+                "fi": "Pidä sijaintiryhmä koossa ja laita verbi seuraavaksi."
+              }
+            }
+          },
+          "cue": {
+            "english": "Liv is waiting by the stop. Write a Swedish message beginning with the complete place group.",
+            "finnish": "Liv odottaa pysäkin luona.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv på svenska. Inled med hela platsuttrycket.",
+            "fi": "Kirjoita ruotsiksi. Aloita koko paikanilmauksella."
+          }
+        },
+        "ex.route-changes.meeting-route-parallel-read": {
+          "instruction": {
+            "sv": "Vilken sekvens följer resplanen?",
+            "fi": "Mikä sarja seuraa reittiä?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Rakt till stationen, sedan vänster",
+              "fi": "Suoraan asemalle, sitten vasemmalle"
+            },
+            "b": {
+              "sv": "Sväng vänster, sedan rakt till stationen",
+              "fi": "Käänny vasemmalle, sitten suoraan asemalle"
+            },
+            "c": {
+              "sv": "Rakt till stationen, sen höger",
+              "fi": "Suoraan asemalle, sitten oikealle"
+            }
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Gå rakt först, svängen kommer vid landmärket.",
+              "fi": "Kääntykää ensin suoraan ja kääntykää maamerkille."
+            },
+            "notSure": {
+              "sv": "Gå rakt först, svängen kommer vid landmärket.",
+              "fi": "Kääntykää ensin suoraan ja kääntykää maamerkille."
+            },
+            "other": {
+              "sv": "Kontrollera källfakta och jämför modellen.",
+              "fi": "Tarkista lähteen faktat ja vertaa mallia."
+            },
+            "specific": {
+              "b": {
+                "sv": "Vridningen kommer efter att ha nått landmärket.",
+                "fi": "Kääntymä tulee saavutettuaan maamerkin."
+              },
+              "c": {
+                "sv": "Landmärket är höger, svängen vänster.",
+                "fi": "Maamerkki on oikea, käänny vasemmalle."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Påhittad färdväg · start: parken\n1. Fortsätt rakt fram till stationen.\n2. Sväng vänster där.\n3. Vänta vid busshållplatsen.",
+            "fi": "Kuvitteellinen reitti · lähtöpaikka: puisto\n1. Jatka suoraan asemalle.\n2. Käänny siellä vasemmalle.\n3. Odota bussipysäkillä."
+          }
+        },
+        "ex.route-changes.meeting-route-parallel-turn": {
+          "instruction": {
+            "sv": "Skriv den avgörande vändningen och dess landmärke i ett kort svenskt budskap.",
+            "fi": "Kirjoita ratkaiseva käänne ja sen virstanpylväs lyhyeen ruotsalaisviestiin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vridningen och landmärket kontrolleras separat.",
+              "fi": "Kääntyminen ja maamerkki tarkastetaan erikseen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Gå till höger vid stationen.": {
+                "sv": "Landmärket är höger, sväng vänster.",
+                "fi": "Maamerkki on oikea."
+              },
+              "Gå till vänster vid parken.": {
+                "sv": "Sväng höger, ge stationen som landmärke.",
+                "fi": "Kääntykää oikealle, antakaa asema maamerkkinä."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Sväng vänster vid stationen.",
+            "fi": "Käänny vasemmalle aseman kohdalla."
+          }
+        },
+        "ex.route-changes.meeting-route-parallel-update": {
+          "instruction": {
+            "sv": "Skicka den reviderade ankomsttiden. Siffror eller en exakt tid-tills fras arbete.",
+            "fi": "Lähetä muokattu saapumisaika. Luvut tai tarkka aika, kunnes lause toimii."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En klocktid anger ankomsten. Mellanslagsformuläret kontrolleras separat.",
+              "fi": "Kellonaika antaa saapumisen. Välimuoto tarkistetaan erikseen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Jag kommer 10.45.": {
+                "sv": "Du gav den aktuella tiden, skicka den reviderade ankomsten.",
+                "fi": "Annoit nykyhetken. Lähetä tarkistettu saapumisaika."
+              }
+            },
+            "near": {
+              "Jag kommer i tio minuter.": {
+                "sv": "Använd om för att säga när du kommer.",
+                "fi": "Käytä om sanoaksesi, milloin tulet."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Klockan är 10.45 · ny ankomst 10.55 (tio minuter från nu).",
+            "fi": "Kello on 10.45 · uusi saapumisaika on 10.55 (kymmenen minuutin kuluttua)."
+          }
+        },
+        "ex.route-changes.meeting-route-parallel-wait": {
+          "instruction": {
+            "sv": "Säg åt samma vän var han ska vänta.",
+            "fi": "Kerro samalle ystävälle, missä odottaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Väntan är rätt.",
+              "fi": "Odotuspaikka on oikea."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Vänta utanför hallen.": {
+                "sv": "Kolla väntetiden i den här resplanen.",
+                "fi": "Tarkista odotuspaikka tästä matkasuunnitelmasta."
+              }
+            }
+          },
+          "stimulus": {
+            "sv": "Överenskommen väntplats: vid busshållplatsen.",
+            "fi": "Sovittu odotuspaikka: bussipysäkillä."
+          }
+        },
+        "ex.route-changes.meeting-route-parallel-interval": {
+          "instruction": {
+            "sv": "För en annan händelse, skriv bara den svenska tidsfrasen “in 5 minutes from now”. Använd det svenska talordet.",
+            "fi": "Eri tapahtumaan kirjoita vain ruotsinkielinen aikalause “in 5 minutes from now”. Käytä ruotsinkielistä numerosanaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Om markerar tiden fram till det kommande ögonblicket.",
+              "fi": "Om merkitsee aikaa tulevaan hetkeen."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "near": {
+              "i fem minuter": {
+                "sv": "Mängden är rätt. Använd om för tid tills det händer.",
+                "fi": "Määrä on oikea. Käytä om aikaa, kunnes se tapahtuu."
+              }
+            }
+          },
+          "cue": {
+            "english": "in 5 minutes from now",
+            "finnish": "viiden minuutin kuluttua",
+            "instructionEnglish": "For a different event, write only the Swedish time phrase the cue. Use the Swedish number word."
+          },
+          "cueInstruction": {
+            "sv": "Det gäller en annan händelse. Skriv bara tidsuttrycket. Skriv talet med bokstäver.",
+            "fi": "Kyse on toisesta tapahtumasta. Kirjoita vain ajan ilmaus ruotsiksi. Kirjoita luku kirjaimin."
+          }
+        },
+        "ex.route-changes.meeting-route-parallel-place-first": {
+          "instruction": {
+            "sv": "Skriv på svenska. Inled med hela platsuttrycket.",
+            "fi": "Kirjoita ruotsiksi. Aloita koko paikanilmauksella."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det finita verbet följer den fullständiga platsgruppen.",
+              "fi": "Rajallinen verbi seuraa kokonaista paikkaryhmää."
+            },
+            "other": {
+              "sv": "Det här svaret ligger utanför de kontrollerade svaren. Jämför modellen och försök igen eller fortsätt.",
+              "fi": "Tämä vastaus on tarkistettujen vastausten ulkopuolella. Vertaa mallia ja yritä uudelleen tai jatka."
+            },
+            "specific": {
+              "Noor väntar utanför stationen.": {
+                "sv": "Den här sonden ber dig börja med platsen.",
+                "fi": "Tämä luotain pyytää sinua aloittamaan sijainnista."
+              }
+            },
+            "near": {
+              "Utanför stationen Noor väntar.": {
+                "sv": "Håll ihop platsgruppen och lägg verbet nästa gång.",
+                "fi": "Pidä sijaintiryhmä koossa ja laita verbi seuraavaksi."
+              }
+            }
+          },
+          "cue": {
+            "english": "Noor is waiting outside the station. Write a Swedish message beginning with the complete place group.",
+            "finnish": "Noor odottaa aseman ulkopuolella.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv på svenska. Inled med hela platsuttrycket.",
+            "fi": "Kirjoita ruotsiksi. Aloita koko paikanilmauksella."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.route-changes.directions-checkpoint": {
+          "heading": {
+            "sv": "Visa en vän vägen till den nya mötesplatsen",
+            "fi": "Opasta ystävä uuteen tapaamispaikkaan"
+          },
+          "instruction": {
+            "sv": "Följ rutten. Meddela var man ska svänga och när du kommer fram. Använd separata uppgifter i grammatikfrågorna.",
+            "fi": "Seuraa reittiä. Kerro, missä käännytään ja milloin saavut. Kielioppitehtävissä käytetään eri tietoja."
+          },
+          "routes": {
+            "directions-primary": {
+              "sv": "Från stationen till parken",
+              "fi": "Asemalta puistoon"
+            },
+            "directions-parallel": {
+              "sv": "Från parken till stationen",
+              "fi": "Puistosta asemalle"
+            }
+          }
+        }
+      },
+      "blocks": {}
+    }
+  },
+  "references": {
+    "grammar.route-changes.place-first": {
+      "meaning": {
+        "sv": "Håll ihop hela platsuttrycket. Sätt sedan det böjda verbet och därefter subjektet.",
+        "fi": "Pidä koko paikanilmaus yhdessä. Sijoita sen jälkeen taipuva verbi ja vasta sitten subjekti."
+      }
+    },
+    "grammar.route-changes.route-question": {
+      "meaning": {
+        "sv": "Fråga hur du tar dig härifrån till en viss plats.",
+        "fi": "Kysy, miten pääset täältä tiettyyn paikkaan."
+      }
+    },
+    "grammar.route-changes.ordered-directions": {
+      "meaning": {
+        "sv": "Visa i vilken ordning de två väganvisningarna ska följas.",
+        "fi": "Ilmaise, missä järjestyksessä kahta reittiohjetta noudatetaan."
+      }
+    },
+    "grammar.route-changes.time-interval": {
+      "meaning": {
+        "sv": "Skilj tid fram till något från tiden som något varar.",
+        "fi": "Erota tapahtumaan jäljellä oleva aika sen kestosta."
+      }
+    },
+    "grammar.route-changes.necessity": {
+      "meaning": {
+        "sv": "Använd infinitiv utan att efter måste.",
+        "fi": "Käytä måste-verbin jälkeen infinitiiviä ilman att-sanaa."
+      }
+    },
+    "step.route-changes.route-spoken-note": {
+      "title": {
+        "sv": "Sedan och sen i vardagligt tal",
+        "fi": "Sedan ja sen puhekielessä"
+      }
+    }
+  },
+  "unitTitle": {
+    "sv": "Vägbeskrivningar och reseplaner",
+    "fi": "Reittiohjeet ja matkasuunnitelmat"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Vägbeskrivningar och reseplaner",
+      "fi": "Reittiohjeet ja matkasuunnitelmat"
+    },
+    "body": {
+      "sv": "Du övade på att meddela ändrad rutt, tid och mötesplats.",
+      "fi": "Harjoittelit ilmoittamaan reitin, kokousajan ja tapaamispaikan muutoksista."
+    },
+    "fresh": {
+      "sv": "Du läste rutten och skrev en användbar tur och ankomst uppdatering självständigt.",
+      "fi": "Luet reitin ja kirjoitit hyödyllisen käänteen ja saapumispäivityksen itsenäisesti."
+    },
+    "independentTurns": {
+      "directions-interval": {
+        "sv": "Du skrev ett intervall med hjälp av om.",
+        "fi": "Kirjoitit väliajan om:n avulla."
+      },
+      "directions-place-first": {
+        "sv": "Du skrev ett uttalande som började med hela platsgruppen.",
+        "fi": "Kirjoitit lausunnon, joka alkoi koko paikkaryhmästä."
+      }
+    }
+  }
+}
