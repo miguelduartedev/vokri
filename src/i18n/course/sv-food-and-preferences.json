@@ -1,0 +1,2036 @@
+{
+  "unitTitle": {
+    "sv": "Mat och matvanor",
+    "fi": "Ruoka ja mieltymykset"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Mat och matvanor",
+      "fi": "Ruoka ja mieltymykset"
+    },
+    "body": {
+      "sv": "Du övade på att välja vad som behöver köpas och meddela vad som ska stå på inköpslistan.",
+      "fi": "Harjoittelit tarvittavien ostosten valitsemista ja niistä kertomista."
+    },
+    "fresh": {
+      "sv": "På detta sammanträde utarbetade du en genomförbar inköpslista och skrev nyckeldetaljer utan modell.",
+      "fi": "Tässä istunnossa laadit toimivan ostoslistan ja kirjoitit keskeiset yksityiskohdat ilman mallia."
+    },
+    "practice": {
+      "sv": "Öva på den andra inköpslistan",
+      "fi": "Harjoittele toista ostoslistaa"
+    }
+  },
+  "lessons": {
+    "lesson.food-preferences.read-the-meal-plan": {
+      "title": {
+        "sv": "Läs en gemensam måltidsplan",
+        "fi": "Lue yhteinen ateriasuunnitelma"
+      },
+      "objective": {
+        "sv": "Ta reda på vad som finns hemma och fråga om en ingrediens.",
+        "fi": "Selvitä, mitä on valmiina, ja kysy puuttuvasta ainesosasta."
+      },
+      "completion": {
+        "sv": "Du övade på att läsa en måltidsplan och fråga om en ingrediens.",
+        "fi": "Harjoittelit ateriasuunnitelman lukemista ja ainesosasta kysymistä."
+      },
+      "blocks": {
+        "step.food-preferences.meal-ingredients": {
+          "explanation": {
+            "text": {
+              "sv": "Mat är mat i allmänhet. Maten syftar på maten ni redan pratar om. Laga mat betyder att tillreda en måltid. Lagar är presens. Ris är ett livsmedel. En morot är singular och morötter är plural. Ett recept beskriver hur maten lagas. Under rubriken Ingredienser står det vad som behövs.",
+              "fi": "Mat tarkoittaa ruokaa yleisesti. Maten viittaa ruokaan, josta jo puhutaan. Laga mat tarkoittaa ruoan laittamista. Lagar on preesens. Ris tarkoittaa riisiä elintarvikkeena. En morot tarkoittaa yhtä porkkanaa ja morötter on monikko. Ett recept on ruoanlaitto-ohje. Otsikon Ingredienser alla luetellaan ainekset."
+            }
+          },
+          "example-mira-lagar-maten": {
+            "translation": {
+              "sv": "Mira lagar maten.",
+              "fi": "Mira valmistaa ruoan."
+            }
+          },
+          "example-hon-tycker-om-att-laga-mat": {
+            "translation": {
+              "sv": "Hon gillar matlagning.",
+              "fi": "Hän pitää ruoanlaitosta."
+            }
+          },
+          "example-har-vi-ris": {
+            "translation": {
+              "sv": "Har vi ris?",
+              "fi": "Onko meillä riisiä?"
+            }
+          },
+          "example-har-vi-ett-recept": {
+            "translation": {
+              "sv": "Har vi nåt recept?",
+              "fi": "Onko meillä reseptiä?"
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.food-preferences.stock-recall": {
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv en kort fråga om vad som finns.",
+            "fi": "Kirjoita lyhyt kysymys siitä, mitä on tarjolla."
+          },
+          "cue": {
+            "english": "Warm-up. Ask if we have bread.",
+            "finnish": "Kysy, onko teillä leipää.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv en kort fråga om vad som finns.",
+            "fi": "Kirjoita lyhyt kysymys siitä, mitä on tarjolla."
+          }
+        },
+        "ex.food-preferences.negative-recall": {
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv ett nekande besked.",
+            "fi": "Kirjoita kielteinen vastaus."
+          },
+          "cue": {
+            "english": "Warm-up. Say that we have no bread.",
+            "finnish": "Kerro, ettei teillä ole leipää.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ett nekande besked.",
+            "fi": "Kirjoita kielteinen vastaus."
+          }
+        },
+        "ex.food-preferences.prep-missing": {
+          "feedback": {
+            "correct": {
+              "sv": "Lo säger att det inte finns ris hemma.",
+              "fi": "Lo sanoo, ettei kotona ole riisiä."
+            },
+            "notSure": {
+              "sv": "Lo säger att det inte finns ris hemma.",
+              "fi": "Lo sanoo, ettei kotona ole riisiä."
+            },
+            "specific": {
+              "b": {
+                "sv": "Mira säger att det finns morötter.",
+                "fi": "Miran mukaan porkkanoita on."
+              },
+              "c": {
+                "sv": "Mira listar bröd bland det de har.",
+                "fi": "Mira luettelee leipää niiden joukossa, mitä heillä on."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Vad saknas i köket?",
+            "fi": "Mitä keittiöstä puuttuu?"
+          },
+          "stimulus": {
+            "sv": "Ingredienser (ingredienser) · Lördag\nMira: Jag lagar maten hemma på lördag. Vi har bröd och två ägg. Det finns också morötter. Jag tycker om att laga mat med Lo.\nLo: Jag har ett recept här. Vi har inte ris hemma. Vi ses i köket på lördag klockan två.",
+            "fi": "Ingredienser (ainesosat) · Lördag\nMira: Jag lagar maten hemma på lördag. Vi har bröd och två ägg. Det finns också morötter. Jag tycker om att laga mat med Lo.\nLo: Jag har ett recept här. Vi har inte ris hemma. Vi ses i köket på lördag klockan två."
+          },
+          "choices": {
+            "a": {
+              "sv": "Ris",
+              "fi": "Riisi"
+            },
+            "b": {
+              "sv": "Morötter",
+              "fi": "Porkkanat"
+            },
+            "c": {
+              "sv": "Bröd",
+              "fi": "Leipä"
+            }
+          }
+        },
+        "ex.food-preferences.prep-recipe": {
+          "feedback": {
+            "correct": {
+              "sv": "Lo säger “Jag har ett recept här.”",
+              "fi": "Lo sanoo “Jag har ett recept här.”"
+            },
+            "notSure": {
+              "sv": "Lo säger “Jag har ett recept här.”",
+              "fi": "Lo sanoo “Jag har ett recept här.”"
+            },
+            "specific": {
+              "a": {
+                "sv": "Mira listar maten hon har.",
+                "fi": "Mira listaa ruokansa."
+              },
+              "c": {
+                "sv": "Lo säger att receptet är här.",
+                "fi": "Lo sanoo, että resepti on tässä."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Vem har tillagningsinstruktionerna?",
+            "fi": "Kenellä on ruuanvalmistusohjeet?"
+          },
+          "stimulus": {
+            "sv": "Ingredienser (ingredienser) · Lördag\nMira: Jag lagar maten hemma på lördag. Vi har bröd och två ägg. Det finns också morötter. Jag tycker om att laga mat med Lo.\nLo: Jag har ett recept här. Vi har inte ris hemma. Vi ses i köket på lördag klockan två.",
+            "fi": "Ingredienser (ainesosat) · Lördag\nMira: Jag lagar maten hemma på lördag. Vi har bröd och två ägg. Det finns också morötter. Jag tycker om att laga mat med Lo.\nLo: Jag har ett recept här. Vi har inte ris hemma. Vi ses i köket på lördag klockan två."
+          },
+          "choices": {
+            "c": {
+              "sv": "Ingen",
+              "fi": "Ei kukaan"
+            }
+          }
+        },
+        "ex.food-preferences.meal-labels": {
+          "feedback": {
+            "correct": {
+              "sv": "Paren är lösta.",
+              "fi": "Parit on ratkaistu."
+            },
+            "notSure": {
+              "sv": "Matcha varje svenskt uttryck med dess innebörd.",
+              "fi": "Sopikaa yhteen jokaisen ruotsalaisen ilmaisun merkityksen kanssa."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Matcha de svenska formerna med deras innebörd.",
+            "fi": "Sopikaa ruotsalaisten lomakkeet niiden merkityksiin."
+          },
+          "pairs": {
+            "p0": {
+              "feedback": {
+                "sv": "matlag — det livsmedel som redan nämnts",
+                "fi": "Maten – jo mainittu ruoka"
+              },
+              "confirmation": {
+                "sv": "matlag — det livsmedel som redan nämnts",
+                "fi": "Maten – jo mainittu ruoka"
+              }
+            },
+            "p1": {
+              "feedback": {
+                "sv": "Lagar — är matlagning",
+                "fi": "Lagar — on ruoanlaittoa"
+              },
+              "confirmation": {
+                "sv": "Lagar — är matlagning",
+                "fi": "Lagar — on ruoanlaittoa"
+              }
+            },
+            "p2": {
+              "feedback": {
+                "sv": "morötter – morötter",
+                "fi": "morötter – porkkanat"
+              },
+              "confirmation": {
+                "sv": "morötter – morötter",
+                "fi": "morötter – porkkanat"
+              }
+            },
+            "p3": {
+              "feedback": {
+                "sv": "ett recept – ett recept",
+                "fi": "ett -resepti"
+              },
+              "confirmation": {
+                "sv": "ett recept – ett recept",
+                "fi": "ett -resepti"
+              }
+            }
+          }
+        },
+        "ex.food-preferences.stock-build": {
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Bygg frågan med brickorna.",
+            "fi": "Muodosta kysymys laatoista."
+          },
+          "cue": {
+            "english": "Use the tiles to ask whether there are any eggs.",
+            "finnish": "Kysy, onko kananmunia.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Bygg frågan med brickorna.",
+            "fi": "Muodosta kysymys laatoista."
+          }
+        },
+        "ex.food-preferences.rice-word": {
+          "feedback": {
+            "correct": {
+              "sv": "Ris är ingrediensen.",
+              "fi": "Ris on ainesosa."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv bara ordet på svenska.",
+            "fi": "Kirjoita pelkkä ruotsinkielinen sana."
+          },
+          "cue": {
+            "english": "Write the Swedish word for “rice” as an ingredient.",
+            "finnish": "Riisi ainesosana.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara ordet på svenska.",
+            "fi": "Kirjoita pelkkä ruotsinkielinen sana."
+          }
+        },
+        "ex.food-preferences.food-known": {
+          "feedback": {
+            "correct": {
+              "sv": "Maten hänvisar tillbaka till den kända maten.",
+              "fi": "Maten viittaa tunnettuun ruokaan."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Använd substantivets bestämda form.",
+            "fi": "Käytä substantiivin määräistä muotoa."
+          },
+          "cue": {
+            "english": "Write “the food” in Swedish, referring to the food already mentioned.",
+            "finnish": "Se ruoka, josta jo puhuttiin.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Använd substantivets bestämda form.",
+            "fi": "Käytä substantiivin määräistä muotoa."
+          }
+        },
+        "ex.food-preferences.cook-present": {
+          "feedback": {
+            "correct": {
+              "sv": "Lagar är den nuvarande formen här.",
+              "fi": "Lagar on tässä nykymuodossa."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv verbet i presens.",
+            "fi": "Kirjoita verbi preesensissä."
+          },
+          "cue": {
+            "english": "Write the present-tense word for “is cooking” in a meal note.",
+            "finnish": "Laittaa ruokaa nyt.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv verbet i presens.",
+            "fi": "Kirjoita verbi preesensissä."
+          }
+        },
+        "ex.food-preferences.rice-inquiry": {
+          "feedback": {
+            "correct": {
+              "sv": "Frågan gäller tillgången på ris.",
+              "fi": "Kysymys koskee riisin saatavuutta."
+            },
+            "specific": {
+              "Har vi bröd?": {
+                "sv": "Här är frågan om bröd, ta reda på om det finns ris.",
+                "fi": "Kysy leivästä ja selvitä, onko riisiä."
+              },
+              "Vi har ris.": {
+                "sv": "Komponenten är rätt. Fråga om den är tillgänglig.",
+                "fi": "Ainesosa on oikea. Kysy, onko sitä saatavilla."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv en kort fråga till köket.",
+            "fi": "Kirjoita keittiölle lyhyt kysymys."
+          },
+          "cue": {
+            "english": "A different kitchen has bread. Write a short Swedish question to ask whether it also has rice.",
+            "finnish": "Toisessa keittiössä on leipää. Kysy, onko siellä myös riisiä.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv en kort fråga till köket.",
+            "fi": "Kirjoita keittiölle lyhyt kysymys."
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.food-preferences.meal-ingredients": {
+          "[\"sv-mat-f16218ff\",\"mat\",\"food for a meal\"]": {
+            "sv": "mat till måltiden",
+            "fi": "aterian ruoka"
+          },
+          "[\"sv-mat-f16218ff\",\"maten\",\"food for a meal\"]": {
+            "sv": "mat till måltiden",
+            "fi": "aterian ruoka"
+          },
+          "[\"sv-laga-bb0b3039\",\"laga\",\"cook food\"]": {
+            "sv": "laga mat",
+            "fi": "laittaa ruokaa"
+          },
+          "[\"sv-laga-bb0b3039\",\"lagar\",\"cook food\"]": {
+            "sv": "laga mat",
+            "fi": "laittaa ruokaa"
+          },
+          "[\"sv-ris-e7450e85\",\"ris\",\"rice as food\"]": {
+            "sv": "ris som livsmedel",
+            "fi": "riisi"
+          },
+          "[\"sv-morot-f285256a\",\"en morot\",\"carrot on a list\"]": {
+            "sv": "morot på en inköpslista",
+            "fi": "porkkana ostoslistalla"
+          },
+          "[\"sv-morot-f285256a\",\"morötter\",\"carrot on a list\"]": {
+            "sv": "morot på en inköpslista",
+            "fi": "porkkana ostoslistalla"
+          },
+          "[\"sv-recept-e61de28c\",\"ett recept\",\"cooking instructions\"]": {
+            "sv": "matrecept",
+            "fi": "ruokaohje"
+          }
+        }
+      }
+    },
+    "lesson.food-preferences.choose-the-amount": {
+      "title": {
+        "sv": "Välj rätt mängd",
+        "fi": "Valitse oikea määrä"
+      },
+      "objective": {
+        "sv": "Välj uttryck som passar för antal eller mängd.",
+        "fi": "Valitse ilmaus, joka sopii kappalemäärään tai aineen määrään."
+      },
+      "completion": {
+        "sv": "Du övade på att läsa mängder och välja uttryck som passar för olika slags mat.",
+        "fi": "Harjoittelit määrien lukemista ja eri ruoka-aineille sopivien määränilmausten valitsemista."
+      },
+      "blocks": {
+        "step.food-preferences.count-and-mass": {
+          "explanation": {
+            "text": {
+              "sv": "Använd många och få för sådant du räknar, som ägg. Använd lite och mycket för en mängd av något, som ris eller olja. I uppgifterna visar skalan vilken mängd som avses. Få anger här ett litet antal. Olja betyder matolja här. Portion, liter och kilo förekommer som mått i texterna.",
+              "fi": "Käytä sanoja många ja få, kun lasket kappaleita, kuten kananmunia. Käytä sanoja lite ja mycket, kun puhut esimerkiksi riisin tai öljyn määrästä. Tehtävissä asteikko kertoo, mitä määrää tarkoitetaan. Få tarkoittaa tässä pientä kappalemäärää. Olja tarkoittaa tässä ruokaöljyä. Portion, liter ja kilo merkitsevät annosta, litraa ja kiloa."
+            }
+          },
+          "example-vi-har-manga-agg-men-lite-ris": {
+            "translation": {
+              "sv": "Vi har många ägg men lite ris.",
+              "fi": "Meillä on monta kananmunaa mutta vähän riisiä."
+            }
+          },
+          "example-det-finns-fa-agg-kvar": {
+            "translation": {
+              "sv": "Det finns få ägg kvar.",
+              "fi": "Kananmunia on jäljellä vain vähän."
+            }
+          },
+          "example-har-finns-mycket-ris": {
+            "translation": {
+              "sv": "Det är mycket ris här.",
+              "fi": "Täällä on paljon riisiä."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.food-preferences.stock-high-count": {
+          "feedback": {
+            "correct": {
+              "sv": "Många passar till det höga antalet.",
+              "fi": "Många sopii korkealle."
+            },
+            "notSure": {
+              "sv": "Många passar till det höga antalet.",
+              "fi": "Många sopii korkealle."
+            },
+            "specific": {
+              "b": {
+                "sv": "Här räknas äggen en efter en.",
+                "fi": "Tässä munat lasketaan yksi kerrallaan."
+              },
+              "c": {
+                "sv": "Få beskriver den låga delen av räkningen.",
+                "fi": "Få kuvaa ääntenlaskun matalaa päätä."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Vilken fras stämmer med det höga antalet ägg?",
+            "fi": "Mikä lause sopii korkeaan munamäärään?"
+          },
+          "stimulus": {
+            "sv": "Ägg · 18 · Stort antal enligt skalan\nRis · 100 g · Liten mängd enligt skalan",
+            "fi": "Ägg · 18 · Suuri kappalemäärä tällä asteikolla\nRis · 100 g · Pieni määrä tällä asteikolla"
+          }
+        },
+        "ex.food-preferences.stock-low-mass": {
+          "feedback": {
+            "correct": {
+              "sv": "Lite passar den lilla mängden ris.",
+              "fi": "Lite sopii pieneen määrään riisiä."
+            },
+            "notSure": {
+              "sv": "Lite passar den lilla mängden ris.",
+              "fi": "Lite sopii pieneen määrään riisiä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Kortet mäter en mängd ris.",
+                "fi": "Kortilla mitataan iso määrä riisiä."
+              },
+              "b": {
+                "sv": "Mycket beskriver en stor mängd här.",
+                "fi": "Mycket kuvaa tässä suurta summaa."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Vilken fras passar in på den här mängden ris?",
+            "fi": "Mikä lause sopii tähän määrään riisiä?"
+          },
+          "stimulus": {
+            "sv": "Ägg · 1 · Litet antal enligt skalan\nRis · 50 g · Liten mängd enligt skalan",
+            "fi": "Ägg · 1 · Pieni kappalemäärä tällä asteikolla\nRis · 50 g · Pieni määrä tällä asteikolla"
+          }
+        },
+        "ex.food-preferences.stock-oil": {
+          "feedback": {
+            "correct": {
+              "sv": "Olja betyder olja.",
+              "fi": "Olja tarkoittaa öljyä."
+            },
+            "notSure": {
+              "sv": "Olja betyder olja.",
+              "fi": "Olja tarkoittaa öljyä."
+            },
+            "specific": {
+              "b": {
+                "sv": "Äggräkningen är hög.",
+                "fi": "Munamäärä on korkea."
+              },
+              "c": {
+                "sv": "Mängden ris är hög.",
+                "fi": "Riisin määrä on suuri."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Vilken ingrediens är låg?",
+            "fi": "Mikä aineosa on alhainen?"
+          },
+          "stimulus": {
+            "sv": "Olja · 10 ml · Liten mängd\nÄgg · 12 · Stort antal\nRis · 800 g · Stor mängd",
+            "fi": "Olja · 10 ml · Pieni määrä\nÄgg · 12 · Suuri kappalemäärä\nRis · 800 g · Suuri määrä"
+          },
+          "choices": {
+            "a": {
+              "sv": "Olja",
+              "fi": "Öljy"
+            },
+            "b": {
+              "sv": "Ägg",
+              "fi": "Kananmunat"
+            },
+            "c": {
+              "sv": "Ris",
+              "fi": "Riisi"
+            }
+          }
+        },
+        "ex.food-preferences.quantity-match": {
+          "feedback": {
+            "correct": {
+              "sv": "Paren är lösta.",
+              "fi": "Parit on ratkaistu."
+            },
+            "notSure": {
+              "sv": "Matcha varje svenskt uttryck med dess innebörd.",
+              "fi": "Sopikaa yhteen jokaisen ruotsalaisen ilmaisun merkityksen kanssa."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Matcha varje fras med dess etikett.",
+            "fi": "Soveltuu jokaiseen lauseeseen sen etiketissä."
+          },
+          "pairs": {
+            "p0": {
+              "feedback": {
+                "sv": "få ägg – få räknade ägg",
+                "fi": "få ägg – harva laskee munia"
+              },
+              "confirmation": {
+                "sv": "få ägg – få räknade ägg",
+                "fi": "få ägg – harva laskee munia"
+              }
+            },
+            "p1": {
+              "feedback": {
+                "sv": "många ägg – många räknade ägg",
+                "fi": "många ägg – monta laskettua munaa"
+              },
+              "confirmation": {
+                "sv": "många ägg – många räknade ägg",
+                "fi": "många ägg – monta laskettua munaa"
+              }
+            },
+            "p2": {
+              "feedback": {
+                "sv": "Lite ris – en liten mängd ris",
+                "fi": "lite ris – pieni määrä riisiä"
+              },
+              "confirmation": {
+                "sv": "Lite ris – en liten mängd ris",
+                "fi": "lite ris – pieni määrä riisiä"
+              }
+            },
+            "p3": {
+              "feedback": {
+                "sv": "mycket ris — en stor mängd ris",
+                "fi": "Mycket ris – suuri määrä riisiä"
+              },
+              "confirmation": {
+                "sv": "mycket ris — en stor mängd ris",
+                "fi": "Mycket ris – suuri määrä riisiä"
+              }
+            }
+          }
+        },
+        "ex.food-preferences.quantity-build": {
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Bygg ett besked om vad som finns.",
+            "fi": "Muodosta lause siitä, mitä on varastossa."
+          },
+          "cue": {
+            "english": "Build the stock message for many eggs and little rice.",
+            "finnish": "Kertokaa, että kananmunia on paljon mutta riisiä vähän.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Bygg ett besked om vad som finns.",
+            "fi": "Muodosta lause siitä, mitä on varastossa."
+          }
+        },
+        "ex.food-preferences.amount-many": {
+          "feedback": {
+            "correct": {
+              "sv": "Många passar detta kort.",
+              "fi": "Många sopii tähän korttiin."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv bara mängdordet för ett stort antal.",
+            "fi": "Kirjoita vain suuresta kappalemäärästä kertova sana."
+          },
+          "cue": {
+            "english": "Write only the quantity word for a high count of eggs, “many”.",
+            "finnish": "Monta kananmunaa.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara mängdordet för ett stort antal.",
+            "fi": "Kirjoita vain suuresta kappalemäärästä kertova sana."
+          }
+        },
+        "ex.food-preferences.amount-little": {
+          "feedback": {
+            "correct": {
+              "sv": "Lite passar detta kort.",
+              "fi": "Lite sopii tähän korttiin."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv bara mängdordet för en liten mängd.",
+            "fi": "Kirjoita vain pientä määrää ilmaiseva sana."
+          },
+          "cue": {
+            "english": "Write only the quantity word for a small amount of rice, “little”.",
+            "finnish": "Pieni määrä riisiä.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara mängdordet för en liten mängd.",
+            "fi": "Kirjoita vain pientä määrää ilmaiseva sana."
+          }
+        },
+        "ex.food-preferences.amount-much": {
+          "feedback": {
+            "correct": {
+              "sv": "Det här kortet passar.",
+              "fi": "Mycket sopii tähän korttiin."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv bara mängdordet för en stor mängd.",
+            "fi": "Kirjoita vain suurta määrää ilmaiseva sana."
+          },
+          "cue": {
+            "english": "Write only the quantity word for a large amount of rice, “a lot of”.",
+            "finnish": "Paljon riisiä.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara mängdordet för en stor mängd.",
+            "fi": "Kirjoita vain suurta määrää ilmaiseva sana."
+          }
+        },
+        "ex.food-preferences.stock-labels": {
+          "feedback": {
+            "correct": {
+              "sv": "Meddelandets två delar bedöms var för sig.",
+              "fi": "Viestin kaksi osaa arvioidaan erikseen."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv en etikett på varje rad. Skriv ut mängdordet.",
+            "fi": "Kirjoita yksi nimike kullekin riville. Kirjoita määrää ilmaiseva sana kokonaan."
+          },
+          "cue": {
+            "english": "A fresh stock card shows 20 eggs (many) and 2 kg of rice (a large amount). Write one Swedish label on each line. Spell out the quantity word.",
+            "finnish": "Uusi varastolista: 20 kananmunaa (monta) ja 2 kg riisiä (paljon).",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv en etikett på varje rad. Skriv ut mängdordet.",
+            "fi": "Kirjoita yksi nimike kullekin riville. Kirjoita määrää ilmaiseva sana kokonaan."
+          }
+        },
+        "ex.food-preferences.few-probe": {
+          "feedback": {
+            "correct": {
+              "sv": "Få går med låg räkning här.",
+              "fi": "Få noudattaa alhaista lukua."
+            },
+            "specific": {
+              "lite": {
+                "sv": "Lite är för en mängd här. Skriv ordet för några räknade ägg.",
+                "fi": "Lite on tässä summaa. Kirjoita sana harvoille lasketuille munille."
+              },
+              "många": {
+                "sv": "Räknandet är lågt.",
+                "fi": "Määrä on alhainen."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv bara mängdordet för ett litet antal.",
+            "fi": "Kirjoita vain pientä kappalemäärää ilmaiseva sana."
+          },
+          "cue": {
+            "english": "A new count card has very few eggs. Write just the Swedish quantity word meaning “few”.",
+            "finnish": "Uudessa listassa on vain harvoja kananmunia.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara mängdordet för ett litet antal.",
+            "fi": "Kirjoita vain pientä kappalemäärää ilmaiseva sana."
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.food-preferences.count-and-mass": {
+          "[\"sv-manga-fa1fbb0e\",\"många\",\"many counted items\"]": {
+            "sv": "ett stort antal",
+            "fi": "monta, kun kappaleet voi laskea"
+          },
+          "[\"sv-lite-f690b7ec\",\"lite\",\"a small amount of a substance\"]": {
+            "sv": "en liten mängd",
+            "fi": "vähän jotakin ainetta"
+          },
+          "[\"sv-mycket-47cdbc69\",\"mycket\",\"a large amount of a substance\"]": {
+            "sv": "en stor mängd",
+            "fi": "paljon jotakin ainetta"
+          },
+          "[\"sv-olja-bbae42bd\",\"olja\",\"oil for cooking\"]": {
+            "sv": "matolja",
+            "fi": "ruokaöljy"
+          }
+        }
+      }
+    },
+    "lesson.food-preferences.give-an-opinion": {
+      "title": {
+        "sv": "Säg vad du tycker om maten",
+        "fi": "Kerro mielipiteesi ruoasta"
+      },
+      "objective": {
+        "sv": "Ge ett omdöme om smaken och skilj det från att säga att du gillar en aktivitet.",
+        "fi": "Arvioi ruoan makua ja erota arvio siitä, että kerrot pitäväsi jostakin tekemisestä."
+      },
+      "completion": {
+        "sv": "Du övade på att ge ett omdöme om smaken och skriva en bisats efter tycker att.",
+        "fi": "Harjoittelit ruoan maun arviointia ja sivulauseen kirjoittamista ilmauksen tycker att jälkeen."
+      },
+      "blocks": {
+        "step.food-preferences.taste-and-opinion": {
+          "explanation": {
+            "text": {
+              "sv": "Efter tycker om kan du nämna en sak: tycker om kaffe. En aktivitet uttrycks med att och verbets grundform: tycker om att laga mat. Med tycker att framför du ett omdöme. Bisatsen efter att har ett eget subjekt och ett eget böjt verb. Här säger vi maten är god och ris är gott. Stark beskriver kryddstark mat.",
+              "fi": "Tycker om voi saada jatkokseen asian, josta pidät: tycker om kaffe. Kun pidät tekemisestä, käytä att-sanaa ja verbin perusmuotoa: tycker om att laga mat. Ilmauksella tycker att kerrot mielipiteen. Tässä att aloittaa sivulauseen, jossa on oma subjekti ja taipuva verbi. Maten saa adjektiivin god, ja ris saa muodon gott. Stark tarkoittaa tässä mausteisen tulista."
+            }
+          },
+          "example-jag-tycker-om-kaffe": {
+            "translation": {
+              "sv": "Jag gillar kaffe.",
+              "fi": "Pidän kahvista."
+            }
+          },
+          "example-jag-tycker-om-att-laga-mat": {
+            "translation": {
+              "sv": "Jag gillar matlagning.",
+              "fi": "Pidän ruoanlaitosta."
+            }
+          },
+          "example-jag-tycker-att-maten-ar-god": {
+            "translation": {
+              "sv": "Jag tycker maten smakar gott.",
+              "fi": "Minusta ruoka maistuu hyvältä."
+            }
+          },
+          "example-ris-ar-gott": {
+            "translation": {
+              "sv": "Ris smakar gott.",
+              "fi": "Riisi maistuu hyvältä."
+            }
+          },
+          "example-maten-ar-stark": {
+            "translation": {
+              "sv": "Maten är kryddig.",
+              "fi": "Ruoka on tulista."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.food-preferences.taste-speaker": {
+          "feedback": {
+            "correct": {
+              "sv": "Mira säger att maten är kryddig.",
+              "fi": "Miran mukaan ruoka on mausteista."
+            },
+            "notSure": {
+              "sv": "Mira säger att maten är kryddig.",
+              "fi": "Miran mukaan ruoka on mausteista."
+            },
+            "specific": {
+              "a": {
+                "sv": "Lo säger vilken aktivitet de gillar.",
+                "fi": "Lo kertoo, mistä toiminnasta he pitävät."
+              },
+              "c": {
+                "sv": "Endast en talare beskriver smaken.",
+                "fi": "Vain yksi puhuja kuvailee makua."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Vem bedömer själva maten?",
+            "fi": "Kuka arvioi itse ruoan?"
+          },
+          "choices": {
+            "c": {
+              "sv": "Båda",
+              "fi": "Molemmat"
+            }
+          }
+        },
+        "ex.food-preferences.taste-subject": {
+          "feedback": {
+            "correct": {
+              "sv": "Maten är vad det handlar om.",
+              "fi": "Maten on se osa, josta Attin jälkeen on kyse."
+            },
+            "notSure": {
+              "sv": "Maten är vad det handlar om.",
+              "fi": "Maten on se osa, josta Attin jälkeen on kyse."
+            },
+            "specific": {
+              "a": {
+                "sv": "Jaga identifierar den person som avkunnar domen.",
+                "fi": "Jag tunnistaa tuomion antavan henkilön."
+              },
+              "c": {
+                "sv": "Gud beskriver paret.",
+                "fi": "Jumala kuvailee puolisoa."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Vad handlar delen om efter att ha fått veta?",
+            "fi": "Mikä on kohdan aihe att jälkeen?"
+          }
+        },
+        "ex.food-preferences.taste-build": {
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Bygg omdömet med brickorna.",
+            "fi": "Muodosta arvio laatoista."
+          },
+          "cue": {
+            "english": "Build the judgement that the rice tastes good.",
+            "finnish": "Riisi maistuu hyvältä.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Bygg omdömet med brickorna.",
+            "fi": "Muodosta arvio laatoista."
+          }
+        },
+        "ex.food-preferences.taste-good": {
+          "feedback": {
+            "correct": {
+              "sv": "Gud passar till matten.",
+              "fi": "Jumala sopii puolisolle."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv bara det adjektiv som fattas.",
+            "fi": "Kirjoita vain puuttuva adjektiivi."
+          },
+          "cue": {
+            "english": "Describe a food’s good taste in the short line “Maten är ___”. Write just the missing word.",
+            "finnish": "Ruoka maistuu hyvältä. Täydennä Maten är ___.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara det adjektiv som fattas.",
+            "fi": "Kirjoita vain puuttuva adjektiivi."
+          }
+        },
+        "ex.food-preferences.taste-good-neuter": {
+          "feedback": {
+            "correct": {
+              "sv": "Gott passar till neutronordet.",
+              "fi": "Gott sopii neutrisanaan roset."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv bara adjektivet i rätt form.",
+            "fi": "Kirjoita pelkkä adjektiivi oikeassa muodossa."
+          },
+          "cue": {
+            "english": "Describe the rice’s good taste in “Riset är ___”. Write just the missing word.",
+            "finnish": "Riisi maistuu hyvältä. Täydennä Riset är ___.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara adjektivet i rätt form.",
+            "fi": "Kirjoita pelkkä adjektiivi oikeassa muodossa."
+          }
+        },
+        "ex.food-preferences.taste-message": {
+          "feedback": {
+            "correct": {
+              "sv": "Budskapet förmedlar en positiv bedömning av maten.",
+              "fi": "Viestissä kerrotaan positiivisesta arviosta ruoasta."
+            },
+            "specific": {
+              "Jag tycker om att laga mat.": {
+                "sv": "Berätta för din vän om matens smak.",
+                "fi": "Kerro ystävällesi ruoan mausta."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv ett kort omdöme om maten.",
+            "fi": "Kirjoita ruoasta lyhyt arvio."
+          },
+          "cue": {
+            "english": "You tried a different meal and thought the food tasted good. Write a brief Swedish message about the food.",
+            "finnish": "Maistoit toista ateriaa ja pidit ruoan mausta.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ett kort omdöme om maten.",
+            "fi": "Kirjoita ruoasta lyhyt arvio."
+          }
+        },
+        "ex.food-preferences.spicy-probe": {
+          "feedback": {
+            "correct": {
+              "sv": "Tycker att följas av subjektet och verbet i livsmedelsbedömningen.",
+              "fi": "Tycker att seuraa ruokatuomion aihetta ja verbiä."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Använd mönstret för en bisats som uttrycker ett omdöme.",
+            "fi": "Käytä arvioivan sivulauseen mallia."
+          },
+          "cue": {
+            "english": "You get a new meal. Say “I think the food is spicy” in Swedish. Use the opinion clause pattern.",
+            "finnish": "Saat uuden aterian. Olet sitä mieltä, että ruoka on tulista.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Använd mönstret för en bisats som uttrycker ett omdöme.",
+            "fi": "Käytä arvioivan sivulauseen mallia."
+          }
+        },
+        "ex.food-preferences.spicy-word": {
+          "feedback": {
+            "correct": {
+              "sv": "Stark beskriver smaken här.",
+              "fi": "Stark kuvailee makua tässä."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv bara adjektivet som saknas.",
+            "fi": "Kirjoita vain puuttuva adjektiivi."
+          },
+          "cue": {
+            "english": "Write just the Swedish word for “spicy” in the line “Maten är ___”.",
+            "finnish": "Tulinen. Täydennä Maten är ___.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara adjektivet som saknas.",
+            "fi": "Kirjoita vain puuttuva adjektiivi."
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.food-preferences.taste-and-opinion": {
+          "[\"sv-god-51edf15e\",\"god\",\"pleasant tasting\"]": {
+            "sv": "som smakar gott",
+            "fi": "hyvänmakuinen"
+          },
+          "[\"sv-god-51edf15e\",\"gott\",\"pleasant tasting\"]": {
+            "sv": "som smakar gott",
+            "fi": "hyvänmakuinen"
+          },
+          "[\"sv-stark-3a3f7a3c\",\"stark\",\"spicy in taste\"]": {
+            "sv": "kryddstark",
+            "fi": "tulinen"
+          },
+          "[\"sv-tycka-627a647b\",\"tycker att\",\"express an opinion in tycker att plus a clause\"]": {
+            "sv": "framföra ett omdöme med tycker att och en bisats",
+            "fi": "esittää mielipide rakenteella tycker att ja sivulause"
+          }
+        }
+      }
+    },
+    "lesson.food-preferences.check-a-belief": {
+      "title": {
+        "sv": "Berätta vad du tror att någon äter",
+        "fi": "Kerro, mitä arvelet toisen syövän"
+      },
+      "objective": {
+        "sv": "Berätta vad någon tror om maten och skilj det från ett bekräftat besked.",
+        "fi": "Kerro ruoka-arvelusta ja erota se vahvistetusta tiedosta."
+      },
+      "completion": {
+        "sv": "Du övade på att skilja en förmodan om någons matvanor från ett bekräftat besked.",
+        "fi": "Harjoittelit erottamaan ruokailutapoja koskevan arvelun vahvistetusta tiedosta."
+      },
+      "blocks": {
+        "step.food-preferences.belief-and-order": {
+          "explanation": {
+            "text": {
+              "sv": "Med tror uttrycker du vad du tror är sant. Den som nämns efter att kan vara någon annan än den som tror. I huvudsatsen Hon äter inte kött bär äter tempus och inte kommer efter verbet. I den vanliga att-bisatsen här kommer subjektet först, sedan inte och sedan det finita verbet. Äta är infinitiv, äter är presens och kött betyder kött som mat. Fråga personen själv för att få ett säkert besked.",
+              "fi": "Tror ilmaisee, mitä arvelet todeksi. Att-sanan jälkeinen henkilö voi olla eri kuin se, joka arvelee. Päälauseessa Hon äter inte kött taipuva verbi äter tulee ennen kieltosanaa inte. Tässä tavallisessa att-sivulauseessa järjestys on subjekti, inte ja sitten taipuva verbi. Äta on infinitiivi, äter preesens ja kött tarkoittaa lihaa. Varmista asia kysymällä henkilöltä itseltään."
+            }
+          },
+          "example-hon-ater-inte-kott": {
+            "translation": {
+              "sv": "Hon äter inte kött.",
+              "fi": "Hän ei syö lihaa."
+            }
+          },
+          "example-jag-tror-att-hon-inte-ater-kott": {
+            "translation": {
+              "sv": "Jag tror inte att hon äter kött.",
+              "fi": "Luulen, ettei hän syö lihaa."
+            }
+          },
+          "example-lo-vill-ata-ris": {
+            "translation": {
+              "sv": "Lo vill äta ris.",
+              "fi": "Lo haluaa syödä riisiä."
+            }
+          },
+          "example-ater-du-kott": {
+            "translation": {
+              "sv": "Äter du kött?",
+              "fi": "Syötkö lihaa?"
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.food-preferences.belief-source": {
+          "feedback": {
+            "correct": {
+              "sv": "Kim talar om sina egna önskemål. Mira uttrycker en tro.",
+              "fi": "Kim puhuu omasta mieltymyksestään. Mira ilmaisee uskovansa."
+            },
+            "notSure": {
+              "sv": "Kim talar om sina egna önskemål. Mira uttrycker en tro.",
+              "fi": "Kim puhuu omasta mieltymyksestään. Mira ilmaisee uskovansa."
+            },
+            "specific": {
+              "a": {
+                "sv": "Tror introducerar en tro om Lo.",
+                "fi": "Tror esittelee uskomuksen Losta."
+              },
+              "c": {
+                "sv": "Nej, det har han inte sagt i detta budskap.",
+                "fi": "Lo ei ole puhunut tässä vaihdossa."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Vilket uttalande ger en diet fakta direkt från den berörda personen?",
+            "fi": "Mikä lausunto antaa dieettifaktan suoraan asianomaiselle henkilölle?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Vad Mira tror om Lo",
+              "fi": "Miran arvaus Losta"
+            },
+            "b": {
+              "sv": "Kims besked om sig själv",
+              "fi": "Kimin tieto omista ruokailutavoistaan"
+            },
+            "c": {
+              "sv": "Båda påståendena",
+              "fi": "Molemmat väitteet"
+            }
+          }
+        },
+        "ex.food-preferences.belief-main-build": {
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Bygg en huvudsats.",
+            "fi": "Muodosta päälause."
+          },
+          "cue": {
+            "english": "Build “Noor does not eat meat” as a main clause.",
+            "finnish": "Noor ei syö lihaa.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Bygg en huvudsats.",
+            "fi": "Muodosta päälause."
+          }
+        },
+        "ex.food-preferences.belief-embedded-build": {
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Bygg meningen. Sätt inte i Noors bisats.",
+            "fi": "Muodosta lause. Sijoita inte Nooria koskevaan sivulauseeseen."
+          },
+          "cue": {
+            "english": "Build “Lo thinks Noor does not eat meat”. Put inte inside Noor’s clause.",
+            "finnish": "Lo arvelee, ettei Noor syö lihaa.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Bygg meningen. Sätt inte i Noors bisats.",
+            "fi": "Muodosta lause. Sijoita inte Nooria koskevaan sivulauseeseen."
+          }
+        },
+        "ex.food-preferences.belief-verb": {
+          "feedback": {
+            "correct": {
+              "sv": "Tror markerar en tro.",
+              "fi": "Kauhu on merkki uskosta."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv bara verbet i presens.",
+            "fi": "Kirjoita vain verbi preesensissä."
+          },
+          "cue": {
+            "english": "Write just the present-tense verb meaning “think” in the sense of supposing a fact.",
+            "finnish": "Arvella jonkin olevan totta.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara verbet i presens.",
+            "fi": "Kirjoita vain verbi preesensissä."
+          }
+        },
+        "ex.food-preferences.meat-word": {
+          "feedback": {
+            "correct": {
+              "sv": "Kött betyder kött här.",
+              "fi": "Kött tarkoittaa täällä lihaa."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv bara det svenska ordet.",
+            "fi": "Kirjoita pelkkä ruotsinkielinen sana."
+          },
+          "cue": {
+            "english": "Write the Swedish food word for “meat”.",
+            "finnish": "Liha ruokana.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv bara det svenska ordet.",
+            "fi": "Kirjoita pelkkä ruotsinkielinen sana."
+          }
+        },
+        "ex.food-preferences.eat-base": {
+          "feedback": {
+            "correct": {
+              "sv": "Basformuläret efter vill är äta.",
+              "fi": "Perusmuoto vill jälkeen on äta."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv infinitiven i luckan.",
+            "fi": "Kirjoita aukkoon infinitiivi."
+          },
+          "cue": {
+            "english": "Complete “Lo vill ___ ris” with the base form of “eat”.",
+            "finnish": "Syödä. Täydennä Lo vill ___ ris.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv infinitiven i luckan.",
+            "fi": "Kirjoita aukkoon infinitiivi."
+          }
+        },
+        "ex.food-preferences.belief-fresh": {
+          "feedback": {
+            "correct": {
+              "sv": "Vad någon tror, vem som avses, maten och negationen bedöms var för sig.",
+              "fi": "Arvelu, henkilöt, ruoka ja kielto arvioidaan erikseen."
+            },
+            "specific": {
+              "Kim tror att Lo äter inte ris.": {
+                "sv": "Det framgår vad personen tror. Sätt inte före äter i bisatsen efter att.",
+                "fi": "Arvelu käy ilmi. Sijoita att-sivulauseessa inte ennen verbiä äter."
+              },
+              "Kim tror att Lo äter ris.": {
+                "sv": "Detta uttrycker en tro på att personen äter ris. Uttryck negativa.",
+                "fi": "Tämä on osoitus uskosta, jonka mukaan ihminen syö riisiä."
+              },
+              "Lo äter inte ris.": {
+                "sv": "Här framstår matvanan som ett faktum. Säg vem som tror att det är så.",
+                "fi": "Tässä ruokailutapa esitetään varmana tietona. Kerro, kuka arvelee näin."
+              },
+              "Lo tror att Kim inte äter ris.": {
+                "sv": "Personerna har bytt roller. Håll isär vem som tror och vem som äter.",
+                "fi": "Henkilöiden roolit vaihtuivat. Erota toisistaan arveleva ja syövä henkilö."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Skriv vad Kim tror i tredje person.",
+            "fi": "Kerro kolmannessa persoonassa, mitä Kim arvelee."
+          },
+          "cue": {
+            "english": "English fact card. Kim thinks Lo does not eat rice. Lo has not confirmed this. Write Kim’s belief in the third person.",
+            "finnish": "Kim arvelee, ettei Lo syö riisiä. Lo ei ole vahvistanut asiaa.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv vad Kim tror i tredje person.",
+            "fi": "Kerro kolmannessa persoonassa, mitä Kim arvelee."
+          }
+        },
+        "ex.food-preferences.ask-for-confirmation": {
+          "feedback": {
+            "correct": {
+              "sv": "Detta frågar Lo direkt om kött.",
+              "fi": "Tämä kysyy suoraan Lolta lihasta."
+            },
+            "specific": {
+              "Lo äter inte kött.": {
+                "sv": "Ställ en direkt fråga till Lo.",
+                "fi": "Kysy Lolta suora kysymys."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Ställ en direkt fråga till Lo.",
+            "fi": "Kysy suoraan Lolta."
+          },
+          "cue": {
+            "english": "You are now speaking to Lo about a different food. Ask directly whether Lo eats meat.",
+            "finnish": "Puhut nyt Lon kanssa toisesta ruoasta. Kysy Lolta suoraan, syökö hän lihaa.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Ställ en direkt fråga till Lo.",
+            "fi": "Kysy suoraan Lolta."
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.food-preferences.belief-and-order": {
+          "[\"sv-tro-9c29dee8\",\"tror\",\"suppose a fact\"]": {
+            "sv": "tro att något stämmer",
+            "fi": "arvella jotakin todeksi"
+          },
+          "[\"sv-ata-18777a45\",\"äta\",\"eat food\"]": {
+            "sv": "äta",
+            "fi": "syödä"
+          },
+          "[\"sv-ata-18777a45\",\"äter\",\"eat food\"]": {
+            "sv": "äta",
+            "fi": "syödä"
+          },
+          "[\"sv-kott-431e79a7\",\"kött\",\"meat as food\"]": {
+            "sv": "kött som livsmedel",
+            "fi": "liha"
+          }
+        }
+      }
+    },
+    "lesson.food-preferences.agree-on-a-shopping-list": {
+      "title": {
+        "sv": "Kom överens om en inköpslista",
+        "fi": "Sopikaa ostoslistasta"
+      },
+      "objective": {
+        "sv": "Välj passande mängder och meddela vad som behöver köpas och undvikas.",
+        "fi": "Valitse sopivat määrät ja kerro, mitä ostetaan ja mitä jätetään pois."
+      },
+      "completion": {
+        "sv": "Du övade på att välja vad som ska köpas och meddela inköpslistan.",
+        "fi": "Harjoittelit ostosten valitsemista ja ostoslistan välittämistä."
+      },
+      "blocks": {},
+      "exercises": {
+        "ex.food-preferences.shopping-warmup": {
+          "feedback": {
+            "correct": {
+              "sv": "Stark beskriver smaken. Morötter namnger morötter.",
+              "fi": "Stark kuvailee makua. Morötter nimeää porkkanat."
+            },
+            "notSure": {
+              "sv": "Stark beskriver smaken. Morötter namnger morötter.",
+              "fi": "Stark kuvailee makua. Morötter nimeää porkkanat."
+            },
+            "specific": {
+              "b": {
+                "sv": "Stark beskriver kryddig smak.",
+                "fi": "Stark kuvaa mausteista makua."
+              },
+              "c": {
+                "sv": "Etiketten nämner morötter.",
+                "fi": "Etiketissä mainitaan porkkanat."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Vilken beskrivning passar den här separata brickan?",
+            "fi": "Mikä kuvaus sopii tähän erilliseen tarjottimeen?"
+          },
+          "choices": {
+            "a": {
+              "sv": "Maten är stark och det finns morötter",
+              "fi": "Ruoka on tulista ja porkkanoita on saatavilla"
+            },
+            "b": {
+              "sv": "Maten är kall och det finns olja",
+              "fi": "Ruoka on kylmää ja öljyä on saatavilla"
+            },
+            "c": {
+              "sv": "Det finns ägg men inga morötter",
+              "fi": "Kananmunia on, porkkanoita ei"
+            }
+          }
+        },
+        "ex.food-preferences.shopping-warmup-build": {
+          "feedback": {
+            "correct": {
+              "sv": "Denna sekvens uttrycker det avsedda meddelandet.",
+              "fi": "Tämä sekvenssi ilmaisee aiotun viestin."
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Bygg ett besked med brickorna.",
+            "fi": "Muodosta viesti laatoista."
+          },
+          "cue": {
+            "english": "Warm-up. Build a message saying there is plenty of oil for the food.",
+            "finnish": "Ruokaan on runsaasti öljyä.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Bygg ett besked med brickorna.",
+            "fi": "Muodosta viesti laatoista."
+          }
+        },
+        "ex.food-preferences.meal-primary-select": {
+          "feedback": {
+            "correct": {
+              "sv": "Mängden stämmer med planen och listan tar hänsyn till det som har bekräftats.",
+              "fi": "Määrä sopii suunnitelmaan ja lista huomioi vahvistetun ruokatoiveen."
+            },
+            "notSure": {
+              "sv": "Mängden stämmer med planen och listan tar hänsyn till det som har bekräftats.",
+              "fi": "Määrä sopii suunnitelmaan ja lista huomioi vahvistetun ruokatoiveen."
+            },
+            "specific": {
+              "b": {
+                "sv": "Ni behöver sex ägg och har två. Lägg till fyra.",
+                "fi": "Tarvitsette kuusi kananmunaa, ja teillä on kaksi. Lisää neljä."
+              },
+              "c": {
+                "sv": "Lo bekräftade att hen inte äter kött.",
+                "fi": "Lo vahvisti, ettei syö lihaa."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Vilken lista passar planen och den bekräftade preferensen?",
+            "fi": "Mikä ostoslista sopii suunnitelmaan ja vahvistettuun mieltymykseen?"
+          },
+          "stimulus": {
+            "sv": "Mat till gruppen\nVi behöver sex ägg. Det finns två ägg hemma. Det finns mycket ris.\nLo bekräftar (bekräftar): Jag äter inte kött.",
+            "fi": "Mat till gruppen\nVi behöver sex ägg. Det finns två ägg hemma. Det finns mycket ris.\nLo bekräftar (vahvistaa): Jag äter inte kött."
+          },
+          "choices": {
+            "a": {
+              "sv": "Fyra ägg. Inget kött.",
+              "fi": "Neljä kananmunaa. Ei lihaa."
+            },
+            "b": {
+              "sv": "Två ägg. Inget kött.",
+              "fi": "Kaksi kananmunaa. Ei lihaa."
+            },
+            "c": {
+              "sv": "Fyra ägg och kött.",
+              "fi": "Neljä kananmunaa ja lihaa."
+            }
+          }
+        },
+        "ex.food-preferences.meal-primary-write": {
+          "feedback": {
+            "correct": {
+              "sv": "Mängden och det som ska utelämnas bedöms var för sig.",
+              "fi": "Määrä ja pois jätettävä ainesosa arvioidaan erikseen."
+            },
+            "specific": {
+              "Vi ska köpa fyra ägg.": {
+                "sv": "Mängden stämmer. Säg också vad ni ska lämna bort enligt det bekräftade beskedet.",
+                "fi": "Määrä on oikein. Kerro myös, mitä jätetään pois vahvistetun tiedon perusteella."
+              },
+              "Vi behöver fyra ägg.": {
+                "sv": "Mängden stämmer. Säg också vad ni ska lämna bort enligt det bekräftade beskedet.",
+                "fi": "Määrä on oikein. Kerro myös, mitä jätetään pois vahvistetun tiedon perusteella."
+              },
+              "Köp fyra ägg.": {
+                "sv": "Mängden stämmer. Säg också vad ni ska lämna bort enligt det bekräftade beskedet.",
+                "fi": "Määrä on oikein. Kerro myös, mitä jätetään pois vahvistetun tiedon perusteella."
+              },
+              "Fyra ägg.": {
+                "sv": "Mängden stämmer. Säg också vad ni ska lämna bort enligt det bekräftade beskedet.",
+                "fi": "Määrä on oikein. Kerro myös, mitä jätetään pois vahvistetun tiedon perusteella."
+              },
+              "Köp 4 ägg.": {
+                "sv": "Mängden stämmer. Säg också vad ni ska lämna bort enligt det bekräftade beskedet.",
+                "fi": "Määrä on oikein. Kerro myös, mitä jätetään pois vahvistetun tiedon perusteella."
+              },
+              "4 ägg.": {
+                "sv": "Mängden stämmer. Säg också vad ni ska lämna bort enligt det bekräftade beskedet.",
+                "fi": "Määrä on oikein. Kerro myös, mitä jätetään pois vahvistetun tiedon perusteella."
+              },
+              "Lo äter inte kött.": {
+                "sv": "Du angav rätt vad som ska utelämnas. Lägg till hur mycket ni ska köpa.",
+                "fi": "Pois jätettävä ainesosa on oikein. Lisää, kuinka paljon ostetaan."
+              },
+              "Inget kött.": {
+                "sv": "Du angav rätt vad som ska utelämnas. Lägg till hur mycket ni ska köpa.",
+                "fi": "Pois jätettävä ainesosa on oikein. Lisää, kuinka paljon ostetaan."
+              },
+              "Köp inget kött.": {
+                "sv": "Du angav rätt vad som ska utelämnas. Lägg till hur mycket ni ska köpa.",
+                "fi": "Pois jätettävä ainesosa on oikein. Lisää, kuinka paljon ostetaan."
+              },
+              "Vi köper inget kött.": {
+                "sv": "Du angav rätt vad som ska utelämnas. Lägg till hur mycket ni ska köpa.",
+                "fi": "Pois jätettävä ainesosa on oikein. Lisää, kuinka paljon ostetaan."
+              },
+              "Två ägg. Lo äter inte kött.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Två ägg. Inget kött.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Två ägg. Köp inget kött.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Två ägg. Vi köper inget kött.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Sex ägg. Lo äter inte kött.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Sex ägg. Inget kött.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Sex ägg. Köp inget kött.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Sex ägg. Vi köper inget kött.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Vi ska köpa fyra ägg. Köp kött.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Vi ska köpa fyra ägg. Ingen mjölk.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Vi behöver fyra ägg. Köp kött.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Vi behöver fyra ägg. Ingen mjölk.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Köp fyra ägg. Köp kött.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Köp fyra ägg. Ingen mjölk.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Fyra ägg. Köp kött.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Fyra ägg. Ingen mjölk.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Köp 4 ägg. Köp kött.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Köp 4 ägg. Ingen mjölk.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "4 ägg. Köp kött.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "4 ägg. Ingen mjölk.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Berätta för din shoppingpartner på svenska vad du ska köpa och vad du ska utelämna. Två korta meningar fungerar.",
+            "fi": "Kerro ruotsalaiselle ostoskumppanillesi, mitä ostat ja mitä jätät pois. Kaksi lyhyttä lausetta toimii."
+          },
+          "stimulus": {
+            "sv": "Lägg till fyra ägg. Lo äter inte kött. Ni har tillräckligt med ris.",
+            "fi": "Lisää neljä kananmunaa. Lo ei syö lihaa. Teillä on riittävästi riisiä."
+          }
+        },
+        "ex.food-preferences.meal-primary-probe": {
+          "feedback": {
+            "correct": {
+              "sv": "Vad någon tror, vem som avses, maten och negationen bedöms var för sig.",
+              "fi": "Arvelu, henkilöt, ruoka ja kielto arvioidaan erikseen."
+            },
+            "specific": {
+              "Jag tror att Noor äter inte bröd.": {
+                "sv": "Det framgår vad personen tror. Sätt inte före äter i bisatsen efter att.",
+                "fi": "Arvelu käy ilmi. Sijoita att-sivulauseessa inte ennen verbiä äter."
+              },
+              "Jag tror att Noor äter bröd.": {
+                "sv": "Här står det att du tror att personen äter bröd. Uttryck den motsatta, nekande innebörden.",
+                "fi": "Tässä arvelet henkilön syövän leipää. Ilmaise päinvastainen asia kieltomuodossa."
+              },
+              "Noor äter inte bröd.": {
+                "sv": "Här framstår matvanan som ett faktum. Säg vem som tror att det är så.",
+                "fi": "Tässä ruokailutapa esitetään varmana tietona. Kerro, kuka arvelee näin."
+              },
+              "Noor tror att jag inte äter bröd.": {
+                "sv": "Personerna har bytt roller. Håll isär vem som tror och vem som äter.",
+                "fi": "Henkilöiden roolit vaihtuivat. Erota toisistaan arveleva ja syövä henkilö."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Använd en att-bisats och placera negationen i bisatsen.",
+            "fi": "Käytä att-sivulausetta ja sijoita kielto siihen."
+          },
+          "cue": {
+            "english": "Fresh facts. You think Noor does not eat bread. This is your belief. Write it in Swedish using a clause with att, with the negative inside that clause.",
+            "finnish": "Arvelet, ettei Noor syö leipää. Tämä on oma arvauksesi.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Använd en att-bisats och placera negationen i bisatsen.",
+            "fi": "Käytä att-sivulausetta ja sijoita kielto siihen."
+          }
+        },
+        "ex.food-preferences.meal-parallel-select": {
+          "feedback": {
+            "correct": {
+              "sv": "Mängden stämmer med planen och listan tar hänsyn till det som har bekräftats.",
+              "fi": "Määrä sopii suunnitelmaan ja lista huomioi vahvistetun ruokatoiveen."
+            },
+            "notSure": {
+              "sv": "Mängden stämmer med planen och listan tar hänsyn till det som har bekräftats.",
+              "fi": "Määrä sopii suunnitelmaan ja lista huomioi vahvistetun ruokatoiveen."
+            },
+            "specific": {
+              "a": {
+                "sv": "Mira bekräftade att hon inte dricker mjölk.",
+                "fi": "Mira vahvisti, ettei juo maitoa."
+              },
+              "b": {
+                "sv": "Planen anger en liten mängd ris.",
+                "fi": "Suunnitelmassa tarvitaan pieni määrä riisiä."
+              }
+            },
+            "other": {
+              "sv": "Kontrollera uppgifterna i källan och jämför med modellsvar.",
+              "fi": "Tarkista lähteen tiedot ja vertaa mallivastaukseen."
+            }
+          },
+          "instruction": {
+            "sv": "Vilken lista passar planen och den bekräftade preferensen?",
+            "fi": "Mikä ostoslista sopii suunnitelmaan ja vahvistettuun mieltymykseen?"
+          },
+          "stimulus": {
+            "sv": "Mat till gruppen\nVi behöver inga fler ägg. Det finns lite ris kvar. Vi behöver en liten portion till maten (en liten portion).\nMira bekräftar (bekräftar): Jag dricker inte mjölk.",
+            "fi": "Mat till gruppen\nVi behöver inga fler ägg. Det finns lite ris kvar. Vi behöver en liten portion till maten (yksi pieni annos).\nMira bekräftar (vahvistaa): Jag dricker inte mjölk."
+          },
+          "choices": {
+            "a": {
+              "sv": "Lite ris och mjölk.",
+              "fi": "Hieman riisiä ja maitoa."
+            },
+            "b": {
+              "sv": "Mycket ris. Ingen mjölk.",
+              "fi": "Paljon riisiä. Ei maitoa."
+            },
+            "c": {
+              "sv": "Lite ris. Ingen mjölk.",
+              "fi": "Hieman riisiä. Ei maitoa."
+            }
+          }
+        },
+        "ex.food-preferences.meal-parallel-write": {
+          "feedback": {
+            "correct": {
+              "sv": "Mängden och det som ska utelämnas bedöms var för sig.",
+              "fi": "Määrä ja pois jätettävä ainesosa arvioidaan erikseen."
+            },
+            "specific": {
+              "Vi ska köpa lite ris.": {
+                "sv": "Mängden stämmer. Säg också vad ni ska lämna bort enligt det bekräftade beskedet.",
+                "fi": "Määrä on oikein. Kerro myös, mitä jätetään pois vahvistetun tiedon perusteella."
+              },
+              "Vi behöver lite ris.": {
+                "sv": "Mängden stämmer. Säg också vad ni ska lämna bort enligt det bekräftade beskedet.",
+                "fi": "Määrä on oikein. Kerro myös, mitä jätetään pois vahvistetun tiedon perusteella."
+              },
+              "Köp lite ris.": {
+                "sv": "Mängden stämmer. Säg också vad ni ska lämna bort enligt det bekräftade beskedet.",
+                "fi": "Määrä on oikein. Kerro myös, mitä jätetään pois vahvistetun tiedon perusteella."
+              },
+              "Lite ris.": {
+                "sv": "Mängden stämmer. Säg också vad ni ska lämna bort enligt det bekräftade beskedet.",
+                "fi": "Määrä on oikein. Kerro myös, mitä jätetään pois vahvistetun tiedon perusteella."
+              },
+              "Ingen mjölk.": {
+                "sv": "Du angav rätt vad som ska utelämnas. Lägg till hur mycket ni ska köpa.",
+                "fi": "Pois jätettävä ainesosa on oikein. Lisää, kuinka paljon ostetaan."
+              },
+              "Köp ingen mjölk.": {
+                "sv": "Du angav rätt vad som ska utelämnas. Lägg till hur mycket ni ska köpa.",
+                "fi": "Pois jätettävä ainesosa on oikein. Lisää, kuinka paljon ostetaan."
+              },
+              "Vi köper ingen mjölk.": {
+                "sv": "Du angav rätt vad som ska utelämnas. Lägg till hur mycket ni ska köpa.",
+                "fi": "Pois jätettävä ainesosa on oikein. Lisää, kuinka paljon ostetaan."
+              },
+              "Mira dricker inte mjölk.": {
+                "sv": "Du angav rätt vad som ska utelämnas. Lägg till hur mycket ni ska köpa.",
+                "fi": "Pois jätettävä ainesosa on oikein. Lisää, kuinka paljon ostetaan."
+              },
+              "Mycket ris. Ingen mjölk.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Mycket ris. Köp ingen mjölk.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Mycket ris. Vi köper ingen mjölk.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Mycket ris. Mira dricker inte mjölk.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Köp fler ägg. Ingen mjölk.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Köp fler ägg. Köp ingen mjölk.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Köp fler ägg. Vi köper ingen mjölk.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Köp fler ägg. Mira dricker inte mjölk.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Vi ska köpa lite ris. Köp mjölk.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Vi ska köpa lite ris. Inget kött.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Vi behöver lite ris. Köp mjölk.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Vi behöver lite ris. Inget kött.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Köp lite ris. Köp mjölk.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Köp lite ris. Inget kött.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Lite ris. Köp mjölk.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              },
+              "Lite ris. Inget kött.": {
+                "sv": "Kontrollera både mängden och vad ni ska lämna bort enligt beskedet.",
+                "fi": "Tarkista erikseen määrä ja vahvistettu tieto siitä, mitä jätetään pois."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Berätta för din shoppingpartner på svenska vad du ska köpa och vad du ska utelämna. Två korta meningar fungerar.",
+            "fi": "Kerro ruotsalaiselle ostoskumppanillesi, mitä ostat ja mitä jätät pois. Kaksi lyhyttä lausetta toimii."
+          },
+          "stimulus": {
+            "sv": "Köp lite ris. Köp ingen mjölk. Det behövs inga fler ägg.",
+            "fi": "Osta vähän riisiä. Älä osta maitoa. Kananmunia ei tarvita lisää."
+          }
+        },
+        "ex.food-preferences.meal-parallel-probe": {
+          "feedback": {
+            "correct": {
+              "sv": "Vad någon tror, vem som avses, maten och negationen bedöms var för sig.",
+              "fi": "Arvelu, henkilöt, ruoka ja kielto arvioidaan erikseen."
+            },
+            "specific": {
+              "Jag tror att Kim äter inte ägg.": {
+                "sv": "Det framgår vad personen tror. Sätt inte före äter i bisatsen efter att.",
+                "fi": "Arvelu käy ilmi. Sijoita att-sivulauseessa inte ennen verbiä äter."
+              },
+              "Jag tror att Kim äter ägg.": {
+                "sv": "Här står det att du tror att personen äter ägg. Uttryck den motsatta, nekande innebörden.",
+                "fi": "Tässä arvelet henkilön syövän kananmunia. Ilmaise päinvastainen asia kieltomuodossa."
+              },
+              "Kim äter inte ägg.": {
+                "sv": "Här framstår matvanan som ett faktum. Säg vem som tror att det är så.",
+                "fi": "Tässä ruokailutapa esitetään varmana tietona. Kerro, kuka arvelee näin."
+              },
+              "Kim tror att jag inte äter ägg.": {
+                "sv": "Personerna har bytt roller. Håll isär vem som tror och vem som äter.",
+                "fi": "Henkilöiden roolit vaihtuivat. Erota toisistaan arveleva ja syövä henkilö."
+              }
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de bedömda svaren. Jämför med modellsvar och försök igen eller gå vidare.",
+              "fi": "Vastausta ei ole arvioitujen vastausten joukossa. Vertaa mallivastaukseen ja yritä uudelleen tai jatka."
+            }
+          },
+          "instruction": {
+            "sv": "Använd en att-bisats och placera negationen i bisatsen.",
+            "fi": "Käytä att-sivulausetta ja sijoita kielto siihen."
+          },
+          "cue": {
+            "english": "Fresh facts. You think Kim does not eat eggs. This is your belief. Write it in Swedish using a clause with att, with the negative inside that clause.",
+            "finnish": "Arvelet, ettei Kim syö kananmunia. Tämä on oma arvauksesi.",
+            "instructionEnglish": "Use the cue to respond in Swedish."
+          },
+          "cueInstruction": {
+            "sv": "Använd en att-bisats och placera negationen i bisatsen.",
+            "fi": "Käytä att-sivulausetta ja sijoita kielto siihen."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.food-preferences.meal-checkpoint": {
+          "heading": {
+            "sv": "Kom överens om en inköpslista",
+            "fi": "Sopikaa ostoslistasta"
+          },
+          "instruction": {
+            "sv": "Läs vad som finns hemma och vad personen har bekräftat. Skriv sedan ett kort meddelande och gör en separat grammatikuppgift.",
+            "fi": "Lue ensin varastotiedot ja vahvistettu ruokatoive. Lähetä lyhyt viesti ja tee sitten erillinen kielioppitehtävä."
+          },
+          "routes": {
+            "meal-plan-primary": {
+              "sv": "Ägg till Los grupp",
+              "fi": "Kananmunat Lon ryhmälle"
+            },
+            "meal-plan-parallel": {
+              "sv": "Ris till Miras grupp",
+              "fi": "Riisi Miran ryhmälle"
+            }
+          },
+          "repairs": {
+            "ex.food-preferences.meal-primary-write": {
+              "sv": "Lägg till fyra ägg. Lo äter inte kött. Ni har tillräckligt med ris.",
+              "fi": "Lisää neljä kananmunaa. Lo ei syö lihaa. Teillä on riittävästi riisiä."
+            },
+            "ex.food-preferences.meal-parallel-write": {
+              "sv": "Köp lite ris. Köp ingen mjölk. Det behövs inga fler ägg.",
+              "fi": "Osta vähän riisiä. Älä osta maitoa. Kananmunia ei tarvita lisää."
+            }
+          },
+          "repairLabels": {
+            "ex.food-preferences.meal-primary-write": {
+              "sv": "den korrigerade inköpslistan",
+              "fi": "korjattu ostoslista"
+            },
+            "ex.food-preferences.meal-parallel-write": {
+              "sv": "den korrigerade inköpslistan",
+              "fi": "korjattu ostoslista"
+            }
+          }
+        }
+      },
+      "senses": {}
+    }
+  },
+  "references": {}
+}

@@ -71,7 +71,12 @@ export function inspectCourse(db: Reader) {
     );
     const cp = checkpointSchema.parse(JSON.parse(a.checkpoint));
     if (cp.foundationsCounterpart) {
-      const cueStage = cp.foundationsCounterpart === 'fi-v1' ? 'stage.a1-foundations' : 'stage.a1-everyday';
+      const cueStage = {
+        'fi-v1': 'stage.a1-foundations',
+        'extension-fi-v1': 'stage.a1-everyday',
+        'confidence-fi-v1': 'stage.a2-confidence',
+        'confidence-en-v1': 'stage.a2-confidence',
+      }[cp.foundationsCounterpart];
       check(a.languageId === 'sv' && unit.stageId === cueStage);
     }
     check(lesson.prerequisites.every((id) => previousCompletions.has(a.courseId + '/' + id)));

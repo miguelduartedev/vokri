@@ -1,9 +1,13 @@
-import { normalizeResponse, type Exercise } from '../domain/course/interaction';
+import { type Exercise } from '../domain/course/interaction';
 import type { EvidenceRow, ProgressPresentation } from '../domain/course/progress';
 import { translator } from './messages';
 import type { CourseUnit } from '../domain/course/schema';
 import type { Reference } from '../domain/course/references';
 import type { AppLocale } from './locale';
+import foodPreferences from './course/sv-food-and-preferences.json';
+import restaurantRequests from './course/sv-at-the-restaurant.json';
+import workingDay from './course/sv-work-and-professions.json';
+import workHistory from './course/sv-talking-about-the-past-at-work.json';
 import occasions from './course/sv-holidays-and-traditions.json';
 import studyPlans from './course/sv-study-and-work-plans.json';
 import smallTalk from './course/sv-small-talk-and-personal-belongings.json';
@@ -38,6 +42,7 @@ type ExerciseCopy = {
   instruction: Copy;
   hint?: Copy;
   choices?: LocalCopy;
+  legacyChoiceIds?: readonly string[];
   stimulus?: Copy;
   preserve?: Copy;
   cueInstruction?: Copy;
@@ -94,6 +99,10 @@ const extensionUnits: Readonly<Record<string, UnitCopy | undefined>> = {
 export const authoredUnits: Readonly<Record<string, UnitCopy | undefined>> = {
   ...foundationsUnits,
   ...extensionUnits,
+  'unit.food-preferences': foodPreferences,
+  'unit.restaurant-requests': restaurantRequests,
+  'unit.working-day': workingDay,
+  'unit.work-history': workHistory,
   'unit.shared-occasions': occasions,
   'unit.invitation-replies': invitations,
   'unit.small-talk': smallTalk,
@@ -144,10 +153,8 @@ export function authoredPresentation(unit: CourseUnit, locale: AppLocale, counte
   const source = authoredUnits[unit.unitId];
   const lesson = source?.lessons[unit.lesson.id];
   if (!source || !lesson) return;
-  const scopedSwedishA1 = !!(foundationsUnits[unit.unitId] ?? extensionUnits[unit.unitId]);
   return {
     foundations: !!foundationsUnits[unit.unitId],
-    scopedSwedishA1,
     title: pick(locale, lesson.title),
     objective: pick(locale, lesson.objective),
     completion: pick(locale, lesson.completion),
@@ -169,7 +176,7 @@ export function authoredPresentation(unit: CourseUnit, locale: AppLocale, counte
     },
     sense: (stepId: string, wordId: string, form?: string, sense?: string) => pick(counterpart,
       lesson.senses?.[stepId]?.[form && sense ? JSON.stringify([wordId, form, sense]) : wordId] ?? lesson.senses?.[stepId]?.[wordId]),
-    exercise(id: string, cueLocale: AppLocale = 'en') {
+    exercise(id: string, cueLocale: AppLocale = 'en', legacyChoiceLabels = false) {
       const exercise = lesson.exercises[id];
       if (!exercise) return;
       return {
@@ -179,12 +186,16 @@ export function authoredPresentation(unit: CourseUnit, locale: AppLocale, counte
         retainedEnglishCue: exercise.retainedEnglishCue,
         cue: exercise.cue && { text: cueLocale === 'fi' ? exercise.cue.finnish : exercise.cue.english,
           locale: cueLocale === 'fi' ? 'fi' as const : 'en' as const },
-        stimulus: pick(scopedSwedishA1 ? cueLocale : locale, exercise.stimulus),
+        stimulus: pick(cueLocale, exercise.stimulus),
+        stimulusLocale: exercise.stimulus ? cueLocale : undefined,
         preserve: pick(locale, exercise.preserve),
         pair: (id: string, field: 'leftText' | 'rightText' | 'feedback' | 'confirmation' | 'reveal') =>
           pick(field === 'leftText' || field === 'rightText' ? cueLocale : locale, exercise.pairs?.[id]?.[field]),
         hint: pick(locale, exercise.hint),
-        choice: (id: string) => pick(scopedSwedishA1 ? cueLocale : locale, exercise.choices?.[id]),
+        choice: (id: string) => pick(
+          legacyChoiceLabels && exercise.legacyChoiceIds?.includes(id) ? locale : cueLocale,
+          exercise.choices?.[id],
+        ),
         checklist: (id: string) => pick(locale, exercise.checklist?.[id]),
         feedback(kind: keyof ExerciseCopy['feedback'], key?: string) {
           const field = exercise.feedback[kind];
@@ -306,35 +317,22 @@ export function authoredFeedbackFor(unit: CourseUnit, exercise: Exercise, row: P
   const presentation = authoredPresentation(unit, locale, 'en');
   const copy = presentation?.exercise(exercise.id);
   if (!copy) return;
-  const { raw, outcome } = row;
-  if (presentation?.scopedSwedishA1) {
-    if (outcome.pair) {
-      const pair = exercise.kind === 'matching' && exercise.pairs.find(({ id }) => id === outcome.pair?.id);
-      if (pair) {
-        for (const field of ['feedback', 'confirmation', 'reveal'] as const) {
-          if (pair[field] === outcome.feedback) return copy.pair(pair.id, field);
-        }
+  const { outcome } = row;
+  if (outcome.pair) {
+    const pair = exercise.kind === 'matching' && exercise.pairs.find(({ id }) => id === outcome.pair?.id);
+    if (pair) {
+      for (const field of ['feedback', 'confirmation', 'reveal'] as const) {
+        if (pair[field] === outcome.feedback) return copy.pair(pair.id, field);
       }
     }
-    for (const kind of ['correct', 'notSure', 'other'] as const) {
-      if (exercise.feedback[kind] === outcome.feedback) return copy.feedback(kind);
-    }
-    for (const kind of ['specific', 'near', 'contains', 'otherValidForm'] as const) {
-      const key = Object.keys(exercise.feedback[kind] ?? {}).find((id) => exercise.feedback[kind]?.[id] === outcome.feedback);
-      if (key) return copy.feedback(kind, key);
-    }
-    return undefined;
   }
-  if (outcome.classification === 'accepted') return copy.feedback('correct');
-  if (outcome.classification === 'not_sure') return copy.feedback('notSure');
-  if (outcome.classification === 'conflict' && raw !== null) {
-    const key = exercise.kind === 'multiple_choice' ? raw :
-      Object.keys(exercise.feedback.specific).find((key) =>
-        normalizeResponse(key, unit.lesson.normalization) === normalizeResponse(raw, unit.lesson.normalization));
-    const specific = copy.feedback('specific', key);
-    if (specific) return specific;
+  for (const kind of ['correct', 'notSure', 'other'] as const) {
+    if (exercise.feedback[kind] === outcome.feedback) return copy.feedback(kind);
   }
-  return copy.feedback('other');
+  for (const kind of ['specific', 'near', 'contains', 'otherValidForm'] as const) {
+    const key = Object.keys(exercise.feedback[kind] ?? {}).find((id) => exercise.feedback[kind]?.[id] === outcome.feedback);
+    if (key) return copy.feedback(kind, key);
+  }
 }
 
 type ReportRow = { turn: string; dimension?: string; detail: string; label: string; modelOpened: boolean };

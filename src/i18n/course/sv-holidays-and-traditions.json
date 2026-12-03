@@ -79,10 +79,6 @@
       },
       "exercises": {
         "ex.shared-occasions.host-plan": {
-          "instruction": {
-            "sv": "Vilken plan gäller i år?",
-            "fi": "Mikä suunnitelma koskee tätä vuotta?"
-          },
           "feedback": {
             "correct": {
               "sv": "Gården är bokad i år. De går till parken efter maten.",
@@ -107,13 +103,13 @@
               }
             }
           },
+          "instruction": {
+            "sv": "Vilken plan gäller i år?",
+            "fi": "Mikä suunnitelma koskee tätä vuotta?"
+          },
           "choices": {}
         },
         "ex.shared-occasions.build-timing": {
-          "instruction": {
-            "sv": "Berätta för en gäst när firandet börjar.",
-            "fi": "Kerro vieraalle, milloin juhlinta alkaa."
-          },
           "feedback": {
             "correct": {
               "sv": "När kopplar ihop starten med gästernas ankomst.",
@@ -128,13 +124,13 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Berätta för en gäst när firandet börjar.",
+            "fi": "Kerro vieraalle, milloin juhlinta alkaa."
           }
         },
         "ex.shared-occasions.tell-a-friend": {
-          "instruction": {
-            "sv": "Sam är gäst. Be Sam komma klockan tre och berätta att ni äter klockan fyra. Två korta meningar räcker.",
-            "fi": "Sam on vieras. Pyydä Samia tulemaan kolmelta ja kerro, että syötte neljältä. Kaksi lyhyttä virkettä riittää."
-          },
           "feedback": {
             "correct": {
               "sv": "Tre är ankomsttiden och fyra är tiden för maten.",
@@ -149,13 +145,13 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Sam är gäst. Be Sam komma klockan tre och berätta att ni äter klockan fyra. Två korta meningar räcker.",
+            "fi": "Sam on vieras. Pyydä Samia tulemaan kolmelta ja kerro, että syötte neljältä. Kaksi lyhyttä virkettä riittää."
           }
         },
         "ex.shared-occasions.use-temporal-nar": {
-          "instruction": {
-            "sv": "Fakta: måltiden börjar vid Los ankomst. Uttryck sambandet i en mening med en tidsbisats.",
-            "fi": "Kerro, että kaikki syövät Lon saapuessa. Yhdistä tapahtumat ajan sivulauseella."
-          },
           "feedback": {
             "correct": {
               "sv": "Lo är subjekt till kommer i bisatsen.",
@@ -175,12 +171,48 @@
                 "fi": "Ruokailu alkaa Lon saapuessa."
               }
             }
+          },
+          "instruction": {
+            "sv": "Fakta: måltiden börjar vid Los ankomst. Uttryck sambandet i en mening med en tidsbisats.",
+            "fi": "Kerro, että kaikki syövät Lon saapuessa. Yhdistä tapahtumat ajan sivulauseella."
           }
         }
       },
       "checkpoints": {},
       "senses": {
         "step.shared-occasions.invitation-words": {
+          "[\"sv-fest-e6885d4f\",\"en fest\",\"party at a stated place and time\"]": {
+            "sv": "en tillställning som man firar",
+            "fi": "juhla"
+          },
+          "[\"sv-fest-e6885d4f\",\"festen\",\"party at a stated place and time\"]": {
+            "sv": "en tillställning som man firar",
+            "fi": "juhla"
+          },
+          "[\"sv-fira-94b758c5\",\"fira\",\"celebrate an occasion\"]": {
+            "sv": "uppmärksamma något med ett firande",
+            "fi": "juhlia"
+          },
+          "[\"sv-fira-94b758c5\",\"firar\",\"celebrate an occasion\"]": {
+            "sv": "uppmärksamma något med ett firande",
+            "fi": "juhlia"
+          },
+          "[\"sv-gast-30749bee\",\"en gäst\",\"invited guest\"]": {
+            "sv": "en inbjuden person",
+            "fi": "kutsuvieras"
+          },
+          "[\"sv-gast-30749bee\",\"gäster\",\"invited guest\"]": {
+            "sv": "en inbjuden person",
+            "fi": "kutsuvieras"
+          },
+          "[\"sv-tradition-228b469c\",\"en tradition\",\"a custom in a particular group\"]": {
+            "sv": "en sed i en viss grupp",
+            "fi": "perinne"
+          },
+          "[\"sv-sommar-c490612a\",\"sommar\",\"summer as a season\"]": {
+            "sv": "årstiden efter våren",
+            "fi": "kesä"
+          },
           "sv-fest-e6885d4f": {
             "sv": "en tillställning som man firar",
             "fi": "juhla"
@@ -200,6 +232,12 @@
           "sv-sommar-c490612a": {
             "sv": "årstiden efter våren",
             "fi": "kesä"
+          }
+        },
+        "step.shared-occasions.temporal-nar": {
+          "[\"grammar.shared-occasions.temporal-nar\",\"när\",\"A postposed time clause with its own subject.\"]": {
+            "sv": "En tidsklausul med sitt eget ämne.",
+            "fi": "Esitetty aikalauseke ja sen oma aihe."
           }
         }
       }
@@ -249,10 +287,6 @@
       },
       "exercises": {
         "ex.shared-occasions.recognise-the-guest": {
-          "instruction": {
-            "sv": "Vilken gäst kan ta med nyckeln före middagen?",
-            "fi": "Kuka vieraista voi tuoda avaimen ennen illallista?"
-          },
           "feedback": {
             "correct": {
               "sv": "Kim har en nyckel och kan komma före middagen.",
@@ -268,13 +302,13 @@
             },
             "specific": {}
           },
+          "instruction": {
+            "sv": "Vilken gäst kan ta med nyckeln före middagen?",
+            "fi": "Kuka vieraista voi tuoda avaimen ennen illallista?"
+          },
           "choices": {}
         },
         "ex.shared-occasions.build-relative-guest": {
-          "instruction": {
-            "sv": "Peka ut gästen som väntar vid stationen.",
-            "fi": "Tunnista asemalla odottava vieras."
-          },
           "feedback": {
             "correct": {
               "sv": "Som är subjekt till väntar.",
@@ -289,13 +323,13 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Peka ut gästen som väntar vid stationen.",
+            "fi": "Tunnista asemalla odottava vieras."
           }
         },
         "ex.shared-occasions.new-guest": {
-          "instruction": {
-            "sv": "En vän söker gästen som bor vid stationen. Beskriv personen. Använd gästen och en relativ bisats med som som subjekt.",
-            "fi": "Ystävä etsii aseman luona asuvaa vierasta. Kuvaile henkilöä käyttäen sanaa gästen ja sivulausetta, jossa som on subjekti."
-          },
           "feedback": {
             "correct": {
               "sv": "Bisatsen identifierar gästen genom att säga var personen bor.",
@@ -315,12 +349,45 @@
                 "fi": "Käytä tässä som-sanaa subjektina."
               }
             }
+          },
+          "instruction": {
+            "sv": "Beskriv gästen på svenska. Använd en relativ bisats med som som subjekt.",
+            "fi": "Kuvaile vierasta ruotsiksi. Käytä relatiivilausetta, jossa som on subjekti."
+          },
+          "cueInstruction": {
+            "sv": "Beskriv gästen på svenska. Använd en relativ bisats med som som subjekt.",
+            "fi": "Kuvaile vierasta ruotsiksi. Käytä relatiivilausetta, jossa som on subjekti."
+          },
+          "cue": {
+            "english": "A friend is looking for the guest who lives at the station. Describe that guest. Use gästen and a subject-relative clause.",
+            "finnish": "Ystävä etsii vierasta, joka asuu asemalla. Käytä ruotsin sanaa gästen.",
+            "instructionEnglish": "Use the cue to describe the guest in Swedish."
           }
         }
       },
       "checkpoints": {},
       "senses": {
         "step.shared-occasions.guest-words": {
+          "[\"sv-som-10e400c7\",\"som\",\"subject-relative referring to the noun being described\"]": {
+            "sv": "relativt pronomen som syftar på den person man beskriver",
+            "fi": "joka, joka viittaa kuvailtavaan henkilöön"
+          },
+          "[\"sv-trevlig-e2ba95c1\",\"trevligt\",\"pleasant social reaction\"]": {
+            "sv": "ett positivt omdöme om något",
+            "fi": "mukavaa, miellyttävää"
+          },
+          "[\"sv-middag-0cd34d4c\",\"en middag\",\"evening meal\"]": {
+            "sv": "kvällsmåltid",
+            "fi": "illallinen"
+          },
+          "[\"sv-middag-0cd34d4c\",\"middagen\",\"evening meal\"]": {
+            "sv": "kvällsmåltid",
+            "fi": "illallinen"
+          },
+          "[\"sv-bjuda-82ad215c\",\"bjuder\",\"invite or offer in a host note\"]": {
+            "sv": "be någon komma eller erbjuda något",
+            "fi": "kutsua tai tarjota"
+          },
           "sv-som-10e400c7": {
             "sv": "relativt pronomen som syftar på den person man beskriver",
             "fi": "joka, joka viittaa kuvailtavaan henkilöön"
@@ -336,6 +403,12 @@
           "sv-bjuda-82ad215c": {
             "sv": "be någon komma eller erbjuda något",
             "fi": "kutsua tai tarjota"
+          }
+        },
+        "step.shared-occasions.subject-relative-som": {
+          "[\"grammar.shared-occasions.subject-relative-som\",\"som\",\"Som stands for the person described and is the subject of its clause.\"]": {
+            "sv": "Som står för den person som beskrivs och är föremål för dess klausul.",
+            "fi": "Som edustaa kuvattua henkilöä ja on sen lausekkeen kohteena."
           }
         }
       }
@@ -391,10 +464,6 @@
       },
       "exercises": {
         "ex.shared-occasions.read-venue-note": {
-          "instruction": {
-            "sv": "Vart går du för att äta i dag?",
-            "fi": "Minne menet tänään syömään?"
-          },
           "feedback": {
             "correct": {
               "sv": "Den gröna dörren hör till rummet där de brukar äta.",
@@ -410,13 +479,13 @@
             },
             "specific": {}
           },
+          "instruction": {
+            "sv": "Vart går du för att äta i dag?",
+            "fi": "Minne menet tänään syömään?"
+          },
           "choices": {}
         },
         "ex.shared-occasions.build-a-venue": {
-          "instruction": {
-            "sv": "Beskriv stället där din grupp brukar ses.",
-            "fi": "Kuvaile paikkaa, jossa ryhmänne yleensä tapaa."
-          },
           "feedback": {
             "correct": {
               "sv": "Bisatsen beskriver vad gruppen brukar göra på stället.",
@@ -431,13 +500,13 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Beskriv stället där din grupp brukar ses.",
+            "fi": "Kuvaile paikkaa, jossa ryhmänne yleensä tapaa."
           }
         },
         "ex.shared-occasions.changed-venue-message": {
-          "instruction": {
-            "sv": "Din vän har bara läst det äldre meddelandet. Skriv två eller tre meningar med den nya platsen, tiden och skälet till ändringen.",
-            "fi": "Ystäväsi on lukenut vain vanhan ilmoituksen. Kerro ruotsiksi kahdella tai kolmella virkkeellä uusi paikka ja aika sekä muutoksen syy."
-          },
           "feedback": {
             "correct": {
               "sv": "Meddelandet får med stationen, klockan fem och vädret som skäl.",
@@ -456,13 +525,13 @@
           "hint": {
             "sv": "Utomhus betyder ute.",
             "fi": "Utomhus tarkoittaa ulkona."
+          },
+          "instruction": {
+            "sv": "Din vän har bara läst det äldre meddelandet. Skriv två eller tre meningar med den nya platsen, tiden och skälet till ändringen.",
+            "fi": "Ystäväsi on lukenut vain vanhan ilmoituksen. Kerro ruotsiksi kahdella tai kolmella virkkeellä uusi paikka ja aika sekä muutoksen syy."
           }
         },
         "ex.shared-occasions.new-venue": {
-          "instruction": {
-            "sv": "Valet gäller ett rum. Gruppen brukar äta i det. Berätta vilket rum du väljer i en kort mening med en relativ bisats.",
-            "fi": "Kerro ystävälle valitsevasi huoneen, jossa ryhmänne yleensä syö. Käytä lyhyttä ruotsinkielistä virkettä ja relatiivilausetta."
-          },
           "feedback": {
             "correct": {
               "sv": "Du pekade ut rummet med hjälp av vad ni brukar göra där.",
@@ -477,12 +546,32 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Valet gäller ett rum. Gruppen brukar äta i det. Berätta vilket rum du väljer i en kort mening med en relativ bisats.",
+            "fi": "Kerro ystävälle valitsevasi huoneen, jossa ryhmänne yleensä syö. Käytä lyhyttä ruotsinkielistä virkettä ja relatiivilausetta."
           }
         }
       },
       "checkpoints": {},
       "senses": {
         "step.shared-occasions.venue-words": {
+          "[\"sv-bruka-3218e0de\",\"brukar\",\"describe a habit with a base verb\"]": {
+            "sv": "göra något till vana",
+            "fi": "olla tapana"
+          },
+          "[\"sv-sjo-50f796ed\",\"en sjö\",\"lake as a meeting landmark\"]": {
+            "sv": "en insjö som mötesplats",
+            "fi": "järvi"
+          },
+          "[\"sv-sjo-50f796ed\",\"sjön\",\"lake as a meeting landmark\"]": {
+            "sv": "en insjö som mötesplats",
+            "fi": "järvi"
+          },
+          "[\"sv-stalle-a8132f78\",\"ett ställe\",\"place referred to by a description\"]": {
+            "sv": "en plats som man pekar ut",
+            "fi": "paikka"
+          },
           "sv-bruka-3218e0de": {
             "sv": "göra något till vana",
             "fi": "olla tapana"
@@ -494,6 +583,12 @@
           "sv-stalle-a8132f78": {
             "sv": "en plats som man pekar ut",
             "fi": "paikka"
+          }
+        },
+        "step.shared-occasions.place-relative-dar": {
+          "[\"grammar.shared-occasions.place-relative-dar\",\"där\",\"A place followed by a clause that describes what happens there.\"]": {
+            "sv": "En plats som följs av en klausul som beskriver vad som händer där.",
+            "fi": "Paikka, jota seuraa lauseke, jossa kuvataan, mitä siellä tapahtuu."
           }
         }
       }
@@ -543,10 +638,6 @@
       },
       "exercises": {
         "ex.shared-occasions.perspective-reading": {
-          "instruction": {
-            "sv": "Vem har nyckeln nu och vem väntar vid stationen?",
-            "fi": "Kenellä avain on nyt ja kuka odottaa asemalla?"
-          },
           "feedback": {
             "correct": {
               "sv": "Lo hämtade nyckeln. Jag i det första meddelandet är Elli.",
@@ -562,13 +653,13 @@
             },
             "specific": {}
           },
+          "instruction": {
+            "sv": "Vem har nyckeln nu och vem väntar vid stationen?",
+            "fi": "Kenellä avain on nyt ja kuka odottaa asemalla?"
+          },
           "choices": {}
         },
         "ex.shared-occasions.build-a-report": {
-          "instruction": {
-            "sv": "Berätta för Sam vad Kim säger om sin väntplats.",
-            "fi": "Kerro Samille, missä Kim kertoo odottavansa."
-          },
           "feedback": {
             "correct": {
               "sv": "Namnet gör det tydligt vem som väntar.",
@@ -583,13 +674,13 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Berätta för Sam vad Kim säger om sin väntplats.",
+            "fi": "Kerro Samille, missä Kim kertoo odottavansa."
           }
         },
         "ex.shared-occasions.report-another-host": {
-          "instruction": {
-            "sv": "Mira skriver till dig. Du är inte på plats. Berätta för Kai vem som väntar var och vem som har hämtat nyckeln.",
-            "fi": "Mira kirjoittaa sinulle. Et ole itse paikalla. Kerro Kaille, kuka odottaa missä ja kuka on hakenut avaimen."
-          },
           "feedback": {
             "correct": {
               "sv": "Mira är den som väntar och Kim är den som har hämtat nyckeln.",
@@ -604,12 +695,32 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Mira skriver till dig. Du är inte på plats. Berätta för Kai vem som väntar var och vem som har hämtat nyckeln.",
+            "fi": "Mira kirjoittaa sinulle. Et ole itse paikalla. Kerro Kaille, kuka odottaa missä ja kuka on hakenut avaimen."
           }
         }
       },
       "checkpoints": {},
       "senses": {
         "step.shared-occasions.reporting-words": {
+          "[\"sv-saga-90296520\",\"säger\",\"say or report a statement\"]": {
+            "sv": "berätta vad någon uttrycker",
+            "fi": "sanoa"
+          },
+          "[\"sv-beratta-40dc5125\",\"berätta\",\"tell someone the facts\"]": {
+            "sv": "ge någon information",
+            "fi": "kertoa"
+          },
+          "[\"sv-beratta-40dc5125\",\"berättar\",\"tell someone the facts\"]": {
+            "sv": "ge någon information",
+            "fi": "kertoa"
+          },
+          "[\"sv-helg-cf41eab0\",\"en helg\",\"weekend in a calendar message\"]": {
+            "sv": "lördag och söndag i kalendern",
+            "fi": "viikonloppu"
+          },
           "sv-saga-90296520": {
             "sv": "berätta vad någon uttrycker",
             "fi": "sanoa"
@@ -621,6 +732,12 @@
           "sv-helg-cf41eab0": {
             "sv": "lördag och söndag i kalendern",
             "fi": "viikonloppu"
+          }
+        },
+        "step.shared-occasions.reported-speaker": {
+          "[\"grammar.shared-occasions.reported-speaker\",\"säger att\",\"Report the host’s statement with a clear subject and viewpoint.\"]": {
+            "sv": "Rapportera värdens uttalande med ett tydligt ämne och synvinkel.",
+            "fi": "Kerro isännöitsijän lausunto selkeällä aiheella ja näkemyksellä."
           }
         }
       }
@@ -641,10 +758,6 @@
       "blocks": {},
       "exercises": {
         "ex.shared-occasions.host-message-practice": {
-          "instruction": {
-            "sv": "Alex har missat båda meddelandena. Skriv två till fyra meningar. Förklara ändringen, förmedla tiden och berätta vem som tar med nyckeln. Välj själv hur du lägger upp meddelandet.",
-            "fi": "Alex ei ole nähnyt kumpaakaan viestiä. Kirjoita ruotsiksi kahdesta neljään virkettä. Kerro muutoksesta, tapaamisajasta ja siitä, kuka tuo avaimen. Päätä itse viestin rakenne."
-          },
           "feedback": {
             "correct": {
               "sv": "Jämför punkt för punkt.",
@@ -659,6 +772,10 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Alex har missat båda meddelandena. Skriv två till fyra meningar. Förklara ändringen, förmedla tiden och berätta vem som tar med nyckeln. Välj själv hur du lägger upp meddelandet.",
+            "fi": "Alex ei ole nähnyt kumpaakaan viestiä. Kirjoita ruotsiksi kahdesta neljään virkettä. Kerro muutoksesta, tapaamisajasta ja siitä, kuka tuo avaimen. Päätä itse viestin rakenne."
           },
           "checklist": {
             "where": {
@@ -680,10 +797,6 @@
           }
         },
         "ex.shared-occasions.occasion-primary-room": {
-          "instruction": {
-            "sv": "Vilket rum är det för middag i?",
-            "fi": "Missä huoneessa syödään illallista?"
-          },
           "feedback": {
             "correct": {
               "sv": "Välj rummet där gruppen brukar äta.",
@@ -704,13 +817,13 @@
               }
             }
           },
+          "instruction": {
+            "sv": "Vilket rum är det för middag i?",
+            "fi": "Missä huoneessa syödään illallista?"
+          },
           "choices": {}
         },
         "ex.shared-occasions.occasion-primary-relay": {
-          "instruction": {
-            "sv": "Du är vän till Lo och förmedlar uppgiften till en annan gäst. Du ska själv inte vänta där. Berätta vem som väntar, var och när.",
-            "fi": "Olet Lon ystävä ja välität tiedon toiselle vieraalle. Et itse odota siellä. Kerro, kuka odottaa, missä ja milloin."
-          },
           "feedback": {
             "correct": {
               "sv": "Kontrollera person, plats och tid var för sig. Ett direkt besked kan förmedla alla tre.",
@@ -730,13 +843,22 @@
                 "fi": "Paikka ja aika ovat oikein. Odottaja on järjestäjä."
               }
             }
+          },
+          "instruction": {
+            "sv": "Du är vän till Lo och förmedlar uppgiften till en annan gäst. Du ska själv inte vänta där. Berätta vem som väntar, var och när.",
+            "fi": "Olet Lon ystävä ja välität tiedon toiselle vieraalle. Et itse odota siellä. Kerro, kuka odottaa, missä ja milloin."
+          },
+          "cue": {
+            "english": "Message from Lo: Lo is waiting by the park at 17.00.",
+            "finnish": "Viesti Lolta: Lo odottaa puiston luona klo 17.00.",
+            "instructionEnglish": "You are a friend of Lo. You are reporting to another guest and you will not be waiting there. Pass on who is waiting, where and when."
+          },
+          "cueInstruction": {
+            "sv": "Du är vän till Lo och förmedlar uppgiften till en annan gäst. Du ska själv inte vänta där. Berätta vem som väntar, var och när.",
+            "fi": "Olet Lon ystävä ja välität tiedon toiselle vieraalle. Et itse odota siellä. Kerro, kuka odottaa, missä ja milloin."
           }
         },
         "ex.shared-occasions.occasion-primary-relative": {
-          "instruction": {
-            "sv": "Plats: ett kafé. Gruppens vana på platsen: att vänta. Beskriv kaféet med en relativ bisats.",
-            "fi": "Paikka on kahvila, jossa ryhmänne yleensä odottaa. Käytä ilmausta ett kafé ja relatiivilausetta."
-          },
           "feedback": {
             "correct": {
               "sv": "Substantivet anger platsen. Där-bisatsen berättar vad gruppen brukar göra där.",
@@ -751,13 +873,13 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Plats: ett kafé. Gruppens vana på platsen: att vänta. Beskriv kaféet med en relativ bisats.",
+            "fi": "Paikka on kahvila, jossa ryhmänne yleensä odottaa. Käytä ilmausta ett kafé ja relatiivilausetta."
           }
         },
         "ex.shared-occasions.occasion-parallel-room": {
-          "instruction": {
-            "sv": "Vilket rum är det för middag i?",
-            "fi": "Missä huoneessa syödään illallista?"
-          },
           "feedback": {
             "correct": {
               "sv": "Välj rummet där gruppen brukar äta.",
@@ -778,13 +900,13 @@
               }
             }
           },
+          "instruction": {
+            "sv": "Vilket rum är det för middag i?",
+            "fi": "Missä huoneessa syödään illallista?"
+          },
           "choices": {}
         },
         "ex.shared-occasions.occasion-parallel-relay": {
-          "instruction": {
-            "sv": "Du är vän till Mira och förmedlar uppgiften till en annan gäst. Du ska själv inte vänta där. Berätta vem som väntar, var och när.",
-            "fi": "Olet Miran ystävä ja välität tiedon toiselle vieraalle. Et itse odota siellä. Kerro, kuka odottaa, missä ja milloin."
-          },
           "feedback": {
             "correct": {
               "sv": "Kontrollera person, plats och tid var för sig. Ett direkt besked kan förmedla alla tre.",
@@ -804,13 +926,22 @@
                 "fi": "Paikka ja aika ovat oikein. Odottaja on järjestäjä."
               }
             }
+          },
+          "instruction": {
+            "sv": "Du är vän till Mira och förmedlar uppgiften till en annan gäst. Du ska själv inte vänta där. Berätta vem som väntar, var och när.",
+            "fi": "Olet Miran ystävä ja välität tiedon toiselle vieraalle. Et itse odota siellä. Kerro, kuka odottaa, missä ja milloin."
+          },
+          "cue": {
+            "english": "Message from Mira: Mira is waiting by the station at 16.30.",
+            "finnish": "Viesti Miralta: Mira odottaa aseman luona klo 16.30.",
+            "instructionEnglish": "You are a friend of Mira. You are reporting to another guest and you will not be waiting there. Pass on who is waiting, where and when."
+          },
+          "cueInstruction": {
+            "sv": "Du är vän till Mira och förmedlar uppgiften till en annan gäst. Du ska själv inte vänta där. Berätta vem som väntar, var och när.",
+            "fi": "Olet Miran ystävä ja välität tiedon toiselle vieraalle. Et itse odota siellä. Kerro, kuka odottaa, missä ja milloin."
           }
         },
         "ex.shared-occasions.occasion-parallel-relative": {
-          "instruction": {
-            "sv": "Plats: en trädgård. Gruppens vana på platsen: att träffas. Beskriv trädgården med en relativ bisats.",
-            "fi": "Paikka on puutarha, jossa ryhmänne yleensä tapaa. Käytä ilmausta en trädgård ja relatiivilausetta."
-          },
           "feedback": {
             "correct": {
               "sv": "Substantivet anger platsen. Där-bisatsen berättar vad gruppen brukar göra där.",
@@ -825,6 +956,10 @@
               "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa mallivastausta tehtävään ja yritä uudelleen tai jatka."
             },
             "specific": {}
+          },
+          "instruction": {
+            "sv": "Plats: en trädgård. Gruppens vana på platsen: att träffas. Beskriv trädgården med en relativ bisats.",
+            "fi": "Paikka on puutarha, jossa ryhmänne yleensä tapaa. Käytä ilmausta en trädgård ja relatiivilausetta."
           }
         }
       },
@@ -857,6 +992,16 @@
               "sv": "Utgå från middagsrummet i rättelsen. Värdens väntplats är en annan uppgift.",
               "fi": "Käytä korjauksessa kerrottua ruokailuhuonetta. Järjestäjän odotuspaikka on erillinen tieto."
             }
+          },
+          "repairLabels": {
+            "ex.shared-occasions.occasion-primary-relay": {
+              "sv": "Över",
+              "fi": "Lo"
+            },
+            "ex.shared-occasions.occasion-parallel-relay": {
+              "sv": "Mira Ordförande",
+              "fi": "Mira"
+            }
           }
         }
       },
@@ -865,49 +1010,49 @@
   },
   "references": {
     "grammar.shared-occasions.temporal-nar": {
-      "title": {
-        "sv": "Temporalt när",
-        "fi": "Aikaa ilmaiseva när"
-      },
       "meaning": {
         "sv": "En efterställd tidsbisats med eget subjekt.",
         "fi": "Päälauseen jäljessä oleva ajan sivulause, jolla on oma subjekti."
+      },
+      "title": {
+        "sv": "Temporalt när",
+        "fi": "Aikaa ilmaiseva när"
       },
       "lesson": "lesson.shared-occasions.read-an-invitation",
       "step": "step.shared-occasions.temporal-nar"
     },
     "grammar.shared-occasions.subject-relative-som": {
-      "title": {
-        "sv": "Som i en relativ bisats",
-        "fi": "Subjektina oleva relatiivinen som"
-      },
       "meaning": {
         "sv": "Som syftar på personen som beskrivs och är subjekt i bisatsen.",
         "fi": "Som viittaa kuvailtavaan henkilöön ja toimii sivulauseen subjektina."
+      },
+      "title": {
+        "sv": "Som i en relativ bisats",
+        "fi": "Subjektina oleva relatiivinen som"
       },
       "lesson": "lesson.shared-occasions.describe-the-person",
       "step": "step.shared-occasions.subject-relative-som"
     },
     "grammar.shared-occasions.place-relative-dar": {
-      "title": {
-        "sv": "Där i en relativ bisats",
-        "fi": "Relatiivinen där paikan kuvauksessa"
-      },
       "meaning": {
         "sv": "En plats följd av en bisats som beskriver vad som händer där.",
         "fi": "Paikka ja sitä seuraava sivulause, joka kertoo, mitä siellä tapahtuu."
+      },
+      "title": {
+        "sv": "Där i en relativ bisats",
+        "fi": "Relatiivinen där paikan kuvauksessa"
       },
       "lesson": "lesson.shared-occasions.identify-a-meeting-place",
       "step": "step.shared-occasions.place-relative-dar"
     },
     "grammar.shared-occasions.reported-speaker": {
-      "title": {
-        "sv": "Återgivet tal i nutid",
-        "fi": "Puheen referointi nykyhetkessä"
-      },
       "meaning": {
         "sv": "Återge värdens ord med tydligt subjekt och perspektiv.",
         "fi": "Kerro järjestäjän sanat käyttäen selvää subjektia ja näkökulmaa."
+      },
+      "title": {
+        "sv": "Återgivet tal i nutid",
+        "fi": "Puheen referointi nykyhetkessä"
       },
       "lesson": "lesson.shared-occasions.relay-the-hosts-words",
       "step": "step.shared-occasions.reported-speaker"
