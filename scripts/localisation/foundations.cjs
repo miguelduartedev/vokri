@@ -7,7 +7,7 @@ const stageInventory = {
   extension: { units: 7, lessons: 34 },
   confidence: { units: 8, lessons: 44 },
   finnish: { units: 8, lessons: 46 },
-  finnishExtension: { units: 2, lessons: 10 },
+  finnishExtension: { units: 4, lessons: 20 },
 };
 
 function checkStageLocalisation(stage, root = path.resolve(__dirname, '../..'), units = []) {
@@ -155,10 +155,11 @@ function checkStageLocalisation(stage, root = path.resolve(__dirname, '../..'), 
           if (item.cue) {
             cues++;
             if (finnish) {
-              check((exercise.prompt === item.cue.english || exercise.prompt.includes(item.cue.english)) &&
-                !!item.cue.swedish?.trim() && item.cue.finnish === undefined && pair(item.cueInstruction) &&
-                (!finnishExtension || (exercise.cue?.text === item.cue.english &&
-                  clocks(item.cue.swedish) === clocks(item.cue.english))) &&
+              const canonicalCue = finnishExtension
+                ? exercise.cue?.text === item.cue.english
+                : exercise.prompt.includes(item.cue.english);
+              check(canonicalCue && !!item.cue.swedish?.trim() && item.cue.finnish === undefined &&
+                pair(item.cueInstruction) && (!finnishExtension || clocks(item.cue.swedish) === clocks(item.cue.english)) &&
                 !(exercise.accepted ?? []).some((answer) => answer.toLowerCase() === item.cue.swedish.toLowerCase()),
               exercise.id + ' has an invalid Swedish cue.');
             } else check((exercise.prompt.includes('“' + item.cue.english + '”') ||

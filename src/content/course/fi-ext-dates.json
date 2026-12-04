@@ -1,0 +1,2433 @@
+{
+  "language": "fi",
+  "courseId": "course.fi",
+  "stageId": "stage.a1-everyday",
+  "unitId": "unit.fi-ext-dates",
+  "unitTitle": "Weather, dates and plans",
+  "source": {
+    "manuscript": "docs/curriculum/authoring/finnish-extension/unit-12-finnish-weather-dates-and-plans.md",
+    "manuscriptRevision": "1.0",
+    "contentRevision": 1,
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri content following the owner-approved V15A Finnish A1 Extension blueprint."
+  },
+  "vocabulary": [
+    {
+      "languageId": "fi",
+      "wordId": "vocab.sää",
+      "form": "sää",
+      "sense": "weather",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "sää",
+          "sense": "weather",
+          "stepId": "step.fi-ext-dates.forecast-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.sataa",
+      "form": "sataa",
+      "sense": "it rains",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "sataa",
+          "sense": "it rains",
+          "stepId": "step.fi-ext-dates.forecast-forms",
+          "role": "production"
+        },
+        {
+          "form": "ei sada",
+          "sense": "it does not rain",
+          "stepId": "step.fi-ext-dates.forecast-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kylmä",
+      "form": "kylmä",
+      "sense": "cold weather",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "kylmä",
+          "sense": "cold weather",
+          "stepId": "step.fi-ext-dates.forecast-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.lämmin",
+      "form": "lämmin",
+      "sense": "warm weather",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "lämmin",
+          "sense": "warm weather",
+          "stepId": "step.fi-ext-dates.forecast-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kevät",
+      "form": "kevät",
+      "sense": "spring",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "kevät",
+          "sense": "spring",
+          "stepId": "step.fi-ext-dates.season-forms",
+          "role": "recognition"
+        },
+        {
+          "form": "keväällä",
+          "sense": "in spring",
+          "stepId": "step.fi-ext-dates.season-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kesä",
+      "form": "kesä",
+      "sense": "summer",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "kesä",
+          "sense": "summer",
+          "stepId": "step.fi-ext-dates.season-forms",
+          "role": "recognition"
+        },
+        {
+          "form": "kesällä",
+          "sense": "in summer",
+          "stepId": "step.fi-ext-dates.season-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.syksy",
+      "form": "syksy",
+      "sense": "autumn",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "syksy",
+          "sense": "autumn",
+          "stepId": "step.fi-ext-dates.season-forms",
+          "role": "recognition"
+        },
+        {
+          "form": "syksyllä",
+          "sense": "in autumn",
+          "stepId": "step.fi-ext-dates.season-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.talvi",
+      "form": "talvi",
+      "sense": "winter",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "talvi",
+          "sense": "winter",
+          "stepId": "step.fi-ext-dates.season-forms",
+          "role": "recognition"
+        },
+        {
+          "form": "talvella",
+          "sense": "in winter",
+          "stepId": "step.fi-ext-dates.season-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.toukokuu",
+      "form": "toukokuu",
+      "sense": "May",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "toukokuu",
+          "sense": "May",
+          "stepId": "step.fi-ext-dates.may-and-june",
+          "role": "production"
+        },
+        {
+          "form": "toukokuuta",
+          "sense": "May in a written date",
+          "stepId": "step.fi-ext-dates.may-and-june",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kesäkuu",
+      "form": "kesäkuu",
+      "sense": "June",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "kesäkuu",
+          "sense": "June",
+          "stepId": "step.fi-ext-dates.may-and-june",
+          "role": "production"
+        },
+        {
+          "form": "kesäkuuta",
+          "sense": "June in a written date",
+          "stepId": "step.fi-ext-dates.may-and-june",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.tammikuu",
+      "form": "tammikuu",
+      "sense": "January",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "tammikuu",
+          "sense": "January",
+          "stepId": "step.fi-ext-dates.months-before-may",
+          "role": "recognition"
+        },
+        {
+          "form": "tammikuuta",
+          "sense": "January in a date",
+          "stepId": "step.fi-ext-dates.months-before-may",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.helmikuu",
+      "form": "helmikuu",
+      "sense": "February",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "helmikuu",
+          "sense": "February",
+          "stepId": "step.fi-ext-dates.months-before-may",
+          "role": "recognition"
+        },
+        {
+          "form": "helmikuuta",
+          "sense": "February in a date",
+          "stepId": "step.fi-ext-dates.months-before-may",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.maaliskuu",
+      "form": "maaliskuu",
+      "sense": "March",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "maaliskuu",
+          "sense": "March",
+          "stepId": "step.fi-ext-dates.months-before-may",
+          "role": "recognition"
+        },
+        {
+          "form": "maaliskuuta",
+          "sense": "March in a date",
+          "stepId": "step.fi-ext-dates.months-before-may",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.huhtikuu",
+      "form": "huhtikuu",
+      "sense": "April",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "huhtikuu",
+          "sense": "April",
+          "stepId": "step.fi-ext-dates.months-before-may",
+          "role": "recognition"
+        },
+        {
+          "form": "huhtikuuta",
+          "sense": "April in a date",
+          "stepId": "step.fi-ext-dates.months-before-may",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.heinäkuu",
+      "form": "heinäkuu",
+      "sense": "July",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "heinäkuu",
+          "sense": "July",
+          "stepId": "step.fi-ext-dates.summer-months",
+          "role": "recognition"
+        },
+        {
+          "form": "heinäkuuta",
+          "sense": "July in a date",
+          "stepId": "step.fi-ext-dates.summer-months",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.elokuu",
+      "form": "elokuu",
+      "sense": "August",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "elokuu",
+          "sense": "August",
+          "stepId": "step.fi-ext-dates.summer-months",
+          "role": "recognition"
+        },
+        {
+          "form": "elokuuta",
+          "sense": "August in a date",
+          "stepId": "step.fi-ext-dates.summer-months",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.alkaa",
+      "form": "alkaa",
+      "sense": "start at a scheduled time",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "alkaa",
+          "sense": "start at a scheduled time",
+          "stepId": "step.fi-ext-dates.proposal-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.sopia",
+      "form": "sopia",
+      "sense": "suit a participant",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "sopia",
+          "sense": "suit a participant",
+          "stepId": "step.fi-ext-dates.proposal-forms",
+          "role": "production"
+        },
+        {
+          "form": "sopii",
+          "sense": "works",
+          "stepId": "step.fi-ext-dates.proposal-forms",
+          "role": "production"
+        },
+        {
+          "form": "ei sovi",
+          "sense": "does not work",
+          "stepId": "step.fi-ext-dates.proposal-forms",
+          "role": "production"
+        },
+        {
+          "form": "sopiiko",
+          "sense": "does it work?",
+          "stepId": "step.fi-ext-dates.proposal-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kolmas",
+      "form": "kolmas",
+      "sense": "third",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "kolmas",
+          "sense": "third",
+          "stepId": "step.fi-ext-dates.proposal-forms",
+          "role": "production"
+        },
+        {
+          "form": "kolmantena",
+          "sense": "on the third",
+          "stepId": "step.fi-ext-dates.proposal-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.viides",
+      "form": "viides",
+      "sense": "fifth",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "viides",
+          "sense": "fifth",
+          "stepId": "step.fi-ext-dates.proposal-forms",
+          "role": "production"
+        },
+        {
+          "form": "viidentenä",
+          "sense": "on the fifth",
+          "stepId": "step.fi-ext-dates.proposal-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.syyskuu",
+      "form": "syyskuu",
+      "sense": "September",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "syyskuu",
+          "sense": "September",
+          "stepId": "step.fi-ext-dates.autumn-and-december",
+          "role": "recognition"
+        },
+        {
+          "form": "syyskuuta",
+          "sense": "September in a date",
+          "stepId": "step.fi-ext-dates.autumn-and-december",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.lokakuu",
+      "form": "lokakuu",
+      "sense": "October",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "lokakuu",
+          "sense": "October",
+          "stepId": "step.fi-ext-dates.autumn-and-december",
+          "role": "recognition"
+        },
+        {
+          "form": "lokakuuta",
+          "sense": "October in a date",
+          "stepId": "step.fi-ext-dates.autumn-and-december",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.marraskuu",
+      "form": "marraskuu",
+      "sense": "November",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "marraskuu",
+          "sense": "November",
+          "stepId": "step.fi-ext-dates.autumn-and-december",
+          "role": "recognition"
+        },
+        {
+          "form": "marraskuuta",
+          "sense": "November in a date",
+          "stepId": "step.fi-ext-dates.autumn-and-december",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.joulukuu",
+      "form": "joulukuu",
+      "sense": "December",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "joulukuu",
+          "sense": "December",
+          "stepId": "step.fi-ext-dates.autumn-and-december",
+          "role": "recognition"
+        },
+        {
+          "form": "joulukuuta",
+          "sense": "December in a date",
+          "stepId": "step.fi-ext-dates.autumn-and-december",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kestää",
+      "form": "kestää",
+      "sense": "last for a stated duration",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "kestää",
+          "sense": "last for a stated duration",
+          "stepId": "step.fi-ext-dates.rescheduling-verbs",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.siirtää",
+      "form": "siirtää",
+      "sense": "reschedule",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "siirtää",
+          "sense": "reschedule",
+          "stepId": "step.fi-ext-dates.rescheduling-verbs",
+          "role": "production"
+        },
+        {
+          "form": "siirrän",
+          "sense": "I am rescheduling",
+          "stepId": "step.fi-ext-dates.rescheduling-verbs",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.ennen",
+      "form": "ennen",
+      "sense": "before a named time",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "ennen",
+          "sense": "before a named time",
+          "stepId": "step.fi-ext-dates.rescheduling-verbs",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.päättyä",
+      "form": "päättyä",
+      "sense": "finish",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "päättyä",
+          "sense": "finish",
+          "stepId": "step.fi-ext-dates.rescheduling-verbs",
+          "role": "recognition"
+        },
+        {
+          "form": "päättyy",
+          "sense": "ends",
+          "stepId": "step.fi-ext-dates.rescheduling-verbs",
+          "role": "recognition"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "grammar.fi-ext-dates.weather-contrast",
+      "expression": "Weather without a named subject",
+      "english": "A weather report can say sataa or ei sada without naming who does it. Notice the change from t to d in the pair sataa and sada. Use on kylmä or on lämmin for the temperature.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.fi-ext-dates.calendar-date",
+      "expression": "Read the day first",
+      "english": "In a Finnish date like 3.5., the day comes first. If you name the month, keep the dot after the day and use toukokuuta or kesäkuuta. Here you practise May and June in both formats. The other month names below are for reading.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.fi-ext-dates.appointment-and-ordinals",
+      "expression": "Agreeing on a date",
+      "english": "Use the present with a time such as huomenna to talk about a future plan. To check a time, ask sopiiko. A reply with sopii accepts it. Ei sovi means the time does not work.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.fi-ext-dates.duration-and-change",
+      "expression": "When it starts and how long it lasts",
+      "english": "Use alkaa to read a start and päättyy to recognise an end. With kestää, practise only the duration patterns tunnin and a number plus minuuttia. Kello 16 tells you when. Ennen kello 16 means before that time.",
+      "role": "recognition"
+    }
+  ],
+  "phrases": [],
+  "reuseVocabulary": [
+    "vocab.tunti",
+    "vocab.minuutti",
+    "vocab.myohassa"
+  ],
+  "reusePhrases": [],
+  "teachingFormExtensions": {
+    "vocab.tunti": [
+      {
+        "form": "tunti",
+        "sense": "hour",
+        "stepId": "step.fi-ext-dates.duration-forms",
+        "role": "production"
+      },
+      {
+        "form": "tunnin",
+        "sense": "for an hour",
+        "stepId": "step.fi-ext-dates.duration-forms",
+        "role": "production"
+      }
+    ],
+    "vocab.minuutti": [
+      {
+        "form": "minuutti",
+        "sense": "minute",
+        "stepId": "step.fi-ext-dates.duration-forms",
+        "role": "production"
+      },
+      {
+        "form": "minuuttia",
+        "sense": "minutes after a number",
+        "stepId": "step.fi-ext-dates.duration-forms",
+        "role": "production"
+      }
+    ],
+    "vocab.myohassa": [
+      {
+        "form": "myöhässä",
+        "sense": "late",
+        "stepId": "step.fi-ext-dates.duration-forms",
+        "role": "production"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "lesson.fi-ext-dates.read-the-forecast",
+      "title": "Pick a suitable time from a forecast",
+      "revision": 1,
+      "minutes": [
+        13,
+        13
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-shopping.make-a-shop-choice"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-dates.weather-contrast",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "grammar.fi-ext-dates.weather-contrast"
+          ],
+          "encounters": [
+            "grammar.fi-ext-dates.weather-contrast"
+          ],
+          "blocks": [
+            {
+              "id": "heading",
+              "kind": "heading",
+              "text": "Weather without a named subject"
+            },
+            {
+              "id": "weather-polarity",
+              "kind": "text",
+              "text": "A weather report can say sataa or ei sada without naming who does it. Notice the change from t to d in the pair sataa and sada. Use on kylmä or on lämmin for the temperature."
+            },
+            {
+              "id": "season-time-forms",
+              "kind": "text",
+              "text": "Read the season names and their time forms together. The season labels tell you when. They do not predict the weather for a particular day."
+            },
+            {
+              "id": "rain-tomorrow",
+              "kind": "example",
+              "text": "Huomenna sataa.",
+              "translation": "It will rain tomorrow."
+            },
+            {
+              "id": "cold-today",
+              "kind": "example",
+              "text": "Tänään on kylmä.",
+              "translation": "It is cold today."
+            },
+            {
+              "id": "season-labels",
+              "kind": "example",
+              "text": "kevät – keväällä · kesä – kesällä · syksy – syksyllä · talvi – talvella",
+              "translation": "spring – in spring · summer – in summer · autumn – in autumn · winter – in winter"
+            }
+          ]
+        },
+        {
+          "id": "step.fi-ext-dates.forecast-forms",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "vocab.sää",
+            "vocab.sataa",
+            "vocab.kylmä",
+            "vocab.lämmin"
+          ],
+          "encounters": [
+            "vocab.sää",
+            "vocab.sataa",
+            "vocab.kylmä",
+            "vocab.lämmin"
+          ],
+          "blocks": [
+            {
+              "id": "caption",
+              "kind": "text",
+              "text": "Notice the affirmative and negative weather expressions."
+            }
+          ]
+        },
+        {
+          "id": "step.fi-ext-dates.season-forms",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "vocab.kevät",
+            "vocab.kesä",
+            "vocab.syksy",
+            "vocab.talvi"
+          ],
+          "encounters": [
+            "vocab.kevät",
+            "vocab.kesä",
+            "vocab.syksy",
+            "vocab.talvi"
+          ],
+          "blocks": [
+            {
+              "id": "caption",
+              "kind": "text",
+              "text": "Read the season names and their time forms."
+            }
+          ]
+        },
+        {
+          "id": "step.fi-ext-dates.choose-a-dry-slot",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-dates.choose-a-dry-slot"
+        },
+        {
+          "id": "step.fi-ext-dates.recognise-summer-label",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-dates.recognise-summer-label"
+        },
+        {
+          "id": "step.fi-ext-dates.build-weather-negative",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-dates.build-weather-negative"
+        },
+        {
+          "id": "step.fi-ext-dates.write-next-forecast",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-dates.write-next-forecast"
+        },
+        {
+          "id": "step.fi-ext-dates.forecast-in-a-chat",
+          "required": false,
+          "kind": "spoken_note",
+          "linked": [],
+          "encounters": [],
+          "blocks": [
+            {
+              "id": "heading",
+              "kind": "heading",
+              "text": "Style in a chat"
+            },
+            {
+              "id": "recognise-casual-first-person",
+              "kind": "text",
+              "text": "In casual messages you may see mä meen. In standard writing you can use minä menen or menen. The plan is the same. Recognise the chat form and use the standard form when you write in this lesson."
+            },
+            {
+              "id": "standard-plan",
+              "kind": "example",
+              "text": "Huomenna menen kauppaan.",
+              "translation": "Tomorrow I am going to the shop."
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-dates.choose-a-dry-slot",
+          "lessonId": "lesson.fi-ext-dates.read-the-forecast",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "read and choose",
+          "prompt": "Elina is in Oulu tomorrow and wants to go out without rain. Which part of the day works?",
+          "stimulus": "Oulu: Tänään on lämmin. Huomenna aamulla sataa. Illalla ei sada, mutta illalla on kylmä. Puisto on auki myös illalla.\nTurku: Tänään sataa. Huomenna aamulla ei sada. Huomenna illalla sataa taas. Turussa on huomenna lämmin myös illalla. Näet uuden sään aamulla.",
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "accepted": [
+            "evening"
+          ],
+          "choices": [
+            {
+              "id": "morning",
+              "text": "Aamulla"
+            },
+            {
+              "id": "evening",
+              "text": "Illalla"
+            }
+          ],
+          "feedback": {
+            "correct": "The forecast for Oulu is dry tomorrow evening. The dry morning is in Turku.",
+            "notSure": "The forecast for Oulu is dry tomorrow evening. The dry morning is in Turku.",
+            "specific": {
+              "morning": "The forecast for Oulu is dry tomorrow evening. The dry morning is in Turku."
+            },
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-dates.recognise-summer-label",
+          "lessonId": "lesson.fi-ext-dates.read-the-forecast",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "read and choose",
+          "prompt": "Which season does this notice refer to?",
+          "stimulus": "Kesällä puisto on auki myös illalla.",
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "accepted": [
+            "summer"
+          ],
+          "choices": [
+            {
+              "id": "spring",
+              "text": "Kevät"
+            },
+            {
+              "id": "summer",
+              "text": "Kesä"
+            },
+            {
+              "id": "winter",
+              "text": "Talvi"
+            }
+          ],
+          "feedback": {
+            "correct": "Kesällä means in summer.",
+            "notSure": "Kesällä means in summer.",
+            "specific": {
+              "spring": "Kesällä means in summer.",
+              "winter": "Kesällä means in summer."
+            },
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-dates.build-weather-negative",
+          "lessonId": "lesson.fi-ext-dates.read-the-forecast",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided construction",
+          "prompt": "Build “It does not rain today.”",
+          "stimulus": null,
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "Tänään"
+            },
+            {
+              "id": "tile-2",
+              "text": "sataa"
+            },
+            {
+              "id": "tile-3",
+              "text": "ei"
+            },
+            {
+              "id": "tile-4",
+              "text": "sada"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-1",
+              "tile-3",
+              "tile-4"
+            ]
+          ],
+          "accepted": [
+            "Tänään ei sada"
+          ],
+          "feedback": {
+            "correct": "In the negative, ei goes with sada here.",
+            "notSure": "In the negative, ei goes with sada here.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-dates.write-next-forecast",
+          "lessonId": "lesson.fi-ext-dates.read-the-forecast",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent writing",
+          "prompt": "Write one Finnish weather sentence from these facts.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [
+            "vocab.sataa"
+          ],
+          "scored": [
+            "vocab.sataa"
+          ],
+          "reviewCandidate": false,
+          "cue": {
+            "language": "en",
+            "text": "Tomorrow: no rain."
+          },
+          "accepted": [
+            "Huomenna ei sada.",
+            "Ei sada huomenna."
+          ],
+          "feedback": {
+            "correct": "The report refers to tomorrow and uses ei sada.",
+            "notSure": "The report refers to tomorrow and uses ei sada.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          },
+          "capability": "forecast-finding",
+          "capabilityDimension": "Weather polarity",
+          "targetForms": {
+            "vocab.sataa": "ei sada"
+          },
+          "targetDimensions": {
+            "vocab.sataa": "Weather polarity"
+          },
+          "dimensionsByAnswer": {
+            "huomenna ei sada": {
+              "Day": "demonstrated",
+              "Weather polarity": "demonstrated"
+            },
+            "ei sada huomenna": {
+              "Day": "demonstrated",
+              "Weather polarity": "demonstrated"
+            },
+            "tänään ei sada": {
+              "Day": "difficulty",
+              "Weather polarity": "demonstrated"
+            },
+            "huomenna sataa": {
+              "Day": "demonstrated",
+              "Weather polarity": "difficulty"
+            },
+            "huomenna ei sataa": {
+              "Day": "demonstrated",
+              "Weather polarity": "difficulty"
+            }
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised reading forecasts and agreeing on a time."
+      },
+      "objective": "Compare weather in two places and find a time for an outdoor plan."
+    },
+    {
+      "id": "lesson.fi-ext-dates.find-the-date",
+      "title": "Find the right date on a calendar",
+      "revision": 1,
+      "minutes": [
+        14,
+        14
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-dates.read-the-forecast"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-dates.calendar-date",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "grammar.fi-ext-dates.calendar-date"
+          ],
+          "encounters": [
+            "grammar.fi-ext-dates.calendar-date"
+          ],
+          "blocks": [
+            {
+              "id": "heading",
+              "kind": "heading",
+              "text": "Read the day first"
+            },
+            {
+              "id": "day-first-month-partitive",
+              "kind": "text",
+              "text": "In a Finnish date like 3.5., the day comes first. If you name the month, keep the dot after the day and use toukokuuta or kesäkuuta. Here you practise May and June in both formats. The other month names below are for reading."
+            },
+            {
+              "id": "numeric-may",
+              "kind": "example",
+              "text": "Kurssi on 3.5.",
+              "translation": "The course is on 3 May."
+            },
+            {
+              "id": "named-june",
+              "kind": "example",
+              "text": "Tapaaminen on 5. kesäkuuta.",
+              "translation": "The meeting is on 5 June."
+            }
+          ]
+        },
+        {
+          "id": "step.fi-ext-dates.may-and-june",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "vocab.toukokuu",
+            "vocab.kesäkuu"
+          ],
+          "encounters": [
+            "vocab.toukokuu",
+            "vocab.kesäkuu"
+          ],
+          "blocks": [
+            {
+              "id": "caption",
+              "kind": "text",
+              "text": "Practise May and June in a calendar and in dates."
+            }
+          ]
+        },
+        {
+          "id": "step.fi-ext-dates.months-before-may",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "vocab.tammikuu",
+            "vocab.helmikuu",
+            "vocab.maaliskuu",
+            "vocab.huhtikuu"
+          ],
+          "encounters": [
+            "vocab.tammikuu",
+            "vocab.helmikuu",
+            "vocab.maaliskuu",
+            "vocab.huhtikuu"
+          ],
+          "blocks": [
+            {
+              "id": "caption",
+              "kind": "text",
+              "text": "Recognise the months before May."
+            }
+          ]
+        },
+        {
+          "id": "step.fi-ext-dates.summer-months",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "vocab.heinäkuu",
+            "vocab.elokuu"
+          ],
+          "encounters": [
+            "vocab.heinäkuu",
+            "vocab.elokuu"
+          ],
+          "blocks": [
+            {
+              "id": "caption",
+              "kind": "text",
+              "text": "Recognise these two months after June."
+            }
+          ]
+        },
+        {
+          "id": "step.fi-ext-dates.find-may-evening",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-dates.find-may-evening"
+        },
+        {
+          "id": "step.fi-ext-dates.build-calendar-label",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-dates.build-calendar-label"
+        },
+        {
+          "id": "step.fi-ext-dates.write-numeric-date",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-dates.write-numeric-date"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-dates.find-may-evening",
+          "lessonId": "lesson.fi-ext-dates.find-the-date",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "read and choose",
+          "prompt": "Eevi can go in May after 16.00. Which entry works?",
+          "stimulus": "Toukokuun kurssi: keskiviikkona 3.5. kello kymmenen. Kurssi on kirjastossa.\nTapaaminen: perjantaina 5. toukokuuta kello viisi iltapäivällä. Tapaaminen on asemalla. Olli on siellä myös.\nKesäkuun kurssi: maanantaina 5.6. kello viisi iltapäivällä. Kurssi on koulussa. Voit tulla, jos sinulla on aikaa.",
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "accepted": [
+            "may5"
+          ],
+          "choices": [
+            {
+              "id": "may3",
+              "text": "3.5."
+            },
+            {
+              "id": "may5",
+              "text": "5.5."
+            },
+            {
+              "id": "june5",
+              "text": "5.6."
+            }
+          ],
+          "feedback": {
+            "correct": "The May meeting on the fifth is at 17.00. The other May entry is in the morning.",
+            "notSure": "The May meeting on the fifth is at 17.00. The other May entry is in the morning.",
+            "specific": {
+              "may3": "The May meeting on the fifth is at 17.00. The other May entry is in the morning.",
+              "june5": "The May meeting on the fifth is at 17.00. The other May entry is in the morning."
+            },
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-dates.build-calendar-label",
+          "lessonId": "lesson.fi-ext-dates.find-the-date",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided construction",
+          "prompt": "Put the day and month together for 2 June.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "2."
+            },
+            {
+              "id": "tile-2",
+              "text": "kesäkuu"
+            },
+            {
+              "id": "tile-3",
+              "text": "kesäkuuta"
+            },
+            {
+              "id": "tile-4",
+              "text": "toukokuuta"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-1",
+              "tile-3"
+            ]
+          ],
+          "accepted": [
+            "2. kesäkuuta"
+          ],
+          "feedback": {
+            "correct": "After the day number, the date uses kesäkuuta.",
+            "notSure": "After the day number, the date uses kesäkuuta.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-dates.write-numeric-date",
+          "lessonId": "lesson.fi-ext-dates.find-the-date",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent writing",
+          "prompt": "Record the new course date in numbers only.",
+          "stimulus": "Kurssin uusi päivä: 8. toukokuuta.",
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "accepted": [
+            "8.5.",
+            "08.05.",
+            "8.05.",
+            "08.5."
+          ],
+          "feedback": {
+            "correct": "May is month five. Write the day first: 8.5.",
+            "notSure": "May is month five. Write the day first: 8.5.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised reading forecasts and agreeing on a time."
+      },
+      "objective": "Find a date that fits and write it in Finnish numeric notation."
+    },
+    {
+      "id": "lesson.fi-ext-dates.suggest-a-time",
+      "title": "Suggest an appointment",
+      "revision": 1,
+      "minutes": [
+        14,
+        14
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-dates.find-the-date"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-dates.appointment-and-ordinals",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "grammar.fi-ext-dates.appointment-and-ordinals"
+          ],
+          "encounters": [
+            "grammar.fi-ext-dates.appointment-and-ordinals"
+          ],
+          "blocks": [
+            {
+              "id": "heading",
+              "kind": "heading",
+              "text": "Agreeing on a date"
+            },
+            {
+              "id": "suggest-with-present",
+              "kind": "text",
+              "text": "Use the present with a time such as huomenna to talk about a future plan. To check a time, ask sopiiko. A reply with sopii accepts it. Ei sovi means the time does not work."
+            },
+            {
+              "id": "two-ordinal-date-forms",
+              "kind": "text",
+              "text": "If you write the whole date in words, learn these two day forms with the month: kolmantena and viidentenä, then toukokuuta or kesäkuuta. A number is fine when arranging a time. The separate form task asks for words."
+            },
+            {
+              "id": "future-question",
+              "kind": "example",
+              "text": "Sopiiko huomenna kello kuusi?",
+              "translation": "Does tomorrow at six work?"
+            },
+            {
+              "id": "written-fifth",
+              "kind": "example",
+              "text": "Kurssi alkaa viidentenä toukokuuta.",
+              "translation": "The course starts on 5 May."
+            },
+            {
+              "id": "written-third",
+              "kind": "example",
+              "text": "Kurssi alkaa kolmantena kesäkuuta.",
+              "translation": "The course starts on 3 June."
+            }
+          ]
+        },
+        {
+          "id": "step.fi-ext-dates.proposal-forms",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "vocab.alkaa",
+            "vocab.sopia",
+            "vocab.kolmas",
+            "vocab.viides"
+          ],
+          "encounters": [
+            "vocab.alkaa",
+            "vocab.sopia",
+            "vocab.kolmas",
+            "vocab.viides"
+          ],
+          "blocks": [
+            {
+              "id": "caption",
+              "kind": "text",
+              "text": "Read the proposal forms and the two ordinal patterns."
+            }
+          ]
+        },
+        {
+          "id": "step.fi-ext-dates.autumn-and-december",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "vocab.syyskuu",
+            "vocab.lokakuu",
+            "vocab.marraskuu",
+            "vocab.joulukuu"
+          ],
+          "encounters": [
+            "vocab.syyskuu",
+            "vocab.lokakuu",
+            "vocab.marraskuu",
+            "vocab.joulukuu"
+          ],
+          "blocks": [
+            {
+              "id": "caption",
+              "kind": "text",
+              "text": "Recognise the last four months of the calendar."
+            }
+          ]
+        },
+        {
+          "id": "step.fi-ext-dates.interpret-availability",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-dates.interpret-availability"
+        },
+        {
+          "id": "step.fi-ext-dates.build-written-date",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-dates.build-written-date"
+        },
+        {
+          "id": "step.fi-ext-dates.propose-a-new-time",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-dates.propose-a-new-time"
+        },
+        {
+          "id": "step.fi-ext-dates.write-third-may",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-dates.write-third-may"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-dates.interpret-availability",
+          "lessonId": "lesson.fi-ext-dates.suggest-a-time",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "read and choose",
+          "prompt": "Which time can Noora make?",
+          "stimulus": "Leo: Hei, tavataanko huomenna? Voin tulla aamulla kello yhdeksän tai illalla kello kuusi.\nNoora: Aamu ei sovi. Kurssi alkaa kello yhdeksän ja olen koulussa. Illalla olen vapaa.\nKalenteri: Huomenna kirjasto on auki kello seitsemään. Illalla voimme tavata siellä kello kuusi. Kirjasto on lähellä asemaa, ja Leo tulee sinne bussilla.",
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "accepted": [
+            "evening"
+          ],
+          "choices": [
+            {
+              "id": "morning",
+              "text": "Kello 9"
+            },
+            {
+              "id": "evening",
+              "text": "Kello 18"
+            }
+          ],
+          "feedback": {
+            "correct": "Noora is in class in the morning and is free in the evening.",
+            "notSure": "Noora is in class in the morning and is free in the evening.",
+            "specific": {
+              "morning": "Noora is in class in the morning and is free in the evening."
+            },
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-dates.build-written-date",
+          "lessonId": "lesson.fi-ext-dates.suggest-a-time",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided construction",
+          "prompt": "Build the date for 5 June in words.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "viides"
+            },
+            {
+              "id": "tile-2",
+              "text": "viidentenä"
+            },
+            {
+              "id": "tile-3",
+              "text": "kesäkuu"
+            },
+            {
+              "id": "tile-4",
+              "text": "kesäkuuta"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-4"
+            ]
+          ],
+          "accepted": [
+            "viidentenä kesäkuuta"
+          ],
+          "feedback": {
+            "correct": "Viidentenä names the day. Kesäkuuta completes the date.",
+            "notSure": "Viidentenä names the day. Kesäkuuta completes the date.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-dates.propose-a-new-time",
+          "lessonId": "lesson.fi-ext-dates.suggest-a-time",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent writing",
+          "prompt": "Write a Finnish question to suggest the time.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "cue": {
+            "language": "en",
+            "text": "Tomorrow at 15.00."
+          },
+          "accepted": [
+            "Sopiiko huomenna kello 15?",
+            "Sopiiko huomenna kello 15.00?",
+            "Sopiiko kello 15 huomenna?",
+            "Sopiiko huomenna kello kolme?",
+            "Sopiiko huomenna klo 15?"
+          ],
+          "feedback": {
+            "correct": "The question proposes tomorrow at the given time.",
+            "notSure": "The question proposes tomorrow at the given time.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-dates.write-third-may",
+          "lessonId": "lesson.fi-ext-dates.suggest-a-time",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent writing",
+          "prompt": "Fill the date slot in Kurssi alkaa ___. Write the date in words.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "cue": {
+            "language": "en",
+            "text": "3 May."
+          },
+          "accepted": [
+            "kolmantena toukokuuta"
+          ],
+          "feedback": {
+            "correct": "Use kolmantena for the day and toukokuuta for the month.",
+            "notSure": "Use kolmantena for the day and toukokuuta for the month.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised reading forecasts and agreeing on a time."
+      },
+      "objective": "Propose a time and write one of two taught date patterns."
+    },
+    {
+      "id": "lesson.fi-ext-dates.change-the-plan",
+      "title": "Move a plan and check its duration",
+      "revision": 1,
+      "minutes": [
+        15,
+        15
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-dates.suggest-a-time"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-dates.duration-and-change",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "grammar.fi-ext-dates.duration-and-change"
+          ],
+          "encounters": [
+            "grammar.fi-ext-dates.duration-and-change"
+          ],
+          "blocks": [
+            {
+              "id": "heading",
+              "kind": "heading",
+              "text": "When it starts and how long it lasts"
+            },
+            {
+              "id": "start-and-duration",
+              "kind": "text",
+              "text": "Use alkaa to read a start and päättyy to recognise an end. With kestää, practise only the duration patterns tunnin and a number plus minuuttia. Kello 16 tells you when. Ennen kello 16 means before that time."
+            },
+            {
+              "id": "reschedule-a-slot",
+              "kind": "text",
+              "text": "Use Voinko siirtää ajan? to ask to move an appointment. Keep ajan as part of this expression. Siirrän states what you are moving. Myöhässä says someone or something is late."
+            },
+            {
+              "id": "move-appointment",
+              "kind": "example",
+              "text": "Voinko siirtää ajan?",
+              "translation": "Can I move the appointment?"
+            },
+            {
+              "id": "one-hour",
+              "kind": "example",
+              "text": "Tapaaminen kestää tunnin.",
+              "translation": "The meeting lasts an hour."
+            }
+          ]
+        },
+        {
+          "id": "step.fi-ext-dates.rescheduling-verbs",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "vocab.kestää",
+            "vocab.siirtää",
+            "vocab.ennen",
+            "vocab.päättyä"
+          ],
+          "encounters": [
+            "vocab.kestää",
+            "vocab.siirtää",
+            "vocab.ennen",
+            "vocab.päättyä"
+          ],
+          "blocks": [
+            {
+              "id": "caption",
+              "kind": "text",
+              "text": "Read the start, finish and change-of-time expressions in context."
+            }
+          ]
+        },
+        {
+          "id": "step.fi-ext-dates.duration-forms",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "vocab.tunti",
+            "vocab.minuutti",
+            "vocab.myohassa"
+          ],
+          "encounters": [
+            "vocab.tunti",
+            "vocab.minuutti",
+            "vocab.myohassa"
+          ],
+          "blocks": [
+            {
+              "id": "caption",
+              "kind": "text",
+              "text": "Use these forms to describe length of time and lateness."
+            }
+          ],
+          "promotions": [
+            "vocab.tunti",
+            "vocab.minuutti",
+            "vocab.myohassa"
+          ]
+        },
+        {
+          "id": "step.fi-ext-dates.read-a-reschedule-message",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-dates.read-a-reschedule-message"
+        },
+        {
+          "id": "step.fi-ext-dates.build-numbered-duration",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-dates.build-numbered-duration"
+        },
+        {
+          "id": "step.fi-ext-dates.propose-and-state-constraint",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-dates.propose-and-state-constraint"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-dates.read-a-reschedule-message",
+          "lessonId": "lesson.fi-ext-dates.change-the-plan",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "read and choose",
+          "prompt": "Which alternative ends before 17.00 and lasts 60 minutes?",
+          "stimulus": "Sari: Bussi on myöhässä. En ehdi tulla tänään kello kolme. Voinko siirtää ajan? Minun pitää olla kotona ennen kello 17.\nOhjaaja: Tänään on kaksi vapaata aikaa. A alkaa 15.30 ja päättyy 16.30. B alkaa 16.30 ja päättyy 17.30. Molemmat kestävät tunnin. Huomenna olen koulussa koko päivän.",
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "accepted": [
+            "a"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "A"
+            },
+            {
+              "id": "b",
+              "text": "B"
+            }
+          ],
+          "feedback": {
+            "correct": "Both last an hour. Only A finishes before 17.00.",
+            "notSure": "Both last an hour. Only A finishes before 17.00.",
+            "specific": {
+              "b": "Both last an hour. Only A finishes before 17.00."
+            },
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-dates.build-numbered-duration",
+          "lessonId": "lesson.fi-ext-dates.change-the-plan",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided construction",
+          "prompt": "Build a sentence saying that the meeting takes 30 minutes.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "Tapaaminen"
+            },
+            {
+              "id": "tile-2",
+              "text": "kestää"
+            },
+            {
+              "id": "tile-3",
+              "text": "30"
+            },
+            {
+              "id": "tile-4",
+              "text": "minuutti"
+            },
+            {
+              "id": "tile-5",
+              "text": "minuuttia"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-1",
+              "tile-2",
+              "tile-3",
+              "tile-5"
+            ]
+          ],
+          "accepted": [
+            "Tapaaminen kestää 30 minuuttia"
+          ],
+          "feedback": {
+            "correct": "Use minuuttia after this number.",
+            "notSure": "Use minuuttia after this number.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-dates.propose-and-state-constraint",
+          "lessonId": "lesson.fi-ext-dates.change-the-plan",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent writing",
+          "prompt": "Suggest the time on the first line. State the constraint on the second.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "cue": {
+            "language": "en",
+            "text": "New time: Thursday at 14.00. You need to be home before 16.00."
+          },
+          "accepted": [
+            "Sopiiko torstaina kello 14?\nMinun pitää olla kotona ennen kello 16.",
+            "Sopiiko torstaina klo 14?\nMinun pitää olla kotona ennen kello 16.",
+            "Sopiiko torstaina kello 14.00?\nMinun pitää olla kotona ennen kello 16.00.",
+            "Sopiiko torstaina kello 14?\nMinun täytyy olla kotona ennen kello 16."
+          ],
+          "feedback": {
+            "correct": "Your message proposes Thursday at 14.00 and says you must be home before 16.00.",
+            "notSure": "Your message proposes Thursday at 14.00 and says you must be home before 16.00.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          },
+          "lineCount": 2
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised reading forecasts and agreeing on a time."
+      },
+      "objective": "Read start and end times, then suggest an alternative with a practical constraint."
+    },
+    {
+      "id": "lesson.fi-ext-dates.choose-an-appointment",
+      "title": "Agree on a workable appointment",
+      "revision": 1,
+      "minutes": [
+        15,
+        15
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-dates.change-the-plan"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-dates.dates-checkpoint",
+          "required": true,
+          "kind": "checkpoint",
+          "heading": "Agree on a workable appointment",
+          "instruction": "Compare the slots, propose the viable one and write a different date in words.",
+          "linked": [],
+          "children": [
+            "ex.fi-ext-dates.primary-choose",
+            "ex.fi-ext-dates.primary-suggest",
+            "ex.fi-ext-dates.primary-date"
+          ],
+          "routes": {
+            "alternateInPractice": true,
+            "primary": {
+              "id": "fi-dates-primary",
+              "label": "May appointment"
+            },
+            "parallel": {
+              "id": "fi-dates-parallel",
+              "label": "June appointment"
+            }
+          },
+          "parallel": [
+            "ex.fi-ext-dates.parallel-choose",
+            "ex.fi-ext-dates.parallel-suggest",
+            "ex.fi-ext-dates.parallel-date"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-dates.primary-choose",
+          "lessonId": "lesson.fi-ext-dates.choose-an-appointment",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "read and choose",
+          "prompt": "Select the slot that meets the participant's needs.",
+          "stimulus": "Sää 3.5.: Ulkona sataa.\nOsallistuja: Minulla on aikaa tunti. Tarvitsen ajan sisällä. Ajan pitää päättyä viimeistään kello 17.00.\nA: Ulkona 15.30, kesto 60 min.\nB: Sisällä 16.00, kesto 60 min.",
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "accepted": [
+            "b"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "A"
+            },
+            {
+              "id": "b",
+              "text": "B"
+            }
+          ],
+          "feedback": {
+            "correct": "B is indoors and lasts one hour, from 16.00 to 17.00. A also ends in time but is outside in the rain.",
+            "notSure": "B is indoors and lasts one hour, from 16.00 to 17.00. A also ends in time but is outside in the rain.",
+            "specific": {
+              "a": "B is indoors and lasts one hour, from 16.00 to 17.00. A also ends in time but is outside in the rain."
+            },
+            "other": "This response does not match a checked answer. Compare it with the example."
+          },
+          "capability": "choose",
+          "capabilityDimension": "Viable slot",
+          "dimensionsByAnswer": {
+            "a": {
+              "Viable slot": "difficulty",
+              "Indoor suitability": "difficulty",
+              "Duration": "demonstrated",
+              "Cutoff": "demonstrated"
+            },
+            "b": {
+              "Viable slot": "demonstrated",
+              "Indoor suitability": "demonstrated",
+              "Duration": "demonstrated",
+              "Cutoff": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.fi-ext-dates.primary-suggest",
+          "lessonId": "lesson.fi-ext-dates.choose-an-appointment",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent writing",
+          "prompt": "Write a Finnish question proposing this appointment. A numeric date is fine.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "cue": {
+            "language": "en",
+            "text": "3 May at 16.00."
+          },
+          "accepted": [
+            "Sopiiko 3.5. kello 16?",
+            "Sopiiko 3.5. klo 16?",
+            "Sopiiko kello 16 3.5.?",
+            "Käykö 3.5. kello 16?",
+            "Sopiiko 3.5. 16?",
+            "Sopiiko 3.5. kello 16.00?",
+            "Sopiiko 3.5. klo 16.00?",
+            "Sopiiko kello 16.00 3.5.?",
+            "Käykö 3.5. kello 16.00?",
+            "Sopiiko 3.5. 16.00?",
+            "Sopiiko 3.5. kello 16:00?",
+            "Sopiiko 3.5. klo 16:00?",
+            "Sopiiko kello 16:00 3.5.?",
+            "Käykö 3.5. kello 16:00?",
+            "Sopiiko 3.5. 16:00?",
+            "Sopiiko kolmantena toukokuuta kello 16?",
+            "Sopiiko 3.5. klo. 16?"
+          ],
+          "dimensionsByAnswer": {
+            "sopiiko 3 5 kello 16": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko 3 5 klo 16": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko kello 16 3 5": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "käykö 3 5 kello 16": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko 3 5 16": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko 3 5 kello 16 00": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko 3 5 klo 16 00": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko kello 16 00 3 5": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "käykö 3 5 kello 16 00": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko 3 5 16 00": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko 3 5 kello 16:00": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko 3 5 klo 16:00": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko kello 16:00 3 5": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "käykö 3 5 kello 16:00": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko 3 5 16:00": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko kolmantena toukokuuta kello 16": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko 3 5 kello 15 30": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "difficulty",
+              "All details": "difficulty"
+            },
+            "sopiiko 3 5 kello 15:30": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "difficulty",
+              "All details": "difficulty"
+            },
+            "sopiiko 5 6 kello 16": {
+              "Proposal": "demonstrated",
+              "Date": "difficulty",
+              "Time": "demonstrated",
+              "All details": "difficulty"
+            },
+            "3 5 kello 16": {
+              "Proposal": "difficulty",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "difficulty"
+            }
+          },
+          "capability": "suggest",
+          "capabilityDimension": "All details",
+          "feedback": {
+            "correct": "Your proposal specifies 3 May at 16.00.",
+            "notSure": "Your proposal specifies 3 May at 16.00.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-dates.primary-date",
+          "lessonId": "lesson.fi-ext-dates.choose-an-appointment",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent writing",
+          "prompt": "Write the date in words to complete Kurssi alkaa ___.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [
+            "vocab.viides",
+            "vocab.toukokuu"
+          ],
+          "scored": [
+            "vocab.viides",
+            "vocab.toukokuu"
+          ],
+          "reviewCandidate": false,
+          "cue": {
+            "language": "en",
+            "text": "5 May."
+          },
+          "accepted": [
+            "viidentenä toukokuuta"
+          ],
+          "targetForms": {
+            "vocab.viides": "viidentenä",
+            "vocab.toukokuu": "toukokuuta"
+          },
+          "targetDimensions": {
+            "vocab.viides": "Ordinal form",
+            "vocab.toukokuu": "Month form"
+          },
+          "capability": "date",
+          "capabilityDimension": "Month form",
+          "dimensionsByAnswer": {
+            "viidentenä toukokuuta": {
+              "Ordinal form": "demonstrated",
+              "Month form": "demonstrated"
+            },
+            "viidentenä kesäkuuta": {
+              "Ordinal form": "demonstrated",
+              "Month form": "difficulty"
+            },
+            "viidentenä toukokuu": {
+              "Ordinal form": "demonstrated",
+              "Month form": "difficulty"
+            },
+            "kolmantena toukokuuta": {
+              "Ordinal form": "difficulty",
+              "Month form": "demonstrated"
+            },
+            "kolmantena kesäkuuta": {
+              "Ordinal form": "difficulty",
+              "Month form": "difficulty"
+            },
+            "kolmantena toukokuu": {
+              "Ordinal form": "difficulty",
+              "Month form": "difficulty"
+            },
+            "viides toukokuuta": {
+              "Ordinal form": "difficulty",
+              "Month form": "demonstrated"
+            },
+            "viides kesäkuuta": {
+              "Ordinal form": "difficulty",
+              "Month form": "difficulty"
+            },
+            "viides toukokuu": {
+              "Ordinal form": "difficulty",
+              "Month form": "difficulty"
+            }
+          },
+          "feedback": {
+            "correct": "Viidentenä is the day form and toukokuuta the month form.",
+            "notSure": "Viidentenä is the day form and toukokuuta the month form.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example.",
+            "near": {
+              "viides toukokuuta": "The month form is right. Use the day form that fits after alkaa."
+            }
+          }
+        },
+        {
+          "id": "ex.fi-ext-dates.parallel-choose",
+          "lessonId": "lesson.fi-ext-dates.choose-an-appointment",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "read and choose",
+          "prompt": "Select the slot that meets the participant's needs.",
+          "stimulus": "Sää 5.6.: Ulkona sataa.\nOsallistuja: Minulla on aikaa tunti. Tarvitsen ajan sisällä. Ajan pitää päättyä viimeistään kello 16.00.\nA: Sisällä 15.00, kesto 60 min.\nB: Ulkona 14.30, kesto 60 min.",
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "accepted": [
+            "a"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "A"
+            },
+            {
+              "id": "b",
+              "text": "B"
+            }
+          ],
+          "feedback": {
+            "correct": "A is indoors and lasts one hour, from 15.00 to 16.00. B also ends in time but is outside in the rain.",
+            "notSure": "A is indoors and lasts one hour, from 15.00 to 16.00. B also ends in time but is outside in the rain.",
+            "specific": {
+              "b": "A is indoors and lasts one hour, from 15.00 to 16.00. B also ends in time but is outside in the rain."
+            },
+            "other": "This response does not match a checked answer. Compare it with the example."
+          },
+          "capability": "choose",
+          "capabilityDimension": "Viable slot",
+          "dimensionsByAnswer": {
+            "a": {
+              "Viable slot": "demonstrated",
+              "Indoor suitability": "demonstrated",
+              "Duration": "demonstrated",
+              "Cutoff": "demonstrated"
+            },
+            "b": {
+              "Viable slot": "difficulty",
+              "Indoor suitability": "difficulty",
+              "Duration": "demonstrated",
+              "Cutoff": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.fi-ext-dates.parallel-suggest",
+          "lessonId": "lesson.fi-ext-dates.choose-an-appointment",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent writing",
+          "prompt": "Write a Finnish question proposing this appointment. A numeric date is fine.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "cue": {
+            "language": "en",
+            "text": "5 June at 15.00."
+          },
+          "accepted": [
+            "Sopiiko 5.6. kello 15?",
+            "Sopiiko 5.6. klo 15?",
+            "Sopiiko kello 15 5.6.?",
+            "Käykö 5.6. kello 15?",
+            "Sopiiko 5.6. 15?",
+            "Sopiiko 5.6. kello 15.00?",
+            "Sopiiko 5.6. klo 15.00?",
+            "Sopiiko kello 15.00 5.6.?",
+            "Käykö 5.6. kello 15.00?",
+            "Sopiiko 5.6. 15.00?",
+            "Sopiiko 5.6. kello 15:00?",
+            "Sopiiko 5.6. klo 15:00?",
+            "Sopiiko kello 15:00 5.6.?",
+            "Käykö 5.6. kello 15:00?",
+            "Sopiiko 5.6. 15:00?",
+            "Sopiiko viidentenä kesäkuuta kello 15?",
+            "Sopiiko 5.6. klo. 15?"
+          ],
+          "dimensionsByAnswer": {
+            "sopiiko 5 6 kello 15": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko 5 6 klo 15": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko kello 15 5 6": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "käykö 5 6 kello 15": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko 5 6 15": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko 5 6 kello 15 00": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko 5 6 klo 15 00": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko kello 15 00 5 6": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "käykö 5 6 kello 15 00": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko 5 6 15 00": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko 5 6 kello 15:00": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko 5 6 klo 15:00": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko kello 15:00 5 6": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "käykö 5 6 kello 15:00": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko 5 6 15:00": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko viidentenä kesäkuuta kello 15": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "demonstrated"
+            },
+            "sopiiko 5 6 kello 14 30": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "difficulty",
+              "All details": "difficulty"
+            },
+            "sopiiko 5 6 kello 14:30": {
+              "Proposal": "demonstrated",
+              "Date": "demonstrated",
+              "Time": "difficulty",
+              "All details": "difficulty"
+            },
+            "sopiiko 3 5 kello 15": {
+              "Proposal": "demonstrated",
+              "Date": "difficulty",
+              "Time": "demonstrated",
+              "All details": "difficulty"
+            },
+            "5 6 kello 15": {
+              "Proposal": "difficulty",
+              "Date": "demonstrated",
+              "Time": "demonstrated",
+              "All details": "difficulty"
+            }
+          },
+          "capability": "suggest",
+          "capabilityDimension": "All details",
+          "feedback": {
+            "correct": "Your proposal specifies 5 June at 15.00.",
+            "notSure": "Your proposal specifies 5 June at 15.00.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-dates.parallel-date",
+          "lessonId": "lesson.fi-ext-dates.choose-an-appointment",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent writing",
+          "prompt": "Write the date in words to complete Kurssi alkaa ___.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [
+            "vocab.kolmas",
+            "vocab.kesäkuu"
+          ],
+          "scored": [
+            "vocab.kolmas",
+            "vocab.kesäkuu"
+          ],
+          "reviewCandidate": false,
+          "cue": {
+            "language": "en",
+            "text": "3 June."
+          },
+          "accepted": [
+            "kolmantena kesäkuuta"
+          ],
+          "targetForms": {
+            "vocab.kolmas": "kolmantena",
+            "vocab.kesäkuu": "kesäkuuta"
+          },
+          "targetDimensions": {
+            "vocab.kolmas": "Ordinal form",
+            "vocab.kesäkuu": "Month form"
+          },
+          "capability": "date",
+          "capabilityDimension": "Month form",
+          "dimensionsByAnswer": {
+            "kolmantena kesäkuuta": {
+              "Ordinal form": "demonstrated",
+              "Month form": "demonstrated"
+            },
+            "kolmantena toukokuuta": {
+              "Ordinal form": "demonstrated",
+              "Month form": "difficulty"
+            },
+            "kolmantena kesäkuu": {
+              "Ordinal form": "demonstrated",
+              "Month form": "difficulty"
+            },
+            "viidentenä kesäkuuta": {
+              "Ordinal form": "difficulty",
+              "Month form": "demonstrated"
+            },
+            "viidentenä toukokuuta": {
+              "Ordinal form": "difficulty",
+              "Month form": "difficulty"
+            },
+            "viidentenä kesäkuu": {
+              "Ordinal form": "difficulty",
+              "Month form": "difficulty"
+            },
+            "kolmas kesäkuuta": {
+              "Ordinal form": "difficulty",
+              "Month form": "demonstrated"
+            },
+            "kolmas toukokuuta": {
+              "Ordinal form": "difficulty",
+              "Month form": "difficulty"
+            },
+            "kolmas kesäkuu": {
+              "Ordinal form": "difficulty",
+              "Month form": "difficulty"
+            }
+          },
+          "feedback": {
+            "correct": "Kolmantena is the day form and kesäkuuta the month form.",
+            "notSure": "Kolmantena is the day form and kesäkuuta the month form.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example.",
+            "near": {
+              "kolmantena kesäkuu": "The day form is right. Use the month form for a written date."
+            }
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised reading forecasts and agreeing on a time."
+      },
+      "objective": "Use the forecast, length and cutoff to choose a slot, then write a proposal and a fresh date form."
+    }
+  ],
+  "reviewBank": [],
+  "participation": {},
+  "completion": {
+    "heading": "Weather, dates and plans",
+    "body": "You practised reading forecasts and agreeing on a time."
+  }
+}

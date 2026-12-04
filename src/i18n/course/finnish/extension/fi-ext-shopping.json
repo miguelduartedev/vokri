@@ -1,0 +1,968 @@
+{
+  "unitTitle": {
+    "sv": "Inköp och ägodelar",
+    "fi": "Ostokset ja tavarat"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Inköp och ägodelar",
+      "fi": "Ostokset ja tavarat"
+    },
+    "body": {
+      "sv": "Du övade på att välja kläder, läsa etiketter och skriva till en butik.",
+      "fi": "Harjoittelit vaatteiden valintaa, tuotelappujen lukemista ja viestin kirjoittamista kauppaan."
+    }
+  },
+  "lessons": {
+    "lesson.fi-ext-shopping.find-a-size": {
+      "title": {
+        "sv": "Hitta ett plagg i rätt storlek",
+        "fi": "Löydä oikeankokoinen vaate"
+      },
+      "completion": {
+        "sv": "Du övade på att välja kläder, läsa etiketter och skriva till en butik.",
+        "fi": "Harjoittelit vaatteiden valintaa, tuotelappujen lukemista ja viestin kirjoittamista kauppaan."
+      },
+      "blocks": {
+        "step.fi-ext-shopping.singular-labels": {
+          "heading": {
+            "text": {
+              "sv": "Klädetiketter",
+              "fi": "Vaatteiden tuotelaput"
+            }
+          },
+          "read-the-size": {
+            "text": {
+              "sv": "Utgå från plagget och storleken. I uttrycket punainen paita beskriver färgen en tröja. Här betyder koko klädstorlek. Läs storleksbokstäverna som etiketter.",
+              "fi": "Aloita vaatteesta ja koosta. Ilmauksessa punainen paita väri kuvaa yhtä paitaa. Koko tarkoittaa tässä vaatekokoa. Lue kokokirjaimet sellaisinaan."
+            }
+          },
+          "red-shirt": {
+            "translation": {
+              "sv": "Här är en röd tröja."
+            }
+          },
+          "jacket-price": {
+            "translation": {
+              "sv": "Den här jackan kostar 25 euro."
+            }
+          }
+        },
+        "step.fi-ext-shopping.clothing-forms": {
+          "caption": {
+            "text": {
+              "sv": "Läs de vanligaste plaggetiketterna och storleken.",
+              "fi": "Lue tavallisimmat vaatteiden nimet ja kokomerkintä."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-shopping.find-miras-shirt": {
+          "instruction": {
+            "sv": "Vilket kort stämmer med Miras meddelande?",
+            "fi": "Mikä kortti vastaa Miran viestiä?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kort B har rätt färg och storlek och håller sig inom budgeten. A har rätt färg men fel storlek.",
+              "fi": "Kortissa B on oikea väri ja koko, ja hinta mahtuu budjettiin. Kortissa A väri on oikea, mutta koko on väärä."
+            },
+            "notSure": {
+              "sv": "Kort B har rätt färg och storlek och håller sig inom budgeten. A har rätt färg men fel storlek.",
+              "fi": "Kortissa B on oikea väri ja koko, ja hinta mahtuu budjettiin. Kortissa A väri on oikea, mutta koko on väärä."
+            },
+            "specific": {
+              "a": {
+                "sv": "Kort B har rätt färg och storlek och håller sig inom budgeten. A har rätt färg men fel storlek.",
+                "fi": "Kortissa B on oikea väri ja koko, ja hinta mahtuu budjettiin. Kortissa A väri on oikea, mutta koko on väärä."
+              }
+            },
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-shopping.build-colour-label": {
+          "instruction": {
+            "sv": "Bygg en etikett för en blå jacka.",
+            "fi": "Rakenna tuotelappu yhdelle siniselle takille."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Här beskriver sininen en jacka i singular.",
+              "fi": "Tässä tuotelapussa sininen kuvaa yhtä takkia."
+            },
+            "notSure": {
+              "sv": "Här beskriver sininen en jacka i singular.",
+              "fi": "Tässä tuotelapussa sininen kuvaa yhtä takkia."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-shopping.write-price-from-new-card": {
+          "instruction": {
+            "sv": "Skriv en finsk mening som anger jackans pris.",
+            "fi": "Kirjoita yksi suomenkielinen lause, jossa kerrot takin hinnan."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Plagget är en jacka och kostar 29 euro.",
+              "fi": "Vaate on takki, ja sen hinta on 29 euroa."
+            },
+            "notSure": {
+              "sv": "Plagget är en jacka och kostar 29 euro.",
+              "fi": "Vaate on takki, ja sen hinta on 29 euroa."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        }
+      },
+      "checkpoints": {},
+      "objective": {
+        "sv": "Hitta plagget som stämmer med kundens önskemål om färg, storlek och pris.",
+        "fi": "Valitse vaate, jonka väri, koko ja hinta sopivat asiakkaalle."
+      },
+      "senses": {
+        "step.fi-ext-shopping.clothing-forms": {
+          "[\"vocab.paita\",\"paita\",\"shirt\"]": {
+            "sv": "tröja"
+          },
+          "[\"vocab.takki\",\"takki\",\"jacket\"]": {
+            "sv": "jacka"
+          },
+          "[\"vocab.koko\",\"koko\",\"clothing size\"]": {
+            "sv": "klädstorlek"
+          },
+          "[\"vocab.mekko\",\"mekko\",\"dress\"]": {
+            "sv": "klänning"
+          },
+          "[\"vocab.housut\",\"housut\",\"trousers\"]": {
+            "sv": "byxor"
+          }
+        }
+      }
+    },
+    "lesson.fi-ext-shopping.tell-what-is-available": {
+      "title": {
+        "sv": "Läs lagerbesked och antal",
+        "fi": "Lue saatavuustiedot ja määrät"
+      },
+      "completion": {
+        "sv": "Du övade på att välja kläder, läsa etiketter och skriva till en butik.",
+        "fi": "Harjoittelit vaatteiden valintaa, tuotelappujen lukemista ja viestin kirjoittamista kauppaan."
+      },
+      "blocks": {
+        "step.fi-ext-shopping.counts-and-stock": {
+          "heading": {
+            "text": {
+              "sv": "En vara, ett antal och en känd grupp",
+              "fi": "Yksi tuote, lukumäärä ja tietty joukko"
+            }
+          },
+          "count-or-stock": {
+            "text": {
+              "sv": "Jämför yksi paita, kaksi paitaa och paidat. De två första uttrycken anger ett antal. Det tredje syftar på tröjorna ni redan talar om. Öva hela böjningsmönstren paita/paitaa/paidat och takki/takkia/takit.",
+              "fi": "Vertaa ilmauksia yksi paita, kaksi paitaa ja paidat. Kaksi ensimmäistä ilmoittavat lukumäärän. Kolmas viittaa paitoihin, joista jo puhutaan. Harjoittele taivutussarjoja paita/paitaa/paidat ja takki/takkia/takit."
+            }
+          },
+          "known-plural-agreement": {
+            "text": {
+              "sv": "I paidat blir t till d. I takit blir kk till k. Adjektivet byter också form i lagerbeskedet: punainen → punaiset, uusi → uudet. Använd ovat loppu som ett färdigt uttryck för att varorna är slut.",
+              "fi": "Muodossa paidat t muuttuu d:ksi. Muodossa takit kk muuttuu k:ksi. Saatavuusviestissä myös adjektiivi vaihtaa muotoa: punainen → punaiset, uusi → uudet. Käytä ilmausta ovat loppu kokonaisuutena."
+            }
+          },
+          "shirt-count": {
+            "translation": {
+              "sv": "En tröja, två tröjor."
+            }
+          },
+          "stock-predicate": {
+            "translation": {
+              "sv": "De röda tröjorna är slut."
+            }
+          }
+        },
+        "step.fi-ext-shopping.stock-forms": {
+          "caption": {
+            "text": {
+              "sv": "Jämför formerna så som de används i lagerbesked.",
+              "fi": "Vertaa muotoja sen mukaan, miten niitä käytetään saatavuusviesteissä."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-shopping.read-stock": {
+          "instruction": {
+            "sv": "Olli behöver två plagg. Vad kan han köpa i dag?",
+            "fi": "Olli tarvitsee kaksi vaatetta. Mitä hän voi ostaa tänään?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det finns två jackor i dag. Tröjorna kommer först i morgon.",
+              "fi": "Tänään on saatavilla kaksi takkia. Paitoja on taas huomenna."
+            },
+            "notSure": {
+              "sv": "Det finns två jackor i dag. Tröjorna kommer först i morgon.",
+              "fi": "Tänään on saatavilla kaksi takkia. Paitoja on taas huomenna."
+            },
+            "specific": {
+              "shirts": {
+                "sv": "Det finns två jackor i dag. Tröjorna kommer först i morgon.",
+                "fi": "Tänään on saatavilla kaksi takkia. Paitoja on taas huomenna."
+              }
+            },
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-shopping.build-count": {
+          "instruction": {
+            "sv": "Bygg etiketten ”två jackor”.",
+            "fi": "Rakenna ilmaus, joka tarkoittaa kahta takkia. Käytä lukusanaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "I den här mängdangivelsen följs kaksi av takkia.",
+              "fi": "Tässä lukumääräilmauksessa kaksi saa parikseen muodon takkia."
+            },
+            "notSure": {
+              "sv": "I den här mängdangivelsen följs kaksi av takkia.",
+              "fi": "Tässä lukumääräilmauksessa kaksi saa parikseen muodon takkia."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-shopping.build-known-stock": {
+          "instruction": {
+            "sv": "Bygg uttrycket för de nya tröjorna som ni redan talar om.",
+            "fi": "Rakenna ilmaus, joka tarkoittaa puheena olevia uusia paitoja. Käytä tuttua t-monikkoa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Båda orden står i den övade pluralformen.",
+              "fi": "Molemmat sanat ovat harjoitellussa monikkomuodossa."
+            },
+            "notSure": {
+              "sv": "Båda orden står i den övade pluralformen.",
+              "fi": "Molemmat sanat ovat harjoitellussa monikkomuodossa."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-shopping.report-new-stock": {
+          "instruction": {
+            "sv": "Skriv den finska nominalfrasen framför ovat loppu.",
+            "fi": "Kirjoita substantiivi ja sitä kuvaava sana ilmauksen ovat loppu eteen."
+          },
+          "cue": {
+            "english": "The red jackets.",
+            "swedish": "De röda jackorna.",
+            "instructionEnglish": "Write the Finnish noun group before ovat loppu."
+          },
+          "cueInstruction": {
+            "sv": "Skriv den finska nominalfrasen framför ovat loppu.",
+            "fi": "Kirjoita substantiivi ja sitä kuvaava sana ilmauksen ovat loppu eteen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Punaiset står i plural tillsammans med takit.",
+              "fi": "Adjektiivi punaiset on monikossa kuten takit."
+            },
+            "notSure": {
+              "sv": "Punaiset står i plural tillsammans med takit.",
+              "fi": "Adjektiivi punaiset on monikossa kuten takit."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        }
+      },
+      "checkpoints": {},
+      "objective": {
+        "sv": "Skilj ett antal från ett besked om en känd grupp varor.",
+        "fi": "Erota lukumäärä viestistä, joka koskee tiettyjä tuotteita."
+      },
+      "senses": {
+        "step.fi-ext-shopping.stock-forms": {
+          "[\"vocab.uusi\",\"uusi\",\"new\"]": {
+            "sv": "ny"
+          },
+          "[\"vocab.uusi\",\"uudet\",\"new (plural)\"]": {
+            "sv": "nya"
+          },
+          "[\"vocab.loppu\",\"loppu\",\"out of stock\"]": {
+            "sv": "slut i lager"
+          },
+          "[\"vocab.kenkä\",\"kenkä\",\"shoe\"]": {
+            "sv": "sko"
+          },
+          "[\"vocab.kenkä\",\"kengät\",\"shoes\"]": {
+            "sv": "skor"
+          },
+          "[\"vocab.vaate\",\"vaate\",\"garment\"]": {
+            "sv": "plagg"
+          },
+          "[\"vocab.paita\",\"paitaa\",\"shirt after a number\"]": {
+            "sv": "tröja efter ett räkneord"
+          },
+          "[\"vocab.paita\",\"paidat\",\"shirts in a known set\"]": {
+            "sv": "tröjor i en känd grupp"
+          },
+          "[\"vocab.takki\",\"takkia\",\"jacket after a number\"]": {
+            "sv": "jacka efter ett räkneord"
+          },
+          "[\"vocab.takki\",\"takit\",\"jackets in a known set\"]": {
+            "sv": "jackor i en känd grupp"
+          },
+          "[\"vocab.punainen\",\"punaiset\",\"red, describing several items\"]": {
+            "sv": "röda, om flera saker"
+          }
+        }
+      }
+    },
+    "lesson.fi-ext-shopping.compare-item-labels": {
+      "title": {
+        "sv": "Jämför priser och etiketter",
+        "fi": "Vertaile hintoja ja tuotelappuja"
+      },
+      "completion": {
+        "sv": "Du övade på att välja kläder, läsa etiketter och skriva till en butik.",
+        "fi": "Harjoittelit vaatteiden valintaa, tuotelappujen lukemista ja viestin kirjoittamista kauppaan."
+      },
+      "blocks": {
+        "step.fi-ext-shopping.genitive-prices": {
+          "heading": {
+            "text": {
+              "sv": "Priset på en vara",
+              "fi": "Tuotteen hinta"
+            }
+          },
+          "genitive-stems": {
+            "text": {
+              "sv": "Använd paidan hinta eller takin hinta för att ange vilken vara priset gäller. Samma stammar finns i paidat och takit: paida- och taki-. Halpa och kallis beskriver priset i förhållande till en gräns.",
+              "fi": "Ilmaukset paidan hinta ja takin hinta kertovat, minkä tuotteen hinnasta on kyse. Samat vartalot paida- ja taki- löytyvät muodoista paidat ja takit. Halpa ja kallis kuvaavat hintaa suhteessa annettuun rajaan."
+            }
+          },
+          "shirt-label": {
+            "translation": {
+              "sv": "Tröjan kostar 18 euro."
+            }
+          },
+          "expensive-jacket": {
+            "translation": {
+              "sv": "Jackan är dyr."
+            }
+          }
+        },
+        "step.fi-ext-shopping.price-forms": {
+          "caption": {
+            "text": {
+              "sv": "Leta efter de här formerna på prislapparna.",
+              "fi": "Etsi nämä muodot hintalapuista."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-shopping.choose-within-budget": {
+          "instruction": {
+            "sv": "Du behöver en jacka och kan betala högst 26 euro. Vilket kort fungerar?",
+            "fi": "Tarvitset takin ja voit käyttää enintään 26 euroa. Mikä kortti sopii?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "B är en jacka inom budgeten. A kostar för mycket och C är en tröja.",
+              "fi": "B on takki, jonka hinta mahtuu budjettiin. A maksaa liikaa, ja C on paita."
+            },
+            "notSure": {
+              "sv": "B är en jacka inom budgeten. A kostar för mycket och C är en tröja.",
+              "fi": "B on takki, jonka hinta mahtuu budjettiin. A maksaa liikaa, ja C on paita."
+            },
+            "specific": {
+              "a": {
+                "sv": "B är en jacka inom budgeten. A kostar för mycket och C är en tröja.",
+                "fi": "B on takki, jonka hinta mahtuu budjettiin. A maksaa liikaa, ja C on paita."
+              },
+              "c": {
+                "sv": "B är en jacka inom budgeten. A kostar för mycket och C är en tröja.",
+                "fi": "B on takki, jonka hinta mahtuu budjettiin. A maksaa liikaa, ja C on paita."
+              }
+            },
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-shopping.choose-price-stem": {
+          "instruction": {
+            "sv": "Bygg början på prisuppgiften för jackan.",
+            "fi": "Rakenna takin hintalapun alku."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Takin visar att priset gäller jackan.",
+              "fi": "Muoto takin kertoo, minkä tuotteen hinnasta on kyse."
+            },
+            "notSure": {
+              "sv": "Takin visar att priset gäller jackan.",
+              "fi": "Muoto takin kertoo, minkä tuotteen hinnasta on kyse."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-shopping.report-price-fresh-label": {
+          "instruction": {
+            "sv": "Ange priset på finska. Du kan använda en prisuppgift eller en mening som säger vad plagget kostar.",
+            "fi": "Kerro hinta suomeksi. Voit käyttää hintalapun ilmausta tai lausetta, jossa kerrot, mitä vaate maksaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "21 euro är rätt. Paidan hinta visar dessutom mönstret med genitiv.",
+              "fi": "21 euroa on oikein. Ilmaus paidan hinta osoittaa myös genetiivin käytön."
+            },
+            "notSure": {
+              "sv": "21 euro är rätt. Paidan hinta visar dessutom mönstret med genitiv.",
+              "fi": "21 euroa on oikein. Ilmaus paidan hinta osoittaa myös genetiivin käytön."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        }
+      },
+      "checkpoints": {},
+      "objective": {
+        "sv": "Jämför tre etiketter med en given budget och ange ett pris.",
+        "fi": "Vertaile kolmea tuotelappua annetulla budjetilla ja kerro yhden vaatteen hinta."
+      },
+      "senses": {
+        "step.fi-ext-shopping.price-forms": {
+          "[\"vocab.halpa\",\"halpa\",\"inexpensive\"]": {
+            "sv": "billig"
+          },
+          "[\"vocab.kallis\",\"kallis\",\"expensive\"]": {
+            "sv": "dyr"
+          },
+          "[\"vocab.alennus\",\"alennus\",\"discount\"]": {
+            "sv": "rabatt"
+          },
+          "[\"vocab.tarjous\",\"tarjous\",\"special offer\"]": {
+            "sv": "erbjudande"
+          },
+          "[\"vocab.paita\",\"paidan\",\"of the shirt, in a price label\"]": {
+            "sv": "tröjans, i en prisuppgift"
+          },
+          "[\"vocab.takki\",\"takin\",\"of the jacket, in a price label\"]": {
+            "sv": "jackans, i en prisuppgift"
+          }
+        }
+      }
+    },
+    "lesson.fi-ext-shopping.write-an-order": {
+      "title": {
+        "sv": "Fråga om en beställning eller ett byte",
+        "fi": "Kysy tilauksesta tai vaihdosta"
+      },
+      "completion": {
+        "sv": "Du övade på att välja kläder, läsa etiketter och skriva till en butik.",
+        "fi": "Harjoittelit vaatteiden valintaa, tuotelappujen lukemista ja viestin kirjoittamista kauppaan."
+      },
+      "blocks": {
+        "step.fi-ext-shopping.practical-shop-request": {
+          "heading": {
+            "text": {
+              "sv": "Att prova och byta",
+              "fi": "Sovittaminen ja vaihtaminen"
+            }
+          },
+          "request-frames": {
+            "text": {
+              "sv": "Efter voinko kommer verbets grundform. Sovittaa betyder att prova ett plagg och vaihtaa att byta det. Palauttaa betyder att lämna tillbaka det. Lär dig tätä takkia och tätä paitaa som hela uttryck. Kuitti betyder kvitto.",
+              "fi": "Voinko-sanan jälkeen käytetään verbin perusmuotoa. Sovittaa tarkoittaa vaatteen kokeilemista, vaihtaa vaihtoon viemistä ja palauttaa takaisin viemistä. Opettele tätä takkia ja tätä paitaa kokonaisina ilmauksina. Kuitti on ostotosite."
+            }
+          },
+          "first-person-stems": {
+            "text": {
+              "sv": "Jämför frågans grundform med formerna sovitan och vaihdan i påståenden om vad du gör. I vaihdan blir ht till hd.",
+              "fi": "Vertaa kysymyksen perusmuotoa minä-muotoihin sovitan ja vaihdan. Muodossa vaihdan ht muuttuu hd:ksi."
+            }
+          },
+          "fitting": {
+            "translation": {
+              "sv": "Får jag prova den här jackan?"
+            }
+          },
+          "receipt": {
+            "translation": {
+              "sv": "Jag har kvittot."
+            }
+          }
+        },
+        "step.fi-ext-shopping.shop-request-forms": {
+          "caption": {
+            "text": {
+              "sv": "Jämför vad du kan be om och lägg märke till ordet för kvitto.",
+              "fi": "Vertaa eri pyyntöjä ja paina mieleen kuitin nimi."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-shopping.read-exchange": {
+          "instruction": {
+            "sv": "Vad vill Aino ha hjälp med i butiken?",
+            "fi": "Mihin Aino pyytää apua kaupassa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Aino vill byta till en annan storlek och har kvittot.",
+              "fi": "Aino haluaa vaihtaa paidan toiseen kokoon, ja hänellä on kuitti."
+            },
+            "notSure": {
+              "sv": "Aino vill byta till en annan storlek och har kvittot.",
+              "fi": "Aino haluaa vaihtaa paidan toiseen kokoon, ja hänellä on kuitti."
+            },
+            "specific": {
+              "return": {
+                "sv": "Aino vill byta till en annan storlek och har kvittot.",
+                "fi": "Aino haluaa vaihtaa paidan toiseen kokoon, ja hänellä on kuitti."
+              }
+            },
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-shopping.build-fitting-request": {
+          "instruction": {
+            "sv": "Bygg en fråga om att få prova jackan med uttrycket som ges.",
+            "fi": "Rakenna sovituskysymys käyttäen valmista takki-ilmausta."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "I frågan kommer grundformen sovittaa efter voinko.",
+              "fi": "Kysymyksessä voinko-sanan jälkeen tulee perusmuoto sovittaa."
+            },
+            "notSure": {
+              "sv": "I frågan kommer grundformen sovittaa efter voinko.",
+              "fi": "Kysymyksessä voinko-sanan jälkeen tulee perusmuoto sovittaa."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-shopping.build-exchange-request": {
+          "instruction": {
+            "sv": "Be att få byta plagget. Använd uttrycket tätä takkia.",
+            "fi": "Pyydä vaihtamaan vaate. Käytä annettua ilmausta tätä takkia."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Vaihtaa är grundformen efter voinko när du ber att få byta plagget.",
+              "fi": "Vaihtopyynnössä voinko-sanan jälkeen tulee perusmuoto vaihtaa."
+            },
+            "notSure": {
+              "sv": "Vaihtaa är grundformen efter voinko när du ber att få byta plagget.",
+              "fi": "Vaihtopyynnössä voinko-sanan jälkeen tulee perusmuoto vaihtaa."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-shopping.ask-fresh-fitting": {
+          "instruction": {
+            "sv": "Fråga om du får prova tröjan. Använd uttrycket tätä paitaa.",
+            "fi": "Kysy, saatko sovittaa paitaa. Käytä annettua ilmausta tätä paitaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Din fråga gäller att få prova tröjan. Det givna uttryckets böjning ingår inte i bedömningen.",
+              "fi": "Kysymyksesi koskee paidan sovittamista. Annetun ilmauksen taivutusta ei arvioida."
+            },
+            "notSure": {
+              "sv": "Din fråga gäller att få prova tröjan. Det givna uttryckets böjning ingår inte i bedömningen.",
+              "fi": "Kysymyksesi koskee paidan sovittamista. Annetun ilmauksen taivutusta ei arvioida."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-shopping.interpret-shop-reply": {
+          "instruction": {
+            "sv": "När kan du prova den?",
+            "fi": "Milloin voit sovittaa paitaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Butiken föreslår i morgon klockan tre.",
+              "fi": "Kauppa ehdottaa huomista kello kolmea."
+            },
+            "notSure": {
+              "sv": "Butiken föreslår i morgon klockan tre.",
+              "fi": "Kauppa ehdottaa huomista kello kolmea."
+            },
+            "specific": {
+              "today": {
+                "sv": "Butiken föreslår i morgon klockan tre.",
+                "fi": "Kauppa ehdottaa huomista kello kolmea."
+              }
+            },
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        }
+      },
+      "checkpoints": {
+        "step.fi-ext-shopping.shop-reply": {
+          "heading": {
+            "sv": "Fråga om en beställning eller ett byte",
+            "fi": "Kysy tilauksesta tai vaihdosta"
+          },
+          "instruction": {
+            "sv": "Läs butikens svar när du har ställt din fråga.",
+            "fi": "Lue kaupan vastaus, kun olet esittänyt kysymyksesi."
+          }
+        }
+      },
+      "objective": {
+        "sv": "Använd en kort finsk fråga för att be att få prova eller byta ett plagg.",
+        "fi": "Pyydä lyhyellä suomenkielisellä kysymyksellä lupaa sovittaa tai vaihtaa vaate."
+      },
+      "senses": {
+        "step.fi-ext-shopping.shop-request-forms": {
+          "[\"vocab.vaihtaa\",\"vaihtaa\",\"exchange an item\"]": {
+            "sv": "byta en vara"
+          },
+          "[\"vocab.vaihtaa\",\"vaihdan\",\"I will exchange it\"]": {
+            "sv": "jag byter"
+          },
+          "[\"vocab.sovittaa\",\"sovittaa\",\"try a garment on\"]": {
+            "sv": "prova ett plagg"
+          },
+          "[\"vocab.sovittaa\",\"sovitan\",\"I will try it on\"]": {
+            "sv": "jag provar"
+          },
+          "[\"vocab.palauttaa\",\"palauttaa\",\"return an item\"]": {
+            "sv": "lämna tillbaka en vara"
+          },
+          "[\"vocab.sopiva\",\"sopiva\",\"a good fit\"]": {
+            "sv": "som passar"
+          },
+          "[\"vocab.kuitti\",\"kuitti\",\"receipt\"]": {
+            "sv": "kvitto"
+          }
+        }
+      }
+    },
+    "lesson.fi-ext-shopping.make-a-shop-choice": {
+      "title": {
+        "sv": "Välj en vara och kontakta butiken",
+        "fi": "Valitse tuote ja ota yhteyttä kauppaan"
+      },
+      "completion": {
+        "sv": "Du övade på att välja kläder, läsa etiketter och skriva till en butik.",
+        "fi": "Harjoittelit vaatteiden valintaa, tuotelappujen lukemista ja viestin kirjoittamista kauppaan."
+      },
+      "blocks": {},
+      "exercises": {
+        "ex.fi-ext-shopping.primary-choose": {
+          "instruction": {
+            "sv": "Välj annonsen som passar kunden.",
+            "fi": "Valitse asiakkaalle sopiva ilmoitus."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "B finns i storlek M och kostar 22 euro. A kostar 19 euro och ryms i budgeten, men har storlek S.",
+              "fi": "B on kokoa M ja maksaa 22 euroa. A maksaa 19 euroa ja sopii budjettiin, mutta on kokoa S."
+            },
+            "notSure": {
+              "sv": "B finns i storlek M och kostar 22 euro. A kostar 19 euro och ryms i budgeten, men har storlek S.",
+              "fi": "B on kokoa M ja maksaa 22 euroa. A maksaa 19 euroa ja sopii budjettiin, mutta on kokoa S."
+            },
+            "specific": {
+              "a": {
+                "sv": "B finns i storlek M och kostar 22 euro. A kostar 19 euro och ryms i budgeten, men har storlek S.",
+                "fi": "B on kokoa M ja maksaa 22 euroa. A maksaa 19 euroa ja sopii budjettiin, mutta on kokoa S."
+              }
+            },
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-shopping.primary-request": {
+          "instruction": {
+            "sv": "Fråga på finska om du får prova den. Använd tätä paitaa. Ange storleken på rad två.",
+            "fi": "Kysy suomeksi, saatko sovittaa paitaa. Käytä ilmausta tätä paitaa. Ilmoita koko toisella rivillä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "På första raden ber du att få prova tröjan. På den andra anger du storlek M.",
+              "fi": "Ensimmäisellä rivillä kysyt paidan sovittamisesta. Toisella ilmoitat koon M."
+            },
+            "notSure": {
+              "sv": "På första raden ber du att få prova tröjan. På den andra anger du storlek M.",
+              "fi": "Ensimmäisellä rivillä kysyt paidan sovittamisesta. Toisella ilmoitat koon M."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-shopping.primary-stock": {
+          "instruction": {
+            "sv": "En annan skylt saknar en nominalfras. Skriv den framför ovat loppu.",
+            "fi": "Toisesta ilmoituksesta puuttuu ilmaus. Kirjoita se kohtaan ennen sanoja ovat loppu."
+          },
+          "cue": {
+            "english": "The red shirts.",
+            "swedish": "De röda tröjorna.",
+            "instructionEnglish": "A different notice has a missing noun group. Write it before ovat loppu."
+          },
+          "cueInstruction": {
+            "sv": "En annan skylt saknar en nominalfras. Skriv den framför ovat loppu.",
+            "fi": "Toisesta ilmoituksesta puuttuu ilmaus. Kirjoita se kohtaan ennen sanoja ovat loppu."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Här behövs pluralformerna punaiset och paidat.",
+              "fi": "Tässä tarvitaan monikkomuodot punaiset ja paidat."
+            },
+            "notSure": {
+              "sv": "Här behövs pluralformerna punaiset och paidat.",
+              "fi": "Tässä tarvitaan monikkomuodot punaiset ja paidat."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            },
+            "near": {
+              "punaiset paitaa": {
+                "sv": "Adjektivet står i plural. Använd substantivets pluralform för den kända gruppen.",
+                "fi": "Adjektiivi on monikossa. Käytä myös substantiivin monikkoa, kun kyse on tutuista paidoista."
+              }
+            }
+          }
+        },
+        "ex.fi-ext-shopping.parallel-choose": {
+          "instruction": {
+            "sv": "Välj annonsen som passar kunden.",
+            "fi": "Valitse asiakkaalle sopiva ilmoitus."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "A finns i storlek L och kostar 32 euro. B kostar 28 euro och ryms i budgeten, men har storlek M.",
+              "fi": "A on kokoa L ja maksaa 32 euroa. B maksaa 28 euroa ja sopii budjettiin, mutta on kokoa M."
+            },
+            "notSure": {
+              "sv": "A finns i storlek L och kostar 32 euro. B kostar 28 euro och ryms i budgeten, men har storlek M.",
+              "fi": "A on kokoa L ja maksaa 32 euroa. B maksaa 28 euroa ja sopii budjettiin, mutta on kokoa M."
+            },
+            "specific": {
+              "b": {
+                "sv": "A finns i storlek L och kostar 32 euro. B kostar 28 euro och ryms i budgeten, men har storlek M.",
+                "fi": "A on kokoa L ja maksaa 32 euroa. B maksaa 28 euroa ja sopii budjettiin, mutta on kokoa M."
+              }
+            },
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-shopping.parallel-request": {
+          "instruction": {
+            "sv": "Fråga på finska om du får prova den. Använd tätä takkia. Ange storleken på rad två.",
+            "fi": "Kysy suomeksi, saatko sovittaa takkia. Käytä ilmausta tätä takkia. Ilmoita koko toisella rivillä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "På första raden ber du att få prova jackan. På den andra anger du storlek L.",
+              "fi": "Ensimmäisellä rivillä kysyt takin sovittamisesta. Toisella ilmoitat koon L."
+            },
+            "notSure": {
+              "sv": "På första raden ber du att få prova jackan. På den andra anger du storlek L.",
+              "fi": "Ensimmäisellä rivillä kysyt takin sovittamisesta. Toisella ilmoitat koon L."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-shopping.parallel-stock": {
+          "instruction": {
+            "sv": "En annan skylt saknar en nominalfras. Skriv den framför ovat loppu.",
+            "fi": "Toisesta ilmoituksesta puuttuu ilmaus. Kirjoita se kohtaan ennen sanoja ovat loppu."
+          },
+          "cue": {
+            "english": "The red jackets.",
+            "swedish": "De röda jackorna.",
+            "instructionEnglish": "A different notice has a missing noun group. Write it before ovat loppu."
+          },
+          "cueInstruction": {
+            "sv": "En annan skylt saknar en nominalfras. Skriv den framför ovat loppu.",
+            "fi": "Toisesta ilmoituksesta puuttuu ilmaus. Kirjoita se kohtaan ennen sanoja ovat loppu."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Här behövs pluralformerna punaiset och takit.",
+              "fi": "Tässä tarvitaan monikkomuodot punaiset ja takit."
+            },
+            "notSure": {
+              "sv": "Här behövs pluralformerna punaiset och takit.",
+              "fi": "Tässä tarvitaan monikkomuodot punaiset ja takit."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            },
+            "near": {
+              "punainen takit": {
+                "sv": "Substantivet står i plural. Sätt också adjektivet i plural.",
+                "fi": "Substantiivi on monikossa. Käytä monikkoa myös adjektiivissa."
+              }
+            }
+          }
+        }
+      },
+      "checkpoints": {
+        "step.fi-ext-shopping.shopping-checkpoint": {
+          "heading": {
+            "sv": "Välj en vara och kontakta butiken",
+            "fi": "Valitse tuote ja ota yhteyttä kauppaan"
+          },
+          "instruction": {
+            "sv": "Läs båda korten och skriv sedan till butiken. Den sista uppgiften gäller ett separat lagerbesked.",
+            "fi": "Lue molemmat kortit ja kirjoita sitten kaupalle. Viimeinen tehtävä koskee erillistä saatavuustietoa."
+          },
+          "routes": {
+            "fi-shopping-primary": {
+              "sv": "Röd tröja",
+              "fi": "Punainen paita"
+            },
+            "fi-shopping-parallel": {
+              "sv": "Blå jacka",
+              "fi": "Sininen takki"
+            }
+          },
+          "repairs": {
+            "ex.fi-ext-shopping.primary-request": {
+              "sv": "Gå vidare med B: den röda tröjan i storlek M för 22 euro.",
+              "fi": "Jatka vaihtoehdolla B: punainen M-koon paita, 22 euroa."
+            },
+            "ex.fi-ext-shopping.parallel-request": {
+              "sv": "Gå vidare med A: den blå jackan i storlek L för 32 euro.",
+              "fi": "Jatka vaihtoehdolla A: sininen L-koon takki, 32 euroa."
+            }
+          },
+          "repairLabels": {
+            "ex.fi-ext-shopping.primary-request": {
+              "sv": "B",
+              "fi": "B"
+            },
+            "ex.fi-ext-shopping.parallel-request": {
+              "sv": "A",
+              "fi": "A"
+            }
+          }
+        }
+      },
+      "objective": {
+        "sv": "Välj rätt storlek inom budgeten, be att få prova plagget och skriv ett separat lagerbesked.",
+        "fi": "Valitse budjettiin sopiva koko, kysy sovittamisesta ja kirjoita erillinen ilmaus saatavuudesta."
+      }
+    }
+  },
+  "references": {
+    "grammar.fi-ext-shopping.singular-labels": {
+      "title": {
+        "sv": "Klädetiketter",
+        "fi": "Vaatteiden tuotelaput"
+      },
+      "meaning": {
+        "sv": "Utgå från plagget och storleken. I uttrycket punainen paita beskriver färgen en tröja. Här betyder koko klädstorlek. Läs storleksbokstäverna som etiketter.",
+        "fi": "Aloita vaatteesta ja koosta. Ilmauksessa punainen paita väri kuvaa yhtä paitaa. Koko tarkoittaa tässä vaatekokoa. Lue kokokirjaimet sellaisinaan."
+      }
+    },
+    "grammar.fi-ext-shopping.counts-and-stock": {
+      "title": {
+        "sv": "En vara, ett antal och en känd grupp",
+        "fi": "Yksi tuote, lukumäärä ja tietty joukko"
+      },
+      "meaning": {
+        "sv": "Jämför yksi paita, kaksi paitaa och paidat. De två första uttrycken anger ett antal. Det tredje syftar på tröjorna ni redan talar om. Öva hela böjningsmönstren paita/paitaa/paidat och takki/takkia/takit.",
+        "fi": "Vertaa ilmauksia yksi paita, kaksi paitaa ja paidat. Kaksi ensimmäistä ilmoittavat lukumäärän. Kolmas viittaa paitoihin, joista jo puhutaan. Harjoittele taivutussarjoja paita/paitaa/paidat ja takki/takkia/takit."
+      }
+    },
+    "grammar.fi-ext-shopping.genitive-prices": {
+      "title": {
+        "sv": "Priset på en vara",
+        "fi": "Tuotteen hinta"
+      },
+      "meaning": {
+        "sv": "Använd paidan hinta eller takin hinta för att ange vilken vara priset gäller. Samma stammar finns i paidat och takit: paida- och taki-. Halpa och kallis beskriver priset i förhållande till en gräns.",
+        "fi": "Ilmaukset paidan hinta ja takin hinta kertovat, minkä tuotteen hinnasta on kyse. Samat vartalot paida- ja taki- löytyvät muodoista paidat ja takit. Halpa ja kallis kuvaavat hintaa suhteessa annettuun rajaan."
+      }
+    },
+    "grammar.fi-ext-shopping.practical-shop-request": {
+      "title": {
+        "sv": "Att prova och byta",
+        "fi": "Sovittaminen ja vaihtaminen"
+      },
+      "meaning": {
+        "sv": "Efter voinko kommer verbets grundform. Sovittaa betyder att prova ett plagg och vaihtaa att byta det. Palauttaa betyder att lämna tillbaka det. Lär dig tätä takkia och tätä paitaa som hela uttryck. Kuitti betyder kvitto.",
+        "fi": "Voinko-sanan jälkeen käytetään verbin perusmuotoa. Sovittaa tarkoittaa vaatteen kokeilemista, vaihtaa vaihtoon viemistä ja palauttaa takaisin viemistä. Opettele tätä takkia ja tätä paitaa kokonaisina ilmauksina. Kuitti on ostotosite."
+      }
+    }
+  }
+}

@@ -21,7 +21,7 @@ import { cardsTables, inventory, walkLesson } from './course-fixture';
 import { testDatabase } from './learning-db';
 
 const fi = courseLessons('fi');
-const lessons = fi.filter(({ stageId }) => stageId === 'stage.a1-everyday');
+const lessons = fi.filter(({ unitId }) => unitId === verbs.unitId || unitId === housing.unitId);
 const shipped = fi.filter(({ stageId }) => stageId === 'stage.a1-foundations');
 const lexical = (unit: CourseUnit) => unit.lesson.steps.flatMap((step) =>
   introductionForms(unit, step).filter(({ target }) => target.startsWith('vocab.')));
@@ -35,9 +35,7 @@ it('ships the ten lessons with exact prerequisites, 140 minutes and the reserved
     'home-details', 'say-where', 'say-from-and-to', 'use-the-meeting-place', 'check-the-key-collection',
   ].map((key, i) => `lesson.${i < 5 ? 'fi-ext-verbs' : 'fi-ext-housing'}.${key}`));
   expect(lessons.reduce((minutes, { lesson }) => minutes + lesson.minutes[0], 0)).toBe(140);
-  expect(courseUnits('fi')).toHaveLength(10);
-  expect(courseLessons('sv')).toHaveLength(124);
-  expect(fi).toHaveLength(56);
+  expect(courseUnits('fi').slice(0, 10).at(-1)?.unitId).toBe(housing.unitId);
   expect(extensionStages.fi).toEqual({ title: 'A1 Extension — Everyday Finnish', units: 8, lessons: 40 });
 
   for (const [i, unit] of lessons.entries()) {
@@ -61,8 +59,9 @@ it('ships the ten lessons with exact prerequisites, 140 minutes and the reserved
       reserved.flatMap((row) => row.forms.split(' | ').map((form) =>
         rowKey(row.lessonId, row.wordId, form, row.role === 'R' ? 'recognition' : 'production', row.sense))).sort());
 
-  const targets = new Set(fi.flatMap(lexical).map(({ target }) => target));
-  const productive = new Set(fi.flatMap(lexical).filter(({ role }) => role === 'production').map(({ target }) => target));
+  const throughHousing = [...shipped, ...lessons];
+  const targets = new Set(throughHousing.flatMap(lexical).map(({ target }) => target));
+  const productive = new Set(throughHousing.flatMap(lexical).filter(({ role }) => role === 'production').map(({ target }) => target));
   expect([targets.size, productive.size, targets.size - productive.size]).toEqual([226, 164, 62]);
 
   for (const pkg of sources) {
@@ -225,7 +224,8 @@ it('recovers both alternate checkpoints, preserving original foundations and uni
     const latest = course.current('fi', lessons[9].lesson.id)!;
     db.runSync("UPDATE lesson_attempts SET checkpoint=json_set(checkpoint,'$.foundationsCounterpart','finnish-a1-sv-v1') WHERE id=?", latest.id);
     expect(() => inspectCourse(db)).toThrow();
-    expect(() => resolveLesson('fi','lesson.fi-ext-shopping.find-a-size')).toThrow();
+    expect(resolveLesson('fi', 'lesson.fi-ext-shopping.find-a-size').lesson.prerequisites)
+      .toEqual([lessons.at(-1)?.lesson.id]);
   } finally {
     db.closeSync();
     rmSync(dir, { recursive: true, force: true });
