@@ -51,6 +51,22 @@ export const checkpointVariant = z.enum([
   'belongings-parallel',
   'a2-confidence-primary',
   'a2-confidence-parallel',
+  'fi-verbs-primary',
+  'fi-verbs-parallel',
+  'fi-housing-primary',
+  'fi-housing-parallel',
+  'fi-shopping-primary',
+  'fi-shopping-parallel',
+  'fi-dates-primary',
+  'fi-dates-parallel',
+  'fi-past-primary',
+  'fi-past-parallel',
+  'fi-visits-primary',
+  'fi-visits-parallel',
+  'fi-work-primary',
+  'fi-work-parallel',
+  'fi-extension-primary',
+  'fi-extension-parallel',
 ]);
 const namedRoute = z.object({ id: checkpointVariant, label: text });
 const block = z.object({
@@ -339,7 +355,7 @@ export function validateUnit(unit: CourseUnit) {
   const unitKey = unit.unitId.replace(/^unit\./, '');
   if (
     unit.courseId !== 'course.' + language ||
-    (language === 'fi' && unit.stageId !== 'stage.a1-foundations') ||
+    (language === 'fi' && unit.stageId === 'stage.a2-confidence') ||
     !unit.unitId.startsWith('unit.') ||
     !lesson.id.startsWith('lesson.' + unitKey + '.') ||
     lesson.minutes[0] > lesson.minutes[1] ||
@@ -413,7 +429,7 @@ export function validateUnit(unit: CourseUnit) {
       if (!!s.routes !== !!s.parallel || (s.routes && s.routes.primary.id === s.routes.parallel.id))
         throw Error('Invalid checkpoint routes');
       const stationRoute = unit.stageId === 'stage.a1-foundations' ? 'foundations'
-        : unit.stageId === 'stage.a1-everyday' ? 'extension'
+        : unit.stageId === 'stage.a1-everyday' ? (language === 'fi' ? 'fi-extension' : 'extension')
         : unit.stageId === 'stage.a2-confidence' ? 'a2-confidence' : undefined;
       if (s.station && (!stationRoute || !s.parallel || !s.routes?.alternateInPractice ||
           s.routes.primary.id !== stationRoute + '-primary' || s.routes.parallel.id !== stationRoute + '-parallel'))

@@ -8,6 +8,9 @@ import fiActions from '../../content/course/fi-everyday-actions.json';
 import svBelongings from '../../content/course/sv-people-and-things.json';
 import fiLocations from '../../content/course/fi-where-are-you.json';
 import svTimetable from '../../content/course/sv-your-everyday-life.json';
+import fiExtensionVerbs from '../../content/course/fi-ext-verbs.json';
+import fiExtensionHousing from '../../content/course/fi-ext-housing.json';
+import { extensionStages } from './extension';
 import fiDirections from '../../content/course/fi-getting-around.json';
 import fiDescriptions from '../../content/course/fi-people-and-descriptions.json';
 import fiDailyLife from '../../content/course/fi-daily-life.json';
@@ -38,7 +41,7 @@ import { unitSchema, exerciseSchema, type CourseUnit } from './schema';
 const openings = { fi: finnish, sv: swedish };
 const hello = { fi: fiHello, sv: svHello };
 const manifests = {
-  fi: { revision: 9, following: [fiPeople, fiActions, fiLocations, fiFood, fiDailyLife, fiDescriptions, fiDirections] },
+  fi: { revision: 10, following: [fiPeople, fiActions, fiLocations, fiFood, fiDailyLife, fiDescriptions, fiDirections, fiExtensionVerbs, fiExtensionHousing] },
   sv: { revision: 17, following: [svProfiles, svBelongings, svTimetable, svShopping, svFreeTime, svFinishedEvents, svFamily, svStage, svListings, svExperiences, svWeather, svTransport, svDirectionsPlanning, svNotices, svFriends, svFoodPreferences, svRestaurant, svWork, svWorkHistory, svOccasions, svInvitationReplies, svSmallTalk, svStudyPlans] },
 };
 type Completion = {
@@ -66,7 +69,6 @@ export const a2FoundationsPlan = {
 } as const;
 
 const swedishStageTitles: Partial<Record<CourseUnit['stageId'], string>> = {
-  'stage.a1-everyday': 'A1 Extension — Everyday Swedish',
   [a2FoundationsPlan.stageId]: 'A2 Foundations — Building confidence',
 };
 
@@ -119,7 +121,8 @@ export function courseUnits(language: LearningLanguage): UnitPackage[] {
         language: pkg.language,
         courseId: pkg.courseId,
         stageId: pkg.stageId,
-        stageTitle: swedishStageTitles[pkg.stageId as CourseUnit['stageId']] ?? first.stageTitle,
+        stageTitle: pkg.stageId === 'stage.a1-everyday' ? extensionStages[language].title
+          : swedishStageTitles[pkg.stageId as CourseUnit['stageId']] ?? first.stageTitle,
         foundationsUnits: first.foundationsUnits,
         unitId: pkg.unitId,
         unitTitle: pkg.unitTitle,

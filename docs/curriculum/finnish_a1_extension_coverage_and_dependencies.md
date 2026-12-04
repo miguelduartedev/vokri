@@ -1,6 +1,8 @@
 # Finnish A1 Extension coverage and dependencies
 
-**Status** `needs_review` · Implemented baseline `36cd942`, Finnish package revision 9
+**Status** `approved` · Implemented baseline `36cd942`, Finnish package revision 9
+
+The curriculum owner approved this design for personal use at the start of V15B.1, including morphology pacing, ordinal practice, recipient/source alternatives and the bounded object-case contrasts. Independent native-speaker and teacher verification remains separate.
 
 ## What the learner actually encounters
 

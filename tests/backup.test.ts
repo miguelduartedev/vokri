@@ -631,7 +631,7 @@ it.each([false, true])(
     expect(output.header).toMatchObject({
       version: 5,
       databaseVersion: 9,
-      courseRevisions: { fi: 9, sv: packageRevision('sv') },
+      courseRevisions: { fi: 10, sv: packageRevision('sv') },
     });
     const current = (await pick(output.file.uri))!;
     // Opening-only V03 snapshots carry a revision-2 envelope and original v1 cursors.
@@ -1084,7 +1084,7 @@ it.each([
     expect(output.header).toMatchObject({
       version: 5,
       databaseVersion: 9,
-      courseRevisions: { sv: packageRevision('sv'), fi: 9 },
+      courseRevisions: { sv: packageRevision('sv'), fi: 10 },
     });
     let candidate = (await pick(output.file.uri))!;
     if (output.header.version !== 5) throw Error('Expected current envelope');
@@ -1573,7 +1573,7 @@ it('restores the Finnish boundary between the practical check and the independen
   const { store } = await learningConnection();
   bilingualInventory(store);
   const course = store.course;
-  const all = courseLessons('fi');
+  const all = foundationsUnits('fi').flatMap(({ lessons }) => lessons);
   for (const { lesson } of all.slice(0, -1)) walkLesson(course, course.begin('fi', lesson.id));
   const { lesson } = all.at(-1)!;
   const a = walkLesson(course, course.begin('fi', lesson.id), (attempt) =>
@@ -2369,3 +2369,33 @@ it('round-trips an active Finnish attempt using the frozen Swedish counterpart',
   const resumed = store.course.begin('fi', next.lesson.id, { counterpart: 'en' });
   expect(resumed.checkpoint).toMatchObject({ draft: 'Olen', foundationsCounterpart: 'finnish-a1-sv-v1' });
 }, 30_000);
+
+it('round-trips an active Finnish Extension checkpoint with its original Swedish cue marker', async () => {
+  const { db, store } = await learningConnection();
+  const { course } = store;
+  bilingualInventory(store);
+  const target = 'lesson.fi-ext-verbs.arrange-a-task';
+  for (const { lesson } of courseLessons('fi')) {
+    if (lesson.id === target) break;
+    walkLesson(course, course.begin('fi', lesson.id));
+  }
+  const attempt = walkLesson(course, course.begin('fi', target, { counterpart: 'sv' }), ({ checkpoint }) =>
+    checkpoint.variant === 'fi-verbs-primary' && checkpoint.child === 1);
+  course.draft(attempt, 'Voin auttaa');
+  const current = course.current('fi', target)!;
+  const before = inventory(db, [...cardsTables, ...courseTables]);
+  const backup = await createBackup(prefs());
+  expect(backup.header).toMatchObject({ version: 5, databaseVersion: 9, courseRevisions: { fi: 10 } });
+  const candidate = (await pick(backup.file.uri))!;
+  await freshTarget(null);
+  await restoreBackup(candidate, prefs());
+  const restored = await learningConnection();
+  expect(inventory(restored.db, [...cardsTables, ...courseTables])).toEqual(before);
+  const recovered = restored.store.course.begin('fi', target, { counterpart: 'en' });
+  expect(recovered).toEqual(current);
+  expect(recovered.checkpoint).toMatchObject({
+    variant: 'fi-verbs-primary',
+    foundationsCounterpart: 'finnish-extension-sv-v1',
+    draft: 'Voin auttaa',
+  });
+}, 45_000);

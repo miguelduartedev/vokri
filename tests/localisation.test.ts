@@ -60,7 +60,7 @@ it('uses native number and date formatting with an offline cardinal rule', () =>
 
 it('binds only canonical lesson, step, exercise and vocabulary IDs', () => {
   expect(courseLessons('sv')).toHaveLength(124);
-  expect(courseLessons('fi')).toHaveLength(46);
+  expect(courseLessons('fi').filter(({ stageId }) => stageId === 'stage.a1-foundations')).toHaveLength(46);
   expect(Object.keys(courseOverlays)).toHaveLength(2);
   for (const language of languages) {
     const catalogue = getVocabulary(language);

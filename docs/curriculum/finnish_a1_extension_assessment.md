@@ -1,6 +1,8 @@
 # Finnish A1 Extension assessment
 
-**Status** `needs_review` · Design contract for V15B
+**Status** `approved` · Design contract for V15B
+
+The curriculum owner approved this design for personal use at the start of V15B.1, including morphology pacing, ordinal practice, recipient/source alternatives and the bounded object-case contrasts. Independent native-speaker and teacher verification remains separate.
 
 Each unit closes with two matched routes. Use the same response demands and evidence dimensions in both routes. The approved facts below are the authoring constraints. Model strings specify intended meaning and form. V15B owns the complete canonical keys, natural alternatives, distractors, hints, feedback and translation overlays. Finnish sources and replies stay in Finnish. Give a separately labelled English or Swedish fact card for production where appropriate. Deliver all surrounding instructions in English, Swedish and Finnish.
 

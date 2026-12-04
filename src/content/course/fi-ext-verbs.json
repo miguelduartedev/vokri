@@ -1,0 +1,3347 @@
+{
+  "language": "fi",
+  "courseId": "course.fi",
+  "stageId": "stage.a1-everyday",
+  "unitId": "unit.fi-ext-verbs",
+  "unitTitle": "Everyday actions, expanded",
+  "source": {
+    "manuscript": "docs/curriculum/authoring/finnish-extension/unit-09-fi-ext-verbs-complete-specification.md",
+    "manuscriptRevision": "1.0-authoring",
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri manuscript. Curriculum owner approval for personal use is recorded in the handoff."
+  },
+  "vocabulary": [
+    {
+      "languageId": "fi",
+      "wordId": "vocab.katsoa",
+      "form": "katsoa",
+      "sense": "look at a notice or display",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "katsoa",
+          "sense": "look at a notice or display",
+          "stepId": "step.fi-ext-verbs.routine-endings.routine-words",
+          "role": "production"
+        },
+        {
+          "form": "katson",
+          "sense": "look at a notice or display",
+          "stepId": "step.fi-ext-verbs.routine-endings.routine-words",
+          "role": "production"
+        },
+        {
+          "form": "katsot",
+          "sense": "look at a notice or display",
+          "stepId": "step.fi-ext-verbs.routine-endings.routine-words",
+          "role": "production"
+        },
+        {
+          "form": "katsoo",
+          "sense": "look at a notice or display",
+          "stepId": "step.fi-ext-verbs.routine-endings.routine-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.etsiä",
+      "form": "etsiä",
+      "sense": "look for an item",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "etsiä",
+          "sense": "look for an item",
+          "stepId": "step.fi-ext-verbs.routine-endings.routine-words",
+          "role": "production"
+        },
+        {
+          "form": "etsin",
+          "sense": "look for an item",
+          "stepId": "step.fi-ext-verbs.routine-endings.routine-words",
+          "role": "production"
+        },
+        {
+          "form": "etsit",
+          "sense": "look for an item",
+          "stepId": "step.fi-ext-verbs.routine-endings.routine-words",
+          "role": "production"
+        },
+        {
+          "form": "etsii",
+          "sense": "look for an item",
+          "stepId": "step.fi-ext-verbs.routine-endings.routine-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.yhdessä",
+      "form": "yhdessä",
+      "sense": "together as a group",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "yhdessä",
+          "sense": "together as a group",
+          "stepId": "step.fi-ext-verbs.routine-endings.routine-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.yksin",
+      "form": "yksin",
+      "sense": "alone",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "yksin",
+          "sense": "alone",
+          "stepId": "step.fi-ext-verbs.routine-endings.routine-words",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.ottaa",
+      "form": "ottaa",
+      "sense": "take or have a serving in the taught frame",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "ottaa",
+          "sense": "take or have a serving in the taught frame",
+          "stepId": "step.fi-ext-verbs.ask-and-negate.taking-and-waiting",
+          "role": "production"
+        },
+        {
+          "form": "otan",
+          "sense": "take or have a serving in the taught frame",
+          "stepId": "step.fi-ext-verbs.ask-and-negate.taking-and-waiting",
+          "role": "production"
+        },
+        {
+          "form": "otat",
+          "sense": "take or have a serving in the taught frame",
+          "stepId": "step.fi-ext-verbs.ask-and-negate.taking-and-waiting",
+          "role": "production"
+        },
+        {
+          "form": "ota",
+          "sense": "take or have a serving in the taught frame",
+          "stepId": "step.fi-ext-verbs.ask-and-negate.taking-and-waiting",
+          "role": "production"
+        },
+        {
+          "form": "otatko",
+          "sense": "take or have a serving in the taught frame",
+          "stepId": "step.fi-ext-verbs.ask-and-negate.taking-and-waiting",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.odottaa",
+      "form": "odottaa",
+      "sense": "wait, with location or time",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "odottaa",
+          "sense": "wait, with location or time",
+          "stepId": "step.fi-ext-verbs.ask-and-negate.taking-and-waiting",
+          "role": "production"
+        },
+        {
+          "form": "odotan",
+          "sense": "wait, with location or time",
+          "stepId": "step.fi-ext-verbs.ask-and-negate.taking-and-waiting",
+          "role": "production"
+        },
+        {
+          "form": "odotat",
+          "sense": "wait, with location or time",
+          "stepId": "step.fi-ext-verbs.ask-and-negate.taking-and-waiting",
+          "role": "production"
+        },
+        {
+          "form": "odota",
+          "sense": "wait, with location or time",
+          "stepId": "step.fi-ext-verbs.ask-and-negate.taking-and-waiting",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.heti",
+      "form": "heti",
+      "sense": "right away",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "heti",
+          "sense": "right away",
+          "stepId": "step.fi-ext-verbs.ask-and-negate.taking-and-waiting",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.viedä",
+      "form": "viedä",
+      "sense": "take something away from the speaker's point of view",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "viedä",
+          "sense": "take something away from the speaker's point of view",
+          "stepId": "step.fi-ext-verbs.choose-an-infinitive.away-stay-and-wash",
+          "role": "production"
+        },
+        {
+          "form": "vien",
+          "sense": "take something away from the speaker's point of view",
+          "stepId": "step.fi-ext-verbs.choose-an-infinitive.away-stay-and-wash",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.jäädä",
+      "form": "jäädä",
+      "sense": "stay behind or stay in a place",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "jäädä",
+          "sense": "stay behind or stay in a place",
+          "stepId": "step.fi-ext-verbs.choose-an-infinitive.away-stay-and-wash",
+          "role": "production"
+        },
+        {
+          "form": "jään",
+          "sense": "stay behind or stay in a place",
+          "stepId": "step.fi-ext-verbs.choose-an-infinitive.away-stay-and-wash",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.pestä",
+      "form": "pestä",
+      "sense": "wash in a daily routine",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "pestä",
+          "sense": "wash in a daily routine",
+          "stepId": "step.fi-ext-verbs.choose-an-infinitive.away-stay-and-wash",
+          "role": "recognition"
+        },
+        {
+          "form": "pesen",
+          "sense": "wash in a daily routine",
+          "stepId": "step.fi-ext-verbs.choose-an-infinitive.away-stay-and-wash",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.siivota",
+      "form": "siivota",
+      "sense": "clean or tidy a space",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "siivota",
+          "sense": "clean or tidy a space",
+          "stepId": "step.fi-ext-verbs.check-a-shared-routine.type-four-words",
+          "role": "production"
+        },
+        {
+          "form": "siivoan",
+          "sense": "clean or tidy a space",
+          "stepId": "step.fi-ext-verbs.check-a-shared-routine.type-four-words",
+          "role": "production"
+        },
+        {
+          "form": "siivoaa",
+          "sense": "clean or tidy a space",
+          "stepId": "step.fi-ext-verbs.check-a-shared-routine.type-four-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.aloittaa",
+      "form": "aloittaa",
+      "sense": "start a task",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "aloittaa",
+          "sense": "start a task",
+          "stepId": "step.fi-ext-verbs.check-a-shared-routine.type-four-words",
+          "role": "production"
+        },
+        {
+          "form": "aloitan",
+          "sense": "start a task",
+          "stepId": "step.fi-ext-verbs.check-a-shared-routine.type-four-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.valita",
+      "form": "valita",
+      "sense": "choose from options",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "valita",
+          "sense": "choose from options",
+          "stepId": "step.fi-ext-verbs.check-a-shared-routine.type-five-words",
+          "role": "production"
+        },
+        {
+          "form": "valitsen",
+          "sense": "choose from options",
+          "stepId": "step.fi-ext-verbs.check-a-shared-routine.type-five-words",
+          "role": "production"
+        },
+        {
+          "form": "valitsee",
+          "sense": "choose from options",
+          "stepId": "step.fi-ext-verbs.check-a-shared-routine.type-five-words",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.edetä",
+      "form": "edetä",
+      "sense": "progress as in a shared task",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "edetä",
+          "sense": "progress as in a shared task",
+          "stepId": "step.fi-ext-verbs.check-a-shared-routine.progress-words",
+          "role": "recognition"
+        },
+        {
+          "form": "etenee",
+          "sense": "progress as in a shared task",
+          "stepId": "step.fi-ext-verbs.check-a-shared-routine.progress-words",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kesken",
+      "form": "kesken",
+      "sense": "still in progress",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "kesken",
+          "sense": "still in progress",
+          "stepId": "step.fi-ext-verbs.check-a-shared-routine.progress-words",
+          "role": "recognition"
+        }
+      ]
+    }
+  ],
+  "reuseVocabulary": [
+    "vocab.me",
+    "vocab.puhua",
+    "vocab.auttaa",
+    "vocab.olla",
+    "vocab.tehda",
+    "vocab.syoda",
+    "vocab.tulla",
+    "vocab.haluta",
+    "vocab.tarvita"
+  ],
+  "teachingFormExtensions": {
+    "vocab.me": [
+      {
+        "form": "me",
+        "sense": "we when the actor must be explicit",
+        "stepId": "step.fi-ext-verbs.routine-endings.routine-words",
+        "role": "production"
+      }
+    ],
+    "vocab.puhua": [
+      {
+        "form": "puhuu",
+        "sense": "third singular or first plural speak",
+        "stepId": "step.fi-ext-verbs.routine-endings.routine-words",
+        "role": "production"
+      },
+      {
+        "form": "puhumme",
+        "sense": "third singular or first plural speak",
+        "stepId": "step.fi-ext-verbs.routine-endings.routine-words",
+        "role": "production"
+      },
+      {
+        "form": "puhut",
+        "sense": "second singular speak",
+        "stepId": "step.fi-ext-verbs.routine-endings.routine-words",
+        "role": "production"
+      },
+      {
+        "form": "et puhu",
+        "sense": "present negative forms for speak",
+        "stepId": "step.fi-ext-verbs.ask-and-negate.taking-and-waiting",
+        "role": "production"
+      },
+      {
+        "form": "ei puhu",
+        "sense": "present negative forms for speak",
+        "stepId": "step.fi-ext-verbs.ask-and-negate.taking-and-waiting",
+        "role": "production"
+      },
+      {
+        "form": "emme puhu",
+        "sense": "present negative forms for speak",
+        "stepId": "step.fi-ext-verbs.ask-and-negate.taking-and-waiting",
+        "role": "production"
+      }
+    ],
+    "vocab.auttaa": [
+      {
+        "form": "auttaa",
+        "sense": "help with a task",
+        "stepId": "step.fi-ext-verbs.ask-and-negate.taking-and-waiting",
+        "role": "production"
+      },
+      {
+        "form": "autan",
+        "sense": "help with a task",
+        "stepId": "step.fi-ext-verbs.ask-and-negate.taking-and-waiting",
+        "role": "production"
+      },
+      {
+        "form": "autat",
+        "sense": "help with a task",
+        "stepId": "step.fi-ext-verbs.ask-and-negate.taking-and-waiting",
+        "role": "production"
+      }
+    ],
+    "vocab.olla": [
+      {
+        "form": "en ole",
+        "sense": "present negation saying where someone is or is not",
+        "stepId": "step.fi-ext-verbs.ask-and-negate.taking-and-waiting",
+        "role": "production"
+      },
+      {
+        "form": "et ole",
+        "sense": "present negation saying where someone is or is not",
+        "stepId": "step.fi-ext-verbs.ask-and-negate.taking-and-waiting",
+        "role": "production"
+      },
+      {
+        "form": "ei ole",
+        "sense": "present negation saying where someone is or is not",
+        "stepId": "step.fi-ext-verbs.ask-and-negate.taking-and-waiting",
+        "role": "production"
+      },
+      {
+        "form": "emme ole",
+        "sense": "present negation saying where someone is or is not",
+        "stepId": "step.fi-ext-verbs.ask-and-negate.taking-and-waiting",
+        "role": "production"
+      }
+    ],
+    "vocab.tehda": [
+      {
+        "form": "teet",
+        "sense": "second and third singular do or make",
+        "stepId": "step.fi-ext-verbs.choose-an-infinitive.away-stay-and-wash",
+        "role": "production"
+      },
+      {
+        "form": "tekee",
+        "sense": "second and third singular do or make",
+        "stepId": "step.fi-ext-verbs.choose-an-infinitive.away-stay-and-wash",
+        "role": "production"
+      }
+    ],
+    "vocab.syoda": [
+      {
+        "form": "syöt",
+        "sense": "eat, including a yes/no question",
+        "stepId": "step.fi-ext-verbs.choose-an-infinitive.away-stay-and-wash",
+        "role": "production"
+      },
+      {
+        "form": "syö",
+        "sense": "eat, including a yes/no question",
+        "stepId": "step.fi-ext-verbs.choose-an-infinitive.away-stay-and-wash",
+        "role": "production"
+      },
+      {
+        "form": "syötkö",
+        "sense": "eat, including a yes/no question",
+        "stepId": "step.fi-ext-verbs.choose-an-infinitive.away-stay-and-wash",
+        "role": "production"
+      }
+    ],
+    "vocab.tulla": [
+      {
+        "form": "tulet",
+        "sense": "come, including a yes/no question",
+        "stepId": "step.fi-ext-verbs.choose-an-infinitive.away-stay-and-wash",
+        "role": "production"
+      },
+      {
+        "form": "tulee",
+        "sense": "come, including a yes/no question",
+        "stepId": "step.fi-ext-verbs.choose-an-infinitive.away-stay-and-wash",
+        "role": "production"
+      },
+      {
+        "form": "tuletko",
+        "sense": "come, including a yes/no question",
+        "stepId": "step.fi-ext-verbs.choose-an-infinitive.away-stay-and-wash",
+        "role": "production"
+      }
+    ],
+    "vocab.haluta": [
+      {
+        "form": "haluat",
+        "sense": "want in second and third person singular",
+        "stepId": "step.fi-ext-verbs.check-a-shared-routine.type-four-words",
+        "role": "production"
+      },
+      {
+        "form": "haluaa",
+        "sense": "want in second and third person singular",
+        "stepId": "step.fi-ext-verbs.check-a-shared-routine.type-four-words",
+        "role": "production"
+      }
+    ],
+    "vocab.tarvita": [
+      {
+        "form": "tarvitset",
+        "sense": "need in second and third person singular",
+        "stepId": "step.fi-ext-verbs.check-a-shared-routine.type-five-words",
+        "role": "production"
+      },
+      {
+        "form": "tarvitsee",
+        "sense": "need in second and third person singular",
+        "stepId": "step.fi-ext-verbs.check-a-shared-routine.type-five-words",
+        "role": "production"
+      }
+    ]
+  },
+  "phrases": [],
+  "reusePhrases": [],
+  "concepts": [
+    {
+      "id": "grammar.fi-ext-verbs.present-person",
+      "expression": "puhun · puhut · puhuu · puhumme",
+      "english": "The stem puhu- stays in this set. Use -n for I, -t for you and -mme for we. Learn the whole third-person form puhuu; it has a long vowel.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.fi-ext-verbs.present-negatives",
+      "expression": "en · et · ei · emme",
+      "english": "Choose the negative word by person, then add the negative form of the main verb. For example, otan becomes en ota.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.fi-ext-verbs.yes-no-question",
+      "expression": "otatko · voinko",
+      "english": "In these yes-or-no questions, put -ko or -kö on the finite verb.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.fi-ext-verbs.infinitive-after-modal",
+      "expression": "voin tulla · haluan jäädä",
+      "english": "In the patterns with voin and haluan, the first verb shows the person. Use the infinitive for the action.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.fi-ext-verbs.type-four",
+      "expression": "siivota → siivoan · haluta → haluat",
+      "english": "Practise these type 4 pairs as whole forms. In siivoan the stem ends in -a, and in haluat the stem is halua-.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.fi-ext-verbs.type-five",
+      "expression": "valita → valitsen · tarvita → tarvitsee",
+      "english": "In these type 5 models, look for the stem ending -tse- before the person ending in valitsen and tarvitset. The third-person models are valitsee and tarvitsee.",
+      "role": "recognition"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson.fi-ext-verbs.routine-endings",
+      "revision": 1,
+      "title": "Describe who does a routine task",
+      "objective": "Read a shared rota and use a present-tense form to identify who does a task.",
+      "minutes": [
+        12,
+        12
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.getting-around.simple-directions"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-verbs.routine-endings.routine-words",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "word-1-1",
+              "kind": "example",
+              "text": "katsoa",
+              "translation": "look at a notice or display"
+            },
+            {
+              "id": "word-1-2",
+              "kind": "example",
+              "text": "katson",
+              "translation": "I look"
+            },
+            {
+              "id": "word-1-3",
+              "kind": "example",
+              "text": "katsot",
+              "translation": "you look"
+            },
+            {
+              "id": "word-1-4",
+              "kind": "example",
+              "text": "katsoo",
+              "translation": "they look (one person)"
+            },
+            {
+              "id": "word-2-1",
+              "kind": "example",
+              "text": "etsiä",
+              "translation": "look for an item"
+            },
+            {
+              "id": "word-2-2",
+              "kind": "example",
+              "text": "etsin",
+              "translation": "I look for"
+            },
+            {
+              "id": "word-2-3",
+              "kind": "example",
+              "text": "etsit",
+              "translation": "you look for"
+            },
+            {
+              "id": "word-2-4",
+              "kind": "example",
+              "text": "etsii",
+              "translation": "they look for (one person)"
+            },
+            {
+              "id": "word-3-1",
+              "kind": "example",
+              "text": "yhdessä",
+              "translation": "together as a group"
+            },
+            {
+              "id": "word-4-1",
+              "kind": "example",
+              "text": "yksin",
+              "translation": "alone"
+            },
+            {
+              "id": "word-5-1",
+              "kind": "example",
+              "text": "me",
+              "translation": "we when the actor must be explicit"
+            },
+            {
+              "id": "word-6-1",
+              "kind": "example",
+              "text": "puhuu",
+              "translation": "they speak (one person)"
+            },
+            {
+              "id": "word-6-2",
+              "kind": "example",
+              "text": "puhumme",
+              "translation": "we speak"
+            },
+            {
+              "id": "word-7-1",
+              "kind": "example",
+              "text": "puhut",
+              "translation": "second singular speak"
+            }
+          ],
+          "linked": [
+            "vocab.katsoa",
+            "vocab.etsiä",
+            "vocab.yhdessä",
+            "vocab.yksin",
+            "vocab.me",
+            "vocab.puhua"
+          ],
+          "encounters": [
+            "vocab.katsoa",
+            "vocab.etsiä",
+            "vocab.yhdessä",
+            "vocab.yksin",
+            "vocab.me",
+            "vocab.puhua"
+          ],
+          "promotions": [
+            "vocab.me"
+          ]
+        },
+        {
+          "id": "step.fi-ext-verbs.routine-endings.actor-and-stem",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "stem",
+              "kind": "text",
+              "text": "Start with puhua. In these forms the stem is puhu-. Put -n, -t or -mme after it. Hän uses the whole form puhuu. Compare katsoa → katsoo and etsiä → etsii."
+            },
+            {
+              "id": "pronouns",
+              "kind": "text",
+              "text": "In a short message you can often leave out minä or sinä. The ending shows who it is. Use a name or hän to make a third-person actor clear."
+            },
+            {
+              "id": "i-look",
+              "kind": "example",
+              "text": "Katson taulua.",
+              "translation": "I’m looking at the board."
+            },
+            {
+              "id": "we-speak",
+              "kind": "example",
+              "text": "Me puhumme suomea yhdessä.",
+              "translation": "We speak Finnish together."
+            },
+            {
+              "id": "reading-gloss",
+              "kind": "text",
+              "text": "In the chat, taulua refers to the board and kynää refers to a pen."
+            }
+          ],
+          "linked": [
+            "grammar.fi-ext-verbs.present-person"
+          ],
+          "encounters": [
+            "grammar.fi-ext-verbs.present-person"
+          ]
+        },
+        {
+          "id": "step.fi-ext-verbs.routine-endings.person-endings",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-verbs.routine-endings.person-endings"
+        },
+        {
+          "id": "step.fi-ext-verbs.routine-endings.read-chat",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-verbs.routine-endings.read-chat"
+        },
+        {
+          "id": "step.fi-ext-verbs.routine-endings.change-the-actor",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-verbs.routine-endings.change-the-actor"
+        },
+        {
+          "id": "step.fi-ext-verbs.routine-endings.name-the-actor",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-verbs.routine-endings.name-the-actor"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-verbs.routine-endings.person-endings",
+          "lessonId": "lesson.fi-ext-verbs.routine-endings",
+          "kind": "matching",
+          "intent": "grammar",
+          "demand": "independent production",
+          "prompt": "Match each sentence starter with its verb.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "first",
+            "second",
+            "third",
+            "plural"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Each verb now agrees with its actor.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "capacity": 4,
+          "pairs": [
+            {
+              "id": "first",
+              "left": "first-left",
+              "right": "first-right",
+              "leftText": "Minä",
+              "rightText": "puhun",
+              "target": null,
+              "sense": "The ending -n marks the first person singular here.",
+              "feedback": "The ending -n marks the first person singular here."
+            },
+            {
+              "id": "second",
+              "left": "second-left",
+              "right": "second-right",
+              "leftText": "Sinä",
+              "rightText": "puhut",
+              "target": null,
+              "sense": "This form ends in -t.",
+              "feedback": "This form ends in -t."
+            },
+            {
+              "id": "third",
+              "left": "third-left",
+              "right": "third-right",
+              "leftText": "Hän",
+              "rightText": "puhuu",
+              "target": null,
+              "sense": "The final u is long in puhuu.",
+              "feedback": "The final u is long in puhuu."
+            },
+            {
+              "id": "plural",
+              "left": "plural-left",
+              "right": "plural-right",
+              "leftText": "Me",
+              "rightText": "puhumme",
+              "target": null,
+              "sense": "The ending -mme marks the first person plural.",
+              "feedback": "The ending -mme marks the first person plural."
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-verbs.routine-endings.read-chat",
+          "lessonId": "lesson.fi-ext-verbs.routine-endings",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Who looks at the board?",
+          "stimulus": "Mira: Hei Olli! Minä katson taulua. Tänään olemme täällä, huoneessa kaksi.\nOlli: Hyvä. Minä etsin kynää. Onko sinulla kynä?\nMira: On. Luemme tänään yhdessä.\nOlli: Hyvä, puhumme suomea. Minä en puhu englantia tänään.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "mira"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Mira says she looks at the board, and Olli looks for a pen.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "olli": "Olli is looking for a pen. Check the first message for the other task."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "mira",
+              "text": "Mira"
+            },
+            {
+              "id": "olli",
+              "text": "Olli"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-verbs.routine-endings.change-the-actor",
+          "lessonId": "lesson.fi-ext-verbs.routine-endings",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided_construction",
+          "prompt": "Build the version with “we”.",
+          "stimulus": "Minä puhun suomea.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Me puhumme suomea."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Puhumme uses -mme for the group that includes the speaker.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "tokens": [
+            {
+              "id": "part-1",
+              "text": "Me"
+            },
+            {
+              "id": "part-2",
+              "text": "puhumme"
+            },
+            {
+              "id": "part-3",
+              "text": "suomea."
+            }
+          ],
+          "sequences": [
+            [
+              "part-1",
+              "part-2",
+              "part-3"
+            ]
+          ]
+        },
+        {
+          "id": "ex.fi-ext-verbs.routine-endings.name-the-actor",
+          "lessonId": "lesson.fi-ext-verbs.routine-endings",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write one line for the new task list. Include the actor. “Aino is looking for a pen.”",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Aino etsii kynää.",
+            "Kynää etsii Aino."
+          ],
+          "linked": [
+            "vocab.etsiä"
+          ],
+          "scored": [
+            "vocab.etsiä"
+          ],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The line identifies Aino and uses the third-person form etsii.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "Aino etsin kynää.": "Aino is right. When the actor is Aino, use the same verb form as with hän."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "Aino is looking for a pen."
+          },
+          "dimensionsByAnswer": {
+            "aino etsii kynää": {
+              "Actor": "demonstrated",
+              "Task": "demonstrated",
+              "Present person": "demonstrated"
+            },
+            "kynää etsii aino": {
+              "Actor": "demonstrated",
+              "Task": "demonstrated",
+              "Present person": "demonstrated"
+            },
+            "aino etsin kynää": {
+              "Actor": "demonstrated",
+              "Task": "demonstrated",
+              "Present person": "difficulty"
+            },
+            "olli etsii kynää": {
+              "Task": "demonstrated",
+              "Present person": "demonstrated",
+              "Actor": "difficulty"
+            }
+          },
+          "scoredForm": "etsii",
+          "scoredDimension": "Present person"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised changing the verb when the person changes."
+      }
+    },
+    {
+      "id": "lesson.fi-ext-verbs.ask-and-negate",
+      "revision": 1,
+      "title": "Ask whether someone can take a task",
+      "objective": "Use a short question and a negative update in a group’s kitchen rota.",
+      "minutes": [
+        14,
+        14
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-verbs.routine-endings"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-verbs.ask-and-negate.taking-and-waiting",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "word-1-1",
+              "kind": "example",
+              "text": "ottaa",
+              "translation": "take or have a serving in the taught frame"
+            },
+            {
+              "id": "word-1-2",
+              "kind": "example",
+              "text": "otan",
+              "translation": "I take"
+            },
+            {
+              "id": "word-1-3",
+              "kind": "example",
+              "text": "otat",
+              "translation": "you take"
+            },
+            {
+              "id": "word-1-4",
+              "kind": "example",
+              "text": "ota",
+              "translation": "take (negative form)"
+            },
+            {
+              "id": "word-1-5",
+              "kind": "example",
+              "text": "otatko",
+              "translation": "do you take?"
+            },
+            {
+              "id": "word-2-1",
+              "kind": "example",
+              "text": "odottaa",
+              "translation": "wait, with location or time"
+            },
+            {
+              "id": "word-2-2",
+              "kind": "example",
+              "text": "odotan",
+              "translation": "I wait"
+            },
+            {
+              "id": "word-2-3",
+              "kind": "example",
+              "text": "odotat",
+              "translation": "you wait"
+            },
+            {
+              "id": "word-2-4",
+              "kind": "example",
+              "text": "odota",
+              "translation": "wait (negative form)"
+            },
+            {
+              "id": "word-3-1",
+              "kind": "example",
+              "text": "heti",
+              "translation": "right away"
+            },
+            {
+              "id": "word-4-1",
+              "kind": "example",
+              "text": "auttaa",
+              "translation": "help with a task"
+            },
+            {
+              "id": "word-4-2",
+              "kind": "example",
+              "text": "autan",
+              "translation": "I help"
+            },
+            {
+              "id": "word-4-3",
+              "kind": "example",
+              "text": "autat",
+              "translation": "you help"
+            },
+            {
+              "id": "word-5-1",
+              "kind": "example",
+              "text": "en ole",
+              "translation": "I am not"
+            },
+            {
+              "id": "word-5-2",
+              "kind": "example",
+              "text": "et ole",
+              "translation": "you are not"
+            },
+            {
+              "id": "word-5-3",
+              "kind": "example",
+              "text": "ei ole",
+              "translation": "they are not (one person)"
+            },
+            {
+              "id": "word-5-4",
+              "kind": "example",
+              "text": "emme ole",
+              "translation": "we are not"
+            },
+            {
+              "id": "word-6-1",
+              "kind": "example",
+              "text": "et puhu",
+              "translation": "you do not speak"
+            },
+            {
+              "id": "word-6-2",
+              "kind": "example",
+              "text": "ei puhu",
+              "translation": "they do not speak (one person)"
+            },
+            {
+              "id": "word-6-3",
+              "kind": "example",
+              "text": "emme puhu",
+              "translation": "we do not speak"
+            }
+          ],
+          "linked": [
+            "vocab.ottaa",
+            "vocab.odottaa",
+            "vocab.heti",
+            "vocab.auttaa",
+            "vocab.olla",
+            "vocab.puhua"
+          ],
+          "encounters": [
+            "vocab.ottaa",
+            "vocab.odottaa",
+            "vocab.heti",
+            "vocab.auttaa",
+            "vocab.olla",
+            "vocab.puhua"
+          ],
+          "promotions": [
+            "vocab.auttaa"
+          ]
+        },
+        {
+          "id": "step.fi-ext-verbs.ask-and-negate.negative-and-question",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "gradation",
+              "kind": "text",
+              "text": "Compare ottaa → otan and auttaa → autan: tt becomes t in these forms. You saw the same kind of change in pairs such as nukkua → nukun (kk → k) and kauppa → kaupassa (pp → p)."
+            },
+            {
+              "id": "negative-word",
+              "kind": "text",
+              "text": "Compare en ota, et ota, ei ota and emme ota. The first word shows the person; ota stays the same. With olla, use ole, as in emme ole."
+            },
+            {
+              "id": "question",
+              "kind": "text",
+              "text": "Start these questions with the finite form. Otat takes -ko: Otatko? The question form Voinko? works the same way."
+            },
+            {
+              "id": "coffee-question",
+              "kind": "example",
+              "text": "Otatko kahvia?",
+              "translation": "Will you have coffee?"
+            },
+            {
+              "id": "coffee-refusal",
+              "kind": "example",
+              "text": "En ota kahvia.",
+              "translation": "I won’t have coffee."
+            },
+            {
+              "id": "group-wait",
+              "kind": "example",
+              "text": "Emme odota täällä.",
+              "translation": "We aren’t waiting here."
+            }
+          ],
+          "linked": [
+            "grammar.fi-ext-verbs.present-negatives",
+            "grammar.fi-ext-verbs.yes-no-question"
+          ],
+          "encounters": [
+            "grammar.fi-ext-verbs.present-negatives",
+            "grammar.fi-ext-verbs.yes-no-question"
+          ]
+        },
+        {
+          "id": "step.fi-ext-verbs.ask-and-negate.read-kitchen-rota",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-verbs.ask-and-negate.read-kitchen-rota"
+        },
+        {
+          "id": "step.fi-ext-verbs.ask-and-negate.guided-negative",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-verbs.ask-and-negate.guided-negative"
+        },
+        {
+          "id": "step.fi-ext-verbs.ask-and-negate.ask-about-waiting",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-verbs.ask-and-negate.ask-about-waiting"
+        },
+        {
+          "id": "step.fi-ext-verbs.ask-and-negate.write-a-negative-update",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-verbs.ask-and-negate.write-a-negative-update"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-verbs.ask-and-negate.read-kitchen-rota",
+          "lessonId": "lesson.fi-ext-verbs.ask-and-negate",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Which job can Mira take immediately?",
+          "stimulus": "Olli: Minä teen kahvia aamulla. Otatko kahvia, Mira?\nMira: En ota kahvia. Voin tehdä teetä heti.\nOlli: Voinko auttaa?\nMira: Kiitos, ei nyt. Odotan Ainoa keittiössä. Aino tulee kello kymmenen. Me emme odota täällä pitkään.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "tea"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Mira leaves the coffee to Olli and says she can make tea right away.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "coffee": "Olli is making coffee. Find Mira’s offer."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "coffee",
+              "text": "Kahvi"
+            },
+            {
+              "id": "tea",
+              "text": "Tee"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-verbs.ask-and-negate.guided-negative",
+          "lessonId": "lesson.fi-ext-verbs.ask-and-negate",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided_construction",
+          "prompt": "Change the sentence into a negative one.",
+          "stimulus": "Otan teetä.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "En ota teetä."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The first-person marker is in en. The form after it is ota.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "tokens": [
+            {
+              "id": "part-1",
+              "text": "En"
+            },
+            {
+              "id": "part-2",
+              "text": "ota"
+            },
+            {
+              "id": "part-3",
+              "text": "teetä."
+            }
+          ],
+          "sequences": [
+            [
+              "part-1",
+              "part-2",
+              "part-3"
+            ]
+          ]
+        },
+        {
+          "id": "ex.fi-ext-verbs.ask-and-negate.ask-about-waiting",
+          "lessonId": "lesson.fi-ext-verbs.ask-and-negate",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Ask one person a yes-or-no question. “Are you waiting here?”",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Odotatko täällä?",
+            "Odotatko sinä täällä?",
+            "Odotatko täällä sinä?"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You attached the question particle to odotat.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "Odotat täällä.": "The person and place fit. Add the question particle to make it a written yes-or-no question."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "Are you waiting here?"
+          },
+          "dimensionsByAnswer": {
+            "odotatko täällä": {
+              "Question meaning": "demonstrated",
+              "Question marking": "demonstrated"
+            },
+            "odotatko sinä täällä": {
+              "Question meaning": "demonstrated",
+              "Question marking": "demonstrated"
+            },
+            "odotatko täällä sinä": {
+              "Question meaning": "demonstrated",
+              "Question marking": "demonstrated"
+            },
+            "odotat täällä": {
+              "Question meaning": "demonstrated",
+              "Question marking": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.fi-ext-verbs.ask-and-negate.write-a-negative-update",
+          "lessonId": "lesson.fi-ext-verbs.ask-and-negate",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write the negative update. “We do not speak English here.”",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Emme puhu täällä englantia.",
+            "Emme puhu englantia täällä.",
+            "Me emme puhu täällä englantia.",
+            "Me emme puhu englantia täällä.",
+            "Täällä emme puhu englantia."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Emme marks both the group and the negative.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "Me emme puhumme englantia täällä.": "Emme already marks the person. Use the negative form of puhua after it."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "We do not speak English here."
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You compared a yes-or-no question with a negative answer."
+      }
+    },
+    {
+      "id": "lesson.fi-ext-verbs.choose-an-infinitive",
+      "revision": 1,
+      "title": "Explain what you can do",
+      "objective": "Read what people can do and volunteer for a different task.",
+      "minutes": [
+        14,
+        14
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-verbs.ask-and-negate"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-verbs.choose-an-infinitive.away-stay-and-wash",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "word-1-1",
+              "kind": "example",
+              "text": "viedä",
+              "translation": "take something away from the speaker's point of view"
+            },
+            {
+              "id": "word-1-2",
+              "kind": "example",
+              "text": "vien",
+              "translation": "I take away"
+            },
+            {
+              "id": "word-2-1",
+              "kind": "example",
+              "text": "jäädä",
+              "translation": "stay behind or stay in a place"
+            },
+            {
+              "id": "word-2-2",
+              "kind": "example",
+              "text": "jään",
+              "translation": "I stay"
+            },
+            {
+              "id": "word-3-1",
+              "kind": "example",
+              "text": "pestä",
+              "translation": "wash in a daily routine"
+            },
+            {
+              "id": "word-3-2",
+              "kind": "example",
+              "text": "pesen",
+              "translation": "I wash"
+            },
+            {
+              "id": "word-4-1",
+              "kind": "example",
+              "text": "teet",
+              "translation": "you do"
+            },
+            {
+              "id": "word-4-2",
+              "kind": "example",
+              "text": "tekee",
+              "translation": "they do (one person)"
+            },
+            {
+              "id": "word-5-1",
+              "kind": "example",
+              "text": "syöt",
+              "translation": "you eat"
+            },
+            {
+              "id": "word-5-2",
+              "kind": "example",
+              "text": "syö",
+              "translation": "they eat (one person)"
+            },
+            {
+              "id": "word-5-3",
+              "kind": "example",
+              "text": "syötkö",
+              "translation": "do you eat?"
+            },
+            {
+              "id": "word-6-1",
+              "kind": "example",
+              "text": "tulet",
+              "translation": "you come"
+            },
+            {
+              "id": "word-6-2",
+              "kind": "example",
+              "text": "tulee",
+              "translation": "they come (one person)"
+            },
+            {
+              "id": "word-6-3",
+              "kind": "example",
+              "text": "tuletko",
+              "translation": "are you coming?"
+            }
+          ],
+          "linked": [
+            "vocab.viedä",
+            "vocab.jäädä",
+            "vocab.pestä",
+            "vocab.tehda",
+            "vocab.syoda",
+            "vocab.tulla"
+          ],
+          "encounters": [
+            "vocab.viedä",
+            "vocab.jäädä",
+            "vocab.pestä",
+            "vocab.tehda",
+            "vocab.syoda",
+            "vocab.tulla"
+          ]
+        },
+        {
+          "id": "step.fi-ext-verbs.choose-an-infinitive.stems-and-modal",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "families",
+              "kind": "text",
+              "text": "Compare type 2 syödä → syön and viedä → vien with type 3 tulla → tulen and mennä → menen. For syödä and viedä, remove -dä to find syö- and vie-. With tulla and mennä, learn the stems tule- and mene-."
+            },
+            {
+              "id": "irregular",
+              "kind": "text",
+              "text": "Learn the forms of tehdä as a small set: teen, teet, tekee. In the questions Syötkö? and Otatko?, -kö and -ko follow vowel harmony."
+            },
+            {
+              "id": "modal",
+              "kind": "text",
+              "text": "With voin or haluan the second verb names the action in its infinitive form. The same pattern is familiar from Voinko saada vettä?"
+            },
+            {
+              "id": "ability",
+              "kind": "example",
+              "text": "Voin tulla kello kuusi.",
+              "translation": "I can come at six."
+            },
+            {
+              "id": "harmony",
+              "kind": "example",
+              "text": "Syötkö kotona?",
+              "translation": "Are you eating at home?"
+            },
+            {
+              "id": "willingness",
+              "kind": "example",
+              "text": "Haluan jäädä tänne.",
+              "translation": "I want to stay here."
+            }
+          ],
+          "linked": [
+            "grammar.fi-ext-verbs.infinitive-after-modal"
+          ],
+          "encounters": [
+            "grammar.fi-ext-verbs.infinitive-after-modal"
+          ]
+        },
+        {
+          "id": "step.fi-ext-verbs.choose-an-infinitive.read-a-task-exchange",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-verbs.choose-an-infinitive.read-a-task-exchange"
+        },
+        {
+          "id": "step.fi-ext-verbs.choose-an-infinitive.guided-offer",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-verbs.choose-an-infinitive.guided-offer"
+        },
+        {
+          "id": "step.fi-ext-verbs.choose-an-infinitive.send-a-commitment",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-verbs.choose-an-infinitive.send-a-commitment"
+        },
+        {
+          "id": "step.fi-ext-verbs.choose-an-infinitive.ask-if-coming",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-verbs.choose-an-infinitive.ask-if-coming"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-verbs.choose-an-infinitive.read-a-task-exchange",
+          "lessonId": "lesson.fi-ext-verbs.choose-an-infinitive",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Who offers to take the coffee to the kitchen?",
+          "stimulus": "Aki: Teen teetä nyt. Kuka vie kahvin keittiöön?\nNoor: Minä voin viedä kahvin. Haluatko jäädä tänne?\nAki: Joo, jään tänne. Syön täällä. Olli tulee kello viisi.\nNoor: Selvä. Vien kahvin nyt ja tulen takaisin kello neljä.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "noor"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Noor offers to take the coffee. Aki is staying in the room.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "aki": "Aki asks the question. Read the next line to find the offer."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "noor",
+              "text": "Noor"
+            },
+            {
+              "id": "aki",
+              "text": "Aki"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-verbs.choose-an-infinitive.guided-offer",
+          "lessonId": "lesson.fi-ext-verbs.choose-an-infinitive",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided_construction",
+          "prompt": "Build an offer with “I can”.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Voin auttaa nyt."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The second verb has the dictionary form auttaa here.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "tokens": [
+            {
+              "id": "part-1",
+              "text": "Voin"
+            },
+            {
+              "id": "part-2",
+              "text": "auttaa"
+            },
+            {
+              "id": "part-3",
+              "text": "nyt."
+            }
+          ],
+          "sequences": [
+            [
+              "part-1",
+              "part-2",
+              "part-3"
+            ]
+          ]
+        },
+        {
+          "id": "ex.fi-ext-verbs.choose-an-infinitive.send-a-commitment",
+          "lessonId": "lesson.fi-ext-verbs.choose-an-infinitive",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Send a new one-line commitment. “I can stay here.”",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Voin jäädä tänne.",
+            "Minä voin jäädä tänne.",
+            "Tänne voin jäädä."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Jäädä follows the finite form voin and says what you can do.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "Voin jään tänne.": "Voin shows who can act. Put the following verb in the infinitive."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "I can stay here."
+          },
+          "dimensionsByAnswer": {
+            "voin jäädä tänne": {
+              "Intention": "demonstrated",
+              "Action": "demonstrated",
+              "Infinitive": "demonstrated"
+            },
+            "minä voin jäädä tänne": {
+              "Intention": "demonstrated",
+              "Action": "demonstrated",
+              "Infinitive": "demonstrated"
+            },
+            "tänne voin jäädä": {
+              "Intention": "demonstrated",
+              "Action": "demonstrated",
+              "Infinitive": "demonstrated"
+            },
+            "haluan jäädä tänne": {
+              "Action": "demonstrated",
+              "Infinitive": "demonstrated",
+              "Intention": "difficulty"
+            },
+            "voin jään tänne": {
+              "Intention": "demonstrated",
+              "Action": "demonstrated",
+              "Infinitive": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.fi-ext-verbs.choose-an-infinitive.ask-if-coming",
+          "lessonId": "lesson.fi-ext-verbs.choose-an-infinitive",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Ask the person directly. “Are you coming at seven?”",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Tuletko kello seitsemän?",
+            "Tuletko kello 7?",
+            "Tuletko sinä kello seitsemän?"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Tuletko is the singular question form used when you address one person.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "cue": {
+            "language": "en",
+            "text": "Are you coming at seven?"
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You used a finite verb and an infinitive to offer help."
+      }
+    },
+    {
+      "id": "lesson.fi-ext-verbs.check-a-shared-routine",
+      "revision": 1,
+      "title": "Confirm who does what",
+      "objective": "Read a rota and report who cleans or chooses.",
+      "minutes": [
+        15,
+        15
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-verbs.choose-an-infinitive"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-verbs.check-a-shared-routine.type-four-words",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "word-1-1",
+              "kind": "example",
+              "text": "siivota",
+              "translation": "clean or tidy a space"
+            },
+            {
+              "id": "word-1-2",
+              "kind": "example",
+              "text": "siivoan",
+              "translation": "I clean"
+            },
+            {
+              "id": "word-1-3",
+              "kind": "example",
+              "text": "siivoaa",
+              "translation": "they clean (one person)"
+            },
+            {
+              "id": "word-3-1",
+              "kind": "example",
+              "text": "aloittaa",
+              "translation": "start a task"
+            },
+            {
+              "id": "word-3-2",
+              "kind": "example",
+              "text": "aloitan",
+              "translation": "I start"
+            },
+            {
+              "id": "word-6-1",
+              "kind": "example",
+              "text": "haluat",
+              "translation": "you want"
+            },
+            {
+              "id": "word-6-2",
+              "kind": "example",
+              "text": "haluaa",
+              "translation": "they want (one person)"
+            }
+          ],
+          "linked": [
+            "vocab.siivota",
+            "vocab.aloittaa",
+            "vocab.haluta"
+          ],
+          "encounters": [
+            "vocab.siivota",
+            "vocab.aloittaa",
+            "vocab.haluta"
+          ]
+        },
+        {
+          "id": "step.fi-ext-verbs.check-a-shared-routine.type-four-first",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "four",
+              "kind": "text",
+              "text": "Start with siivota → siivoan. For one other person, use siivoaa with their name or hän. With haluta compare haluat and haluaa. Aloittaa → aloitan retrieves the earlier type 1 tt → t contrast."
+            },
+            {
+              "id": "clean",
+              "kind": "example",
+              "text": "Siivoan kotona.",
+              "translation": "I clean at home."
+            }
+          ],
+          "linked": [
+            "grammar.fi-ext-verbs.type-four"
+          ],
+          "encounters": [
+            "grammar.fi-ext-verbs.type-four"
+          ]
+        },
+        {
+          "id": "step.fi-ext-verbs.check-a-shared-routine.guide-type-four",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-verbs.check-a-shared-routine.guide-type-four"
+        },
+        {
+          "id": "step.fi-ext-verbs.check-a-shared-routine.type-five-words",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "word-2-1",
+              "kind": "example",
+              "text": "valita",
+              "translation": "choose from options"
+            },
+            {
+              "id": "word-2-2",
+              "kind": "example",
+              "text": "valitsen",
+              "translation": "I choose"
+            },
+            {
+              "id": "word-2-3",
+              "kind": "example",
+              "text": "valitsee",
+              "translation": "they choose (one person)"
+            },
+            {
+              "id": "word-7-1",
+              "kind": "example",
+              "text": "tarvitset",
+              "translation": "you need"
+            },
+            {
+              "id": "word-7-2",
+              "kind": "example",
+              "text": "tarvitsee",
+              "translation": "they need (one person)"
+            }
+          ],
+          "linked": [
+            "vocab.valita",
+            "vocab.tarvita"
+          ],
+          "encounters": [
+            "vocab.valita",
+            "vocab.tarvita"
+          ]
+        },
+        {
+          "id": "step.fi-ext-verbs.check-a-shared-routine.type-five-second",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "five",
+              "kind": "text",
+              "text": "Compare valitsen and valitsee. The stem valitse- differs from siivoa-. In the same way tarvitset and tarvitsee share the stem tarvitse-."
+            },
+            {
+              "id": "choose",
+              "kind": "example",
+              "text": "Hän valitsee paikan.",
+              "translation": "They choose the place."
+            }
+          ],
+          "linked": [
+            "grammar.fi-ext-verbs.type-five"
+          ],
+          "encounters": [
+            "grammar.fi-ext-verbs.type-five"
+          ]
+        },
+        {
+          "id": "step.fi-ext-verbs.check-a-shared-routine.guide-type-five",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-verbs.check-a-shared-routine.guide-type-five"
+        },
+        {
+          "id": "step.fi-ext-verbs.check-a-shared-routine.progress-words",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "word-4-1",
+              "kind": "example",
+              "text": "edetä",
+              "translation": "progress as in a shared task"
+            },
+            {
+              "id": "word-4-2",
+              "kind": "example",
+              "text": "etenee",
+              "translation": "is progressing"
+            },
+            {
+              "id": "word-5-1",
+              "kind": "example",
+              "text": "kesken",
+              "translation": "still in progress"
+            }
+          ],
+          "linked": [
+            "vocab.edetä",
+            "vocab.kesken"
+          ],
+          "encounters": [
+            "vocab.edetä",
+            "vocab.kesken"
+          ]
+        },
+        {
+          "id": "step.fi-ext-verbs.check-a-shared-routine.status-labels",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "read-only",
+              "kind": "text",
+              "text": "On a rota, valmis means ready, kesken means still unfinished and etenee means the task is moving forward. Recognise etenee as a whole form of edetä."
+            },
+            {
+              "id": "in-progress",
+              "kind": "example",
+              "text": "Työ etenee.",
+              "translation": "The work is progressing."
+            },
+            {
+              "id": "group-speech",
+              "kind": "example",
+              "text": "Me puhumme nyt.",
+              "translation": "We’re speaking now."
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.fi-ext-verbs.check-a-shared-routine.read-the-rota",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-verbs.check-a-shared-routine.read-the-rota"
+        },
+        {
+          "id": "step.fi-ext-verbs.check-a-shared-routine.confirm-the-actor",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-verbs.check-a-shared-routine.confirm-the-actor"
+        },
+        {
+          "id": "step.fi-ext-verbs.check-a-shared-routine.informal-messages",
+          "kind": "spoken_note",
+          "required": false,
+          "blocks": [
+            {
+              "id": "heading",
+              "kind": "heading",
+              "text": "Recognition in spoken Finnish"
+            },
+            {
+              "id": "register",
+              "kind": "text",
+              "text": "Casual messages may use tuun, meen and haluun. The standard written forms here are tulen, menen and haluan. Spoken usage varies."
+            },
+            {
+              "id": "casual",
+              "kind": "example",
+              "text": "Mä tuun.",
+              "translation": "I’m coming."
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-verbs.check-a-shared-routine.guide-type-four",
+          "lessonId": "lesson.fi-ext-verbs.check-a-shared-routine",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Choose “I clean”.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "first"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The -n in siivoan marks the speaker.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "first",
+              "text": "siivoan"
+            },
+            {
+              "id": "third",
+              "text": "siivoaa"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-verbs.check-a-shared-routine.guide-type-five",
+          "lessonId": "lesson.fi-ext-verbs.check-a-shared-routine",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided_construction",
+          "prompt": "Build the type 5 sentence for one other person.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Hän tarvitsee apua."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Tarvitsee is the whole third-person form.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "tokens": [
+            {
+              "id": "part-1",
+              "text": "Hän"
+            },
+            {
+              "id": "part-2",
+              "text": "tarvitsee"
+            },
+            {
+              "id": "part-3",
+              "text": "apua."
+            }
+          ],
+          "sequences": [
+            [
+              "part-1",
+              "part-2",
+              "part-3"
+            ]
+          ]
+        },
+        {
+          "id": "ex.fi-ext-verbs.check-a-shared-routine.read-the-rota",
+          "lessonId": "lesson.fi-ext-verbs.check-a-shared-routine",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Which task is progressing?",
+          "stimulus": "Mira: Minä aloitan nyt. Siivoan keittiössä. Olli on kotona ja siivoaa siellä.\nAino: Tarvitsetko apua? Voin tulla kello kuusi.\nMira: Kiitos! Me puhumme ensin täällä. Aino valitsee paikan huomenna.\nTilanne: Keittiö – työ etenee. Huone – valmis.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "kitchen"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The status beside the kitchen says etenee. The room is already ready.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "room": "The room is marked valmis. Look for an update meaning that work is moving forward."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "kitchen",
+              "text": "Keittiö"
+            },
+            {
+              "id": "room",
+              "text": "Huone"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-verbs.check-a-shared-routine.confirm-the-actor",
+          "lessonId": "lesson.fi-ext-verbs.check-a-shared-routine",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Send a short line about the new rota. Include the name. “Olli chooses the place.”",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Olli valitsee paikan.",
+            "Paikan valitsee Olli."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The name identifies the actor and valitsee marks the third person.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "Olli valitsen paikan.": "The person named is right. Change the verb to the form used with hän."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "Olli chooses the place."
+          },
+          "dimensionsByAnswer": {
+            "olli valitsee paikan": {
+              "Actor": "demonstrated",
+              "Task": "demonstrated",
+              "Present person": "demonstrated"
+            },
+            "paikan valitsee olli": {
+              "Actor": "demonstrated",
+              "Task": "demonstrated",
+              "Present person": "demonstrated"
+            },
+            "olli valitsen paikan": {
+              "Actor": "demonstrated",
+              "Task": "demonstrated",
+              "Present person": "difficulty"
+            }
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You compared two stem patterns and recognised a short status update."
+      }
+    },
+    {
+      "id": "lesson.fi-ext-verbs.arrange-a-task",
+      "revision": 1,
+      "title": "Arrange a shared task",
+      "objective": "Pick a feasible time, offer to help and ask a separate question.",
+      "minutes": [
+        15,
+        15
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-verbs.check-a-shared-routine"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-verbs.arrange-a-task.before-the-checkpoint",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "retrieval",
+              "kind": "text",
+              "text": "Check the person and the time in each rota line. In a short reply, voin can introduce the action you offer. For a yes-or-no question, think about which verb carries the question particle."
+            },
+            {
+              "id": "unrelated-retrieval",
+              "kind": "example",
+              "text": "En voi tulla aamulla.",
+              "translation": "I can’t come in the morning."
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.fi-ext-verbs.arrange-a-task.checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Agree on a task",
+          "instruction": "Read the rota first. Then write two separate short messages.",
+          "linked": [],
+          "children": [
+            "ex.fi-ext-verbs.arrange-a-task.primary.choose",
+            "ex.fi-ext-verbs.arrange-a-task.primary.offer",
+            "ex.fi-ext-verbs.arrange-a-task.primary.ask"
+          ],
+          "parallel": [
+            "ex.fi-ext-verbs.arrange-a-task.parallel.choose",
+            "ex.fi-ext-verbs.arrange-a-task.parallel.offer",
+            "ex.fi-ext-verbs.arrange-a-task.parallel.ask"
+          ],
+          "routes": {
+            "primary": {
+              "id": "fi-verbs-primary",
+              "label": "First scenario"
+            },
+            "parallel": {
+              "id": "fi-verbs-parallel",
+              "label": "Alternative scenario"
+            },
+            "alternateInPractice": true
+          }
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-verbs.arrange-a-task.primary.choose",
+          "lessonId": "lesson.fi-ext-verbs.arrange-a-task",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Choose the time that works for the shared task.",
+          "stimulus": "Tehtävälista: 09.00 tai 18.00. Yksi aika riittää.\nMira: En voi tulla aamulla. Kello 18 sopii.\nAino: Selvä. Olen kotona aamulla. Iltapäivällä olen täällä. Valitse aika, joka sopii meille.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "afternoon"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The later option fits the availability in the rota.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "morning": "Mira cannot come in the morning. The workable time on this rota is 18.00."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "morning",
+              "text": "09.00"
+            },
+            {
+              "id": "afternoon",
+              "text": "18.00"
+            }
+          ],
+          "capability": "choose"
+        },
+        {
+          "id": "ex.fi-ext-verbs.arrange-a-task.primary.offer",
+          "lessonId": "lesson.fi-ext-verbs.arrange-a-task",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write your offer to the group in Finnish. “You can help at 18.00.”",
+          "stimulus": null,
+          "hint": "Keep both the activity and the time in your message.",
+          "accepted": [
+            "Voin auttaa kello 18.",
+            "Voin auttaa kello 18.00.",
+            "Voin auttaa kello 18:00.",
+            "Minä voin auttaa kello 18.",
+            "Minä voin auttaa kello 18.00.",
+            "Minä voin auttaa kello 18:00.",
+            "Kello 18 voin auttaa.",
+            "Kello 18.00 voin auttaa.",
+            "Kello 18:00 voin auttaa.",
+            "Voin kello 18 auttaa.",
+            "Voin kello 18.00 auttaa.",
+            "Voin kello 18:00 auttaa.",
+            "Voin auttaa klo 18.",
+            "Voin auttaa klo 18.00.",
+            "Voin auttaa klo 18:00.",
+            "Voin auttaa 18.",
+            "Voin auttaa 18.00.",
+            "Voin auttaa 18:00."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The offer gives the right action and time.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "Voin auttaa kello 9.": "You offered the right activity. Check the time on your card.",
+              "Voin auttaa kello 9.00.": "You offered the right activity. Check the time on your card.",
+              "Voin auttaa kello 9:00.": "You offered the right activity. Check the time on your card.",
+              "Minä voin auttaa kello 9.": "You offered the right activity. Check the time on your card.",
+              "Minä voin auttaa kello 9.00.": "You offered the right activity. Check the time on your card.",
+              "Minä voin auttaa kello 9:00.": "You offered the right activity. Check the time on your card.",
+              "Kello 9 voin auttaa.": "You offered the right activity. Check the time on your card.",
+              "Kello 9.00 voin auttaa.": "You offered the right activity. Check the time on your card.",
+              "Kello 9:00 voin auttaa.": "You offered the right activity. Check the time on your card.",
+              "Voin kello 9 auttaa.": "You offered the right activity. Check the time on your card.",
+              "Voin kello 9.00 auttaa.": "You offered the right activity. Check the time on your card.",
+              "Voin kello 9:00 auttaa.": "You offered the right activity. Check the time on your card.",
+              "Voin auttaa klo 9.": "You offered the right activity. Check the time on your card.",
+              "Voin auttaa klo 9.00.": "You offered the right activity. Check the time on your card.",
+              "Voin auttaa klo 9:00.": "You offered the right activity. Check the time on your card.",
+              "Voin auttaa 9.": "You offered the right activity. Check the time on your card.",
+              "Voin auttaa 9.00.": "You offered the right activity. Check the time on your card.",
+              "Voin auttaa 9:00.": "You offered the right activity. Check the time on your card.",
+              "Voin siivota kello 18.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin siivota kello 18.00.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin siivota kello 18:00.": "The time fits. Check which activity the card asks you to offer.",
+              "Minä voin siivota kello 18.": "The time fits. Check which activity the card asks you to offer.",
+              "Minä voin siivota kello 18.00.": "The time fits. Check which activity the card asks you to offer.",
+              "Minä voin siivota kello 18:00.": "The time fits. Check which activity the card asks you to offer.",
+              "Kello 18 voin siivota.": "The time fits. Check which activity the card asks you to offer.",
+              "Kello 18.00 voin siivota.": "The time fits. Check which activity the card asks you to offer.",
+              "Kello 18:00 voin siivota.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin kello 18 siivota.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin kello 18.00 siivota.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin kello 18:00 siivota.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin siivota klo 18.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin siivota klo 18.00.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin siivota klo 18:00.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin siivota 18.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin siivota 18.00.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin siivota 18:00.": "The time fits. Check which activity the card asks you to offer."
+            },
+            "near": {}
+          },
+          "cue": {
+            "language": "en",
+            "text": "You can help at 18.00."
+          },
+          "dimensionsByAnswer": {
+            "voin auttaa kello 18": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin auttaa kello 18 00": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin auttaa kello 18:00": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "minä voin auttaa kello 18": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "minä voin auttaa kello 18 00": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "minä voin auttaa kello 18:00": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "kello 18 voin auttaa": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "kello 18 00 voin auttaa": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "kello 18:00 voin auttaa": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin kello 18 auttaa": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin kello 18 00 auttaa": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin kello 18:00 auttaa": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin auttaa klo 18": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin auttaa klo 18 00": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin auttaa klo 18:00": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin auttaa 18": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin auttaa 18 00": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin auttaa 18:00": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin auttaa kello 9": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin auttaa kello 9 00": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin auttaa kello 9:00": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "minä voin auttaa kello 9": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "minä voin auttaa kello 9 00": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "minä voin auttaa kello 9:00": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "kello 9 voin auttaa": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "kello 9 00 voin auttaa": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "kello 9:00 voin auttaa": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin kello 9 auttaa": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin kello 9 00 auttaa": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin kello 9:00 auttaa": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin auttaa klo 9": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin auttaa klo 9 00": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin auttaa klo 9:00": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin auttaa 9": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin auttaa 9 00": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin auttaa 9:00": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin siivota kello 18": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin siivota kello 18 00": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin siivota kello 18:00": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "minä voin siivota kello 18": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "minä voin siivota kello 18 00": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "minä voin siivota kello 18:00": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "kello 18 voin siivota": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "kello 18 00 voin siivota": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "kello 18:00 voin siivota": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin kello 18 siivota": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin kello 18 00 siivota": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin kello 18:00 siivota": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin siivota klo 18": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin siivota klo 18 00": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin siivota klo 18:00": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin siivota 18": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin siivota 18 00": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin siivota 18:00": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            }
+          },
+          "capability": "offer"
+        },
+        {
+          "id": "ex.fi-ext-verbs.arrange-a-task.primary.ask",
+          "lessonId": "lesson.fi-ext-verbs.arrange-a-task",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write a separate question to the person directly. “Ask one person if they are coming at 16.00.”",
+          "stimulus": null,
+          "hint": "This is a new time. Address one person and ask for an answer.",
+          "accepted": [
+            "Tuletko kello 16?",
+            "Tuletko kello 16.00?",
+            "Tuletko kello 16:00?",
+            "Tuletko sinä kello 16?",
+            "Tuletko sinä kello 16.00?",
+            "Tuletko sinä kello 16:00?",
+            "Tuletko klo 16?",
+            "Tuletko klo 16.00?",
+            "Tuletko klo 16:00?",
+            "Tuletko 16?",
+            "Tuletko 16.00?",
+            "Tuletko 16:00?"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The question addresses one person and keeps the new time.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "Tuleeko hän kello 16?": "Address the other person directly. This question asks about someone else.",
+              "Tuleeko hän kello 16.00?": "Address the other person directly. This question asks about someone else.",
+              "Tuleeko hän kello 16:00?": "Address the other person directly. This question asks about someone else."
+            },
+            "near": {
+              "Tulet kello 16.": "This gives an arrival time as a statement. Use the written question form.",
+              "Tulet kello 16.00.": "This gives an arrival time as a statement. Use the written question form.",
+              "Tulet kello 16:00.": "This gives an arrival time as a statement. Use the written question form."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "Ask one person if they are coming at 16.00."
+          },
+          "dimensionsByAnswer": {
+            "tuletko kello 16": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko kello 16 00": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko kello 16:00": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko sinä kello 16": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko sinä kello 16 00": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko sinä kello 16:00": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko klo 16": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko klo 16 00": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko klo 16:00": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko 16": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko 16 00": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko 16:00": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tulet kello 16": {
+              "Person": "demonstrated",
+              "Time": "demonstrated",
+              "Question intent": "difficulty",
+              "Question marking": "difficulty"
+            },
+            "tulet kello 16 00": {
+              "Person": "demonstrated",
+              "Time": "demonstrated",
+              "Question intent": "difficulty",
+              "Question marking": "difficulty"
+            },
+            "tulet kello 16:00": {
+              "Person": "demonstrated",
+              "Time": "demonstrated",
+              "Question intent": "difficulty",
+              "Question marking": "difficulty"
+            },
+            "tuleeko hän kello 16": {
+              "Question intent": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated",
+              "Person": "difficulty"
+            },
+            "tuleeko hän kello 16 00": {
+              "Question intent": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated",
+              "Person": "difficulty"
+            },
+            "tuleeko hän kello 16:00": {
+              "Question intent": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated",
+              "Person": "difficulty"
+            },
+            "tuletko kello 18": {
+              "Question intent": "demonstrated",
+              "Question marking": "demonstrated",
+              "Person": "demonstrated",
+              "Time": "difficulty"
+            },
+            "tuletko kello 18 00": {
+              "Question intent": "demonstrated",
+              "Question marking": "demonstrated",
+              "Person": "demonstrated",
+              "Time": "difficulty"
+            },
+            "tuletko kello 18:00": {
+              "Question intent": "demonstrated",
+              "Question marking": "demonstrated",
+              "Person": "demonstrated",
+              "Time": "difficulty"
+            }
+          },
+          "capability": "ask"
+        },
+        {
+          "id": "ex.fi-ext-verbs.arrange-a-task.parallel.choose",
+          "lessonId": "lesson.fi-ext-verbs.arrange-a-task",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Choose the time that works for the shared task.",
+          "stimulus": "Tehtävälista: 10.00 tai 17.00. Yksi aika riittää.\nOlli: En voi tulla aamulla. Kello 17 sopii.\nAino: Selvä. Olen kotona aamulla. Iltapäivällä olen täällä. Valitse aika, joka sopii meille.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "afternoon"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The later option fits the availability in the rota.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "morning": "Olli cannot come in the morning. The workable time on this rota is 17.00."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "morning",
+              "text": "10.00"
+            },
+            {
+              "id": "afternoon",
+              "text": "17.00"
+            }
+          ],
+          "capability": "choose"
+        },
+        {
+          "id": "ex.fi-ext-verbs.arrange-a-task.parallel.offer",
+          "lessonId": "lesson.fi-ext-verbs.arrange-a-task",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write your offer to the group in Finnish. “You can clean at 17.00.”",
+          "stimulus": null,
+          "hint": "Keep both the activity and the time in your message.",
+          "accepted": [
+            "Voin siivota kello 17.",
+            "Voin siivota kello 17.00.",
+            "Voin siivota kello 17:00.",
+            "Minä voin siivota kello 17.",
+            "Minä voin siivota kello 17.00.",
+            "Minä voin siivota kello 17:00.",
+            "Kello 17 voin siivota.",
+            "Kello 17.00 voin siivota.",
+            "Kello 17:00 voin siivota.",
+            "Voin kello 17 siivota.",
+            "Voin kello 17.00 siivota.",
+            "Voin kello 17:00 siivota.",
+            "Voin siivota klo 17.",
+            "Voin siivota klo 17.00.",
+            "Voin siivota klo 17:00.",
+            "Voin siivota 17.",
+            "Voin siivota 17.00.",
+            "Voin siivota 17:00."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The offer gives the right action and time.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "Voin siivota kello 10.": "You offered the right activity. Check the time on your card.",
+              "Voin siivota kello 10.00.": "You offered the right activity. Check the time on your card.",
+              "Voin siivota kello 10:00.": "You offered the right activity. Check the time on your card.",
+              "Minä voin siivota kello 10.": "You offered the right activity. Check the time on your card.",
+              "Minä voin siivota kello 10.00.": "You offered the right activity. Check the time on your card.",
+              "Minä voin siivota kello 10:00.": "You offered the right activity. Check the time on your card.",
+              "Kello 10 voin siivota.": "You offered the right activity. Check the time on your card.",
+              "Kello 10.00 voin siivota.": "You offered the right activity. Check the time on your card.",
+              "Kello 10:00 voin siivota.": "You offered the right activity. Check the time on your card.",
+              "Voin kello 10 siivota.": "You offered the right activity. Check the time on your card.",
+              "Voin kello 10.00 siivota.": "You offered the right activity. Check the time on your card.",
+              "Voin kello 10:00 siivota.": "You offered the right activity. Check the time on your card.",
+              "Voin siivota klo 10.": "You offered the right activity. Check the time on your card.",
+              "Voin siivota klo 10.00.": "You offered the right activity. Check the time on your card.",
+              "Voin siivota klo 10:00.": "You offered the right activity. Check the time on your card.",
+              "Voin siivota 10.": "You offered the right activity. Check the time on your card.",
+              "Voin siivota 10.00.": "You offered the right activity. Check the time on your card.",
+              "Voin siivota 10:00.": "You offered the right activity. Check the time on your card.",
+              "Voin auttaa kello 17.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin auttaa kello 17.00.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin auttaa kello 17:00.": "The time fits. Check which activity the card asks you to offer.",
+              "Minä voin auttaa kello 17.": "The time fits. Check which activity the card asks you to offer.",
+              "Minä voin auttaa kello 17.00.": "The time fits. Check which activity the card asks you to offer.",
+              "Minä voin auttaa kello 17:00.": "The time fits. Check which activity the card asks you to offer.",
+              "Kello 17 voin auttaa.": "The time fits. Check which activity the card asks you to offer.",
+              "Kello 17.00 voin auttaa.": "The time fits. Check which activity the card asks you to offer.",
+              "Kello 17:00 voin auttaa.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin kello 17 auttaa.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin kello 17.00 auttaa.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin kello 17:00 auttaa.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin auttaa klo 17.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin auttaa klo 17.00.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin auttaa klo 17:00.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin auttaa 17.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin auttaa 17.00.": "The time fits. Check which activity the card asks you to offer.",
+              "Voin auttaa 17:00.": "The time fits. Check which activity the card asks you to offer."
+            },
+            "near": {}
+          },
+          "cue": {
+            "language": "en",
+            "text": "You can clean at 17.00."
+          },
+          "dimensionsByAnswer": {
+            "voin siivota kello 17": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin siivota kello 17 00": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin siivota kello 17:00": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "minä voin siivota kello 17": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "minä voin siivota kello 17 00": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "minä voin siivota kello 17:00": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "kello 17 voin siivota": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "kello 17 00 voin siivota": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "kello 17:00 voin siivota": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin kello 17 siivota": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin kello 17 00 siivota": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin kello 17:00 siivota": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin siivota klo 17": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin siivota klo 17 00": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin siivota klo 17:00": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin siivota 17": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin siivota 17 00": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin siivota 17:00": {
+              "Activity": "demonstrated",
+              "Availability": "demonstrated"
+            },
+            "voin siivota kello 10": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin siivota kello 10 00": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin siivota kello 10:00": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "minä voin siivota kello 10": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "minä voin siivota kello 10 00": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "minä voin siivota kello 10:00": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "kello 10 voin siivota": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "kello 10 00 voin siivota": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "kello 10:00 voin siivota": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin kello 10 siivota": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin kello 10 00 siivota": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin kello 10:00 siivota": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin siivota klo 10": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin siivota klo 10 00": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin siivota klo 10:00": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin siivota 10": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin siivota 10 00": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin siivota 10:00": {
+              "Activity": "demonstrated",
+              "Availability": "difficulty"
+            },
+            "voin auttaa kello 17": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin auttaa kello 17 00": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin auttaa kello 17:00": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "minä voin auttaa kello 17": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "minä voin auttaa kello 17 00": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "minä voin auttaa kello 17:00": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "kello 17 voin auttaa": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "kello 17 00 voin auttaa": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "kello 17:00 voin auttaa": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin kello 17 auttaa": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin kello 17 00 auttaa": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin kello 17:00 auttaa": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin auttaa klo 17": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin auttaa klo 17 00": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin auttaa klo 17:00": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin auttaa 17": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin auttaa 17 00": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            },
+            "voin auttaa 17:00": {
+              "Availability": "demonstrated",
+              "Activity": "difficulty"
+            }
+          },
+          "capability": "offer"
+        },
+        {
+          "id": "ex.fi-ext-verbs.arrange-a-task.parallel.ask",
+          "lessonId": "lesson.fi-ext-verbs.arrange-a-task",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write a separate question to the person directly. “Ask one person if they are coming at 19.00.”",
+          "stimulus": null,
+          "hint": "This is a new time. Address one person and ask for an answer.",
+          "accepted": [
+            "Tuletko kello 19?",
+            "Tuletko kello 19.00?",
+            "Tuletko kello 19:00?",
+            "Tuletko sinä kello 19?",
+            "Tuletko sinä kello 19.00?",
+            "Tuletko sinä kello 19:00?",
+            "Tuletko klo 19?",
+            "Tuletko klo 19.00?",
+            "Tuletko klo 19:00?",
+            "Tuletko 19?",
+            "Tuletko 19.00?",
+            "Tuletko 19:00?"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The question addresses one person and keeps the new time.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "Tuleeko hän kello 19?": "Address the other person directly. This question asks about someone else.",
+              "Tuleeko hän kello 19.00?": "Address the other person directly. This question asks about someone else.",
+              "Tuleeko hän kello 19:00?": "Address the other person directly. This question asks about someone else."
+            },
+            "near": {
+              "Tulet kello 19.": "This gives an arrival time as a statement. Use the written question form.",
+              "Tulet kello 19.00.": "This gives an arrival time as a statement. Use the written question form.",
+              "Tulet kello 19:00.": "This gives an arrival time as a statement. Use the written question form."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "Ask one person if they are coming at 19.00."
+          },
+          "dimensionsByAnswer": {
+            "tuletko kello 19": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko kello 19 00": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko kello 19:00": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko sinä kello 19": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko sinä kello 19 00": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko sinä kello 19:00": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko klo 19": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko klo 19 00": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko klo 19:00": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko 19": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko 19 00": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tuletko 19:00": {
+              "Question intent": "demonstrated",
+              "Person": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "tulet kello 19": {
+              "Person": "demonstrated",
+              "Time": "demonstrated",
+              "Question intent": "difficulty",
+              "Question marking": "difficulty"
+            },
+            "tulet kello 19 00": {
+              "Person": "demonstrated",
+              "Time": "demonstrated",
+              "Question intent": "difficulty",
+              "Question marking": "difficulty"
+            },
+            "tulet kello 19:00": {
+              "Person": "demonstrated",
+              "Time": "demonstrated",
+              "Question intent": "difficulty",
+              "Question marking": "difficulty"
+            },
+            "tuleeko hän kello 19": {
+              "Question intent": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated",
+              "Person": "difficulty"
+            },
+            "tuleeko hän kello 19 00": {
+              "Question intent": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated",
+              "Person": "difficulty"
+            },
+            "tuleeko hän kello 19:00": {
+              "Question intent": "demonstrated",
+              "Question marking": "demonstrated",
+              "Time": "demonstrated",
+              "Person": "difficulty"
+            },
+            "tuletko kello 17": {
+              "Question intent": "demonstrated",
+              "Question marking": "demonstrated",
+              "Person": "demonstrated",
+              "Time": "difficulty"
+            },
+            "tuletko kello 17 00": {
+              "Question intent": "demonstrated",
+              "Question marking": "demonstrated",
+              "Person": "demonstrated",
+              "Time": "difficulty"
+            },
+            "tuletko kello 17:00": {
+              "Question intent": "demonstrated",
+              "Question marking": "demonstrated",
+              "Person": "demonstrated",
+              "Time": "difficulty"
+            }
+          },
+          "capability": "ask"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You read the rota and wrote an offer and a question."
+      }
+    }
+  ],
+  "participation": {},
+  "reviewBank": [],
+  "completion": {
+    "heading": "Unit complete",
+    "body": "You can read a task rota and write a short question or offer.",
+    "practice": "Practise the other scenario"
+  }
+}

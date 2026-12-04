@@ -236,7 +236,7 @@ it('completes both routes and preserves drafts, checkpoints, receipts, and unrel
     }
     expect(courseUnits('sv').slice(0, 22).at(-1)?.unitId).toBe('unit.invitation-replies');
     expect(store.course.completed('sv').size).toBe(112);
-    expect(courseLessons('fi')).toHaveLength(46);
+    expect(courseLessons('fi').filter(({ stageId }) => stageId === 'stage.a1-foundations')).toHaveLength(46);
     expect(store.course.recommended('sv').lesson.id).toBe('lesson.small-talk.open-a-conversation');
     expect(store.course.extensionEvidence('sv')).toEqual(a1);
     expect(inventory(db, unrelated)).toEqual(baseline);

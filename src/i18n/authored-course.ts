@@ -5,6 +5,8 @@ import type { CourseUnit } from '../domain/course/schema';
 import type { Reference } from '../domain/course/references';
 import type { AppLocale } from './locale';
 import type { LearningLanguage } from '../domain/languages';
+import fiExtensionVerbs from './course/finnish/extension/fi-ext-verbs.json';
+import fiExtensionHousing from './course/finnish/extension/fi-ext-housing.json';
 import { finnishFoundations, finnishFoundationsReport } from './course/finnish';
 import foodPreferences from './course/sv-food-and-preferences.json';
 import restaurantRequests from './course/sv-at-the-restaurant.json';
@@ -36,7 +38,7 @@ type Copy = { sv: string; fi: string };
 type LocalCopy = Readonly<Record<string, Copy | undefined>>;
 type CounterpartCopy = Partial<Copy>;
 type CounterpartCopies = Readonly<Record<string, CounterpartCopy | undefined>>;
-type BlockCopy = { text?: Copy; translation?: Copy; context?: Copy;
+type BlockCopy = { text?: Copy; translation?: CounterpartCopy; context?: Copy;
   exampleGlosses?: {
     templates: Record<AppLocale, string>;
     counterparts: Record<string, { en: string; fi?: string; sv?: string }>;
@@ -104,6 +106,8 @@ const extensionUnits: Readonly<Record<string, UnitCopy | undefined>> = {
 export const authoredUnits: Readonly<Record<string, UnitCopy | undefined>> = {
   ...foundationsUnits,
   ...finnishFoundations,
+  'unit.fi-ext-verbs': fiExtensionVerbs,
+  'unit.fi-ext-housing': fiExtensionHousing,
   ...extensionUnits,
   'unit.food-preferences': foodPreferences,
   'unit.restaurant-requests': restaurantRequests,
@@ -161,7 +165,7 @@ export function authoredPresentation(unit: CourseUnit, locale: AppLocale, counte
   if (!source || !lesson) return;
   const safeCounterpart = counterpart === unit.language ? 'en' : counterpart;
   return {
-    foundations: unit.language === 'fi' || !!foundationsUnits[unit.unitId],
+    foundations: !!finnishFoundations[unit.unitId as keyof typeof finnishFoundations] || !!foundationsUnits[unit.unitId],
     title: pick(locale, lesson.title),
     objective: pick(locale, lesson.objective),
     completion: pick(locale, lesson.completion),

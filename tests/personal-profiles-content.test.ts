@@ -323,7 +323,7 @@ it('recomputes the playable route, bank and bilingual inventory', () => {
       ],
     ]),
   );
-  const all = [...courseLessons('fi'), ...courseLessons('sv')].map((u) => u.lesson);
+  const all = [...courseLessons('fi').filter(({ stageId }) => stageId === 'stage.a1-foundations'), ...courseLessons('sv')].map((u) => u.lesson);
   expect(
     all.reduce(([s, e, r], l) => measures(l).map((v, i) => v + [s, e, r][i]), [0, 0, 0]),
   ).toEqual([1902, 1546, 1750]);

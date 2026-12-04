@@ -174,8 +174,8 @@ it.each(['primary', 'parallel'] as const)('runs the %s exit route through disclo
     const all = courseLessons('sv');
     expect(all).toHaveLength(124);
     expect(courseUnits('sv')).toHaveLength(24);
-    expect(courseLessons('fi')).toHaveLength(46);
-    expect(courseUnits('fi')).toHaveLength(8);
+    expect(courseLessons('fi').filter(({ stageId }) => stageId === 'stage.a1-foundations')).toHaveLength(46);
+    expect(courseUnits('fi').filter(({ stageId }) => stageId === 'stage.a1-foundations')).toHaveLength(8);
     expect(courseUnits('sv').filter((u) => u.stageId === confidenceExit.stageId)).toHaveLength(8);
     for (const { lesson } of all.slice(0, 112)) walkLesson(store.course, store.course.begin('sv', lesson.id));
     expect(store.wordMatch.start('sv', { source: 'learned', size: 10 })).toBeDefined();

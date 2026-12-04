@@ -1,6 +1,8 @@
 # Finnish A1 Extension vocabulary allocation
 
-**Status** `needs_review` · The [occurrence ledger](finnish_a1_extension_vocabulary_occurrences.csv) reserves identities and form teaching for V15B.
+**Status** `approved` · The [occurrence ledger](finnish_a1_extension_vocabulary_occurrences.csv) reserves identities and form teaching for V15B.
+
+The curriculum owner approved this design for personal use at the start of V15B.1, including morphology pacing, ordinal practice, recipient/source alternatives and the bounded object-case contrasts. Independent native-speaker and teacher verification remains separate.
 
 The 46 shipped Foundations lessons contain 196 canonical encounter IDs, 142 productive and 54 receptive only. The Extension introduces 141 existing catalogue identities that are new to the Course. It promotes ten Foundations receptive identities and one identity introduced receptively in the Extension. The combined written pathway will cover 337 canonical identities, with 230 productive and 107 receptive only.
 

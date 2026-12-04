@@ -17,10 +17,11 @@ import {
   parallelRoute,
   pairAnswer,
   exerciseAt,
+  counterpartCueSets,
   type Exercise,
   type Outcome,
 } from '../domain/course/interaction';
-import { extensionExit } from '../domain/course/extension';
+import { extensionStages } from '../domain/course/extension';
 import { confidenceExit } from '../domain/course/confidence';
 import { confidenceReportCopy } from '../i18n/confidence-report';
 import type { CourseUnit } from '../domain/course/schema';
@@ -175,8 +176,8 @@ function Interaction({
   const presentation = coursePresentation(unit, i18n.locale, i18n.counterpart);
   const visibleExercise = ex && presentation.exercise(ex.id);
   const cueSet = cp.foundationsCounterpart;
-  const cueLocale = cueSet === 'finnish-a1-sv-v1' ? 'sv'
-    : cueSet && cueSet !== 'confidence-en-v1' ? 'fi' : 'en';
+  const cueLocale = cueSet ? counterpartCueSets[cueSet].counterpart : 'en';
+  const extensionExit = extensionStages[unit.language].assessment?.exit;
   // Older A2 attempts displayed a small set of non-Swedish choice labels in the UI language.
   const legacyA2Choices = unit.stageId === 'stage.a2-confidence' && !cueSet;
   const authoredExercise = ex && presentation.authored?.exercise(ex.id, cueLocale, legacyA2Choices, cueSet === 'fi-v2');
@@ -266,7 +267,7 @@ function Interaction({
     completed && lessonIndex === units.length - 1 && units.every((u) => completed.has(u.lesson.id));
   const foundationsDone = unitDone && unit.stageId === 'stage.a1-foundations' &&
     position.unit === unit.foundationsUnits && course.foundationsComplete(unit.language);
-  const extensionDone = unitDone && lesson.id === extensionExit.lessonId && course.extensionComplete(unit.language);
+  const extensionDone = unitDone && lesson.id === extensionExit?.lessonId && course.extensionComplete(unit.language);
   const confidenceDone = unitDone && lesson.id === confidenceExit.lessonId && course.confidenceComplete(unit.language);
   const stageDone = foundationsDone || extensionDone || confidenceDone;
   const stageEvidence = extensionDone
@@ -297,7 +298,7 @@ function Interaction({
     ? scopedLines.map((_, index) => ({ label: (t('course.sentence') + " ") + (index + 1), value: drafts[index] ?? '' }))
     : [{ label: t('cards.yourAnswer'), value: draft }];
   const stations = lesson.steps.filter(isCheckpointStation);
-  const exitStations = stations.filter((station) => station.id !== extensionExit.opener && station.id !== confidenceExit.opener);
+  const exitStations = stations.filter((station) => station.id !== extensionExit?.opener && station.id !== confidenceExit.opener);
   const stationIndex = exitStations.findIndex((station) => station.id === step.id);
   const stationEnd = step.kind === 'checkpoint' && step.station && cp.pending && cp.child === step.children.length - 1;
   const finalPair = ex?.kind === 'matching' && cp.board?.resolved.length === ex.pairs.length;
@@ -511,7 +512,7 @@ function Interaction({
           {(!unitDone || (!stageDone && copy.body !== lesson.completion.body)) && (
             <Type>{emphasis(presentation.completion)}</Type>
           )}
-          {extensionDone && <Type>{t('course.youCompletedTheSwedishA1ExtensionWritten')}</Type>}
+          {extensionDone && <Type>{t(unit.language === 'fi' ? 'course.finnishExtensionWrittenPathComplete' : 'course.youCompletedTheSwedishA1ExtensionWritten')}</Type>}
           {unitDone && !extensionDone && <Type>{authoredCompletion?.body ?? copy.body}</Type>}
           {confidenceDone && (
             <>
@@ -621,7 +622,7 @@ function Interaction({
                 ?.filter((id) => step.facts?.[id])
                 .map((id) => (
                   <Type variant="caption" key={id}>
-                    {emphasis(authoredCheckpoint?.fact(id, unit.stageId === 'stage.a1-everyday' ? i18n.locale : cueLocale) ?? step.facts![id])}
+                    {emphasis(authoredCheckpoint?.fact(id, unit.language === 'sv' && unit.stageId === 'stage.a1-everyday' ? i18n.locale : cueLocale) ?? step.facts![id])}
                   </Type>
                 ))}
             </View>

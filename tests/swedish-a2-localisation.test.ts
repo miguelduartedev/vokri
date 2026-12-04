@@ -13,7 +13,7 @@ const a2 = courseLessons('sv').filter((unit) => unit.stageId === 'stage.a2-confi
 
 it('covers every implemented Swedish lesson and preserves assessed Swedish A2 materials', () => {
   expect(courseLessons('sv')).toHaveLength(124);
-  expect(courseLessons('fi')).toHaveLength(46);
+  expect(courseLessons('fi').filter(({ stageId }) => stageId === 'stage.a1-foundations')).toHaveLength(46);
   expect(a2).toHaveLength(44);
   expect(new Set(a2.map(({ unitId }) => unitId)).size).toBe(8);
   for (const unit of courseLessons('sv')) {

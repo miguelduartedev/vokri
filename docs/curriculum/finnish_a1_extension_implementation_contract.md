@@ -1,6 +1,8 @@
 # Finnish A1 Extension implementation contract
 
-**Status** `needs_review` · Ownership and merge order for V15B.1–V15C
+**Status** `approved` · Ownership and merge order for V15B.1–V15C
+
+The curriculum owner approved this design for personal use at the start of V15B.1, including morphology pacing, ordinal practice, recipient/source alternatives and the bounded object-case contrasts. Independent native-speaker and teacher verification remains separate.
 
 Reserve `course.fi` and reuse `stage.a1-everyday` as part of the address `(fi, stage.a1-everyday)`. Its English presentation is **A1 Extension — Everyday Finnish**. A language-scoped stage reuses current persistence, while shared presentation and receipts require targeted generalisation before the stage ships.
 
