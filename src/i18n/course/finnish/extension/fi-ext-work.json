@@ -1,0 +1,1335 @@
+{
+  "unitTitle": {
+    "sv": "Arbete och yrken",
+    "fi": "Työ ja ammatit"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Du har klarat avsnittet",
+      "fi": "Jakso suoritettu"
+    },
+    "body": {
+      "sv": "Du övade på att läsa ett arbetsschema och förklara vem som ger eller får något.",
+      "fi": "Harjoittelit työvuorolistan lukemista sekä sen kertomista, kuka antaa tai saa jotakin."
+    },
+    "practice": {
+      "sv": "Öva med den andra situationen",
+      "fi": "Harjoittele toisella tilanteella"
+    }
+  },
+  "lessons": {
+    "lesson.fi-ext-work.read-a-shift-board": {
+      "title": {
+        "sv": "Läs ett arbetsschema",
+        "fi": "Lue työvuorolista"
+      },
+      "objective": {
+        "sv": "Skilj ett inbokat pass från en kollegas förslag.",
+        "fi": "Erota vahvistettu työvuoro työkaverin ehdotuksesta."
+      },
+      "completion": {
+        "sv": "Du kontrollerade när passet börjar och om det är bekräftat.",
+        "fi": "Tarkistit, milloin vuoro alkaa ja onko se vahvistettu."
+      },
+      "blocks": {
+        "step.fi-ext-work.read-a-shift-board.words-and-forms": {
+          "forms": {
+            "text": {
+              "sv": "Ord och former i lektionen",
+              "fi": "Oppitunnin sanat ja muodot"
+            }
+          },
+          "word-vuoro-vuoro": {
+            "translation": {
+              "sv": "arbetspass"
+            }
+          },
+          "word-tauko-tauko": {
+            "translation": {
+              "sv": "rast"
+            }
+          },
+          "word-toimisto-toimisto": {
+            "translation": {
+              "sv": "kontor"
+            }
+          },
+          "word-toimisto-toimistossa": {
+            "translation": {
+              "sv": "på kontoret"
+            }
+          },
+          "word-työntekijä-työntekijä": {
+            "translation": {
+              "sv": "anställd"
+            }
+          },
+          "word-asiakas-asiakas": {
+            "translation": {
+              "sv": "kund"
+            }
+          },
+          "word-aikataulu-aikataulu": {
+            "translation": {
+              "sv": "tidsschema"
+            }
+          }
+        },
+        "step.fi-ext-work.read-a-shift-board.language-in-use": {
+          "contrast": {
+            "text": {
+              "sv": "Leta efter datum, arbetsplats och tider på schemat. Alkaa anger när passet börjar och loppuu när det slutar. En tauko är en rast under passet. En föreslagen tid i en chatt ändrar inte schemat i sig.",
+              "fi": "Etsi listalta päivä, työpaikka ja kellonajat. Alkaa kertoo vuoron alun ja loppuu sen lopun. Tauko on osa vuoroa. Chatissa ehdotettu aika ei vielä muuta listaa."
+            }
+          },
+          "office": {
+            "translation": {
+              "sv": "Jag jobbar på kontoret."
+            }
+          },
+          "starts": {
+            "translation": {
+              "sv": "Passet börjar klockan nio."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-work.read-a-shift-board.check-confirmed-start": {
+          "instruction": {
+            "sv": "När börjar Ollis bekräftade pass? Läs både schemat och chatten.",
+            "fi": "Milloin Ollin vahvistettu vuoro alkaa? Lue lista ja chat."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "På schemat står fortfarande 13.00. Olli föreslog 12.00 men väntar på svar.",
+              "fi": "Listalla lukee edelleen 13.00. Olli ehdotti kello kahtatoista, mutta odottaa vastausta."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "specific": {
+              "proposed": {
+                "sv": "Den tiden står i en fråga i chatten. Leta efter tiden som fortfarande står på schemat.",
+                "fi": "Tuo aika on kysymyksessä. Etsi aika, joka on edelleen listalla."
+              },
+              "break": {
+                "sv": "Det är rasten. Läs den första tiden på Ollis rad.",
+                "fi": "Se on tauko. Katso ensimmäistä lukua Ollin rivillä."
+              }
+            }
+          }
+        },
+        "ex.fi-ext-work.read-a-shift-board.identify-break": {
+          "instruction": {
+            "sv": "När har Aino rast?",
+            "fi": "Milloin Ainolla on tauko?"
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Tauko anger en rast under passet.",
+              "fi": "Tauko tarkoittaa keskeytystä vuoron aikana."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          }
+        },
+        "ex.fi-ext-work.read-a-shift-board.report-a-start": {
+          "instruction": {
+            "sv": "Skriv en kort upplysning om det bekräftade passet.",
+            "fi": "Kirjoita lyhyt viesti vahvistetusta vuorosta."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du angav platsen och den bekräftade starttiden.",
+              "fi": "Kerroit työpaikan ja vahvistetun alkamisajan."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          },
+          "cue": {
+            "english": "Eeva’s confirmed office shift starts at 11.00.",
+            "swedish": "Eevas bekräftade pass på kontoret börjar klockan 11.00.",
+            "instructionEnglish": "Write a short update about the confirmed shift."
+          },
+          "cueInstruction": {
+            "sv": "Skriv en kort upplysning om det bekräftade passet.",
+            "fi": "Kirjoita lyhyt viesti vahvistetusta vuorosta."
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.fi-ext-work.read-a-shift-board.words-and-forms": {
+          "[\"vocab.vuoro\",\"vuoro\",\"work shift in a schedule\"]": {
+            "sv": "arbetspass"
+          },
+          "[\"vocab.tauko\",\"tauko\",\"break in a schedule\"]": {
+            "sv": "rast"
+          },
+          "[\"vocab.toimisto\",\"toimisto\",\"office workplace and static location\"]": {
+            "sv": "kontor"
+          },
+          "[\"vocab.toimisto\",\"toimistossa\",\"office workplace and static location\"]": {
+            "sv": "på kontoret"
+          },
+          "[\"vocab.työntekijä\",\"työntekijä\",\"employee on a board\"]": {
+            "sv": "anställd"
+          },
+          "[\"vocab.asiakas\",\"asiakas\",\"customer on a shift notice\"]": {
+            "sv": "kund"
+          },
+          "[\"vocab.aikataulu\",\"aikataulu\",\"schedule label\"]": {
+            "sv": "tidsschema"
+          }
+        }
+      }
+    },
+    "lesson.fi-ext-work.ask-who-it-is-for": {
+      "title": {
+        "sv": "Fråga vem som får något",
+        "fi": "Kysy, kuka saa tavaran"
+      },
+      "objective": {
+        "sv": "Hitta mottagaren och förmedla en uppgift om överlämningen.",
+        "fi": "Tunnista vastaanottaja ja välitä tieto siitä, kenelle tavara annetaan."
+      },
+      "completion": {
+        "sv": "Du skilde föremålet från mottagaren.",
+        "fi": "Erottelit annettavan tavaran ja sen vastaanottajan."
+      },
+      "blocks": {
+        "step.fi-ext-work.ask-who-it-is-for.words-and-forms": {
+          "forms": {
+            "text": {
+              "sv": "Ord och former i lektionen",
+              "fi": "Oppitunnin sanat ja muodot"
+            }
+          },
+          "word-antaa-antaa": {
+            "translation": {
+              "sv": "ge"
+            }
+          },
+          "word-antaa-annan": {
+            "translation": {
+              "sv": "jag ger"
+            }
+          },
+          "word-viesti-viesti": {
+            "translation": {
+              "sv": "meddelande"
+            }
+          },
+          "word-viesti-viestin": {
+            "translation": {
+              "sv": "meddelandet (i den här frasen)"
+            }
+          },
+          "word-paketti-paketti": {
+            "translation": {
+              "sv": "paket"
+            }
+          },
+          "word-ammatti-ammatti": {
+            "translation": {
+              "sv": "yrke"
+            }
+          },
+          "word-kuka-kenelle": {
+            "translation": {
+              "sv": "till vem?"
+            }
+          },
+          "word-mina-minulle": {
+            "translation": {
+              "sv": "till mig"
+            }
+          },
+          "word-sina-sinulle": {
+            "translation": {
+              "sv": "till dig"
+            }
+          },
+          "word-han-hänelle": {
+            "translation": {
+              "sv": "till honom eller henne"
+            }
+          },
+          "word-avain-avaimen": {
+            "translation": {
+              "sv": "nyckeln (i den här frasen)"
+            }
+          }
+        },
+        "step.fi-ext-work.ask-who-it-is-for.language-in-use": {
+          "contrast": {
+            "text": {
+              "sv": "Kenelle frågar efter mottagaren. Minulle syftar på den som talar, sinulle på den som tilltalas och hänelle på någon annan som redan nämnts. Lär dig inledningarna Annan avaimen … och Annan viestin … som helheter här. Avaimen och viestin anger vad som ges.",
+              "fi": "Kenelle kysyy vastaanottajaa. Minulle viittaa puhujaan, sinulle siihen, jolle puhutaan, ja hänelle aiemmin mainittuun henkilöön. Opettele tässä alut Annan avaimen … ja Annan viestin … kokonaisuuksina. Avaimen ja viestin kertovat, mitä annetaan."
+            }
+          },
+          "ask": {
+            "translation": {
+              "sv": "Vem är nyckeln till?"
+            }
+          },
+          "give": {
+            "translation": {
+              "sv": "Jag ger dig nyckeln."
+            }
+          },
+          "notice": {
+            "translation": {
+              "sv": "Jag ger meddelandet till den personen."
+            }
+          }
+        },
+        "step.fi-ext-work.ask-who-it-is-for.mulla": {
+          "heading": {
+            "text": {
+              "sv": "Ett vardagligt sätt att säga vad du har",
+              "fi": "Puhekielinen tapa kertoa, mitä sinulla on"
+            }
+          },
+          "register": {
+            "text": {
+              "sv": "I talspråk och chatt betyder mulla on samma som minulla on. Använd minulla on i de här skriftliga uppgifterna.",
+              "fi": "Puheessa ja rennoissa viesteissä mulla on voi tarkoittaa samaa kuin minulla on. Käytä kirjoitustehtävissä muotoa minulla on."
+            }
+          },
+          "key": {
+            "translation": {
+              "sv": "Jag har nyckeln."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-work.ask-who-it-is-for.read-a-handover": {
+          "instruction": {
+            "sv": "Vem får nyckeln?",
+            "fi": "Kuka saa avaimen?"
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Eeva skriver till Olli. I hennes meddelande syftar sinulle på Olli.",
+              "fi": "Eeva kirjoittaa Ollille. Hänen viestissään sinulle tarkoittaa Ollia."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "specific": {
+              "sami": {
+                "sv": "Sami får paketet. Nyckeln ska till den som Eeva skriver till.",
+                "fi": "Sami saa paketin. Avain annetaan sille, jolle Eeva kirjoittaa."
+              }
+            }
+          }
+        },
+        "ex.fi-ext-work.ask-who-it-is-for.map-the-recipient": {
+          "instruction": {
+            "sv": "Para ihop mottagarformerna med personerna. Eeva skriver till Olli om Sami.",
+            "fi": "Yhdistä vastaanottajan muoto henkilöön. Eeva kirjoittaa Ollille Samista."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Orden syftar nu på rätt personer.",
+              "fi": "Sanat viittaavat nyt oikeisiin henkilöihin."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          },
+          "pairs": {
+            "speaker": {
+              "feedback": {
+                "sv": "Minulle syftar på skribenten.",
+                "fi": "Minulle viittaa kirjoittajaan."
+              }
+            },
+            "reader": {
+              "feedback": {
+                "sv": "Sinulle syftar på den som får meddelandet.",
+                "fi": "Sinulle viittaa viestin vastaanottajaan."
+              }
+            },
+            "other": {
+              "feedback": {
+                "sv": "Hänelle syftar på den tredje personen.",
+                "fi": "Hänelle viittaa kolmanteen henkilöön."
+              }
+            }
+          }
+        },
+        "ex.fi-ext-work.ask-who-it-is-for.ask-about-a-parcel": {
+          "instruction": {
+            "sv": "Fråga vem som ska få föremålet.",
+            "fi": "Kysy, kuka on vastaanottaja."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Frågan gäller vem som får paketet.",
+              "fi": "Kysyt, kuka saa paketin."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          },
+          "cue": {
+            "english": "Ask who the parcel is for.",
+            "swedish": "Fråga vem paketet är till.",
+            "instructionEnglish": "Ask for the missing recipient."
+          },
+          "cueInstruction": {
+            "sv": "Fråga vem som ska få föremålet.",
+            "fi": "Kysy, kuka on vastaanottaja."
+          }
+        },
+        "ex.fi-ext-work.ask-who-it-is-for.write-a-new-recipient": {
+          "instruction": {
+            "sv": "Fyll i vem som ska få föremålet.",
+            "fi": "Täydennä lause vastaanottajan muodolla."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Sinulle anger att du vänder dig till mottagaren.",
+              "fi": "Sinulle tarkoittaa henkilöä, jolle kirjoitat."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "near": {
+              "sinulta": {
+                "sv": "Du valde rätt person som avsändare. Här ska personen få föremålet.",
+                "fi": "Valitsit oikean henkilön lähtötekijäksi. Tässä tavara annetaan hänelle."
+              }
+            }
+          },
+          "cue": {
+            "english": "You’ll give the message to the person you are writing to.",
+            "swedish": "Du ger meddelandet till den du skriver till.",
+            "instructionEnglish": "Complete the handover line with a recipient form."
+          },
+          "cueInstruction": {
+            "sv": "Fyll i vem som ska få föremålet.",
+            "fi": "Täydennä lause vastaanottajan muodolla."
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.fi-ext-work.ask-who-it-is-for.words-and-forms": {
+          "[\"vocab.antaa\",\"antaa\",\"give a concrete item to someone\"]": {
+            "sv": "ge"
+          },
+          "[\"vocab.antaa\",\"annan\",\"give a concrete item to someone\"]": {
+            "sv": "jag ger"
+          },
+          "[\"vocab.viesti\",\"viesti\",\"message as a concrete item, with viestin first in a supplied frame\"]": {
+            "sv": "meddelande"
+          },
+          "[\"vocab.viesti\",\"viestin\",\"message as a concrete item, with viestin first in a supplied frame\"]": {
+            "sv": "meddelandet (i den här frasen)"
+          },
+          "[\"vocab.paketti\",\"paketti\",\"parcel as a concrete item\"]": {
+            "sv": "paket"
+          },
+          "[\"vocab.ammatti\",\"ammatti\",\"profession on a short profile\"]": {
+            "sv": "yrke"
+          },
+          "[\"vocab.kuka\",\"kenelle\",\"ask who will receive an item\"]": {
+            "sv": "till vem?"
+          },
+          "[\"vocab.mina\",\"minulle\",\"to me as recipient\"]": {
+            "sv": "till mig"
+          },
+          "[\"vocab.sina\",\"sinulle\",\"to you as recipient\"]": {
+            "sv": "till dig"
+          },
+          "[\"vocab.han\",\"hänelle\",\"to them singular as recipient\"]": {
+            "sv": "till honom eller henne"
+          },
+          "[\"vocab.avain\",\"avaimen\",\"key as a given item, initially in Annan avaimen …\"]": {
+            "sv": "nyckeln (i den här frasen)"
+          }
+        }
+      }
+    },
+    "lesson.fi-ext-work.say-who-it-is-from": {
+      "title": {
+        "sv": "Berätta vem något kom från",
+        "fi": "Kerro, keneltä jokin tuli"
+      },
+      "objective": {
+        "sv": "Fråga vem som skickade meddelandet och ange avsändaren.",
+        "fi": "Kysy viestin lähettäjää ja kerro, keneltä viesti tuli."
+      },
+      "completion": {
+        "sv": "Du angav avsändaren och höll isär de två rollerna.",
+        "fi": "Tunnistit lähettäjän erillään vastaanottajasta."
+      },
+      "blocks": {
+        "step.fi-ext-work.say-who-it-is-from.words-and-forms": {
+          "forms": {
+            "text": {
+              "sv": "Ord och former i lektionen",
+              "fi": "Oppitunnin sanat ja muodot"
+            }
+          },
+          "word-saada-saada": {
+            "translation": {
+              "sv": "få"
+            }
+          },
+          "word-saada-saan": {
+            "translation": {
+              "sv": "jag får"
+            }
+          },
+          "word-saada-sain": {
+            "translation": {
+              "sv": "jag fick"
+            }
+          },
+          "word-lähettää-lähettää": {
+            "translation": {
+              "sv": "skicka"
+            }
+          },
+          "word-lähettää-lähetän": {
+            "translation": {
+              "sv": "jag skickar"
+            }
+          },
+          "word-lähettää-lähetti": {
+            "translation": {
+              "sv": "han eller hon skickade"
+            }
+          },
+          "word-pomo-pomo": {
+            "translation": {
+              "sv": "chef"
+            }
+          },
+          "word-kokous-kokous": {
+            "translation": {
+              "sv": "möte"
+            }
+          },
+          "word-kuka-keneltä": {
+            "translation": {
+              "sv": "från vem?"
+            }
+          },
+          "word-mina-minulta": {
+            "translation": {
+              "sv": "från mig"
+            }
+          },
+          "word-sina-sinulta": {
+            "translation": {
+              "sv": "från dig"
+            }
+          },
+          "word-han-häneltä": {
+            "translation": {
+              "sv": "från honom eller henne"
+            }
+          }
+        },
+        "step.fi-ext-work.say-who-it-is-from.language-in-use": {
+          "contrast": {
+            "text": {
+              "sv": "Keneltä frågar vem något kom från. Minulta, sinulta och häneltä anger avsändaren. Jämför sinulle när något går till den du skriver till. Saan är presens och sain är dåtid i Sain viestin. Sait står färdigt i frågemönstret.",
+              "fi": "Keneltä kysyy, kuka on lähettäjä. Minulta, sinulta ja häneltä ilmaisevat lähteen. Vertaa muotoon sinulle, kun tavara annetaan viestin lukijalle. Saan kertoo saamisesta preesensissä ja sain menneessä ajassa. Kysymysmallissa sait annetaan valmiina."
+            }
+          },
+          "ask": {
+            "translation": {
+              "sv": "Vem fick du meddelandet från?"
+            }
+          },
+          "receive": {
+            "translation": {
+              "sv": "Jag fick meddelandet från den personen."
+            }
+          },
+          "send": {
+            "translation": {
+              "sv": "Eeva skickade meddelandet."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-work.say-who-it-is-from.follow-the-sender": {
+          "instruction": {
+            "sv": "Vem skickade mötesmeddelandet till Mira i går?",
+            "fi": "Kuka lähetti kokousviestin Miralle eilen?"
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Mira säger att hon fick det från chefen. I dag lämnar Aino över en nyckel.",
+              "fi": "Mira kertoo saaneensa viestin pomolta. Tänään Aino antaa avaimen."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          }
+        },
+        "ex.fi-ext-work.say-who-it-is-from.construct-source-question": {
+          "instruction": {
+            "sv": "Bygg frågan om avsändaren.",
+            "fi": "Rakenna kysymys lähettäjästä."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Keneltä frågar vem som skickade det.",
+              "fi": "Keneltä kysyy, kuka viestin lähetti."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          }
+        },
+        "ex.fi-ext-work.say-who-it-is-from.write-a-new-source": {
+          "instruction": {
+            "sv": "Skriv en rad om vem meddelandet kom från.",
+            "fi": "Kerro yhdellä rivillä, keneltä viesti tuli."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du använde dåtid och angav avsändaren.",
+              "fi": "Käytit menneen ajan muotoa ja kerroit lähettäjän."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "near": {
+              "Saan viestin sinulta.": {
+                "sv": "Avsändaren stämmer. Använd dåtid för något du redan fick.",
+                "fi": "Lähettäjä on oikein. Käytä mennyttä aikaa, sillä viesti on jo saatu."
+              }
+            }
+          },
+          "cue": {
+            "english": "You got the message from the person you’re writing to.",
+            "swedish": "Du fick meddelandet från den du skriver till.",
+            "instructionEnglish": "Write one line about where the message came from."
+          },
+          "cueInstruction": {
+            "sv": "Skriv en rad om vem meddelandet kom från.",
+            "fi": "Kerro yhdellä rivillä, keneltä viesti tuli."
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.fi-ext-work.say-who-it-is-from.words-and-forms": {
+          "[\"vocab.saada\",\"saada\",\"receive a tangible item or message\"]": {
+            "sv": "få"
+          },
+          "[\"vocab.saada\",\"saan\",\"receive a tangible item or message\"]": {
+            "sv": "jag får"
+          },
+          "[\"vocab.saada\",\"sain\",\"receive a tangible item or message\"]": {
+            "sv": "jag fick"
+          },
+          "[\"vocab.lähettää\",\"lähettää\",\"send a message in present or past\"]": {
+            "sv": "skicka"
+          },
+          "[\"vocab.lähettää\",\"lähetän\",\"send a message in present or past\"]": {
+            "sv": "jag skickar"
+          },
+          "[\"vocab.lähettää\",\"lähetti\",\"send a message in present or past\"]": {
+            "sv": "han eller hon skickade"
+          },
+          "[\"vocab.pomo\",\"pomo\",\"boss in an informal workplace message\"]": {
+            "sv": "chef"
+          },
+          "[\"vocab.kokous\",\"kokous\",\"meeting on a work schedule\"]": {
+            "sv": "möte"
+          },
+          "[\"vocab.kuka\",\"keneltä\",\"ask who gave or sent an item\"]": {
+            "sv": "från vem?"
+          },
+          "[\"vocab.mina\",\"minulta\",\"from me as giver or sender\"]": {
+            "sv": "från mig"
+          },
+          "[\"vocab.sina\",\"sinulta\",\"from you as giver or sender\"]": {
+            "sv": "från dig"
+          },
+          "[\"vocab.han\",\"häneltä\",\"from them singular as giver or sender\"]": {
+            "sv": "från honom eller henne"
+          }
+        }
+      }
+    },
+    "lesson.fi-ext-work.write-a-shift-message": {
+      "title": {
+        "sv": "Skriv ett tydligt överlämningsmeddelande",
+        "fi": "Kirjoita selkeä vuoronvaihtoviesti"
+      },
+      "objective": {
+        "sv": "Kombinera en arbetsuppgift och nästa steg i ett kort meddelande.",
+        "fi": "Yhdistä työvuoron tieto ja seuraava toimi lyhyeen viestiin."
+      },
+      "completion": {
+        "sv": "Du jämförde ditt överlämningsmeddelande med ett exempel.",
+        "fi": "Vertasit omaa vuoronvaihtoviestiäsi malliin."
+      },
+      "blocks": {
+        "step.fi-ext-work.write-a-shift-message.words-and-forms": {
+          "forms": {
+            "text": {
+              "sv": "Ord och former i lektionen",
+              "fi": "Oppitunnin sanat ja muodot"
+            }
+          },
+          "word-ehtiä-ehtiä": {
+            "translation": {
+              "sv": "hinna"
+            }
+          },
+          "word-ehtiä-ehdin": {
+            "translation": {
+              "sv": "jag hinner"
+            }
+          },
+          "word-ehtiä-en-ehdi": {
+            "translation": {
+              "sv": "jag hinner inte"
+            }
+          },
+          "word-muutos-muutos": {
+            "translation": {
+              "sv": "ändring"
+            }
+          },
+          "word-lista-lista": {
+            "translation": {
+              "sv": "lista"
+            }
+          },
+          "word-vastaanottaa-vastaanottaa": {
+            "translation": {
+              "sv": "ta emot"
+            }
+          },
+          "word-vaihtaa-vaihtaa-vuoroa": {
+            "translation": {
+              "sv": "byta arbetspass"
+            }
+          }
+        },
+        "step.fi-ext-work.write-a-shift-message.language-in-use": {
+          "contrast": {
+            "text": {
+              "sv": "Använd ehdin framför ett bekant verb i infinitiv när du hinner. I en ehdi står negationen först. Använd vaihtaa vuoroa för att be om att byta pass. I butiken använde du samma verb om att byta en vara. En förfrågan behöver fortfarande ett svar.",
+              "fi": "Käytä muotoa ehdin ennen tuttua perusmuotoa, kun sinulla on aikaa tehdä jotakin. Ilmauksessa en ehdi kielto näkyy sanassa en. Vuoronvaihtoa pyydettäessä käytä ilmausta vaihtaa vuoroa. Kaupassa sama verbi tarkoitti tavaran vaihtamista. Pyyntöön tarvitaan vielä vastaus."
+            }
+          },
+          "timing": {
+            "translation": {
+              "sv": "Jag hinner inte komma på morgonen."
+            }
+          },
+          "swap": {
+            "translation": {
+              "sv": "Kan jag byta pass?"
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-work.write-a-shift-message.find-the-outstanding-decision": {
+          "instruction": {
+            "sv": "Vilken uppgift är ännu inte avgjord?",
+            "fi": "Mikä asia odottaa vielä päätöstä?"
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Mira har angett vem som får nyckeln. Hon väntar fortfarande på svar om bytet.",
+              "fi": "Mira on kertonut, kenelle avain annetaan. Vuoronvaihtoon hän odottaa vielä vastausta."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          }
+        },
+        "ex.fi-ext-work.write-a-shift-message.guide-a-time-update": {
+          "instruction": {
+            "sv": "Bygg meningen som säger att du inte hinner på morgonen.",
+            "fi": "Rakenna lause, jossa kerrot, ettet ehdi aamulla."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "En uttrycker negationen. Tulla står kvar i infinitiv.",
+              "fi": "En ilmaisee kiellon. Tulla pysyy perusmuodossa."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          }
+        },
+        "ex.fi-ext-work.write-a-shift-message.compare-a-handover": {
+          "instruction": {
+            "sv": "Skriv ett meddelande på två eller tre meningar med de nya uppgifterna.",
+            "fi": "Kirjoita uusien tietojen pohjalta kahden tai kolmen lauseen työviesti."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Jämför meddelandena med hjälp av listan.",
+              "fi": "Vertaa viestejä tarkistuslistan avulla."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          },
+          "cue": {
+            "english": "A colleague already mentioned Noor. You got the message from Noor. Tell your colleague you can come to the office at 12.00 and ask to swap shifts.",
+            "swedish": "En kollega har redan nämnt Noor. Du fick meddelandet från Noor. Skriv till kollegan att du kan komma till kontoret klockan 12.00 och fråga om du kan byta pass.",
+            "instructionEnglish": "Write a two- or three-sentence handover using the new facts."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ett meddelande på två eller tre meningar med de nya uppgifterna.",
+            "fi": "Kirjoita uusien tietojen pohjalta kahden tai kolmen lauseen työviesti."
+          },
+          "checklist": {
+            "role": {
+              "sv": "Skrev jag vem meddelandet kom från?",
+              "fi": "Kerroinko, keneltä viesti tuli?"
+            },
+            "time": {
+              "sv": "Angav jag när jag kan komma?",
+              "fi": "Kerroinko, milloin voin tulla?"
+            },
+            "decision": {
+              "sv": "Framgår det att jag ber om att få byta pass?",
+              "fi": "Käykö ilmi, että pyydän vuoronvaihtoa?"
+            }
+          }
+        },
+        "ex.fi-ext-work.write-a-shift-message.check-a-recipient": {
+          "instruction": {
+            "sv": "Fyll i en separat rad om överlämningen.",
+            "fi": "Täydennä erillinen tavaran luovutusta koskeva lause."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Läsaren får nyckeln. Därför passar sinulle.",
+              "fi": "Viestin lukija saa avaimen, joten sinulle sopii."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          },
+          "cue": {
+            "english": "You’re giving the key to the person you are writing to.",
+            "swedish": "Du ger nyckeln till den du skriver till.",
+            "instructionEnglish": "Complete a separate handover line."
+          },
+          "cueInstruction": {
+            "sv": "Fyll i en separat rad om överlämningen.",
+            "fi": "Täydennä erillinen tavaran luovutusta koskeva lause."
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.fi-ext-work.write-a-shift-message.words-and-forms": {
+          "[\"vocab.ehtiä\",\"ehtiä\",\"have time to do an action\"]": {
+            "sv": "hinna"
+          },
+          "[\"vocab.ehtiä\",\"ehdin\",\"have time to do an action\"]": {
+            "sv": "jag hinner"
+          },
+          "[\"vocab.ehtiä\",\"en ehdi\",\"have time to do an action\"]": {
+            "sv": "jag hinner inte"
+          },
+          "[\"vocab.muutos\",\"muutos\",\"change to a schedule\"]": {
+            "sv": "ändring"
+          },
+          "[\"vocab.lista\",\"lista\",\"list of tasks in a handover\"]": {
+            "sv": "lista"
+          },
+          "[\"vocab.vastaanottaa\",\"vastaanottaa\",\"receive as a formal notice verb\"]": {
+            "sv": "ta emot"
+          },
+          "[\"vocab.vaihtaa\",\"vaihtaa vuoroa\",\"swap shifts rather than exchange an item\"]": {
+            "sv": "byta arbetspass"
+          }
+        }
+      }
+    },
+    "lesson.fi-ext-work.settle-a-shift-change": {
+      "title": {
+        "sv": "Kom överens om ett passbyte",
+        "fi": "Sovi vuoronvaihdosta"
+      },
+      "objective": {
+        "sv": "Välj ett pass som fungerar, be om att byta och kontrollera överlämningen.",
+        "fi": "Valitse sopiva vuoro, pyydä vaihtoa ja tarkista, kenelle avain annetaan."
+      },
+      "completion": {
+        "sv": "Du använde ett schema, en skriftlig förfrågan och ett svar om överlämningen.",
+        "fi": "Hyödynsit työvuorolistaa, kirjallista pyyntöä ja vastausta."
+      },
+      "blocks": {},
+      "exercises": {
+        "ex.fi-ext-work.settle-a-shift-change.primary.choose": {
+          "instruction": {
+            "sv": "Vilket pass passar dina tider?",
+            "fi": "Mikä vuoro sopii aikatauluusi?"
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det senare passet börjar när du är ledig.",
+              "fi": "Myöhempi vuoro alkaa, kun olet vapaa."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "specific": {
+              "morning": {
+                "sv": "Det passet börjar för tidigt. Använd 15.00 i din förfrågan.",
+                "fi": "Vuoro alkaa liian aikaisin. Käytä pyynnössä aikaa 15.00."
+              }
+            }
+          }
+        },
+        "ex.fi-ext-work.settle-a-shift-change.primary.request": {
+          "instruction": {
+            "sv": "Skriv din förfrågan om att byta pass.",
+            "fi": "Kirjoita vuoronvaihtopyyntö."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du bad om att få byta och angav en starttid som passar.",
+              "fi": "Pyysit vaihtoa ja ilmoitit sopivan alkamisajan."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          },
+          "cue": {
+            "english": "Ask to switch to the office shift that begins at 15.00 on Tuesday.",
+            "swedish": "Be att få byta till kontorspasset som börjar 15.00 på tisdag.",
+            "instructionEnglish": "Write your shift-change request."
+          },
+          "cueInstruction": {
+            "sv": "Skriv din förfrågan om att byta pass.",
+            "fi": "Kirjoita vuoronvaihtopyyntö."
+          }
+        },
+        "ex.fi-ext-work.settle-a-shift-change.primary.read-reply": {
+          "instruction": {
+            "sv": "Läs svaret. Vilket påstående stämmer med beskedet och mottagaren?",
+            "fi": "Lue vastaus. Mikä väite vastaa päätöstä ja vastaanottajaa?"
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Svaret bekräftar bytet och anger mottagaren.",
+              "fi": "Vastaus vahvistaa vaihdon ja kertoo vastaanottajan."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "specific": {
+              "wrong-recipient": {
+                "sv": "Bytet är godkänt. Se efter vem som får nyckeln.",
+                "fi": "Vaihto sopii. Katso vielä, kuka saa avaimen."
+              },
+              "tentative": {
+                "sv": "Mottagaren stämmer. Det första ordet ger ett klart ja.",
+                "fi": "Vastaanottaja on oikein. Ensimmäinen sana vahvistaa vaihdon."
+              }
+            }
+          }
+        },
+        "ex.fi-ext-work.settle-a-shift-change.primary.source": {
+          "instruction": {
+            "sv": "Fyll i formen som visar vem meddelandet kom från.",
+            "fi": "Täydennä lause lähettäjää ilmaisevalla muodolla."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du angav avsändaren med rätt form.",
+              "fi": "Ilmaisit lähettäjän oikealla muodolla."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "near": {
+              "sinulle": {
+                "sv": "Tänk på vem meddelandet kom från.",
+                "fi": "Mieti, keneltä viesti tuli."
+              }
+            }
+          },
+          "cue": {
+            "english": "You received a message from the person you are writing to.",
+            "swedish": "Du fick ett meddelande från den du skriver till.",
+            "instructionEnglish": "Complete the line with the source form."
+          },
+          "cueInstruction": {
+            "sv": "Fyll i formen som visar vem meddelandet kom från.",
+            "fi": "Täydennä lause lähettäjää ilmaisevalla muodolla."
+          }
+        },
+        "ex.fi-ext-work.settle-a-shift-change.parallel.choose": {
+          "instruction": {
+            "sv": "Vilket pass passar dina tider?",
+            "fi": "Mikä vuoro sopii aikatauluusi?"
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det senare passet börjar när du är ledig.",
+              "fi": "Myöhempi vuoro alkaa, kun olet vapaa."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "specific": {
+              "morning": {
+                "sv": "Det passet börjar för tidigt. Använd 16.00 i din förfrågan.",
+                "fi": "Vuoro alkaa liian aikaisin. Käytä pyynnössä aikaa 16.00."
+              }
+            }
+          }
+        },
+        "ex.fi-ext-work.settle-a-shift-change.parallel.request": {
+          "instruction": {
+            "sv": "Skriv din förfrågan om att byta pass.",
+            "fi": "Kirjoita vuoronvaihtopyyntö."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du bad om att få byta och angav en starttid som passar.",
+              "fi": "Pyysit vaihtoa ja ilmoitit sopivan alkamisajan."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          },
+          "cue": {
+            "english": "Ask to switch to the office shift that begins at 16.00 on Wednesday.",
+            "swedish": "Be att få byta till kontorspasset som börjar 16.00 på onsdag.",
+            "instructionEnglish": "Write your shift-change request."
+          },
+          "cueInstruction": {
+            "sv": "Skriv din förfrågan om att byta pass.",
+            "fi": "Kirjoita vuoronvaihtopyyntö."
+          }
+        },
+        "ex.fi-ext-work.settle-a-shift-change.parallel.read-reply": {
+          "instruction": {
+            "sv": "Läs svaret. Vilket påstående stämmer med beskedet och mottagaren?",
+            "fi": "Lue vastaus. Mikä väite vastaa päätöstä ja vastaanottajaa?"
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Svaret bekräftar bytet och anger mottagaren.",
+              "fi": "Vastaus vahvistaa vaihdon ja kertoo vastaanottajan."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "specific": {
+              "wrong-recipient": {
+                "sv": "Bytet är godkänt. Se efter vem som får nyckeln.",
+                "fi": "Vaihto sopii. Katso vielä, kuka saa avaimen."
+              },
+              "tentative": {
+                "sv": "Mottagaren stämmer. Det första ordet ger ett klart ja.",
+                "fi": "Vastaanottaja on oikein. Ensimmäinen sana vahvistaa vaihdon."
+              }
+            }
+          }
+        },
+        "ex.fi-ext-work.settle-a-shift-change.parallel.source": {
+          "instruction": {
+            "sv": "Fyll i formen som visar vem meddelandet kom från.",
+            "fi": "Täydennä lause lähettäjää ilmaisevalla muodolla."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du angav avsändaren med rätt form.",
+              "fi": "Ilmaisit lähettäjän oikealla muodolla."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "near": {
+              "hänelle": {
+                "sv": "Tänk på vem meddelandet kom från.",
+                "fi": "Mieti, keneltä viesti tuli."
+              }
+            }
+          },
+          "cue": {
+            "english": "You received a message from Eeva, already mentioned above.",
+            "swedish": "Du fick ett meddelande från Eeva, som redan nämnts.",
+            "instructionEnglish": "Complete the line with the source form."
+          },
+          "cueInstruction": {
+            "sv": "Fyll i formen som visar vem meddelandet kom från.",
+            "fi": "Täydennä lause lähettäjää ilmaisevalla muodolla."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.fi-ext-work.settle-a-shift-change.checkpoint": {
+          "heading": {
+            "sv": "Ordna ett passbyte",
+            "fi": "Sovi vuoronvaihdosta"
+          },
+          "instruction": {
+            "sv": "Läs schemat, skriv förfrågan och läs sedan svaret. Ange till sist en separat avsändare.",
+            "fi": "Lue lista, kirjoita pyyntö ja tarkista sitten vastaus. Kerro lopuksi erillisen viestin lähettäjä."
+          },
+          "routes": {
+            "fi-work-primary": {
+              "sv": "Första situationen",
+              "fi": "Ensimmäinen tilanne"
+            },
+            "fi-work-parallel": {
+              "sv": "Alternativ situation",
+              "fi": "Vaihtoehtoinen tilanne"
+            }
+          }
+        }
+      },
+      "senses": {}
+    }
+  },
+  "references": {
+    "grammar.fi-ext-work.read-a-shift-board": {
+      "meaning": {
+        "sv": "Leta efter datum, arbetsplats och tider på schemat. Alkaa anger när passet börjar och loppuu när det slutar. En tauko är en rast under passet. En föreslagen tid i en chatt ändrar inte schemat i sig.",
+        "fi": "Etsi listalta päivä, työpaikka ja kellonajat. Alkaa kertoo vuoron alun ja loppuu sen lopun. Tauko on osa vuoroa. Chatissa ehdotettu aika ei vielä muuta listaa."
+      }
+    },
+    "grammar.fi-ext-work.ask-who-it-is-for": {
+      "meaning": {
+        "sv": "Kenelle frågar efter mottagaren. Minulle syftar på den som talar, sinulle på den som tilltalas och hänelle på någon annan som redan nämnts. Lär dig inledningarna Annan avaimen … och Annan viestin … som helheter här. Avaimen och viestin anger vad som ges.",
+        "fi": "Kenelle kysyy vastaanottajaa. Minulle viittaa puhujaan, sinulle siihen, jolle puhutaan, ja hänelle aiemmin mainittuun henkilöön. Opettele tässä alut Annan avaimen … ja Annan viestin … kokonaisuuksina. Avaimen ja viestin kertovat, mitä annetaan."
+      }
+    },
+    "step.fi-ext-work.ask-who-it-is-for.mulla": {
+      "title": {
+        "sv": "Ett vardagligt sätt att säga vad du har",
+        "fi": "Puhekielinen tapa kertoa, mitä sinulla on"
+      }
+    },
+    "grammar.fi-ext-work.say-who-it-is-from": {
+      "meaning": {
+        "sv": "Keneltä frågar vem något kom från. Minulta, sinulta och häneltä anger avsändaren. Jämför sinulle när något går till den du skriver till. Saan är presens och sain är dåtid i Sain viestin. Sait står färdigt i frågemönstret.",
+        "fi": "Keneltä kysyy, kuka on lähettäjä. Minulta, sinulta ja häneltä ilmaisevat lähteen. Vertaa muotoon sinulle, kun tavara annetaan viestin lukijalle. Saan kertoo saamisesta preesensissä ja sain menneessä ajassa. Kysymysmallissa sait annetaan valmiina."
+      }
+    },
+    "grammar.fi-ext-work.write-a-shift-message": {
+      "meaning": {
+        "sv": "Använd ehdin framför ett bekant verb i infinitiv när du hinner. I en ehdi står negationen först. Använd vaihtaa vuoroa för att be om att byta pass. I butiken använde du samma verb om att byta en vara. En förfrågan behöver fortfarande ett svar.",
+        "fi": "Käytä muotoa ehdin ennen tuttua perusmuotoa, kun sinulla on aikaa tehdä jotakin. Ilmauksessa en ehdi kielto näkyy sanassa en. Vuoronvaihtoa pyydettäessä käytä ilmausta vaihtaa vuoroa. Kaupassa sama verbi tarkoitti tavaran vaihtamista. Pyyntöön tarvitaan vielä vastaus."
+      }
+    }
+  }
+}
