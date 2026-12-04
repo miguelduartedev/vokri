@@ -1,0 +1,1140 @@
+{
+  "unitTitle": {
+    "sv": "Väder, datum och planer",
+    "fi": "Sää, päivämäärät ja suunnitelmat"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Väder, datum och planer",
+      "fi": "Sää, päivämäärät ja suunnitelmat"
+    },
+    "body": {
+      "sv": "Du övade på att läsa prognoser och komma överens om en tid.",
+      "fi": "Harjoittelit sääennusteiden lukemista ja ajasta sopimista."
+    }
+  },
+  "lessons": {
+    "lesson.fi-ext-dates.read-the-forecast": {
+      "title": {
+        "sv": "Välj en lämplig tid utifrån en prognos",
+        "fi": "Valitse sopiva aika sääennusteen perusteella"
+      },
+      "completion": {
+        "sv": "Du övade på att läsa prognoser och komma överens om en tid.",
+        "fi": "Harjoittelit sääennusteiden lukemista ja ajasta sopimista."
+      },
+      "blocks": {
+        "step.fi-ext-dates.weather-contrast": {
+          "heading": {
+            "text": {
+              "sv": "Väder utan uttryckt subjekt",
+              "fi": "Sää ilman ilmipantua subjektia"
+            }
+          },
+          "weather-polarity": {
+            "text": {
+              "sv": "I en prognos kan sataa och ei sada stå utan uttryckt subjekt. Lär dig de båda formerna sataa och sada tillsammans. Säg on kylmä eller on lämmin om temperaturen.",
+              "fi": "Sääennusteessa voi sanoa sataa tai ei sada ilman subjektia. Opettele muodot sataa ja sada rinnakkain. Lämpötilasta voi sanoa on kylmä tai on lämmin."
+            }
+          },
+          "season-time-forms": {
+            "text": {
+              "sv": "Läs årstidernas namn tillsammans med tidsformerna. De visar när något händer. Läs prognosen för att få veta vädret en viss dag.",
+              "fi": "Lue vuodenaikojen nimet ja aikamuodot pareittain. Ne kertovat, milloin jokin tapahtuu. Katso yksittäisen päivän sää ennusteesta."
+            }
+          },
+          "rain-tomorrow": {
+            "translation": {
+              "sv": "Det regnar i morgon."
+            }
+          },
+          "cold-today": {
+            "translation": {
+              "sv": "Det är kallt i dag."
+            }
+          },
+          "season-labels": {
+            "translation": {
+              "sv": "vår – på våren · sommar – på sommaren · höst – på hösten · vinter – på vintern"
+            }
+          }
+        },
+        "step.fi-ext-dates.forecast-forms": {
+          "caption": {
+            "text": {
+              "sv": "Lägg märke till de jakande och nekande väderuttrycken.",
+              "fi": "Huomaa myönteiset ja kielteiset sääilmaukset."
+            }
+          }
+        },
+        "step.fi-ext-dates.season-forms": {
+          "caption": {
+            "text": {
+              "sv": "Läs årstidernas namn och deras tidsformer.",
+              "fi": "Lue vuodenaikojen nimet ja aikamuodot."
+            }
+          }
+        },
+        "step.fi-ext-dates.forecast-in-a-chat": {
+          "heading": {
+            "text": {
+              "sv": "Språk i en chatt",
+              "fi": "Tyyli chatissa"
+            }
+          },
+          "recognise-casual-first-person": {
+            "text": {
+              "sv": "I vardagliga meddelanden kan du se mä meen. I standardskrift kan du använda minä menen eller menen. Planen är densamma. Känn igen chattformen och använd standardformen när du skriver i den här lektionen.",
+              "fi": "Rennossa viestissä voi lukea mä meen. Yleiskielessä voit kirjoittaa minä menen tai menen. Suunnitelma on sama. Tunnista viestin puhekielinen muoto ja käytä oppitunnin tehtävissä yleiskieltä."
+            }
+          },
+          "standard-plan": {
+            "translation": {
+              "sv": "I morgon går jag till butiken."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-dates.choose-a-dry-slot": {
+          "instruction": {
+            "sv": "Elina är i Uleåborg i morgon och vill gå ut när det är uppehåll. Vilken del av dagen fungerar?",
+            "fi": "Elina on huomenna Oulussa ja haluaa ulos silloin, kun ei sada. Mikä osa päivästä sopii?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "I Uleåborg är det uppehåll i morgon kväll. Morgonen med uppehåll gäller Åbo.",
+              "fi": "Oulussa ei sada huomisiltana. Sateeton aamu on Turussa."
+            },
+            "notSure": {
+              "sv": "I Uleåborg är det uppehåll i morgon kväll. Morgonen med uppehåll gäller Åbo.",
+              "fi": "Oulussa ei sada huomisiltana. Sateeton aamu on Turussa."
+            },
+            "specific": {
+              "morning": {
+                "sv": "I Uleåborg är det uppehåll i morgon kväll. Morgonen med uppehåll gäller Åbo.",
+                "fi": "Oulussa ei sada huomisiltana. Sateeton aamu on Turussa."
+              }
+            },
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-dates.recognise-summer-label": {
+          "instruction": {
+            "sv": "Vilken årstid handlar meddelandet om?",
+            "fi": "Mihin vuodenaikaan ilmoitus viittaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kesällä betyder på sommaren.",
+              "fi": "Kesällä on sanan kesä aikamuoto."
+            },
+            "notSure": {
+              "sv": "Kesällä betyder på sommaren.",
+              "fi": "Kesällä on sanan kesä aikamuoto."
+            },
+            "specific": {
+              "spring": {
+                "sv": "Kesällä betyder på sommaren.",
+                "fi": "Kesällä on sanan kesä aikamuoto."
+              },
+              "winter": {
+                "sv": "Kesällä betyder på sommaren.",
+                "fi": "Kesällä on sanan kesä aikamuoto."
+              }
+            },
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-dates.build-weather-negative": {
+          "instruction": {
+            "sv": "Bygg ”Det regnar inte i dag”.",
+            "fi": "Rakenna tämän päivän sateeton sääilmaus käyttäen annettuja sanoja."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "I den negativa formen hör ei ihop med sada.",
+              "fi": "Kielteisessä ilmauksessa ei saa parikseen muodon sada."
+            },
+            "notSure": {
+              "sv": "I den negativa formen hör ei ihop med sada.",
+              "fi": "Kielteisessä ilmauksessa ei saa parikseen muodon sada."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-dates.write-next-forecast": {
+          "instruction": {
+            "sv": "Skriv en finsk vädermening utifrån uppgifterna.",
+            "fi": "Kirjoita annetuista tiedoista yksi suomenkielinen säälause."
+          },
+          "cue": {
+            "english": "Tomorrow: no rain.",
+            "swedish": "I morgon: inget regn.",
+            "instructionEnglish": "Write one Finnish weather sentence from these facts."
+          },
+          "cueInstruction": {
+            "sv": "Skriv en finsk vädermening utifrån uppgifterna.",
+            "fi": "Kirjoita annetuista tiedoista yksi suomenkielinen säälause."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Prognosen gäller i morgon och använder ei sada.",
+              "fi": "Ennuste koskee huomista, ja siinä käytetään ilmausta ei sada."
+            },
+            "notSure": {
+              "sv": "Prognosen gäller i morgon och använder ei sada.",
+              "fi": "Ennuste koskee huomista, ja siinä käytetään ilmausta ei sada."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        }
+      },
+      "objective": {
+        "sv": "Jämför vädret på två platser och hitta en tid för en aktivitet utomhus.",
+        "fi": "Vertaile kahden paikan säätä ja valitse aika ulkona olemiseen."
+      },
+      "senses": {
+        "step.fi-ext-dates.forecast-forms": {
+          "[\"vocab.sää\",\"sää\",\"weather\"]": {
+            "sv": "väder"
+          },
+          "[\"vocab.sataa\",\"sataa\",\"it rains\"]": {
+            "sv": "det regnar"
+          },
+          "[\"vocab.sataa\",\"ei sada\",\"it does not rain\"]": {
+            "sv": "det regnar inte"
+          },
+          "[\"vocab.kylmä\",\"kylmä\",\"cold weather\"]": {
+            "sv": "kallt väder"
+          },
+          "[\"vocab.lämmin\",\"lämmin\",\"warm weather\"]": {
+            "sv": "varmt väder"
+          }
+        },
+        "step.fi-ext-dates.season-forms": {
+          "[\"vocab.kevät\",\"kevät\",\"spring\"]": {
+            "sv": "vår"
+          },
+          "[\"vocab.kevät\",\"keväällä\",\"in spring\"]": {
+            "sv": "på våren"
+          },
+          "[\"vocab.kesä\",\"kesä\",\"summer\"]": {
+            "sv": "sommar"
+          },
+          "[\"vocab.kesä\",\"kesällä\",\"in summer\"]": {
+            "sv": "på sommaren"
+          },
+          "[\"vocab.syksy\",\"syksy\",\"autumn\"]": {
+            "sv": "höst"
+          },
+          "[\"vocab.syksy\",\"syksyllä\",\"in autumn\"]": {
+            "sv": "på hösten"
+          },
+          "[\"vocab.talvi\",\"talvi\",\"winter\"]": {
+            "sv": "vinter"
+          },
+          "[\"vocab.talvi\",\"talvella\",\"in winter\"]": {
+            "sv": "på vintern"
+          }
+        }
+      }
+    },
+    "lesson.fi-ext-dates.find-the-date": {
+      "title": {
+        "sv": "Hitta rätt datum i kalendern",
+        "fi": "Etsi oikea päivämäärä kalenterista"
+      },
+      "completion": {
+        "sv": "Du övade på att läsa prognoser och komma överens om en tid.",
+        "fi": "Harjoittelit sääennusteiden lukemista ja ajasta sopimista."
+      },
+      "blocks": {
+        "step.fi-ext-dates.calendar-date": {
+          "heading": {
+            "text": {
+              "sv": "Läs dagen först",
+              "fi": "Lue päivä ensin"
+            }
+          },
+          "day-first-month-partitive": {
+            "text": {
+              "sv": "I ett finskt datum som 3.5. står dagen först. Med utskrivet månadsnamn behåller du punkten efter dagen och använder toukokuuta eller kesäkuuta. Öva båda skrivsätten för maj och juni. De andra månadsnamnen nedan är till för läsning.",
+              "fi": "Suomalaisessa päivämäärässä, kuten 3.5., päivä on ensin. Kun kirjoitat kuukauden nimen, jätä päivän numeron perään piste ja käytä muotoa toukokuuta tai kesäkuuta. Harjoittele touko- ja kesäkuuta molemmilla merkintätavoilla. Muut alla olevat kuukaudet riittää tunnistaa."
+            }
+          },
+          "numeric-may": {
+            "translation": {
+              "sv": "Kursen är den 3 maj."
+            }
+          },
+          "named-june": {
+            "translation": {
+              "sv": "Mötet är den 5 juni."
+            }
+          }
+        },
+        "step.fi-ext-dates.may-and-june": {
+          "caption": {
+            "text": {
+              "sv": "Öva maj och juni i kalendern och i datum.",
+              "fi": "Harjoittele touko- ja kesäkuuta kalenterissa ja päivämäärissä."
+            }
+          }
+        },
+        "step.fi-ext-dates.months-before-may": {
+          "caption": {
+            "text": {
+              "sv": "Känn igen månaderna före maj.",
+              "fi": "Tunnista toukokuuta edeltävät kuukaudet."
+            }
+          }
+        },
+        "step.fi-ext-dates.summer-months": {
+          "caption": {
+            "text": {
+              "sv": "Känn igen de två månaderna efter juni.",
+              "fi": "Tunnista kaksi kesäkuuta seuraavaa kuukautta."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-dates.find-may-evening": {
+          "instruction": {
+            "sv": "Eevi kan komma i maj efter kl. 16. Vilken uppgift passar?",
+            "fi": "Eevi pääsee toukokuussa kello 16:n jälkeen. Mikä merkintä sopii?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Mötet den femte maj börjar kl. 17. Den andra tiden i maj är på morgonen.",
+              "fi": "Toukokuun viidennen päivän tapaaminen on kello 17. Toukokuun toinen merkintä on aamulla."
+            },
+            "notSure": {
+              "sv": "Mötet den femte maj börjar kl. 17. Den andra tiden i maj är på morgonen.",
+              "fi": "Toukokuun viidennen päivän tapaaminen on kello 17. Toukokuun toinen merkintä on aamulla."
+            },
+            "specific": {
+              "may3": {
+                "sv": "Mötet den femte maj börjar kl. 17. Den andra tiden i maj är på morgonen.",
+                "fi": "Toukokuun viidennen päivän tapaaminen on kello 17. Toukokuun toinen merkintä on aamulla."
+              },
+              "june5": {
+                "sv": "Mötet den femte maj börjar kl. 17. Den andra tiden i maj är på morgonen.",
+                "fi": "Toukokuun viidennen päivän tapaaminen on kello 17. Toukokuun toinen merkintä on aamulla."
+              }
+            },
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-dates.build-calendar-label": {
+          "instruction": {
+            "sv": "Sätt ihop dag och månad för den 2 juni.",
+            "fi": "Yhdistä päivä ja kuukausi. Päivä on kesäkuun toinen."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Efter dagens siffra står kesäkuuta i datumet.",
+              "fi": "Päivän numeron jälkeen päivämäärässä käytetään muotoa kesäkuuta."
+            },
+            "notSure": {
+              "sv": "Efter dagens siffra står kesäkuuta i datumet.",
+              "fi": "Päivän numeron jälkeen päivämäärässä käytetään muotoa kesäkuuta."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-dates.write-numeric-date": {
+          "instruction": {
+            "sv": "Skriv det nya kursdatumet med siffror.",
+            "fi": "Merkitse kurssin uusi päivämäärä numeroin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Maj är den femte månaden. Skriv dagen först: 8.5.",
+              "fi": "Toukokuu on viides kuukausi. Kirjoita päivä ensin: 8.5."
+            },
+            "notSure": {
+              "sv": "Maj är den femte månaden. Skriv dagen först: 8.5.",
+              "fi": "Toukokuu on viides kuukausi. Kirjoita päivä ensin: 8.5."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        }
+      },
+      "objective": {
+        "sv": "Hitta ett datum som passar och skriv det med siffror enligt finsk praxis.",
+        "fi": "Etsi sopiva päivä ja kirjoita päivämäärä suomalaisessa numeromuodossa."
+      },
+      "senses": {
+        "step.fi-ext-dates.may-and-june": {
+          "[\"vocab.toukokuu\",\"toukokuu\",\"May\"]": {
+            "sv": "maj"
+          },
+          "[\"vocab.toukokuu\",\"toukokuuta\",\"May in a written date\"]": {
+            "sv": "maj i ett utskrivet datum"
+          },
+          "[\"vocab.kesäkuu\",\"kesäkuu\",\"June\"]": {
+            "sv": "juni"
+          },
+          "[\"vocab.kesäkuu\",\"kesäkuuta\",\"June in a written date\"]": {
+            "sv": "juni i ett utskrivet datum"
+          }
+        },
+        "step.fi-ext-dates.months-before-may": {
+          "[\"vocab.tammikuu\",\"tammikuu\",\"January\"]": {
+            "sv": "januari"
+          },
+          "[\"vocab.tammikuu\",\"tammikuuta\",\"January in a date\"]": {
+            "sv": "januari i ett datum"
+          },
+          "[\"vocab.helmikuu\",\"helmikuu\",\"February\"]": {
+            "sv": "februari"
+          },
+          "[\"vocab.helmikuu\",\"helmikuuta\",\"February in a date\"]": {
+            "sv": "februari i ett datum"
+          },
+          "[\"vocab.maaliskuu\",\"maaliskuu\",\"March\"]": {
+            "sv": "mars"
+          },
+          "[\"vocab.maaliskuu\",\"maaliskuuta\",\"March in a date\"]": {
+            "sv": "mars i ett datum"
+          },
+          "[\"vocab.huhtikuu\",\"huhtikuu\",\"April\"]": {
+            "sv": "april"
+          },
+          "[\"vocab.huhtikuu\",\"huhtikuuta\",\"April in a date\"]": {
+            "sv": "april i ett datum"
+          }
+        },
+        "step.fi-ext-dates.summer-months": {
+          "[\"vocab.heinäkuu\",\"heinäkuu\",\"July\"]": {
+            "sv": "juli"
+          },
+          "[\"vocab.heinäkuu\",\"heinäkuuta\",\"July in a date\"]": {
+            "sv": "juli i ett datum"
+          },
+          "[\"vocab.elokuu\",\"elokuu\",\"August\"]": {
+            "sv": "augusti"
+          },
+          "[\"vocab.elokuu\",\"elokuuta\",\"August in a date\"]": {
+            "sv": "augusti i ett datum"
+          }
+        }
+      }
+    },
+    "lesson.fi-ext-dates.suggest-a-time": {
+      "title": {
+        "sv": "Föreslå en tid",
+        "fi": "Ehdota tapaamisaikaa"
+      },
+      "completion": {
+        "sv": "Du övade på att läsa prognoser och komma överens om en tid.",
+        "fi": "Harjoittelit sääennusteiden lukemista ja ajasta sopimista."
+      },
+      "blocks": {
+        "step.fi-ext-dates.appointment-and-ordinals": {
+          "heading": {
+            "text": {
+              "sv": "Att komma överens om ett datum",
+              "fi": "Päivästä sopiminen"
+            }
+          },
+          "suggest-with-present": {
+            "text": {
+              "sv": "Använd presens med en tidsangivelse som huomenna när du talar om en framtida plan. Fråga sopiiko om du vill veta om tiden passar. Ett svar med sopii bekräftar att den passar. Ei sovi betyder att tiden inte passar.",
+              "fi": "Käytä preesensiä ja tulevaan viittaavaa ajanilmausta, esimerkiksi huomenna. Kysy sopiiko, kun tarkistat ajan. Vastauksessa sopii hyväksyy ajan, ja ei sovi kertoo, ettei aika käy."
+            }
+          },
+          "two-ordinal-date-forms": {
+            "text": {
+              "sv": "Lär dig två former för dagen när hela datumet skrivs med ord: kolmantena och viidentenä. Lägg till toukokuuta eller kesäkuuta. Siffror fungerar när du föreslår en tid. Den separata formuppgiften ber om ord.",
+              "fi": "Kun kirjoitat koko päivämäärän sanoin, harjoittele kahta päivän muotoa: kolmantena ja viidentenä. Lisää toukokuuta tai kesäkuuta. Aikaa ehdottaessa numerot käyvät. Erillisessä muototehtävässä käytetään sanoja."
+            }
+          },
+          "future-question": {
+            "translation": {
+              "sv": "Passar det i morgon klockan sex?"
+            }
+          },
+          "written-fifth": {
+            "translation": {
+              "sv": "Kursen börjar den 5 maj."
+            }
+          },
+          "written-third": {
+            "translation": {
+              "sv": "Kursen börjar den 3 juni."
+            }
+          }
+        },
+        "step.fi-ext-dates.proposal-forms": {
+          "caption": {
+            "text": {
+              "sv": "Läs förslagsformerna och de två ordningstalen.",
+              "fi": "Lue ajan ehdottamisen muodot ja kaksi järjestyslukumallia."
+            }
+          }
+        },
+        "step.fi-ext-dates.autumn-and-december": {
+          "caption": {
+            "text": {
+              "sv": "Känn igen årets fyra sista månader.",
+              "fi": "Tunnista vuoden neljä viimeistä kuukautta."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-dates.interpret-availability": {
+          "instruction": {
+            "sv": "Vilken tid kan Noora komma?",
+            "fi": "Mikä aika sopii Nooralle?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Noora är på kurs på morgonen och är ledig på kvällen.",
+              "fi": "Noora on aamulla kurssilla ja illalla vapaa."
+            },
+            "notSure": {
+              "sv": "Noora är på kurs på morgonen och är ledig på kvällen.",
+              "fi": "Noora on aamulla kurssilla ja illalla vapaa."
+            },
+            "specific": {
+              "morning": {
+                "sv": "Noora är på kurs på morgonen och är ledig på kvällen.",
+                "fi": "Noora on aamulla kurssilla ja illalla vapaa."
+              }
+            },
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-dates.build-written-date": {
+          "instruction": {
+            "sv": "Bygg datumet den 5 juni med ord.",
+            "fi": "Rakenna kesäkuun viidennen päivän päivämäärä sanoin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Viidentenä anger dagen. Kesäkuuta hör till datumet.",
+              "fi": "Viidentenä kertoo päivän. Kesäkuuta täydentää päivämäärän."
+            },
+            "notSure": {
+              "sv": "Viidentenä anger dagen. Kesäkuuta hör till datumet.",
+              "fi": "Viidentenä kertoo päivän. Kesäkuuta täydentää päivämäärän."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-dates.propose-a-new-time": {
+          "instruction": {
+            "sv": "Skriv en finsk fråga där du föreslår tiden.",
+            "fi": "Ehdota annettua aikaa suomenkielisellä kysymyksellä."
+          },
+          "cue": {
+            "english": "Tomorrow at 15.00.",
+            "swedish": "I morgon kl. 15.00.",
+            "instructionEnglish": "Write a Finnish question to suggest the time."
+          },
+          "cueInstruction": {
+            "sv": "Skriv en finsk fråga där du föreslår tiden.",
+            "fi": "Ehdota annettua aikaa suomenkielisellä kysymyksellä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Frågan föreslår den angivna tiden i morgon.",
+              "fi": "Kysymyksessä ehdotetaan annettua aikaa huomiselle."
+            },
+            "notSure": {
+              "sv": "Frågan föreslår den angivna tiden i morgon.",
+              "fi": "Kysymyksessä ehdotetaan annettua aikaa huomiselle."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-dates.write-third-may": {
+          "instruction": {
+            "sv": "Fyll i datumet i Kurssi alkaa ___. Skriv datumet med ord.",
+            "fi": "Täydennä lause Kurssi alkaa ___. Kirjoita päivämäärä sanoin."
+          },
+          "cue": {
+            "english": "3 May.",
+            "swedish": "Den 3 maj.",
+            "instructionEnglish": "Fill the date slot in Kurssi alkaa ___. Write the date in words."
+          },
+          "cueInstruction": {
+            "sv": "Fyll i datumet i Kurssi alkaa ___. Skriv datumet med ord.",
+            "fi": "Täydennä lause Kurssi alkaa ___. Kirjoita päivämäärä sanoin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Skriv kolmantena för dagen och toukokuuta för månaden.",
+              "fi": "Päivän muoto on kolmantena ja kuukauden muoto toukokuuta."
+            },
+            "notSure": {
+              "sv": "Skriv kolmantena för dagen och toukokuuta för månaden.",
+              "fi": "Päivän muoto on kolmantena ja kuukauden muoto toukokuuta."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        }
+      },
+      "objective": {
+        "sv": "Föreslå en tid och skriv ett datum enligt ett av de två övade mönstren.",
+        "fi": "Ehdota aikaa ja kirjoita päivämäärä toisella kahdesta harjoitellusta tavasta."
+      },
+      "senses": {
+        "step.fi-ext-dates.proposal-forms": {
+          "[\"vocab.alkaa\",\"alkaa\",\"start at a scheduled time\"]": {
+            "sv": "börja vid en angiven tid"
+          },
+          "[\"vocab.sopia\",\"sopia\",\"suit a participant\"]": {
+            "sv": "passa en deltagare"
+          },
+          "[\"vocab.sopia\",\"sopii\",\"works\"]": {
+            "sv": "det passar"
+          },
+          "[\"vocab.sopia\",\"ei sovi\",\"does not work\"]": {
+            "sv": "det passar inte"
+          },
+          "[\"vocab.sopia\",\"sopiiko\",\"does it work?\"]": {
+            "sv": "passar det?"
+          },
+          "[\"vocab.kolmas\",\"kolmas\",\"third\"]": {
+            "sv": "tredje"
+          },
+          "[\"vocab.kolmas\",\"kolmantena\",\"on the third\"]": {
+            "sv": "på den tredje dagen"
+          },
+          "[\"vocab.viides\",\"viides\",\"fifth\"]": {
+            "sv": "femte"
+          },
+          "[\"vocab.viides\",\"viidentenä\",\"on the fifth\"]": {
+            "sv": "på den femte dagen"
+          }
+        },
+        "step.fi-ext-dates.autumn-and-december": {
+          "[\"vocab.syyskuu\",\"syyskuu\",\"September\"]": {
+            "sv": "september"
+          },
+          "[\"vocab.syyskuu\",\"syyskuuta\",\"September in a date\"]": {
+            "sv": "september i ett datum"
+          },
+          "[\"vocab.lokakuu\",\"lokakuu\",\"October\"]": {
+            "sv": "oktober"
+          },
+          "[\"vocab.lokakuu\",\"lokakuuta\",\"October in a date\"]": {
+            "sv": "oktober i ett datum"
+          },
+          "[\"vocab.marraskuu\",\"marraskuu\",\"November\"]": {
+            "sv": "november"
+          },
+          "[\"vocab.marraskuu\",\"marraskuuta\",\"November in a date\"]": {
+            "sv": "november i ett datum"
+          },
+          "[\"vocab.joulukuu\",\"joulukuu\",\"December\"]": {
+            "sv": "december"
+          },
+          "[\"vocab.joulukuu\",\"joulukuuta\",\"December in a date\"]": {
+            "sv": "december i ett datum"
+          }
+        }
+      }
+    },
+    "lesson.fi-ext-dates.change-the-plan": {
+      "title": {
+        "sv": "Flytta en tid och kontrollera hur länge den varar",
+        "fi": "Siirrä aikaa ja tarkista kesto"
+      },
+      "completion": {
+        "sv": "Du övade på att läsa prognoser och komma överens om en tid.",
+        "fi": "Harjoittelit sääennusteiden lukemista ja ajasta sopimista."
+      },
+      "blocks": {
+        "step.fi-ext-dates.duration-and-change": {
+          "heading": {
+            "text": {
+              "sv": "När det börjar och hur länge det varar",
+              "fi": "Alkamishetki ja kesto"
+            }
+          },
+          "start-and-duration": {
+            "text": {
+              "sv": "Alkaa anger början och päättyy anger slutet. Med kestää övar du tidslängderna tunnin och räkneord följt av minuuttia. Kello 16 anger när. Ennen kello 16 betyder före den tiden.",
+              "fi": "Alkaa kertoo alkamisajan ja päättyy päättymisajan. Harjoittele kestää-verbin kanssa ilmauksia tunnin ja lukusana + minuuttia. Kello 16 kertoo kellonajan. Ennen kello 16 tarkoittaa sitä aiempaa aikaa."
+            }
+          },
+          "reschedule-a-slot": {
+            "text": {
+              "sv": "Använd Voinko siirtää ajan? om du vill boka om en tid. Lär dig ajan som en del av uttrycket. Med siirrän talar du om vad du flyttar. Myöhässä betyder att någon eller något är försenat.",
+              "fi": "Kysy Voinko siirtää ajan?, kun haluat vaihtaa sovittua aikaa. Opettele ajan osana ilmausta. Muodolla siirrän kerrot, mitä siirrät. Myöhässä kertoo, että joku tai jokin on myöhässä aikataulusta."
+            }
+          },
+          "move-appointment": {
+            "translation": {
+              "sv": "Kan jag boka om tiden?"
+            }
+          },
+          "one-hour": {
+            "translation": {
+              "sv": "Mötet tar en timme."
+            }
+          }
+        },
+        "step.fi-ext-dates.rescheduling-verbs": {
+          "caption": {
+            "text": {
+              "sv": "Läs uttrycken för början, slut och tidsändring i sitt sammanhang.",
+              "fi": "Lue alkua, loppua ja ajan siirtämistä kuvaavat ilmaukset asiayhteydessään."
+            }
+          }
+        },
+        "step.fi-ext-dates.duration-forms": {
+          "caption": {
+            "text": {
+              "sv": "Använd formerna för att beskriva tidslängd och försening.",
+              "fi": "Käytä näitä muotoja keston ja myöhästymisen kuvaamiseen."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-dates.read-a-reschedule-message": {
+          "instruction": {
+            "sv": "Vilket alternativ slutar före kl. 17 och varar i 60 minuter?",
+            "fi": "Mikä vaihtoehto päättyy ennen kello 17:ää ja kestää 60 minuuttia?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Båda varar i en timme. Bara A slutar före kl. 17.",
+              "fi": "Molemmat kestävät tunnin. Vain A päättyy ennen kello 17:ää."
+            },
+            "notSure": {
+              "sv": "Båda varar i en timme. Bara A slutar före kl. 17.",
+              "fi": "Molemmat kestävät tunnin. Vain A päättyy ennen kello 17:ää."
+            },
+            "specific": {
+              "b": {
+                "sv": "Båda varar i en timme. Bara A slutar före kl. 17.",
+                "fi": "Molemmat kestävät tunnin. Vain A päättyy ennen kello 17:ää."
+              }
+            },
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-dates.build-numbered-duration": {
+          "instruction": {
+            "sv": "Bygg en mening som säger att mötet tar 30 minuter.",
+            "fi": "Rakenna lause, jossa tapaamisen kestoksi ilmoitetaan 30 minuuttia."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Efter det här talet används minuuttia.",
+              "fi": "Tämän luvun jälkeen käytetään muotoa minuuttia."
+            },
+            "notSure": {
+              "sv": "Efter det här talet används minuuttia.",
+              "fi": "Tämän luvun jälkeen käytetään muotoa minuuttia."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-dates.propose-and-state-constraint": {
+          "instruction": {
+            "sv": "Föreslå tiden på första raden. Ange villkoret på den andra.",
+            "fi": "Ehdota aikaa ensimmäisellä rivillä. Kerro rajoituksesta toisella."
+          },
+          "cue": {
+            "english": "New time: Thursday at 14.00. You need to be home before 16.00.",
+            "swedish": "Ny tid: torsdag kl. 14.00. Du måste vara hemma före kl. 16.00.",
+            "instructionEnglish": "Suggest the time on the first line. State the constraint on the second."
+          },
+          "cueInstruction": {
+            "sv": "Föreslå tiden på första raden. Ange villkoret på den andra.",
+            "fi": "Ehdota aikaa ensimmäisellä rivillä. Kerro rajoituksesta toisella."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du föreslår torsdag kl. 14 och säger att du måste vara hemma före kl. 16.",
+              "fi": "Ehdotat torstaita kello 14 ja kerrot, että sinun pitää olla kotona ennen kello 16:ta."
+            },
+            "notSure": {
+              "sv": "Du föreslår torsdag kl. 14 och säger att du måste vara hemma före kl. 16.",
+              "fi": "Ehdotat torstaita kello 14 ja kerrot, että sinun pitää olla kotona ennen kello 16:ta."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        }
+      },
+      "objective": {
+        "sv": "Läs start- och sluttider och föreslå sedan en annan tid utifrån ett villkor.",
+        "fi": "Lue alkamis- ja päättymisajat ja ehdota toista aikaa annetun ehdon mukaan."
+      },
+      "senses": {
+        "step.fi-ext-dates.rescheduling-verbs": {
+          "[\"vocab.kestää\",\"kestää\",\"last for a stated duration\"]": {
+            "sv": "ta en viss tid"
+          },
+          "[\"vocab.siirtää\",\"siirtää\",\"reschedule\"]": {
+            "sv": "boka om"
+          },
+          "[\"vocab.siirtää\",\"siirrän\",\"I am rescheduling\"]": {
+            "sv": "jag bokar om"
+          },
+          "[\"vocab.ennen\",\"ennen\",\"before a named time\"]": {
+            "sv": "före en angiven tid"
+          },
+          "[\"vocab.päättyä\",\"päättyä\",\"finish\"]": {
+            "sv": "ta slut"
+          },
+          "[\"vocab.päättyä\",\"päättyy\",\"ends\"]": {
+            "sv": "slutar"
+          }
+        },
+        "step.fi-ext-dates.duration-forms": {
+          "[\"vocab.tunti\",\"tunti\",\"hour\"]": {
+            "sv": "timme"
+          },
+          "[\"vocab.tunti\",\"tunnin\",\"for an hour\"]": {
+            "sv": "i en timme"
+          },
+          "[\"vocab.minuutti\",\"minuutti\",\"minute\"]": {
+            "sv": "minut"
+          },
+          "[\"vocab.minuutti\",\"minuuttia\",\"minutes after a number\"]": {
+            "sv": "minuter efter ett tal"
+          },
+          "[\"vocab.myohassa\",\"myöhässä\",\"late\"]": {
+            "sv": "sen"
+          }
+        }
+      }
+    },
+    "lesson.fi-ext-dates.choose-an-appointment": {
+      "title": {
+        "sv": "Kom överens om en tid som fungerar",
+        "fi": "Sovi ajasta, joka sopii"
+      },
+      "completion": {
+        "sv": "Du övade på att läsa prognoser och komma överens om en tid.",
+        "fi": "Harjoittelit sääennusteiden lukemista ja ajasta sopimista."
+      },
+      "blocks": {},
+      "exercises": {
+        "ex.fi-ext-dates.primary-choose": {
+          "instruction": {
+            "sv": "Välj den tid som uppfyller deltagarens krav.",
+            "fi": "Valitse aika, joka sopii osallistujalle."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "B är inomhus och varar en timme, från kl. 16 till 17. A slutar också i tid men är utomhus i regnet.",
+              "fi": "B on sisällä ja kestää tunnin kello 16:sta kello 17:ään. Myös A päättyy ajoissa, mutta ulkona sataa."
+            },
+            "notSure": {
+              "sv": "B är inomhus och varar en timme, från kl. 16 till 17. A slutar också i tid men är utomhus i regnet.",
+              "fi": "B on sisällä ja kestää tunnin kello 16:sta kello 17:ään. Myös A päättyy ajoissa, mutta ulkona sataa."
+            },
+            "specific": {
+              "a": {
+                "sv": "B är inomhus och varar en timme, från kl. 16 till 17. A slutar också i tid men är utomhus i regnet.",
+                "fi": "B on sisällä ja kestää tunnin kello 16:sta kello 17:ään. Myös A päättyy ajoissa, mutta ulkona sataa."
+              }
+            },
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-dates.primary-suggest": {
+          "instruction": {
+            "sv": "Skriv en finsk fråga där du föreslår tiden. Datum med siffror går bra.",
+            "fi": "Ehdota annettua tapaamisaikaa suomenkielisellä kysymyksellä. Päivämäärän voi kirjoittaa numeroin."
+          },
+          "cue": {
+            "english": "3 May at 16.00.",
+            "swedish": "Den 3 maj kl. 16.00.",
+            "instructionEnglish": "Write a Finnish question proposing this appointment. A numeric date is fine."
+          },
+          "cueInstruction": {
+            "sv": "Skriv en finsk fråga där du föreslår tiden. Datum med siffror går bra.",
+            "fi": "Ehdota annettua tapaamisaikaa suomenkielisellä kysymyksellä. Päivämäärän voi kirjoittaa numeroin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ditt förslag gäller den 3 maj kl. 16.00.",
+              "fi": "Ehdotuksesi koskee toukokuun kolmatta päivää kello 16."
+            },
+            "notSure": {
+              "sv": "Ditt förslag gäller den 3 maj kl. 16.00.",
+              "fi": "Ehdotuksesi koskee toukokuun kolmatta päivää kello 16."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-dates.primary-date": {
+          "instruction": {
+            "sv": "Skriv datumet med ord så att Kurssi alkaa ___ blir en hel mening.",
+            "fi": "Täydennä lause Kurssi alkaa ___ kirjoittamalla päivämäärä sanoin."
+          },
+          "cue": {
+            "english": "5 May.",
+            "swedish": "Den 5 maj.",
+            "instructionEnglish": "Write the date in words to complete Kurssi alkaa ___."
+          },
+          "cueInstruction": {
+            "sv": "Skriv datumet med ord så att Kurssi alkaa ___ blir en hel mening.",
+            "fi": "Täydennä lause Kurssi alkaa ___ kirjoittamalla päivämäärä sanoin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Viidentenä anger dagen, och toukokuuta är månadsformen.",
+              "fi": "Viidentenä on päivän muoto ja toukokuuta kuukauden muoto."
+            },
+            "notSure": {
+              "sv": "Viidentenä anger dagen, och toukokuuta är månadsformen.",
+              "fi": "Viidentenä on päivän muoto ja toukokuuta kuukauden muoto."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            },
+            "near": {
+              "viides toukokuuta": {
+                "sv": "Månadsformen är rätt. Välj den dagsform som passar efter alkaa.",
+                "fi": "Kuukauden muoto on oikein. Vaihda päivän muoto sellaiseksi, joka sopii sanan alkaa jälkeen."
+              }
+            }
+          }
+        },
+        "ex.fi-ext-dates.parallel-choose": {
+          "instruction": {
+            "sv": "Välj den tid som uppfyller deltagarens krav.",
+            "fi": "Valitse aika, joka sopii osallistujalle."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "A är inomhus och varar en timme, från kl. 15 till 16. B slutar också i tid men är utomhus i regnet.",
+              "fi": "A on sisällä ja kestää tunnin kello 15:stä kello 16:een. Myös B päättyy ajoissa, mutta ulkona sataa."
+            },
+            "notSure": {
+              "sv": "A är inomhus och varar en timme, från kl. 15 till 16. B slutar också i tid men är utomhus i regnet.",
+              "fi": "A on sisällä ja kestää tunnin kello 15:stä kello 16:een. Myös B päättyy ajoissa, mutta ulkona sataa."
+            },
+            "specific": {
+              "b": {
+                "sv": "A är inomhus och varar en timme, från kl. 15 till 16. B slutar också i tid men är utomhus i regnet.",
+                "fi": "A on sisällä ja kestää tunnin kello 15:stä kello 16:een. Myös B päättyy ajoissa, mutta ulkona sataa."
+              }
+            },
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-dates.parallel-suggest": {
+          "instruction": {
+            "sv": "Skriv en finsk fråga där du föreslår tiden. Datum med siffror går bra.",
+            "fi": "Ehdota annettua tapaamisaikaa suomenkielisellä kysymyksellä. Päivämäärän voi kirjoittaa numeroin."
+          },
+          "cue": {
+            "english": "5 June at 15.00.",
+            "swedish": "Den 5 juni kl. 15.00.",
+            "instructionEnglish": "Write a Finnish question proposing this appointment. A numeric date is fine."
+          },
+          "cueInstruction": {
+            "sv": "Skriv en finsk fråga där du föreslår tiden. Datum med siffror går bra.",
+            "fi": "Ehdota annettua tapaamisaikaa suomenkielisellä kysymyksellä. Päivämäärän voi kirjoittaa numeroin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ditt förslag gäller den 5 juni kl. 15.00.",
+              "fi": "Ehdotuksesi koskee kesäkuun viidettä päivää kello 15."
+            },
+            "notSure": {
+              "sv": "Ditt förslag gäller den 5 juni kl. 15.00.",
+              "fi": "Ehdotuksesi koskee kesäkuun viidettä päivää kello 15."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            }
+          }
+        },
+        "ex.fi-ext-dates.parallel-date": {
+          "instruction": {
+            "sv": "Skriv datumet med ord så att Kurssi alkaa ___ blir en hel mening.",
+            "fi": "Täydennä lause Kurssi alkaa ___ kirjoittamalla päivämäärä sanoin."
+          },
+          "cue": {
+            "english": "3 June.",
+            "swedish": "Den 3 juni.",
+            "instructionEnglish": "Write the date in words to complete Kurssi alkaa ___."
+          },
+          "cueInstruction": {
+            "sv": "Skriv datumet med ord så att Kurssi alkaa ___ blir en hel mening.",
+            "fi": "Täydennä lause Kurssi alkaa ___ kirjoittamalla päivämäärä sanoin."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kolmantena anger dagen, och kesäkuuta är månadsformen.",
+              "fi": "Kolmantena on päivän muoto ja kesäkuuta kuukauden muoto."
+            },
+            "notSure": {
+              "sv": "Kolmantena anger dagen, och kesäkuuta är månadsformen.",
+              "fi": "Kolmantena on päivän muoto ja kesäkuuta kuukauden muoto."
+            },
+            "specific": {},
+            "other": {
+              "sv": "Svaret motsvarar inget av de kontrollerade svaren. Jämför med exemplet.",
+              "fi": "Vastaus ei vastaa tarkistettuja vastauksia. Vertaa sitä esimerkkiin."
+            },
+            "near": {
+              "kolmantena kesäkuu": {
+                "sv": "Dagsformen är rätt. Använd månadsformen för ett utskrivet datum.",
+                "fi": "Päivän muoto on oikein. Käytä päivämäärässä kuukauden taivutettua muotoa."
+              }
+            }
+          }
+        }
+      },
+      "objective": {
+        "sv": "Använd prognosen, tidslängden och sluttiden för att välja en tid. Skriv sedan ett förslag och ett nytt datum.",
+        "fi": "Valitse sopiva aika sään, keston ja takarajan perusteella. Kirjoita sitten ehdotus ja erillinen päivämäärä."
+      },
+      "checkpoints": {
+        "step.fi-ext-dates.dates-checkpoint": {
+          "heading": {
+            "sv": "Kom överens om en tid som fungerar",
+            "fi": "Sovi ajasta, joka sopii"
+          },
+          "instruction": {
+            "sv": "Jämför tiderna, föreslå den som fungerar och skriv ett annat datum med ord.",
+            "fi": "Vertaile aikoja, ehdota sopivaa aikaa ja kirjoita toinen päivämäärä sanoin."
+          },
+          "routes": {
+            "fi-dates-primary": {
+              "sv": "En tid i maj",
+              "fi": "Tapaaminen toukokuussa"
+            },
+            "fi-dates-parallel": {
+              "sv": "En tid i juni",
+              "fi": "Tapaaminen kesäkuussa"
+            }
+          }
+        }
+      }
+    }
+  },
+  "references": {
+    "grammar.fi-ext-dates.weather-contrast": {
+      "title": {
+        "sv": "Väder utan uttryckt subjekt",
+        "fi": "Sää ilman ilmipantua subjektia"
+      },
+      "meaning": {
+        "sv": "I en prognos kan sataa och ei sada stå utan uttryckt subjekt. Lär dig de båda formerna sataa och sada tillsammans. Säg on kylmä eller on lämmin om temperaturen.",
+        "fi": "Sääennusteessa voi sanoa sataa tai ei sada ilman subjektia. Opettele muodot sataa ja sada rinnakkain. Lämpötilasta voi sanoa on kylmä tai on lämmin."
+      }
+    },
+    "step.fi-ext-dates.forecast-in-a-chat": {
+      "title": {
+        "sv": "Språk i en chatt",
+        "fi": "Tyyli chatissa"
+      },
+      "meaning": {
+        "sv": "I vardagliga meddelanden kan du se mä meen. I standardskrift kan du använda minä menen eller menen. Planen är densamma. Känn igen chattformen och använd standardformen när du skriver i den här lektionen.",
+        "fi": "Rennossa viestissä voi lukea mä meen. Yleiskielessä voit kirjoittaa minä menen tai menen. Suunnitelma on sama. Tunnista viestin puhekielinen muoto ja käytä oppitunnin tehtävissä yleiskieltä."
+      }
+    },
+    "grammar.fi-ext-dates.calendar-date": {
+      "title": {
+        "sv": "Läs dagen först",
+        "fi": "Lue päivä ensin"
+      },
+      "meaning": {
+        "sv": "I ett finskt datum som 3.5. står dagen först. Med utskrivet månadsnamn behåller du punkten efter dagen och använder toukokuuta eller kesäkuuta. Öva båda skrivsätten för maj och juni. De andra månadsnamnen nedan är till för läsning.",
+        "fi": "Suomalaisessa päivämäärässä, kuten 3.5., päivä on ensin. Kun kirjoitat kuukauden nimen, jätä päivän numeron perään piste ja käytä muotoa toukokuuta tai kesäkuuta. Harjoittele touko- ja kesäkuuta molemmilla merkintätavoilla. Muut alla olevat kuukaudet riittää tunnistaa."
+      }
+    },
+    "grammar.fi-ext-dates.appointment-and-ordinals": {
+      "title": {
+        "sv": "Att komma överens om ett datum",
+        "fi": "Päivästä sopiminen"
+      },
+      "meaning": {
+        "sv": "Använd presens med en tidsangivelse som huomenna när du talar om en framtida plan. Fråga sopiiko om du vill veta om tiden passar. Ett svar med sopii bekräftar att den passar. Ei sovi betyder att tiden inte passar.",
+        "fi": "Käytä preesensiä ja tulevaan viittaavaa ajanilmausta, esimerkiksi huomenna. Kysy sopiiko, kun tarkistat ajan. Vastauksessa sopii hyväksyy ajan, ja ei sovi kertoo, ettei aika käy."
+      }
+    },
+    "grammar.fi-ext-dates.duration-and-change": {
+      "title": {
+        "sv": "När det börjar och hur länge det varar",
+        "fi": "Alkamishetki ja kesto"
+      },
+      "meaning": {
+        "sv": "Alkaa anger början och päättyy anger slutet. Med kestää övar du tidslängderna tunnin och räkneord följt av minuuttia. Kello 16 anger när. Ennen kello 16 betyder före den tiden.",
+        "fi": "Alkaa kertoo alkamisajan ja päättyy päättymisajan. Harjoittele kestää-verbin kanssa ilmauksia tunnin ja lukusana + minuuttia. Kello 16 kertoo kellonajan. Ennen kello 16 tarkoittaa sitä aiempaa aikaa."
+      }
+    }
+  }
+}

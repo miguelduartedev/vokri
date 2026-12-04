@@ -1,0 +1,1996 @@
+{
+  "language": "fi",
+  "courseId": "course.fi",
+  "stageId": "stage.a1-everyday",
+  "unitId": "unit.fi-ext-shopping",
+  "unitTitle": "Shopping and belongings",
+  "source": {
+    "manuscript": "docs/curriculum/authoring/unit-11-finnish-shopping-and-belongings.md",
+    "manuscriptRevision": "1.0",
+    "contentRevision": 1,
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri content following the owner-approved V15A Finnish A1 Extension blueprint."
+  },
+  "vocabulary": [
+    {
+      "languageId": "fi",
+      "wordId": "vocab.paita",
+      "form": "paita",
+      "sense": "shirt",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "paita",
+          "sense": "shirt",
+          "stepId": "step.fi-ext-shopping.clothing-forms",
+          "role": "production"
+        },
+        {
+          "form": "paitaa",
+          "sense": "shirt after a number",
+          "stepId": "step.fi-ext-shopping.stock-forms",
+          "role": "production"
+        },
+        {
+          "form": "paidat",
+          "sense": "shirts in a known set",
+          "stepId": "step.fi-ext-shopping.stock-forms",
+          "role": "production"
+        },
+        {
+          "form": "paidan",
+          "sense": "of the shirt, in a price label",
+          "stepId": "step.fi-ext-shopping.price-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.takki",
+      "form": "takki",
+      "sense": "jacket",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "takki",
+          "sense": "jacket",
+          "stepId": "step.fi-ext-shopping.clothing-forms",
+          "role": "production"
+        },
+        {
+          "form": "takkia",
+          "sense": "jacket after a number",
+          "stepId": "step.fi-ext-shopping.stock-forms",
+          "role": "production"
+        },
+        {
+          "form": "takit",
+          "sense": "jackets in a known set",
+          "stepId": "step.fi-ext-shopping.stock-forms",
+          "role": "production"
+        },
+        {
+          "form": "takin",
+          "sense": "of the jacket, in a price label",
+          "stepId": "step.fi-ext-shopping.price-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.koko",
+      "form": "koko",
+      "sense": "clothing size",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "koko",
+          "sense": "clothing size",
+          "stepId": "step.fi-ext-shopping.clothing-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.mekko",
+      "form": "mekko",
+      "sense": "dress",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "mekko",
+          "sense": "dress",
+          "stepId": "step.fi-ext-shopping.clothing-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.housut",
+      "form": "housut",
+      "sense": "trousers",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "housut",
+          "sense": "trousers",
+          "stepId": "step.fi-ext-shopping.clothing-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.uusi",
+      "form": "uusi",
+      "sense": "new",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "uusi",
+          "sense": "new",
+          "stepId": "step.fi-ext-shopping.stock-forms",
+          "role": "production"
+        },
+        {
+          "form": "uudet",
+          "sense": "new (plural)",
+          "stepId": "step.fi-ext-shopping.stock-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.loppu",
+      "form": "loppu",
+      "sense": "out of stock",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "loppu",
+          "sense": "out of stock",
+          "stepId": "step.fi-ext-shopping.stock-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kenkä",
+      "form": "kenkä",
+      "sense": "shoe",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "kenkä",
+          "sense": "shoe",
+          "stepId": "step.fi-ext-shopping.stock-forms",
+          "role": "recognition"
+        },
+        {
+          "form": "kengät",
+          "sense": "shoes",
+          "stepId": "step.fi-ext-shopping.stock-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.vaate",
+      "form": "vaate",
+      "sense": "garment",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "vaate",
+          "sense": "garment",
+          "stepId": "step.fi-ext-shopping.stock-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.halpa",
+      "form": "halpa",
+      "sense": "inexpensive",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "halpa",
+          "sense": "inexpensive",
+          "stepId": "step.fi-ext-shopping.price-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kallis",
+      "form": "kallis",
+      "sense": "expensive",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "kallis",
+          "sense": "expensive",
+          "stepId": "step.fi-ext-shopping.price-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.alennus",
+      "form": "alennus",
+      "sense": "discount",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "alennus",
+          "sense": "discount",
+          "stepId": "step.fi-ext-shopping.price-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.tarjous",
+      "form": "tarjous",
+      "sense": "special offer",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "tarjous",
+          "sense": "special offer",
+          "stepId": "step.fi-ext-shopping.price-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.vaihtaa",
+      "form": "vaihtaa",
+      "sense": "exchange an item",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "vaihtaa",
+          "sense": "exchange an item",
+          "stepId": "step.fi-ext-shopping.shop-request-forms",
+          "role": "production"
+        },
+        {
+          "form": "vaihdan",
+          "sense": "I will exchange it",
+          "stepId": "step.fi-ext-shopping.shop-request-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.sovittaa",
+      "form": "sovittaa",
+      "sense": "try a garment on",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "sovittaa",
+          "sense": "try a garment on",
+          "stepId": "step.fi-ext-shopping.shop-request-forms",
+          "role": "production"
+        },
+        {
+          "form": "sovitan",
+          "sense": "I will try it on",
+          "stepId": "step.fi-ext-shopping.shop-request-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.palauttaa",
+      "form": "palauttaa",
+      "sense": "return an item",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "palauttaa",
+          "sense": "return an item",
+          "stepId": "step.fi-ext-shopping.shop-request-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.sopiva",
+      "form": "sopiva",
+      "sense": "a good fit",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "sopiva",
+          "sense": "a good fit",
+          "stepId": "step.fi-ext-shopping.shop-request-forms",
+          "role": "recognition"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "id": "grammar.fi-ext-shopping.singular-labels",
+      "expression": "Clothing labels",
+      "english": "Start with the garment and size. In a label like punainen paita, the colour describes one shirt. Koko means clothing size here. Treat the size letters as labels.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.fi-ext-shopping.counts-and-stock",
+      "expression": "One item, a count and a known set",
+      "english": "Compare yksi paita, kaksi paitaa and paidat. In the first two labels you give a count. In the third you refer to the shirts already under discussion. For these nouns, find the whole patterns paita/paitaa/paidat and takki/takkia/takit.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.fi-ext-shopping.genitive-prices",
+      "expression": "The price of an item",
+      "english": "To say which item a price belongs to, use paidan hinta or takin hinta. Find the same stems in paidat and takit: paida- and taki-. Halpa and kallis describe a price in relation to a limit.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.fi-ext-shopping.practical-shop-request",
+      "expression": "Fitting and exchanging",
+      "english": "After voinko, use the base form: sovittaa asks to try something on, vaihtaa asks for an exchange. Palauttaa is a return. Keep tätä takkia and tätä paitaa as useful chunks. Kuitti is the receipt.",
+      "role": "recognition"
+    }
+  ],
+  "phrases": [],
+  "reuseVocabulary": [
+    "vocab.punainen",
+    "vocab.kuitti"
+  ],
+  "reusePhrases": [],
+  "teachingFormExtensions": {
+    "vocab.punainen": [
+      {
+        "form": "punaiset",
+        "sense": "red, describing several items",
+        "stepId": "step.fi-ext-shopping.stock-forms",
+        "role": "production"
+      }
+    ],
+    "vocab.kuitti": [
+      {
+        "form": "kuitti",
+        "sense": "receipt",
+        "stepId": "step.fi-ext-shopping.shop-request-forms",
+        "role": "production"
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "id": "lesson.fi-ext-shopping.find-a-size",
+      "title": "Find a garment in the right size",
+      "revision": 1,
+      "minutes": [
+        12,
+        12
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-housing.check-the-key-collection"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-shopping.singular-labels",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "grammar.fi-ext-shopping.singular-labels"
+          ],
+          "encounters": [
+            "grammar.fi-ext-shopping.singular-labels"
+          ],
+          "blocks": [
+            {
+              "id": "heading",
+              "kind": "heading",
+              "text": "Clothing labels"
+            },
+            {
+              "id": "read-the-size",
+              "kind": "text",
+              "text": "Start with the garment and size. In a label like punainen paita, the colour describes one shirt. Koko means clothing size here. Treat the size letters as labels."
+            },
+            {
+              "id": "red-shirt",
+              "kind": "example",
+              "text": "Tässä on punainen paita.",
+              "translation": "Here is a red shirt."
+            },
+            {
+              "id": "jacket-price",
+              "kind": "example",
+              "text": "Tämä takki maksaa 25 euroa.",
+              "translation": "This jacket costs 25 euros."
+            }
+          ]
+        },
+        {
+          "id": "step.fi-ext-shopping.clothing-forms",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "vocab.paita",
+            "vocab.takki",
+            "vocab.koko",
+            "vocab.mekko",
+            "vocab.housut"
+          ],
+          "encounters": [
+            "vocab.paita",
+            "vocab.takki",
+            "vocab.koko",
+            "vocab.mekko",
+            "vocab.housut"
+          ],
+          "blocks": [
+            {
+              "id": "caption",
+              "kind": "text",
+              "text": "Read the main garment labels and the clothing size."
+            }
+          ]
+        },
+        {
+          "id": "step.fi-ext-shopping.find-miras-shirt",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-shopping.find-miras-shirt"
+        },
+        {
+          "id": "step.fi-ext-shopping.build-colour-label",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-shopping.build-colour-label"
+        },
+        {
+          "id": "step.fi-ext-shopping.write-price-from-new-card",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-shopping.write-price-from-new-card"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-shopping.find-miras-shirt",
+          "lessonId": "lesson.fi-ext-shopping.find-a-size",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "read and choose",
+          "prompt": "Which card matches Mira's message?",
+          "stimulus": "A: Punainen paita, koko S. Paita maksaa 18 euroa. Kauppa on tänään auki kello kuuteen.\nB: Punainen paita, koko M. Paita maksaa 23 euroa. Kaupassa on myös sininen takki.\nMira: Etsin punaista paitaa. Koko M. Minulla on 25 euroa. Voin tulla tänään kello viisi.",
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "accepted": [
+            "b"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "Kortti A"
+            },
+            {
+              "id": "b",
+              "text": "Kortti B"
+            }
+          ],
+          "feedback": {
+            "correct": "Card B has the requested colour and size within the budget. A has the right colour but the wrong size.",
+            "notSure": "Card B has the requested colour and size within the budget. A has the right colour but the wrong size.",
+            "specific": {
+              "a": "Card B has the requested colour and size within the budget. A has the right colour but the wrong size."
+            },
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-shopping.build-colour-label",
+          "lessonId": "lesson.fi-ext-shopping.find-a-size",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided construction",
+          "prompt": "Build a label for one blue jacket.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "sininen"
+            },
+            {
+              "id": "tile-2",
+              "text": "takki"
+            },
+            {
+              "id": "tile-3",
+              "text": "paita"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-1",
+              "tile-2"
+            ]
+          ],
+          "accepted": [
+            "sininen takki"
+          ],
+          "feedback": {
+            "correct": "Sininen describes one jacket in this label.",
+            "notSure": "Sininen describes one jacket in this label.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-shopping.write-price-from-new-card",
+          "lessonId": "lesson.fi-ext-shopping.find-a-size",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent writing",
+          "prompt": "Write one Finnish sentence stating the jacket price.",
+          "stimulus": "Uusi kortti: Takki, koko L, 29 €.",
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "accepted": [
+            "Takki maksaa 29 euroa.",
+            "Tämä takki maksaa 29 euroa.",
+            "Takki maksaa 29 €."
+          ],
+          "feedback": {
+            "correct": "The garment is a jacket and its price is 29 euros.",
+            "notSure": "The garment is a jacket and its price is 29 euros.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised choosing clothes, reading labels and writing to a shop."
+      },
+      "objective": "Identify the garment that fits the shopper's colour, size and budget."
+    },
+    {
+      "id": "lesson.fi-ext-shopping.tell-what-is-available",
+      "title": "Read stock and quantities",
+      "revision": 1,
+      "minutes": [
+        14,
+        14
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-shopping.find-a-size"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-shopping.counts-and-stock",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "grammar.fi-ext-shopping.counts-and-stock"
+          ],
+          "encounters": [
+            "grammar.fi-ext-shopping.counts-and-stock"
+          ],
+          "blocks": [
+            {
+              "id": "heading",
+              "kind": "heading",
+              "text": "One item, a count and a known set"
+            },
+            {
+              "id": "count-or-stock",
+              "kind": "text",
+              "text": "Compare yksi paita, kaksi paitaa and paidat. In the first two labels you give a count. In the third you refer to the shirts already under discussion. For these nouns, find the whole patterns paita/paitaa/paidat and takki/takkia/takit."
+            },
+            {
+              "id": "known-plural-agreement",
+              "kind": "text",
+              "text": "In paidat, t becomes d. In takit, kk becomes k. In the stock message the adjective also changes: punainen → punaiset, uusi → uudet. Use ovat loppu as a whole phrase for the stock report."
+            },
+            {
+              "id": "shirt-count",
+              "kind": "example",
+              "text": "Yksi paita, kaksi paitaa.",
+              "translation": "One shirt, two shirts."
+            },
+            {
+              "id": "stock-predicate",
+              "kind": "example",
+              "text": "Punaiset paidat ovat loppu.",
+              "translation": "The red shirts are out of stock."
+            }
+          ]
+        },
+        {
+          "id": "step.fi-ext-shopping.stock-forms",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "vocab.uusi",
+            "vocab.loppu",
+            "vocab.kenkä",
+            "vocab.vaate",
+            "vocab.paita",
+            "vocab.takki",
+            "vocab.punainen"
+          ],
+          "encounters": [
+            "vocab.uusi",
+            "vocab.loppu",
+            "vocab.kenkä",
+            "vocab.vaate",
+            "vocab.paita",
+            "vocab.takki",
+            "vocab.punainen"
+          ],
+          "blocks": [
+            {
+              "id": "caption",
+              "kind": "text",
+              "text": "Compare the forms by their use in stock notices."
+            }
+          ]
+        },
+        {
+          "id": "step.fi-ext-shopping.read-stock",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-shopping.read-stock"
+        },
+        {
+          "id": "step.fi-ext-shopping.build-count",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-shopping.build-count"
+        },
+        {
+          "id": "step.fi-ext-shopping.build-known-stock",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-shopping.build-known-stock"
+        },
+        {
+          "id": "step.fi-ext-shopping.report-new-stock",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-shopping.report-new-stock"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-shopping.read-stock",
+          "lessonId": "lesson.fi-ext-shopping.tell-what-is-available",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "read and choose",
+          "prompt": "Olli needs two items. What can he buy today?",
+          "stimulus": "Vaate A: Uudet mustat takit ovat täällä. Kaupassa on kaksi takkia kokoa L. Kauppa on auki kello viiteen.\nVaate B: Punaiset paidat ovat loppu. Huomenna kaupassa on taas kaksi paitaa kokoa M.\nOlli: Tarvitsen tänään kaksi vaatetta. Voin tulla kauppaan kello kolme. Minulla on aikaa vain iltapäivällä.",
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "accepted": [
+            "jackets"
+          ],
+          "choices": [
+            {
+              "id": "jackets",
+              "text": "Kaksi takkia"
+            },
+            {
+              "id": "shirts",
+              "text": "Kaksi paitaa"
+            }
+          ],
+          "feedback": {
+            "correct": "Two jackets are available today. The shirts are expected tomorrow.",
+            "notSure": "Two jackets are available today. The shirts are expected tomorrow.",
+            "specific": {
+              "shirts": "Two jackets are available today. The shirts are expected tomorrow."
+            },
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-shopping.build-count",
+          "lessonId": "lesson.fi-ext-shopping.tell-what-is-available",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided construction",
+          "prompt": "Build the label “two jackets”.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "kaksi"
+            },
+            {
+              "id": "tile-2",
+              "text": "takki"
+            },
+            {
+              "id": "tile-3",
+              "text": "takkia"
+            },
+            {
+              "id": "tile-4",
+              "text": "takit"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-1",
+              "tile-3"
+            ]
+          ],
+          "accepted": [
+            "kaksi takkia"
+          ],
+          "feedback": {
+            "correct": "In this count, kaksi is followed by takkia.",
+            "notSure": "In this count, kaksi is followed by takkia.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-shopping.build-known-stock",
+          "lessonId": "lesson.fi-ext-shopping.tell-what-is-available",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided construction",
+          "prompt": "Build the noun group for the new shirts already under discussion.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "uusi"
+            },
+            {
+              "id": "tile-2",
+              "text": "uudet"
+            },
+            {
+              "id": "tile-3",
+              "text": "paitaa"
+            },
+            {
+              "id": "tile-4",
+              "text": "paidat"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-2",
+              "tile-4"
+            ]
+          ],
+          "accepted": [
+            "uudet paidat"
+          ],
+          "feedback": {
+            "correct": "Both words take the taught plural form.",
+            "notSure": "Both words take the taught plural form.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-shopping.report-new-stock",
+          "lessonId": "lesson.fi-ext-shopping.tell-what-is-available",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent writing",
+          "prompt": "Write the Finnish noun group before ovat loppu.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [
+            "vocab.punainen",
+            "vocab.takki"
+          ],
+          "scored": [
+            "vocab.punainen",
+            "vocab.takki"
+          ],
+          "reviewCandidate": false,
+          "cue": {
+            "language": "en",
+            "text": "The red jackets."
+          },
+          "accepted": [
+            "Punaiset takit"
+          ],
+          "targetForms": {
+            "vocab.punainen": "punaiset",
+            "vocab.takki": "takit"
+          },
+          "feedback": {
+            "correct": "Punaiset agrees with takit.",
+            "notSure": "Punaiset agrees with takit.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised choosing clothes, reading labels and writing to a shop."
+      },
+      "objective": "Distinguish a count from a statement about a known set of items."
+    },
+    {
+      "id": "lesson.fi-ext-shopping.compare-item-labels",
+      "title": "Compare prices and labels",
+      "revision": 1,
+      "minutes": [
+        14,
+        14
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-shopping.tell-what-is-available"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-shopping.genitive-prices",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "grammar.fi-ext-shopping.genitive-prices"
+          ],
+          "encounters": [
+            "grammar.fi-ext-shopping.genitive-prices"
+          ],
+          "blocks": [
+            {
+              "id": "heading",
+              "kind": "heading",
+              "text": "The price of an item"
+            },
+            {
+              "id": "genitive-stems",
+              "kind": "text",
+              "text": "To say which item a price belongs to, use paidan hinta or takin hinta. Find the same stems in paidat and takit: paida- and taki-. Halpa and kallis describe a price in relation to a limit."
+            },
+            {
+              "id": "shirt-label",
+              "kind": "example",
+              "text": "Paidan hinta on 18 euroa.",
+              "translation": "The shirt costs 18 euros."
+            },
+            {
+              "id": "expensive-jacket",
+              "kind": "example",
+              "text": "Takki on kallis.",
+              "translation": "The jacket is expensive."
+            }
+          ]
+        },
+        {
+          "id": "step.fi-ext-shopping.price-forms",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "vocab.halpa",
+            "vocab.kallis",
+            "vocab.alennus",
+            "vocab.tarjous",
+            "vocab.paita",
+            "vocab.takki"
+          ],
+          "encounters": [
+            "vocab.halpa",
+            "vocab.kallis",
+            "vocab.alennus",
+            "vocab.tarjous",
+            "vocab.paita",
+            "vocab.takki"
+          ],
+          "blocks": [
+            {
+              "id": "caption",
+              "kind": "text",
+              "text": "Look for these forms in the price cards."
+            }
+          ]
+        },
+        {
+          "id": "step.fi-ext-shopping.choose-within-budget",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-shopping.choose-within-budget"
+        },
+        {
+          "id": "step.fi-ext-shopping.choose-price-stem",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-shopping.choose-price-stem"
+        },
+        {
+          "id": "step.fi-ext-shopping.report-price-fresh-label",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-shopping.report-price-fresh-label"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-shopping.choose-within-budget",
+          "lessonId": "lesson.fi-ext-shopping.compare-item-labels",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "read and choose",
+          "prompt": "You need a jacket and can spend 26 euros. Which card works?",
+          "stimulus": "A: Sininen takki, koko L. Takin hinta on 31 euroa. Takki on vielä kaupassa.\nB: Punainen takki, koko L. Tarjous: 24 euroa. Kauppa on tänään auki.\nC: Punainen paita, koko L. Paidan hinta on nyt 19 euroa. Kauppa on auki kello kuuteen.",
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "accepted": [
+            "b"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "A"
+            },
+            {
+              "id": "b",
+              "text": "B"
+            },
+            {
+              "id": "c",
+              "text": "C"
+            }
+          ],
+          "feedback": {
+            "correct": "B is a jacket within budget. A costs too much and C is a shirt.",
+            "notSure": "B is a jacket within budget. A costs too much and C is a shirt.",
+            "specific": {
+              "a": "B is a jacket within budget. A costs too much and C is a shirt.",
+              "c": "B is a jacket within budget. A costs too much and C is a shirt."
+            },
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-shopping.choose-price-stem",
+          "lessonId": "lesson.fi-ext-shopping.compare-item-labels",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided construction",
+          "prompt": "Build the start of the label for the jacket's price.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "takin"
+            },
+            {
+              "id": "tile-2",
+              "text": "takki"
+            },
+            {
+              "id": "tile-3",
+              "text": "hinta"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-1",
+              "tile-3"
+            ]
+          ],
+          "accepted": [
+            "takin hinta"
+          ],
+          "feedback": {
+            "correct": "Takin tells you whose price is meant.",
+            "notSure": "Takin tells you whose price is meant.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-shopping.report-price-fresh-label",
+          "lessonId": "lesson.fi-ext-shopping.compare-item-labels",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent writing",
+          "prompt": "Report the price in Finnish. You can use a price label or a sentence with “costs”.",
+          "stimulus": "Paidan tuotelappu: 21 €",
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "accepted": [
+            "Paidan hinta on 21 euroa.",
+            "Paita maksaa 21 euroa.",
+            "Tämä paita maksaa 21 euroa.",
+            "Paidan hinta on 21 €."
+          ],
+          "feedback": {
+            "correct": "21 euros is correct. Paidan hinta also shows the genitive label pattern.",
+            "notSure": "21 euros is correct. Paidan hinta also shows the genitive label pattern.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          },
+          "capability": "report-price",
+          "capabilityDimension": "Item price",
+          "dimensionsByAnswer": {
+            "paidan hinta on 21 euroa": {
+              "Item price": "demonstrated",
+              "Genitive label": "demonstrated"
+            },
+            "paita maksaa 21 euroa": {
+              "Item price": "demonstrated",
+              "Genitive label": "unverified"
+            },
+            "tämä paita maksaa 21 euroa": {
+              "Item price": "demonstrated",
+              "Genitive label": "unverified"
+            },
+            "paidan hinta on 21 €": {
+              "Item price": "demonstrated",
+              "Genitive label": "demonstrated"
+            },
+            "paidan hinta on 12 euroa": {
+              "Item price": "difficulty",
+              "Genitive label": "demonstrated"
+            }
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised choosing clothes, reading labels and writing to a shop."
+      },
+      "objective": "Compare three labels with a set budget and report a price."
+    },
+    {
+      "id": "lesson.fi-ext-shopping.write-an-order",
+      "title": "Ask about an order or exchange",
+      "revision": 1,
+      "minutes": [
+        14,
+        14
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-shopping.compare-item-labels"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-shopping.practical-shop-request",
+          "required": true,
+          "kind": "grammar_explanation",
+          "linked": [
+            "grammar.fi-ext-shopping.practical-shop-request"
+          ],
+          "encounters": [
+            "grammar.fi-ext-shopping.practical-shop-request"
+          ],
+          "blocks": [
+            {
+              "id": "heading",
+              "kind": "heading",
+              "text": "Fitting and exchanging"
+            },
+            {
+              "id": "request-frames",
+              "kind": "text",
+              "text": "After voinko, use the base form: sovittaa asks to try something on, vaihtaa asks for an exchange. Palauttaa is a return. Keep tätä takkia and tätä paitaa as useful chunks. Kuitti is the receipt."
+            },
+            {
+              "id": "first-person-stems",
+              "kind": "text",
+              "text": "Compare the base form in a question with the first-person forms sovitan and vaihdan in statements. In vaihdan, ht becomes hd."
+            },
+            {
+              "id": "fitting",
+              "kind": "example",
+              "text": "Voinko sovittaa tätä takkia?",
+              "translation": "May I try on this jacket?"
+            },
+            {
+              "id": "receipt",
+              "kind": "example",
+              "text": "Minulla on kuitti.",
+              "translation": "I have the receipt."
+            }
+          ]
+        },
+        {
+          "id": "step.fi-ext-shopping.shop-request-forms",
+          "required": true,
+          "kind": "vocabulary_intro",
+          "linked": [
+            "vocab.vaihtaa",
+            "vocab.sovittaa",
+            "vocab.palauttaa",
+            "vocab.sopiva",
+            "vocab.kuitti"
+          ],
+          "encounters": [
+            "vocab.vaihtaa",
+            "vocab.sovittaa",
+            "vocab.palauttaa",
+            "vocab.sopiva",
+            "vocab.kuitti"
+          ],
+          "blocks": [
+            {
+              "id": "caption",
+              "kind": "text",
+              "text": "Compare the actions you can ask for and check the receipt word."
+            }
+          ],
+          "promotions": [
+            "vocab.kuitti"
+          ]
+        },
+        {
+          "id": "step.fi-ext-shopping.read-exchange",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-shopping.read-exchange"
+        },
+        {
+          "id": "step.fi-ext-shopping.build-fitting-request",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-shopping.build-fitting-request"
+        },
+        {
+          "id": "step.fi-ext-shopping.build-exchange-request",
+          "required": true,
+          "kind": "exercise",
+          "exerciseId": "ex.fi-ext-shopping.build-exchange-request"
+        },
+        {
+          "id": "step.fi-ext-shopping.shop-reply",
+          "required": true,
+          "kind": "checkpoint",
+          "heading": "Ask about an order or exchange",
+          "instruction": "Read the shop's reply after asking your question.",
+          "linked": [],
+          "children": [
+            "ex.fi-ext-shopping.ask-fresh-fitting",
+            "ex.fi-ext-shopping.interpret-shop-reply"
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-shopping.read-exchange",
+          "lessonId": "lesson.fi-ext-shopping.write-an-order",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "read and choose",
+          "prompt": "What does Aino want from the shop?",
+          "stimulus": "Aino: Hei! Minulla on punainen paita ja kuitti. Paita on kokoa S. Tarvitsen koon M. Voinko vaihtaa paidan? En halua palauttaa sitä.\nMyyjä: Hei Aino! Koko M on vielä kaupassa. Voit tulla tänään kello neljä. Ota paita ja kuitti mukaan.\nAino: Kiitos, tulen neljältä.",
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "accepted": [
+            "exchange"
+          ],
+          "choices": [
+            {
+              "id": "exchange",
+              "text": "Vaihto"
+            },
+            {
+              "id": "return",
+              "text": "Palautus"
+            }
+          ],
+          "feedback": {
+            "correct": "Aino wants a different size of the shirt and has the receipt.",
+            "notSure": "Aino wants a different size of the shirt and has the receipt.",
+            "specific": {
+              "return": "Aino wants a different size of the shirt and has the receipt."
+            },
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-shopping.build-fitting-request",
+          "lessonId": "lesson.fi-ext-shopping.write-an-order",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided construction",
+          "prompt": "Build a fitting request for the supplied jacket phrase.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "Voinko"
+            },
+            {
+              "id": "tile-2",
+              "text": "sovittaa"
+            },
+            {
+              "id": "tile-3",
+              "text": "sovitan"
+            },
+            {
+              "id": "tile-4",
+              "text": "tätä takkia"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-1",
+              "tile-2",
+              "tile-4"
+            ]
+          ],
+          "accepted": [
+            "Voinko sovittaa tätä takkia"
+          ],
+          "feedback": {
+            "correct": "The question uses the base form sovittaa after voinko.",
+            "notSure": "The question uses the base form sovittaa after voinko.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-shopping.build-exchange-request",
+          "lessonId": "lesson.fi-ext-shopping.write-an-order",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided construction",
+          "prompt": "Ask to exchange the garment. Use the supplied phrase tätä takkia.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "tokens": [
+            {
+              "id": "tile-1",
+              "text": "Voinko"
+            },
+            {
+              "id": "tile-2",
+              "text": "vaihtaa"
+            },
+            {
+              "id": "tile-3",
+              "text": "vaihdan"
+            },
+            {
+              "id": "tile-4",
+              "text": "tätä takkia"
+            }
+          ],
+          "sequences": [
+            [
+              "tile-1",
+              "tile-2",
+              "tile-4"
+            ]
+          ],
+          "accepted": [
+            "Voinko vaihtaa tätä takkia"
+          ],
+          "feedback": {
+            "correct": "Vaihtaa is the base form used after voinko in the exchange request.",
+            "notSure": "Vaihtaa is the base form used after voinko in the exchange request.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-shopping.ask-fresh-fitting",
+          "lessonId": "lesson.fi-ext-shopping.write-an-order",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent writing",
+          "prompt": "Ask the shop if you may try on the shirt. Use the supplied phrase tätä paitaa.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "accepted": [
+            "Voinko sovittaa tätä paitaa?",
+            "Saanko sovittaa tätä paitaa?",
+            "Voisinko sovittaa tätä paitaa?"
+          ],
+          "feedback": {
+            "correct": "Your question asks to try on the shirt. The supplied item phrase is outside the form score.",
+            "notSure": "Your question asks to try on the shirt. The supplied item phrase is outside the form score.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-shopping.interpret-shop-reply",
+          "lessonId": "lesson.fi-ext-shopping.write-an-order",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "read and choose",
+          "prompt": "When can you try it on?",
+          "stimulus": "Myyjä: Tänään en ehdi. Tule huomenna kello kolme. Paita on täällä.",
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "accepted": [
+            "tomorrow"
+          ],
+          "choices": [
+            {
+              "id": "today",
+              "text": "Tänään kello kolme"
+            },
+            {
+              "id": "tomorrow",
+              "text": "Huomenna kello kolme"
+            }
+          ],
+          "feedback": {
+            "correct": "The shop proposes tomorrow at three.",
+            "notSure": "The shop proposes tomorrow at three.",
+            "specific": {
+              "today": "The shop proposes tomorrow at three."
+            },
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised choosing clothes, reading labels and writing to a shop."
+      },
+      "objective": "Use a short Finnish request to ask to try on or exchange an item."
+    },
+    {
+      "id": "lesson.fi-ext-shopping.make-a-shop-choice",
+      "title": "Choose an item and contact the shop",
+      "revision": 1,
+      "minutes": [
+        15,
+        15
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-shopping.write-an-order"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-shopping.shopping-checkpoint",
+          "required": true,
+          "kind": "checkpoint",
+          "heading": "Choose an item and contact the shop",
+          "instruction": "Read both cards, then write to the shop. The last task uses a separate stock notice.",
+          "linked": [],
+          "children": [
+            "ex.fi-ext-shopping.primary-choose",
+            "ex.fi-ext-shopping.primary-request",
+            "ex.fi-ext-shopping.primary-stock"
+          ],
+          "routes": {
+            "alternateInPractice": true,
+            "primary": {
+              "id": "fi-shopping-primary",
+              "label": "Red shirt"
+            },
+            "parallel": {
+              "id": "fi-shopping-parallel",
+              "label": "Blue jacket"
+            }
+          },
+          "parallel": [
+            "ex.fi-ext-shopping.parallel-choose",
+            "ex.fi-ext-shopping.parallel-request",
+            "ex.fi-ext-shopping.parallel-stock"
+          ],
+          "visitorRepairs": {
+            "ex.fi-ext-shopping.primary-request": {
+              "selectionId": "ex.fi-ext-shopping.primary-choose",
+              "person": "B",
+              "correction": "Continue with B: the red shirt in size M for 22 euros."
+            },
+            "ex.fi-ext-shopping.parallel-request": {
+              "selectionId": "ex.fi-ext-shopping.parallel-choose",
+              "person": "A",
+              "correction": "Continue with A: the blue jacket in size L for 32 euros."
+            }
+          }
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-shopping.primary-choose",
+          "lessonId": "lesson.fi-ext-shopping.make-a-shop-choice",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "read and choose",
+          "prompt": "Select the listing that fits the shopper.",
+          "stimulus": "Tarvitsen punaisen paidan kokoa M. Minulla on 25 euroa.\nA: Punainen paita, koko S, 19 €. Saatavilla.\nB: Punainen paita, koko M, 22 €. Saatavilla.",
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "accepted": [
+            "b"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "A"
+            },
+            {
+              "id": "b",
+              "text": "B"
+            }
+          ],
+          "feedback": {
+            "correct": "B has size M and costs 22 euros. A costs 19 euros and is within budget, but has size S.",
+            "notSure": "B has size M and costs 22 euros. A costs 19 euros and is within budget, but has size S.",
+            "specific": {
+              "a": "B has size M and costs 22 euros. A costs 19 euros and is within budget, but has size S."
+            },
+            "other": "This response does not match a checked answer. Compare it with the example."
+          },
+          "capability": "choose",
+          "capabilityDimension": "Fit",
+          "dimensionsByAnswer": {
+            "a": {
+              "Fit": "difficulty",
+              "Price": "demonstrated"
+            },
+            "b": {
+              "Fit": "demonstrated",
+              "Price": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.fi-ext-shopping.primary-request",
+          "lessonId": "lesson.fi-ext-shopping.make-a-shop-choice",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent writing",
+          "prompt": "Ask to try it on in Finnish. Use tätä paitaa. State the size on a second line.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "dimensionSupport": [
+            {
+              "exerciseId": "ex.fi-ext-shopping.primary-choose",
+              "dimensions": [
+                "Size"
+              ]
+            }
+          ],
+          "accepted": [
+            "Voinko sovittaa tätä paitaa?\nKoko M."
+          ],
+          "lineCount": 2,
+          "lineKeys": [
+            [
+              "Voinko sovittaa tätä paitaa?",
+              "Voinko tätä paitaa sovittaa?",
+              "Saanko sovittaa tätä paitaa?",
+              "Saanko tätä paitaa sovittaa?",
+              "Voisinko sovittaa tätä paitaa?",
+              "Voisinko tätä paitaa sovittaa?"
+            ],
+            [
+              "Koko M.",
+              "M",
+              "Kokoa M.",
+              "M-koko."
+            ]
+          ],
+          "lineEvidence": [
+            {
+              "voinko sovittaa tätä paitaa": {
+                "Request": "demonstrated",
+                "Garment": "demonstrated"
+              },
+              "voinko tätä paitaa sovittaa": {
+                "Request": "demonstrated",
+                "Garment": "demonstrated"
+              },
+              "saanko sovittaa tätä paitaa": {
+                "Request": "demonstrated",
+                "Garment": "demonstrated"
+              },
+              "saanko tätä paitaa sovittaa": {
+                "Request": "demonstrated",
+                "Garment": "demonstrated"
+              },
+              "voisinko sovittaa tätä paitaa": {
+                "Request": "demonstrated",
+                "Garment": "demonstrated"
+              },
+              "voisinko tätä paitaa sovittaa": {
+                "Request": "demonstrated",
+                "Garment": "demonstrated"
+              },
+              "haluan sovittaa tätä paitaa": {
+                "Request": "difficulty",
+                "Garment": "demonstrated"
+              },
+              "voinko sovittaa tätä takkia": {
+                "Request": "demonstrated",
+                "Garment": "difficulty"
+              },
+              "voinko tätä takkia sovittaa": {
+                "Request": "demonstrated",
+                "Garment": "difficulty"
+              },
+              "saanko sovittaa tätä takkia": {
+                "Request": "demonstrated",
+                "Garment": "difficulty"
+              },
+              "saanko tätä takkia sovittaa": {
+                "Request": "demonstrated",
+                "Garment": "difficulty"
+              },
+              "voisinko sovittaa tätä takkia": {
+                "Request": "demonstrated",
+                "Garment": "difficulty"
+              },
+              "voisinko tätä takkia sovittaa": {
+                "Request": "demonstrated",
+                "Garment": "difficulty"
+              },
+              "haluan sovittaa tätä takkia": {
+                "Request": "difficulty",
+                "Garment": "difficulty"
+              }
+            },
+            {
+              "koko s": {
+                "Size": "difficulty"
+              },
+              "s": {
+                "Size": "difficulty"
+              },
+              "kokoa s": {
+                "Size": "difficulty"
+              },
+              "s-koko": {
+                "Size": "difficulty"
+              },
+              "koko m": {
+                "Size": "demonstrated"
+              },
+              "m": {
+                "Size": "demonstrated"
+              },
+              "kokoa m": {
+                "Size": "demonstrated"
+              },
+              "m-koko": {
+                "Size": "demonstrated"
+              },
+              "koko l": {
+                "Size": "difficulty"
+              },
+              "l": {
+                "Size": "difficulty"
+              },
+              "kokoa l": {
+                "Size": "difficulty"
+              },
+              "l-koko": {
+                "Size": "difficulty"
+              }
+            }
+          ],
+          "capability": "request",
+          "capabilityDimension": "Request",
+          "providedDimensions": [
+            "Garment"
+          ],
+          "feedback": {
+            "correct": "The first line asks to try on the shirt. The second identifies size M.",
+            "notSure": "The first line asks to try on the shirt. The second identifies size M.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-shopping.primary-stock",
+          "lessonId": "lesson.fi-ext-shopping.make-a-shop-choice",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent writing",
+          "prompt": "A different notice has a missing noun group. Write it before ovat loppu.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [
+            "vocab.punainen",
+            "vocab.paita"
+          ],
+          "scored": [
+            "vocab.punainen",
+            "vocab.paita"
+          ],
+          "reviewCandidate": false,
+          "cue": {
+            "language": "en",
+            "text": "The red shirts."
+          },
+          "accepted": [
+            "Punaiset paidat"
+          ],
+          "targetForms": {
+            "vocab.punainen": "punaiset",
+            "vocab.paita": "paidat"
+          },
+          "targetDimensions": {
+            "vocab.punainen": "Agreement",
+            "vocab.paita": "Plural noun"
+          },
+          "capability": "stock",
+          "capabilityDimension": "Plural noun",
+          "dimensionsByAnswer": {
+            "punaiset paidat": {
+              "Agreement": "demonstrated",
+              "Plural noun": "demonstrated"
+            },
+            "punaiset paitaa": {
+              "Agreement": "demonstrated",
+              "Plural noun": "difficulty"
+            },
+            "punainen paidat": {
+              "Agreement": "difficulty",
+              "Plural noun": "demonstrated"
+            },
+            "punainen paitaa": {
+              "Agreement": "difficulty",
+              "Plural noun": "difficulty"
+            }
+          },
+          "feedback": {
+            "correct": "Punaiset and paidat are the plural forms needed here.",
+            "notSure": "Punaiset and paidat are the plural forms needed here.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example.",
+            "near": {
+              "punaiset paitaa": "The adjective is plural. Use the plural noun for the known set."
+            }
+          }
+        },
+        {
+          "id": "ex.fi-ext-shopping.parallel-choose",
+          "lessonId": "lesson.fi-ext-shopping.make-a-shop-choice",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "read and choose",
+          "prompt": "Select the listing that fits the shopper.",
+          "stimulus": "Tarvitsen sinisen takin kokoa L. Minulla on 35 euroa.\nA: Sininen takki, koko L, 32 €. Saatavilla.\nB: Sininen takki, koko M, 28 €. Saatavilla.",
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "accepted": [
+            "a"
+          ],
+          "choices": [
+            {
+              "id": "a",
+              "text": "A"
+            },
+            {
+              "id": "b",
+              "text": "B"
+            }
+          ],
+          "feedback": {
+            "correct": "A has size L and costs 32 euros. B costs 28 euros and is within budget, but has size M.",
+            "notSure": "A has size L and costs 32 euros. B costs 28 euros and is within budget, but has size M.",
+            "specific": {
+              "b": "A has size L and costs 32 euros. B costs 28 euros and is within budget, but has size M."
+            },
+            "other": "This response does not match a checked answer. Compare it with the example."
+          },
+          "capability": "choose",
+          "capabilityDimension": "Fit",
+          "dimensionsByAnswer": {
+            "a": {
+              "Fit": "demonstrated",
+              "Price": "demonstrated"
+            },
+            "b": {
+              "Fit": "difficulty",
+              "Price": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.fi-ext-shopping.parallel-request",
+          "lessonId": "lesson.fi-ext-shopping.make-a-shop-choice",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent writing",
+          "prompt": "Ask to try it on in Finnish. Use tätä takkia. State the size on a second line.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "dimensionSupport": [
+            {
+              "exerciseId": "ex.fi-ext-shopping.parallel-choose",
+              "dimensions": [
+                "Size"
+              ]
+            }
+          ],
+          "accepted": [
+            "Voinko sovittaa tätä takkia?\nKoko L."
+          ],
+          "lineCount": 2,
+          "lineKeys": [
+            [
+              "Voinko sovittaa tätä takkia?",
+              "Voinko tätä takkia sovittaa?",
+              "Saanko sovittaa tätä takkia?",
+              "Saanko tätä takkia sovittaa?",
+              "Voisinko sovittaa tätä takkia?",
+              "Voisinko tätä takkia sovittaa?"
+            ],
+            [
+              "Koko L.",
+              "L",
+              "Kokoa L.",
+              "L-koko."
+            ]
+          ],
+          "lineEvidence": [
+            {
+              "voinko sovittaa tätä paitaa": {
+                "Request": "demonstrated",
+                "Garment": "difficulty"
+              },
+              "voinko tätä paitaa sovittaa": {
+                "Request": "demonstrated",
+                "Garment": "difficulty"
+              },
+              "saanko sovittaa tätä paitaa": {
+                "Request": "demonstrated",
+                "Garment": "difficulty"
+              },
+              "saanko tätä paitaa sovittaa": {
+                "Request": "demonstrated",
+                "Garment": "difficulty"
+              },
+              "voisinko sovittaa tätä paitaa": {
+                "Request": "demonstrated",
+                "Garment": "difficulty"
+              },
+              "voisinko tätä paitaa sovittaa": {
+                "Request": "demonstrated",
+                "Garment": "difficulty"
+              },
+              "haluan sovittaa tätä paitaa": {
+                "Request": "difficulty",
+                "Garment": "difficulty"
+              },
+              "voinko sovittaa tätä takkia": {
+                "Request": "demonstrated",
+                "Garment": "demonstrated"
+              },
+              "voinko tätä takkia sovittaa": {
+                "Request": "demonstrated",
+                "Garment": "demonstrated"
+              },
+              "saanko sovittaa tätä takkia": {
+                "Request": "demonstrated",
+                "Garment": "demonstrated"
+              },
+              "saanko tätä takkia sovittaa": {
+                "Request": "demonstrated",
+                "Garment": "demonstrated"
+              },
+              "voisinko sovittaa tätä takkia": {
+                "Request": "demonstrated",
+                "Garment": "demonstrated"
+              },
+              "voisinko tätä takkia sovittaa": {
+                "Request": "demonstrated",
+                "Garment": "demonstrated"
+              },
+              "haluan sovittaa tätä takkia": {
+                "Request": "difficulty",
+                "Garment": "demonstrated"
+              }
+            },
+            {
+              "koko s": {
+                "Size": "difficulty"
+              },
+              "s": {
+                "Size": "difficulty"
+              },
+              "kokoa s": {
+                "Size": "difficulty"
+              },
+              "s-koko": {
+                "Size": "difficulty"
+              },
+              "koko m": {
+                "Size": "difficulty"
+              },
+              "m": {
+                "Size": "difficulty"
+              },
+              "kokoa m": {
+                "Size": "difficulty"
+              },
+              "m-koko": {
+                "Size": "difficulty"
+              },
+              "koko l": {
+                "Size": "demonstrated"
+              },
+              "l": {
+                "Size": "demonstrated"
+              },
+              "kokoa l": {
+                "Size": "demonstrated"
+              },
+              "l-koko": {
+                "Size": "demonstrated"
+              }
+            }
+          ],
+          "capability": "request",
+          "capabilityDimension": "Request",
+          "providedDimensions": [
+            "Garment"
+          ],
+          "feedback": {
+            "correct": "The first line asks to try on the jacket. The second identifies size L.",
+            "notSure": "The first line asks to try on the jacket. The second identifies size L.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example."
+          }
+        },
+        {
+          "id": "ex.fi-ext-shopping.parallel-stock",
+          "lessonId": "lesson.fi-ext-shopping.make-a-shop-choice",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent writing",
+          "prompt": "A different notice has a missing noun group. Write it before ovat loppu.",
+          "stimulus": null,
+          "hint": null,
+          "linked": [
+            "vocab.punainen",
+            "vocab.takki"
+          ],
+          "scored": [
+            "vocab.punainen",
+            "vocab.takki"
+          ],
+          "reviewCandidate": false,
+          "cue": {
+            "language": "en",
+            "text": "The red jackets."
+          },
+          "accepted": [
+            "Punaiset takit"
+          ],
+          "targetForms": {
+            "vocab.punainen": "punaiset",
+            "vocab.takki": "takit"
+          },
+          "targetDimensions": {
+            "vocab.punainen": "Agreement",
+            "vocab.takki": "Plural noun"
+          },
+          "capability": "stock",
+          "capabilityDimension": "Plural noun",
+          "dimensionsByAnswer": {
+            "punaiset takit": {
+              "Agreement": "demonstrated",
+              "Plural noun": "demonstrated"
+            },
+            "punaiset takkia": {
+              "Agreement": "demonstrated",
+              "Plural noun": "difficulty"
+            },
+            "punainen takit": {
+              "Agreement": "difficulty",
+              "Plural noun": "demonstrated"
+            },
+            "punainen takkia": {
+              "Agreement": "difficulty",
+              "Plural noun": "difficulty"
+            }
+          },
+          "feedback": {
+            "correct": "Punaiset and takit are the plural forms needed here.",
+            "notSure": "Punaiset and takit are the plural forms needed here.",
+            "specific": {},
+            "other": "This response does not match a checked answer. Compare it with the example.",
+            "near": {
+              "punainen takit": "The noun is plural. Put the adjective in the plural too."
+            }
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised choosing clothes, reading labels and writing to a shop."
+      },
+      "objective": "Choose the available size within budget, ask to try it on and write a separate stock phrase."
+    }
+  ],
+  "reviewBank": [],
+  "participation": {},
+  "completion": {
+    "heading": "Shopping and belongings",
+    "body": "You practised choosing clothes, reading labels and writing to a shop."
+  }
+}
