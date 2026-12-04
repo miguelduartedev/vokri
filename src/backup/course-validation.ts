@@ -1,3 +1,4 @@
+import { finnishExtensionExit } from '../domain/course/extension';
 import { z } from 'zod';
 import { canResumeLesson, introductionForms, resolveLesson } from '../domain/course';
 import {
@@ -81,6 +82,8 @@ export function inspectCourse(db: Reader) {
     const station = currentStep?.kind === 'checkpoint' && currentStep.station;
     const final = station ? currentStep : lesson.steps.at(-1);
     const alternate = !station && parallelRoute(final, cp.variant);
+    if (cp.practice && lesson.id === finnishExtensionExit.lessonId)
+      check(finnishExtensionExit.stations.some((id) => id === cp.stepId));
     if (cp.practice)
       check(
         cp.version === 2 &&

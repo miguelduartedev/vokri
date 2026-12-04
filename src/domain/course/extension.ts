@@ -1,3 +1,4 @@
+import finnishReport from '../../i18n/course/finnish/extension/report.json';
 import type { LearningLanguage } from '../languages';
 import type { WritingSample } from './foundations';
 
@@ -26,18 +27,40 @@ export const extensionSamples: WritingSample[] = [
   { turn: 'extension-time-first', task: 'Start a sentence with the time and put the verb next', dimension: 'Time first' },
 ];
 
+export const finnishExtensionExit = {
+  lessonId: 'lesson.fi-ext-arrangements.complete-an-everyday-arrangement',
+  opener: 'step.fi-ext-arrangements.exit.opener',
+  stations: [
+    'step.fi-ext-arrangements.exit.choose',
+    'step.fi-ext-arrangements.exit.ask',
+    'step.fi-ext-arrangements.exit.confirm',
+  ],
+} as const;
+
+export { finnishReport };
+
+type ExtensionSample = WritingSample & { id?: string };
+
 type ExtensionStage = {
   title: string;
   units: number;
   lessons: number;
   assessment?: {
     exit: { lessonId: string; opener: string; stations: readonly string[] };
-    samples: WritingSample[];
+    samples: ExtensionSample[];
   };
 };
 
 export const extensionStages: Record<LearningLanguage, ExtensionStage> = {
-  fi: { title: 'A1 Extension — Everyday Finnish', units: 8, lessons: 40 },
+  fi: {
+    title: 'A1 Extension — Everyday Finnish',
+    units: 8,
+    lessons: 40,
+    assessment: {
+      exit: finnishExtensionExit,
+      samples: finnishReport.samples.map(({ id, turn, dimension, task }) => ({ id, turn, dimension, task: task.en })),
+    },
+  },
   sv: {
     title: 'A1 Extension — Everyday Swedish',
     units: extensionExit.units,

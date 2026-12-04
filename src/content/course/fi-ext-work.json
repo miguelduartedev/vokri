@@ -1,0 +1,2332 @@
+{
+  "language": "fi",
+  "courseId": "course.fi",
+  "stageId": "stage.a1-everyday",
+  "unitId": "unit.fi-ext-work",
+  "unitTitle": "Work and professions",
+  "source": {
+    "manuscript": "docs/curriculum/authoring/finnish-extension/unit-15-fi-ext-work-complete-specification.md",
+    "manuscriptRevision": "1.0-authoring",
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri manuscript. Curriculum owner approval for personal use is recorded in the handoff."
+  },
+  "vocabulary": [
+    {
+      "languageId": "fi",
+      "wordId": "vocab.vuoro",
+      "form": "vuoro",
+      "sense": "work shift in a schedule",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "vuoro",
+          "sense": "work shift in a schedule",
+          "stepId": "step.fi-ext-work.read-a-shift-board.words-and-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.tauko",
+      "form": "tauko",
+      "sense": "break in a schedule",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "tauko",
+          "sense": "break in a schedule",
+          "stepId": "step.fi-ext-work.read-a-shift-board.words-and-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.toimisto",
+      "form": "toimisto",
+      "sense": "office workplace and static location",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "toimisto",
+          "sense": "office workplace and static location",
+          "stepId": "step.fi-ext-work.read-a-shift-board.words-and-forms",
+          "role": "production"
+        },
+        {
+          "form": "toimistossa",
+          "sense": "office workplace and static location",
+          "stepId": "step.fi-ext-work.read-a-shift-board.words-and-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.työntekijä",
+      "form": "työntekijä",
+      "sense": "employee on a board",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "työntekijä",
+          "sense": "employee on a board",
+          "stepId": "step.fi-ext-work.read-a-shift-board.words-and-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.asiakas",
+      "form": "asiakas",
+      "sense": "customer on a shift notice",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "asiakas",
+          "sense": "customer on a shift notice",
+          "stepId": "step.fi-ext-work.read-a-shift-board.words-and-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.aikataulu",
+      "form": "aikataulu",
+      "sense": "schedule label",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "aikataulu",
+          "sense": "schedule label",
+          "stepId": "step.fi-ext-work.read-a-shift-board.words-and-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.antaa",
+      "form": "antaa",
+      "sense": "give a concrete item to someone",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "antaa",
+          "sense": "give a concrete item to someone",
+          "stepId": "step.fi-ext-work.ask-who-it-is-for.words-and-forms",
+          "role": "production"
+        },
+        {
+          "form": "annan",
+          "sense": "give a concrete item to someone",
+          "stepId": "step.fi-ext-work.ask-who-it-is-for.words-and-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.viesti",
+      "form": "viesti",
+      "sense": "message as a concrete item, with viestin first in a supplied frame",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "viesti",
+          "sense": "message as a concrete item, with viestin first in a supplied frame",
+          "stepId": "step.fi-ext-work.ask-who-it-is-for.words-and-forms",
+          "role": "production"
+        },
+        {
+          "form": "viestin",
+          "sense": "message as a concrete item, with viestin first in a supplied frame",
+          "stepId": "step.fi-ext-work.ask-who-it-is-for.words-and-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.paketti",
+      "form": "paketti",
+      "sense": "parcel as a concrete item",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "paketti",
+          "sense": "parcel as a concrete item",
+          "stepId": "step.fi-ext-work.ask-who-it-is-for.words-and-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.ammatti",
+      "form": "ammatti",
+      "sense": "profession on a short profile",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "ammatti",
+          "sense": "profession on a short profile",
+          "stepId": "step.fi-ext-work.ask-who-it-is-for.words-and-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.lähettää",
+      "form": "lähettää",
+      "sense": "send a message in present or past",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "lähettää",
+          "sense": "send a message in present or past",
+          "stepId": "step.fi-ext-work.say-who-it-is-from.words-and-forms",
+          "role": "production"
+        },
+        {
+          "form": "lähetän",
+          "sense": "send a message in present or past",
+          "stepId": "step.fi-ext-work.say-who-it-is-from.words-and-forms",
+          "role": "production"
+        },
+        {
+          "form": "lähetti",
+          "sense": "send a message in present or past",
+          "stepId": "step.fi-ext-work.say-who-it-is-from.words-and-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.pomo",
+      "form": "pomo",
+      "sense": "boss in an informal workplace message",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "pomo",
+          "sense": "boss in an informal workplace message",
+          "stepId": "step.fi-ext-work.say-who-it-is-from.words-and-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kokous",
+      "form": "kokous",
+      "sense": "meeting on a work schedule",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "kokous",
+          "sense": "meeting on a work schedule",
+          "stepId": "step.fi-ext-work.say-who-it-is-from.words-and-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.ehtiä",
+      "form": "ehtiä",
+      "sense": "have time to do an action",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "ehtiä",
+          "sense": "have time to do an action",
+          "stepId": "step.fi-ext-work.write-a-shift-message.words-and-forms",
+          "role": "production"
+        },
+        {
+          "form": "ehdin",
+          "sense": "have time to do an action",
+          "stepId": "step.fi-ext-work.write-a-shift-message.words-and-forms",
+          "role": "production"
+        },
+        {
+          "form": "en ehdi",
+          "sense": "have time to do an action",
+          "stepId": "step.fi-ext-work.write-a-shift-message.words-and-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.muutos",
+      "form": "muutos",
+      "sense": "change to a schedule",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "muutos",
+          "sense": "change to a schedule",
+          "stepId": "step.fi-ext-work.write-a-shift-message.words-and-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.lista",
+      "form": "lista",
+      "sense": "list of tasks in a handover",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "lista",
+          "sense": "list of tasks in a handover",
+          "stepId": "step.fi-ext-work.write-a-shift-message.words-and-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.vastaanottaa",
+      "form": "vastaanottaa",
+      "sense": "receive as a formal notice verb",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "vastaanottaa",
+          "sense": "receive as a formal notice verb",
+          "stepId": "step.fi-ext-work.write-a-shift-message.words-and-forms",
+          "role": "recognition"
+        }
+      ]
+    }
+  ],
+  "reuseVocabulary": [
+    "vocab.kuka",
+    "vocab.mina",
+    "vocab.sina",
+    "vocab.han",
+    "vocab.avain",
+    "vocab.saada",
+    "vocab.vaihtaa"
+  ],
+  "teachingFormExtensions": {
+    "vocab.kuka": [
+      {
+        "form": "kenelle",
+        "sense": "ask who will receive an item",
+        "stepId": "step.fi-ext-work.ask-who-it-is-for.words-and-forms",
+        "role": "production"
+      },
+      {
+        "form": "keneltä",
+        "sense": "ask who gave or sent an item",
+        "stepId": "step.fi-ext-work.say-who-it-is-from.words-and-forms",
+        "role": "production"
+      }
+    ],
+    "vocab.mina": [
+      {
+        "form": "minulle",
+        "sense": "to me as recipient",
+        "stepId": "step.fi-ext-work.ask-who-it-is-for.words-and-forms",
+        "role": "production"
+      },
+      {
+        "form": "minulta",
+        "sense": "from me as giver or sender",
+        "stepId": "step.fi-ext-work.say-who-it-is-from.words-and-forms",
+        "role": "production"
+      }
+    ],
+    "vocab.sina": [
+      {
+        "form": "sinulle",
+        "sense": "to you as recipient",
+        "stepId": "step.fi-ext-work.ask-who-it-is-for.words-and-forms",
+        "role": "production"
+      },
+      {
+        "form": "sinulta",
+        "sense": "from you as giver or sender",
+        "stepId": "step.fi-ext-work.say-who-it-is-from.words-and-forms",
+        "role": "production"
+      }
+    ],
+    "vocab.han": [
+      {
+        "form": "hänelle",
+        "sense": "to them singular as recipient",
+        "stepId": "step.fi-ext-work.ask-who-it-is-for.words-and-forms",
+        "role": "production"
+      },
+      {
+        "form": "häneltä",
+        "sense": "from them singular as giver or sender",
+        "stepId": "step.fi-ext-work.say-who-it-is-from.words-and-forms",
+        "role": "production"
+      }
+    ],
+    "vocab.avain": [
+      {
+        "form": "avaimen",
+        "sense": "key as a given item, initially in Annan avaimen …",
+        "stepId": "step.fi-ext-work.ask-who-it-is-for.words-and-forms",
+        "role": "production"
+      }
+    ],
+    "vocab.saada": [
+      {
+        "form": "saada",
+        "sense": "receive a tangible item or message",
+        "stepId": "step.fi-ext-work.say-who-it-is-from.words-and-forms",
+        "role": "production"
+      },
+      {
+        "form": "saan",
+        "sense": "receive a tangible item or message",
+        "stepId": "step.fi-ext-work.say-who-it-is-from.words-and-forms",
+        "role": "production"
+      },
+      {
+        "form": "sain",
+        "sense": "receive a tangible item or message",
+        "stepId": "step.fi-ext-work.say-who-it-is-from.words-and-forms",
+        "role": "production"
+      }
+    ],
+    "vocab.vaihtaa": [
+      {
+        "form": "vaihtaa vuoroa",
+        "sense": "swap shifts rather than exchange an item",
+        "stepId": "step.fi-ext-work.write-a-shift-message.words-and-forms",
+        "role": "production"
+      }
+    ]
+  },
+  "phrases": [],
+  "reusePhrases": [],
+  "concepts": [
+    {
+      "id": "grammar.fi-ext-work.read-a-shift-board",
+      "expression": "vuoro alkaa · vuoro loppuu · tauko",
+      "english": "Look for the date, workplace and hours on the shift board. A line with alkaa gives the start. Loppuu gives the end. A tauko is a break within that shift. A suggested time in a chat does not change the board by itself.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.fi-ext-work.ask-who-it-is-for",
+      "expression": "kenelle · minulle · sinulle · hänelle",
+      "english": "Kenelle asks about the recipient. Minulle means the person speaking, sinulle the person addressed and hänelle another person already identified. Learn Annan avaimen … and Annan viestin … as whole openings here. Avaimen and viestin name the item.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.fi-ext-work.say-who-it-is-from",
+      "expression": "keneltä · minulta · sinulta · häneltä",
+      "english": "Keneltä asks who an item came from. Minulta, sinulta and häneltä mark the source. Compare sinulle when the item goes to the reader. Saan describes receiving in the present; sain is the past form in Sain viestin. Sait is supplied in the question frame.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.fi-ext-work.write-a-shift-message",
+      "expression": "ehdin · en ehdi · vaihtaa vuoroa",
+      "english": "Use ehdin before a familiar infinitive when you have time. In en ehdi, en marks the negative. Use vaihtaa vuoroa to ask about swapping a shift; the same verb had an exchange sense in the shop. A request still needs an answer.",
+      "role": "recognition"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson.fi-ext-work.read-a-shift-board",
+      "revision": 1,
+      "title": "Read a workplace schedule",
+      "objective": "Distinguish a scheduled shift from a colleague’s suggestion.",
+      "minutes": [
+        14,
+        14
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-visits.settle-a-visit"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-work.read-a-shift-board.words-and-forms",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "word-vuoro-vuoro",
+              "kind": "example",
+              "text": "vuoro",
+              "translation": "work shift in a schedule"
+            },
+            {
+              "id": "word-tauko-tauko",
+              "kind": "example",
+              "text": "tauko",
+              "translation": "break in a schedule"
+            },
+            {
+              "id": "word-toimisto-toimisto",
+              "kind": "example",
+              "text": "toimisto",
+              "translation": "office"
+            },
+            {
+              "id": "word-toimisto-toimistossa",
+              "kind": "example",
+              "text": "toimistossa",
+              "translation": "at the office"
+            },
+            {
+              "id": "word-työntekijä-työntekijä",
+              "kind": "example",
+              "text": "työntekijä",
+              "translation": "employee on a board"
+            },
+            {
+              "id": "word-asiakas-asiakas",
+              "kind": "example",
+              "text": "asiakas",
+              "translation": "customer on a shift notice"
+            },
+            {
+              "id": "word-aikataulu-aikataulu",
+              "kind": "example",
+              "text": "aikataulu",
+              "translation": "schedule label"
+            }
+          ],
+          "linked": [
+            "vocab.vuoro",
+            "vocab.tauko",
+            "vocab.toimisto",
+            "vocab.työntekijä",
+            "vocab.asiakas",
+            "vocab.aikataulu"
+          ],
+          "encounters": [
+            "vocab.vuoro",
+            "vocab.tauko",
+            "vocab.toimisto",
+            "vocab.työntekijä",
+            "vocab.asiakas",
+            "vocab.aikataulu"
+          ]
+        },
+        {
+          "id": "step.fi-ext-work.read-a-shift-board.language-in-use",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "contrast",
+              "kind": "text",
+              "text": "Look for the date, workplace and hours on the shift board. A line with alkaa gives the start. Loppuu gives the end. A tauko is a break within that shift. A suggested time in a chat does not change the board by itself."
+            },
+            {
+              "id": "office",
+              "kind": "example",
+              "text": "Olen töissä toimistossa.",
+              "translation": "I’m at work at the office."
+            },
+            {
+              "id": "starts",
+              "kind": "example",
+              "text": "Vuoro alkaa kello yhdeksän.",
+              "translation": "The shift starts at nine."
+            }
+          ],
+          "linked": [
+            "grammar.fi-ext-work.read-a-shift-board"
+          ],
+          "encounters": [
+            "grammar.fi-ext-work.read-a-shift-board"
+          ]
+        },
+        {
+          "id": "step.fi-ext-work.read-a-shift-board.check-confirmed-start",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-work.read-a-shift-board.check-confirmed-start"
+        },
+        {
+          "id": "step.fi-ext-work.read-a-shift-board.identify-break",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-work.read-a-shift-board.identify-break"
+        },
+        {
+          "id": "step.fi-ext-work.read-a-shift-board.report-a-start",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-work.read-a-shift-board.report-a-start"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-work.read-a-shift-board.check-confirmed-start",
+          "lessonId": "lesson.fi-ext-work.read-a-shift-board",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "When does Olli’s confirmed shift begin? Read both the board and the chat.",
+          "stimulus": "Aikataulu, maanantai\nToimisto, Aino: 08.00–12.00. Tauko 10.00.\nToimisto, Olli: 13.00–17.00. Tauko 15.00.\nKauppa, Eeva: 12.00–16.00.\n\nOlli → Aino: Minulla on aamulla kokous. Voinko tulla toimistoon jo kello 12? Odotan vielä vastausta. Nyt listalla lukee kello 13. Olen vapaa kello 12 jälkeen.\nAino → Olli: Tarkistan asian iltapäivällä. Tänään voit lukea ajat listasta. Asiakas tulee toimistoon kello kolme.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "board"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The board still says 13.00. Olli proposed 12.00 but is waiting for a reply.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "proposed": "That time appears in a question in the chat. Find the time still on the board.",
+              "break": "That is the break. Look at the first number on Olli’s shift line."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "proposed",
+              "text": "12.00"
+            },
+            {
+              "id": "board",
+              "text": "13.00"
+            },
+            {
+              "id": "break",
+              "text": "15.00"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-work.read-a-shift-board.identify-break",
+          "lessonId": "lesson.fi-ext-work.read-a-shift-board",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Which time is Aino’s break?",
+          "stimulus": "Aikataulu, maanantai\nToimisto, Aino: 08.00–12.00. Tauko 10.00.\nToimisto, Olli: 13.00–17.00. Tauko 15.00.\nKauppa, Eeva: 12.00–16.00.\n\nOlli → Aino: Minulla on aamulla kokous. Voinko tulla toimistoon jo kello 12? Odotan vielä vastausta. Nyt listalla lukee kello 13. Olen vapaa kello 12 jälkeen.\nAino → Olli: Tarkistan asian iltapäivällä. Tänään voit lukea ajat listasta. Asiakas tulee toimistoon kello kolme.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "pause"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Tauko marks a break during the shift.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "start",
+              "text": "08.00"
+            },
+            {
+              "id": "pause",
+              "text": "10.00"
+            },
+            {
+              "id": "end",
+              "text": "12.00"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-work.read-a-shift-board.report-a-start",
+          "lessonId": "lesson.fi-ext-work.read-a-shift-board",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write a short update about the confirmed shift. “Eeva’s confirmed office shift starts at 11.00.”",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Eevan vuoro toimistossa alkaa kello 11.",
+            "Eevan vuoro toimistossa alkaa kello 11.00.",
+            "Eevan vuoro toimistossa alkaa kello 11:00.",
+            "Eevan vuoro alkaa toimistossa kello 11.",
+            "Eevan vuoro alkaa toimistossa kello 11.00.",
+            "Eevan vuoro alkaa toimistossa kello 11:00.",
+            "Kello 11 alkaa Eevan vuoro toimistossa.",
+            "Kello 11.00 alkaa Eevan vuoro toimistossa.",
+            "Kello 11:00 alkaa Eevan vuoro toimistossa."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You gave the place and the confirmed start.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "cue": {
+            "language": "en",
+            "text": "Eeva’s confirmed office shift starts at 11.00."
+          },
+          "dimensionsByAnswer": {
+            "eevan vuoro toimistossa alkaa kello 11": {
+              "Actor": "demonstrated",
+              "Workplace": "demonstrated",
+              "Start": "demonstrated",
+              "Confirmed": "demonstrated"
+            },
+            "eevan vuoro toimistossa alkaa kello 11 00": {
+              "Actor": "demonstrated",
+              "Workplace": "demonstrated",
+              "Start": "demonstrated",
+              "Confirmed": "demonstrated"
+            },
+            "eevan vuoro toimistossa alkaa kello 11:00": {
+              "Actor": "demonstrated",
+              "Workplace": "demonstrated",
+              "Start": "demonstrated",
+              "Confirmed": "demonstrated"
+            },
+            "eevan vuoro alkaa toimistossa kello 11": {
+              "Actor": "demonstrated",
+              "Workplace": "demonstrated",
+              "Start": "demonstrated",
+              "Confirmed": "demonstrated"
+            },
+            "eevan vuoro alkaa toimistossa kello 11 00": {
+              "Actor": "demonstrated",
+              "Workplace": "demonstrated",
+              "Start": "demonstrated",
+              "Confirmed": "demonstrated"
+            },
+            "eevan vuoro alkaa toimistossa kello 11:00": {
+              "Actor": "demonstrated",
+              "Workplace": "demonstrated",
+              "Start": "demonstrated",
+              "Confirmed": "demonstrated"
+            },
+            "kello 11 alkaa eevan vuoro toimistossa": {
+              "Actor": "demonstrated",
+              "Workplace": "demonstrated",
+              "Start": "demonstrated",
+              "Confirmed": "demonstrated"
+            },
+            "kello 11 00 alkaa eevan vuoro toimistossa": {
+              "Actor": "demonstrated",
+              "Workplace": "demonstrated",
+              "Start": "demonstrated",
+              "Confirmed": "demonstrated"
+            },
+            "kello 11:00 alkaa eevan vuoro toimistossa": {
+              "Actor": "demonstrated",
+              "Workplace": "demonstrated",
+              "Start": "demonstrated",
+              "Confirmed": "demonstrated"
+            },
+            "eevan vuoro alkaa kello 11": {
+              "Actor": "demonstrated",
+              "Start": "demonstrated",
+              "Confirmed": "demonstrated"
+            },
+            "eevan vuoro toimistossa alkaa kello 12": {
+              "Actor": "demonstrated",
+              "Workplace": "demonstrated",
+              "Confirmed": "demonstrated",
+              "Start": "difficulty"
+            },
+            "eevan vuoro toimistossa alkaa ehkä kello 11": {
+              "Actor": "demonstrated",
+              "Workplace": "demonstrated",
+              "Start": "demonstrated",
+              "Confirmed": "difficulty"
+            }
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You checked when a shift begins and whether it is confirmed."
+      }
+    },
+    {
+      "id": "lesson.fi-ext-work.ask-who-it-is-for",
+      "revision": 1,
+      "title": "Ask who gets an item",
+      "objective": "Find the intended recipient and pass on a handover detail.",
+      "minutes": [
+        14,
+        14
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-work.read-a-shift-board"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-work.ask-who-it-is-for.words-and-forms",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "word-antaa-antaa",
+              "kind": "example",
+              "text": "antaa",
+              "translation": "give"
+            },
+            {
+              "id": "word-antaa-annan",
+              "kind": "example",
+              "text": "annan",
+              "translation": "I give"
+            },
+            {
+              "id": "word-viesti-viesti",
+              "kind": "example",
+              "text": "viesti",
+              "translation": "message"
+            },
+            {
+              "id": "word-viesti-viestin",
+              "kind": "example",
+              "text": "viestin",
+              "translation": "the message (in this frame)"
+            },
+            {
+              "id": "word-paketti-paketti",
+              "kind": "example",
+              "text": "paketti",
+              "translation": "parcel as a concrete item"
+            },
+            {
+              "id": "word-ammatti-ammatti",
+              "kind": "example",
+              "text": "ammatti",
+              "translation": "profession on a short profile"
+            },
+            {
+              "id": "word-kuka-kenelle",
+              "kind": "example",
+              "text": "kenelle",
+              "translation": "to whom?"
+            },
+            {
+              "id": "word-mina-minulle",
+              "kind": "example",
+              "text": "minulle",
+              "translation": "to me as recipient"
+            },
+            {
+              "id": "word-sina-sinulle",
+              "kind": "example",
+              "text": "sinulle",
+              "translation": "to you as recipient"
+            },
+            {
+              "id": "word-han-hänelle",
+              "kind": "example",
+              "text": "hänelle",
+              "translation": "to them singular as recipient"
+            },
+            {
+              "id": "word-avain-avaimen",
+              "kind": "example",
+              "text": "avaimen",
+              "translation": "key as a given item, initially in Annan avaimen …"
+            }
+          ],
+          "linked": [
+            "vocab.antaa",
+            "vocab.viesti",
+            "vocab.paketti",
+            "vocab.ammatti",
+            "vocab.kuka",
+            "vocab.mina",
+            "vocab.sina",
+            "vocab.han",
+            "vocab.avain"
+          ],
+          "encounters": [
+            "vocab.antaa",
+            "vocab.viesti",
+            "vocab.paketti",
+            "vocab.ammatti",
+            "vocab.kuka",
+            "vocab.mina",
+            "vocab.sina",
+            "vocab.han",
+            "vocab.avain"
+          ]
+        },
+        {
+          "id": "step.fi-ext-work.ask-who-it-is-for.language-in-use",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "contrast",
+              "kind": "text",
+              "text": "Kenelle asks about the recipient. Minulle means the person speaking, sinulle the person addressed and hänelle another person already identified. Learn Annan avaimen … and Annan viestin … as whole openings here. Avaimen and viestin name the item."
+            },
+            {
+              "id": "ask",
+              "kind": "example",
+              "text": "Kenelle avain on?",
+              "translation": "Who is the key for?"
+            },
+            {
+              "id": "give",
+              "kind": "example",
+              "text": "Annan avaimen sinulle.",
+              "translation": "I’ll give you the key."
+            },
+            {
+              "id": "notice",
+              "kind": "example",
+              "text": "Annan viestin hänelle.",
+              "translation": "I’ll give the message to that person."
+            }
+          ],
+          "linked": [
+            "grammar.fi-ext-work.ask-who-it-is-for"
+          ],
+          "encounters": [
+            "grammar.fi-ext-work.ask-who-it-is-for"
+          ]
+        },
+        {
+          "id": "step.fi-ext-work.ask-who-it-is-for.mulla",
+          "kind": "spoken_note",
+          "required": false,
+          "blocks": [
+            {
+              "id": "heading",
+              "kind": "heading",
+              "text": "A casual way to say what you have"
+            },
+            {
+              "id": "register",
+              "kind": "text",
+              "text": "In casual speech and chat, mulla on can mean the same as minulla on. Use minulla on in these written tasks."
+            },
+            {
+              "id": "key",
+              "kind": "example",
+              "text": "Mulla on avain.",
+              "translation": "I have the key."
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.fi-ext-work.ask-who-it-is-for.read-a-handover",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-work.ask-who-it-is-for.read-a-handover"
+        },
+        {
+          "id": "step.fi-ext-work.ask-who-it-is-for.map-the-recipient",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-work.ask-who-it-is-for.map-the-recipient"
+        },
+        {
+          "id": "step.fi-ext-work.ask-who-it-is-for.ask-about-a-parcel",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-work.ask-who-it-is-for.ask-about-a-parcel"
+        },
+        {
+          "id": "step.fi-ext-work.ask-who-it-is-for.write-a-new-recipient",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-work.ask-who-it-is-for.write-a-new-recipient"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-work.ask-who-it-is-for.read-a-handover",
+          "lessonId": "lesson.fi-ext-work.ask-who-it-is-for",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Who gets the key?",
+          "stimulus": "Eeva → Olli: Hei! Olen töissä toimistossa tänään. Minulla on paketti ja avain. Sami on kaupassa kello kahteen asti. Hän tulee tänne tauolla. Annan paketin hänelle, mutta annan avaimen sinulle.\nOlli → Eeva: Kiitos! Olen toimistossa kello kolme. Voinko tulla ovelle?\nEeva → Olli: Joo, odotan siellä. Minulla on myös viesti Samille. Annan sen hänelle, kun hän tulee.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "olli"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Eeva writes to Olli. In her message sinulle means Olli.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "sami": "Sami gets the parcel. The key goes to the person Eeva is writing to."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "sami",
+              "text": "Sami"
+            },
+            {
+              "id": "eeva",
+              "text": "Eeva"
+            },
+            {
+              "id": "olli",
+              "text": "Olli"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-work.ask-who-it-is-for.map-the-recipient",
+          "lessonId": "lesson.fi-ext-work.ask-who-it-is-for",
+          "kind": "matching",
+          "intent": "grammar",
+          "demand": "independent production",
+          "prompt": "Match each recipient form to the person in the exchange. Eeva is writing to Olli about Sami.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "speaker",
+            "reader",
+            "other"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Each word now points to the right person.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "capacity": 3,
+          "pairs": [
+            {
+              "id": "speaker",
+              "left": "speaker-left",
+              "right": "speaker-right",
+              "leftText": "minulle",
+              "rightText": "Eeva",
+              "target": null,
+              "sense": "Minulle points to the writer.",
+              "feedback": "Minulle points to the writer."
+            },
+            {
+              "id": "reader",
+              "left": "reader-left",
+              "right": "reader-right",
+              "leftText": "sinulle",
+              "rightText": "Olli",
+              "target": null,
+              "sense": "Sinulle points to the person receiving the message.",
+              "feedback": "Sinulle points to the person receiving the message."
+            },
+            {
+              "id": "other",
+              "left": "other-left",
+              "right": "other-right",
+              "leftText": "hänelle",
+              "rightText": "Sami",
+              "target": null,
+              "sense": "Hänelle points to the third person.",
+              "feedback": "Hänelle points to the third person."
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-work.ask-who-it-is-for.ask-about-a-parcel",
+          "lessonId": "lesson.fi-ext-work.ask-who-it-is-for",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Ask for the missing recipient. “Ask who the parcel is for.”",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Kenelle paketti on?",
+            "Kenelle tämä paketti on?",
+            "Kenelle paketti menee?"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Your question asks who receives the parcel.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "cue": {
+            "language": "en",
+            "text": "Ask who the parcel is for."
+          }
+        },
+        {
+          "id": "ex.fi-ext-work.ask-who-it-is-for.write-a-new-recipient",
+          "lessonId": "lesson.fi-ext-work.ask-who-it-is-for",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Complete the handover line with a recipient form. “You’ll give the message to the person you are writing to.”",
+          "stimulus": "Annan viestin ___.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "sinulle"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Sinulle identifies the person you are addressing.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "sinulta": "That points to the right person as the source. Here the item goes to them."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "You’ll give the message to the person you are writing to."
+          },
+          "dimensionsByAnswer": {
+            "sinulle": {
+              "Recipient": "demonstrated",
+              "Recipient form": "demonstrated"
+            },
+            "sinulta": {
+              "Recipient": "demonstrated",
+              "Recipient form": "difficulty"
+            },
+            "hänelle": {
+              "Recipient form": "demonstrated",
+              "Recipient": "difficulty"
+            }
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You separated the item from the person who receives it."
+      }
+    },
+    {
+      "id": "lesson.fi-ext-work.say-who-it-is-from",
+      "revision": 1,
+      "title": "Say who sent an item",
+      "objective": "Ask who sent a message and report its source.",
+      "minutes": [
+        15,
+        15
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-work.ask-who-it-is-for"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-work.say-who-it-is-from.words-and-forms",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "word-saada-saada",
+              "kind": "example",
+              "text": "saada",
+              "translation": "receive"
+            },
+            {
+              "id": "word-saada-saan",
+              "kind": "example",
+              "text": "saan",
+              "translation": "I receive"
+            },
+            {
+              "id": "word-saada-sain",
+              "kind": "example",
+              "text": "sain",
+              "translation": "I received"
+            },
+            {
+              "id": "word-lähettää-lähettää",
+              "kind": "example",
+              "text": "lähettää",
+              "translation": "send"
+            },
+            {
+              "id": "word-lähettää-lähetän",
+              "kind": "example",
+              "text": "lähetän",
+              "translation": "I send"
+            },
+            {
+              "id": "word-lähettää-lähetti",
+              "kind": "example",
+              "text": "lähetti",
+              "translation": "he or she sent"
+            },
+            {
+              "id": "word-pomo-pomo",
+              "kind": "example",
+              "text": "pomo",
+              "translation": "boss in an informal workplace message"
+            },
+            {
+              "id": "word-kokous-kokous",
+              "kind": "example",
+              "text": "kokous",
+              "translation": "meeting on a work schedule"
+            },
+            {
+              "id": "word-kuka-keneltä",
+              "kind": "example",
+              "text": "keneltä",
+              "translation": "from whom?"
+            },
+            {
+              "id": "word-mina-minulta",
+              "kind": "example",
+              "text": "minulta",
+              "translation": "from me as giver or sender"
+            },
+            {
+              "id": "word-sina-sinulta",
+              "kind": "example",
+              "text": "sinulta",
+              "translation": "from you as giver or sender"
+            },
+            {
+              "id": "word-han-häneltä",
+              "kind": "example",
+              "text": "häneltä",
+              "translation": "from them singular as giver or sender"
+            }
+          ],
+          "linked": [
+            "vocab.saada",
+            "vocab.lähettää",
+            "vocab.pomo",
+            "vocab.kokous",
+            "vocab.kuka",
+            "vocab.mina",
+            "vocab.sina",
+            "vocab.han"
+          ],
+          "encounters": [
+            "vocab.saada",
+            "vocab.lähettää",
+            "vocab.pomo",
+            "vocab.kokous",
+            "vocab.kuka",
+            "vocab.mina",
+            "vocab.sina",
+            "vocab.han"
+          ],
+          "promotions": [
+            "vocab.saada"
+          ]
+        },
+        {
+          "id": "step.fi-ext-work.say-who-it-is-from.language-in-use",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "contrast",
+              "kind": "text",
+              "text": "Keneltä asks who an item came from. Minulta, sinulta and häneltä mark the source. Compare sinulle when the item goes to the reader. Saan describes receiving in the present; sain is the past form in Sain viestin. Sait is supplied in the question frame."
+            },
+            {
+              "id": "ask",
+              "kind": "example",
+              "text": "Keneltä sait viestin?",
+              "translation": "Who did you get the message from?"
+            },
+            {
+              "id": "receive",
+              "kind": "example",
+              "text": "Sain viestin häneltä.",
+              "translation": "I received the message from that person."
+            },
+            {
+              "id": "send",
+              "kind": "example",
+              "text": "Eeva lähetti viestin.",
+              "translation": "Eeva sent the message."
+            }
+          ],
+          "linked": [
+            "grammar.fi-ext-work.say-who-it-is-from"
+          ],
+          "encounters": [
+            "grammar.fi-ext-work.say-who-it-is-from"
+          ]
+        },
+        {
+          "id": "step.fi-ext-work.say-who-it-is-from.follow-the-sender",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-work.say-who-it-is-from.follow-the-sender"
+        },
+        {
+          "id": "step.fi-ext-work.say-who-it-is-from.construct-source-question",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-work.say-who-it-is-from.construct-source-question"
+        },
+        {
+          "id": "step.fi-ext-work.say-who-it-is-from.write-a-new-source",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-work.say-who-it-is-from.write-a-new-source"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-work.say-who-it-is-from.follow-the-sender",
+          "lessonId": "lesson.fi-ext-work.say-who-it-is-from",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Who sent the meeting message to Mira yesterday?",
+          "stimulus": "Toimiston aikataulu, torstai\n08.00 tauko, 09.00 kokous, 12.00 uusi vuoro.\n\nAino → Mira: Pomo lähetti viestin aamulla. Kokous alkaa kello yhdeksän. Annan viestin sinulle, kun tulet toimistoon. Olli ei ole täällä tänään. Hän tulee perjantaina.\nMira → Aino: Selvä. Sain viestin pomolta jo eilen. Tarvitsen tänään vain avaimen. Keneltä saan sen?\nAino → Mira: Saat avaimen minulta. Odotan ovella kello yhdeksän.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "boss"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Mira says she had received it from the boss. Aino is handing over a key today.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "aino",
+              "text": "Aino"
+            },
+            {
+              "id": "boss",
+              "text": "Pomo"
+            },
+            {
+              "id": "olli",
+              "text": "Olli"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-work.say-who-it-is-from.construct-source-question",
+          "lessonId": "lesson.fi-ext-work.say-who-it-is-from",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided_construction",
+          "prompt": "Build the question about the sender.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Keneltä sait viestin?"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Keneltä asks which person sent it.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "tokens": [
+            {
+              "id": "part-1",
+              "text": "Keneltä"
+            },
+            {
+              "id": "part-2",
+              "text": "sait"
+            },
+            {
+              "id": "part-3",
+              "text": "viestin?"
+            }
+          ],
+          "sequences": [
+            [
+              "part-1",
+              "part-2",
+              "part-3"
+            ]
+          ]
+        },
+        {
+          "id": "ex.fi-ext-work.say-who-it-is-from.write-a-new-source",
+          "lessonId": "lesson.fi-ext-work.say-who-it-is-from",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write one line about where the message came from. “You got the message from the person you’re writing to.”",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Sain viestin sinulta.",
+            "Sinulta sain viestin.",
+            "Minä sain sinulta viestin.",
+            "Sain sinulta viestin."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You used the past form and identified the sender.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "Saan viestin sinulta.": "The sender is right. Use the past form for an item you already received."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "You got the message from the person you’re writing to."
+          },
+          "dimensionsByAnswer": {
+            "sain viestin sinulta": {
+              "Past": "demonstrated",
+              "Sender": "demonstrated"
+            },
+            "sinulta sain viestin": {
+              "Past": "demonstrated",
+              "Sender": "demonstrated"
+            },
+            "minä sain sinulta viestin": {
+              "Past": "demonstrated",
+              "Sender": "demonstrated"
+            },
+            "sain sinulta viestin": {
+              "Past": "demonstrated",
+              "Sender": "demonstrated"
+            },
+            "sain viestin häneltä": {
+              "Past": "demonstrated",
+              "Sender": "difficulty"
+            },
+            "saan viestin sinulta": {
+              "Sender": "demonstrated",
+              "Past": "difficulty"
+            }
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You identified the source independently of the recipient."
+      }
+    },
+    {
+      "id": "lesson.fi-ext-work.write-a-shift-message",
+      "revision": 1,
+      "title": "Write a clear handover",
+      "objective": "Combine a work detail and the next step in a short message.",
+      "minutes": [
+        15,
+        15
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-work.say-who-it-is-from"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-work.write-a-shift-message.words-and-forms",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "word-ehtiä-ehtiä",
+              "kind": "example",
+              "text": "ehtiä",
+              "translation": "have time"
+            },
+            {
+              "id": "word-ehtiä-ehdin",
+              "kind": "example",
+              "text": "ehdin",
+              "translation": "I have time"
+            },
+            {
+              "id": "word-ehtiä-en-ehdi",
+              "kind": "example",
+              "text": "en ehdi",
+              "translation": "I do not have time"
+            },
+            {
+              "id": "word-muutos-muutos",
+              "kind": "example",
+              "text": "muutos",
+              "translation": "change to a schedule"
+            },
+            {
+              "id": "word-lista-lista",
+              "kind": "example",
+              "text": "lista",
+              "translation": "list of tasks in a handover"
+            },
+            {
+              "id": "word-vastaanottaa-vastaanottaa",
+              "kind": "example",
+              "text": "vastaanottaa",
+              "translation": "receive as a formal notice verb"
+            },
+            {
+              "id": "word-vaihtaa-vaihtaa-vuoroa",
+              "kind": "example",
+              "text": "vaihtaa vuoroa",
+              "translation": "swap a shift"
+            }
+          ],
+          "linked": [
+            "vocab.ehtiä",
+            "vocab.muutos",
+            "vocab.lista",
+            "vocab.vastaanottaa",
+            "vocab.vaihtaa"
+          ],
+          "encounters": [
+            "vocab.ehtiä",
+            "vocab.muutos",
+            "vocab.lista",
+            "vocab.vastaanottaa",
+            "vocab.vaihtaa"
+          ]
+        },
+        {
+          "id": "step.fi-ext-work.write-a-shift-message.language-in-use",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "contrast",
+              "kind": "text",
+              "text": "Use ehdin before a familiar infinitive when you have time. In en ehdi, en marks the negative. Use vaihtaa vuoroa to ask about swapping a shift; the same verb had an exchange sense in the shop. A request still needs an answer."
+            },
+            {
+              "id": "timing",
+              "kind": "example",
+              "text": "En ehdi tulla aamulla.",
+              "translation": "I can’t make it in the morning."
+            },
+            {
+              "id": "swap",
+              "kind": "example",
+              "text": "Voinko vaihtaa vuoroa?",
+              "translation": "Can I swap shifts?"
+            }
+          ],
+          "linked": [
+            "grammar.fi-ext-work.write-a-shift-message"
+          ],
+          "encounters": [
+            "grammar.fi-ext-work.write-a-shift-message"
+          ]
+        },
+        {
+          "id": "step.fi-ext-work.write-a-shift-message.find-the-outstanding-decision",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-work.write-a-shift-message.find-the-outstanding-decision"
+        },
+        {
+          "id": "step.fi-ext-work.write-a-shift-message.guide-a-time-update",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-work.write-a-shift-message.guide-a-time-update"
+        },
+        {
+          "id": "step.fi-ext-work.write-a-shift-message.compare-a-handover",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-work.write-a-shift-message.compare-a-handover"
+        },
+        {
+          "id": "step.fi-ext-work.write-a-shift-message.check-a-recipient",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-work.write-a-shift-message.check-a-recipient"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-work.write-a-shift-message.find-the-outstanding-decision",
+          "lessonId": "lesson.fi-ext-work.write-a-shift-message",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Which detail still needs a decision?",
+          "stimulus": "Aino → Mira, perjantai kello 8\nSain eilen viestin Ollilta. Tänään hän on toimistossa kello kahteen asti. Eeva tulee kello kolme. Avaimen voi antaa Eevalle iltapäivällä. Minä en ehdi tulla aamulla. Ehdin tulla kello neljä, jos se sopii.\n\nMira → Aino, kello 9\nKiitos. Listalla on vielä kaksi tehtävää. Paketti on toimistossa. Annan avaimen Eevalle kello kolme. Voinko vaihtaa vuoroa? Minulla on aikaa kello neljästä alkaen. Odotan vielä vastausta.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "swap"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Mira has named the key recipient. She is still waiting for a reply about the swap.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "key",
+              "text": "Avain Eevalle"
+            },
+            {
+              "id": "swap",
+              "text": "Vuoron muutos"
+            },
+            {
+              "id": "sender",
+              "text": "Ollin viesti"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-work.write-a-shift-message.guide-a-time-update",
+          "lessonId": "lesson.fi-ext-work.write-a-shift-message",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided_construction",
+          "prompt": "Build the line saying you cannot make it in the morning.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "En ehdi tulla aamulla."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "En carries negation. Tulla stays in the infinitive.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "tokens": [
+            {
+              "id": "part-1",
+              "text": "En"
+            },
+            {
+              "id": "part-2",
+              "text": "ehdi"
+            },
+            {
+              "id": "part-3",
+              "text": "tulla"
+            },
+            {
+              "id": "part-4",
+              "text": "aamulla."
+            }
+          ],
+          "sequences": [
+            [
+              "part-1",
+              "part-2",
+              "part-3",
+              "part-4"
+            ]
+          ]
+        },
+        {
+          "id": "ex.fi-ext-work.write-a-shift-message.compare-a-handover",
+          "lessonId": "lesson.fi-ext-work.write-a-shift-message",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write a two- or three-sentence handover using the new facts. “A colleague already mentioned Noor. You got the message from Noor. Tell your colleague you can come to the office at 12.00 and ask to swap shifts.”",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Sain viestin häneltä. Ehdin tulla toimistoon kello 12. Voinko vaihtaa vuoroa?"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Use the checklist to compare the two messages.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "cue": {
+            "language": "en",
+            "text": "A colleague already mentioned Noor. You got the message from Noor. Tell your colleague you can come to the office at 12.00 and ask to swap shifts."
+          },
+          "selfCheck": [
+            {
+              "id": "role",
+              "text": "Did I say who the message came from?"
+            },
+            {
+              "id": "time",
+              "text": "Did I give my arrival time?"
+            },
+            {
+              "id": "decision",
+              "text": "Is it clear that the shift swap is a request?"
+            }
+          ],
+          "requireDraft": true
+        },
+        {
+          "id": "ex.fi-ext-work.write-a-shift-message.check-a-recipient",
+          "lessonId": "lesson.fi-ext-work.write-a-shift-message",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Complete a separate handover line. “You’re giving the key to the person you are writing to.”",
+          "stimulus": "Annan avaimen ___.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "sinulle"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The key goes to the reader, so sinulle fits.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "cue": {
+            "language": "en",
+            "text": "You’re giving the key to the person you are writing to."
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You compared your own handover with a model."
+      }
+    },
+    {
+      "id": "lesson.fi-ext-work.settle-a-shift-change",
+      "revision": 1,
+      "title": "Arrange a shift change",
+      "objective": "Choose a workable shift, request the change and check the handover.",
+      "minutes": [
+        16,
+        16
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-work.write-a-shift-message"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-work.settle-a-shift-change.checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Resolve a shift change",
+          "instruction": "Read the board, write the request, then check the reply and a separate source.",
+          "linked": [],
+          "children": [
+            "ex.fi-ext-work.settle-a-shift-change.primary.choose",
+            "ex.fi-ext-work.settle-a-shift-change.primary.request",
+            "ex.fi-ext-work.settle-a-shift-change.primary.read-reply",
+            "ex.fi-ext-work.settle-a-shift-change.primary.source"
+          ],
+          "parallel": [
+            "ex.fi-ext-work.settle-a-shift-change.parallel.choose",
+            "ex.fi-ext-work.settle-a-shift-change.parallel.request",
+            "ex.fi-ext-work.settle-a-shift-change.parallel.read-reply",
+            "ex.fi-ext-work.settle-a-shift-change.parallel.source"
+          ],
+          "routes": {
+            "primary": {
+              "id": "fi-work-primary",
+              "label": "First scenario"
+            },
+            "parallel": {
+              "id": "fi-work-parallel",
+              "label": "Alternative scenario"
+            },
+            "alternateInPractice": true
+          }
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-work.settle-a-shift-change.primary.choose",
+          "lessonId": "lesson.fi-ext-work.settle-a-shift-change",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Which shift fits your availability?",
+          "stimulus": "Toimisto · Tiistai\nVapaat vuorot alkavat kello 09.00 ja 15.00.\nOma viestisi: Olen vapaa kello 14.00 jälkeen.\nTyökaverin viesti: Hei! Katso listalta, mikä aika sopii. Lähetä sitten viesti minulle. Olen tänään töissä toimistossa. Kello 12 minulla on tauko. Eeva on myös täällä iltapäivällä. Hän odottaa toimistossa.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "later"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The later shift starts after you are free.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "morning": "That shift starts too early. Use 15.00 in your request."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "morning",
+              "text": "09.00"
+            },
+            {
+              "id": "later",
+              "text": "15.00"
+            }
+          ],
+          "capability": "choose"
+        },
+        {
+          "id": "ex.fi-ext-work.settle-a-shift-change.primary.request",
+          "lessonId": "lesson.fi-ext-work.settle-a-shift-change",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write your shift-change request. “Ask to switch to the office shift that begins at 15.00 on Tuesday.”",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Voinko vaihtaa vuoroa? Kello 15 sopii.",
+            "Voinko vaihtaa vuoroa? Kello 15.00 sopii.",
+            "Voinko vaihtaa vuoroa? Kello 15:00 sopii.",
+            "Voinko vaihtaa kello 15 alkavaan vuoroon?",
+            "Voinko vaihtaa kello 15.00 alkavaan vuoroon?",
+            "Voinko vaihtaa kello 15:00 alkavaan vuoroon?",
+            "Kello 15 sopii minulle. Voinko vaihtaa vuoroa?",
+            "Kello 15.00 sopii minulle. Voinko vaihtaa vuoroa?",
+            "Kello 15:00 sopii minulle. Voinko vaihtaa vuoroa?",
+            "Sopiiko, että vaihdan vuoroa? Kello 15 sopii minulle.",
+            "Sopiiko, että vaihdan vuoroa? Kello 15.00 sopii minulle.",
+            "Sopiiko, että vaihdan vuoroa? Kello 15:00 sopii minulle."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You asked to swap and stated the workable start.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "cue": {
+            "language": "en",
+            "text": "Ask to switch to the office shift that begins at 15.00 on Tuesday."
+          },
+          "dimensionsByAnswer": {
+            "voinko vaihtaa vuoroa kello 15 sopii": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "voinko vaihtaa vuoroa kello 15 00 sopii": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "voinko vaihtaa vuoroa kello 15:00 sopii": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "voinko vaihtaa kello 15 alkavaan vuoroon": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "voinko vaihtaa kello 15 00 alkavaan vuoroon": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "voinko vaihtaa kello 15:00 alkavaan vuoroon": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "kello 15 sopii minulle voinko vaihtaa vuoroa": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "kello 15 00 sopii minulle voinko vaihtaa vuoroa": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "kello 15:00 sopii minulle voinko vaihtaa vuoroa": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "sopiiko että vaihdan vuoroa kello 15 sopii minulle": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "sopiiko että vaihdan vuoroa kello 15 00 sopii minulle": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "sopiiko että vaihdan vuoroa kello 15:00 sopii minulle": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "voinko vaihtaa vuoroa": {
+              "Request": "demonstrated"
+            },
+            "voinko vaihtaa vuoroa kello 09 sopii": {
+              "Request": "demonstrated",
+              "Shift time": "difficulty"
+            },
+            "voinko vaihtaa vuoroa kello 09 00 sopii": {
+              "Request": "demonstrated",
+              "Shift time": "difficulty"
+            },
+            "voinko vaihtaa vuoroa kello 09:00 sopii": {
+              "Request": "demonstrated",
+              "Shift time": "difficulty"
+            },
+            "kello 15 sopii": {
+              "Shift time": "demonstrated"
+            },
+            "kello 15 00 sopii": {
+              "Shift time": "demonstrated"
+            },
+            "kello 15:00 sopii": {
+              "Shift time": "demonstrated"
+            }
+          },
+          "capability": "request"
+        },
+        {
+          "id": "ex.fi-ext-work.settle-a-shift-change.primary.read-reply",
+          "lessonId": "lesson.fi-ext-work.settle-a-shift-change",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Read the reply. Which statement fits the decision and the recipient?",
+          "stimulus": "Sopii. Annan avaimen sinulle.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "right"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The reply approves the change and identifies the recipient.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "wrong-recipient": "The shift is approved. Look again at who gets the key.",
+              "tentative": "The recipient is right. The first word gives a definite approval."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "right",
+              "text": "Vuoro sopii. Avain sinulle."
+            },
+            {
+              "id": "wrong-recipient",
+              "text": "Vuoro sopii. Avain Eevalle."
+            },
+            {
+              "id": "tentative",
+              "text": "Vuorosta ei ole vielä päätöstä. Avain sinulle."
+            }
+          ],
+          "dimensionsByAnswer": {
+            "right": {
+              "Approval": "demonstrated",
+              "Recipient": "demonstrated"
+            },
+            "wrong-recipient": {
+              "Approval": "demonstrated",
+              "Recipient": "difficulty"
+            },
+            "tentative": {
+              "Approval": "difficulty",
+              "Recipient": "demonstrated"
+            }
+          },
+          "capability": "read-reply"
+        },
+        {
+          "id": "ex.fi-ext-work.settle-a-shift-change.primary.source",
+          "lessonId": "lesson.fi-ext-work.settle-a-shift-change",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Complete the line with the source form. “You received a message from the person you are writing to.”",
+          "stimulus": "Sain viestin ___.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "sinulta"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You identified the sender with the correct source form.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "sinulle": "Think about where the message came from."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "You received a message from the person you are writing to."
+          },
+          "dimensionsByAnswer": {
+            "sinulta": {
+              "Person": "demonstrated",
+              "Source form": "demonstrated"
+            },
+            "sinulle": {
+              "Person": "demonstrated",
+              "Source form": "difficulty"
+            },
+            "häneltä": {
+              "Source form": "demonstrated",
+              "Person": "difficulty"
+            }
+          },
+          "capability": "source",
+          "capabilityDimension": "Source form"
+        },
+        {
+          "id": "ex.fi-ext-work.settle-a-shift-change.parallel.choose",
+          "lessonId": "lesson.fi-ext-work.settle-a-shift-change",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Which shift fits your availability?",
+          "stimulus": "Toimisto · Keskiviikko\nVapaat vuorot alkavat kello 10.00 ja 16.00.\nOma viestisi: Olen vapaa kello 15.00 jälkeen.\nTyökaverin viesti: Hei! Katso listalta, mikä aika sopii. Lähetä sitten viesti minulle. Olen tänään töissä toimistossa. Kello 12 minulla on tauko. Eeva on myös täällä iltapäivällä. Hän odottaa toimistossa.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "later"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The later shift starts after you are free.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "morning": "That shift starts too early. Use 16.00 in your request."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "morning",
+              "text": "10.00"
+            },
+            {
+              "id": "later",
+              "text": "16.00"
+            }
+          ],
+          "capability": "choose"
+        },
+        {
+          "id": "ex.fi-ext-work.settle-a-shift-change.parallel.request",
+          "lessonId": "lesson.fi-ext-work.settle-a-shift-change",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write your shift-change request. “Ask to switch to the office shift that begins at 16.00 on Wednesday.”",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Voinko vaihtaa vuoroa? Kello 16 sopii.",
+            "Voinko vaihtaa vuoroa? Kello 16.00 sopii.",
+            "Voinko vaihtaa vuoroa? Kello 16:00 sopii.",
+            "Voinko vaihtaa kello 16 alkavaan vuoroon?",
+            "Voinko vaihtaa kello 16.00 alkavaan vuoroon?",
+            "Voinko vaihtaa kello 16:00 alkavaan vuoroon?",
+            "Kello 16 sopii minulle. Voinko vaihtaa vuoroa?",
+            "Kello 16.00 sopii minulle. Voinko vaihtaa vuoroa?",
+            "Kello 16:00 sopii minulle. Voinko vaihtaa vuoroa?",
+            "Sopiiko, että vaihdan vuoroa? Kello 16 sopii minulle.",
+            "Sopiiko, että vaihdan vuoroa? Kello 16.00 sopii minulle.",
+            "Sopiiko, että vaihdan vuoroa? Kello 16:00 sopii minulle."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You asked to swap and stated the workable start.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "cue": {
+            "language": "en",
+            "text": "Ask to switch to the office shift that begins at 16.00 on Wednesday."
+          },
+          "dimensionsByAnswer": {
+            "voinko vaihtaa vuoroa kello 16 sopii": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "voinko vaihtaa vuoroa kello 16 00 sopii": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "voinko vaihtaa vuoroa kello 16:00 sopii": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "voinko vaihtaa kello 16 alkavaan vuoroon": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "voinko vaihtaa kello 16 00 alkavaan vuoroon": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "voinko vaihtaa kello 16:00 alkavaan vuoroon": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "kello 16 sopii minulle voinko vaihtaa vuoroa": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "kello 16 00 sopii minulle voinko vaihtaa vuoroa": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "kello 16:00 sopii minulle voinko vaihtaa vuoroa": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "sopiiko että vaihdan vuoroa kello 16 sopii minulle": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "sopiiko että vaihdan vuoroa kello 16 00 sopii minulle": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "sopiiko että vaihdan vuoroa kello 16:00 sopii minulle": {
+              "Request": "demonstrated",
+              "Shift time": "demonstrated"
+            },
+            "voinko vaihtaa vuoroa": {
+              "Request": "demonstrated"
+            },
+            "voinko vaihtaa vuoroa kello 10 sopii": {
+              "Request": "demonstrated",
+              "Shift time": "difficulty"
+            },
+            "voinko vaihtaa vuoroa kello 10 00 sopii": {
+              "Request": "demonstrated",
+              "Shift time": "difficulty"
+            },
+            "voinko vaihtaa vuoroa kello 10:00 sopii": {
+              "Request": "demonstrated",
+              "Shift time": "difficulty"
+            },
+            "kello 16 sopii": {
+              "Shift time": "demonstrated"
+            },
+            "kello 16 00 sopii": {
+              "Shift time": "demonstrated"
+            },
+            "kello 16:00 sopii": {
+              "Shift time": "demonstrated"
+            }
+          },
+          "capability": "request"
+        },
+        {
+          "id": "ex.fi-ext-work.settle-a-shift-change.parallel.read-reply",
+          "lessonId": "lesson.fi-ext-work.settle-a-shift-change",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Read the reply. Which statement fits the decision and the recipient?",
+          "stimulus": "Sopii. Annan avaimen hänelle.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "right"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The reply approves the change and identifies the recipient.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "wrong-recipient": "The shift is approved. Look again at who gets the key.",
+              "tentative": "The recipient is right. The first word gives a definite approval."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "right",
+              "text": "Vuoro sopii. Avain Eevalle."
+            },
+            {
+              "id": "wrong-recipient",
+              "text": "Vuoro sopii. Avain sinulle."
+            },
+            {
+              "id": "tentative",
+              "text": "Vuorosta ei ole vielä päätöstä. Avain Eevalle."
+            }
+          ],
+          "dimensionsByAnswer": {
+            "right": {
+              "Approval": "demonstrated",
+              "Recipient": "demonstrated"
+            },
+            "wrong-recipient": {
+              "Approval": "demonstrated",
+              "Recipient": "difficulty"
+            },
+            "tentative": {
+              "Approval": "difficulty",
+              "Recipient": "demonstrated"
+            }
+          },
+          "capability": "read-reply"
+        },
+        {
+          "id": "ex.fi-ext-work.settle-a-shift-change.parallel.source",
+          "lessonId": "lesson.fi-ext-work.settle-a-shift-change",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Complete the line with the source form. “You received a message from Eeva, already mentioned above.”",
+          "stimulus": "Sain viestin ___.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "häneltä"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You identified the sender with the correct source form.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "hänelle": "Think about where the message came from."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "You received a message from Eeva, already mentioned above."
+          },
+          "dimensionsByAnswer": {
+            "häneltä": {
+              "Person": "demonstrated",
+              "Source form": "demonstrated"
+            },
+            "hänelle": {
+              "Person": "demonstrated",
+              "Source form": "difficulty"
+            },
+            "sinulta": {
+              "Source form": "demonstrated",
+              "Person": "difficulty"
+            }
+          },
+          "capability": "source",
+          "capabilityDimension": "Source form"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You used a schedule, a written request and a handover reply."
+      }
+    }
+  ],
+  "participation": {},
+  "reviewBank": [],
+  "completion": {
+    "heading": "Unit complete",
+    "body": "You practised reading a shift board and explaining who gives or receives something.",
+    "practice": "Practise the other scenario"
+  }
+}

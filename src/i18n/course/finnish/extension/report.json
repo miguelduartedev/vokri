@@ -1,0 +1,88 @@
+{
+  "heading": {
+    "en": "Finnish A1 Extension · First sitting",
+    "sv": "A1 fortsättning i finska · Första tillfället",
+    "fi": "Suomen A1-jatkotaso · Ensimmäinen suorituskerta"
+  },
+  "scope": {
+    "en": "These observations come from short written tasks. Listening, speaking and pronunciation were outside this assessment.",
+    "sv": "Resultaten gäller korta skriftliga uppgifter. Hörförståelse, muntlig förmåga och uttal ingick inte i bedömningen.",
+    "fi": "Havainnot perustuvat lyhyisiin kirjallisiin tehtäviin. Kuullun ymmärtämistä, puhumista ja ääntämistä ei arvioitu."
+  },
+  "samples": [
+    {
+      "id": "slot",
+      "turn": "choose-slot",
+      "task": { "en": "Select an available slot that fits your schedule", "sv": "Välj en ledig tid som passar ditt schema", "fi": "Valitse aikatauluusi sopiva vapaa aika" },
+      "revisitLessonId": "lesson.fi-ext-arrangements.read-an-errand-notice"
+    },
+    {
+      "id": "intention",
+      "turn": "write-intention",
+      "dimension": "intention",
+      "task": { "en": "State that you intend to book the slot", "sv": "Skriv att du tänker boka tiden", "fi": "Kerro, että aiot varata ajan" },
+      "revisitLessonId": "lesson.fi-ext-arrangements.read-an-errand-notice"
+    },
+    {
+      "id": "booking-time",
+      "turn": "write-intention",
+      "dimension": "booking-time",
+      "task": { "en": "Give the intended booking date and time", "sv": "Ange datum och klockslag för bokningen", "fi": "Kerro varattavan ajan päivä ja kellonaika" },
+      "revisitLessonId": "lesson.fi-ext-arrangements.read-an-errand-notice"
+    },
+    {
+      "id": "past-action",
+      "turn": "write-past",
+      "dimension": "past-action",
+      "task": { "en": "Communicate the previous trip", "sv": "Berätta vart du gick tidigare", "fi": "Kerro aiemmasta käynnistäsi" },
+      "revisitLessonId": "lesson.fi-ext-past.say-what-happened"
+    },
+    {
+      "id": "past-form",
+      "turn": "write-past",
+      "dimension": "past-form",
+      "task": { "en": "Use the taught past form for going somewhere", "sv": "Använd den inlärda dåtidsformen för att gå någonstans", "fi": "Käytä opeteltua mennä-verbin menneen ajan muotoa" },
+      "revisitLessonId": "lesson.fi-ext-past.say-what-happened"
+    },
+    {
+      "id": "missing-place",
+      "turn": "ask-place",
+      "task": { "en": "Ask for the missing meeting point", "sv": "Fråga var ni ska ses", "fi": "Kysy puuttuvaa tapaamispaikkaa" },
+      "revisitLessonId": "lesson.fi-ext-arrangements.check-a-handoff"
+    },
+    {
+      "id": "reply-place",
+      "turn": "read-place",
+      "task": { "en": "Identify the meeting point from the reply", "sv": "Hitta mötesplatsen i svaret", "fi": "Tunnista tapaamispaikka vastauksesta" },
+      "revisitLessonId": "lesson.fi-ext-visits.find-place-by-landmark"
+    },
+    {
+      "id": "confirm-place",
+      "turn": "confirm-plan",
+      "dimension": "confirm-place",
+      "task": { "en": "Confirm the meeting point", "sv": "Bekräfta mötesplatsen", "fi": "Vahvista tapaamispaikka" },
+      "revisitLessonId": "lesson.fi-ext-arrangements.check-a-handoff"
+    },
+    {
+      "id": "confirm-time",
+      "turn": "confirm-plan",
+      "dimension": "confirm-time",
+      "task": { "en": "Confirm the revised meeting time", "sv": "Bekräfta det ändrade klockslaget", "fi": "Vahvista uusi tapaamisaika" },
+      "revisitLessonId": "lesson.fi-ext-visits.offer-another-plan"
+    },
+    {
+      "id": "source-form",
+      "turn": "probe-source",
+      "dimension": "source-form",
+      "task": { "en": "Use the taught form for a point of departure", "sv": "Använd den inlärda formen för utgångspunkten", "fi": "Käytä opeteltua lähtöpaikan muotoa" },
+      "revisitLessonId": "lesson.fi-ext-housing.use-the-meeting-place"
+    },
+    {
+      "id": "bounded-object",
+      "turn": "probe-object",
+      "dimension": "bounded-object",
+      "task": { "en": "Use the whole-object form in a reading plan", "sv": "Använd objektformen för att läsa hela texten", "fi": "Käytä koko tekstin lukemista ilmaisevaa objektin muotoa" },
+      "revisitLessonId": "lesson.fi-ext-arrangements.choose-the-object-form"
+    }
+  ]
+}

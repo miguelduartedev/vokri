@@ -21,7 +21,7 @@ import {
   type Exercise,
   type Outcome,
 } from '../domain/course/interaction';
-import { extensionStages } from '../domain/course/extension';
+import { extensionStages, finnishReport } from '../domain/course/extension';
 import { confidenceExit } from '../domain/course/confidence';
 import { confidenceReportCopy } from '../i18n/confidence-report';
 import type { CourseUnit } from '../domain/course/schema';
@@ -270,8 +270,9 @@ function Interaction({
   const extensionDone = unitDone && lesson.id === extensionExit?.lessonId && course.extensionComplete(unit.language);
   const confidenceDone = unitDone && lesson.id === confidenceExit.lessonId && course.confidenceComplete(unit.language);
   const stageDone = foundationsDone || extensionDone || confidenceDone;
+  const finnishExtensionDone = extensionDone && unit.language === 'fi';
   const stageEvidence = extensionDone
-    ? course.extensionReport(unit.language).map((row) => extensionReportLabel(i18n.locale, row))
+    ? course.extensionReport(unit.language).map((row) => extensionReportLabel(i18n.locale, row, unit.language))
     : foundationsDone ? course.foundationsReport(unit.language).map((row) =>
       foundationsReportLabel(i18n.locale, row, unit.language)) : [];
   const stageLabel = confidenceDone ? t('course.a2FoundationsComplete') : extensionDone ? t('course.a1ExtensionComplete') : t('course.a1FoundationsComplete');
@@ -537,16 +538,19 @@ function Interaction({
           )}
           {(foundationsDone || extensionDone) && (
             <Surface>
-              {extensionDone && <Type variant="label">{t('course.writtenExitReportFirstSitting')}</Type>}
-              {stageEvidence.map(({ label, detail, revisit }) => (
+              {extensionDone && <Type variant="label">{finnishExtensionDone ? finnishReport.heading[i18n.locale] : t('course.writtenExitReportFirstSitting')}</Type>}
+              {stageEvidence.map(({ detail, label, revisit, revisitLessonId }) => (
                 <View key={detail} style={{ gap: 3 }}>
                   <Type variant="label">{label}</Type>
                   <Type>{detail}</Type>
-                  {revisit && <Type variant="caption">{t('course.revisitWrittenTask')}</Type>}
+                  {revisit && (revisitLessonId
+                    ? <Button variant="secondary" label={t('course.revisitWrittenTask')}
+                        onPress={() => save(() => open(caller, revisitLessonId))} />
+                    : <Type variant="caption">{t('course.revisitWrittenTask')}</Type>)}
                 </View>
               ))}
               <Type variant="label">{t('course.notSampled')}</Type>
-              <Type>{extensionDone ? t('course.listeningSpeakingPronunciationAndLaterRetention') : t('course.listeningAndSpeaking')}</Type>
+              <Type>{finnishExtensionDone ? finnishReport.scope[i18n.locale] : extensionDone ? t('course.listeningSpeakingPronunciationAndLaterRetention') : t('course.listeningAndSpeaking')}</Type>
             </Surface>
           )}
           {unitDone && copy.fresh && !practiceAction && (
@@ -564,7 +568,7 @@ function Interaction({
             </Surface>
           )}
           <Type color={colors.secondary}>{t('course.lesson') + " "}{position.unit}.{position.lesson} · {summary?.count}{" " + t('course.exercisesPractised')}</Type>
-  {unitDone && (confidenceDone ? exitStations : stations).map((station) => (
+  {unitDone && (confidenceDone || finnishExtensionDone ? exitStations : stations).map((station) => (
     <Button
       key={station.id}
       variant="secondary"

@@ -36,7 +36,7 @@ it('ships the ten lessons with exact prerequisites, 140 minutes and the reserved
   ].map((key, i) => `lesson.${i < 5 ? 'fi-ext-verbs' : 'fi-ext-housing'}.${key}`));
   expect(lessons.reduce((minutes, { lesson }) => minutes + lesson.minutes[0], 0)).toBe(140);
   expect(courseUnits('fi').slice(0, 10).at(-1)?.unitId).toBe(housing.unitId);
-  expect(extensionStages.fi).toEqual({ title: 'A1 Extension — Everyday Finnish', units: 8, lessons: 40 });
+  expect(extensionStages.fi).toMatchObject({ title: 'A1 Extension — Everyday Finnish', units: 8, lessons: 40 });
 
   for (const [i, unit] of lessons.entries()) {
     validateUnit(unit);

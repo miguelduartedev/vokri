@@ -1,3 +1,4 @@
+import { finnishReport } from '../domain/course/extension';
 import { type Exercise } from '../domain/course/interaction';
 import type { EvidenceRow, ProgressPresentation } from '../domain/course/progress';
 import { translator } from './messages';
@@ -9,6 +10,8 @@ import fiExtensionVerbs from './course/finnish/extension/fi-ext-verbs.json';
 import fiExtensionHousing from './course/finnish/extension/fi-ext-housing.json';
 import fiExtensionShopping from './course/finnish/extension/fi-ext-shopping.json';
 import fiExtensionPast from './course/finnish/extension/fi-ext-past.json';
+import fiExtensionWork from './course/finnish/extension/fi-ext-work.json';
+import fiExtensionArrangements from './course/finnish/extension/fi-ext-arrangements.json';
 import fiExtensionVisits from './course/finnish/extension/fi-ext-visits.json';
 import fiExtensionDates from './course/finnish/extension/fi-ext-dates.json';
 import { finnishFoundations, finnishFoundationsReport } from './course/finnish';
@@ -116,6 +119,8 @@ export const authoredUnits: Readonly<Record<string, UnitCopy | undefined>> = {
   'unit.fi-ext-dates': fiExtensionDates,
   'unit.fi-ext-past': fiExtensionPast,
   'unit.fi-ext-visits': fiExtensionVisits,
+  'unit.fi-ext-work': fiExtensionWork,
+  'unit.fi-ext-arrangements': fiExtensionArrangements,
   ...extensionUnits,
   'unit.food-preferences': foodPreferences,
   'unit.restaurant-requests': restaurantRequests,
@@ -382,11 +387,13 @@ export function foundationsReportLabel(locale: AppLocale, row: ReportRow, langua
   return writingReportLabel(locale, row, language === 'fi' ? finnishFoundationsReport : then_and_now.report);
 }
 
-export function extensionReportLabel(locale: AppLocale, row: ReportRow) {
-  return writingReportLabel(locale, row, keepingInTouch.report);
+export function extensionReportLabel(locale: AppLocale, row: ReportRow & { id?: string }, language: LearningLanguage = 'sv') {
+  const sample = language === 'fi' ? finnishReport.samples.find(({ id }) => id === row.id) : undefined;
+  const key = row.dimension ? row.turn + '/' + row.dimension : row.turn;
+  return writingReportLabel(locale, row, sample ? { [key]: sample.task } : keepingInTouch.report, sample?.revisitLessonId);
 }
 
-function writingReportLabel(locale: AppLocale, row: ReportRow, report: LocalCopy) {
+function writingReportLabel(locale: AppLocale, row: ReportRow, report: LocalCopy, revisitLessonId?: string) {
   const { detail, label, turn, dimension, modelOpened } = row;
   const translation = pick(locale, report[dimension ? turn + '/' + dimension : turn] ?? report[turn]);
   const { t } = translator(locale);
@@ -401,5 +408,6 @@ function writingReportLabel(locale: AppLocale, row: ReportRow, report: LocalCopy
     detail: modelOpened && translation ? t('course.foundationModelOpened', { task: translation }) : translation || detail,
     label: names[label] ?? label,
     revisit: label === 'Worth revisiting',
+    ...(revisitLessonId ? { revisitLessonId } : {}),
   };
 }

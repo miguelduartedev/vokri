@@ -1,6 +1,6 @@
 import { confidenceExit, confidenceSamples } from '../domain/course/confidence';
 import { foundationsSamples, summarizeWritingSamples, writingSampleStatus } from '../domain/course/foundations';
-import { extensionStages } from '../domain/course/extension';
+import { extensionStages, finnishExtensionExit } from '../domain/course/extension';
 import type { Encounter } from '../domain/course/references';
 import { openingUnit, resolveLesson, courseLessons, courseUnits, foundationsUnits, finalFoundationsLesson, introductionForms, canResumeLesson } from '../domain/course';
 import {
@@ -173,8 +173,8 @@ export class CourseStore {
     const { samples } = assessment;
     const outcomes = this.completionOutcomes(exit);
     return summarizeWritingSamples(samples, outcomes).map((row, i) => {
-      const { turn, dimension } = samples[i];
-      return { ...row, turn, dimension, modelOpened: outcomes.get(turn)?.classification === 'not_sure' };
+      const { id, turn, dimension } = samples[i];
+      return { ...row, id, turn, dimension, modelOpened: outcomes.get(turn)?.classification === 'not_sure' };
     });
   }
 
@@ -339,7 +339,11 @@ export class CourseStore {
         ? current.checkpoint.stepId
         : undefined);
       const station = unit.lesson.steps.filter(isCheckpointStation).find((step) => step.id === stationId);
-      if (options.stationId && !station) throw Error('Station practice unavailable.');
+      if ((options.stationId && !station) ||
+          (lessonId === finnishExtensionExit.lessonId &&
+            (options.stationId || options.practice) &&
+            !finnishExtensionExit.stations.some((id) => id === stationId)))
+        throw Error('Station practice unavailable.');
       const final = station || unit.lesson.steps.at(-1);
       const practice = options.practice === true || !!options.stationId;
       if (practice && (!done.has(lessonId) || final?.kind !== 'checkpoint' || !final.parallel))
@@ -368,13 +372,14 @@ export class CourseStore {
         "SELECT checkpoint FROM lesson_attempts WHERE languageId=? AND lessonId=? AND status='completed' AND json_extract(checkpoint,'$.stepId')=? ORDER BY rowid DESC LIMIT 1",
         language, lessonId, station.id,
       )[0] : undefined;
-      const firstConfidenceSitting = station && !previousStation && lessonId === confidenceExit.lessonId
+      const firstSitting = station && !previousStation &&
+        (lessonId === confidenceExit.lessonId || lessonId === finnishExtensionExit.lessonId)
         ? this.db.getAllSync<{ checkpoint: string }>(
           `SELECT a.checkpoint FROM course_completions c JOIN lesson_attempts a ON a.id=c.attemptId
           WHERE c.languageId=? AND c.lessonId=?`, language, lessonId,
         )[0]
         : undefined;
-      const previous = previousStation ?? firstConfidenceSitting;
+      const previous = previousStation ?? firstSitting;
       const priorVariant = station
         ? previous && checkpointSchema.parse(JSON.parse(previous.checkpoint)).variant
         : current?.checkpoint.variant;
@@ -649,9 +654,21 @@ export class CourseStore {
           const acknowledged = [...cp.acknowledged, step.id];
           const skipped = action.type === 'skip' ? [...cp.skipped, step.id] : cp.skipped;
           if (index === lesson.steps.length - 1 || (step.kind === 'checkpoint' && step.station && cp.practice)) {
+            if (!cp.practice && a.lessonId === finnishExtensionExit.lessonId) {
+              const plan = extensionStages.fi;
+              const groups = courseUnits('fi').filter((group) => group.stageId === 'stage.a1-everyday');
+              const requiredLessons = groups.flatMap((group) => group.lessons);
+              const completed = this.completed('fi');
+              const requiredStations = [finnishExtensionExit.opener, ...finnishExtensionExit.stations];
+              if (groups.length !== plan.units || requiredLessons.length !== plan.lessons ||
+                  !requiredLessons.every(({ lesson }) => lesson.id === a.lessonId || completed.has(lesson.id)) ||
+                  !requiredStations.every((id) => acknowledged.includes(id)))
+                throw Error('Complete the preceding lesson first.');
+            }
             status = 'completed';
             cp = { ...cp, pending: false, acknowledged, skipped };
-            if (!cp.practice && (!parallelRoute(step, cp.variant) || lesson.id === confidenceExit.lessonId))
+            if (!cp.practice && (!parallelRoute(step, cp.variant) ||
+                lesson.id === confidenceExit.lessonId || lesson.id === finnishExtensionExit.lessonId))
               this.db.runSync(
                 'INSERT INTO course_completions VALUES(?,?,?,?,?,?)',
                 a.languageId,

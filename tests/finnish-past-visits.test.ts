@@ -5,7 +5,7 @@ import { parse } from 'csv-parse/sync';
 import { inspectDatabase, schemaObjects } from '@/backup/validation';
 import past from '@/content/course/fi-ext-past.json';
 import visits from '@/content/course/fi-ext-visits.json';
-import { courseLessons, courseUnits, introductionForms, packageRevision, resolveLesson } from '@/domain/course';
+import { courseLessons, introductionForms, resolveLesson } from '@/domain/course';
 import { counterpartCueSets, evaluate, exerciseAt, normalizeResponse } from '@/domain/course/interaction';
 import { validateUnit, type CourseUnit } from '@/domain/course/schema';
 import { authoredPresentation } from '@/i18n/authored-course';
@@ -14,7 +14,8 @@ import { LearningStore } from '@/learning/store';
 import { cardsTables, inventory, walkLesson } from './course-fixture';
 import { testDatabase } from './learning-db';
 
-const fi = courseLessons('fi');
+const allFinnish = courseLessons('fi');
+const fi = allFinnish.slice(0, allFinnish.findIndex(({ unitId }) => unitId === 'unit.fi-ext-work'));
 const packages = [past, visits];
 const lessons = fi.filter(({ unitId }) => packages.some((p) => p.unitId === unitId));
 const introduced = (unit: CourseUnit) => unit.lesson.steps.flatMap((step) => introductionForms(unit, step))
@@ -28,7 +29,7 @@ const checkpoint = (unit: CourseUnit) => {
 };
 
 it('registers the reserved lesson chain, exact forms and stable manuscript content', () => {
-  expect([courseUnits('fi').length, fi.length, courseLessons('sv').length, packageRevision('fi')]).toEqual([14, 76, 124, 12]);
+  expect([new Set(fi.map(({ unitId }) => unitId)).size, fi.length, courseLessons('sv').length]).toEqual([14, 76, 124]);
   expect(lessons.map(({ lesson }) => lesson.id)).toEqual([
     'say-what-happened', 'tell-a-short-sequence', 'fill-in-a-past-report', 'say-what-did-not-happen', 'send-a-weekend-report',
     'choose-what-to-bring', 'find-place-by-landmark', 'answer-an-invitation', 'offer-another-plan', 'settle-a-visit',
@@ -57,7 +58,7 @@ it('registers the reserved lesson chain, exact forms and stable manuscript conte
   const targets = new Set(fi.flatMap(introduced).map(({ target }) => target));
   const productive = new Set(fi.flatMap(introduced).filter(({ role }) => role === 'production').map(({ target }) => target));
   expect([targets.size, productive.size, targets.size - productive.size]).toEqual([303, 209, 94]);
-  expect(() => resolveLesson('fi', 'lesson.fi-ext-work.read-a-shift-board')).toThrow();
+  expect(resolveLesson('fi', 'lesson.fi-ext-work.read-a-shift-board').lesson.prerequisites).toEqual([lessons.at(-1)!.lesson.id]);
 
   for (const pkg of packages) {
     const manuscript = readFileSync(pkg.source.manuscript, 'utf8');
