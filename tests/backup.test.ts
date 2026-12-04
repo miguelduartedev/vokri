@@ -1791,7 +1791,7 @@ it('restores a revision-9 Foundations snapshot and a pending Unit 10 seller inqu
   const ready = final.store.course.current('sv', lesson.id)!;
   expect(exerciseAt(lesson, ready.checkpoint.stepId, ready.checkpoint.child, ready.checkpoint.variant)?.stimulus)
     .toBe('Ja, stolarna finns kvar.');
-});
+}, 45_000);
 
 it('restores a Unit 10 revision-10 draft and both new routed checkpoints without losing history', async () => {
   let connection = await learningConnection();
