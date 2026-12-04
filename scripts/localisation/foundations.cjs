@@ -7,7 +7,7 @@ const stageInventory = {
   extension: { units: 7, lessons: 34 },
   confidence: { units: 8, lessons: 44 },
   finnish: { units: 8, lessons: 46 },
-  finnishExtension: { units: 4, lessons: 20 },
+  finnishExtension: { units: 6, lessons: 30 },
 };
 
 function checkStageLocalisation(stage, root = path.resolve(__dirname, '../..'), units = []) {
@@ -186,12 +186,12 @@ function checkStageLocalisation(stage, root = path.resolve(__dirname, '../..'), 
             }
             check(!exercise.cue || item.cue || item.retainedEnglishCue, exercise.id + ' has an unclassified explicit assessment cue.');
             if (exercise.hint) check(pair(item.hint), exercise.id + ' requires translated hint text.');
-            if (exercise.selfCheck) {
-              check(keysMatch(item.checklist, exercise.selfCheck.map(({ id }) => id)) &&
-                Object.values(item.checklist ?? {}).every(pair), exercise.id + ' requires a complete writing checklist.');
-              checklists += exercise.selfCheck.length;
-              if (summary.addedPresentationIds) exercise.selfCheck = exercise.selfCheck.map(({ text }) => text);
-            }
+          }
+          if ((confidence || finnishExtension) && exercise.selfCheck) {
+            check(keysMatch(item.checklist, exercise.selfCheck.map(({ id }) => id)) &&
+              Object.values(item.checklist ?? {}).every(pair), exercise.id + ' requires a complete writing checklist.');
+            checklists += exercise.selfCheck.length;
+            if (summary.addedPresentationIds) exercise.selfCheck = exercise.selfCheck.map(({ text }) => text);
           }
           for (const [id, label] of Object.entries(item.choices ?? {})) {
             check(exercise.choices?.some((choice) => choice.id === id) && counterpartCopy(label), exercise.id + ' has an invalid option translation.');
@@ -226,6 +226,7 @@ function checkStageLocalisation(stage, root = path.resolve(__dirname, '../..'), 
         teachingProse: sourceProse, exampleTranslations: translations, inlineExampleTranslations: glosses,
         protectedTeachingBlocks: protectedBlocks, libraryReferences: references.size,
       })) check(count === summary[label], unit + ' ' + label + ' total drifted.');
+      if (finnishExtension) check(checklists === (summary.checklistItems ?? 0), unit + ' writing checklist total drifted.');
       check(keysMatch(overlay.references, [...references]) && Object.values(overlay.references).every((copy) =>
         (copy.meaning || copy.title) && Object.values(copy).every(pair)), unit + ' Library references drifted.');
     } else {

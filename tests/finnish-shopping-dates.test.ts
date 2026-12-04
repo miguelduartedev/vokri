@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import { parse } from 'csv-parse/sync';
 import { inspectCourse } from '@/backup/course-validation';
 import { inspectDatabase, schemaObjects } from '@/backup/validation';
-import { courseLessons, courseUnits, introductionForms, packageRevision, resolveLesson } from '@/domain/course';
+import { courseLessons, introductionForms } from '@/domain/course';
 import { validateUnit } from '@/domain/course/schema';
 import { counterpartCueSets, enterStep, evaluate, exerciseAt, nextPracticeRoute } from '@/domain/course/interaction';
 import { authoredPresentation } from '@/i18n/authored-course';
@@ -17,22 +17,21 @@ import { testDatabase } from './learning-db';
 const fi = courseLessons('fi');
 const units = new Set(['unit.fi-ext-shopping', 'unit.fi-ext-dates']);
 const lessons = fi.filter(({ unitId }) => units.has(unitId));
+const throughDates = fi.slice(0, fi.indexOf(lessons.at(-1)!) + 1);
 
 const ledger = parse(readFileSync('docs/curriculum/vocabulary/finnish_a1_extension_vocabulary_occurrences.csv'), {
   columns: true,
 }) as { lessonId: string; wordId: string; lesson: string; role: string; forms: string }[];
 
 it('encodes the ten reserved IDs, prerequisite edges, exact vocabulary forms and 140 minutes', () => {
-  expect(courseUnits('fi')).toHaveLength(12);
-  expect(fi).toHaveLength(66);
+  expect(new Set(throughDates.map(({ unitId }) => unitId)).size).toBe(12);
+  expect(throughDates).toHaveLength(66);
   expect(courseLessons('sv')).toHaveLength(124);
-  expect(packageRevision('fi')).toBe(11);
-  const lexical = fi.flatMap((unit) => unit.lesson.steps.flatMap((step) => introductionForms(unit, step)))
+  const lexical = throughDates.flatMap((unit) => unit.lesson.steps.flatMap((step) => introductionForms(unit, step)))
     .filter(({ target }) => target.startsWith('vocab.'));
   const targets = new Set(lexical.map(({ target }) => target));
   const productive = new Set(lexical.filter(({ role }) => role === 'production').map(({ target }) => target));
   expect([targets.size, productive.size, targets.size - productive.size]).toEqual([271, 190, 81]);
-  expect(() => resolveLesson('fi', 'lesson.fi-ext-past.say-what-happened')).toThrow();
   const allocations = ledger.filter(({ lesson }) => /^(11|12)\./u.test(lesson));
   const distinct = <T>(values: T[]) => [...new Set(values)];
   expect(lessons.map(({ lesson }) => lesson.id)).toEqual(distinct(allocations.map(({ lessonId }) => lessonId))

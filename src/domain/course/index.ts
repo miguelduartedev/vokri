@@ -11,6 +11,8 @@ import svTimetable from '../../content/course/sv-your-everyday-life.json';
 import fiExtensionVerbs from '../../content/course/fi-ext-verbs.json';
 import fiExtensionHousing from '../../content/course/fi-ext-housing.json';
 import fiExtensionShopping from '../../content/course/fi-ext-shopping.json';
+import fiExtensionPast from '../../content/course/fi-ext-past.json';
+import fiExtensionVisits from '../../content/course/fi-ext-visits.json';
 import fiExtensionDates from '../../content/course/fi-ext-dates.json';
 import { extensionStages } from './extension';
 import fiDirections from '../../content/course/fi-getting-around.json';
@@ -43,7 +45,7 @@ import { unitSchema, exerciseSchema, type CourseUnit } from './schema';
 const openings = { fi: finnish, sv: swedish };
 const hello = { fi: fiHello, sv: svHello };
 const manifests = {
-  fi: { revision: 11, following: [fiPeople, fiActions, fiLocations, fiFood, fiDailyLife, fiDescriptions, fiDirections, fiExtensionVerbs, fiExtensionHousing, fiExtensionShopping, fiExtensionDates] },
+  fi: { revision: 12, following: [fiPeople, fiActions, fiLocations, fiFood, fiDailyLife, fiDescriptions, fiDirections, fiExtensionVerbs, fiExtensionHousing, fiExtensionShopping, fiExtensionDates, fiExtensionPast, fiExtensionVisits] },
   sv: { revision: 17, following: [svProfiles, svBelongings, svTimetable, svShopping, svFreeTime, svFinishedEvents, svFamily, svStage, svListings, svExperiences, svWeather, svTransport, svDirectionsPlanning, svNotices, svFriends, svFoodPreferences, svRestaurant, svWork, svWorkHistory, svOccasions, svInvitationReplies, svSmallTalk, svStudyPlans] },
 };
 type Completion = {

@@ -1,0 +1,3292 @@
+{
+  "language": "fi",
+  "courseId": "course.fi",
+  "stageId": "stage.a1-everyday",
+  "unitId": "unit.fi-ext-visits",
+  "unitTitle": "Food, celebrations and invitations",
+  "source": {
+    "manuscript": "docs/curriculum/authoring/finnish-extension/unit-14-fi-ext-visits-complete-specification.md",
+    "manuscriptRevision": "1.0-authoring",
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri manuscript. Curriculum owner approval for personal use is recorded in the handoff."
+  },
+  "vocabulary": [
+    {
+      "languageId": "fi",
+      "wordId": "vocab.tuoda",
+      "form": "tuoda",
+      "sense": "bring a portion to the visit",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "tuoda",
+          "sense": "bring a portion to the visit",
+          "stepId": "step.fi-ext-visits.choose-what-to-bring.food-amounts",
+          "role": "production"
+        },
+        {
+          "form": "tuon",
+          "sense": "bring a portion to the visit",
+          "stepId": "step.fi-ext-visits.choose-what-to-bring.food-amounts",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kakku",
+      "form": "kakku",
+      "sense": "cake as a food and portion",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "kakku",
+          "sense": "cake as a food and portion",
+          "stepId": "step.fi-ext-visits.choose-what-to-bring.food-amounts",
+          "role": "production"
+        },
+        {
+          "form": "kakkua",
+          "sense": "cake as a food and portion",
+          "stepId": "step.fi-ext-visits.choose-what-to-bring.food-amounts",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.mehu",
+      "form": "mehu",
+      "sense": "juice as a drink",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "mehu",
+          "sense": "juice as a drink",
+          "stepId": "step.fi-ext-visits.choose-what-to-bring.food-amounts",
+          "role": "production"
+        },
+        {
+          "form": "mehua",
+          "sense": "juice as a drink",
+          "stepId": "step.fi-ext-visits.choose-what-to-bring.food-amounts",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.salaatti",
+      "form": "salaatti",
+      "sense": "salad as a dish or portion",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "salaatti",
+          "sense": "salad as a dish or portion",
+          "stepId": "step.fi-ext-visits.choose-what-to-bring.food-amounts",
+          "role": "production"
+        },
+        {
+          "form": "salaattia",
+          "sense": "salad as a dish or portion",
+          "stepId": "step.fi-ext-visits.choose-what-to-bring.food-amounts",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.litra",
+      "form": "litra",
+      "sense": "litre used on a shopping note",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "litra",
+          "sense": "litre used on a shopping note",
+          "stepId": "step.fi-ext-visits.choose-what-to-bring.food-amounts",
+          "role": "recognition"
+        },
+        {
+          "form": "litraa",
+          "sense": "litre used on a shopping note",
+          "stepId": "step.fi-ext-visits.choose-what-to-bring.food-amounts",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.jääkaappi",
+      "form": "jääkaappi",
+      "sense": "refrigerator and location in it",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "jääkaappi",
+          "sense": "refrigerator and location in it",
+          "stepId": "step.fi-ext-visits.choose-what-to-bring.food-amounts",
+          "role": "recognition"
+        },
+        {
+          "form": "jääkaapissa",
+          "sense": "refrigerator and location in it",
+          "stepId": "step.fi-ext-visits.choose-what-to-bring.food-amounts",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.vieressä",
+      "form": "vieressä",
+      "sense": "beside a landmark with genitive",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "vieressä",
+          "sense": "beside a landmark with genitive",
+          "stepId": "step.fi-ext-visits.find-place-by-landmark.landmarks-and-postpositions",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.edessä",
+      "form": "edessä",
+      "sense": "in front of with genitive",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "edessä",
+          "sense": "in front of with genitive",
+          "stepId": "step.fi-ext-visits.find-place-by-landmark.landmarks-and-postpositions",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.takana",
+      "form": "takana",
+      "sense": "behind with genitive",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "takana",
+          "sense": "behind with genitive",
+          "stepId": "step.fi-ext-visits.find-place-by-landmark.landmarks-and-postpositions",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.alla",
+      "form": "alla",
+      "sense": "under with genitive",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "alla",
+          "sense": "under with genitive",
+          "stepId": "step.fi-ext-visits.find-place-by-landmark.landmarks-and-postpositions",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.juhla",
+      "form": "juhla",
+      "sense": "celebration and direction to it",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "juhla",
+          "sense": "celebration and direction to it",
+          "stepId": "step.fi-ext-visits.answer-an-invitation.invitations-and-reasons",
+          "role": "production"
+        },
+        {
+          "form": "juhlaan",
+          "sense": "celebration and direction to it",
+          "stepId": "step.fi-ext-visits.answer-an-invitation.invitations-and-reasons",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.koska",
+      "form": "koska",
+      "sense": "because with a familiar reason clause",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "koska",
+          "sense": "because with a familiar reason clause",
+          "stepId": "step.fi-ext-visits.answer-an-invitation.invitations-and-reasons",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.vapaa",
+      "form": "vapaa",
+      "sense": "available at a particular time",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "vapaa",
+          "sense": "available at a particular time",
+          "stepId": "step.fi-ext-visits.answer-an-invitation.invitations-and-reasons",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kutsua",
+      "form": "kutsua",
+      "sense": "invite in a message",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "kutsua",
+          "sense": "invite in a message",
+          "stepId": "step.fi-ext-visits.answer-an-invitation.invitations-and-reasons",
+          "role": "recognition"
+        },
+        {
+          "form": "kutsuu",
+          "sense": "invite in a message",
+          "stepId": "step.fi-ext-visits.answer-an-invitation.invitations-and-reasons",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.vieras",
+      "form": "vieras",
+      "sense": "guest at an event",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "vieras",
+          "sense": "guest at an event",
+          "stepId": "step.fi-ext-visits.answer-an-invitation.invitations-and-reasons",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.ehdottaa",
+      "form": "ehdottaa",
+      "sense": "suggest a time in a message",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "ehdottaa",
+          "sense": "suggest a time in a message",
+          "stepId": "step.fi-ext-visits.offer-another-plan.suggesting-a-time",
+          "role": "production"
+        },
+        {
+          "form": "ehdotan",
+          "sense": "suggest a time in a message",
+          "stepId": "step.fi-ext-visits.offer-another-plan.suggesting-a-time",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.tavata",
+      "form": "tavata",
+      "sense": "meet at a time or place",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "tavata",
+          "sense": "meet at a time or place",
+          "stepId": "step.fi-ext-visits.offer-another-plan.suggesting-a-time",
+          "role": "production"
+        },
+        {
+          "form": "tapaan",
+          "sense": "meet at a time or place",
+          "stepId": "step.fi-ext-visits.offer-another-plan.suggesting-a-time",
+          "role": "production"
+        },
+        {
+          "form": "tapaamme",
+          "sense": "meet at a time or place",
+          "stepId": "step.fi-ext-visits.offer-another-plan.suggesting-a-time",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.vaihtoehto",
+      "form": "vaihtoehto",
+      "sense": "a possible choice on a list",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "vaihtoehto",
+          "sense": "a possible choice on a list",
+          "stepId": "step.fi-ext-visits.offer-another-plan.suggesting-a-time",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.siksi",
+      "form": "siksi",
+      "sense": "that is why in a message",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "siksi",
+          "sense": "that is why in a message",
+          "stepId": "step.fi-ext-visits.offer-another-plan.suggesting-a-time",
+          "role": "recognition"
+        }
+      ]
+    }
+  ],
+  "reuseVocabulary": [
+    "vocab.poyta",
+    "vocab.ovi",
+    "vocab.tyo",
+    "vocab.voida"
+  ],
+  "teachingFormExtensions": {
+    "vocab.poyta": [
+      {
+        "form": "pöytä",
+        "sense": "table and genitive landmark",
+        "stepId": "step.fi-ext-visits.find-place-by-landmark.landmarks-and-postpositions",
+        "role": "production"
+      },
+      {
+        "form": "pöydän",
+        "sense": "table and genitive landmark",
+        "stepId": "step.fi-ext-visits.find-place-by-landmark.landmarks-and-postpositions",
+        "role": "production"
+      }
+    ],
+    "vocab.ovi": [
+      {
+        "form": "oven",
+        "sense": "door as a genitive landmark",
+        "stepId": "step.fi-ext-visits.find-place-by-landmark.landmarks-and-postpositions",
+        "role": "production"
+      }
+    ],
+    "vocab.tyo": [
+      {
+        "form": "töissä",
+        "sense": "at work in a fixed expression",
+        "stepId": "step.fi-ext-visits.answer-an-invitation.invitations-and-reasons",
+        "role": "production"
+      }
+    ],
+    "vocab.voida": [
+      {
+        "form": "voimmeko",
+        "sense": "ask or state what we can do",
+        "stepId": "step.fi-ext-visits.offer-another-plan.suggesting-a-time",
+        "role": "production"
+      },
+      {
+        "form": "voimme",
+        "sense": "ask or state what we can do",
+        "stepId": "step.fi-ext-visits.offer-another-plan.suggesting-a-time",
+        "role": "production"
+      }
+    ]
+  },
+  "phrases": [
+    {
+      "id": "phrase.fi-ext-visits.meeting-question",
+      "expression": "Voimmeko tavata …?",
+      "english": "Voimmeko tavata …? asks if both people can meet. A suggestion becomes agreed when the other person accepts it.",
+      "role": "recognition"
+    }
+  ],
+  "reusePhrases": [],
+  "concepts": [
+    {
+      "id": "grammar.fi-ext-visits.food-amount",
+      "expression": "vähän mehua · paljon salaattia · kaksi omenaa",
+      "english": "Use the familiar partitive form with vähän and paljon for an amount. Count separate items with a number and the taught noun form, as in kaksi omenaa.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.fi-ext-visits.genitive-landmark",
+      "expression": "oven edessä · pöydän vieressä",
+      "english": "In these expressions the genitive landmark comes before the postposition. The last word tells the relation.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.fi-ext-visits.reason-with-koska",
+      "expression": "En voi tulla, koska olen töissä.",
+      "english": "Use koska to join the decision to its reason. Learn töissä as a whole expression meaning at work.",
+      "role": "recognition"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson.fi-ext-visits.choose-what-to-bring",
+      "revision": 1,
+      "title": "Decide what and how much to bring",
+      "objective": "Use the host’s list to decide whether to count items or bring an amount.",
+      "minutes": [
+        14,
+        14
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-past.send-a-weekend-report"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-visits.choose-what-to-bring.food-amounts",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "vocab.tuoda-tuoda",
+              "kind": "example",
+              "text": "tuoda",
+              "translation": "bring a portion to the visit"
+            },
+            {
+              "id": "vocab.tuoda-tuon",
+              "kind": "example",
+              "text": "tuon",
+              "translation": "I’ll bring"
+            },
+            {
+              "id": "vocab.kakku-kakku",
+              "kind": "example",
+              "text": "kakku",
+              "translation": "cake as a food and portion"
+            },
+            {
+              "id": "vocab.kakku-kakkua",
+              "kind": "example",
+              "text": "kakkua",
+              "translation": "cake as an amount"
+            },
+            {
+              "id": "vocab.mehu-mehu",
+              "kind": "example",
+              "text": "mehu",
+              "translation": "juice as a drink"
+            },
+            {
+              "id": "vocab.mehu-mehua",
+              "kind": "example",
+              "text": "mehua",
+              "translation": "juice as an amount"
+            },
+            {
+              "id": "vocab.salaatti-salaatti",
+              "kind": "example",
+              "text": "salaatti",
+              "translation": "salad as a dish or portion"
+            },
+            {
+              "id": "vocab.salaatti-salaattia",
+              "kind": "example",
+              "text": "salaattia",
+              "translation": "salad as an amount"
+            },
+            {
+              "id": "vocab.litra-litra",
+              "kind": "example",
+              "text": "litra",
+              "translation": "litre used on a shopping note"
+            },
+            {
+              "id": "vocab.litra-litraa",
+              "kind": "example",
+              "text": "litraa",
+              "translation": "litres"
+            },
+            {
+              "id": "vocab.jääkaappi-jääkaappi",
+              "kind": "example",
+              "text": "jääkaappi",
+              "translation": "refrigerator and location in it"
+            },
+            {
+              "id": "vocab.jääkaappi-jääkaapissa",
+              "kind": "example",
+              "text": "jääkaapissa",
+              "translation": "in the fridge"
+            }
+          ],
+          "linked": [
+            "vocab.tuoda",
+            "vocab.kakku",
+            "vocab.mehu",
+            "vocab.salaatti",
+            "vocab.litra",
+            "vocab.jääkaappi"
+          ],
+          "encounters": [
+            "vocab.tuoda",
+            "vocab.kakku",
+            "vocab.mehu",
+            "vocab.salaatti",
+            "vocab.litra",
+            "vocab.jääkaappi"
+          ]
+        },
+        {
+          "id": "step.fi-ext-visits.choose-what-to-bring.amount-before-count",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "portion",
+              "kind": "text",
+              "text": "A host may ask for a little of a food or drink. Compare vähän kakkua, vähän mehua and vähän salaattia. Tuon says what you will bring for the group."
+            },
+            {
+              "id": "juice",
+              "kind": "example",
+              "text": "Tuon vähän mehua.",
+              "translation": "I’ll bring a little juice."
+            },
+            {
+              "id": "cake",
+              "kind": "example",
+              "text": "Otan vähän kakkua.",
+              "translation": "I’ll have a little cake."
+            },
+            {
+              "id": "count",
+              "kind": "text",
+              "text": "If the things are separate items, the number tells you how many. Retrieve the familiar numeral pattern from the shop and food units."
+            },
+            {
+              "id": "apples",
+              "kind": "example",
+              "text": "Tarvitsen kaksi omenaa.",
+              "translation": "I need two apples."
+            }
+          ],
+          "linked": [
+            "grammar.fi-ext-visits.food-amount"
+          ],
+          "encounters": [
+            "grammar.fi-ext-visits.food-amount"
+          ]
+        },
+        {
+          "id": "step.fi-ext-visits.choose-what-to-bring.compare-host-and-list",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-visits.choose-what-to-bring.compare-host-and-list"
+        },
+        {
+          "id": "step.fi-ext-visits.choose-what-to-bring.guide-a-portion",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-visits.choose-what-to-bring.guide-a-portion"
+        },
+        {
+          "id": "step.fi-ext-visits.choose-what-to-bring.write-a-new-amount",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-visits.choose-what-to-bring.write-a-new-amount"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-visits.choose-what-to-bring.compare-host-and-list",
+          "lessonId": "lesson.fi-ext-visits.choose-what-to-bring",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "What does Aino need for the table?",
+          "stimulus": "Aino: Hei! Tule meille lauantaina kello kolme. Meillä on kahvia ja paljon kakkua. Jääkaapissa on kaksi litraa mehua. Tarvitsen vielä vähän salaattia. Olli tuo kaksi omenaa, joten omenoita on jo tarpeeksi. Voit tulla ensin meille ja mennä sitten kotiin.\nLista lauantaille: mehua on, kakkua on, omenat tulevat. Pöytään tarvitaan vielä vähän salaattia.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "amount"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "There is already juice and cake. The list still asks for a little salad.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "juice": "The message says there is already juice in the fridge."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "amount",
+              "text": "Vähän salaattia"
+            },
+            {
+              "id": "juice",
+              "text": "Mehua"
+            },
+            {
+              "id": "cake",
+              "text": "Lisää kakkua"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-visits.choose-what-to-bring.guide-a-portion",
+          "lessonId": "lesson.fi-ext-visits.choose-what-to-bring",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided_construction",
+          "prompt": "Build a sentence offering a little salad.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Tuon vähän salaattia."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The amount frame uses salaattia after vähän.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "tokens": [
+            {
+              "id": "part-1",
+              "text": "Tuon"
+            },
+            {
+              "id": "part-2",
+              "text": "vähän"
+            },
+            {
+              "id": "part-3",
+              "text": "salaattia."
+            }
+          ],
+          "sequences": [
+            [
+              "part-1",
+              "part-2",
+              "part-3"
+            ]
+          ]
+        },
+        {
+          "id": "ex.fi-ext-visits.choose-what-to-bring.write-a-new-amount",
+          "lessonId": "lesson.fi-ext-visits.choose-what-to-bring",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write a short update in Finnish.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Tuon vähän kakkua.",
+            "Minä tuon vähän kakkua.",
+            "Vähän kakkua tuon."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The offer gives the food and the requested amount.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "Tuon vähän kakku.": "The food and amount fit. Use the taught form after vähän."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "You will bring a little cake."
+          },
+          "dimensionsByAnswer": {
+            "tuon vähän kakkua": {
+              "Food": "demonstrated",
+              "Amount": "demonstrated",
+              "Partitive": "demonstrated"
+            },
+            "minä tuon vähän kakkua": {
+              "Food": "demonstrated",
+              "Amount": "demonstrated",
+              "Partitive": "demonstrated"
+            },
+            "vähän kakkua tuon": {
+              "Food": "demonstrated",
+              "Amount": "demonstrated",
+              "Partitive": "demonstrated"
+            },
+            "tuon paljon kakkua": {
+              "Food": "demonstrated",
+              "Partitive": "demonstrated",
+              "Amount": "difficulty"
+            },
+            "tuon vähän kakku": {
+              "Food": "demonstrated",
+              "Amount": "demonstrated",
+              "Partitive": "difficulty"
+            }
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You used the right quantity frame to say what you would bring."
+      }
+    },
+    {
+      "id": "lesson.fi-ext-visits.find-place-by-landmark",
+      "revision": 1,
+      "title": "Find a place from a landmark",
+      "objective": "Say where something is in relation to a nearby object.",
+      "minutes": [
+        14,
+        14
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-visits.choose-what-to-bring"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-visits.find-place-by-landmark.landmarks-and-postpositions",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "vocab.vieressä-vieressä",
+              "kind": "example",
+              "text": "vieressä",
+              "translation": "beside a landmark with genitive"
+            },
+            {
+              "id": "vocab.edessä-edessä",
+              "kind": "example",
+              "text": "edessä",
+              "translation": "in front of with genitive"
+            },
+            {
+              "id": "vocab.takana-takana",
+              "kind": "example",
+              "text": "takana",
+              "translation": "behind with genitive"
+            },
+            {
+              "id": "vocab.alla-alla",
+              "kind": "example",
+              "text": "alla",
+              "translation": "under with genitive"
+            },
+            {
+              "id": "vocab.poyta-pöytä",
+              "kind": "example",
+              "text": "pöytä",
+              "translation": "table and genitive landmark"
+            },
+            {
+              "id": "vocab.poyta-pöydän",
+              "kind": "example",
+              "text": "pöydän",
+              "translation": "of the table"
+            },
+            {
+              "id": "vocab.ovi-oven",
+              "kind": "example",
+              "text": "oven",
+              "translation": "door as a genitive landmark"
+            }
+          ],
+          "linked": [
+            "vocab.vieressä",
+            "vocab.edessä",
+            "vocab.takana",
+            "vocab.alla",
+            "vocab.poyta",
+            "vocab.ovi"
+          ],
+          "encounters": [
+            "vocab.vieressä",
+            "vocab.edessä",
+            "vocab.takana",
+            "vocab.alla",
+            "vocab.poyta",
+            "vocab.ovi"
+          ],
+          "promotions": [
+            "vocab.poyta"
+          ]
+        },
+        {
+          "id": "step.fi-ext-visits.find-place-by-landmark.landmark-first",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "rule",
+              "kind": "text",
+              "text": "As with the familiar genitive before kanssa, name the landmark first: ovi → oven, pöytä → pöydän. Add edessä or vieressä. For reading, takana is behind and alla is under."
+            },
+            {
+              "id": "door",
+              "kind": "example",
+              "text": "Avain on oven edessä.",
+              "translation": "The key is in front of the door."
+            },
+            {
+              "id": "table",
+              "kind": "example",
+              "text": "Pöydän vieressä on tuoli.",
+              "translation": "There is a chair beside the table."
+            }
+          ],
+          "linked": [
+            "grammar.fi-ext-visits.genitive-landmark"
+          ],
+          "encounters": [
+            "grammar.fi-ext-visits.genitive-landmark"
+          ]
+        },
+        {
+          "id": "step.fi-ext-visits.find-place-by-landmark.read-changed-waiting-point",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-visits.find-place-by-landmark.read-changed-waiting-point"
+        },
+        {
+          "id": "step.fi-ext-visits.find-place-by-landmark.guide-landmark-order",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-visits.find-place-by-landmark.guide-landmark-order"
+        },
+        {
+          "id": "step.fi-ext-visits.find-place-by-landmark.write-the-revised-point",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-visits.find-place-by-landmark.write-the-revised-point"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-visits.find-place-by-landmark.read-changed-waiting-point",
+          "lessonId": "lesson.fi-ext-visits.find-place-by-landmark",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Where will Mira wait now?",
+          "stimulus": "Mira: Olen täällä kello neljä. Eilen olin ovella, mutta tänään odotan pöydän vieressä. Tule sinne kello viisi. Jos et löydä minua, voit soittaa.\nHuoneen paikat: Pöydän alla on kirja. Oven takana on tuoli. Pöydän vieressä on tilaa kahdelle. Keittiön jääkaapissa on mehua. Olohuoneessa on toinen tuoli. Avain on keittiössä.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "table"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Mira’s new line says she will wait beside the table. The other lines locate objects.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "table",
+              "text": "Pöydän vieressä"
+            },
+            {
+              "id": "behind",
+              "text": "Oven takana"
+            },
+            {
+              "id": "under",
+              "text": "Pöydän alla"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-visits.find-place-by-landmark.guide-landmark-order",
+          "lessonId": "lesson.fi-ext-visits.find-place-by-landmark",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided_construction",
+          "prompt": "Build the location beside the door.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Odotan oven vieressä."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Oven is the genitive landmark. Vieressä tells where you are in relation to it.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "tokens": [
+            {
+              "id": "part-1",
+              "text": "Odotan"
+            },
+            {
+              "id": "part-2",
+              "text": "oven"
+            },
+            {
+              "id": "part-3",
+              "text": "vieressä."
+            }
+          ],
+          "sequences": [
+            [
+              "part-1",
+              "part-2",
+              "part-3"
+            ]
+          ]
+        },
+        {
+          "id": "ex.fi-ext-visits.find-place-by-landmark.write-the-revised-point",
+          "lessonId": "lesson.fi-ext-visits.find-place-by-landmark",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write a short update in Finnish.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Odotan pöydän edessä.",
+            "Minä odotan pöydän edessä.",
+            "Pöydän edessä odotan."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The place and the relation match the new card.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "Odotan pöytä edessä.": "The intended place is clear. Use the genitive landmark before edessä."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "You will wait in front of the table."
+          },
+          "dimensionsByAnswer": {
+            "odotan pöydän edessä": {
+              "Landmark": "demonstrated",
+              "Position": "demonstrated",
+              "Genitive": "demonstrated"
+            },
+            "minä odotan pöydän edessä": {
+              "Landmark": "demonstrated",
+              "Position": "demonstrated",
+              "Genitive": "demonstrated"
+            },
+            "pöydän edessä odotan": {
+              "Landmark": "demonstrated",
+              "Position": "demonstrated",
+              "Genitive": "demonstrated"
+            },
+            "odotan pöytä edessä": {
+              "Landmark": "demonstrated",
+              "Position": "demonstrated",
+              "Genitive": "difficulty"
+            },
+            "odotan pöydän vieressä": {
+              "Landmark": "demonstrated",
+              "Genitive": "demonstrated",
+              "Position": "difficulty"
+            }
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You gave a location relative to a landmark."
+      }
+    },
+    {
+      "id": "lesson.fi-ext-visits.answer-an-invitation",
+      "revision": 1,
+      "title": "Accept or decline with a reason",
+      "objective": "Read two replies and send a clear answer with a familiar reason.",
+      "minutes": [
+        14,
+        14
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-visits.find-place-by-landmark"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-visits.answer-an-invitation.invitations-and-reasons",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "vocab.juhla-juhla",
+              "kind": "example",
+              "text": "juhla",
+              "translation": "celebration and direction to it"
+            },
+            {
+              "id": "vocab.juhla-juhlaan",
+              "kind": "example",
+              "text": "juhlaan",
+              "translation": "to the party"
+            },
+            {
+              "id": "vocab.koska-koska",
+              "kind": "example",
+              "text": "koska",
+              "translation": "because with a familiar reason clause"
+            },
+            {
+              "id": "vocab.vapaa-vapaa",
+              "kind": "example",
+              "text": "vapaa",
+              "translation": "available at a particular time"
+            },
+            {
+              "id": "vocab.kutsua-kutsua",
+              "kind": "example",
+              "text": "kutsua",
+              "translation": "invite in a message"
+            },
+            {
+              "id": "vocab.kutsua-kutsuu",
+              "kind": "example",
+              "text": "kutsuu",
+              "translation": "invites"
+            },
+            {
+              "id": "vocab.vieras-vieras",
+              "kind": "example",
+              "text": "vieras",
+              "translation": "guest at an event"
+            },
+            {
+              "id": "vocab.tyo-töissä",
+              "kind": "example",
+              "text": "töissä",
+              "translation": "at work in a fixed expression"
+            }
+          ],
+          "linked": [
+            "vocab.juhla",
+            "vocab.koska",
+            "vocab.vapaa",
+            "vocab.kutsua",
+            "vocab.vieras",
+            "vocab.tyo"
+          ],
+          "encounters": [
+            "vocab.juhla",
+            "vocab.koska",
+            "vocab.vapaa",
+            "vocab.kutsua",
+            "vocab.vieras",
+            "vocab.tyo"
+          ]
+        },
+        {
+          "id": "step.fi-ext-visits.answer-an-invitation.decision-before-reason",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "reply",
+              "kind": "text",
+              "text": "Start with a short acknowledgement such as Kiitos! State whether you can come. Add the reason with koska, or put it in a second short sentence. Olen vapaa says you are available; olen töissä says you are at work."
+            },
+            {
+              "id": "decline",
+              "kind": "example",
+              "text": "Kiitos! En voi tulla, koska olen töissä.",
+              "translation": "Thanks! I can’t come because I’m at work."
+            },
+            {
+              "id": "accept",
+              "kind": "example",
+              "text": "Voin tulla juhlaan. Olen vapaa lauantaina.",
+              "translation": "I can come to the party. I’m free on Saturday."
+            },
+            {
+              "id": "help",
+              "kind": "example",
+              "text": "Voin auttaa.",
+              "translation": "I can help."
+            }
+          ],
+          "linked": [
+            "grammar.fi-ext-visits.reason-with-koska"
+          ],
+          "encounters": [
+            "grammar.fi-ext-visits.reason-with-koska"
+          ]
+        },
+        {
+          "id": "step.fi-ext-visits.answer-an-invitation.read-the-two-replies",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-visits.answer-an-invitation.read-the-two-replies"
+        },
+        {
+          "id": "step.fi-ext-visits.answer-an-invitation.guide-a-reason",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-visits.answer-an-invitation.guide-a-reason"
+        },
+        {
+          "id": "step.fi-ext-visits.answer-an-invitation.send-a-new-reply",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-visits.answer-an-invitation.send-a-new-reply"
+        },
+        {
+          "id": "step.fi-ext-visits.answer-an-invitation.show-the-connector",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-visits.answer-an-invitation.show-the-connector"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-visits.answer-an-invitation.read-the-two-replies",
+          "lessonId": "lesson.fi-ext-visits.answer-an-invitation",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Who can come at the time in the invitation?",
+          "stimulus": "Kutsu: Olli kutsuu meidät pieneen juhlaan perjantaina kello kuusi. Vieras voi tuoda vähän mehua.\nMira: Kiitos kutsusta! En voi tulla perjantaina, koska olen töissä kello seitsemään. Voin auttaa lauantaina, jos silloin tarvitaan apua.\nNoor: Kiitos! Perjantai sopii minulle. Olen iltapäivällä koulussa, mutta illalla olen vapaa. Voin tulla kello kuusi ja tuoda vähän salaattia.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "noor"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Noor is free on Friday evening. Mira can help another time.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "mira",
+              "text": "Mira"
+            },
+            {
+              "id": "noor",
+              "text": "Noor"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-visits.answer-an-invitation.guide-a-reason",
+          "lessonId": "lesson.fi-ext-visits.answer-an-invitation",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided_construction",
+          "prompt": "Join the refusal and the reason with the taught connector.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "En voi tulla, koska olen koulussa."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Koska introduces the reason after the decision.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "tokens": [
+            {
+              "id": "part-1",
+              "text": "En"
+            },
+            {
+              "id": "part-2",
+              "text": "voi"
+            },
+            {
+              "id": "part-3",
+              "text": "tulla,"
+            },
+            {
+              "id": "part-4",
+              "text": "koska"
+            },
+            {
+              "id": "part-5",
+              "text": "olen"
+            },
+            {
+              "id": "part-6",
+              "text": "koulussa."
+            }
+          ],
+          "sequences": [
+            [
+              "part-1",
+              "part-2",
+              "part-3",
+              "part-4",
+              "part-5",
+              "part-6"
+            ]
+          ]
+        },
+        {
+          "id": "ex.fi-ext-visits.answer-an-invitation.send-a-new-reply",
+          "lessonId": "lesson.fi-ext-visits.answer-an-invitation",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write a short update in Finnish.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "En voi tulla sunnuntaina, koska olen töissä.",
+            "Sunnuntaina en voi tulla, koska olen töissä.",
+            "En voi tulla sunnuntaina. Olen töissä.",
+            "Kiitos! En voi tulla sunnuntaina. Olen töissä.",
+            "Kiitos! En voi tulla sunnuntaina, koska olen töissä."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The host can tell what you decided and why.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "En voi tulla sunnuntaina.": "The decision is clear. Add your reason."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "You can’t come on Sunday because you’re at work."
+          },
+          "dimensionsByAnswer": {
+            "en voi tulla sunnuntaina koska olen töissä": {
+              "Decision": "demonstrated",
+              "Reason": "demonstrated",
+              "Day": "demonstrated"
+            },
+            "sunnuntaina en voi tulla koska olen töissä": {
+              "Decision": "demonstrated",
+              "Reason": "demonstrated",
+              "Day": "demonstrated"
+            },
+            "en voi tulla sunnuntaina olen töissä": {
+              "Decision": "demonstrated",
+              "Reason": "demonstrated",
+              "Day": "demonstrated"
+            },
+            "kiitos en voi tulla sunnuntaina olen töissä": {
+              "Decision": "demonstrated",
+              "Reason": "demonstrated",
+              "Day": "demonstrated"
+            },
+            "kiitos en voi tulla sunnuntaina koska olen töissä": {
+              "Decision": "demonstrated",
+              "Reason": "demonstrated",
+              "Day": "demonstrated"
+            },
+            "en voi tulla sunnuntaina": {
+              "Decision": "demonstrated",
+              "Day": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.fi-ext-visits.answer-an-invitation.show-the-connector",
+          "lessonId": "lesson.fi-ext-visits.answer-an-invitation",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Fill in the linking word.",
+          "stimulus": "Voin tulla, ___ olen vapaa.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "koska"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Koska links the acceptance to the reason.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You separated the decision from its reason."
+      }
+    },
+    {
+      "id": "lesson.fi-ext-visits.offer-another-plan",
+      "revision": 1,
+      "title": "Offer a workable alternative",
+      "objective": "Compare availability and suggest a plan the other person can respond to.",
+      "minutes": [
+        15,
+        15
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-visits.answer-an-invitation"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-visits.offer-another-plan.suggesting-a-time",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "vocab.ehdottaa-ehdottaa",
+              "kind": "example",
+              "text": "ehdottaa",
+              "translation": "suggest a time in a message"
+            },
+            {
+              "id": "vocab.ehdottaa-ehdotan",
+              "kind": "example",
+              "text": "ehdotan",
+              "translation": "I suggest"
+            },
+            {
+              "id": "vocab.tavata-tavata",
+              "kind": "example",
+              "text": "tavata",
+              "translation": "meet at a time or place"
+            },
+            {
+              "id": "vocab.tavata-tapaan",
+              "kind": "example",
+              "text": "tapaan",
+              "translation": "I meet"
+            },
+            {
+              "id": "vocab.tavata-tapaamme",
+              "kind": "example",
+              "text": "tapaamme",
+              "translation": "we meet"
+            },
+            {
+              "id": "vocab.vaihtoehto-vaihtoehto",
+              "kind": "example",
+              "text": "vaihtoehto",
+              "translation": "a possible choice on a list"
+            },
+            {
+              "id": "vocab.siksi-siksi",
+              "kind": "example",
+              "text": "siksi",
+              "translation": "that is why in a message"
+            },
+            {
+              "id": "vocab.voida-voimmeko",
+              "kind": "example",
+              "text": "voimmeko",
+              "translation": "can we?"
+            },
+            {
+              "id": "vocab.voida-voimme",
+              "kind": "example",
+              "text": "voimme",
+              "translation": "we can"
+            }
+          ],
+          "linked": [
+            "vocab.ehdottaa",
+            "vocab.tavata",
+            "vocab.vaihtoehto",
+            "vocab.siksi",
+            "vocab.voida"
+          ],
+          "encounters": [
+            "vocab.ehdottaa",
+            "vocab.tavata",
+            "vocab.vaihtoehto",
+            "vocab.siksi",
+            "vocab.voida"
+          ]
+        },
+        {
+          "id": "step.fi-ext-visits.offer-another-plan.propose-and-confirm",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "tell-and-ask",
+              "kind": "text",
+              "text": "Voimme is a statement about what we can do. With voimmeko you ask, followed by tavata in its base form. A clear day or time can place a present-tense proposal in the future."
+            },
+            {
+              "id": "reply",
+              "kind": "text",
+              "text": "Ehdotan introduces your idea. The other person can confirm it with Sopii. A new suggestion by itself leaves the decision open."
+            },
+            {
+              "id": "proposal",
+              "kind": "example",
+              "text": "Voimmeko tavata lauantaina kello neljä?",
+              "translation": "Can we meet on Saturday at four?"
+            },
+            {
+              "id": "not-available",
+              "kind": "example",
+              "text": "Perjantai ei sovi.",
+              "translation": "Friday doesn’t work."
+            }
+          ],
+          "linked": [
+            "phrase.fi-ext-visits.meeting-question"
+          ],
+          "encounters": [
+            "phrase.fi-ext-visits.meeting-question"
+          ]
+        },
+        {
+          "id": "step.fi-ext-visits.offer-another-plan.compare-the-options",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-visits.offer-another-plan.compare-the-options"
+        },
+        {
+          "id": "step.fi-ext-visits.offer-another-plan.guide-a-proposal",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-visits.offer-another-plan.guide-a-proposal"
+        },
+        {
+          "id": "step.fi-ext-visits.offer-another-plan.write-an-alternative-plan",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-visits.offer-another-plan.write-an-alternative-plan"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-visits.offer-another-plan.compare-the-options",
+          "lessonId": "lesson.fi-ext-visits.offer-another-plan",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Which option fits both people?",
+          "stimulus": "Kim: Hei! Voimmeko tavata perjantaina kello viisi kirjastossa? Voin myös tulla lauantaina kello kaksi tai neljä. Sunnuntaina olen kotona, mutta en voi tavata silloin. Olisi kiva nähdä.\nAino: Kiitos! Perjantaina olen töissä, siksi se ei sovi. Lauantaina olen vapaa vasta kello kolmen jälkeen. Kirjasto sopii minulle. Kello kaksi on liian aikaisin. En vielä tiedä, onko sinulla aikaa myöhemmin.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "late"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The later Saturday time is within both people’s availability. It has not been agreed yet.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "friday": "Aino is at work on Friday.",
+              "early": "Aino is free after three. Two is too early."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "friday",
+              "text": "Pe 17.00"
+            },
+            {
+              "id": "early",
+              "text": "La 14.00"
+            },
+            {
+              "id": "late",
+              "text": "La 16.00"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-visits.offer-another-plan.guide-a-proposal",
+          "lessonId": "lesson.fi-ext-visits.offer-another-plan",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided_construction",
+          "prompt": "Build a question that proposes a place.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Voimmeko tavata asemalla?"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The question invites the other person to confirm the station.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "tokens": [
+            {
+              "id": "part-1",
+              "text": "Voimmeko"
+            },
+            {
+              "id": "part-2",
+              "text": "tavata"
+            },
+            {
+              "id": "part-3",
+              "text": "asemalla?"
+            }
+          ],
+          "sequences": [
+            [
+              "part-1",
+              "part-2",
+              "part-3"
+            ]
+          ]
+        },
+        {
+          "id": "ex.fi-ext-visits.offer-another-plan.write-an-alternative-plan",
+          "lessonId": "lesson.fi-ext-visits.offer-another-plan",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write your own reply in Finnish before you compare it with a possible model. Explain why the original plan does not work and propose a new meeting.",
+          "stimulus": null,
+          "hint": null,
+          "accepted": [
+            "Tiistai ei sovi, koska olen töissä. Voimmeko tavata torstaina kello 17 kirjastossa?"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Compare your own proposal with the model using the checklist.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "cue": {
+            "language": "en",
+            "text": "The invitation is for Tuesday at 18.00. You are at work then. You can meet on Thursday at 17.00 at the library."
+          },
+          "requireDraft": true,
+          "selfCheck": [
+            {
+              "id": "time",
+              "text": "Did I give Thursday and 17.00?"
+            },
+            {
+              "id": "reason",
+              "text": "Did I explain why Tuesday does not work?"
+            },
+            {
+              "id": "proposal",
+              "text": "Did I propose a meeting at the library without presenting it as agreed?"
+            },
+            {
+              "id": "readable",
+              "text": "Can the recipient follow my message?"
+            }
+          ]
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You took part in independent writing and model comparison."
+      }
+    },
+    {
+      "id": "lesson.fi-ext-visits.settle-a-visit",
+      "revision": 1,
+      "title": "Settle the details of a visit",
+      "objective": "Read the host’s list, propose another time and interpret the confirmation.",
+      "minutes": [
+        16,
+        16
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-visits.offer-another-plan"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-visits.settle-a-visit.before-the-checkpoint",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "roles",
+              "kind": "text",
+              "text": "A host’s list distinguishes what is already available from what is needed. State your reason and propose a time. Then read where the host actually wants to meet."
+            },
+            {
+              "id": "retrieval",
+              "kind": "example",
+              "text": "Voinko tuoda kaksi omenaa?",
+              "translation": "Can I bring two apples?"
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.fi-ext-visits.settle-a-visit.checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Settle a visit",
+          "instruction": "Read the list and send your proposal. The reply appears after you acknowledge the proposal feedback.",
+          "linked": [],
+          "children": [
+            "ex.fi-ext-visits.settle-a-visit.primary.amount",
+            "ex.fi-ext-visits.settle-a-visit.primary.propose",
+            "ex.fi-ext-visits.settle-a-visit.primary.read-reply"
+          ],
+          "parallel": [
+            "ex.fi-ext-visits.settle-a-visit.parallel.amount",
+            "ex.fi-ext-visits.settle-a-visit.parallel.propose",
+            "ex.fi-ext-visits.settle-a-visit.parallel.read-reply"
+          ],
+          "routes": {
+            "primary": {
+              "id": "fi-visits-primary",
+              "label": "First scenario"
+            },
+            "parallel": {
+              "id": "fi-visits-parallel",
+              "label": "Alternative scenario"
+            },
+            "alternateInPractice": true
+          }
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-visits.settle-a-visit.primary.amount",
+          "lessonId": "lesson.fi-ext-visits.settle-a-visit",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Which entry matches the host’s request?",
+          "stimulus": "Hei! Kiva, että haluat tulla meille. Sopiiko sinulle sama paikka kuin viimeksi? Jos päivä ei sovi, voit ehdottaa toista aikaa. Vastaan illalla. Katso listaa ennen kuin menet kauppaan.\nLista: Kahvia on. Paljon kakkua on jo. Meillä on kaksi omenaa. Tarvitsen vielä vähän mehua.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "some"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The host asks for a small amount of the item that is still needed.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "plenty": "You found the right item. Check how much the host asks for.",
+              "already": "The host already has plenty of that. Look for what is still needed."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "plenty",
+              "text": "Paljon mehua"
+            },
+            {
+              "id": "some",
+              "text": "Vähän mehua"
+            },
+            {
+              "id": "already",
+              "text": "Vähän kakkua"
+            }
+          ],
+          "dimensionsByAnswer": {
+            "some": {
+              "Item": "demonstrated",
+              "Amount": "demonstrated"
+            },
+            "plenty": {
+              "Item": "demonstrated",
+              "Amount": "difficulty"
+            },
+            "already": {
+              "Item": "difficulty",
+              "Amount": "unverified"
+            }
+          },
+          "capability": "amount"
+        },
+        {
+          "id": "ex.fi-ext-visits.settle-a-visit.primary.propose",
+          "lessonId": "lesson.fi-ext-visits.settle-a-visit",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write why you cannot come at the original time. Propose a new day and time.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Perjantai ei sovi, koska olen töissä. Sopiiko lauantai kello 16?",
+            "Perjantai ei sovi, koska olen töissä. Sopiiko lauantai kello 16.00?",
+            "Perjantai ei sovi, koska olen töissä. Sopiiko lauantai kello 16:00?",
+            "Perjantai ei sovi, koska olen töissä. Käykö lauantai kello 16?",
+            "Perjantai ei sovi, koska olen töissä. Käykö lauantai kello 16.00?",
+            "Perjantai ei sovi, koska olen töissä. Käykö lauantai kello 16:00?",
+            "Perjantai ei sovi, koska olen töissä. Voimmeko tavata lauantaina kello 16?",
+            "Perjantai ei sovi, koska olen töissä. Voimmeko tavata lauantaina kello 16.00?",
+            "Perjantai ei sovi, koska olen töissä. Voimmeko tavata lauantaina kello 16:00?",
+            "Perjantai ei sovi, koska olen töissä. Voin tulla lauantaina kello 16.",
+            "Perjantai ei sovi, koska olen töissä. Minulle sopii lauantai kello 16.",
+            "Perjantai ei sovi. Olen töissä. Sopiiko lauantai kello 16?",
+            "Perjantai ei sovi. Olen töissä. Sopiiko lauantai kello 16.00?",
+            "Perjantai ei sovi. Olen töissä. Sopiiko lauantai kello 16:00?",
+            "Perjantai ei sovi. Olen töissä. Käykö lauantai kello 16?",
+            "Perjantai ei sovi. Olen töissä. Käykö lauantai kello 16.00?",
+            "Perjantai ei sovi. Olen töissä. Käykö lauantai kello 16:00?",
+            "Perjantai ei sovi. Olen töissä. Voimmeko tavata lauantaina kello 16?",
+            "Perjantai ei sovi. Olen töissä. Voimmeko tavata lauantaina kello 16.00?",
+            "Perjantai ei sovi. Olen töissä. Voimmeko tavata lauantaina kello 16:00?",
+            "Perjantai ei sovi. Olen töissä. Voin tulla lauantaina kello 16.",
+            "Perjantai ei sovi. Olen töissä. Minulle sopii lauantai kello 16.",
+            "En voi tulla perjantaina, koska olen töissä. Sopiiko lauantai kello 16?",
+            "En voi tulla perjantaina, koska olen töissä. Sopiiko lauantai kello 16.00?",
+            "En voi tulla perjantaina, koska olen töissä. Sopiiko lauantai kello 16:00?",
+            "En voi tulla perjantaina, koska olen töissä. Käykö lauantai kello 16?",
+            "En voi tulla perjantaina, koska olen töissä. Käykö lauantai kello 16.00?",
+            "En voi tulla perjantaina, koska olen töissä. Käykö lauantai kello 16:00?",
+            "En voi tulla perjantaina, koska olen töissä. Voimmeko tavata lauantaina kello 16?",
+            "En voi tulla perjantaina, koska olen töissä. Voimmeko tavata lauantaina kello 16.00?",
+            "En voi tulla perjantaina, koska olen töissä. Voimmeko tavata lauantaina kello 16:00?",
+            "En voi tulla perjantaina, koska olen töissä. Voin tulla lauantaina kello 16.",
+            "En voi tulla perjantaina, koska olen töissä. Minulle sopii lauantai kello 16.",
+            "Olen perjantaina töissä. Sopiiko lauantai kello 16?",
+            "Olen perjantaina töissä. Sopiiko lauantai kello 16.00?",
+            "Olen perjantaina töissä. Sopiiko lauantai kello 16:00?",
+            "Olen perjantaina töissä. Käykö lauantai kello 16?",
+            "Olen perjantaina töissä. Käykö lauantai kello 16.00?",
+            "Olen perjantaina töissä. Käykö lauantai kello 16:00?",
+            "Olen perjantaina töissä. Voimmeko tavata lauantaina kello 16?",
+            "Olen perjantaina töissä. Voimmeko tavata lauantaina kello 16.00?",
+            "Olen perjantaina töissä. Voimmeko tavata lauantaina kello 16:00?",
+            "Olen perjantaina töissä. Voin tulla lauantaina kello 16.",
+            "Olen perjantaina töissä. Minulle sopii lauantai kello 16.",
+            "Olen töissä perjantaina. Sopiiko lauantai kello 16?",
+            "Olen töissä perjantaina. Sopiiko lauantai kello 16.00?",
+            "Olen töissä perjantaina. Sopiiko lauantai kello 16:00?",
+            "Olen töissä perjantaina. Käykö lauantai kello 16?",
+            "Olen töissä perjantaina. Käykö lauantai kello 16.00?",
+            "Olen töissä perjantaina. Käykö lauantai kello 16:00?",
+            "Olen töissä perjantaina. Voimmeko tavata lauantaina kello 16?",
+            "Olen töissä perjantaina. Voimmeko tavata lauantaina kello 16.00?",
+            "Olen töissä perjantaina. Voimmeko tavata lauantaina kello 16:00?",
+            "Olen töissä perjantaina. Voin tulla lauantaina kello 16.",
+            "Olen töissä perjantaina. Minulle sopii lauantai kello 16.",
+            "Perjantai ei käy, koska olen töissä. Sopiiko lauantai kello 16?",
+            "Perjantai ei käy, koska olen töissä. Sopiiko lauantai kello 16.00?",
+            "Perjantai ei käy, koska olen töissä. Sopiiko lauantai kello 16:00?",
+            "Perjantai ei käy, koska olen töissä. Käykö lauantai kello 16?",
+            "Perjantai ei käy, koska olen töissä. Käykö lauantai kello 16.00?",
+            "Perjantai ei käy, koska olen töissä. Käykö lauantai kello 16:00?",
+            "Perjantai ei käy, koska olen töissä. Voimmeko tavata lauantaina kello 16?",
+            "Perjantai ei käy, koska olen töissä. Voimmeko tavata lauantaina kello 16.00?",
+            "Perjantai ei käy, koska olen töissä. Voimmeko tavata lauantaina kello 16:00?",
+            "Perjantai ei käy, koska olen töissä. Voin tulla lauantaina kello 16.",
+            "Perjantai ei käy, koska olen töissä. Minulle sopii lauantai kello 16.",
+            "Olen töissä. Sopiiko lauantai kello 16?",
+            "Olen töissä. Sopiiko lauantai kello 16.00?",
+            "Olen töissä. Sopiiko lauantai kello 16:00?",
+            "Olen töissä. Käykö lauantai kello 16?",
+            "Olen töissä. Käykö lauantai kello 16.00?",
+            "Olen töissä. Käykö lauantai kello 16:00?",
+            "Olen töissä. Voimmeko tavata lauantaina kello 16?",
+            "Olen töissä. Voimmeko tavata lauantaina kello 16.00?",
+            "Olen töissä. Voimmeko tavata lauantaina kello 16:00?",
+            "Olen töissä. Voin tulla lauantaina kello 16.",
+            "Olen töissä. Minulle sopii lauantai kello 16.",
+            "Sopiiko lauantai kello 16? Olen perjantaina töissä.",
+            "Kiitos! Perjantai ei sovi, koska olen töissä. Sopiiko lauantai kello 16?"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You explained the conflict and proposed the feasible day and time.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "Perjantai ei sovi, koska olen töissä. Sopiiko lauantai kello 15?": "The reason and day fit. Compare the time with the card.",
+              "Perjantai ei sovi. Olen töissä. Sopiiko lauantai kello 15?": "The reason and day fit. Compare the time with the card.",
+              "En voi tulla perjantaina, koska olen töissä. Sopiiko lauantai kello 15?": "The reason and day fit. Compare the time with the card.",
+              "Olen perjantaina töissä. Sopiiko lauantai kello 15?": "The reason and day fit. Compare the time with the card.",
+              "Olen töissä perjantaina. Sopiiko lauantai kello 15?": "The reason and day fit. Compare the time with the card.",
+              "Perjantai ei käy, koska olen töissä. Sopiiko lauantai kello 15?": "The reason and day fit. Compare the time with the card.",
+              "Olen töissä. Sopiiko lauantai kello 15?": "The reason and day fit. Compare the time with the card.",
+              "Olen perjantaina töissä. Voimmeko tavata lauantaina kello 15?": "The reason and day fit. Compare the time with the card.",
+              "Perjantai ei sovi, koska olen töissä. Sopiiko sunnuntai kello 16?": "The time and reason fit. Check the proposed day.",
+              "Perjantai ei sovi. Olen töissä. Sopiiko sunnuntai kello 16?": "The time and reason fit. Check the proposed day.",
+              "En voi tulla perjantaina, koska olen töissä. Sopiiko sunnuntai kello 16?": "The time and reason fit. Check the proposed day.",
+              "Olen perjantaina töissä. Sopiiko sunnuntai kello 16?": "The time and reason fit. Check the proposed day.",
+              "Olen töissä perjantaina. Sopiiko sunnuntai kello 16?": "The time and reason fit. Check the proposed day.",
+              "Perjantai ei käy, koska olen töissä. Sopiiko sunnuntai kello 16?": "The time and reason fit. Check the proposed day.",
+              "Olen töissä. Sopiiko sunnuntai kello 16?": "The time and reason fit. Check the proposed day.",
+              "Sopiiko lauantai kello 16?": "The new time fits. Give the reason too.",
+              "Sopiiko lauantai kello 16.00?": "The new time fits. Give the reason too.",
+              "Sopiiko lauantai kello 16:00?": "The new time fits. Give the reason too.",
+              "Käykö lauantai kello 16?": "The new time fits. Give the reason too.",
+              "Käykö lauantai kello 16.00?": "The new time fits. Give the reason too.",
+              "Käykö lauantai kello 16:00?": "The new time fits. Give the reason too.",
+              "Voimmeko tavata lauantaina kello 16?": "The new time fits. Give the reason too.",
+              "Voimmeko tavata lauantaina kello 16.00?": "The new time fits. Give the reason too.",
+              "Voimmeko tavata lauantaina kello 16:00?": "The new time fits. Give the reason too.",
+              "Voin tulla lauantaina kello 16.": "The new time fits. Give the reason too.",
+              "Minulle sopii lauantai kello 16.": "The new time fits. Give the reason too."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "You are at work on Friday. You can come on Saturday at 16.00."
+          },
+          "dimensionsByAnswer": {
+            "perjantai ei sovi koska olen töissä sopiiko lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi koska olen töissä sopiiko lauantai kello 16 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi koska olen töissä sopiiko lauantai kello 16:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi koska olen töissä käykö lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi koska olen töissä käykö lauantai kello 16 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi koska olen töissä käykö lauantai kello 16:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi koska olen töissä voimmeko tavata lauantaina kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi koska olen töissä voimmeko tavata lauantaina kello 16 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi koska olen töissä voimmeko tavata lauantaina kello 16:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi koska olen töissä voin tulla lauantaina kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi koska olen töissä minulle sopii lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi olen töissä sopiiko lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi olen töissä sopiiko lauantai kello 16 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi olen töissä sopiiko lauantai kello 16:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi olen töissä käykö lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi olen töissä käykö lauantai kello 16 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi olen töissä käykö lauantai kello 16:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi olen töissä voimmeko tavata lauantaina kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi olen töissä voimmeko tavata lauantaina kello 16 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi olen töissä voimmeko tavata lauantaina kello 16:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi olen töissä voin tulla lauantaina kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi olen töissä minulle sopii lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla perjantaina koska olen töissä sopiiko lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla perjantaina koska olen töissä sopiiko lauantai kello 16 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla perjantaina koska olen töissä sopiiko lauantai kello 16:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla perjantaina koska olen töissä käykö lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla perjantaina koska olen töissä käykö lauantai kello 16 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla perjantaina koska olen töissä käykö lauantai kello 16:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla perjantaina koska olen töissä voimmeko tavata lauantaina kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla perjantaina koska olen töissä voimmeko tavata lauantaina kello 16 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla perjantaina koska olen töissä voimmeko tavata lauantaina kello 16:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla perjantaina koska olen töissä voin tulla lauantaina kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla perjantaina koska olen töissä minulle sopii lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen perjantaina töissä sopiiko lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen perjantaina töissä sopiiko lauantai kello 16 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen perjantaina töissä sopiiko lauantai kello 16:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen perjantaina töissä käykö lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen perjantaina töissä käykö lauantai kello 16 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen perjantaina töissä käykö lauantai kello 16:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen perjantaina töissä voimmeko tavata lauantaina kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen perjantaina töissä voimmeko tavata lauantaina kello 16 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen perjantaina töissä voimmeko tavata lauantaina kello 16:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen perjantaina töissä voin tulla lauantaina kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen perjantaina töissä minulle sopii lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä perjantaina sopiiko lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä perjantaina sopiiko lauantai kello 16 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä perjantaina sopiiko lauantai kello 16:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä perjantaina käykö lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä perjantaina käykö lauantai kello 16 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä perjantaina käykö lauantai kello 16:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä perjantaina voimmeko tavata lauantaina kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä perjantaina voimmeko tavata lauantaina kello 16 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä perjantaina voimmeko tavata lauantaina kello 16:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä perjantaina voin tulla lauantaina kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä perjantaina minulle sopii lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei käy koska olen töissä sopiiko lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei käy koska olen töissä sopiiko lauantai kello 16 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei käy koska olen töissä sopiiko lauantai kello 16:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei käy koska olen töissä käykö lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei käy koska olen töissä käykö lauantai kello 16 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei käy koska olen töissä käykö lauantai kello 16:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei käy koska olen töissä voimmeko tavata lauantaina kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei käy koska olen töissä voimmeko tavata lauantaina kello 16 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei käy koska olen töissä voimmeko tavata lauantaina kello 16:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei käy koska olen töissä voin tulla lauantaina kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei käy koska olen töissä minulle sopii lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä sopiiko lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä sopiiko lauantai kello 16 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä sopiiko lauantai kello 16:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä käykö lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä käykö lauantai kello 16 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä käykö lauantai kello 16:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä voimmeko tavata lauantaina kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä voimmeko tavata lauantaina kello 16 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä voimmeko tavata lauantaina kello 16:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä voin tulla lauantaina kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä minulle sopii lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "sopiiko lauantai kello 16 olen perjantaina töissä": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "kiitos perjantai ei sovi koska olen töissä sopiiko lauantai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi koska olen töissä sopiiko lauantai kello 15": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "difficulty"
+            },
+            "perjantai ei sovi olen töissä sopiiko lauantai kello 15": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "difficulty"
+            },
+            "en voi tulla perjantaina koska olen töissä sopiiko lauantai kello 15": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "difficulty"
+            },
+            "olen perjantaina töissä sopiiko lauantai kello 15": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "difficulty"
+            },
+            "olen töissä perjantaina sopiiko lauantai kello 15": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "difficulty"
+            },
+            "perjantai ei käy koska olen töissä sopiiko lauantai kello 15": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "difficulty"
+            },
+            "olen töissä sopiiko lauantai kello 15": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "difficulty"
+            },
+            "olen perjantaina töissä voimmeko tavata lauantaina kello 15": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "difficulty"
+            },
+            "perjantai ei sovi koska olen töissä sopiiko sunnuntai kello 16": {
+              "Reason": "demonstrated",
+              "Time": "demonstrated",
+              "Day": "difficulty"
+            },
+            "perjantai ei sovi olen töissä sopiiko sunnuntai kello 16": {
+              "Reason": "demonstrated",
+              "Time": "demonstrated",
+              "Day": "difficulty"
+            },
+            "en voi tulla perjantaina koska olen töissä sopiiko sunnuntai kello 16": {
+              "Reason": "demonstrated",
+              "Time": "demonstrated",
+              "Day": "difficulty"
+            },
+            "olen perjantaina töissä sopiiko sunnuntai kello 16": {
+              "Reason": "demonstrated",
+              "Time": "demonstrated",
+              "Day": "difficulty"
+            },
+            "olen töissä perjantaina sopiiko sunnuntai kello 16": {
+              "Reason": "demonstrated",
+              "Time": "demonstrated",
+              "Day": "difficulty"
+            },
+            "perjantai ei käy koska olen töissä sopiiko sunnuntai kello 16": {
+              "Reason": "demonstrated",
+              "Time": "demonstrated",
+              "Day": "difficulty"
+            },
+            "olen töissä sopiiko sunnuntai kello 16": {
+              "Reason": "demonstrated",
+              "Time": "demonstrated",
+              "Day": "difficulty"
+            },
+            "perjantai ei sovi koska olen koulussa sopiiko lauantai kello 16": {
+              "Day": "demonstrated",
+              "Time": "demonstrated",
+              "Reason": "difficulty"
+            },
+            "sopiiko lauantai kello 16": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "sopiiko lauantai kello 16 00": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "sopiiko lauantai kello 16:00": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "käykö lauantai kello 16": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "käykö lauantai kello 16 00": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "käykö lauantai kello 16:00": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "voimmeko tavata lauantaina kello 16": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "voimmeko tavata lauantaina kello 16 00": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "voimmeko tavata lauantaina kello 16:00": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "voin tulla lauantaina kello 16": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "minulle sopii lauantai kello 16": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "perjantai ei sovi koska olen töissä": {
+              "Reason": "demonstrated"
+            },
+            "perjantai ei sovi olen töissä": {
+              "Reason": "demonstrated"
+            },
+            "en voi tulla perjantaina koska olen töissä": {
+              "Reason": "demonstrated"
+            },
+            "olen perjantaina töissä": {
+              "Reason": "demonstrated"
+            },
+            "olen töissä perjantaina": {
+              "Reason": "demonstrated"
+            },
+            "perjantai ei käy koska olen töissä": {
+              "Reason": "demonstrated"
+            },
+            "olen töissä": {
+              "Reason": "demonstrated"
+            }
+          },
+          "capability": "propose"
+        },
+        {
+          "id": "ex.fi-ext-visits.settle-a-visit.primary.read-reply",
+          "lessonId": "lesson.fi-ext-visits.settle-a-visit",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "What meeting point does the host confirm?",
+          "stimulus": "Sopii. Odotan oven edessä.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "door"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Sopii accepts the proposal. The next sentence tells you the meeting point.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "table": "Reread the landmark and its position word in the host’s reply."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "door",
+              "text": "Oven edessä"
+            },
+            {
+              "id": "table",
+              "text": "Pöydän vieressä"
+            }
+          ],
+          "capability": "read-reply"
+        },
+        {
+          "id": "ex.fi-ext-visits.settle-a-visit.parallel.amount",
+          "lessonId": "lesson.fi-ext-visits.settle-a-visit",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Which entry matches the host’s request?",
+          "stimulus": "Hei! Kiva, että haluat tulla meille. Sopiiko sinulle sama paikka kuin viimeksi? Jos päivä ei sovi, voit ehdottaa toista aikaa. Vastaan illalla. Katso listaa ennen kuin menet kauppaan.\nLista: Kahvia on. Paljon mehua on jo. Meillä on kaksi omenaa. Tarvitsen vielä vähän salaattia.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "some"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The host asks for a small amount of the item that is still needed.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "plenty": "You found the right item. Check how much the host asks for.",
+              "already": "The host already has plenty of that. Look for what is still needed."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "plenty",
+              "text": "Paljon salaattia"
+            },
+            {
+              "id": "some",
+              "text": "Vähän salaattia"
+            },
+            {
+              "id": "already",
+              "text": "Vähän mehua"
+            }
+          ],
+          "dimensionsByAnswer": {
+            "some": {
+              "Item": "demonstrated",
+              "Amount": "demonstrated"
+            },
+            "plenty": {
+              "Item": "demonstrated",
+              "Amount": "difficulty"
+            },
+            "already": {
+              "Item": "difficulty",
+              "Amount": "unverified"
+            }
+          },
+          "capability": "amount"
+        },
+        {
+          "id": "ex.fi-ext-visits.settle-a-visit.parallel.propose",
+          "lessonId": "lesson.fi-ext-visits.settle-a-visit",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write why you cannot come at the original time. Propose a new day and time.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Lauantai ei sovi, koska olen töissä. Sopiiko sunnuntai kello 17?",
+            "Lauantai ei sovi, koska olen töissä. Sopiiko sunnuntai kello 17.00?",
+            "Lauantai ei sovi, koska olen töissä. Sopiiko sunnuntai kello 17:00?",
+            "Lauantai ei sovi, koska olen töissä. Käykö sunnuntai kello 17?",
+            "Lauantai ei sovi, koska olen töissä. Käykö sunnuntai kello 17.00?",
+            "Lauantai ei sovi, koska olen töissä. Käykö sunnuntai kello 17:00?",
+            "Lauantai ei sovi, koska olen töissä. Voimmeko tavata sunnuntaina kello 17?",
+            "Lauantai ei sovi, koska olen töissä. Voimmeko tavata sunnuntaina kello 17.00?",
+            "Lauantai ei sovi, koska olen töissä. Voimmeko tavata sunnuntaina kello 17:00?",
+            "Lauantai ei sovi, koska olen töissä. Voin tulla sunnuntaina kello 17.",
+            "Lauantai ei sovi, koska olen töissä. Minulle sopii sunnuntai kello 17.",
+            "Lauantai ei sovi. Olen töissä. Sopiiko sunnuntai kello 17?",
+            "Lauantai ei sovi. Olen töissä. Sopiiko sunnuntai kello 17.00?",
+            "Lauantai ei sovi. Olen töissä. Sopiiko sunnuntai kello 17:00?",
+            "Lauantai ei sovi. Olen töissä. Käykö sunnuntai kello 17?",
+            "Lauantai ei sovi. Olen töissä. Käykö sunnuntai kello 17.00?",
+            "Lauantai ei sovi. Olen töissä. Käykö sunnuntai kello 17:00?",
+            "Lauantai ei sovi. Olen töissä. Voimmeko tavata sunnuntaina kello 17?",
+            "Lauantai ei sovi. Olen töissä. Voimmeko tavata sunnuntaina kello 17.00?",
+            "Lauantai ei sovi. Olen töissä. Voimmeko tavata sunnuntaina kello 17:00?",
+            "Lauantai ei sovi. Olen töissä. Voin tulla sunnuntaina kello 17.",
+            "Lauantai ei sovi. Olen töissä. Minulle sopii sunnuntai kello 17.",
+            "En voi tulla lauantaina, koska olen töissä. Sopiiko sunnuntai kello 17?",
+            "En voi tulla lauantaina, koska olen töissä. Sopiiko sunnuntai kello 17.00?",
+            "En voi tulla lauantaina, koska olen töissä. Sopiiko sunnuntai kello 17:00?",
+            "En voi tulla lauantaina, koska olen töissä. Käykö sunnuntai kello 17?",
+            "En voi tulla lauantaina, koska olen töissä. Käykö sunnuntai kello 17.00?",
+            "En voi tulla lauantaina, koska olen töissä. Käykö sunnuntai kello 17:00?",
+            "En voi tulla lauantaina, koska olen töissä. Voimmeko tavata sunnuntaina kello 17?",
+            "En voi tulla lauantaina, koska olen töissä. Voimmeko tavata sunnuntaina kello 17.00?",
+            "En voi tulla lauantaina, koska olen töissä. Voimmeko tavata sunnuntaina kello 17:00?",
+            "En voi tulla lauantaina, koska olen töissä. Voin tulla sunnuntaina kello 17.",
+            "En voi tulla lauantaina, koska olen töissä. Minulle sopii sunnuntai kello 17.",
+            "Olen lauantaina töissä. Sopiiko sunnuntai kello 17?",
+            "Olen lauantaina töissä. Sopiiko sunnuntai kello 17.00?",
+            "Olen lauantaina töissä. Sopiiko sunnuntai kello 17:00?",
+            "Olen lauantaina töissä. Käykö sunnuntai kello 17?",
+            "Olen lauantaina töissä. Käykö sunnuntai kello 17.00?",
+            "Olen lauantaina töissä. Käykö sunnuntai kello 17:00?",
+            "Olen lauantaina töissä. Voimmeko tavata sunnuntaina kello 17?",
+            "Olen lauantaina töissä. Voimmeko tavata sunnuntaina kello 17.00?",
+            "Olen lauantaina töissä. Voimmeko tavata sunnuntaina kello 17:00?",
+            "Olen lauantaina töissä. Voin tulla sunnuntaina kello 17.",
+            "Olen lauantaina töissä. Minulle sopii sunnuntai kello 17.",
+            "Olen töissä lauantaina. Sopiiko sunnuntai kello 17?",
+            "Olen töissä lauantaina. Sopiiko sunnuntai kello 17.00?",
+            "Olen töissä lauantaina. Sopiiko sunnuntai kello 17:00?",
+            "Olen töissä lauantaina. Käykö sunnuntai kello 17?",
+            "Olen töissä lauantaina. Käykö sunnuntai kello 17.00?",
+            "Olen töissä lauantaina. Käykö sunnuntai kello 17:00?",
+            "Olen töissä lauantaina. Voimmeko tavata sunnuntaina kello 17?",
+            "Olen töissä lauantaina. Voimmeko tavata sunnuntaina kello 17.00?",
+            "Olen töissä lauantaina. Voimmeko tavata sunnuntaina kello 17:00?",
+            "Olen töissä lauantaina. Voin tulla sunnuntaina kello 17.",
+            "Olen töissä lauantaina. Minulle sopii sunnuntai kello 17.",
+            "Lauantai ei käy, koska olen töissä. Sopiiko sunnuntai kello 17?",
+            "Lauantai ei käy, koska olen töissä. Sopiiko sunnuntai kello 17.00?",
+            "Lauantai ei käy, koska olen töissä. Sopiiko sunnuntai kello 17:00?",
+            "Lauantai ei käy, koska olen töissä. Käykö sunnuntai kello 17?",
+            "Lauantai ei käy, koska olen töissä. Käykö sunnuntai kello 17.00?",
+            "Lauantai ei käy, koska olen töissä. Käykö sunnuntai kello 17:00?",
+            "Lauantai ei käy, koska olen töissä. Voimmeko tavata sunnuntaina kello 17?",
+            "Lauantai ei käy, koska olen töissä. Voimmeko tavata sunnuntaina kello 17.00?",
+            "Lauantai ei käy, koska olen töissä. Voimmeko tavata sunnuntaina kello 17:00?",
+            "Lauantai ei käy, koska olen töissä. Voin tulla sunnuntaina kello 17.",
+            "Lauantai ei käy, koska olen töissä. Minulle sopii sunnuntai kello 17.",
+            "Olen töissä. Sopiiko sunnuntai kello 17?",
+            "Olen töissä. Sopiiko sunnuntai kello 17.00?",
+            "Olen töissä. Sopiiko sunnuntai kello 17:00?",
+            "Olen töissä. Käykö sunnuntai kello 17?",
+            "Olen töissä. Käykö sunnuntai kello 17.00?",
+            "Olen töissä. Käykö sunnuntai kello 17:00?",
+            "Olen töissä. Voimmeko tavata sunnuntaina kello 17?",
+            "Olen töissä. Voimmeko tavata sunnuntaina kello 17.00?",
+            "Olen töissä. Voimmeko tavata sunnuntaina kello 17:00?",
+            "Olen töissä. Voin tulla sunnuntaina kello 17.",
+            "Olen töissä. Minulle sopii sunnuntai kello 17.",
+            "Sopiiko sunnuntai kello 17? Olen lauantaina töissä.",
+            "Kiitos! Lauantai ei sovi, koska olen töissä. Sopiiko sunnuntai kello 17?"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You explained the conflict and proposed the feasible day and time.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "Lauantai ei sovi, koska olen töissä. Sopiiko sunnuntai kello 16?": "The reason and day fit. Compare the time with the card.",
+              "Lauantai ei sovi. Olen töissä. Sopiiko sunnuntai kello 16?": "The reason and day fit. Compare the time with the card.",
+              "En voi tulla lauantaina, koska olen töissä. Sopiiko sunnuntai kello 16?": "The reason and day fit. Compare the time with the card.",
+              "Olen lauantaina töissä. Sopiiko sunnuntai kello 16?": "The reason and day fit. Compare the time with the card.",
+              "Olen töissä lauantaina. Sopiiko sunnuntai kello 16?": "The reason and day fit. Compare the time with the card.",
+              "Lauantai ei käy, koska olen töissä. Sopiiko sunnuntai kello 16?": "The reason and day fit. Compare the time with the card.",
+              "Olen töissä. Sopiiko sunnuntai kello 16?": "The reason and day fit. Compare the time with the card.",
+              "Olen lauantaina töissä. Voimmeko tavata sunnuntaina kello 16?": "The reason and day fit. Compare the time with the card.",
+              "Lauantai ei sovi, koska olen töissä. Sopiiko lauantai kello 17?": "The time and reason fit. Check the proposed day.",
+              "Lauantai ei sovi. Olen töissä. Sopiiko lauantai kello 17?": "The time and reason fit. Check the proposed day.",
+              "En voi tulla lauantaina, koska olen töissä. Sopiiko lauantai kello 17?": "The time and reason fit. Check the proposed day.",
+              "Olen lauantaina töissä. Sopiiko lauantai kello 17?": "The time and reason fit. Check the proposed day.",
+              "Olen töissä lauantaina. Sopiiko lauantai kello 17?": "The time and reason fit. Check the proposed day.",
+              "Lauantai ei käy, koska olen töissä. Sopiiko lauantai kello 17?": "The time and reason fit. Check the proposed day.",
+              "Olen töissä. Sopiiko lauantai kello 17?": "The time and reason fit. Check the proposed day.",
+              "Sopiiko sunnuntai kello 17?": "The new time fits. Give the reason too.",
+              "Sopiiko sunnuntai kello 17.00?": "The new time fits. Give the reason too.",
+              "Sopiiko sunnuntai kello 17:00?": "The new time fits. Give the reason too.",
+              "Käykö sunnuntai kello 17?": "The new time fits. Give the reason too.",
+              "Käykö sunnuntai kello 17.00?": "The new time fits. Give the reason too.",
+              "Käykö sunnuntai kello 17:00?": "The new time fits. Give the reason too.",
+              "Voimmeko tavata sunnuntaina kello 17?": "The new time fits. Give the reason too.",
+              "Voimmeko tavata sunnuntaina kello 17.00?": "The new time fits. Give the reason too.",
+              "Voimmeko tavata sunnuntaina kello 17:00?": "The new time fits. Give the reason too.",
+              "Voin tulla sunnuntaina kello 17.": "The new time fits. Give the reason too.",
+              "Minulle sopii sunnuntai kello 17.": "The new time fits. Give the reason too."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "You are at work on Saturday. You can come on Sunday at 17.00."
+          },
+          "dimensionsByAnswer": {
+            "lauantai ei sovi koska olen töissä sopiiko sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi koska olen töissä sopiiko sunnuntai kello 17 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi koska olen töissä sopiiko sunnuntai kello 17:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi koska olen töissä käykö sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi koska olen töissä käykö sunnuntai kello 17 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi koska olen töissä käykö sunnuntai kello 17:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi koska olen töissä voimmeko tavata sunnuntaina kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi koska olen töissä voimmeko tavata sunnuntaina kello 17 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi koska olen töissä voimmeko tavata sunnuntaina kello 17:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi koska olen töissä voin tulla sunnuntaina kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi koska olen töissä minulle sopii sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi olen töissä sopiiko sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi olen töissä sopiiko sunnuntai kello 17 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi olen töissä sopiiko sunnuntai kello 17:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi olen töissä käykö sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi olen töissä käykö sunnuntai kello 17 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi olen töissä käykö sunnuntai kello 17:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi olen töissä voimmeko tavata sunnuntaina kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi olen töissä voimmeko tavata sunnuntaina kello 17 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi olen töissä voimmeko tavata sunnuntaina kello 17:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi olen töissä voin tulla sunnuntaina kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi olen töissä minulle sopii sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla lauantaina koska olen töissä sopiiko sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla lauantaina koska olen töissä sopiiko sunnuntai kello 17 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla lauantaina koska olen töissä sopiiko sunnuntai kello 17:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla lauantaina koska olen töissä käykö sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla lauantaina koska olen töissä käykö sunnuntai kello 17 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla lauantaina koska olen töissä käykö sunnuntai kello 17:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla lauantaina koska olen töissä voimmeko tavata sunnuntaina kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla lauantaina koska olen töissä voimmeko tavata sunnuntaina kello 17 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla lauantaina koska olen töissä voimmeko tavata sunnuntaina kello 17:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla lauantaina koska olen töissä voin tulla sunnuntaina kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en voi tulla lauantaina koska olen töissä minulle sopii sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen lauantaina töissä sopiiko sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen lauantaina töissä sopiiko sunnuntai kello 17 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen lauantaina töissä sopiiko sunnuntai kello 17:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen lauantaina töissä käykö sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen lauantaina töissä käykö sunnuntai kello 17 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen lauantaina töissä käykö sunnuntai kello 17:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen lauantaina töissä voimmeko tavata sunnuntaina kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen lauantaina töissä voimmeko tavata sunnuntaina kello 17 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen lauantaina töissä voimmeko tavata sunnuntaina kello 17:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen lauantaina töissä voin tulla sunnuntaina kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen lauantaina töissä minulle sopii sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä lauantaina sopiiko sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä lauantaina sopiiko sunnuntai kello 17 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä lauantaina sopiiko sunnuntai kello 17:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä lauantaina käykö sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä lauantaina käykö sunnuntai kello 17 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä lauantaina käykö sunnuntai kello 17:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä lauantaina voimmeko tavata sunnuntaina kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä lauantaina voimmeko tavata sunnuntaina kello 17 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä lauantaina voimmeko tavata sunnuntaina kello 17:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä lauantaina voin tulla sunnuntaina kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä lauantaina minulle sopii sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei käy koska olen töissä sopiiko sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei käy koska olen töissä sopiiko sunnuntai kello 17 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei käy koska olen töissä sopiiko sunnuntai kello 17:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei käy koska olen töissä käykö sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei käy koska olen töissä käykö sunnuntai kello 17 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei käy koska olen töissä käykö sunnuntai kello 17:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei käy koska olen töissä voimmeko tavata sunnuntaina kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei käy koska olen töissä voimmeko tavata sunnuntaina kello 17 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei käy koska olen töissä voimmeko tavata sunnuntaina kello 17:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei käy koska olen töissä voin tulla sunnuntaina kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei käy koska olen töissä minulle sopii sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä sopiiko sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä sopiiko sunnuntai kello 17 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä sopiiko sunnuntai kello 17:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä käykö sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä käykö sunnuntai kello 17 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä käykö sunnuntai kello 17:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä voimmeko tavata sunnuntaina kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä voimmeko tavata sunnuntaina kello 17 00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä voimmeko tavata sunnuntaina kello 17:00": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä voin tulla sunnuntaina kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "olen töissä minulle sopii sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "sopiiko sunnuntai kello 17 olen lauantaina töissä": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "kiitos lauantai ei sovi koska olen töissä sopiiko sunnuntai kello 17": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi koska olen töissä sopiiko sunnuntai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "difficulty"
+            },
+            "lauantai ei sovi olen töissä sopiiko sunnuntai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "difficulty"
+            },
+            "en voi tulla lauantaina koska olen töissä sopiiko sunnuntai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "difficulty"
+            },
+            "olen lauantaina töissä sopiiko sunnuntai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "difficulty"
+            },
+            "olen töissä lauantaina sopiiko sunnuntai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "difficulty"
+            },
+            "lauantai ei käy koska olen töissä sopiiko sunnuntai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "difficulty"
+            },
+            "olen töissä sopiiko sunnuntai kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "difficulty"
+            },
+            "olen lauantaina töissä voimmeko tavata sunnuntaina kello 16": {
+              "Reason": "demonstrated",
+              "Day": "demonstrated",
+              "Time": "difficulty"
+            },
+            "lauantai ei sovi koska olen töissä sopiiko lauantai kello 17": {
+              "Reason": "demonstrated",
+              "Time": "demonstrated",
+              "Day": "difficulty"
+            },
+            "lauantai ei sovi olen töissä sopiiko lauantai kello 17": {
+              "Reason": "demonstrated",
+              "Time": "demonstrated",
+              "Day": "difficulty"
+            },
+            "en voi tulla lauantaina koska olen töissä sopiiko lauantai kello 17": {
+              "Reason": "demonstrated",
+              "Time": "demonstrated",
+              "Day": "difficulty"
+            },
+            "olen lauantaina töissä sopiiko lauantai kello 17": {
+              "Reason": "demonstrated",
+              "Time": "demonstrated",
+              "Day": "difficulty"
+            },
+            "olen töissä lauantaina sopiiko lauantai kello 17": {
+              "Reason": "demonstrated",
+              "Time": "demonstrated",
+              "Day": "difficulty"
+            },
+            "lauantai ei käy koska olen töissä sopiiko lauantai kello 17": {
+              "Reason": "demonstrated",
+              "Time": "demonstrated",
+              "Day": "difficulty"
+            },
+            "olen töissä sopiiko lauantai kello 17": {
+              "Reason": "demonstrated",
+              "Time": "demonstrated",
+              "Day": "difficulty"
+            },
+            "lauantai ei sovi koska olen koulussa sopiiko sunnuntai kello 17": {
+              "Day": "demonstrated",
+              "Time": "demonstrated",
+              "Reason": "difficulty"
+            },
+            "sopiiko sunnuntai kello 17": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "sopiiko sunnuntai kello 17 00": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "sopiiko sunnuntai kello 17:00": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "käykö sunnuntai kello 17": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "käykö sunnuntai kello 17 00": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "käykö sunnuntai kello 17:00": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "voimmeko tavata sunnuntaina kello 17": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "voimmeko tavata sunnuntaina kello 17 00": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "voimmeko tavata sunnuntaina kello 17:00": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "voin tulla sunnuntaina kello 17": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "minulle sopii sunnuntai kello 17": {
+              "Day": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "lauantai ei sovi koska olen töissä": {
+              "Reason": "demonstrated"
+            },
+            "lauantai ei sovi olen töissä": {
+              "Reason": "demonstrated"
+            },
+            "en voi tulla lauantaina koska olen töissä": {
+              "Reason": "demonstrated"
+            },
+            "olen lauantaina töissä": {
+              "Reason": "demonstrated"
+            },
+            "olen töissä lauantaina": {
+              "Reason": "demonstrated"
+            },
+            "lauantai ei käy koska olen töissä": {
+              "Reason": "demonstrated"
+            },
+            "olen töissä": {
+              "Reason": "demonstrated"
+            }
+          },
+          "capability": "propose"
+        },
+        {
+          "id": "ex.fi-ext-visits.settle-a-visit.parallel.read-reply",
+          "lessonId": "lesson.fi-ext-visits.settle-a-visit",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "What meeting point does the host confirm?",
+          "stimulus": "Sopii. Odotan pöydän vieressä.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "table"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Sopii accepts the proposal. The next sentence tells you the meeting point.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "door": "Reread the landmark and its position word in the host’s reply."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "table",
+              "text": "Pöydän vieressä"
+            },
+            {
+              "id": "door",
+              "text": "Oven edessä"
+            }
+          ],
+          "capability": "read-reply"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised a visit arrangement from list to reply."
+      }
+    }
+  ],
+  "participation": {},
+  "reviewBank": [],
+  "completion": {
+    "heading": "Unit complete",
+    "body": "You can interpret a host’s list, propose a time and read the reply.",
+    "practice": "Practise the other scenario"
+  }
+}

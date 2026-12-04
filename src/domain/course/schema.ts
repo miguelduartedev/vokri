@@ -183,6 +183,7 @@ export const exerciseSchema = z.discriminatedUnion('kind', [
   }),
   exercise.extend({
     kind: z.literal('text_input'),
+    requireDraft: z.literal(true).optional(),
     selfCheck: z.array(z.union([text, z.object({ id: text, text })])).min(2).max(5).optional(),
     answerParts: z.object({
       separator: z.enum(['word', 'sentence']),
@@ -572,6 +573,8 @@ export function validateUnit(unit: CourseUnit) {
       if (e.guidedInput && e.scored.length)
         throw Error('Guided multiline answers cannot score lexical targets ' + e.id);
     }
+    if (e.kind === 'text_input' && e.requireDraft && !e.selfCheck)
+      throw Error('A required draft needs a model comparison');
     if (e.kind === 'text_input' && e.selfCheck &&
       (e.accepted.length !== 1 || e.intent !== 'recall' || e.scored.length || e.capability ||
         e.dimensionsByAnswer || e.answerParts || e.lineCount || e.lineKeys || e.lineEvidence ||
