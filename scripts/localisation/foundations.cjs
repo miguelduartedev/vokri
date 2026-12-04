@@ -7,14 +7,16 @@ const stageInventory = {
   extension: { units: 7, lessons: 34 },
   confidence: { units: 8, lessons: 44 },
   finnish: { units: 8, lessons: 46 },
+  finnishExtension: { units: 2, lessons: 10 },
 };
 
 function checkStageLocalisation(stage, root = path.resolve(__dirname, '../..'), units = []) {
   const read = (file) => JSON.parse(fs.readFileSync(path.join(root, file), 'utf8'));
-  const directory = 'src/i18n/course/' + stage;
+  const finnishExtension = stage === 'finnishExtension';
+  const directory = 'src/i18n/course/' + (finnishExtension ? 'finnish/extension' : stage);
   const confidence = stage === 'confidence';
-  const finnish = stage === 'finnish';
-  const coverage = read(finnish ? 'docs/curriculum/finnish_a1_foundations_localisation_coverage.json'
+  const finnish = finnishExtension || stage === 'finnish';
+  const coverage = read(finnish ? 'docs/curriculum/finnish_a1_' + (finnishExtension ? 'extension' : 'foundations') + '_localisation_coverage.json'
     : 'docs/curriculum/swedish/swedish_' + (confidence ? 'a2_foundations' : 'a1_' + stage) + '_localisation_coverage.json');
   const errors = [];
   const check = (condition, label) => { if (!condition) errors.push(label); };
@@ -85,7 +87,7 @@ function checkStageLocalisation(stage, root = path.resolve(__dirname, '../..'), 
               const reply = source.slice(source.indexOf(': ') + 2);
               const label = checkpoint.facts?.[id];
               check(pair(label) && Object.values(label).every((text) => text.endsWith(': ' + reply)),
-                id + ' changed the fare, place or wording of an original Swedish reply.');
+                id + ' changed the canonical wording of a disclosed reply.');
               replies++;
             }
             for (const id of Object.keys(step.visitorRepairs ?? {})) {
@@ -108,7 +110,8 @@ function checkStageLocalisation(stage, root = path.resolve(__dirname, '../..'), 
             }
             const translated = finnish
               ? (protectedBlock || !!block.translation || pair(presentation?.text) || !!presentation?.exampleGlosses) &&
-                (!block.translation || pair(presentation?.translation)) && (!block.context || pair(presentation?.context))
+                (!block.translation || (finnishExtension ? counterpartCopy(presentation?.translation) : pair(presentation?.translation))) &&
+                (!block.context || pair(presentation?.context))
               : block.kind === 'example'
               ? !presentation?.text && (!block.translation || pair(presentation?.translation))
               : swedishSource ? !presentation?.text && pair(presentation?.context) : pair(presentation?.text);
@@ -128,7 +131,7 @@ function checkStageLocalisation(stage, root = path.resolve(__dirname, '../..'), 
                 check(keysMatch(examples.counterparts, slots), step.id + ' has unresolved or repeated example slots.');
               }
             }
-            if (!confidence || summary.addedPresentationIds) delete block.id;
+            if ((!confidence && !finnishExtension) || summary.addedPresentationIds) delete block.id;
           }
         }
         for (const exercise of lesson.exercises) {
@@ -154,6 +157,8 @@ function checkStageLocalisation(stage, root = path.resolve(__dirname, '../..'), 
             if (finnish) {
               check((exercise.prompt === item.cue.english || exercise.prompt.includes(item.cue.english)) &&
                 !!item.cue.swedish?.trim() && item.cue.finnish === undefined && pair(item.cueInstruction) &&
+                (!finnishExtension || (exercise.cue?.text === item.cue.english &&
+                  clocks(item.cue.swedish) === clocks(item.cue.english))) &&
                 !(exercise.accepted ?? []).some((answer) => answer.toLowerCase() === item.cue.swedish.toLowerCase()),
               exercise.id + ' has an invalid Swedish cue.');
             } else check((exercise.prompt.includes('“' + item.cue.english + '”') ||
@@ -164,6 +169,12 @@ function checkStageLocalisation(stage, root = path.resolve(__dirname, '../..'), 
               item.cue.english !== item.cue.finnish && pair(item.cueInstruction) &&
               !(exercise.accepted ?? []).some((answer) => answer.toLowerCase() === item.cue.finnish.toLowerCase()),
             exercise.id + ' has an invalid Finnish cue.');
+          }
+          if (finnishExtension) {
+            check(!exercise.cue || item.cue?.swedish, exercise.id + ' requires a Swedish counterpart for its explicit cue.');
+            for (const [kind, field] of Object.entries(exercise.feedback))
+              check(typeof field === 'string' ? pair(item.feedback?.[kind]) : keysMatch(item.feedback?.[kind], Object.keys(field)),
+                exercise.id + ' requires complete feedback for ' + kind + '.');
           }
           if (confidence) {
             if (item.legacyChoiceIds) {
@@ -256,7 +267,14 @@ function checkFinnishLocalisation(root, units) {
   return checkStageLocalisation('finnish', root, units);
 }
 
-module.exports = { checkFoundationsLocalisation, checkExtensionLocalisation, checkConfidenceLocalisation, checkFinnishLocalisation };
+function checkFinnishExtensionLocalisation(root, units) {
+  return checkStageLocalisation('finnishExtension', root, units);
+}
+
+module.exports = {
+  checkFoundationsLocalisation, checkExtensionLocalisation, checkConfidenceLocalisation,
+  checkFinnishLocalisation, checkFinnishExtensionLocalisation,
+};
 if (require.main === module) {
   const args = process.argv.slice(2);
   const check = args[0] === '--finnish' ? checkFinnishLocalisation

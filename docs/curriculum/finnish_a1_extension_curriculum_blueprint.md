@@ -1,6 +1,8 @@
 # Finnish A1 Extension curriculum blueprint
 
-**Status** `needs_review` · Design contract for V15B · Finnish Course `course.fi` · Proposed stage address `(fi, stage.a1-everyday)`
+**Status** `approved` · Design contract for V15B · Finnish Course `course.fi` · Proposed stage address `(fi, stage.a1-everyday)`
+
+The curriculum owner approved this design for personal use at the start of V15B.1, including morphology pacing, ordinal practice, recipient/source alternatives and the bounded object-case contrasts. Independent native-speaker and teacher verification remains separate.
 
 The stage adds 40 lessons in units 9–16 after `lesson.getting-around.simple-directions`. Budget 582 minutes (9 h 42 min) for the first pass, including the eight unit checkpoints and the written exit. The estimates allow five separate lesson visits per unit so that a new form, supported use and independently produced language can recur across lessons. Review, retries and optional writing revisions take additional time. The course remains usable without the reference textbook.
 

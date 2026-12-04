@@ -277,7 +277,7 @@ it.each([
 });
 
 it('teaches each Finnish I-form at its introduction, including the later formal use of earlier support', () => {
-  const all = courseLessons('fi').flatMap((u) =>
+  const all = courseLessons('fi').filter(({ stageId }) => stageId === 'stage.a1-foundations').flatMap((u) =>
     u.lesson.steps.flatMap((s) => introductionForms(u, s).map((f) => ({ ...f, step: s.id }))),
   );
   const expected: Record<string, string> = {

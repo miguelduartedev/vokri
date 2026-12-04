@@ -1,0 +1,1801 @@
+{
+  "unitTitle": {
+    "sv": "Hem och boende",
+    "fi": "Koti ja asuminen"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Du har klarat avsnittet",
+      "fi": "Jakso suoritettu"
+    },
+    "body": {
+      "sv": "Du kan läsa ett meddelande om boende och skilja mellan plats, utgångspunkt och mål.",
+      "fi": "Osaat lukea asumiseen liittyvän viestin ja erottaa paikan, lähtöpaikan ja määränpään."
+    },
+    "practice": {
+      "sv": "Öva med den andra situationen",
+      "fi": "Harjoittele toisella tilanteella"
+    }
+  },
+  "lessons": {
+    "lesson.fi-ext-housing.home-details": {
+      "title": {
+        "sv": "Läs två bostadsbeskrivningar",
+        "fi": "Lue kaksi asunnon kuvausta"
+      },
+      "objective": {
+        "sv": "Jämför två korta annonser och hitta de rum och egenskaper du behöver.",
+        "fi": "Vertaa kahta lyhyttä ilmoitusta ja etsi tarvitsemasi huone ja ominaisuudet."
+      },
+      "completion": {
+        "sv": "Du använde uppgifter om bostäderna för att välja mellan två annonser.",
+        "fi": "Vertasit asuntojen tietoja ja valitsit sopivan vaihtoehdon."
+      },
+      "blocks": {
+        "step.fi-ext-housing.home-details.rooms-and-rent": {
+          "forms": {
+            "text": {
+              "sv": "Ord och former i lektionen",
+              "fi": "Oppitunnin sanat ja muodot"
+            }
+          },
+          "word-1-1": {
+            "translation": {
+              "sv": "ett kök"
+            }
+          },
+          "word-2-1": {
+            "translation": {
+              "sv": "ett vardagsrum"
+            }
+          },
+          "word-3-1": {
+            "translation": {
+              "sv": "ett sovrum"
+            }
+          },
+          "word-4-1": {
+            "translation": {
+              "sv": "hyra"
+            }
+          },
+          "word-5-1": {
+            "translation": {
+              "sv": "en balkong"
+            }
+          }
+        },
+        "step.fi-ext-housing.home-details.describe-an-apartment": {
+          "room-pattern": {
+            "text": {
+              "sv": "Använd Asunnossa on … för att berätta vad som finns i lägenheten. När det handlar om ett rum står ordet i singular. Beskriv gärna rummet i en ny mening: Olohuone on iso.",
+              "fi": "Käytä rakennetta Asunnossa on …, kun kerrot asunnon varustelusta. Kun kyse on yhdestä huoneesta, käytä yksikkömuotoa. Voit kuvata huonetta uudessa lauseessa: Olohuone on iso."
+            }
+          },
+          "with-a-room": {
+            "translation": {
+              "sv": "Lägenheten har ett litet kök."
+            }
+          },
+          "with-a-detail": {
+            "translation": {
+              "sv": "Vardagsrummet är stort."
+            }
+          },
+          "reading-support": {
+            "text": {
+              "sv": "Jämför hyrorna med hjälp av siffrorna. I annonserna betyder erillinen separat och kuussa per månad.",
+              "fi": "Vertaa vuokria numeroiden avulla. Ilmoituksissa erillinen tarkoittaa omaa, erikseen rajattua tilaa ja kuussa yhtä kuukautta kohti."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-housing.home-details.compare-listings": {
+          "instruction": {
+            "sv": "Vilken lägenhet har ett separat sovrum och kostar högst 800 euro i månaden?",
+            "fi": "Missä asunnossa on erillinen makuuhuone ja vuokra enintään 800 euroa kuussa?"
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Lägenhet A har ett separat sovrum och hyran ligger under gränsen.",
+              "fi": "Asunnossa A on erillinen makuuhuone, ja vuokra jää alle ylärajan."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "specific": {
+              "b": {
+                "sv": "B har balkong men saknar separat sovrum. Hyran ligger också över gränsen.",
+                "fi": "Asunnossa B on parveke, mutta ei erillistä makuuhuonetta. Vuokrakin ylittää ylärajan."
+              }
+            }
+          }
+        },
+        "ex.fi-ext-housing.home-details.guide-room-description": {
+          "instruction": {
+            "sv": "Bygg en mening om ett rum.",
+            "fi": "Rakenna lause yhdestä huoneesta."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du använde annonsmönstret och tog med rummets storlek.",
+              "fi": "Käytit ilmoituksen mallia ja kerroit huoneen koon."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          }
+        },
+        "ex.fi-ext-housing.home-details.send-a-description": {
+          "instruction": {
+            "sv": "Skriv en kort mening om den nya lägenheten. Ange rummet och dess storlek.",
+            "fi": "Kirjoita uudesta asunnosta lyhyt lause. Kerro, mikä huone siellä on ja minkä kokoinen se on."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Din rad anger rätt rum och storlek enligt det nya kortet.",
+              "fi": "Rivillä ovat uuden kortin huone ja koko."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "specific": {
+              "Asunnossa on pieni keittiö.": {
+                "sv": "Rummet är rätt. Kontrollera storleken på det nya kortet.",
+                "fi": "Huone on oikein. Tarkista sen koko uudesta kortista."
+              }
+            }
+          },
+          "cue": {
+            "english": "Flat C has a large kitchen.",
+            "swedish": "Lägenhet C har ett stort kök.",
+            "instructionEnglish": "Write one short sentence about the new flat. Include the room and its size."
+          },
+          "cueInstruction": {
+            "sv": "Skriv en kort mening om den nya lägenheten. Ange rummet och dess storlek.",
+            "fi": "Kirjoita uudesta asunnosta lyhyt lause. Kerro, mikä huone siellä on ja minkä kokoinen se on."
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.fi-ext-housing.home-details.rooms-and-rent": {
+          "[\"vocab.keittiö\",\"keittiö\",\"kitchen\"]": {
+            "sv": "ett kök"
+          },
+          "[\"vocab.olohuone\",\"olohuone\",\"living room\"]": {
+            "sv": "ett vardagsrum"
+          },
+          "[\"vocab.makuuhuone\",\"makuuhuone\",\"bedroom\"]": {
+            "sv": "ett sovrum"
+          },
+          "[\"vocab.vuokra\",\"vuokra\",\"rent on a listing\"]": {
+            "sv": "hyra"
+          },
+          "[\"vocab.parveke\",\"parveke\",\"balcony\"]": {
+            "sv": "en balkong"
+          }
+        }
+      }
+    },
+    "lesson.fi-ext-housing.say-where": {
+      "title": {
+        "sv": "Säg var något finns",
+        "fi": "Kerro, missä jokin on"
+      },
+      "objective": {
+        "sv": "Hitta föremålen i husets meddelande och skriv var något annat finns.",
+        "fi": "Paikanna esineitä talon viestin avulla ja kerro uusi sijainti."
+      },
+      "completion": {
+        "sv": "Du kan använda bekanta former för att säga var ett gemensamt föremål finns.",
+        "fi": "Osaat kertoa tutuilla muodoilla, missä yhteinen esine on."
+      },
+      "blocks": {
+        "step.fi-ext-housing.say-where.objects-and-room-forms": {
+          "forms": {
+            "text": {
+              "sv": "Ord och former i lektionen",
+              "fi": "Oppitunnin sanat ja muodot"
+            }
+          },
+          "word-1-1": {
+            "translation": {
+              "sv": "ett fönster"
+            }
+          },
+          "word-2-1": {
+            "translation": {
+              "sv": "en nyckel"
+            }
+          },
+          "word-3-1": {
+            "translation": {
+              "sv": "en hiss"
+            }
+          },
+          "word-4-1": {
+            "translation": {
+              "sv": "en vägg"
+            }
+          },
+          "word-5-1": {
+            "translation": {
+              "sv": "i köket"
+            }
+          },
+          "word-6-1": {
+            "translation": {
+              "sv": "i vardagsrummet"
+            }
+          },
+          "word-7-1": {
+            "translation": {
+              "sv": "i sovrummet"
+            }
+          }
+        },
+        "step.fi-ext-housing.say-where.room-location": {
+          "where": {
+            "text": {
+              "sv": "Missä? frågar var något finns. Jämför talossa och huoneessa med keittiössä. I keittiö gör den främre vokalen ö att ändelsen blir -ssä. Olohuoneessa och makuuhuoneessa följer samma mönster som huoneessa.",
+              "fi": "Missä? kysyy sijaintia. Vertaa muotoja talossa ja huoneessa muotoon keittiössä. Sanan keittiö etuvokaali ö sopii päätteen -ssä kanssa. Muodoissa olohuoneessa ja makuuhuoneessa näkyy tuttu muoto huoneessa."
+            }
+          },
+          "key-kitchen": {
+            "translation": {
+              "sv": "Nyckeln ligger i köket."
+            }
+          },
+          "key-living-room": {
+            "translation": {
+              "sv": "Nyckeln ligger i vardagsrummet."
+            }
+          },
+          "reading-support": {
+            "text": {
+              "sv": "I meddelandet betyder valo en lampa eller ett ljus och pöydällä betyder på bordet.",
+              "fi": "Viestissä valo tarkoittaa valaisimen valoa, ja pöydällä kertoo, että jokin on pöydän päällä."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-housing.say-where.locate-the-window": {
+          "instruction": {
+            "sv": "I vilket rum finns det lilla fönstret?",
+            "fi": "Missä huoneessa on pieni ikkuna?"
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "På raden om köket står det att det finns ett litet fönster där.",
+              "fi": "Pieni ikkuna mainitaan keittiötä koskevalla rivillä."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          }
+        },
+        "ex.fi-ext-housing.say-where.locate-the-book": {
+          "instruction": {
+            "sv": "Var finns boken enligt samma meddelande?",
+            "fi": "Missä kirja on saman viestin mukaan?"
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Enligt meddelandet finns boken i sovrummet.",
+              "fi": "Viestin mukaan kirja on makuuhuoneessa."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          }
+        },
+        "ex.fi-ext-housing.say-where.guide-bedroom-location": {
+          "instruction": {
+            "sv": "Bygg en mening om var lampan finns.",
+            "fi": "Rakenna lause valon sijainnista."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Makuuhuoneessa svarar på frågan ”var?”.",
+              "fi": "Makuuhuoneessa vastaa kysymykseen ”missä?”."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          }
+        },
+        "ex.fi-ext-housing.say-where.write-key-location": {
+          "instruction": {
+            "sv": "Skriv den nya platsen på en rad.",
+            "fi": "Kerro uusi sijainti yhdellä rivillä."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du angav rätt rum och beskrev var nyckeln finns.",
+              "fi": "Nimesit oikean huoneen ja kerroit, missä avain on."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "near": {
+              "Avain on makuuhuone.": {
+                "sv": "Rummet är rätt. Använd formen som svarar på missä?",
+                "fi": "Huone on oikein. Käytä muotoa, joka vastaa kysymykseen missä?"
+              }
+            }
+          },
+          "cue": {
+            "english": "The key is in the bedroom.",
+            "swedish": "Nyckeln ligger i sovrummet.",
+            "instructionEnglish": "Send the new location in one line."
+          },
+          "cueInstruction": {
+            "sv": "Skriv den nya platsen på en rad.",
+            "fi": "Kerro uusi sijainti yhdellä rivillä."
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.fi-ext-housing.say-where.objects-and-room-forms": {
+          "[\"vocab.ikkuna\",\"ikkuna\",\"window as a landmark\"]": {
+            "sv": "ett fönster"
+          },
+          "[\"vocab.avain\",\"avain\",\"key\"]": {
+            "sv": "en nyckel"
+          },
+          "[\"vocab.hissi\",\"hissi\",\"lift/elevator in a building\"]": {
+            "sv": "en hiss"
+          },
+          "[\"vocab.seinä\",\"seinä\",\"wall\"]": {
+            "sv": "en vägg"
+          },
+          "[\"vocab.keittiö\",\"keittiössä\",\"in the kitchen\"]": {
+            "sv": "i köket"
+          },
+          "[\"vocab.olohuone\",\"olohuoneessa\",\"in the living room\"]": {
+            "sv": "i vardagsrummet"
+          },
+          "[\"vocab.makuuhuone\",\"makuuhuoneessa\",\"in the bedroom\"]": {
+            "sv": "i sovrummet"
+          }
+        }
+      }
+    },
+    "lesson.fi-ext-housing.say-from-and-to": {
+      "title": {
+        "sv": "Ange plats, startpunkt och mål",
+        "fi": "Kerro sijainti, lähtöpaikka ja määränpää"
+      },
+      "objective": {
+        "sv": "Läs ett meddelande om en färdväg och skriv varifrån du kommer och vart du ska.",
+        "fi": "Lue reittiviesti ja kerro, mistä tulet ja minne menet."
+      },
+      "completion": {
+        "sv": "Du använde olika former för plats, avfärd och mål.",
+        "fi": "Käytit eri muotoja sijainnin, lähtöpaikan ja määränpään ilmaisemiseen."
+      },
+      "blocks": {
+        "step.fi-ext-housing.say-from-and-to.library-home-and-source": {
+          "forms": {
+            "text": {
+              "sv": "Ord och former i lektionen",
+              "fi": "Oppitunnin sanat ja muodot"
+            }
+          },
+          "word-1-1": {
+            "translation": {
+              "sv": "ett bibliotek"
+            }
+          },
+          "word-1-2": {
+            "translation": {
+              "sv": "på biblioteket"
+            }
+          },
+          "word-1-3": {
+            "translation": {
+              "sv": "från biblioteket"
+            }
+          },
+          "word-1-4": {
+            "translation": {
+              "sv": "till biblioteket"
+            }
+          },
+          "word-2-1": {
+            "translation": {
+              "sv": "en gård"
+            }
+          },
+          "word-2-2": {
+            "translation": {
+              "sv": "på gården"
+            }
+          },
+          "word-3-1": {
+            "translation": {
+              "sv": "en trappa"
+            }
+          },
+          "word-4-1": {
+            "translation": {
+              "sv": "från affären"
+            }
+          },
+          "word-5-1": {
+            "translation": {
+              "sv": "ut ur huset"
+            }
+          },
+          "word-6-1": {
+            "translation": {
+              "sv": "hemifrån"
+            }
+          }
+        },
+        "step.fi-ext-housing.say-from-and-to.route-roles": {
+          "three-roles": {
+            "text": {
+              "sv": "Välj först vilken fråga du besvarar: missä? (var), mistä? (varifrån) eller minne? (vart). För affären använder du kaupassa → kaupasta → kauppaan. För biblioteket använder du kirjastossa → kirjastosta → kirjastoon.",
+              "fi": "Päätä ensin, mihin kysymykseen vastaat: missä, mistä vai minne? Kaupan muodot ovat kaupassa → kaupasta → kauppaan. Kirjaston muodot ovat kirjastossa → kirjastosta → kirjastoon."
+            }
+          },
+          "named-forms": {
+            "text": {
+              "sv": "Lägg märke till två p i kauppaan och ett i kaupassa och kaupasta. Repetera kotona och kotiin och öva på kotoa. Jämför också talossa med talosta. Lär dig varje destinationsform i lektionen som en helhet.",
+              "fi": "Huomaa, että kauppaan kirjoitetaan kahdella p:llä ja kaupassa ja kaupasta yhdellä. Kertaa kotona ja kotiin ja harjoittele muotoa kotoa. Vertaa myös muotoja talossa ja talosta. Opettele oppitunnin tulosijamuodot kokonaisina."
+            }
+          },
+          "source": {
+            "translation": {
+              "sv": "Jag kommer från affären."
+            }
+          },
+          "destination": {
+            "translation": {
+              "sv": "Jag går till biblioteket."
+            }
+          },
+          "from-home": {
+            "translation": {
+              "sv": "Jag går hemifrån klockan fem."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-housing.say-from-and-to.read-route-messages": {
+          "instruction": {
+            "sv": "Vart ska Olli nu?",
+            "fi": "Minne Olli menee seuraavaksi?"
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Olli lämnar biblioteket och går till affären.",
+              "fi": "Olli lähtee kirjastosta ja menee kauppaan."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "specific": {
+              "library": {
+                "sv": "Olli är redan på biblioteket. Leta efter vart han ska härnäst.",
+                "fi": "Olli on jo kirjastossa. Etsi hänen seuraava määränpäänsä."
+              },
+              "home": {
+                "sv": "Hem kommer efter affären. Frågan gäller vart han ska först.",
+                "fi": "Olli menee kotiin kaupan jälkeen. Kysymys koskee seuraavaa paikkaa."
+              }
+            }
+          }
+        },
+        "ex.fi-ext-housing.say-from-and-to.guide-three-locations": {
+          "instruction": {
+            "sv": "Para ihop de tre frågorna med rätt form av kauppa.",
+            "fi": "Yhdistä kolme kysymystä kauppa-sanan muotoihin."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Varje form har sin egen uppgift i färdvägen.",
+              "fi": "Jokaisella muodolla on eri tehtävä reitillä."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          },
+          "pairs": {
+            "static": {
+              "feedback": {
+                "sv": "Kaupassa anger var någon är.",
+                "fi": "Kaupassa ilmaisee sijainnin."
+              }
+            },
+            "from": {
+              "feedback": {
+                "sv": "Kaupasta anger varifrån någon kommer.",
+                "fi": "Kaupasta ilmaisee lähtöpaikan."
+              }
+            },
+            "to": {
+              "feedback": {
+                "sv": "Kauppaan anger vart någon ska.",
+                "fi": "Kauppaan ilmaisee määränpään."
+              }
+            }
+          }
+        },
+        "ex.fi-ext-housing.say-from-and-to.write-a-source": {
+          "instruction": {
+            "sv": "Skriv första raden i ditt nya färdmeddelande. Ange varifrån du kommer.",
+            "fi": "Kirjoita uuden reittiviestin ensimmäinen rivi. Kerro, mistä tulet."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kirjastosta anger varifrån du kommer.",
+              "fi": "Kirjastosta ilmaisee liikkeen lähtöpaikan."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "near": {
+              "Tulen kirjastoon.": {
+                "sv": "Platsen stämmer. Med den här ändelsen blir platsen målet.",
+                "fi": "Paikka on oikein. Tämä pääte ilmaisee määränpään."
+              }
+            }
+          },
+          "cue": {
+            "english": "You are coming from the library.",
+            "swedish": "Du kommer från biblioteket.",
+            "instructionEnglish": "Send only the first line of your new route update. State where you are coming from."
+          },
+          "cueInstruction": {
+            "sv": "Skriv första raden i ditt nya färdmeddelande. Ange varifrån du kommer.",
+            "fi": "Kirjoita uuden reittiviestin ensimmäinen rivi. Kerro, mistä tulet."
+          }
+        },
+        "ex.fi-ext-housing.say-from-and-to.write-a-destination": {
+          "instruction": {
+            "sv": "Lägg till vart du ska nu.",
+            "fi": "Lisää tieto siitä, minne menet seuraavaksi."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kauppaan anger vart du ska.",
+              "fi": "Kauppaan ilmaisee määränpään."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "near": {
+              "Menen kaupasta.": {
+                "sv": "Platsen stämmer, men den här formen anger varifrån du kommer.",
+                "fi": "Paikka on oikein, mutta tämä muoto ilmaisee lähtöpaikan."
+              }
+            }
+          },
+          "cue": {
+            "english": "You are going to the shop.",
+            "swedish": "Du går till affären.",
+            "instructionEnglish": "Add where you are going next."
+          },
+          "cueInstruction": {
+            "sv": "Lägg till vart du ska nu.",
+            "fi": "Lisää tieto siitä, minne menet seuraavaksi."
+          }
+        },
+        "ex.fi-ext-housing.say-from-and-to.guide-departure-from-home": {
+          "instruction": {
+            "sv": "Vilken form visar att du går hemifrån?",
+            "fi": "Mikä muoto kertoo, että lähdet kotoa?"
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Kotoa svarar på frågan ”varifrån?”.",
+              "fi": "Kotoa vastaa kysymykseen ”mistä?”."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.fi-ext-housing.say-from-and-to.library-home-and-source": {
+          "[\"vocab.kirjasto\",\"kirjasto\",\"library as place, source and destination\"]": {
+            "sv": "ett bibliotek"
+          },
+          "[\"vocab.kirjasto\",\"kirjastossa\",\"library as place, source and destination\"]": {
+            "sv": "på biblioteket"
+          },
+          "[\"vocab.kirjasto\",\"kirjastosta\",\"library as place, source and destination\"]": {
+            "sv": "från biblioteket"
+          },
+          "[\"vocab.kirjasto\",\"kirjastoon\",\"library as place, source and destination\"]": {
+            "sv": "till biblioteket"
+          },
+          "[\"vocab.piha\",\"piha\",\"yard as a named outdoor meeting area\"]": {
+            "sv": "en gård"
+          },
+          "[\"vocab.piha\",\"pihalla\",\"yard as a named outdoor meeting area\"]": {
+            "sv": "på gården"
+          },
+          "[\"vocab.portaat\",\"portaat\",\"stairs on a sign\"]": {
+            "sv": "en trappa"
+          },
+          "[\"vocab.kauppa\",\"kaupasta\",\"from the shop\"]": {
+            "sv": "från affären"
+          },
+          "[\"vocab.talo\",\"talosta\",\"out of the building\"]": {
+            "sv": "ut ur huset"
+          },
+          "[\"vocab.koti\",\"kotoa\",\"from home as a fixed form\"]": {
+            "sv": "hemifrån"
+          }
+        }
+      }
+    },
+    "lesson.fi-ext-housing.use-the-meeting-place": {
+      "title": {
+        "sv": "Bestäm ett möte vid ett landmärke",
+        "fi": "Sovi tapaamisesta tutussa paikassa"
+      },
+      "objective": {
+        "sv": "Läs en chatt om ett möte. Skilj på mötesplats, utgångspunkt och mål.",
+        "fi": "Lue tapaamisesta kertova viesti ja erota tapaamispaikka, lähtöpaikka ja määränpää toisistaan."
+      },
+      "completion": {
+        "sv": "Du angav mötesplatsen och skilde på plats och rörelse.",
+        "fi": "Kerroit tapaamispaikan ja erotit sijainnin liikkeestä."
+      },
+      "blocks": {
+        "step.fi-ext-housing.use-the-meeting-place.landmarks-and-outer-cases": {
+          "forms": {
+            "text": {
+              "sv": "Ord och former i lektionen",
+              "fi": "Oppitunnin sanat ja muodot"
+            }
+          },
+          "word-1-1": {
+            "translation": {
+              "sv": "en adress"
+            }
+          },
+          "word-2-1": {
+            "translation": {
+              "sv": "en granne"
+            }
+          },
+          "word-3-1": {
+            "translation": {
+              "sv": "inomhus"
+            }
+          },
+          "word-4-1": {
+            "translation": {
+              "sv": "en dörr"
+            }
+          },
+          "word-4-2": {
+            "translation": {
+              "sv": "vid dörren"
+            }
+          },
+          "word-5-1": {
+            "translation": {
+              "sv": "vid stationen"
+            }
+          },
+          "word-5-2": {
+            "translation": {
+              "sv": "från stationen"
+            }
+          },
+          "word-5-3": {
+            "translation": {
+              "sv": "till stationen"
+            }
+          },
+          "word-6-1": {
+            "translation": {
+              "sv": "vid hållplatsen"
+            }
+          },
+          "word-6-2": {
+            "translation": {
+              "sv": "från hållplatsen"
+            }
+          },
+          "word-6-3": {
+            "translation": {
+              "sv": "till hållplatsen"
+            }
+          }
+        },
+        "step.fi-ext-housing.use-the-meeting-place.station-stop-and-door": {
+          "outer-series": {
+            "text": {
+              "sv": "Asemalla och pysäkillä anger var någon är. Asemalta och pysäkiltä uttrycker rörelse därifrån. Asemalle och pysäkille anger vart rörelsen går. Lär dig serierna som platsmönster. Asemalla kan betyda att du är på stationen även när du är inomhus.",
+              "fi": "Asemalla ja pysäkillä kertovat, missä joku on. Asemalta ja pysäkiltä ilmaisevat liikettä sieltä pois. Asemalle ja pysäkille ilmaisevat liikettä sinne päin. Opettele sarjat paikanilmauksina. Asemalla voi tarkoittaa myös sitä, että olet aseman sisällä."
+            }
+          },
+          "perspective": {
+            "text": {
+              "sv": "Läs varje meddelande ur skribentens perspektiv. Den som redan väntar ovella eller pihalla är på mötesplatsen. En annan person kan vara på väg från ett annat ställe.",
+              "fi": "Lue jokainen viesti sen kirjoittajan näkökulmasta. Se, joka jo odottaa ovella tai pihalla, on tapaamispaikalla. Toinen henkilö voi olla tulossa muualta."
+            }
+          },
+          "door": {
+            "translation": {
+              "sv": "Jag väntar vid dörren."
+            }
+          },
+          "station": {
+            "translation": {
+              "sv": "Jag kommer från stationen."
+            }
+          },
+          "stop": {
+            "translation": {
+              "sv": "Jag går till hållplatsen."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-housing.use-the-meeting-place.read-doorstep-exchange": {
+          "instruction": {
+            "sv": "Var väntar Aino enligt det andra meddelandet?",
+            "fi": "Missä Aino odottaa toisessa viestissä?"
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Aino väntar vid dörren. Olli är fortfarande på stationen.",
+              "fi": "Aino odottaa ovella. Olli on vielä asemalla."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "specific": {
+              "yard": {
+                "sv": "Där är grannen. Leta efter var Aino själv väntar.",
+                "fi": "Naapuri on pihalla. Tarkista, missä Aino itse odottaa."
+              },
+              "stn": {
+                "sv": "Olli är på stationen. Frågan gäller Aino.",
+                "fi": "Olli on asemalla. Kysymys koskee Ainoa."
+              }
+            }
+          }
+        },
+        "ex.fi-ext-housing.use-the-meeting-place.guide-the-stop": {
+          "instruction": {
+            "sv": "Para ihop frågan med rätt hållplatsform.",
+            "fi": "Yhdistä kysymys ja pysäkki-sanan muoto."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Ändelserna visar vilken roll hållplatsen har.",
+              "fi": "Päätteet kertovat, mikä rooli pysäkillä on."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          },
+          "pairs": {
+            "where": {
+              "feedback": {
+                "sv": "Personen är vid hållplatsen.",
+                "fi": "Henkilö on pysäkillä."
+              }
+            },
+            "from": {
+              "feedback": {
+                "sv": "Hållplatsen är utgångspunkten.",
+                "fi": "Pysäkki on lähtöpaikka."
+              }
+            },
+            "goal": {
+              "feedback": {
+                "sv": "Hållplatsen är målet.",
+                "fi": "Pysäkki on määränpää."
+              }
+            }
+          }
+        },
+        "ex.fi-ext-housing.use-the-meeting-place.guide-a-station-source": {
+          "instruction": {
+            "sv": "Bygg en mening där stationen är utgångspunkten.",
+            "fi": "Rakenna lause, jossa asema on lähtöpaikka."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Asemalta anger platsen du lämnar.",
+              "fi": "Asemalta ilmaisee, mistä lähdet."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          }
+        },
+        "ex.fi-ext-housing.use-the-meeting-place.write-a-landmark": {
+          "instruction": {
+            "sv": "Skriv var du väntar enligt det nya kortet.",
+            "fi": "Kerro uusi odotuspaikka."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Pihalla anger var du väntar.",
+              "fi": "Pihalla kertoo, missä odotat."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          },
+          "cue": {
+            "english": "You are waiting in the yard.",
+            "swedish": "Du väntar på gården.",
+            "instructionEnglish": "Send the new waiting point."
+          },
+          "cueInstruction": {
+            "sv": "Skriv var du väntar enligt det nya kortet.",
+            "fi": "Kerro uusi odotuspaikka."
+          }
+        },
+        "ex.fi-ext-housing.use-the-meeting-place.write-a-starting-point": {
+          "instruction": {
+            "sv": "Berätta för din vän varifrån du kommer.",
+            "fi": "Kerro ystävälle, mistä tulet."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Pysäkiltä anger att du kommer från hållplatsen.",
+              "fi": "Pysäkiltä ilmaisee, että pysäkki on lähtöpaikkasi."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "near": {
+              "Tulen pysäkille.": {
+                "sv": "Hållplatsen stämmer. Använd formen som anger att du kommer därifrån.",
+                "fi": "Pysäkki on oikein. Käytä muotoa, joka kertoo, että tulet sieltä."
+              }
+            }
+          },
+          "cue": {
+            "english": "You are coming from the stop.",
+            "swedish": "Du kommer från hållplatsen.",
+            "instructionEnglish": "Tell your friend where you are coming from."
+          },
+          "cueInstruction": {
+            "sv": "Berätta för din vän varifrån du kommer.",
+            "fi": "Kerro ystävälle, mistä tulet."
+          }
+        },
+        "ex.fi-ext-housing.use-the-meeting-place.write-a-destination": {
+          "instruction": {
+            "sv": "Berätta för din vän vart du ska härnäst.",
+            "fi": "Kerro ystävälle, minne menet seuraavaksi."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Asemalle anger stationen som ditt mål.",
+              "fi": "Asemalle ilmaisee, että asema on määränpääsi."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "near": {
+              "Menen asemalta.": {
+                "sv": "Stationen stämmer. Välj formen som anger att du är på väg dit.",
+                "fi": "Asema on oikein. Vaihda muotoa niin, että se kertoo liikkeestä asemaa kohti."
+              }
+            }
+          },
+          "cue": {
+            "english": "You are going to the station.",
+            "swedish": "Du går till stationen.",
+            "instructionEnglish": "Tell your friend where you are going next."
+          },
+          "cueInstruction": {
+            "sv": "Berätta för din vän vart du ska härnäst.",
+            "fi": "Kerro ystävälle, minne menet seuraavaksi."
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.fi-ext-housing.use-the-meeting-place.landmarks-and-outer-cases": {
+          "[\"vocab.osoite\",\"osoite\",\"street address\"]": {
+            "sv": "en adress"
+          },
+          "[\"vocab.naapuri\",\"naapuri\",\"neighbour\"]": {
+            "sv": "en granne"
+          },
+          "[\"vocab.sisällä\",\"sisällä\",\"indoors\"]": {
+            "sv": "inomhus"
+          },
+          "[\"vocab.ovi\",\"ovi\",\"door and meeting at the door\"]": {
+            "sv": "en dörr"
+          },
+          "[\"vocab.ovi\",\"ovella\",\"door and meeting at the door\"]": {
+            "sv": "vid dörren"
+          },
+          "[\"vocab.asema\",\"asemalla\",\"at, from or towards the station\"]": {
+            "sv": "vid stationen"
+          },
+          "[\"vocab.asema\",\"asemalta\",\"at, from or towards the station\"]": {
+            "sv": "från stationen"
+          },
+          "[\"vocab.asema\",\"asemalle\",\"at, from or towards the station\"]": {
+            "sv": "till stationen"
+          },
+          "[\"vocab.pysakki\",\"pysäkillä\",\"at, from or towards the stop\"]": {
+            "sv": "vid hållplatsen"
+          },
+          "[\"vocab.pysakki\",\"pysäkiltä\",\"at, from or towards the stop\"]": {
+            "sv": "från hållplatsen"
+          },
+          "[\"vocab.pysakki\",\"pysäkille\",\"at, from or towards the stop\"]": {
+            "sv": "till hållplatsen"
+          }
+        }
+      }
+    },
+    "lesson.fi-ext-housing.check-the-key-collection": {
+      "title": {
+        "sv": "Bestäm hur ni hämtar en nyckel",
+        "fi": "Sovi avaimen noudosta"
+      },
+      "objective": {
+        "sv": "Hitta nyckeln, ange en mötesplats och berätta varifrån du kommer.",
+        "fi": "Paikanna avain, kerro tapaamispaikka ja ilmoita, mistä tulet."
+      },
+      "completion": {
+        "sv": "Du tränade på att hålla isär nyckelns plats, mötesplatsen och utgångspunkten.",
+        "fi": "Harjoittelit erottamaan avaimen sijainnin, tapaamispaikan ja lähtöpaikan toisistaan."
+      },
+      "blocks": {
+        "step.fi-ext-housing.check-the-key-collection.before-the-checkpoint": {
+          "retrieval": {
+            "text": {
+              "sv": "Någon kan lämna en nyckel i ett rum och föreslå att ni ses någon annanstans. Läs vad eller vem varje rad handlar om. Välj till sist formen som visar rörelse från en plats.",
+              "fi": "Avain voi olla yhdessä huoneessa ja tapaamispaikka muualla. Tarkista, kehen tai mihin kukin rivi viittaa. Valitse viimeiseen aukkoon muoto, joka ilmaisee liikkeen lähtöpaikan."
+            }
+          },
+          "unrelated": {
+            "translation": {
+              "sv": "Jag är på stationen. Jag kommer därifrån senare."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-housing.check-the-key-collection.primary.locate": {
+          "instruction": {
+            "sv": "Hitta rummet där nyckeln finns.",
+            "fi": "Etsi huone, jossa avain on."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du hittade uppgiften om var nyckeln finns.",
+              "fi": "Löysit talon viestistä avaimen sijainnin."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "specific": {
+              "bed": {
+                "sv": "Leta efter raden om nyckeln. Det senare meddelandet handlar om personen.",
+                "fi": "Etsi rivi, jossa puhutaan avaimesta. Myöhempi viesti kertoo henkilöstä."
+              }
+            }
+          }
+        },
+        "ex.fi-ext-housing.check-the-key-collection.primary.meet": {
+          "instruction": {
+            "sv": "Skriv till personen var och när du väntar.",
+            "fi": "Kerro henkilölle uusi odotuspaikka ja aika."
+          },
+          "hint": {
+            "sv": "Skriv med egna ord och ta med båda de nya uppgifterna.",
+            "fi": "Kirjoita omin sanoin ja mainitse molemmat uudet tiedot."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du meddelade var och när ni ska ses.",
+              "fi": "Kerroit tapaamispaikan ja ajan."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "specific": {
+              "Odotan ovella kello 17.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan ovella kello 17.00.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan ovella kello 17:00.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Minä odotan ovella kello 17.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Minä odotan ovella kello 17.00.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Minä odotan ovella kello 17:00.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan kello 17 ovella.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan kello 17.00 ovella.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan kello 17:00 ovella.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Kello 17 odotan ovella.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Kello 17.00 odotan ovella.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Kello 17:00 odotan ovella.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "ovella odotan kello 17.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "ovella odotan kello 17.00.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "ovella odotan kello 17:00.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan ovella klo 17.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan ovella klo 17.00.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan ovella klo 17:00.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan ovella 17.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan ovella 17.00.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan ovella 17:00.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan pihalla kello 16.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan pihalla kello 16.00.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan pihalla kello 16:00.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Minä odotan pihalla kello 16.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Minä odotan pihalla kello 16.00.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Minä odotan pihalla kello 16:00.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan kello 16 pihalla.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan kello 16.00 pihalla.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan kello 16:00 pihalla.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Kello 16 odotan pihalla.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Kello 16.00 odotan pihalla.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Kello 16:00 odotan pihalla.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "pihalla odotan kello 16.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "pihalla odotan kello 16.00.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "pihalla odotan kello 16:00.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan pihalla klo 16.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan pihalla klo 16.00.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan pihalla klo 16:00.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan pihalla 16.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan pihalla 16.00.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan pihalla 16:00.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              }
+            },
+            "near": {
+              "Odotan ovella.": {
+                "sv": "Platsen stämmer. Lägg till tiden.",
+                "fi": "Paikka on oikein. Lisää myös aika."
+              },
+              "Minä odotan ovella.": {
+                "sv": "Platsen stämmer. Lägg till tiden.",
+                "fi": "Paikka on oikein. Lisää myös aika."
+              },
+              "Odotan kello 16.": {
+                "sv": "Tiden stämmer. Lägg till platsen.",
+                "fi": "Aika on oikein. Lisää myös paikka."
+              },
+              "Odotan kello 16.00.": {
+                "sv": "Tiden stämmer. Lägg till platsen.",
+                "fi": "Aika on oikein. Lisää myös paikka."
+              },
+              "Odotan kello 16:00.": {
+                "sv": "Tiden stämmer. Lägg till platsen.",
+                "fi": "Aika on oikein. Lisää myös paikka."
+              }
+            }
+          },
+          "cue": {
+            "english": "You will wait at the door at 16.00.",
+            "swedish": "Du väntar vid dörren klockan 16.00.",
+            "instructionEnglish": "Send the person the new waiting point and time."
+          },
+          "cueInstruction": {
+            "sv": "Skriv till personen var och när du väntar.",
+            "fi": "Kerro henkilölle uusi odotuspaikka ja aika."
+          }
+        },
+        "ex.fi-ext-housing.check-the-key-collection.primary.source": {
+          "instruction": {
+            "sv": "Fyll i luckan med en finsk platsform.",
+            "fi": "Täydennä lause yhdellä suomenkielisellä paikanilmauksella."
+          },
+          "hint": {
+            "sv": "Fundera på om platsen är där du börjar eller dit du är på väg.",
+            "fi": "Mieti, onko kyse lähtöpaikasta vai määränpäästä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Formen anger rätt utgångspunkt.",
+              "fi": "Tämä muoto kertoo oikean lähtöpaikan."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "near": {
+              "kauppaan": {
+                "sv": "Den formen anger ett mål. Här ska du ange varifrån du kommer.",
+                "fi": "Tämä muoto ilmaisee määränpään. Tehtävässä kysytään, mistä tulet."
+              },
+              "Tulen kauppaan.": {
+                "sv": "Den formen anger ett mål. Här ska du ange varifrån du kommer.",
+                "fi": "Tämä muoto ilmaisee määränpään. Tehtävässä kysytään, mistä tulet."
+              }
+            }
+          },
+          "cue": {
+            "english": "You are coming from the shop.",
+            "swedish": "Du kommer från affären.",
+            "instructionEnglish": "Complete the line with one Finnish place form."
+          },
+          "cueInstruction": {
+            "sv": "Fyll i luckan med en finsk platsform.",
+            "fi": "Täydennä lause yhdellä suomenkielisellä paikanilmauksella."
+          }
+        },
+        "ex.fi-ext-housing.check-the-key-collection.parallel.locate": {
+          "instruction": {
+            "sv": "Hitta rummet där nyckeln finns.",
+            "fi": "Etsi huone, jossa avain on."
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du hittade uppgiften om var nyckeln finns.",
+              "fi": "Löysit talon viestistä avaimen sijainnin."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "specific": {
+              "living": {
+                "sv": "Leta efter raden om nyckeln. Det senare meddelandet handlar om personen.",
+                "fi": "Etsi rivi, jossa puhutaan avaimesta. Myöhempi viesti kertoo henkilöstä."
+              }
+            }
+          }
+        },
+        "ex.fi-ext-housing.check-the-key-collection.parallel.meet": {
+          "instruction": {
+            "sv": "Skriv till personen var och när du väntar.",
+            "fi": "Kerro henkilölle uusi odotuspaikka ja aika."
+          },
+          "hint": {
+            "sv": "Skriv med egna ord och ta med båda de nya uppgifterna.",
+            "fi": "Kirjoita omin sanoin ja mainitse molemmat uudet tiedot."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du meddelade var och när ni ska ses.",
+              "fi": "Kerroit tapaamispaikan ja ajan."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "specific": {
+              "Odotan pihalla kello 16.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan pihalla kello 16.00.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan pihalla kello 16:00.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Minä odotan pihalla kello 16.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Minä odotan pihalla kello 16.00.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Minä odotan pihalla kello 16:00.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan kello 16 pihalla.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan kello 16.00 pihalla.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan kello 16:00 pihalla.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Kello 16 odotan pihalla.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Kello 16.00 odotan pihalla.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Kello 16:00 odotan pihalla.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "pihalla odotan kello 16.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "pihalla odotan kello 16.00.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "pihalla odotan kello 16:00.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan pihalla klo 16.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan pihalla klo 16.00.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan pihalla klo 16:00.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan pihalla 16.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan pihalla 16.00.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan pihalla 16:00.": {
+                "sv": "Platsen stämmer. Kontrollera tiden på det nya kortet.",
+                "fi": "Paikka on oikein. Tarkista aika uudesta kortista."
+              },
+              "Odotan ovella kello 17.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan ovella kello 17.00.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan ovella kello 17:00.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Minä odotan ovella kello 17.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Minä odotan ovella kello 17.00.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Minä odotan ovella kello 17:00.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan kello 17 ovella.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan kello 17.00 ovella.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan kello 17:00 ovella.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Kello 17 odotan ovella.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Kello 17.00 odotan ovella.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Kello 17:00 odotan ovella.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "ovella odotan kello 17.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "ovella odotan kello 17.00.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "ovella odotan kello 17:00.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan ovella klo 17.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan ovella klo 17.00.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan ovella klo 17:00.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan ovella 17.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan ovella 17.00.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              },
+              "Odotan ovella 17:00.": {
+                "sv": "Tiden stämmer. Kontrollera mötesplatsen på det nya kortet.",
+                "fi": "Aika on oikein. Tarkista tapaamispaikka uudesta kortista."
+              }
+            },
+            "near": {
+              "Odotan pihalla.": {
+                "sv": "Platsen stämmer. Lägg till tiden.",
+                "fi": "Paikka on oikein. Lisää myös aika."
+              },
+              "Minä odotan pihalla.": {
+                "sv": "Platsen stämmer. Lägg till tiden.",
+                "fi": "Paikka on oikein. Lisää myös aika."
+              },
+              "Odotan kello 17.": {
+                "sv": "Tiden stämmer. Lägg till platsen.",
+                "fi": "Aika on oikein. Lisää myös paikka."
+              },
+              "Odotan kello 17.00.": {
+                "sv": "Tiden stämmer. Lägg till platsen.",
+                "fi": "Aika on oikein. Lisää myös paikka."
+              },
+              "Odotan kello 17:00.": {
+                "sv": "Tiden stämmer. Lägg till platsen.",
+                "fi": "Aika on oikein. Lisää myös paikka."
+              }
+            }
+          },
+          "cue": {
+            "english": "You will wait in the yard at 17.00.",
+            "swedish": "Du väntar på gården klockan 17.00.",
+            "instructionEnglish": "Send the person the new waiting point and time."
+          },
+          "cueInstruction": {
+            "sv": "Skriv till personen var och när du väntar.",
+            "fi": "Kerro henkilölle uusi odotuspaikka ja aika."
+          }
+        },
+        "ex.fi-ext-housing.check-the-key-collection.parallel.source": {
+          "instruction": {
+            "sv": "Fyll i luckan med en finsk platsform.",
+            "fi": "Täydennä lause yhdellä suomenkielisellä paikanilmauksella."
+          },
+          "hint": {
+            "sv": "Fundera på om platsen är där du börjar eller dit du är på väg.",
+            "fi": "Mieti, onko kyse lähtöpaikasta vai määränpäästä."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Formen anger rätt utgångspunkt.",
+              "fi": "Tämä muoto kertoo oikean lähtöpaikan."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "near": {
+              "kirjastoon": {
+                "sv": "Den formen anger ett mål. Här ska du ange varifrån du kommer.",
+                "fi": "Tämä muoto ilmaisee määränpään. Tehtävässä kysytään, mistä tulet."
+              },
+              "Tulen kirjastoon.": {
+                "sv": "Den formen anger ett mål. Här ska du ange varifrån du kommer.",
+                "fi": "Tämä muoto ilmaisee määränpään. Tehtävässä kysytään, mistä tulet."
+              }
+            }
+          },
+          "cue": {
+            "english": "You are coming from the library.",
+            "swedish": "Du kommer från biblioteket.",
+            "instructionEnglish": "Complete the line with one Finnish place form."
+          },
+          "cueInstruction": {
+            "sv": "Fyll i luckan med en finsk platsform.",
+            "fi": "Täydennä lause yhdellä suomenkielisellä paikanilmauksella."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.fi-ext-housing.check-the-key-collection.checkpoint": {
+          "heading": {
+            "sv": "Hämta nyckeln",
+            "fi": "Nouda avain"
+          },
+          "instruction": {
+            "sv": "Läs meddelandet från huset. Skriv de nya mötesuppgifterna och fyll sedan i en separat platsform.",
+            "fi": "Lue talon viesti. Kirjoita uudet tapaamistiedot ja täydennä sitten erillinen paikanilmaus."
+          },
+          "routes": {
+            "fi-housing-primary": {
+              "sv": "Första situationen",
+              "fi": "Ensimmäinen tilanne"
+            },
+            "fi-housing-parallel": {
+              "sv": "Alternativ situation",
+              "fi": "Vaihtoehtoinen tilanne"
+            }
+          }
+        }
+      },
+      "senses": {}
+    }
+  },
+  "references": {
+    "phrase.fi-ext-housing.listing-frame": {
+      "meaning": {
+        "sv": "Använd den färdiga modellen för att berätta vad som finns i bostaden. Här betyder asunnossa ”i lägenheten”.",
+        "fi": "Käytä valmista mallia, kun kerrot, mitä asunnossa on. Asunnossa kertoo tässä, mistä tilasta puhutaan."
+      }
+    },
+    "grammar.fi-ext-housing.inessive": {
+      "meaning": {
+        "sv": "Använd de inlärda formerna med -ssa eller -ssä för att svara på missä? om de här rummen. Lär dig först huoneessa som en hel form.",
+        "fi": "Vastaa kysymykseen missä? näiden huoneiden tutuilla -ssa- tai -ssä-muodoilla. Opettele ensin huoneessa kokonaisena muotona."
+      }
+    },
+    "grammar.fi-ext-housing.inner-triplets": {
+      "meaning": {
+        "sv": "Lär dig plats, utgångspunkt och mål tillsammans: kaupassa, kaupasta, kauppaan. Växlingen p/pp hör till de här formerna.",
+        "fi": "Opettele sijainti, lähtöpaikka ja määränpää yhdessä: kaupassa, kaupasta, kauppaan. Näissä muodoissa p ja pp vaihtelevat."
+      }
+    },
+    "phrase.fi-ext-housing.home-triplet": {
+      "meaning": {
+        "sv": "Lär dig de tre hemuttrycken som hela former. De anger var du är, varifrån du kommer eller vart du går.",
+        "fi": "Opettele kodista nämä kolme muotoa kokonaisuuksina. Ne kertovat, oletko kotona, lähdetkö kotoa vai menetkö kotiin."
+      }
+    },
+    "grammar.fi-ext-housing.outer-triplets": {
+      "meaning": {
+        "sv": "Lär dig de tre yttre lokalkasusformerna för plats, utgångspunkt och mål. Vilken serie du använder beror på platsuttrycket, inte bara på om du är inne eller ute.",
+        "fi": "Opettele näillä ulkopaikallissijoilla ilmaisemaan sijaintia, lähtöpaikkaa ja määränpäätä. Sarja valitaan paikanilmauksen mukaan, ei pelkästään sen mukaan, ollaanko sisällä vai ulkona."
+      }
+    },
+    "phrase.fi-ext-housing.meeting-locations": {
+      "meaning": {
+        "sv": "Använd de här formerna för att ange var någon väntar.",
+        "fi": "Käytä näitä valmiita muotoja, kun kerrot, missä joku odottaa."
+      }
+    }
+  }
+}

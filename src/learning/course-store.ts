@@ -1,6 +1,6 @@
 import { confidenceExit, confidenceSamples } from '../domain/course/confidence';
 import { foundationsSamples, summarizeWritingSamples, writingSampleStatus } from '../domain/course/foundations';
-import { extensionExit, extensionSamples } from '../domain/course/extension';
+import { extensionStages } from '../domain/course/extension';
 import type { Encounter } from '../domain/course/references';
 import { openingUnit, resolveLesson, courseLessons, courseUnits, foundationsUnits, finalFoundationsLesson, introductionForms, canResumeLesson } from '../domain/course';
 import {
@@ -117,7 +117,6 @@ export class CourseStore {
 
   private completedStage(language: LearningLanguage, stageId: string,
     requirements: { units: number; lessons: number; lessonId: string; opener: string; stations: readonly string[] }) {
-    if (language !== 'sv') return undefined;
     const groups = courseUnits(language).filter((unit) => unit.stageId === stageId);
     const lessons = groups.flatMap(({ lessons }) => lessons);
     if (groups.length !== requirements.units || lessons.length !== requirements.lessons) return undefined;
@@ -139,7 +138,8 @@ export class CourseStore {
   }
 
   private completedExtension(language: LearningLanguage) {
-    return this.completedStage(language, 'stage.a1-everyday', extensionExit);
+    const { assessment, ...plan } = extensionStages[language];
+    return assessment && this.completedStage(language, 'stage.a1-everyday', { ...plan, ...assessment.exit });
   }
 
   private completedConfidence(language: LearningLanguage) {
@@ -168,10 +168,12 @@ export class CourseStore {
 
   extensionReport(language: LearningLanguage) {
     const exit = this.completedExtension(language);
-    if (!exit) return [];
+    const assessment = extensionStages[language].assessment;
+    if (!exit || !assessment) return [];
+    const { samples } = assessment;
     const outcomes = this.completionOutcomes(exit);
-    return summarizeWritingSamples(extensionSamples, outcomes).map((row, i) => {
-      const { turn, dimension } = extensionSamples[i];
+    return summarizeWritingSamples(samples, outcomes).map((row, i) => {
+      const { turn, dimension } = samples[i];
       return { ...row, turn, dimension, modelOpened: outcomes.get(turn)?.classification === 'not_sure' };
     });
   }
@@ -388,8 +390,9 @@ export class CourseStore {
           : unit.stageId === 'stage.a2-confidence' ? 'confidence-fi-v1' : undefined
         : language === 'sv' && unit.stageId === 'stage.a2-confidence' && options.counterpart
           ? 'confidence-en-v1'
-          : language === 'fi' && unit.stageId === 'stage.a1-foundations' && options.counterpart === 'sv'
-            ? 'finnish-a1-sv-v1' : undefined;
+          : language === 'fi' && options.counterpart === 'sv'
+            ? unit.stageId === 'stage.a1-everyday' ? 'finnish-extension-sv-v1' : 'finnish-a1-sv-v1'
+            : undefined;
       const now = this.now(),
         cp = enterStep(
           unit.lesson,

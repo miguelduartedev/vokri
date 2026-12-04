@@ -11,7 +11,7 @@ import { useDailyLearning, localDueTime } from '../cards/use-daily-learning';
 import { openStudy, useLearningAction } from '../cards/study-controls';
 import { a2FoundationsPlan, courseUnits, courseLessons, lessonNumber, openingUnit, finalFoundationsLesson } from '../domain/course';
 import { confidenceExit } from '../domain/course/confidence';
-import { extensionExit } from '../domain/course/extension';
+import { extensionStages } from '../domain/course/extension';
 import { type LearningLanguage } from '../domain/languages';
 import { useLearning } from '../learning/provider';
 import { courseWordsRoute, lessonPreview } from '../navigation/destinations';
@@ -134,12 +134,15 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
     );
   }
   const activeLesson = attempt?.status === 'active';
+  const extension = extensionStages[language];
+  const extensionExit = extension.assessment?.exit;
+  const foundationsComplete = store.course.foundationsComplete(language);
   const confidenceComplete = store.course.confidenceComplete(language);
   const stageLabel = confidenceComplete ? t('course.a2FoundationsComplete')
-    : unit.stageId === 'stage.a1-foundations' && store.course.foundationsComplete(language)
+    : unit.stageId === 'stage.a1-foundations' && foundationsComplete
     ? t('course.a1FoundationsComplete')
-    : unit.lesson.id === extensionExit.lessonId && store.course.extensionComplete(language) ? t('course.a1ExtensionComplete') : null;
-  const showA2 = unit.stageId === a2FoundationsPlan.stageId;
+    : unit.lesson.id === extensionExit?.lessonId && store.course.extensionComplete(language) ? t('course.a1ExtensionComplete') : null;
+  const showStage = unit.stageId !== 'stage.a1-foundations';
   const preferLesson =
     activeLesson &&
     (!session || attempt.updatedAt >= store.lastStudyInteraction(session.id));
@@ -183,7 +186,7 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
                     ? t('course.nextLesson')
                     : t('course.firstLesson')}
         </Type>
-        {showA2 && !preferCards && !preferDue && <Type color={colors.secondary}>{stageName(unit, t)}</Type>}
+        {showStage && !preferCards && !preferDue && <Type color={colors.secondary}>{stageName(unit, t)}</Type>}
         <Type variant="page">
           {attempt?.status === 'completed' && !preferCards && !preferDue ? unitTitle(unit, locale) : title}
         </Type>
@@ -201,13 +204,13 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
           onPress={preferCards || preferDue ? openSession : openLesson}
         />
       </Surface>
-      {confidenceComplete && (
+      {(confidenceComplete || (language === 'fi' && foundationsComplete)) && (
         <Surface>
-          <Type variant="label">{t('course.a1FoundationsA1ExtensionAndA2Foundations')}</Type>
+          <Type variant="label">{t(confidenceComplete ? 'course.a1FoundationsA1ExtensionAndA2Foundations' : 'course.foundationName')}</Type>
           <Type>{t('course.stageComplete')}</Type>
           <ActionRow title={t('course.viewFoundationsSummary')} onPress={() => run(() => open('home', finalFoundationsLesson(language).lesson.id))} />
-          <ActionRow title={t('course.viewExtensionSummary')} onPress={() => run(() => open('home', extensionExit.lessonId))} />
-          <ActionRow title={t('course.viewConfidenceSummary')} onPress={() => run(() => open('home', confidenceExit.lessonId))} />
+          {confidenceComplete && extensionExit && <ActionRow title={t('course.viewExtensionSummary')} onPress={() => run(() => open('home', extensionExit.lessonId))} />}
+          {confidenceComplete && <ActionRow title={t('course.viewConfidenceSummary')} onPress={() => run(() => open('home', confidenceExit.lessonId))} />}
         </Surface>
       )}
       <TodaysLearning />
@@ -257,13 +260,17 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
   const presentation = coursePresentation(unit, locale);
   const complete = groups[position.unit - 1].lessons.every((u) => done.has(u.lesson.id));
   const foundationsComplete = course.foundationsComplete(language);
+  const extension = extensionStages[language];
+  const extensionExit = extension.assessment?.exit;
   const extensionComplete = course.extensionComplete(language);
   const confidenceComplete = course.confidenceComplete(language);
   const stageLabel = confidenceComplete ? t('course.a2FoundationsComplete')
     : unit.stageId === 'stage.a1-foundations' && foundationsComplete
     ? t('course.a1FoundationsComplete')
-    : unit.lesson.id === extensionExit.lessonId && extensionComplete ? t('course.a1ExtensionComplete') : null;
-  const extensionUnits = groups.filter((group) => group.stageId === 'stage.a1-everyday').length;
+    : unit.lesson.id === extensionExit?.lessonId && extensionComplete ? t('course.a1ExtensionComplete') : null;
+  const extensionGroups = groups.filter((group) => group.stageId === 'stage.a1-everyday');
+  const extensionUnits = extensionGroups.length;
+  const extensionCompletedCount = extensionGroups.flatMap(({ lessons }) => lessons).filter(({ lesson }) => done.has(lesson.id)).length;
   const a2Units = groups.filter((group) => group.stageId === a2FoundationsPlan.stageId);
   const a2CompletedCount = a2Units.flatMap(({ lessons }) => lessons).filter(({ lesson }) => done.has(lesson.id)).length;
   const hasExtension = extensionUnits > 0;
@@ -274,7 +281,7 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
           {(t('course.yourCourse') + "   ") + languageName(language).toUpperCase()}
         </Type>
         <Type variant="display" accessibilityRole="header">
-          {hasExtension ? t('course.swedishCourse') : stageName(unit, t) + '.'}
+          {hasExtension ? t(language === 'fi' ? 'course.finnishCourse' : 'course.swedishCourse') : stageName(unit, t) + '.'}
         </Type>
         <Type color={colors.secondary}>
           {a2Units.length ? t('course.a1FoundationsA1ExtensionAndA2Foundations')
@@ -314,8 +321,8 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
                   : group.stageId === a2FoundationsPlan.stageId
                     ? confidenceComplete ? t('course.stageCompleteCount', { count: a2FoundationsPlan.lessons })
                       : t('course.publishedUnits', { count: a2Units.length, planned: a2FoundationsPlan.units })
-                    : extensionComplete ? t('course.stageCompleteCount', { count: extensionExit.lessons })
-                      : t('course.publishedUnits', { count: extensionUnits, planned: extensionExit.units })}
+                    : extensionComplete ? t('course.stageCompleteCount', { count: extension.lessons })
+                      : t('course.publishedUnits', { count: extensionUnits, planned: extension.units })}
               </Type>
               {group.stageId === a2FoundationsPlan.stageId && !confidenceComplete && (
                 <Type color={colors.secondary}>{t('course.plannedLessons', { count: a2CompletedCount, total: a2FoundationsPlan.lessons })}</Type>
@@ -323,7 +330,10 @@ function CourseOverview({ language }: { language: LearningLanguage }) {
               {group.stageId === 'stage.a1-foundations' && foundationsComplete && (
                 <ActionRow title={t('course.viewFoundationsSummary')} onPress={() => run(() => open('course', finalFoundationsLesson(language).lesson.id))} />
               )}
-              {group.stageId === 'stage.a1-everyday' && extensionComplete && (
+              {language === 'fi' && group.stageId === 'stage.a1-everyday' && !extensionComplete && (
+                <Type color={colors.secondary}>{t('course.plannedLessons', { count: extensionCompletedCount, total: extension.lessons })}</Type>
+              )}
+              {group.stageId === 'stage.a1-everyday' && extensionComplete && extensionExit && (
                 <ActionRow title={t('course.viewExtensionSummary')} onPress={() => run(() => open('course', extensionExit.lessonId))} />
               )}
               {group.stageId === a2FoundationsPlan.stageId && confidenceComplete && (

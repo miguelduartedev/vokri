@@ -20,8 +20,8 @@ const docs = 'docs/curriculum/swedish/';
 const first = 'lesson.choosing-goods.read-a-listing';
 
 it('keeps the original bilingual Foundations inventory and validates every authored Unit 10 record', () => {
-  expect(courseUnits('fi')).toHaveLength(8);
-  expect(courseLessons('fi')).toHaveLength(46);
+  expect(courseUnits('fi').filter(({ stageId }) => stageId === 'stage.a1-foundations')).toHaveLength(8);
+  expect(courseLessons('fi').filter(({ stageId }) => stageId === 'stage.a1-foundations')).toHaveLength(46);
   expect(foundationsUnits('sv').flatMap(({ lessons }) => lessons)).toHaveLength(46);
   expect(courseUnits('sv').filter((u) => u.stageId !== 'stage.a2-confidence')).toHaveLength(16);
   expect(courseLessons('sv').filter((u) => u.stageId !== 'stage.a2-confidence')).toHaveLength(80);

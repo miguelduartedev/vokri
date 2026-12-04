@@ -23,7 +23,7 @@ export const checkpointSchema = z.strictObject({
     })
     .optional(),
   variant: checkpointVariant.optional(),
-  foundationsCounterpart: z.enum(['fi-v1', 'fi-v2', 'extension-fi-v1', 'confidence-fi-v1', 'confidence-en-v1', 'finnish-a1-sv-v1']).optional(),
+  foundationsCounterpart: z.enum(['fi-v1', 'fi-v2', 'extension-fi-v1', 'confidence-fi-v1', 'confidence-en-v1', 'finnish-a1-sv-v1', 'finnish-extension-sv-v1']).optional(),
   practice: z.literal(true).optional(),
   priceLookup: z.literal(true).optional(),
   disclosed: shortIds.optional(),
@@ -37,6 +37,21 @@ export const checkpointSchema = z.strictObject({
   skipped: z.array(z.string().max(200)).max(256),
 });
 export type Checkpoint = z.infer<typeof checkpointSchema>;
+
+export const counterpartCueSets = {
+  'fi-v1': { language: 'sv', stage: 'stage.a1-foundations', counterpart: 'fi' },
+  'fi-v2': { language: 'sv', stage: 'stage.a1-foundations', counterpart: 'fi' },
+  'extension-fi-v1': { language: 'sv', stage: 'stage.a1-everyday', counterpart: 'fi' },
+  'confidence-fi-v1': { language: 'sv', stage: 'stage.a2-confidence', counterpart: 'fi' },
+  'confidence-en-v1': { language: 'sv', stage: 'stage.a2-confidence', counterpart: 'en' },
+  'finnish-a1-sv-v1': { language: 'fi', stage: 'stage.a1-foundations', counterpart: 'sv' },
+  'finnish-extension-sv-v1': { language: 'fi', stage: 'stage.a1-everyday', counterpart: 'sv' },
+} as const satisfies Record<NonNullable<Checkpoint['foundationsCounterpart']>, {
+  language: CourseUnit['language'];
+  stage: CourseUnit['stageId'];
+  counterpart: 'en' | 'fi' | 'sv';
+}>;
+
 
 type CheckpointStep = Extract<Lesson['steps'][number], { kind: 'checkpoint' }>;
 export function isCheckpointStation(step: Lesson['steps'][number]): step is CheckpointStep {

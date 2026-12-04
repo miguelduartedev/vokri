@@ -189,9 +189,9 @@ export function coursePresentation(unit: CourseUnit, locale: AppLocale, counterp
 
 export { vocabularyPresentation } from '../domain/vocabulary/localisation';
 
-export function stageName(unit: Pick<CourseUnit, 'stageId' | 'stageTitle'>, t: import('./messages').Translator['t']) {
+export function stageName(unit: Pick<CourseUnit, 'stageId' | 'stageTitle' | 'language'>, t: import('./messages').Translator['t']) {
   if (unit.stageId === 'stage.a1-foundations') return t('course.foundationName');
-  if (unit.stageId === 'stage.a1-everyday') return t('course.extensionName');
+  if (unit.stageId === 'stage.a1-everyday') return t(unit.language === 'fi' ? 'course.finnishExtensionName' : 'course.extensionName');
   if (unit.stageId === 'stage.a2-confidence') return t('course.a2Name');
   return unit.stageTitle;
 }

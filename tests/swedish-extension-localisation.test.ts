@@ -42,7 +42,7 @@ it('covers every Extension lesson and scoped form without translating Swedish le
     }
   }
   expect(courseLessons('sv')).toHaveLength(124);
-  expect(courseLessons('fi')).toHaveLength(46);
+  expect(courseLessons('fi').filter(({ stageId }) => stageId === 'stage.a1-foundations')).toHaveLength(46);
 });
 
 it('keeps canonical grading and uses specific translated wrong-turn feedback', () => {

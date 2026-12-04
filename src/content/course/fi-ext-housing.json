@@ -1,0 +1,2942 @@
+{
+  "language": "fi",
+  "courseId": "course.fi",
+  "stageId": "stage.a1-everyday",
+  "unitId": "unit.fi-ext-housing",
+  "unitTitle": "Home and housing",
+  "source": {
+    "manuscript": "docs/curriculum/authoring/finnish-extension/unit-10-fi-ext-housing-complete-specification.md",
+    "manuscriptRevision": "1.0-authoring",
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri manuscript. Curriculum owner approval for personal use is recorded in the handoff."
+  },
+  "vocabulary": [
+    {
+      "languageId": "fi",
+      "wordId": "vocab.keittiö",
+      "form": "keittiö",
+      "sense": "kitchen",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "keittiö",
+          "sense": "kitchen",
+          "stepId": "step.fi-ext-housing.home-details.rooms-and-rent",
+          "role": "production"
+        },
+        {
+          "form": "keittiössä",
+          "sense": "in the kitchen",
+          "stepId": "step.fi-ext-housing.say-where.objects-and-room-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.olohuone",
+      "form": "olohuone",
+      "sense": "living room",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "olohuone",
+          "sense": "living room",
+          "stepId": "step.fi-ext-housing.home-details.rooms-and-rent",
+          "role": "production"
+        },
+        {
+          "form": "olohuoneessa",
+          "sense": "in the living room",
+          "stepId": "step.fi-ext-housing.say-where.objects-and-room-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.makuuhuone",
+      "form": "makuuhuone",
+      "sense": "bedroom",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "makuuhuone",
+          "sense": "bedroom",
+          "stepId": "step.fi-ext-housing.home-details.rooms-and-rent",
+          "role": "production"
+        },
+        {
+          "form": "makuuhuoneessa",
+          "sense": "in the bedroom",
+          "stepId": "step.fi-ext-housing.say-where.objects-and-room-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.vuokra",
+      "form": "vuokra",
+      "sense": "rent on a listing",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "vuokra",
+          "sense": "rent on a listing",
+          "stepId": "step.fi-ext-housing.home-details.rooms-and-rent",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.parveke",
+      "form": "parveke",
+      "sense": "balcony",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "parveke",
+          "sense": "balcony",
+          "stepId": "step.fi-ext-housing.home-details.rooms-and-rent",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.ikkuna",
+      "form": "ikkuna",
+      "sense": "window as a landmark",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "ikkuna",
+          "sense": "window as a landmark",
+          "stepId": "step.fi-ext-housing.say-where.objects-and-room-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.avain",
+      "form": "avain",
+      "sense": "key",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "avain",
+          "sense": "key",
+          "stepId": "step.fi-ext-housing.say-where.objects-and-room-forms",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.hissi",
+      "form": "hissi",
+      "sense": "lift/elevator in a building",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "hissi",
+          "sense": "lift/elevator in a building",
+          "stepId": "step.fi-ext-housing.say-where.objects-and-room-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.seinä",
+      "form": "seinä",
+      "sense": "wall",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "seinä",
+          "sense": "wall",
+          "stepId": "step.fi-ext-housing.say-where.objects-and-room-forms",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kirjasto",
+      "form": "kirjasto",
+      "sense": "library as place, source and destination",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "kirjasto",
+          "sense": "library as place, source and destination",
+          "stepId": "step.fi-ext-housing.say-from-and-to.library-home-and-source",
+          "role": "production"
+        },
+        {
+          "form": "kirjastossa",
+          "sense": "library as place, source and destination",
+          "stepId": "step.fi-ext-housing.say-from-and-to.library-home-and-source",
+          "role": "production"
+        },
+        {
+          "form": "kirjastosta",
+          "sense": "library as place, source and destination",
+          "stepId": "step.fi-ext-housing.say-from-and-to.library-home-and-source",
+          "role": "production"
+        },
+        {
+          "form": "kirjastoon",
+          "sense": "library as place, source and destination",
+          "stepId": "step.fi-ext-housing.say-from-and-to.library-home-and-source",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.piha",
+      "form": "piha",
+      "sense": "yard as a named outdoor meeting area",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "piha",
+          "sense": "yard as a named outdoor meeting area",
+          "stepId": "step.fi-ext-housing.say-from-and-to.library-home-and-source",
+          "role": "production"
+        },
+        {
+          "form": "pihalla",
+          "sense": "yard as a named outdoor meeting area",
+          "stepId": "step.fi-ext-housing.say-from-and-to.library-home-and-source",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.portaat",
+      "form": "portaat",
+      "sense": "stairs on a sign",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "portaat",
+          "sense": "stairs on a sign",
+          "stepId": "step.fi-ext-housing.say-from-and-to.library-home-and-source",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.osoite",
+      "form": "osoite",
+      "sense": "street address",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "osoite",
+          "sense": "street address",
+          "stepId": "step.fi-ext-housing.use-the-meeting-place.landmarks-and-outer-cases",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.naapuri",
+      "form": "naapuri",
+      "sense": "neighbour",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "naapuri",
+          "sense": "neighbour",
+          "stepId": "step.fi-ext-housing.use-the-meeting-place.landmarks-and-outer-cases",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.sisällä",
+      "form": "sisällä",
+      "sense": "indoors",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "sisällä",
+          "sense": "indoors",
+          "stepId": "step.fi-ext-housing.use-the-meeting-place.landmarks-and-outer-cases",
+          "role": "recognition"
+        }
+      ]
+    }
+  ],
+  "reuseVocabulary": [
+    "vocab.kauppa",
+    "vocab.talo",
+    "vocab.koti",
+    "vocab.ovi",
+    "vocab.asema",
+    "vocab.pysakki"
+  ],
+  "teachingFormExtensions": {
+    "vocab.kauppa": [
+      {
+        "form": "kaupasta",
+        "sense": "from the shop",
+        "stepId": "step.fi-ext-housing.say-from-and-to.library-home-and-source",
+        "role": "production"
+      }
+    ],
+    "vocab.talo": [
+      {
+        "form": "talosta",
+        "sense": "out of the building",
+        "stepId": "step.fi-ext-housing.say-from-and-to.library-home-and-source",
+        "role": "production"
+      }
+    ],
+    "vocab.koti": [
+      {
+        "form": "kotoa",
+        "sense": "from home as a fixed form",
+        "stepId": "step.fi-ext-housing.say-from-and-to.library-home-and-source",
+        "role": "production"
+      }
+    ],
+    "vocab.ovi": [
+      {
+        "form": "ovi",
+        "sense": "door and meeting at the door",
+        "stepId": "step.fi-ext-housing.use-the-meeting-place.landmarks-and-outer-cases",
+        "role": "production"
+      },
+      {
+        "form": "ovella",
+        "sense": "door and meeting at the door",
+        "stepId": "step.fi-ext-housing.use-the-meeting-place.landmarks-and-outer-cases",
+        "role": "production"
+      }
+    ],
+    "vocab.asema": [
+      {
+        "form": "asemalla",
+        "sense": "at, from or towards the station",
+        "stepId": "step.fi-ext-housing.use-the-meeting-place.landmarks-and-outer-cases",
+        "role": "production"
+      },
+      {
+        "form": "asemalta",
+        "sense": "at, from or towards the station",
+        "stepId": "step.fi-ext-housing.use-the-meeting-place.landmarks-and-outer-cases",
+        "role": "production"
+      },
+      {
+        "form": "asemalle",
+        "sense": "at, from or towards the station",
+        "stepId": "step.fi-ext-housing.use-the-meeting-place.landmarks-and-outer-cases",
+        "role": "production"
+      }
+    ],
+    "vocab.pysakki": [
+      {
+        "form": "pysäkillä",
+        "sense": "at, from or towards the stop",
+        "stepId": "step.fi-ext-housing.use-the-meeting-place.landmarks-and-outer-cases",
+        "role": "production"
+      },
+      {
+        "form": "pysäkiltä",
+        "sense": "at, from or towards the stop",
+        "stepId": "step.fi-ext-housing.use-the-meeting-place.landmarks-and-outer-cases",
+        "role": "production"
+      },
+      {
+        "form": "pysäkille",
+        "sense": "at, from or towards the stop",
+        "stepId": "step.fi-ext-housing.use-the-meeting-place.landmarks-and-outer-cases",
+        "role": "production"
+      }
+    ]
+  },
+  "phrases": [
+    {
+      "id": "phrase.fi-ext-housing.listing-frame",
+      "expression": "Asunnossa on …",
+      "english": "Use the ready-made frame to state what a home has. Asunnossa means “in the flat” in this example.",
+      "role": "recognition"
+    },
+    {
+      "id": "phrase.fi-ext-housing.home-triplet",
+      "expression": "kotona · kotoa · kotiin",
+      "english": "Learn all three home expressions as whole forms. They describe being at home, leaving home and going home.",
+      "role": "recognition"
+    },
+    {
+      "id": "phrase.fi-ext-housing.meeting-locations",
+      "expression": "ovella · pihalla",
+      "english": "Use these whole forms for the location where someone is waiting.",
+      "role": "recognition"
+    }
+  ],
+  "reusePhrases": [],
+  "concepts": [
+    {
+      "id": "grammar.fi-ext-housing.inessive",
+      "expression": "-ssa/-ssä · talossa · huoneessa",
+      "english": "Use the taught -ssa or -ssä forms to answer missä? for these rooms. Learn huoneessa as a whole form first.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.fi-ext-housing.inner-triplets",
+      "expression": "kaupassa · kaupasta · kauppaan",
+      "english": "Learn a place, source and destination together: kaupassa, kaupasta, kauppaan. The p/pp alternation belongs to these words and forms.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.fi-ext-housing.outer-triplets",
+      "expression": "asemalla · asemalta · asemalle",
+      "english": "Learn these three outer local-case forms as location, source and destination. The choice of set depends on the place expression, not merely on whether you are inside or outside.",
+      "role": "recognition"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson.fi-ext-housing.home-details",
+      "revision": 1,
+      "title": "Read two housing descriptions",
+      "objective": "Compare two short listings for the room and features you need.",
+      "minutes": [
+        12,
+        12
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-verbs.arrange-a-task"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-housing.home-details.rooms-and-rent",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "word-1-1",
+              "kind": "example",
+              "text": "keittiö",
+              "translation": "kitchen"
+            },
+            {
+              "id": "word-2-1",
+              "kind": "example",
+              "text": "olohuone",
+              "translation": "living room"
+            },
+            {
+              "id": "word-3-1",
+              "kind": "example",
+              "text": "makuuhuone",
+              "translation": "bedroom"
+            },
+            {
+              "id": "word-4-1",
+              "kind": "example",
+              "text": "vuokra",
+              "translation": "rent on a listing"
+            },
+            {
+              "id": "word-5-1",
+              "kind": "example",
+              "text": "parveke",
+              "translation": "balcony"
+            }
+          ],
+          "linked": [
+            "vocab.keittiö",
+            "vocab.olohuone",
+            "vocab.makuuhuone",
+            "vocab.vuokra",
+            "vocab.parveke"
+          ],
+          "encounters": [
+            "vocab.keittiö",
+            "vocab.olohuone",
+            "vocab.makuuhuone",
+            "vocab.vuokra",
+            "vocab.parveke"
+          ]
+        },
+        {
+          "id": "step.fi-ext-housing.home-details.describe-an-apartment",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "room-pattern",
+              "kind": "text",
+              "text": "Use Asunnossa on … for something the flat has. With one room, use a singular room word. You can describe it in a new sentence: Olohuone on iso."
+            },
+            {
+              "id": "with-a-room",
+              "kind": "example",
+              "text": "Asunnossa on pieni keittiö.",
+              "translation": "The flat has a small kitchen."
+            },
+            {
+              "id": "with-a-detail",
+              "kind": "example",
+              "text": "Olohuone on iso.",
+              "translation": "The living room is large."
+            },
+            {
+              "id": "reading-support",
+              "kind": "text",
+              "text": "Use the numbers for the rent comparison. In the listings, erillinen means separate and kuussa means per month."
+            }
+          ],
+          "linked": [
+            "phrase.fi-ext-housing.listing-frame"
+          ],
+          "encounters": [
+            "phrase.fi-ext-housing.listing-frame"
+          ]
+        },
+        {
+          "id": "step.fi-ext-housing.home-details.compare-listings",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-housing.home-details.compare-listings"
+        },
+        {
+          "id": "step.fi-ext-housing.home-details.guide-room-description",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-housing.home-details.guide-room-description"
+        },
+        {
+          "id": "step.fi-ext-housing.home-details.send-a-description",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-housing.home-details.send-a-description"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-housing.home-details.compare-listings",
+          "lessonId": "lesson.fi-ext-housing.home-details",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Which flat has a separate bedroom and costs at most €800 a month?",
+          "stimulus": "A: Asunnossa on pieni keittiö ja erillinen makuuhuone. Olohuone on iso. Asunnossa ei ole parveketta. Vuokra on 760 euroa kuussa.\nB: Asunnossa on iso keittiö ja olohuone. Olohuoneessa on pieni parveke. Asunnossa ei ole erillistä makuuhuonetta. Vuokra on 820 euroa kuussa.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "a"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Flat A has a separate bedroom and its rent is under the limit.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "b": "B has a balcony, but no separate bedroom. Its rent is also over the limit."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "a",
+              "text": "A"
+            },
+            {
+              "id": "b",
+              "text": "B"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-housing.home-details.guide-room-description",
+          "lessonId": "lesson.fi-ext-housing.home-details",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided_construction",
+          "prompt": "Build a sentence about one room.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Asunnossa on pieni makuuhuone."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You used the listing frame and included the room’s size.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "tokens": [
+            {
+              "id": "part-1",
+              "text": "Asunnossa"
+            },
+            {
+              "id": "part-2",
+              "text": "on"
+            },
+            {
+              "id": "part-3",
+              "text": "pieni"
+            },
+            {
+              "id": "part-4",
+              "text": "makuuhuone."
+            }
+          ],
+          "sequences": [
+            [
+              "part-1",
+              "part-2",
+              "part-3",
+              "part-4"
+            ]
+          ]
+        },
+        {
+          "id": "ex.fi-ext-housing.home-details.send-a-description",
+          "lessonId": "lesson.fi-ext-housing.home-details",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write one short sentence about the new flat. Include the room and its size. “Flat C has a large kitchen.”",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Asunnossa C on iso keittiö.",
+            "C: Asunnossa on iso keittiö.",
+            "Asunnossa on iso keittiö.",
+            "C: Keittiö on iso.",
+            "Keittiö on iso.",
+            "Asunnossa C on suuri keittiö."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Your line gives the room and the size from the new fact card.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "Asunnossa on pieni keittiö.": "The room is right. Check its size on the new card."
+            },
+            "near": {}
+          },
+          "cue": {
+            "language": "en",
+            "text": "Flat C has a large kitchen."
+          },
+          "dimensionsByAnswer": {
+            "asunnossa c on iso keittiö": {
+              "Room": "demonstrated",
+              "Size": "demonstrated"
+            },
+            "c: asunnossa on iso keittiö": {
+              "Room": "demonstrated",
+              "Size": "demonstrated"
+            },
+            "asunnossa on iso keittiö": {
+              "Room": "demonstrated",
+              "Size": "demonstrated"
+            },
+            "c: keittiö on iso": {
+              "Room": "demonstrated",
+              "Size": "demonstrated"
+            },
+            "keittiö on iso": {
+              "Room": "demonstrated",
+              "Size": "demonstrated"
+            },
+            "asunnossa c on suuri keittiö": {
+              "Room": "demonstrated",
+              "Size": "demonstrated"
+            },
+            "asunnossa on pieni keittiö": {
+              "Room": "demonstrated",
+              "Size": "difficulty"
+            },
+            "asunnossa on iso olohuone": {
+              "Size": "demonstrated",
+              "Room": "difficulty"
+            }
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You used housing details to choose between two listings."
+      }
+    },
+    {
+      "id": "lesson.fi-ext-housing.say-where",
+      "revision": 1,
+      "title": "Say where something is",
+      "objective": "Find objects in a building note and write a new location.",
+      "minutes": [
+        14,
+        14
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-housing.home-details"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-housing.say-where.objects-and-room-forms",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "word-1-1",
+              "kind": "example",
+              "text": "ikkuna",
+              "translation": "window as a landmark"
+            },
+            {
+              "id": "word-2-1",
+              "kind": "example",
+              "text": "avain",
+              "translation": "key"
+            },
+            {
+              "id": "word-3-1",
+              "kind": "example",
+              "text": "hissi",
+              "translation": "lift/elevator in a building"
+            },
+            {
+              "id": "word-4-1",
+              "kind": "example",
+              "text": "seinä",
+              "translation": "wall"
+            },
+            {
+              "id": "word-5-1",
+              "kind": "example",
+              "text": "keittiössä",
+              "translation": "in the kitchen"
+            },
+            {
+              "id": "word-6-1",
+              "kind": "example",
+              "text": "olohuoneessa",
+              "translation": "in the living room"
+            },
+            {
+              "id": "word-7-1",
+              "kind": "example",
+              "text": "makuuhuoneessa",
+              "translation": "in the bedroom"
+            }
+          ],
+          "linked": [
+            "vocab.ikkuna",
+            "vocab.avain",
+            "vocab.hissi",
+            "vocab.seinä",
+            "vocab.keittiö",
+            "vocab.olohuone",
+            "vocab.makuuhuone"
+          ],
+          "encounters": [
+            "vocab.ikkuna",
+            "vocab.avain",
+            "vocab.hissi",
+            "vocab.seinä",
+            "vocab.keittiö",
+            "vocab.olohuone",
+            "vocab.makuuhuone"
+          ]
+        },
+        {
+          "id": "step.fi-ext-housing.say-where.room-location",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "where",
+              "kind": "text",
+              "text": "Missä? asks where something is. Compare talossa and huoneessa, then keittiössä. With keittiö the front vowel ö goes with -ssä. In olohuoneessa and makuuhuoneessa you get the same familiar huoneessa shape."
+            },
+            {
+              "id": "key-kitchen",
+              "kind": "example",
+              "text": "Avain on keittiössä.",
+              "translation": "The key is in the kitchen."
+            },
+            {
+              "id": "key-living-room",
+              "kind": "example",
+              "text": "Avain on olohuoneessa.",
+              "translation": "The key is in the living room."
+            },
+            {
+              "id": "reading-support",
+              "kind": "text",
+              "text": "In the note, valo means a light and pöydällä means on the table."
+            }
+          ],
+          "linked": [
+            "grammar.fi-ext-housing.inessive"
+          ],
+          "encounters": [
+            "grammar.fi-ext-housing.inessive"
+          ]
+        },
+        {
+          "id": "step.fi-ext-housing.say-where.locate-the-window",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-housing.say-where.locate-the-window"
+        },
+        {
+          "id": "step.fi-ext-housing.say-where.locate-the-book",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-housing.say-where.locate-the-book"
+        },
+        {
+          "id": "step.fi-ext-housing.say-where.guide-bedroom-location",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-housing.say-where.guide-bedroom-location"
+        },
+        {
+          "id": "step.fi-ext-housing.say-where.write-key-location",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-housing.say-where.write-key-location"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-housing.say-where.locate-the-window",
+          "lessonId": "lesson.fi-ext-housing.say-where",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Which room has the small window?",
+          "stimulus": "Hei! Avain on olohuoneessa, ei keittiössä. Keittiössä on pieni ikkuna ja pöydällä on kahvia. Makuuhuoneessa on kirja. Hissi ei toimi tänään. Olohuoneessa on myös valo. Olen täällä kello viiteen. Jos tarvitset apua, voit tulla tänne. Terveisin Olli.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "kitchen"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The kitchen line mentions the small window.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "living",
+              "text": "Olohuoneessa"
+            },
+            {
+              "id": "kitchen",
+              "text": "Keittiössä"
+            },
+            {
+              "id": "bed",
+              "text": "Makuuhuoneessa"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-housing.say-where.locate-the-book",
+          "lessonId": "lesson.fi-ext-housing.say-where",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Where is the book in the same note?",
+          "stimulus": "Hei! Avain on olohuoneessa, ei keittiössä. Keittiössä on pieni ikkuna ja pöydällä on kahvia. Makuuhuoneessa on kirja. Hissi ei toimi tänään. Olohuoneessa on myös valo. Olen täällä kello viiteen. Jos tarvitset apua, voit tulla tänne. Terveisin Olli.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "bed"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The note puts the book in the bedroom.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "bed",
+              "text": "Makuuhuoneessa"
+            },
+            {
+              "id": "kitchen",
+              "text": "Keittiössä"
+            },
+            {
+              "id": "living",
+              "text": "Olohuoneessa"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-housing.say-where.guide-bedroom-location",
+          "lessonId": "lesson.fi-ext-housing.say-where",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided_construction",
+          "prompt": "Build a location statement about the light.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Valo on makuuhuoneessa."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Makuuhuoneessa answers the question “where?”.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "tokens": [
+            {
+              "id": "part-1",
+              "text": "Valo"
+            },
+            {
+              "id": "part-2",
+              "text": "on"
+            },
+            {
+              "id": "part-3",
+              "text": "makuuhuoneessa."
+            }
+          ],
+          "sequences": [
+            [
+              "part-1",
+              "part-2",
+              "part-3"
+            ]
+          ]
+        },
+        {
+          "id": "ex.fi-ext-housing.say-where.write-key-location",
+          "lessonId": "lesson.fi-ext-housing.say-where",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Send the new location in one line. “The key is in the bedroom.”",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Avain on makuuhuoneessa.",
+            "Makuuhuoneessa on avain.",
+            "Avain onkin makuuhuoneessa."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You named the right room and gave a static location.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "Avain on makuuhuone.": "The room is right. Use the form that answers missä?"
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "The key is in the bedroom."
+          },
+          "dimensionsByAnswer": {
+            "avain on makuuhuoneessa": {
+              "Room": "demonstrated",
+              "Location form": "demonstrated"
+            },
+            "makuuhuoneessa on avain": {
+              "Room": "demonstrated",
+              "Location form": "demonstrated"
+            },
+            "avain onkin makuuhuoneessa": {
+              "Room": "demonstrated",
+              "Location form": "demonstrated"
+            },
+            "avain on makuuhuone": {
+              "Room": "demonstrated",
+              "Location form": "difficulty"
+            },
+            "avain on keittiössä": {
+              "Location form": "demonstrated",
+              "Room": "difficulty"
+            }
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You can use familiar forms to say where a shared object is."
+      }
+    },
+    {
+      "id": "lesson.fi-ext-housing.say-from-and-to",
+      "revision": 1,
+      "title": "Give a place, source and destination",
+      "objective": "Read a route update and write where you are coming from and going.",
+      "minutes": [
+        15,
+        15
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-housing.say-where"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-housing.say-from-and-to.library-home-and-source",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "word-1-1",
+              "kind": "example",
+              "text": "kirjasto",
+              "translation": "library"
+            },
+            {
+              "id": "word-1-2",
+              "kind": "example",
+              "text": "kirjastossa",
+              "translation": "at the library"
+            },
+            {
+              "id": "word-1-3",
+              "kind": "example",
+              "text": "kirjastosta",
+              "translation": "from the library"
+            },
+            {
+              "id": "word-1-4",
+              "kind": "example",
+              "text": "kirjastoon",
+              "translation": "to the library"
+            },
+            {
+              "id": "word-2-1",
+              "kind": "example",
+              "text": "piha",
+              "translation": "yard"
+            },
+            {
+              "id": "word-2-2",
+              "kind": "example",
+              "text": "pihalla",
+              "translation": "in the yard"
+            },
+            {
+              "id": "word-3-1",
+              "kind": "example",
+              "text": "portaat",
+              "translation": "stairs on a sign"
+            },
+            {
+              "id": "word-4-1",
+              "kind": "example",
+              "text": "kaupasta",
+              "translation": "from the shop"
+            },
+            {
+              "id": "word-5-1",
+              "kind": "example",
+              "text": "talosta",
+              "translation": "out of the building"
+            },
+            {
+              "id": "word-6-1",
+              "kind": "example",
+              "text": "kotoa",
+              "translation": "from home as a fixed form"
+            }
+          ],
+          "linked": [
+            "vocab.kirjasto",
+            "vocab.piha",
+            "vocab.portaat",
+            "vocab.kauppa",
+            "vocab.talo",
+            "vocab.koti"
+          ],
+          "encounters": [
+            "vocab.kirjasto",
+            "vocab.piha",
+            "vocab.portaat",
+            "vocab.kauppa",
+            "vocab.talo",
+            "vocab.koti"
+          ]
+        },
+        {
+          "id": "step.fi-ext-housing.say-from-and-to.route-roles",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "three-roles",
+              "kind": "text",
+              "text": "First decide the role: missä? (where), mistä? (from where) or minne? (to where). The shop forms are kaupassa → kaupasta → kauppaan. The library forms are kirjastossa → kirjastosta → kirjastoon."
+            },
+            {
+              "id": "named-forms",
+              "kind": "text",
+              "text": "Notice the two p’s in kauppaan and one in kaupassa and kaupasta. With home retrieve kotona and kotiin, and practise kotoa. With a house compare talossa and talosta. Learn each destination in this lesson as a whole form."
+            },
+            {
+              "id": "source",
+              "kind": "example",
+              "text": "Tulen kaupasta.",
+              "translation": "I’m coming from the shop."
+            },
+            {
+              "id": "destination",
+              "kind": "example",
+              "text": "Menen kirjastoon.",
+              "translation": "I’m going to the library."
+            },
+            {
+              "id": "from-home",
+              "kind": "example",
+              "text": "Lähden kotoa kello viisi.",
+              "translation": "I leave home at five."
+            }
+          ],
+          "linked": [
+            "grammar.fi-ext-housing.inner-triplets",
+            "phrase.fi-ext-housing.home-triplet"
+          ],
+          "encounters": [
+            "grammar.fi-ext-housing.inner-triplets",
+            "phrase.fi-ext-housing.home-triplet"
+          ]
+        },
+        {
+          "id": "step.fi-ext-housing.say-from-and-to.read-route-messages",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-housing.say-from-and-to.read-route-messages"
+        },
+        {
+          "id": "step.fi-ext-housing.say-from-and-to.guide-three-locations",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-housing.say-from-and-to.guide-three-locations"
+        },
+        {
+          "id": "step.fi-ext-housing.say-from-and-to.write-a-source",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-housing.say-from-and-to.write-a-source"
+        },
+        {
+          "id": "step.fi-ext-housing.say-from-and-to.write-a-destination",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-housing.say-from-and-to.write-a-destination"
+        },
+        {
+          "id": "step.fi-ext-housing.say-from-and-to.guide-departure-from-home",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-housing.say-from-and-to.guide-departure-from-home"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-housing.say-from-and-to.read-route-messages",
+          "lessonId": "lesson.fi-ext-housing.say-from-and-to",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Where is Olli going next?",
+          "stimulus": "Mira, 15.00: Olen vielä kotona. Lähden kotoa kello neljä. Menen kirjastoon ja olen siellä kello viiteen.\nOlli, 15.10: Olen nyt kirjastossa. Lähden kirjastosta kello puoli neljä. Menen kauppaan. Sen jälkeen menen kotiin. Voin tulla takaisin illalla.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "shop"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Olli is leaving the library and going to the shop.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "library": "Olli is already at the library. Look for his next destination.",
+              "home": "Home comes after the shop. The question asks where he is going next."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "library",
+              "text": "Kirjastoon"
+            },
+            {
+              "id": "shop",
+              "text": "Kauppaan"
+            },
+            {
+              "id": "home",
+              "text": "Kotiin"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-housing.say-from-and-to.guide-three-locations",
+          "lessonId": "lesson.fi-ext-housing.say-from-and-to",
+          "kind": "matching",
+          "intent": "grammar",
+          "demand": "independent production",
+          "prompt": "Match the three questions to the shop forms.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "static",
+            "from",
+            "to"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Each form has a different role on the route.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "capacity": 3,
+          "pairs": [
+            {
+              "id": "static",
+              "left": "static-left",
+              "right": "static-right",
+              "leftText": "Missä?",
+              "rightText": "Kaupassa",
+              "target": null,
+              "sense": "Kaupassa is the location.",
+              "feedback": "Kaupassa is the location."
+            },
+            {
+              "id": "from",
+              "left": "from-left",
+              "right": "from-right",
+              "leftText": "Mistä?",
+              "rightText": "Kaupasta",
+              "target": null,
+              "sense": "Kaupasta marks the point of departure.",
+              "feedback": "Kaupasta marks the point of departure."
+            },
+            {
+              "id": "to",
+              "left": "to-left",
+              "right": "to-right",
+              "leftText": "Minne?",
+              "rightText": "Kauppaan",
+              "target": null,
+              "sense": "Kauppaan marks the destination.",
+              "feedback": "Kauppaan marks the destination."
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-housing.say-from-and-to.write-a-source",
+          "lessonId": "lesson.fi-ext-housing.say-from-and-to",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Send only the first line of your new route update. State where you are coming from. “You are coming from the library.”",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Tulen kirjastosta.",
+            "Minä tulen kirjastosta.",
+            "Kirjastosta tulen."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Kirjastosta marks the starting point of the movement.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "Tulen kirjastoon.": "The place is right. This ending would make it the destination."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "You are coming from the library."
+          },
+          "dimensionsByAnswer": {
+            "tulen kirjastosta": {
+              "Place": "demonstrated",
+              "Source": "demonstrated"
+            },
+            "minä tulen kirjastosta": {
+              "Place": "demonstrated",
+              "Source": "demonstrated"
+            },
+            "kirjastosta tulen": {
+              "Place": "demonstrated",
+              "Source": "demonstrated"
+            },
+            "tulen kirjastoon": {
+              "Place": "demonstrated",
+              "Source": "difficulty"
+            },
+            "tulen kaupasta": {
+              "Source": "demonstrated",
+              "Place": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.fi-ext-housing.say-from-and-to.write-a-destination",
+          "lessonId": "lesson.fi-ext-housing.say-from-and-to",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Add where you are going next. “You are going to the shop.”",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Menen kauppaan.",
+            "Minä menen kauppaan.",
+            "Kauppaan menen."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Kauppaan gives the destination.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "Menen kaupasta.": "The place is right, but this form gives a starting point."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "You are going to the shop."
+          },
+          "dimensionsByAnswer": {
+            "menen kauppaan": {
+              "Place": "demonstrated",
+              "Destination": "demonstrated"
+            },
+            "minä menen kauppaan": {
+              "Place": "demonstrated",
+              "Destination": "demonstrated"
+            },
+            "kauppaan menen": {
+              "Place": "demonstrated",
+              "Destination": "demonstrated"
+            },
+            "menen kaupasta": {
+              "Place": "demonstrated",
+              "Destination": "difficulty"
+            },
+            "menen kirjastoon": {
+              "Destination": "demonstrated",
+              "Place": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.fi-ext-housing.say-from-and-to.guide-departure-from-home",
+          "lessonId": "lesson.fi-ext-housing.say-from-and-to",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Which form completes the departure from home?",
+          "stimulus": "Lähden ___ kello kahdeksan.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "away"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Kotoa answers the question “from where?”.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "home",
+              "text": "kotona"
+            },
+            {
+              "id": "away",
+              "text": "kotoa"
+            },
+            {
+              "id": "towards",
+              "text": "kotiin"
+            }
+          ]
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You used different forms to distinguish a place, departure and destination."
+      }
+    },
+    {
+      "id": "lesson.fi-ext-housing.use-the-meeting-place",
+      "revision": 1,
+      "title": "Arrange a meeting at a landmark",
+      "objective": "Read a building exchange and distinguish a landmark from a departure point or destination.",
+      "minutes": [
+        14,
+        14
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-housing.say-from-and-to"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-housing.use-the-meeting-place.landmarks-and-outer-cases",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "word-1-1",
+              "kind": "example",
+              "text": "osoite",
+              "translation": "street address"
+            },
+            {
+              "id": "word-2-1",
+              "kind": "example",
+              "text": "naapuri",
+              "translation": "neighbour"
+            },
+            {
+              "id": "word-3-1",
+              "kind": "example",
+              "text": "sisällä",
+              "translation": "indoors"
+            },
+            {
+              "id": "word-4-1",
+              "kind": "example",
+              "text": "ovi",
+              "translation": "door"
+            },
+            {
+              "id": "word-4-2",
+              "kind": "example",
+              "text": "ovella",
+              "translation": "at the door"
+            },
+            {
+              "id": "word-5-1",
+              "kind": "example",
+              "text": "asemalla",
+              "translation": "at the station"
+            },
+            {
+              "id": "word-5-2",
+              "kind": "example",
+              "text": "asemalta",
+              "translation": "from the station"
+            },
+            {
+              "id": "word-5-3",
+              "kind": "example",
+              "text": "asemalle",
+              "translation": "to the station"
+            },
+            {
+              "id": "word-6-1",
+              "kind": "example",
+              "text": "pysäkillä",
+              "translation": "at the stop"
+            },
+            {
+              "id": "word-6-2",
+              "kind": "example",
+              "text": "pysäkiltä",
+              "translation": "from the stop"
+            },
+            {
+              "id": "word-6-3",
+              "kind": "example",
+              "text": "pysäkille",
+              "translation": "to the stop"
+            }
+          ],
+          "linked": [
+            "vocab.osoite",
+            "vocab.naapuri",
+            "vocab.sisällä",
+            "vocab.ovi",
+            "vocab.asema",
+            "vocab.pysakki"
+          ],
+          "encounters": [
+            "vocab.osoite",
+            "vocab.naapuri",
+            "vocab.sisällä",
+            "vocab.ovi",
+            "vocab.asema",
+            "vocab.pysakki"
+          ],
+          "promotions": [
+            "vocab.ovi"
+          ]
+        },
+        {
+          "id": "step.fi-ext-housing.use-the-meeting-place.station-stop-and-door",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "outer-series",
+              "kind": "text",
+              "text": "Asemalla and pysäkillä locate someone. Asemalta and pysäkiltä mean movement from there. Asemalle and pysäkille mean movement towards there. These are learned place patterns. Asemalla can still mean being at the station when you are indoors."
+            },
+            {
+              "id": "perspective",
+              "kind": "text",
+              "text": "Read each message from its writer’s perspective. A person already waiting ovella or pihalla is at the meeting place. Another person may be coming from somewhere else."
+            },
+            {
+              "id": "door",
+              "kind": "example",
+              "text": "Odotan ovella.",
+              "translation": "I’m waiting at the door."
+            },
+            {
+              "id": "station",
+              "kind": "example",
+              "text": "Tulen asemalta.",
+              "translation": "I’m coming from the station."
+            },
+            {
+              "id": "stop",
+              "kind": "example",
+              "text": "Menen pysäkille.",
+              "translation": "I’m going to the stop."
+            }
+          ],
+          "linked": [
+            "grammar.fi-ext-housing.outer-triplets",
+            "phrase.fi-ext-housing.meeting-locations"
+          ],
+          "encounters": [
+            "grammar.fi-ext-housing.outer-triplets",
+            "phrase.fi-ext-housing.meeting-locations"
+          ]
+        },
+        {
+          "id": "step.fi-ext-housing.use-the-meeting-place.read-doorstep-exchange",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-housing.use-the-meeting-place.read-doorstep-exchange"
+        },
+        {
+          "id": "step.fi-ext-housing.use-the-meeting-place.guide-the-stop",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-housing.use-the-meeting-place.guide-the-stop"
+        },
+        {
+          "id": "step.fi-ext-housing.use-the-meeting-place.guide-a-station-source",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-housing.use-the-meeting-place.guide-a-station-source"
+        },
+        {
+          "id": "step.fi-ext-housing.use-the-meeting-place.write-a-landmark",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-housing.use-the-meeting-place.write-a-landmark"
+        },
+        {
+          "id": "step.fi-ext-housing.use-the-meeting-place.write-a-starting-point",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-housing.use-the-meeting-place.write-a-starting-point"
+        },
+        {
+          "id": "step.fi-ext-housing.use-the-meeting-place.write-a-destination",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-housing.use-the-meeting-place.write-a-destination"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-housing.use-the-meeting-place.read-doorstep-exchange",
+          "lessonId": "lesson.fi-ext-housing.use-the-meeting-place",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Where is Aino waiting in the second message?",
+          "stimulus": "Olli: Hei! Olen asemalla. Tulen asemalta kello neljä. Mikä on osoite?\nAino: Osoite on Katu 4. Odotan ovella. Naapuri on pihalla, mutta minä en ole siellä.\nOlli: Hyvä. Menen ensin pysäkille. Tulen pysäkiltä tänne kello puoli viisi.\nAino: Selvä. Olen vielä ovella.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "door"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Aino is waiting at the door. Olli is still at the station.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "yard": "That’s where the neighbour is. Follow Aino’s own location.",
+              "stn": "Olli is at the station. The question asks about Aino."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "yard",
+              "text": "Pihalla"
+            },
+            {
+              "id": "door",
+              "text": "Ovella"
+            },
+            {
+              "id": "stn",
+              "text": "Asemalla"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-housing.use-the-meeting-place.guide-the-stop",
+          "lessonId": "lesson.fi-ext-housing.use-the-meeting-place",
+          "kind": "matching",
+          "intent": "grammar",
+          "demand": "independent production",
+          "prompt": "Match the question and stop form.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "where",
+            "from",
+            "goal"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The endings tell you which role the stop has.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "capacity": 3,
+          "pairs": [
+            {
+              "id": "where",
+              "left": "where-left",
+              "right": "where-right",
+              "leftText": "Missä?",
+              "rightText": "Pysäkillä",
+              "target": null,
+              "sense": "The person is at the stop.",
+              "feedback": "The person is at the stop."
+            },
+            {
+              "id": "from",
+              "left": "from-left",
+              "right": "from-right",
+              "leftText": "Mistä?",
+              "rightText": "Pysäkiltä",
+              "target": null,
+              "sense": "The stop is the source.",
+              "feedback": "The stop is the source."
+            },
+            {
+              "id": "goal",
+              "left": "goal-left",
+              "right": "goal-right",
+              "leftText": "Minne?",
+              "rightText": "Pysäkille",
+              "target": null,
+              "sense": "The stop is the destination.",
+              "feedback": "The stop is the destination."
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-housing.use-the-meeting-place.guide-a-station-source",
+          "lessonId": "lesson.fi-ext-housing.use-the-meeting-place",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided_construction",
+          "prompt": "Build the sentence with the station as the starting point.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Lähden asemalta nyt."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Asemalta marks the place you leave.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "tokens": [
+            {
+              "id": "part-1",
+              "text": "Lähden"
+            },
+            {
+              "id": "part-2",
+              "text": "asemalta"
+            },
+            {
+              "id": "part-3",
+              "text": "nyt."
+            }
+          ],
+          "sequences": [
+            [
+              "part-1",
+              "part-2",
+              "part-3"
+            ]
+          ]
+        },
+        {
+          "id": "ex.fi-ext-housing.use-the-meeting-place.write-a-landmark",
+          "lessonId": "lesson.fi-ext-housing.use-the-meeting-place",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Send the new waiting point. “You are waiting in the yard.”",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Odotan pihalla.",
+            "Minä odotan pihalla.",
+            "Pihalla odotan."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Pihalla says where you are waiting.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "cue": {
+            "language": "en",
+            "text": "You are waiting in the yard."
+          },
+          "dimensionsByAnswer": {
+            "odotan pihalla": {
+              "Landmark": "demonstrated",
+              "Location": "demonstrated"
+            },
+            "minä odotan pihalla": {
+              "Landmark": "demonstrated",
+              "Location": "demonstrated"
+            },
+            "pihalla odotan": {
+              "Landmark": "demonstrated",
+              "Location": "demonstrated"
+            }
+          }
+        },
+        {
+          "id": "ex.fi-ext-housing.use-the-meeting-place.write-a-starting-point",
+          "lessonId": "lesson.fi-ext-housing.use-the-meeting-place",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Tell your friend where you are coming from. “You are coming from the stop.”",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Tulen pysäkiltä.",
+            "Minä tulen pysäkiltä.",
+            "Pysäkiltä tulen."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Pysäkiltä marks the stop as your starting point.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "Tulen pysäkille.": "The stop is right. Use the form for coming from the stop."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "You are coming from the stop."
+          },
+          "dimensionsByAnswer": {
+            "tulen pysäkiltä": {
+              "Landmark": "demonstrated",
+              "Source": "demonstrated"
+            },
+            "minä tulen pysäkiltä": {
+              "Landmark": "demonstrated",
+              "Source": "demonstrated"
+            },
+            "pysäkiltä tulen": {
+              "Landmark": "demonstrated",
+              "Source": "demonstrated"
+            },
+            "tulen pysäkille": {
+              "Landmark": "demonstrated",
+              "Source": "difficulty"
+            },
+            "tulen asemalta": {
+              "Source": "demonstrated",
+              "Landmark": "difficulty"
+            }
+          }
+        },
+        {
+          "id": "ex.fi-ext-housing.use-the-meeting-place.write-a-destination",
+          "lessonId": "lesson.fi-ext-housing.use-the-meeting-place",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Tell your friend where you are going next. “You are going to the station.”",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Menen asemalle.",
+            "Minä menen asemalle.",
+            "Asemalle menen."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Asemalle marks the station as your destination.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "Menen asemalta.": "The station is right. Change the form to mark movement towards the station."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "You are going to the station."
+          },
+          "dimensionsByAnswer": {
+            "menen asemalle": {
+              "Landmark": "demonstrated",
+              "Destination": "demonstrated"
+            },
+            "minä menen asemalle": {
+              "Landmark": "demonstrated",
+              "Destination": "demonstrated"
+            },
+            "asemalle menen": {
+              "Landmark": "demonstrated",
+              "Destination": "demonstrated"
+            },
+            "menen asemalta": {
+              "Landmark": "demonstrated",
+              "Destination": "difficulty"
+            },
+            "menen pysäkille": {
+              "Destination": "demonstrated",
+              "Landmark": "difficulty"
+            }
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You made the meeting point clear and kept movement separate from location."
+      }
+    },
+    {
+      "id": "lesson.fi-ext-housing.check-the-key-collection",
+      "revision": 1,
+      "title": "Arrange to collect a key",
+      "objective": "Locate a key, state a meeting point and report where you are coming from.",
+      "minutes": [
+        15,
+        15
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-housing.use-the-meeting-place"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-housing.check-the-key-collection.before-the-checkpoint",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "retrieval",
+              "kind": "text",
+              "text": "Someone can leave a key in one room and suggest meeting elsewhere. Read who and what each line refers to. In the final short blank, choose a form for movement from a place."
+            },
+            {
+              "id": "unrelated",
+              "kind": "example",
+              "text": "Olen asemalla. Tulen sieltä myöhemmin.",
+              "translation": "I’m at the station. I’ll come from there later."
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.fi-ext-housing.check-the-key-collection.checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Collect the key",
+          "instruction": "Read the building note. Write the new meeting details and complete a separate place form.",
+          "linked": [],
+          "children": [
+            "ex.fi-ext-housing.check-the-key-collection.primary.locate",
+            "ex.fi-ext-housing.check-the-key-collection.primary.meet",
+            "ex.fi-ext-housing.check-the-key-collection.primary.source"
+          ],
+          "parallel": [
+            "ex.fi-ext-housing.check-the-key-collection.parallel.locate",
+            "ex.fi-ext-housing.check-the-key-collection.parallel.meet",
+            "ex.fi-ext-housing.check-the-key-collection.parallel.source"
+          ],
+          "routes": {
+            "primary": {
+              "id": "fi-housing-primary",
+              "label": "First scenario"
+            },
+            "parallel": {
+              "id": "fi-housing-parallel",
+              "label": "Alternative scenario"
+            },
+            "alternateInPractice": true
+          }
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-housing.check-the-key-collection.primary.locate",
+          "lessonId": "lesson.fi-ext-housing.check-the-key-collection",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Find the room where the key is.",
+          "stimulus": "Talon viesti\nAvain on olohuoneessa. Keittiössä on iso ikkuna. Hissi toimii tänään.\nMira: En odota siinä huoneessa. Olen vielä kotona. Voin tulla myöhemmin. Lähetä minulle uusi aika ja paikka. Puhutaan sitten lisää.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "living"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You found the key’s location in the building note.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "bed": "Look for the line about the key. The later message is about the person, not the key."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "living",
+              "text": "Olohuoneessa"
+            },
+            {
+              "id": "bed",
+              "text": "Makuuhuoneessa"
+            }
+          ],
+          "capability": "locate"
+        },
+        {
+          "id": "ex.fi-ext-housing.check-the-key-collection.primary.meet",
+          "lessonId": "lesson.fi-ext-housing.check-the-key-collection",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Send the person the new waiting point and time. “You will wait at the door at 16.00.”",
+          "stimulus": null,
+          "hint": "Use your own message and include both new details.",
+          "accepted": [
+            "Odotan ovella kello 16.",
+            "Odotan ovella kello 16.00.",
+            "Odotan ovella kello 16:00.",
+            "Minä odotan ovella kello 16.",
+            "Minä odotan ovella kello 16.00.",
+            "Minä odotan ovella kello 16:00.",
+            "Odotan kello 16 ovella.",
+            "Odotan kello 16.00 ovella.",
+            "Odotan kello 16:00 ovella.",
+            "Kello 16 odotan ovella.",
+            "Kello 16.00 odotan ovella.",
+            "Kello 16:00 odotan ovella.",
+            "ovella odotan kello 16.",
+            "ovella odotan kello 16.00.",
+            "ovella odotan kello 16:00.",
+            "Odotan ovella klo 16.",
+            "Odotan ovella klo 16.00.",
+            "Odotan ovella klo 16:00.",
+            "Odotan ovella 16.",
+            "Odotan ovella 16.00.",
+            "Odotan ovella 16:00."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You communicated the meeting place and time.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "Odotan ovella kello 17.": "The location matches. Check the time on the new card.",
+              "Odotan ovella kello 17.00.": "The location matches. Check the time on the new card.",
+              "Odotan ovella kello 17:00.": "The location matches. Check the time on the new card.",
+              "Minä odotan ovella kello 17.": "The location matches. Check the time on the new card.",
+              "Minä odotan ovella kello 17.00.": "The location matches. Check the time on the new card.",
+              "Minä odotan ovella kello 17:00.": "The location matches. Check the time on the new card.",
+              "Odotan kello 17 ovella.": "The location matches. Check the time on the new card.",
+              "Odotan kello 17.00 ovella.": "The location matches. Check the time on the new card.",
+              "Odotan kello 17:00 ovella.": "The location matches. Check the time on the new card.",
+              "Kello 17 odotan ovella.": "The location matches. Check the time on the new card.",
+              "Kello 17.00 odotan ovella.": "The location matches. Check the time on the new card.",
+              "Kello 17:00 odotan ovella.": "The location matches. Check the time on the new card.",
+              "ovella odotan kello 17.": "The location matches. Check the time on the new card.",
+              "ovella odotan kello 17.00.": "The location matches. Check the time on the new card.",
+              "ovella odotan kello 17:00.": "The location matches. Check the time on the new card.",
+              "Odotan ovella klo 17.": "The location matches. Check the time on the new card.",
+              "Odotan ovella klo 17.00.": "The location matches. Check the time on the new card.",
+              "Odotan ovella klo 17:00.": "The location matches. Check the time on the new card.",
+              "Odotan ovella 17.": "The location matches. Check the time on the new card.",
+              "Odotan ovella 17.00.": "The location matches. Check the time on the new card.",
+              "Odotan ovella 17:00.": "The location matches. Check the time on the new card.",
+              "Odotan pihalla kello 16.": "The time matches. Check the meeting location on the new card.",
+              "Odotan pihalla kello 16.00.": "The time matches. Check the meeting location on the new card.",
+              "Odotan pihalla kello 16:00.": "The time matches. Check the meeting location on the new card.",
+              "Minä odotan pihalla kello 16.": "The time matches. Check the meeting location on the new card.",
+              "Minä odotan pihalla kello 16.00.": "The time matches. Check the meeting location on the new card.",
+              "Minä odotan pihalla kello 16:00.": "The time matches. Check the meeting location on the new card.",
+              "Odotan kello 16 pihalla.": "The time matches. Check the meeting location on the new card.",
+              "Odotan kello 16.00 pihalla.": "The time matches. Check the meeting location on the new card.",
+              "Odotan kello 16:00 pihalla.": "The time matches. Check the meeting location on the new card.",
+              "Kello 16 odotan pihalla.": "The time matches. Check the meeting location on the new card.",
+              "Kello 16.00 odotan pihalla.": "The time matches. Check the meeting location on the new card.",
+              "Kello 16:00 odotan pihalla.": "The time matches. Check the meeting location on the new card.",
+              "pihalla odotan kello 16.": "The time matches. Check the meeting location on the new card.",
+              "pihalla odotan kello 16.00.": "The time matches. Check the meeting location on the new card.",
+              "pihalla odotan kello 16:00.": "The time matches. Check the meeting location on the new card.",
+              "Odotan pihalla klo 16.": "The time matches. Check the meeting location on the new card.",
+              "Odotan pihalla klo 16.00.": "The time matches. Check the meeting location on the new card.",
+              "Odotan pihalla klo 16:00.": "The time matches. Check the meeting location on the new card.",
+              "Odotan pihalla 16.": "The time matches. Check the meeting location on the new card.",
+              "Odotan pihalla 16.00.": "The time matches. Check the meeting location on the new card.",
+              "Odotan pihalla 16:00.": "The time matches. Check the meeting location on the new card."
+            },
+            "near": {
+              "Odotan ovella.": "The location matches. Include the time too.",
+              "Minä odotan ovella.": "The location matches. Include the time too.",
+              "Odotan kello 16.": "The time matches. Include the place too.",
+              "Odotan kello 16.00.": "The time matches. Include the place too.",
+              "Odotan kello 16:00.": "The time matches. Include the place too."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "You will wait at the door at 16.00."
+          },
+          "dimensionsByAnswer": {
+            "odotan ovella kello 16": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan ovella kello 16 00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan ovella kello 16:00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "minä odotan ovella kello 16": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "minä odotan ovella kello 16 00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "minä odotan ovella kello 16:00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan kello 16 ovella": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan kello 16 00 ovella": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan kello 16:00 ovella": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "kello 16 odotan ovella": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "kello 16 00 odotan ovella": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "kello 16:00 odotan ovella": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "ovella odotan kello 16": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "ovella odotan kello 16 00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "ovella odotan kello 16:00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan ovella klo 16": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan ovella klo 16 00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan ovella klo 16:00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan ovella 16": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan ovella 16 00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan ovella 16:00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan ovella kello 17": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan ovella kello 17 00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan ovella kello 17:00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "minä odotan ovella kello 17": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "minä odotan ovella kello 17 00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "minä odotan ovella kello 17:00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan kello 17 ovella": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan kello 17 00 ovella": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan kello 17:00 ovella": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "kello 17 odotan ovella": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "kello 17 00 odotan ovella": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "kello 17:00 odotan ovella": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "ovella odotan kello 17": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "ovella odotan kello 17 00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "ovella odotan kello 17:00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan ovella klo 17": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan ovella klo 17 00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan ovella klo 17:00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan ovella 17": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan ovella 17 00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan ovella 17:00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan pihalla kello 16": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan pihalla kello 16 00": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan pihalla kello 16:00": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "minä odotan pihalla kello 16": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "minä odotan pihalla kello 16 00": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "minä odotan pihalla kello 16:00": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan kello 16 pihalla": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan kello 16 00 pihalla": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan kello 16:00 pihalla": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "kello 16 odotan pihalla": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "kello 16 00 odotan pihalla": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "kello 16:00 odotan pihalla": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "pihalla odotan kello 16": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "pihalla odotan kello 16 00": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "pihalla odotan kello 16:00": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan pihalla klo 16": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan pihalla klo 16 00": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan pihalla klo 16:00": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan pihalla 16": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan pihalla 16 00": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan pihalla 16:00": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan ovella": {
+              "Meeting place": "demonstrated"
+            },
+            "minä odotan ovella": {
+              "Meeting place": "demonstrated"
+            },
+            "odotan kello 16": {
+              "Meeting time": "demonstrated"
+            },
+            "odotan kello 16 00": {
+              "Meeting time": "demonstrated"
+            },
+            "odotan kello 16:00": {
+              "Meeting time": "demonstrated"
+            }
+          },
+          "capability": "meet"
+        },
+        {
+          "id": "ex.fi-ext-housing.check-the-key-collection.primary.source",
+          "lessonId": "lesson.fi-ext-housing.check-the-key-collection",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Complete the line with one Finnish place form. “You are coming from the shop.”",
+          "stimulus": "Tulen ___.",
+          "hint": "Think about whether this is where you start or where you are going.",
+          "accepted": [
+            "kaupasta",
+            "Tulen kaupasta.",
+            "Minä tulen kaupasta."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This form identifies the correct starting place.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "kauppaan": "That form gives a destination. This card asks where you are coming from.",
+              "Tulen kauppaan.": "That form gives a destination. This card asks where you are coming from."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "You are coming from the shop."
+          },
+          "dimensionsByAnswer": {
+            "kaupasta": {
+              "Place": "demonstrated",
+              "Source": "demonstrated"
+            },
+            "tulen kaupasta": {
+              "Place": "demonstrated",
+              "Source": "demonstrated"
+            },
+            "minä tulen kaupasta": {
+              "Place": "demonstrated",
+              "Source": "demonstrated"
+            },
+            "kauppaan": {
+              "Place": "demonstrated",
+              "Source": "difficulty"
+            },
+            "tulen kauppaan": {
+              "Place": "demonstrated",
+              "Source": "difficulty"
+            },
+            "kirjastosta": {
+              "Source": "demonstrated",
+              "Place": "difficulty"
+            }
+          },
+          "capability": "source",
+          "capabilityDimension": "Source"
+        },
+        {
+          "id": "ex.fi-ext-housing.check-the-key-collection.parallel.locate",
+          "lessonId": "lesson.fi-ext-housing.check-the-key-collection",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Find the room where the key is.",
+          "stimulus": "Talon viesti\nAvain on makuuhuoneessa. Keittiössä on iso ikkuna. Hissi toimii tänään.\nOlli: En odota siinä huoneessa. Olen vielä kotona. Voin tulla myöhemmin. Lähetä minulle uusi aika ja paikka. Puhutaan sitten lisää.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "bed"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You found the key’s location in the building note.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "living": "Look for the line about the key. The later message is about the person, not the key."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "living",
+              "text": "Olohuoneessa"
+            },
+            {
+              "id": "bed",
+              "text": "Makuuhuoneessa"
+            }
+          ],
+          "capability": "locate"
+        },
+        {
+          "id": "ex.fi-ext-housing.check-the-key-collection.parallel.meet",
+          "lessonId": "lesson.fi-ext-housing.check-the-key-collection",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Send the person the new waiting point and time. “You will wait in the yard at 17.00.”",
+          "stimulus": null,
+          "hint": "Use your own message and include both new details.",
+          "accepted": [
+            "Odotan pihalla kello 17.",
+            "Odotan pihalla kello 17.00.",
+            "Odotan pihalla kello 17:00.",
+            "Minä odotan pihalla kello 17.",
+            "Minä odotan pihalla kello 17.00.",
+            "Minä odotan pihalla kello 17:00.",
+            "Odotan kello 17 pihalla.",
+            "Odotan kello 17.00 pihalla.",
+            "Odotan kello 17:00 pihalla.",
+            "Kello 17 odotan pihalla.",
+            "Kello 17.00 odotan pihalla.",
+            "Kello 17:00 odotan pihalla.",
+            "pihalla odotan kello 17.",
+            "pihalla odotan kello 17.00.",
+            "pihalla odotan kello 17:00.",
+            "Odotan pihalla klo 17.",
+            "Odotan pihalla klo 17.00.",
+            "Odotan pihalla klo 17:00.",
+            "Odotan pihalla 17.",
+            "Odotan pihalla 17.00.",
+            "Odotan pihalla 17:00."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You communicated the meeting place and time.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "Odotan pihalla kello 16.": "The location matches. Check the time on the new card.",
+              "Odotan pihalla kello 16.00.": "The location matches. Check the time on the new card.",
+              "Odotan pihalla kello 16:00.": "The location matches. Check the time on the new card.",
+              "Minä odotan pihalla kello 16.": "The location matches. Check the time on the new card.",
+              "Minä odotan pihalla kello 16.00.": "The location matches. Check the time on the new card.",
+              "Minä odotan pihalla kello 16:00.": "The location matches. Check the time on the new card.",
+              "Odotan kello 16 pihalla.": "The location matches. Check the time on the new card.",
+              "Odotan kello 16.00 pihalla.": "The location matches. Check the time on the new card.",
+              "Odotan kello 16:00 pihalla.": "The location matches. Check the time on the new card.",
+              "Kello 16 odotan pihalla.": "The location matches. Check the time on the new card.",
+              "Kello 16.00 odotan pihalla.": "The location matches. Check the time on the new card.",
+              "Kello 16:00 odotan pihalla.": "The location matches. Check the time on the new card.",
+              "pihalla odotan kello 16.": "The location matches. Check the time on the new card.",
+              "pihalla odotan kello 16.00.": "The location matches. Check the time on the new card.",
+              "pihalla odotan kello 16:00.": "The location matches. Check the time on the new card.",
+              "Odotan pihalla klo 16.": "The location matches. Check the time on the new card.",
+              "Odotan pihalla klo 16.00.": "The location matches. Check the time on the new card.",
+              "Odotan pihalla klo 16:00.": "The location matches. Check the time on the new card.",
+              "Odotan pihalla 16.": "The location matches. Check the time on the new card.",
+              "Odotan pihalla 16.00.": "The location matches. Check the time on the new card.",
+              "Odotan pihalla 16:00.": "The location matches. Check the time on the new card.",
+              "Odotan ovella kello 17.": "The time matches. Check the meeting location on the new card.",
+              "Odotan ovella kello 17.00.": "The time matches. Check the meeting location on the new card.",
+              "Odotan ovella kello 17:00.": "The time matches. Check the meeting location on the new card.",
+              "Minä odotan ovella kello 17.": "The time matches. Check the meeting location on the new card.",
+              "Minä odotan ovella kello 17.00.": "The time matches. Check the meeting location on the new card.",
+              "Minä odotan ovella kello 17:00.": "The time matches. Check the meeting location on the new card.",
+              "Odotan kello 17 ovella.": "The time matches. Check the meeting location on the new card.",
+              "Odotan kello 17.00 ovella.": "The time matches. Check the meeting location on the new card.",
+              "Odotan kello 17:00 ovella.": "The time matches. Check the meeting location on the new card.",
+              "Kello 17 odotan ovella.": "The time matches. Check the meeting location on the new card.",
+              "Kello 17.00 odotan ovella.": "The time matches. Check the meeting location on the new card.",
+              "Kello 17:00 odotan ovella.": "The time matches. Check the meeting location on the new card.",
+              "ovella odotan kello 17.": "The time matches. Check the meeting location on the new card.",
+              "ovella odotan kello 17.00.": "The time matches. Check the meeting location on the new card.",
+              "ovella odotan kello 17:00.": "The time matches. Check the meeting location on the new card.",
+              "Odotan ovella klo 17.": "The time matches. Check the meeting location on the new card.",
+              "Odotan ovella klo 17.00.": "The time matches. Check the meeting location on the new card.",
+              "Odotan ovella klo 17:00.": "The time matches. Check the meeting location on the new card.",
+              "Odotan ovella 17.": "The time matches. Check the meeting location on the new card.",
+              "Odotan ovella 17.00.": "The time matches. Check the meeting location on the new card.",
+              "Odotan ovella 17:00.": "The time matches. Check the meeting location on the new card."
+            },
+            "near": {
+              "Odotan pihalla.": "The location matches. Include the time too.",
+              "Minä odotan pihalla.": "The location matches. Include the time too.",
+              "Odotan kello 17.": "The time matches. Include the place too.",
+              "Odotan kello 17.00.": "The time matches. Include the place too.",
+              "Odotan kello 17:00.": "The time matches. Include the place too."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "You will wait in the yard at 17.00."
+          },
+          "dimensionsByAnswer": {
+            "odotan pihalla kello 17": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan pihalla kello 17 00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan pihalla kello 17:00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "minä odotan pihalla kello 17": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "minä odotan pihalla kello 17 00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "minä odotan pihalla kello 17:00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan kello 17 pihalla": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan kello 17 00 pihalla": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan kello 17:00 pihalla": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "kello 17 odotan pihalla": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "kello 17 00 odotan pihalla": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "kello 17:00 odotan pihalla": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "pihalla odotan kello 17": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "pihalla odotan kello 17 00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "pihalla odotan kello 17:00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan pihalla klo 17": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan pihalla klo 17 00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan pihalla klo 17:00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan pihalla 17": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan pihalla 17 00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan pihalla 17:00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "demonstrated"
+            },
+            "odotan pihalla kello 16": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan pihalla kello 16 00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan pihalla kello 16:00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "minä odotan pihalla kello 16": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "minä odotan pihalla kello 16 00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "minä odotan pihalla kello 16:00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan kello 16 pihalla": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan kello 16 00 pihalla": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan kello 16:00 pihalla": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "kello 16 odotan pihalla": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "kello 16 00 odotan pihalla": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "kello 16:00 odotan pihalla": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "pihalla odotan kello 16": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "pihalla odotan kello 16 00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "pihalla odotan kello 16:00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan pihalla klo 16": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan pihalla klo 16 00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan pihalla klo 16:00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan pihalla 16": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan pihalla 16 00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan pihalla 16:00": {
+              "Meeting place": "demonstrated",
+              "Meeting time": "difficulty"
+            },
+            "odotan ovella kello 17": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan ovella kello 17 00": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan ovella kello 17:00": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "minä odotan ovella kello 17": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "minä odotan ovella kello 17 00": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "minä odotan ovella kello 17:00": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan kello 17 ovella": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan kello 17 00 ovella": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan kello 17:00 ovella": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "kello 17 odotan ovella": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "kello 17 00 odotan ovella": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "kello 17:00 odotan ovella": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "ovella odotan kello 17": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "ovella odotan kello 17 00": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "ovella odotan kello 17:00": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan ovella klo 17": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan ovella klo 17 00": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan ovella klo 17:00": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan ovella 17": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan ovella 17 00": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan ovella 17:00": {
+              "Meeting time": "demonstrated",
+              "Meeting place": "difficulty"
+            },
+            "odotan pihalla": {
+              "Meeting place": "demonstrated"
+            },
+            "minä odotan pihalla": {
+              "Meeting place": "demonstrated"
+            },
+            "odotan kello 17": {
+              "Meeting time": "demonstrated"
+            },
+            "odotan kello 17 00": {
+              "Meeting time": "demonstrated"
+            },
+            "odotan kello 17:00": {
+              "Meeting time": "demonstrated"
+            }
+          },
+          "capability": "meet"
+        },
+        {
+          "id": "ex.fi-ext-housing.check-the-key-collection.parallel.source",
+          "lessonId": "lesson.fi-ext-housing.check-the-key-collection",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Complete the line with one Finnish place form. “You are coming from the library.”",
+          "stimulus": "Tulen ___.",
+          "hint": "Think about whether this is where you start or where you are going.",
+          "accepted": [
+            "kirjastosta",
+            "Tulen kirjastosta.",
+            "Minä tulen kirjastosta."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "This form identifies the correct starting place.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "kirjastoon": "That form gives a destination. This card asks where you are coming from.",
+              "Tulen kirjastoon.": "That form gives a destination. This card asks where you are coming from."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "You are coming from the library."
+          },
+          "dimensionsByAnswer": {
+            "kirjastosta": {
+              "Place": "demonstrated",
+              "Source": "demonstrated"
+            },
+            "tulen kirjastosta": {
+              "Place": "demonstrated",
+              "Source": "demonstrated"
+            },
+            "minä tulen kirjastosta": {
+              "Place": "demonstrated",
+              "Source": "demonstrated"
+            },
+            "kirjastoon": {
+              "Place": "demonstrated",
+              "Source": "difficulty"
+            },
+            "tulen kirjastoon": {
+              "Place": "demonstrated",
+              "Source": "difficulty"
+            },
+            "kaupasta": {
+              "Source": "demonstrated",
+              "Place": "difficulty"
+            }
+          },
+          "capability": "source",
+          "capabilityDimension": "Source"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You practised keeping the key’s location, the meeting and the starting point separate."
+      }
+    }
+  ],
+  "participation": {},
+  "reviewBank": [],
+  "completion": {
+    "heading": "Unit complete",
+    "body": "You can read a housing note and distinguish a place, a point of departure and a destination.",
+    "practice": "Practise the other scenario"
+  }
+}

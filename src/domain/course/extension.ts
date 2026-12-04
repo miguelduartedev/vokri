@@ -1,3 +1,4 @@
+import type { LearningLanguage } from '../languages';
 import type { WritingSample } from './foundations';
 
 export const extensionExit = {
@@ -24,3 +25,23 @@ export const extensionSamples: WritingSample[] = [
   { turn: 'extension-booking-update', task: 'Relay the agreed meeting time', dimension: 'Time' },
   { turn: 'extension-time-first', task: 'Start a sentence with the time and put the verb next', dimension: 'Time first' },
 ];
+
+type ExtensionStage = {
+  title: string;
+  units: number;
+  lessons: number;
+  assessment?: {
+    exit: { lessonId: string; opener: string; stations: readonly string[] };
+    samples: WritingSample[];
+  };
+};
+
+export const extensionStages: Record<LearningLanguage, ExtensionStage> = {
+  fi: { title: 'A1 Extension — Everyday Finnish', units: 8, lessons: 40 },
+  sv: {
+    title: 'A1 Extension — Everyday Swedish',
+    units: extensionExit.units,
+    lessons: extensionExit.lessons,
+    assessment: { exit: extensionExit, samples: extensionSamples },
+  },
+};

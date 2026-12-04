@@ -14,7 +14,7 @@ import { LearningStore } from '@/learning/store';
 import { courseTables, inventory, walkLesson } from './course-fixture';
 import { testDatabase } from './learning-db';
 
-const lessons = courseLessons('fi');
+const lessons = courseLessons('fi').filter(({ stageId }) => stageId === 'stage.a1-foundations');
 const intro = resolveLesson('fi', 'lesson.hello.i-am-you-are');
 const cueId = 'ex.hello.i-am-you-are.introduce-aino';
 

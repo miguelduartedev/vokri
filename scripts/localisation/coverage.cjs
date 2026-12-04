@@ -14,6 +14,7 @@ const stages = {
   swedishExtension: ['swedish/swedish_a1_extension', 'extension'],
   swedishA2: ['swedish/swedish_a2_foundations', ''],
   finnishFoundations: ['finnish_a1_foundations', 'finnish'],
+  finnishExtension: ['finnish_a1_extension', 'finnish/extension'],
 };
 
 const values = (record) => Object.values(record ?? {});

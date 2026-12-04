@@ -131,7 +131,7 @@ it.each(['authored', 'reveal'] as const)('completes both stages on the %s route,
       expect(store.course.completed(other)).toEqual(otherBefore);
       expect(store.course.foundationsComplete(language)).toBe(true);
       expect(store.course.recommended(language).lesson.id).toBe(
-        language === 'sv' ? 'lesson.choosing-goods.read-a-listing' : all.at(-1)!.lesson.id,
+        language === 'sv' ? 'lesson.choosing-goods.read-a-listing' : 'lesson.fi-ext-verbs.routine-endings',
       );
       const labels = store.course.foundationsEvidence(language).map(({ label }) => label);
       expect(labels).toHaveLength(8);
@@ -181,7 +181,7 @@ it.each(['authored', 'reveal'] as const)('completes both stages on the %s route,
 }, 30_000);
 
 it('labels actual written evidence and keeps models and guided constructions out of independent production', () => {
-  const { lesson } = courseLessons('fi').at(-1)!;
+  const { lesson } = finalFoundationsLesson('fi');
   const ex = lesson.exercises.find((item) => item.capability === 'a1-integrated-three-lines')!;
   const earned = evaluate(lesson, ex, 1, ex.id, ex.accepted[0], false);
   const revealed = evaluate(lesson, ex, 1, ex.id, null, false);
