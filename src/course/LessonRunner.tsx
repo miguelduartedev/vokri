@@ -316,7 +316,7 @@ function Interaction({
       onPress={() => act({ type: 'retry' })}
     />
   );
-  const reveal = ex && !cp.pending && (
+  const reveal = ex && !cp.pending && !(ex.kind === 'text_input' && ex.requireDraft) && (
     <Button
       variant="secondary"
       label={selfCheck ? t('course.skipWritingAndViewModel') : i18n.locale === 'en' ? lesson.participation.notSureLabel : t('cards.iMNotSureYet')}

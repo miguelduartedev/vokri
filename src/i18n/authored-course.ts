@@ -8,6 +8,8 @@ import type { LearningLanguage } from '../domain/languages';
 import fiExtensionVerbs from './course/finnish/extension/fi-ext-verbs.json';
 import fiExtensionHousing from './course/finnish/extension/fi-ext-housing.json';
 import fiExtensionShopping from './course/finnish/extension/fi-ext-shopping.json';
+import fiExtensionPast from './course/finnish/extension/fi-ext-past.json';
+import fiExtensionVisits from './course/finnish/extension/fi-ext-visits.json';
 import fiExtensionDates from './course/finnish/extension/fi-ext-dates.json';
 import { finnishFoundations, finnishFoundationsReport } from './course/finnish';
 import foodPreferences from './course/sv-food-and-preferences.json';
@@ -112,6 +114,8 @@ export const authoredUnits: Readonly<Record<string, UnitCopy | undefined>> = {
   'unit.fi-ext-housing': fiExtensionHousing,
   'unit.fi-ext-shopping': fiExtensionShopping,
   'unit.fi-ext-dates': fiExtensionDates,
+  'unit.fi-ext-past': fiExtensionPast,
+  'unit.fi-ext-visits': fiExtensionVisits,
   ...extensionUnits,
   'unit.food-preferences': foodPreferences,
   'unit.restaurant-requests': restaurantRequests,

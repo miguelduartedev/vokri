@@ -271,6 +271,7 @@ export function evaluate(
   )
     throw new Error('Enter or choose an answer.');
   if (exercise.kind === 'text_input' && exercise.selfCheck) {
+    if (exercise.requireDraft && raw === null) throw Error('Enter or choose an answer.');
     const assisted = raw === null || previousFeedback;
     return {
       classification: raw === null ? 'not_sure' : 'unresolved',

@@ -1,0 +1,1410 @@
+{
+  "unitTitle": {
+    "sv": "Mat, fester och inbjudningar",
+    "fi": "Ruoka, juhlat ja kutsut"
+  },
+  "completion": {
+    "heading": {
+      "sv": "Du har klarat avsnittet",
+      "fi": "Jakso suoritettu"
+    },
+    "body": {
+      "sv": "Du kan tolka värdens lista, föreslå en tid och läsa svaret.",
+      "fi": "Osaat tulkita isännän tai emännän listaa, ehdottaa aikaa ja lukea vastauksen."
+    },
+    "practice": {
+      "sv": "Öva med den andra situationen",
+      "fi": "Harjoittele toisella tilanteella"
+    }
+  },
+  "lessons": {
+    "lesson.fi-ext-visits.choose-what-to-bring": {
+      "title": {
+        "sv": "Välj vad och hur mycket du ska ta med",
+        "fi": "Päätä, mitä ja kuinka paljon tuot"
+      },
+      "objective": {
+        "sv": "Använd värdens lista för att avgöra om du ska räkna saker eller ange en mängd.",
+        "fi": "Päätä listan avulla, tuotko tietyn määrän kappaleita vai annoksen."
+      },
+      "completion": {
+        "sv": "Du använde rätt mängduttryck för det du skulle ta med.",
+        "fi": "Käytit sopivaa määränilmausta, kun kerroit, mitä tuot."
+      },
+      "blocks": {
+        "step.fi-ext-visits.choose-what-to-bring.food-amounts": {
+          "forms": {
+            "text": {
+              "sv": "Ord och former i lektionen",
+              "fi": "Oppitunnin sanat ja muodot"
+            }
+          },
+          "vocab.tuoda-tuoda": {
+            "translation": {
+              "sv": "ta med"
+            }
+          },
+          "vocab.tuoda-tuon": {
+            "translation": {
+              "sv": "jag tar med"
+            }
+          },
+          "vocab.kakku-kakku": {
+            "translation": {
+              "sv": "en kaka"
+            }
+          },
+          "vocab.kakku-kakkua": {
+            "translation": {
+              "sv": "kaka som mängd"
+            }
+          },
+          "vocab.mehu-mehu": {
+            "translation": {
+              "sv": "juice"
+            }
+          },
+          "vocab.mehu-mehua": {
+            "translation": {
+              "sv": "juice som mängd"
+            }
+          },
+          "vocab.salaatti-salaatti": {
+            "translation": {
+              "sv": "sallad"
+            }
+          },
+          "vocab.salaatti-salaattia": {
+            "translation": {
+              "sv": "sallad som mängd"
+            }
+          },
+          "vocab.litra-litra": {
+            "translation": {
+              "sv": "en liter"
+            }
+          },
+          "vocab.litra-litraa": {
+            "translation": {
+              "sv": "liter (efter mängdangivelse)"
+            }
+          },
+          "vocab.jääkaappi-jääkaappi": {
+            "translation": {
+              "sv": "ett kylskåp"
+            }
+          },
+          "vocab.jääkaappi-jääkaapissa": {
+            "translation": {
+              "sv": "i kylskåpet"
+            }
+          }
+        },
+        "step.fi-ext-visits.choose-what-to-bring.amount-before-count": {
+          "portion": {
+            "text": {
+              "sv": "Värden kan be om lite av något att äta eller dricka. Jämför vähän kakkua, vähän mehua och vähän salaattia. Tuon anger vad du tar med till gruppen.",
+              "fi": "Joku voi pyytää tuomaan vähän ruokaa tai juomaa. Vertaa ilmauksia vähän kakkua, vähän mehua ja vähän salaattia. Tuon kertoo, mitä tuot ryhmälle."
+            }
+          },
+          "juice": {
+            "translation": {
+              "sv": "Jag tar med lite juice."
+            }
+          },
+          "cake": {
+            "translation": {
+              "sv": "Jag tar lite kaka."
+            }
+          },
+          "count": {
+            "text": {
+              "sv": "När du räknar enskilda saker anger talet hur många. Repetera siffermönstret från butiks- och matavsnitten.",
+              "fi": "Kun lasket yksittäisiä asioita, numero kertoo kappalemäärän. Kertaa kauppa- ja ruokajaksojen lukusanamalli."
+            }
+          },
+          "apples": {
+            "translation": {
+              "sv": "Jag behöver två äpplen."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-visits.choose-what-to-bring.compare-host-and-list": {
+          "instruction": {
+            "sv": "Vad behöver Aino till bordet?",
+            "fi": "Mitä Aino tarvitsee pöytään?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Det finns redan juice och kaka. Listan ber fortfarande om lite sallad.",
+              "fi": "Mehua ja kakkua on jo. Listalla pyydetään vielä vähän salaattia."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "specific": {
+              "juice": {
+                "sv": "I meddelandet står det att det redan finns juice i kylskåpet.",
+                "fi": "Viestin mukaan jääkaapissa on jo mehua."
+              }
+            }
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          }
+        },
+        "ex.fi-ext-visits.choose-what-to-bring.guide-a-portion": {
+          "instruction": {
+            "sv": "Bygg en mening där du erbjuder dig att ta med lite sallad.",
+            "fi": "Rakenna lause, jossa tarjoudut tuomaan vähän salaattia."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "I mängduttrycket står salaattia efter vähän.",
+              "fi": "Määränilmauksessa vähän-sanan jälkeen tulee salaattia."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          }
+        },
+        "ex.fi-ext-visits.choose-what-to-bring.write-a-new-amount": {
+          "instruction": {
+            "sv": "Skriv ett kort meddelande på finska.",
+            "fi": "Kirjoita lyhyt viesti suomeksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Erbjudandet anger rätt sak och mängd.",
+              "fi": "Tarjouksessa on oikea ruoka ja määrä."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "near": {
+              "Tuon vähän kakku.": {
+                "sv": "Saken och mängden stämmer. Använd den inlärda formen efter vähän.",
+                "fi": "Ruoka ja määrä ovat oikein. Käytä vähän-sanan jälkeen opittua muotoa."
+              }
+            }
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "cue": {
+            "english": "You will bring a little cake.",
+            "swedish": "Du tar med lite kaka.",
+            "instructionEnglish": "Write a short update in Finnish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ett kort meddelande på finska.",
+            "fi": "Kirjoita lyhyt viesti suomeksi."
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.fi-ext-visits.choose-what-to-bring.food-amounts": {
+          "[\"vocab.tuoda\",\"tuoda\",\"bring a portion to the visit\"]": {
+            "sv": "ta med"
+          },
+          "[\"vocab.tuoda\",\"tuon\",\"bring a portion to the visit\"]": {
+            "sv": "jag tar med"
+          },
+          "[\"vocab.kakku\",\"kakku\",\"cake as a food and portion\"]": {
+            "sv": "en kaka"
+          },
+          "[\"vocab.kakku\",\"kakkua\",\"cake as a food and portion\"]": {
+            "sv": "kaka som mängd"
+          },
+          "[\"vocab.mehu\",\"mehu\",\"juice as a drink\"]": {
+            "sv": "juice"
+          },
+          "[\"vocab.mehu\",\"mehua\",\"juice as a drink\"]": {
+            "sv": "juice som mängd"
+          },
+          "[\"vocab.salaatti\",\"salaatti\",\"salad as a dish or portion\"]": {
+            "sv": "sallad"
+          },
+          "[\"vocab.salaatti\",\"salaattia\",\"salad as a dish or portion\"]": {
+            "sv": "sallad som mängd"
+          },
+          "[\"vocab.litra\",\"litra\",\"litre used on a shopping note\"]": {
+            "sv": "en liter"
+          },
+          "[\"vocab.litra\",\"litraa\",\"litre used on a shopping note\"]": {
+            "sv": "liter (efter mängdangivelse)"
+          },
+          "[\"vocab.jääkaappi\",\"jääkaappi\",\"refrigerator and location in it\"]": {
+            "sv": "ett kylskåp"
+          },
+          "[\"vocab.jääkaappi\",\"jääkaapissa\",\"refrigerator and location in it\"]": {
+            "sv": "i kylskåpet"
+          }
+        }
+      }
+    },
+    "lesson.fi-ext-visits.find-place-by-landmark": {
+      "title": {
+        "sv": "Hitta en plats med hjälp av ett landmärke",
+        "fi": "Löydä paikka maamerkin avulla"
+      },
+      "objective": {
+        "sv": "Berätta var något finns i förhållande till ett föremål i närheten.",
+        "fi": "Kerro, missä jokin on suhteessa lähellä olevaan esineeseen."
+      },
+      "completion": {
+        "sv": "Du angav en plats i förhållande till ett landmärke.",
+        "fi": "Kerroit sijainnin maamerkin avulla."
+      },
+      "blocks": {
+        "step.fi-ext-visits.find-place-by-landmark.landmarks-and-postpositions": {
+          "forms": {
+            "text": {
+              "sv": "Ord och former i lektionen",
+              "fi": "Oppitunnin sanat ja muodot"
+            }
+          },
+          "vocab.vieressä-vieressä": {
+            "translation": {
+              "sv": "bredvid"
+            }
+          },
+          "vocab.edessä-edessä": {
+            "translation": {
+              "sv": "framför"
+            }
+          },
+          "vocab.takana-takana": {
+            "translation": {
+              "sv": "bakom"
+            }
+          },
+          "vocab.alla-alla": {
+            "translation": {
+              "sv": "under"
+            }
+          },
+          "vocab.poyta-pöytä": {
+            "translation": {
+              "sv": "ett bord"
+            }
+          },
+          "vocab.poyta-pöydän": {
+            "translation": {
+              "sv": "bordets"
+            }
+          },
+          "vocab.ovi-oven": {
+            "translation": {
+              "sv": "dörrens"
+            }
+          }
+        },
+        "step.fi-ext-visits.find-place-by-landmark.landmark-first": {
+          "rule": {
+            "text": {
+              "sv": "Precis som med genitiv före kanssa kommer landmärket först: ovi → oven, pöytä → pöydän. Lägg till edessä eller vieressä. När du läser betyder takana bakom och alla under.",
+              "fi": "Kuten kanssa-ilmauksessa, sano maamerkki ensin genetiivissä: ovi → oven, pöytä → pöydän. Lisää edessä tai vieressä. Lukiessasi tunnista takana ja alla."
+            }
+          },
+          "door": {
+            "translation": {
+              "sv": "Nyckeln ligger framför dörren."
+            }
+          },
+          "table": {
+            "translation": {
+              "sv": "Det står en stol bredvid bordet."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-visits.find-place-by-landmark.read-changed-waiting-point": {
+          "instruction": {
+            "sv": "Var väntar Mira nu?",
+            "fi": "Missä Mira odottaa nyt?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "På Miras nya rad står det att hon väntar bredvid bordet. De andra raderna anger var saker finns.",
+              "fi": "Miran uusi rivi kertoo, että hän odottaa pöydän vieressä. Muut rivit kertovat esineiden sijainnin."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          }
+        },
+        "ex.fi-ext-visits.find-place-by-landmark.guide-landmark-order": {
+          "instruction": {
+            "sv": "Bygg platsuttrycket för bredvid dörren.",
+            "fi": "Rakenna ilmaus, joka tarkoittaa oven vieressä olemista."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Oven är landmärket i genitiv. Vieressä anger var du är i förhållande till det.",
+              "fi": "Oven on maamerkki genetiivissä. Vieressä kertoo sijaintisi suhteessa siihen."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          }
+        },
+        "ex.fi-ext-visits.find-place-by-landmark.write-the-revised-point": {
+          "instruction": {
+            "sv": "Skriv ett kort meddelande på finska.",
+            "fi": "Kirjoita lyhyt viesti suomeksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Platsen och förhållandet stämmer med det nya kortet.",
+              "fi": "Maamerkki ja sijaintisuhde vastaavat uutta korttia."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "near": {
+              "Odotan pöytä edessä.": {
+                "sv": "Den avsedda platsen är tydlig. Sätt landmärket i genitiv före edessä.",
+                "fi": "Paikka käy ilmi. Käytä maamerkistä genetiiviä ennen sanaa edessä."
+              }
+            }
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "cue": {
+            "english": "You will wait in front of the table.",
+            "swedish": "Du väntar framför bordet.",
+            "instructionEnglish": "Write a short update in Finnish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ett kort meddelande på finska.",
+            "fi": "Kirjoita lyhyt viesti suomeksi."
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.fi-ext-visits.find-place-by-landmark.landmarks-and-postpositions": {
+          "[\"vocab.vieressä\",\"vieressä\",\"beside a landmark with genitive\"]": {
+            "sv": "bredvid"
+          },
+          "[\"vocab.edessä\",\"edessä\",\"in front of with genitive\"]": {
+            "sv": "framför"
+          },
+          "[\"vocab.takana\",\"takana\",\"behind with genitive\"]": {
+            "sv": "bakom"
+          },
+          "[\"vocab.alla\",\"alla\",\"under with genitive\"]": {
+            "sv": "under"
+          },
+          "[\"vocab.poyta\",\"pöytä\",\"table and genitive landmark\"]": {
+            "sv": "ett bord"
+          },
+          "[\"vocab.poyta\",\"pöydän\",\"table and genitive landmark\"]": {
+            "sv": "bordets"
+          },
+          "[\"vocab.ovi\",\"oven\",\"door as a genitive landmark\"]": {
+            "sv": "dörrens"
+          }
+        }
+      }
+    },
+    "lesson.fi-ext-visits.answer-an-invitation": {
+      "title": {
+        "sv": "Tacka ja eller nej och ge ett skäl",
+        "fi": "Vastaa kutsuun ja kerro syy"
+      },
+      "objective": {
+        "sv": "Läs två svar och skriv ett tydligt svar med ett bekant skäl.",
+        "fi": "Lue kaksi vastausta ja kirjoita selkeä vastaus tutulla syyllä."
+      },
+      "completion": {
+        "sv": "Du skilde på beskedet och skälet.",
+        "fi": "Erotit päätöksen ja syyn toisistaan."
+      },
+      "blocks": {
+        "step.fi-ext-visits.answer-an-invitation.invitations-and-reasons": {
+          "forms": {
+            "text": {
+              "sv": "Ord och former i lektionen",
+              "fi": "Oppitunnin sanat ja muodot"
+            }
+          },
+          "vocab.juhla-juhla": {
+            "translation": {
+              "sv": "en fest"
+            }
+          },
+          "vocab.juhla-juhlaan": {
+            "translation": {
+              "sv": "till festen"
+            }
+          },
+          "vocab.koska-koska": {
+            "translation": {
+              "sv": "eftersom"
+            }
+          },
+          "vocab.vapaa-vapaa": {
+            "translation": {
+              "sv": "ledig"
+            }
+          },
+          "vocab.kutsua-kutsua": {
+            "translation": {
+              "sv": "bjuda in"
+            }
+          },
+          "vocab.kutsua-kutsuu": {
+            "translation": {
+              "sv": "bjuder in"
+            }
+          },
+          "vocab.vieras-vieras": {
+            "translation": {
+              "sv": "en gäst"
+            }
+          },
+          "vocab.tyo-töissä": {
+            "translation": {
+              "sv": "på jobbet"
+            }
+          }
+        },
+        "step.fi-ext-visits.answer-an-invitation.decision-before-reason": {
+          "reply": {
+            "text": {
+              "sv": "Börja gärna med en kort fras som Kiitos! Säg om du kan komma. Lägg till skälet med koska eller skriv det i en egen kort mening. Olen vapaa betyder att du är ledig. Olen töissä betyder att du är på jobbet.",
+              "fi": "Voit aloittaa lyhyesti sanalla Kiitos! Kerro, pääsetkö tulemaan. Lisää syy sanalla koska tai kirjoita se omaksi lyhyeksi lauseekseen. Olen vapaa kertoo, että aika sopii. Olen töissä kertoo, että olet työpaikalla."
+            }
+          },
+          "decline": {
+            "translation": {
+              "sv": "Tack! Jag kan inte komma eftersom jag är på jobbet."
+            }
+          },
+          "accept": {
+            "translation": {
+              "sv": "Jag kan komma på festen. Jag är ledig på lördag."
+            }
+          },
+          "help": {
+            "translation": {
+              "sv": "Jag kan hjälpa till."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-visits.answer-an-invitation.read-the-two-replies": {
+          "instruction": {
+            "sv": "Vem kan komma vid tiden i inbjudan?",
+            "fi": "Kuka voi tulla kutsussa mainittuun aikaan?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Noor är ledig på fredagskvällen. Mira kan hjälpa till en annan gång.",
+              "fi": "Noor on vapaa perjantai-iltana. Mira voi auttaa toisena ajankohtana."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          }
+        },
+        "ex.fi-ext-visits.answer-an-invitation.guide-a-reason": {
+          "instruction": {
+            "sv": "Koppla ihop avslaget och skälet med det inlärda bindeordet.",
+            "fi": "Yhdistä kieltäytyminen ja syy opitulla sidesanalla."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Koska inleder skälet efter beskedet.",
+              "fi": "Koska aloittaa syyn päätöksen jälkeen."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          }
+        },
+        "ex.fi-ext-visits.answer-an-invitation.send-a-new-reply": {
+          "instruction": {
+            "sv": "Skriv ett kort meddelande på finska.",
+            "fi": "Kirjoita lyhyt viesti suomeksi."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Värden förstår vad du har beslutat och varför.",
+              "fi": "Kutsuja ymmärtää, pääsetkö ja miksi."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "near": {
+              "En voi tulla sunnuntaina.": {
+                "sv": "Beskedet är tydligt. Lägg till skälet.",
+                "fi": "Päätös on selvä. Lisää syy."
+              }
+            }
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "cue": {
+            "english": "You can’t come on Sunday because you’re at work.",
+            "swedish": "Du kan inte komma på söndag eftersom du är på jobbet.",
+            "instructionEnglish": "Write a short update in Finnish."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ett kort meddelande på finska.",
+            "fi": "Kirjoita lyhyt viesti suomeksi."
+          }
+        },
+        "ex.fi-ext-visits.answer-an-invitation.show-the-connector": {
+          "instruction": {
+            "sv": "Fyll i bindeordet.",
+            "fi": "Täydennä sidesana."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Koska kopplar ett ja till skälet.",
+              "fi": "Koska liittää myönteiseen vastaukseen syyn."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.fi-ext-visits.answer-an-invitation.invitations-and-reasons": {
+          "[\"vocab.juhla\",\"juhla\",\"celebration and direction to it\"]": {
+            "sv": "en fest"
+          },
+          "[\"vocab.juhla\",\"juhlaan\",\"celebration and direction to it\"]": {
+            "sv": "till festen"
+          },
+          "[\"vocab.koska\",\"koska\",\"because with a familiar reason clause\"]": {
+            "sv": "eftersom"
+          },
+          "[\"vocab.vapaa\",\"vapaa\",\"available at a particular time\"]": {
+            "sv": "ledig"
+          },
+          "[\"vocab.kutsua\",\"kutsua\",\"invite in a message\"]": {
+            "sv": "bjuda in"
+          },
+          "[\"vocab.kutsua\",\"kutsuu\",\"invite in a message\"]": {
+            "sv": "bjuder in"
+          },
+          "[\"vocab.vieras\",\"vieras\",\"guest at an event\"]": {
+            "sv": "en gäst"
+          },
+          "[\"vocab.tyo\",\"töissä\",\"at work in a fixed expression\"]": {
+            "sv": "på jobbet"
+          }
+        }
+      }
+    },
+    "lesson.fi-ext-visits.offer-another-plan": {
+      "title": {
+        "sv": "Föreslå ett alternativ som fungerar",
+        "fi": "Ehdota toimivaa vaihtoehtoa"
+      },
+      "objective": {
+        "sv": "Jämför när ni har tid och föreslå en plan som den andra kan svara på.",
+        "fi": "Vertaa vapaita aikoja ja ehdota suunnitelmaa, johon toinen voi vastata."
+      },
+      "completion": {
+        "sv": "Du skrev på egen hand och jämförde med ett exempelsvar.",
+        "fi": "Kirjoitit itsenäisesti ja vertasit vastaustasi malliin."
+      },
+      "blocks": {
+        "step.fi-ext-visits.offer-another-plan.suggesting-a-time": {
+          "forms": {
+            "text": {
+              "sv": "Ord och former i lektionen",
+              "fi": "Oppitunnin sanat ja muodot"
+            }
+          },
+          "vocab.ehdottaa-ehdottaa": {
+            "translation": {
+              "sv": "föreslå"
+            }
+          },
+          "vocab.ehdottaa-ehdotan": {
+            "translation": {
+              "sv": "jag föreslår"
+            }
+          },
+          "vocab.tavata-tavata": {
+            "translation": {
+              "sv": "träffa"
+            }
+          },
+          "vocab.tavata-tapaan": {
+            "translation": {
+              "sv": "jag träffar"
+            }
+          },
+          "vocab.tavata-tapaamme": {
+            "translation": {
+              "sv": "vi träffas"
+            }
+          },
+          "vocab.vaihtoehto-vaihtoehto": {
+            "translation": {
+              "sv": "ett alternativ"
+            }
+          },
+          "vocab.siksi-siksi": {
+            "translation": {
+              "sv": "därför"
+            }
+          },
+          "vocab.voida-voimmeko": {
+            "translation": {
+              "sv": "kan vi?"
+            }
+          },
+          "vocab.voida-voimme": {
+            "translation": {
+              "sv": "vi kan"
+            }
+          }
+        },
+        "step.fi-ext-visits.offer-another-plan.propose-and-confirm": {
+          "tell-and-ask": {
+            "text": {
+              "sv": "Voimme anger vad vi kan göra. Voimmeko ställer en fråga och följs av grundformen tavata. En tydlig dag eller tid kan placera ett presensförslag i framtiden.",
+              "fi": "Voimme kertoo, mitä voimme tehdä. Voimmeko aloittaa kysymyksen, jonka jälkeen tavata on perusmuodossa. Selvä päivä tai kellonaika voi sijoittaa preesensissä esitetyn ehdotuksen tulevaisuuteen."
+            }
+          },
+          "reply": {
+            "text": {
+              "sv": "Ehdotan inleder ditt förslag. Den andra kan bekräfta det med Sopii. Så länge det bara finns ett förslag är tiden öppen.",
+              "fi": "Ehdotan aloittaa ehdotuksesi. Toinen voi vahvistaa sen sanalla Sopii. Pelkkä ehdotus ei vielä ratkaise aikaa."
+            }
+          },
+          "proposal": {
+            "translation": {
+              "sv": "Kan vi träffas på lördag klockan fyra?"
+            }
+          },
+          "not-available": {
+            "translation": {
+              "sv": "Fredag passar inte."
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-visits.offer-another-plan.compare-the-options": {
+          "instruction": {
+            "sv": "Vilket alternativ passar båda?",
+            "fi": "Mikä vaihtoehto sopii molemmille?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Den senare lördagstiden fungerar för båda. De har ännu inte bestämt den.",
+              "fi": "Myöhempi lauantain aika sopii molemmille. Siitä ei ole vielä sovittu."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "specific": {
+              "friday": {
+                "sv": "Aino är på jobbet på fredag.",
+                "fi": "Aino on perjantaina töissä."
+              },
+              "early": {
+                "sv": "Aino är ledig efter tre. Två är för tidigt.",
+                "fi": "Aino on vapaa kolmen jälkeen. Kello kaksi on liian aikaisin."
+              }
+            }
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          }
+        },
+        "ex.fi-ext-visits.offer-another-plan.guide-a-proposal": {
+          "instruction": {
+            "sv": "Bygg en fråga där du föreslår en plats.",
+            "fi": "Rakenna kysymys, jossa ehdotat paikkaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Frågan låter den andra personen bekräfta att stationen passar.",
+              "fi": "Kysymys antaa toiselle mahdollisuuden vahvistaa, että asema sopii."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          }
+        },
+        "ex.fi-ext-visits.offer-another-plan.write-an-alternative-plan": {
+          "instruction": {
+            "sv": "Skriv ett eget svar på finska innan du jämför med ett exempel. Förklara varför den första planen inte fungerar och föreslå ett nytt möte.",
+            "fi": "Kirjoita oma vastaus suomeksi ennen malliin vertaamista. Kerro, miksi alkuperäinen suunnitelma ei sovi, ja ehdota uutta tapaamista."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Jämför ditt eget förslag med exemplet med hjälp av checklistan.",
+              "fi": "Vertaa omaa ehdotustasi malliin tarkistuslistan avulla."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            }
+          },
+          "cue": {
+            "english": "The invitation is for Tuesday at 18.00. You are at work then. You can meet on Thursday at 17.00 at the library.",
+            "swedish": "Inbjudan gäller tisdag klockan 18.00. Då är du på jobbet. Du kan träffas på torsdag klockan 17.00 på biblioteket.",
+            "instructionEnglish": "Write your own reply in Finnish before you compare it with a possible model. Explain why the original plan does not work and propose a new meeting."
+          },
+          "cueInstruction": {
+            "sv": "Skriv ett eget svar på finska innan du jämför med ett exempel. Förklara varför den första planen inte fungerar och föreslå ett nytt möte.",
+            "fi": "Kirjoita oma vastaus suomeksi ennen malliin vertaamista. Kerro, miksi alkuperäinen suunnitelma ei sovi, ja ehdota uutta tapaamista."
+          },
+          "checklist": {
+            "time": {
+              "sv": "Angav jag torsdag och klockan 17.00?",
+              "fi": "Mainitsinko torstain ja kello 17.00?"
+            },
+            "reason": {
+              "sv": "Förklarade jag varför tisdag inte passar?",
+              "fi": "Kerroinko, miksi tiistai ei sovi?"
+            },
+            "proposal": {
+              "sv": "Föreslog jag att vi ses på biblioteket utan att säga att det redan är bestämt?",
+              "fi": "Ehdotinko kirjastoa tapaamispaikaksi väittämättä, että siitä on jo sovittu?"
+            },
+            "readable": {
+              "sv": "Är mitt svar lätt att följa för mottagaren?",
+              "fi": "Onko viestini helppo ymmärtää?"
+            }
+          }
+        }
+      },
+      "checkpoints": {},
+      "senses": {
+        "step.fi-ext-visits.offer-another-plan.suggesting-a-time": {
+          "[\"vocab.ehdottaa\",\"ehdottaa\",\"suggest a time in a message\"]": {
+            "sv": "föreslå"
+          },
+          "[\"vocab.ehdottaa\",\"ehdotan\",\"suggest a time in a message\"]": {
+            "sv": "jag föreslår"
+          },
+          "[\"vocab.tavata\",\"tavata\",\"meet at a time or place\"]": {
+            "sv": "träffa"
+          },
+          "[\"vocab.tavata\",\"tapaan\",\"meet at a time or place\"]": {
+            "sv": "jag träffar"
+          },
+          "[\"vocab.tavata\",\"tapaamme\",\"meet at a time or place\"]": {
+            "sv": "vi träffas"
+          },
+          "[\"vocab.vaihtoehto\",\"vaihtoehto\",\"a possible choice on a list\"]": {
+            "sv": "ett alternativ"
+          },
+          "[\"vocab.siksi\",\"siksi\",\"that is why in a message\"]": {
+            "sv": "därför"
+          },
+          "[\"vocab.voida\",\"voimmeko\",\"ask or state what we can do\"]": {
+            "sv": "kan vi?"
+          },
+          "[\"vocab.voida\",\"voimme\",\"ask or state what we can do\"]": {
+            "sv": "vi kan"
+          }
+        }
+      }
+    },
+    "lesson.fi-ext-visits.settle-a-visit": {
+      "title": {
+        "sv": "Kom överens om besöket",
+        "fi": "Sovi vierailun yksityiskohdista"
+      },
+      "objective": {
+        "sv": "Läs värdens lista, föreslå en annan tid och tolka bekräftelsen.",
+        "fi": "Lue kutsujan lista, ehdota toista aikaa ja tulkitse vahvistus."
+      },
+      "completion": {
+        "sv": "Du övade på att ordna ett besök från inköpslista till svar.",
+        "fi": "Harjoittelit vierailusta sopimista listasta vastaukseen."
+      },
+      "blocks": {
+        "step.fi-ext-visits.settle-a-visit.before-the-checkpoint": {
+          "roles": {
+            "text": {
+              "sv": "Värdens lista skiljer på vad som redan finns och vad som behövs. Ange ditt skäl och föreslå en tid. Läs sedan var värden vill träffas.",
+              "fi": "Kutsujan lista erottaa sen, mitä on jo, siitä, mitä tarvitaan. Kerro syy ja ehdota aikaa. Lue sitten, missä kutsuja haluaa tavata."
+            }
+          },
+          "retrieval": {
+            "translation": {
+              "sv": "Kan jag ta med två äpplen?"
+            }
+          }
+        }
+      },
+      "exercises": {
+        "ex.fi-ext-visits.settle-a-visit.primary.amount": {
+          "instruction": {
+            "sv": "Vilken rad motsvarar det värden ber om?",
+            "fi": "Mikä kohta vastaa kutsujan pyyntöä?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Värden ber om lite av det som fortfarande behövs.",
+              "fi": "Kutsuja pyytää pienen määrän sitä, mitä vielä tarvitaan."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "specific": {
+              "plenty": {
+                "sv": "Du hittade rätt vara. Kontrollera hur mycket värden ber om.",
+                "fi": "Tuote on oikein. Tarkista, kuinka paljon kutsuja pyytää."
+              },
+              "already": {
+                "sv": "Värden har redan gott om det. Leta efter vad som fortfarande behövs.",
+                "fi": "Kutsujalla on sitä jo paljon. Katso, mitä vielä tarvitaan."
+              }
+            }
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          }
+        },
+        "ex.fi-ext-visits.settle-a-visit.primary.propose": {
+          "instruction": {
+            "sv": "Skriv varför du inte kan komma på den ursprungliga tiden. Föreslå en ny dag och tid.",
+            "fi": "Kerro, miksi alkuperäinen aika ei sovi. Ehdota uutta päivää ja aikaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du förklarade varför tiden inte passade och föreslog rätt dag och tid.",
+              "fi": "Kerroit syyn ja ehdotit sopivaa päivää ja aikaa."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "near": {
+              "Perjantai ei sovi, koska olen töissä. Sopiiko lauantai kello 15?": {
+                "sv": "Skälet och dagen stämmer. Jämför klockslaget med kortet.",
+                "fi": "Syy ja päivä ovat oikein. Vertaa kellonaikaa korttiin."
+              },
+              "Perjantai ei sovi. Olen töissä. Sopiiko lauantai kello 15?": {
+                "sv": "Skälet och dagen stämmer. Jämför klockslaget med kortet.",
+                "fi": "Syy ja päivä ovat oikein. Vertaa kellonaikaa korttiin."
+              },
+              "En voi tulla perjantaina, koska olen töissä. Sopiiko lauantai kello 15?": {
+                "sv": "Skälet och dagen stämmer. Jämför klockslaget med kortet.",
+                "fi": "Syy ja päivä ovat oikein. Vertaa kellonaikaa korttiin."
+              },
+              "Olen perjantaina töissä. Sopiiko lauantai kello 15?": {
+                "sv": "Skälet och dagen stämmer. Jämför klockslaget med kortet.",
+                "fi": "Syy ja päivä ovat oikein. Vertaa kellonaikaa korttiin."
+              },
+              "Olen töissä perjantaina. Sopiiko lauantai kello 15?": {
+                "sv": "Skälet och dagen stämmer. Jämför klockslaget med kortet.",
+                "fi": "Syy ja päivä ovat oikein. Vertaa kellonaikaa korttiin."
+              },
+              "Perjantai ei käy, koska olen töissä. Sopiiko lauantai kello 15?": {
+                "sv": "Skälet och dagen stämmer. Jämför klockslaget med kortet.",
+                "fi": "Syy ja päivä ovat oikein. Vertaa kellonaikaa korttiin."
+              },
+              "Olen töissä. Sopiiko lauantai kello 15?": {
+                "sv": "Skälet och dagen stämmer. Jämför klockslaget med kortet.",
+                "fi": "Syy ja päivä ovat oikein. Vertaa kellonaikaa korttiin."
+              },
+              "Olen perjantaina töissä. Voimmeko tavata lauantaina kello 15?": {
+                "sv": "Skälet och dagen stämmer. Jämför klockslaget med kortet.",
+                "fi": "Syy ja päivä ovat oikein. Vertaa kellonaikaa korttiin."
+              },
+              "Perjantai ei sovi, koska olen töissä. Sopiiko sunnuntai kello 16?": {
+                "sv": "Klockslaget och skälet stämmer. Kontrollera dagen du föreslår.",
+                "fi": "Aika ja syy ovat oikein. Tarkista ehdottamasi päivä."
+              },
+              "Perjantai ei sovi. Olen töissä. Sopiiko sunnuntai kello 16?": {
+                "sv": "Klockslaget och skälet stämmer. Kontrollera dagen du föreslår.",
+                "fi": "Aika ja syy ovat oikein. Tarkista ehdottamasi päivä."
+              },
+              "En voi tulla perjantaina, koska olen töissä. Sopiiko sunnuntai kello 16?": {
+                "sv": "Klockslaget och skälet stämmer. Kontrollera dagen du föreslår.",
+                "fi": "Aika ja syy ovat oikein. Tarkista ehdottamasi päivä."
+              },
+              "Olen perjantaina töissä. Sopiiko sunnuntai kello 16?": {
+                "sv": "Klockslaget och skälet stämmer. Kontrollera dagen du föreslår.",
+                "fi": "Aika ja syy ovat oikein. Tarkista ehdottamasi päivä."
+              },
+              "Olen töissä perjantaina. Sopiiko sunnuntai kello 16?": {
+                "sv": "Klockslaget och skälet stämmer. Kontrollera dagen du föreslår.",
+                "fi": "Aika ja syy ovat oikein. Tarkista ehdottamasi päivä."
+              },
+              "Perjantai ei käy, koska olen töissä. Sopiiko sunnuntai kello 16?": {
+                "sv": "Klockslaget och skälet stämmer. Kontrollera dagen du föreslår.",
+                "fi": "Aika ja syy ovat oikein. Tarkista ehdottamasi päivä."
+              },
+              "Olen töissä. Sopiiko sunnuntai kello 16?": {
+                "sv": "Klockslaget och skälet stämmer. Kontrollera dagen du föreslår.",
+                "fi": "Aika ja syy ovat oikein. Tarkista ehdottamasi päivä."
+              },
+              "Sopiiko lauantai kello 16?": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              },
+              "Sopiiko lauantai kello 16.00?": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              },
+              "Sopiiko lauantai kello 16:00?": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              },
+              "Käykö lauantai kello 16?": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              },
+              "Käykö lauantai kello 16.00?": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              },
+              "Käykö lauantai kello 16:00?": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              },
+              "Voimmeko tavata lauantaina kello 16?": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              },
+              "Voimmeko tavata lauantaina kello 16.00?": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              },
+              "Voimmeko tavata lauantaina kello 16:00?": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              },
+              "Voin tulla lauantaina kello 16.": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              },
+              "Minulle sopii lauantai kello 16.": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              }
+            }
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "cue": {
+            "english": "You are at work on Friday. You can come on Saturday at 16.00.",
+            "swedish": "Du är på jobbet på fredag. Du kan komma på lördag klockan 16.00.",
+            "instructionEnglish": "Write why you cannot come at the original time. Propose a new day and time."
+          },
+          "cueInstruction": {
+            "sv": "Skriv varför du inte kan komma på den ursprungliga tiden. Föreslå en ny dag och tid.",
+            "fi": "Kerro, miksi alkuperäinen aika ei sovi. Ehdota uutta päivää ja aikaa."
+          }
+        },
+        "ex.fi-ext-visits.settle-a-visit.primary.read-reply": {
+          "instruction": {
+            "sv": "Vilken mötesplats bekräftar värden?",
+            "fi": "Minkä tapaamispaikan kutsuja vahvistaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Sopii bekräftar förslaget. Nästa mening anger mötesplatsen.",
+              "fi": "Sopii vahvistaa ehdotuksen. Seuraava lause kertoo tapaamispaikan."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "specific": {
+              "table": {
+                "sv": "Läs landmärket och lägesordet igen i värdens svar.",
+                "fi": "Lue uudelleen maamerkki ja siihen liittyvä sijaintisana kutsujan vastauksesta."
+              }
+            }
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          }
+        },
+        "ex.fi-ext-visits.settle-a-visit.parallel.amount": {
+          "instruction": {
+            "sv": "Vilken rad motsvarar det värden ber om?",
+            "fi": "Mikä kohta vastaa kutsujan pyyntöä?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Värden ber om lite av det som fortfarande behövs.",
+              "fi": "Kutsuja pyytää pienen määrän sitä, mitä vielä tarvitaan."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "specific": {
+              "plenty": {
+                "sv": "Du hittade rätt vara. Kontrollera hur mycket värden ber om.",
+                "fi": "Tuote on oikein. Tarkista, kuinka paljon kutsuja pyytää."
+              },
+              "already": {
+                "sv": "Värden har redan gott om det. Leta efter vad som fortfarande behövs.",
+                "fi": "Kutsujalla on sitä jo paljon. Katso, mitä vielä tarvitaan."
+              }
+            }
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          }
+        },
+        "ex.fi-ext-visits.settle-a-visit.parallel.propose": {
+          "instruction": {
+            "sv": "Skriv varför du inte kan komma på den ursprungliga tiden. Föreslå en ny dag och tid.",
+            "fi": "Kerro, miksi alkuperäinen aika ei sovi. Ehdota uutta päivää ja aikaa."
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Du förklarade varför tiden inte passade och föreslog rätt dag och tid.",
+              "fi": "Kerroit syyn ja ehdotit sopivaa päivää ja aikaa."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "near": {
+              "Lauantai ei sovi, koska olen töissä. Sopiiko sunnuntai kello 16?": {
+                "sv": "Skälet och dagen stämmer. Jämför klockslaget med kortet.",
+                "fi": "Syy ja päivä ovat oikein. Vertaa kellonaikaa korttiin."
+              },
+              "Lauantai ei sovi. Olen töissä. Sopiiko sunnuntai kello 16?": {
+                "sv": "Skälet och dagen stämmer. Jämför klockslaget med kortet.",
+                "fi": "Syy ja päivä ovat oikein. Vertaa kellonaikaa korttiin."
+              },
+              "En voi tulla lauantaina, koska olen töissä. Sopiiko sunnuntai kello 16?": {
+                "sv": "Skälet och dagen stämmer. Jämför klockslaget med kortet.",
+                "fi": "Syy ja päivä ovat oikein. Vertaa kellonaikaa korttiin."
+              },
+              "Olen lauantaina töissä. Sopiiko sunnuntai kello 16?": {
+                "sv": "Skälet och dagen stämmer. Jämför klockslaget med kortet.",
+                "fi": "Syy ja päivä ovat oikein. Vertaa kellonaikaa korttiin."
+              },
+              "Olen töissä lauantaina. Sopiiko sunnuntai kello 16?": {
+                "sv": "Skälet och dagen stämmer. Jämför klockslaget med kortet.",
+                "fi": "Syy ja päivä ovat oikein. Vertaa kellonaikaa korttiin."
+              },
+              "Lauantai ei käy, koska olen töissä. Sopiiko sunnuntai kello 16?": {
+                "sv": "Skälet och dagen stämmer. Jämför klockslaget med kortet.",
+                "fi": "Syy ja päivä ovat oikein. Vertaa kellonaikaa korttiin."
+              },
+              "Olen töissä. Sopiiko sunnuntai kello 16?": {
+                "sv": "Skälet och dagen stämmer. Jämför klockslaget med kortet.",
+                "fi": "Syy ja päivä ovat oikein. Vertaa kellonaikaa korttiin."
+              },
+              "Olen lauantaina töissä. Voimmeko tavata sunnuntaina kello 16?": {
+                "sv": "Skälet och dagen stämmer. Jämför klockslaget med kortet.",
+                "fi": "Syy ja päivä ovat oikein. Vertaa kellonaikaa korttiin."
+              },
+              "Lauantai ei sovi, koska olen töissä. Sopiiko lauantai kello 17?": {
+                "sv": "Klockslaget och skälet stämmer. Kontrollera dagen du föreslår.",
+                "fi": "Aika ja syy ovat oikein. Tarkista ehdottamasi päivä."
+              },
+              "Lauantai ei sovi. Olen töissä. Sopiiko lauantai kello 17?": {
+                "sv": "Klockslaget och skälet stämmer. Kontrollera dagen du föreslår.",
+                "fi": "Aika ja syy ovat oikein. Tarkista ehdottamasi päivä."
+              },
+              "En voi tulla lauantaina, koska olen töissä. Sopiiko lauantai kello 17?": {
+                "sv": "Klockslaget och skälet stämmer. Kontrollera dagen du föreslår.",
+                "fi": "Aika ja syy ovat oikein. Tarkista ehdottamasi päivä."
+              },
+              "Olen lauantaina töissä. Sopiiko lauantai kello 17?": {
+                "sv": "Klockslaget och skälet stämmer. Kontrollera dagen du föreslår.",
+                "fi": "Aika ja syy ovat oikein. Tarkista ehdottamasi päivä."
+              },
+              "Olen töissä lauantaina. Sopiiko lauantai kello 17?": {
+                "sv": "Klockslaget och skälet stämmer. Kontrollera dagen du föreslår.",
+                "fi": "Aika ja syy ovat oikein. Tarkista ehdottamasi päivä."
+              },
+              "Lauantai ei käy, koska olen töissä. Sopiiko lauantai kello 17?": {
+                "sv": "Klockslaget och skälet stämmer. Kontrollera dagen du föreslår.",
+                "fi": "Aika ja syy ovat oikein. Tarkista ehdottamasi päivä."
+              },
+              "Olen töissä. Sopiiko lauantai kello 17?": {
+                "sv": "Klockslaget och skälet stämmer. Kontrollera dagen du föreslår.",
+                "fi": "Aika ja syy ovat oikein. Tarkista ehdottamasi päivä."
+              },
+              "Sopiiko sunnuntai kello 17?": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              },
+              "Sopiiko sunnuntai kello 17.00?": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              },
+              "Sopiiko sunnuntai kello 17:00?": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              },
+              "Käykö sunnuntai kello 17?": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              },
+              "Käykö sunnuntai kello 17.00?": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              },
+              "Käykö sunnuntai kello 17:00?": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              },
+              "Voimmeko tavata sunnuntaina kello 17?": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              },
+              "Voimmeko tavata sunnuntaina kello 17.00?": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              },
+              "Voimmeko tavata sunnuntaina kello 17:00?": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              },
+              "Voin tulla sunnuntaina kello 17.": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              },
+              "Minulle sopii sunnuntai kello 17.": {
+                "sv": "Den nya tiden fungerar. Ange också skälet.",
+                "fi": "Uusi aika sopii. Kerro myös syy."
+              }
+            }
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          },
+          "cue": {
+            "english": "You are at work on Saturday. You can come on Sunday at 17.00.",
+            "swedish": "Du är på jobbet på lördag. Du kan komma på söndag klockan 17.00.",
+            "instructionEnglish": "Write why you cannot come at the original time. Propose a new day and time."
+          },
+          "cueInstruction": {
+            "sv": "Skriv varför du inte kan komma på den ursprungliga tiden. Föreslå en ny dag och tid.",
+            "fi": "Kerro, miksi alkuperäinen aika ei sovi. Ehdota uutta päivää ja aikaa."
+          }
+        },
+        "ex.fi-ext-visits.settle-a-visit.parallel.read-reply": {
+          "instruction": {
+            "sv": "Vilken mötesplats bekräftar värden?",
+            "fi": "Minkä tapaamispaikan kutsuja vahvistaa?"
+          },
+          "feedback": {
+            "correct": {
+              "sv": "Sopii bekräftar förslaget. Nästa mening anger mötesplatsen.",
+              "fi": "Sopii vahvistaa ehdotuksen. Seuraava lause kertoo tapaamispaikan."
+            },
+            "notSure": {
+              "sv": "Läs exempelsvaret och jämför det med uppgiften.",
+              "fi": "Lue mallivastaus ja vertaa sitä tehtävään."
+            },
+            "other": {
+              "sv": "Svaret finns inte bland de granskade alternativen. Jämför med exempelsvaret.",
+              "fi": "Vastaus ei kuulu tarkistettuihin vaihtoehtoihin. Vertaa sitä malliin."
+            },
+            "specific": {
+              "door": {
+                "sv": "Läs landmärket och lägesordet igen i värdens svar.",
+                "fi": "Lue uudelleen maamerkki ja siihen liittyvä sijaintisana kutsujan vastauksesta."
+              }
+            }
+          },
+          "hint": {
+            "sv": "Tänk på vilka uppgifter som måste vara kvar i svaret.",
+            "fi": "Mieti, mitkä tiedot vastauksessa pitää säilyttää."
+          }
+        }
+      },
+      "checkpoints": {
+        "step.fi-ext-visits.settle-a-visit.checkpoint": {
+          "heading": {
+            "sv": "Bestäm ett besök",
+            "fi": "Sovi vierailusta"
+          },
+          "instruction": {
+            "sv": "Läs listan och skicka ditt förslag. Svaret visas när du har gått vidare från responsen på förslaget.",
+            "fi": "Lue lista ja lähetä ehdotuksesi. Vastaus näkyy, kun jatkat ehdotuksen palautteesta eteenpäin."
+          },
+          "routes": {
+            "fi-visits-primary": {
+              "sv": "Första situationen",
+              "fi": "Ensimmäinen tilanne"
+            },
+            "fi-visits-parallel": {
+              "sv": "Alternativ situation",
+              "fi": "Vaihtoehtoinen tilanne"
+            }
+          }
+        }
+      },
+      "senses": {}
+    }
+  },
+  "references": {
+    "grammar.fi-ext-visits.food-amount": {
+      "meaning": {
+        "sv": "Använd den bekanta partitivformen efter vähän och paljon när du anger en mängd. Räkna enskilda saker med ett tal och den inlärda substantivformen, som i kaksi omenaa.",
+        "fi": "Käytä vähän- ja paljon-sanojen jälkeen tuttua partitiivimuotoa. Laske yksittäisiä asioita lukusanalla ja opitulla substantiivimuodolla, kuten ilmauksessa kaksi omenaa."
+      }
+    },
+    "grammar.fi-ext-visits.genitive-landmark": {
+      "meaning": {
+        "sv": "I de här uttrycken står landmärket i genitiv före postpositionen. Det sista ordet anger förhållandet till platsen.",
+        "fi": "Näissä ilmauksissa maamerkki on genetiivissä ennen postpositiota. Viimeinen sana kertoo sijaintisuhteen."
+      }
+    },
+    "grammar.fi-ext-visits.reason-with-koska": {
+      "meaning": {
+        "sv": "Använd koska för att koppla beskedet till skälet. Lär dig töissä som ett uttryck för att vara på jobbet.",
+        "fi": "Liitä päätökseen syy sanalla koska. Opettele töissä kokonaisena ilmauksena."
+      }
+    },
+    "phrase.fi-ext-visits.meeting-question": {
+      "meaning": {
+        "sv": "Voimmeko tavata …? är en fråga om ni båda kan träffas. Förslaget blir bestämt när den andra personen tackar ja.",
+        "fi": "Voimmeko tavata …? kysyy, pääsevätkö molemmat tapaamaan. Ehdotuksesta tulee sovittu, kun toinen hyväksyy sen."
+      }
+    }
+  }
+}

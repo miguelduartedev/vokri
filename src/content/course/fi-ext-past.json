@@ -1,0 +1,2150 @@
+{
+  "language": "fi",
+  "courseId": "course.fi",
+  "stageId": "stage.a1-everyday",
+  "unitId": "unit.fi-ext-past",
+  "unitTitle": "What happened yesterday?",
+  "source": {
+    "manuscript": "docs/curriculum/authoring/finnish-extension/unit-13-fi-ext-past-complete-specification.md",
+    "manuscriptRevision": "1.0-authoring",
+    "editorialStatus": "needs_review",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "attribution": "Original Vokri manuscript. Curriculum owner approval for personal use is recorded in the handoff."
+  },
+  "vocabulary": [
+    {
+      "languageId": "fi",
+      "wordId": "vocab.viime",
+      "form": "viime",
+      "sense": "last, as in last week",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "viime",
+          "sense": "last, as in last week",
+          "stepId": "step.fi-ext-past.say-what-happened.time-and-first-person",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.viikonloppu",
+      "form": "viikonloppu",
+      "sense": "weekend time anchor",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "viikonloppu",
+          "sense": "weekend time anchor",
+          "stepId": "step.fi-ext-past.say-what-happened.time-and-first-person",
+          "role": "production"
+        },
+        {
+          "form": "viikonloppuna",
+          "sense": "weekend time anchor",
+          "stepId": "step.fi-ext-past.say-what-happened.time-and-first-person",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.toissapäivänä",
+      "form": "toissapäivänä",
+      "sense": "the day before yesterday",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "toissapäivänä",
+          "sense": "the day before yesterday",
+          "stepId": "step.fi-ext-past.say-what-happened.time-and-first-person",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.ensin",
+      "form": "ensin",
+      "sense": "first in a sequence",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "ensin",
+          "sense": "first in a sequence",
+          "stepId": "step.fi-ext-past.tell-a-short-sequence.sequence-food-and-visiting",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.sitten",
+      "form": "sitten",
+      "sense": "then in a sequence",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "sitten",
+          "sense": "then in a sequence",
+          "stepId": "step.fi-ext-past.tell-a-short-sequence.sequence-food-and-visiting",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.käydä",
+      "form": "käydä",
+      "sense": "visit or go briefly to a place, with a familiar static local case",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "käydä",
+          "sense": "visit or go briefly to a place, with a familiar static local case",
+          "stepId": "step.fi-ext-past.tell-a-short-sequence.sequence-food-and-visiting",
+          "role": "production"
+        },
+        {
+          "form": "käyn",
+          "sense": "visit or go briefly to a place, with a familiar static local case",
+          "stepId": "step.fi-ext-past.tell-a-short-sequence.sequence-food-and-visiting",
+          "role": "production"
+        },
+        {
+          "form": "kävin",
+          "sense": "visit or go briefly to a place, with a familiar static local case",
+          "stepId": "step.fi-ext-past.tell-a-short-sequence.sequence-food-and-visiting",
+          "role": "production"
+        },
+        {
+          "form": "en käynyt",
+          "sense": "I did not visit",
+          "stepId": "step.fi-ext-past.say-what-did-not-happen.negative-past",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.vierailu",
+      "form": "vierailu",
+      "sense": "a visit in a diary heading",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "vierailu",
+          "sense": "a visit in a diary heading",
+          "stepId": "step.fi-ext-past.tell-a-short-sequence.sequence-food-and-visiting",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.elokuva",
+      "form": "elokuva",
+      "sense": "film in an event title",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "elokuva",
+          "sense": "film in an event title",
+          "stepId": "step.fi-ext-past.fill-in-a-past-report.third-person-and-reading",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.kuva",
+      "form": "kuva",
+      "sense": "picture in a report caption",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "kuva",
+          "sense": "picture in a report caption",
+          "stepId": "step.fi-ext-past.fill-in-a-past-report.third-person-and-reading",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.tapahtua",
+      "form": "tapahtua",
+      "sense": "happen in a dated report",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "tapahtua",
+          "sense": "happen in a dated report",
+          "stepId": "step.fi-ext-past.fill-in-a-past-report.third-person-and-reading",
+          "role": "recognition"
+        },
+        {
+          "form": "tapahtui",
+          "sense": "happen in a dated report",
+          "stepId": "step.fi-ext-past.fill-in-a-past-report.third-person-and-reading",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.levätä",
+      "form": "levätä",
+      "sense": "rest, with a supplied past form",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "levätä",
+          "sense": "rest, with a supplied past form",
+          "stepId": "step.fi-ext-past.fill-in-a-past-report.third-person-and-reading",
+          "role": "recognition"
+        },
+        {
+          "form": "lepäsin",
+          "sense": "rest, with a supplied past form",
+          "stepId": "step.fi-ext-past.fill-in-a-past-report.third-person-and-reading",
+          "role": "recognition"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.unohtaa",
+      "form": "unohtaa",
+      "sense": "forget a task in a short update",
+      "role": "production",
+      "teachingForms": [
+        {
+          "form": "unohtaa",
+          "sense": "forget a task in a short update",
+          "stepId": "step.fi-ext-past.say-what-did-not-happen.negative-past",
+          "role": "production"
+        },
+        {
+          "form": "unohdin",
+          "sense": "forget a task in a short update",
+          "stepId": "step.fi-ext-past.say-what-did-not-happen.negative-past",
+          "role": "production"
+        }
+      ]
+    },
+    {
+      "languageId": "fi",
+      "wordId": "vocab.soittaa",
+      "form": "soittaa",
+      "sense": "call someone by phone in a report",
+      "role": "recognition",
+      "teachingForms": [
+        {
+          "form": "soittaa",
+          "sense": "call someone by phone in a report",
+          "stepId": "step.fi-ext-past.say-what-did-not-happen.negative-past",
+          "role": "recognition"
+        },
+        {
+          "form": "soitti",
+          "sense": "call someone by phone in a report",
+          "stepId": "step.fi-ext-past.say-what-did-not-happen.negative-past",
+          "role": "recognition"
+        }
+      ]
+    }
+  ],
+  "reuseVocabulary": [
+    "vocab.eilen",
+    "vocab.olla",
+    "vocab.menna",
+    "vocab.tulla",
+    "vocab.ostaa",
+    "vocab.syoda",
+    "vocab.juoda"
+  ],
+  "teachingFormExtensions": {
+    "vocab.eilen": [
+      {
+        "form": "eilen",
+        "sense": "yesterday",
+        "stepId": "step.fi-ext-past.say-what-happened.time-and-first-person",
+        "role": "production"
+      }
+    ],
+    "vocab.olla": [
+      {
+        "form": "olin",
+        "sense": "I was",
+        "stepId": "step.fi-ext-past.say-what-happened.time-and-first-person",
+        "role": "production"
+      },
+      {
+        "form": "oli",
+        "sense": "third singular was",
+        "stepId": "step.fi-ext-past.fill-in-a-past-report.third-person-and-reading",
+        "role": "production"
+      },
+      {
+        "form": "en ollut",
+        "sense": "I was not",
+        "stepId": "step.fi-ext-past.say-what-did-not-happen.negative-past",
+        "role": "production"
+      }
+    ],
+    "vocab.menna": [
+      {
+        "form": "menin",
+        "sense": "I went",
+        "stepId": "step.fi-ext-past.say-what-happened.time-and-first-person",
+        "role": "production"
+      },
+      {
+        "form": "meni",
+        "sense": "third singular went",
+        "stepId": "step.fi-ext-past.fill-in-a-past-report.third-person-and-reading",
+        "role": "production"
+      },
+      {
+        "form": "en mennyt",
+        "sense": "I did not go",
+        "stepId": "step.fi-ext-past.say-what-did-not-happen.negative-past",
+        "role": "production"
+      }
+    ],
+    "vocab.tulla": [
+      {
+        "form": "tulin",
+        "sense": "I came",
+        "stepId": "step.fi-ext-past.say-what-happened.time-and-first-person",
+        "role": "production"
+      },
+      {
+        "form": "tuli",
+        "sense": "third singular came",
+        "stepId": "step.fi-ext-past.fill-in-a-past-report.third-person-and-reading",
+        "role": "production"
+      }
+    ],
+    "vocab.ostaa": [
+      {
+        "form": "ostin",
+        "sense": "I bought",
+        "stepId": "step.fi-ext-past.tell-a-short-sequence.sequence-food-and-visiting",
+        "role": "production"
+      }
+    ],
+    "vocab.syoda": [
+      {
+        "form": "söin",
+        "sense": "I ate",
+        "stepId": "step.fi-ext-past.tell-a-short-sequence.sequence-food-and-visiting",
+        "role": "production"
+      }
+    ],
+    "vocab.juoda": [
+      {
+        "form": "join",
+        "sense": "I drank",
+        "stepId": "step.fi-ext-past.tell-a-short-sequence.sequence-food-and-visiting",
+        "role": "production"
+      }
+    ]
+  },
+  "phrases": [],
+  "reusePhrases": [],
+  "concepts": [
+    {
+      "id": "grammar.fi-ext-past.first-person-past",
+      "expression": "olen → olin · menen → menin · tulen → tulin",
+      "english": "The time phrase helps place the event. The verb shows whether you are telling what happened.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.fi-ext-past.visited-place",
+      "expression": "mennä kauppaan · käydä kaupassa",
+      "english": "Use a destination with mennä. For a visit with käydä, use the same place form as in an answer to missä?.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.fi-ext-past.third-person-past",
+      "expression": "olin / oli · menin / meni · tulin / tuli",
+      "english": "Use the whole form oli, meni or tuli with one named person. Compare the first-person forms ending in -n in these examples.",
+      "role": "recognition"
+    },
+    {
+      "id": "grammar.fi-ext-past.negative-past",
+      "expression": "en mennyt · en ollut · en käynyt",
+      "english": "In these first-person groups, en marks the person and negation. The second word is the taught past participle. Learn each group as a whole.",
+      "role": "recognition"
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson.fi-ext-past.say-what-happened",
+      "revision": 1,
+      "title": "Say where you went yesterday",
+      "objective": "Use a familiar place form and one of three past forms to tell someone where you went.",
+      "minutes": [
+        14,
+        14
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-dates.choose-an-appointment"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-past.say-what-happened.time-and-first-person",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "vocab.viime-viime",
+              "kind": "example",
+              "text": "viime",
+              "translation": "last, as in last week"
+            },
+            {
+              "id": "vocab.viikonloppu-viikonloppu",
+              "kind": "example",
+              "text": "viikonloppu",
+              "translation": "weekend time anchor"
+            },
+            {
+              "id": "vocab.viikonloppu-viikonloppuna",
+              "kind": "example",
+              "text": "viikonloppuna",
+              "translation": "at the weekend"
+            },
+            {
+              "id": "vocab.toissapäivänä-toissapäivänä",
+              "kind": "example",
+              "text": "toissapäivänä",
+              "translation": "the day before yesterday"
+            },
+            {
+              "id": "vocab.eilen-eilen",
+              "kind": "example",
+              "text": "eilen",
+              "translation": "yesterday"
+            },
+            {
+              "id": "vocab.olla-olin",
+              "kind": "example",
+              "text": "olin",
+              "translation": "I was"
+            },
+            {
+              "id": "vocab.menna-menin",
+              "kind": "example",
+              "text": "menin",
+              "translation": "I went"
+            },
+            {
+              "id": "vocab.tulla-tulin",
+              "kind": "example",
+              "text": "tulin",
+              "translation": "I came"
+            }
+          ],
+          "linked": [
+            "vocab.viime",
+            "vocab.viikonloppu",
+            "vocab.toissapäivänä",
+            "vocab.eilen",
+            "vocab.olla",
+            "vocab.menna",
+            "vocab.tulla"
+          ],
+          "encounters": [
+            "vocab.viime",
+            "vocab.viikonloppu",
+            "vocab.toissapäivänä",
+            "vocab.eilen",
+            "vocab.olla",
+            "vocab.menna",
+            "vocab.tulla"
+          ],
+          "promotions": [
+            "vocab.eilen"
+          ]
+        },
+        {
+          "id": "step.fi-ext-past.say-what-happened.then-and-now",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "time-and-form",
+              "kind": "text",
+              "text": "The time phrase helps place the event. The verb shows whether you are telling what happened."
+            },
+            {
+              "id": "direction",
+              "kind": "text",
+              "text": "Keep the place question separate from the tense: olin answers where you were, menin says where you went, and tulin can tell where you came from or arrived. Learn these three past forms as a set."
+            },
+            {
+              "id": "at-home",
+              "kind": "example",
+              "text": "Olin eilen kotona.",
+              "translation": "I was at home yesterday."
+            },
+            {
+              "id": "to-library",
+              "kind": "example",
+              "text": "Menin kirjastoon.",
+              "translation": "I went to the library."
+            },
+            {
+              "id": "from-station",
+              "kind": "example",
+              "text": "Tulin asemalta.",
+              "translation": "I came from the station."
+            },
+            {
+              "id": "last-weekend",
+              "kind": "example",
+              "text": "Viime viikonloppuna olin kotona.",
+              "translation": "Last weekend I was at home."
+            }
+          ],
+          "linked": [
+            "grammar.fi-ext-past.first-person-past"
+          ],
+          "encounters": [
+            "grammar.fi-ext-past.first-person-past"
+          ]
+        },
+        {
+          "id": "step.fi-ext-past.say-what-happened.read-yesterday",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-past.say-what-happened.read-yesterday"
+        },
+        {
+          "id": "step.fi-ext-past.say-what-happened.guide-a-past-form",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-past.say-what-happened.guide-a-past-form"
+        },
+        {
+          "id": "step.fi-ext-past.say-what-happened.write-a-fresh-event",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-past.say-what-happened.write-a-fresh-event"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-past.say-what-happened.read-yesterday",
+          "lessonId": "lesson.fi-ext-past.say-what-happened",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Where did Aino go on Saturday?",
+          "stimulus": "Aino, su 9.6.\nEilen olin kotona aamulla. Kello kaksi menin kauppaan. Tulin kaupasta kotiin ennen kello kolmea. Toissapäivänä olin kirjastossa, mutta eilen en. Nyt olen kotona.\nAino, ma 10.6.\nTänään olen kirjastossa. Menen sieltä kauppaan kello viisi. Voit tulla tänne ennen neljää, jos haluat puhua. Illalla olen taas kotona.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "shop"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The Sunday note refers back to Saturday, when Aino went to the shop.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "library": "The library was part of Friday’s and Monday’s messages. Use the date on Sunday’s note."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "shop",
+              "text": "Kauppaan"
+            },
+            {
+              "id": "library",
+              "text": "Kirjastoon"
+            },
+            {
+              "id": "home",
+              "text": "Kotiin"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-past.say-what-happened.guide-a-past-form",
+          "lessonId": "lesson.fi-ext-past.say-what-happened",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided_construction",
+          "prompt": "Build the past version of the message.",
+          "stimulus": "Tulen tänään kaupasta.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Tulin eilen kaupasta."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Tulin places the arrival in the past, and kaupasta gives the source.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "tokens": [
+            {
+              "id": "part-1",
+              "text": "Tulin"
+            },
+            {
+              "id": "part-2",
+              "text": "eilen"
+            },
+            {
+              "id": "part-3",
+              "text": "kaupasta."
+            }
+          ],
+          "sequences": [
+            [
+              "part-1",
+              "part-2",
+              "part-3"
+            ]
+          ]
+        },
+        {
+          "id": "ex.fi-ext-past.say-what-happened.write-a-fresh-event",
+          "lessonId": "lesson.fi-ext-past.say-what-happened",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write a short update in Finnish.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Eilen menin asemalle.",
+            "Menin eilen asemalle.",
+            "Menin asemalle eilen.",
+            "Minä menin eilen asemalle."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The note gives the past event, its destination and the time.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "Eilen menen asemalle.": "The destination and day fit. Choose the past form of the verb."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "Yesterday you went to the station."
+          },
+          "dimensionsByAnswer": {
+            "eilen menin asemalle": {
+              "Event": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "menin eilen asemalle": {
+              "Event": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "menin asemalle eilen": {
+              "Event": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "minä menin eilen asemalle": {
+              "Event": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "eilen menen asemalle": {
+              "Event": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "difficulty"
+            }
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You distinguished a past visit from a current location."
+      }
+    },
+    {
+      "id": "lesson.fi-ext-past.tell-a-short-sequence",
+      "revision": 1,
+      "title": "Tell what you did in order",
+      "objective": "Read a diary and write two linked past events in order.",
+      "minutes": [
+        14,
+        14
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-past.say-what-happened"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-past.tell-a-short-sequence.sequence-food-and-visiting",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "vocab.ensin-ensin",
+              "kind": "example",
+              "text": "ensin",
+              "translation": "first in a sequence"
+            },
+            {
+              "id": "vocab.sitten-sitten",
+              "kind": "example",
+              "text": "sitten",
+              "translation": "then in a sequence"
+            },
+            {
+              "id": "vocab.käydä-käydä",
+              "kind": "example",
+              "text": "käydä",
+              "translation": "visit or go briefly to a place, with a familiar static local case"
+            },
+            {
+              "id": "vocab.käydä-käyn",
+              "kind": "example",
+              "text": "käyn",
+              "translation": "I visit"
+            },
+            {
+              "id": "vocab.käydä-kävin",
+              "kind": "example",
+              "text": "kävin",
+              "translation": "I visited"
+            },
+            {
+              "id": "vocab.vierailu-vierailu",
+              "kind": "example",
+              "text": "vierailu",
+              "translation": "a visit in a diary heading"
+            },
+            {
+              "id": "vocab.ostaa-ostin",
+              "kind": "example",
+              "text": "ostin",
+              "translation": "I bought"
+            },
+            {
+              "id": "vocab.syoda-söin",
+              "kind": "example",
+              "text": "söin",
+              "translation": "I ate"
+            },
+            {
+              "id": "vocab.juoda-join",
+              "kind": "example",
+              "text": "join",
+              "translation": "I drank"
+            }
+          ],
+          "linked": [
+            "vocab.ensin",
+            "vocab.sitten",
+            "vocab.käydä",
+            "vocab.vierailu",
+            "vocab.ostaa",
+            "vocab.syoda",
+            "vocab.juoda"
+          ],
+          "encounters": [
+            "vocab.ensin",
+            "vocab.sitten",
+            "vocab.käydä",
+            "vocab.vierailu",
+            "vocab.ostaa",
+            "vocab.syoda",
+            "vocab.juoda"
+          ]
+        },
+        {
+          "id": "step.fi-ext-past.tell-a-short-sequence.ordered-events",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "food-forms",
+              "kind": "text",
+              "text": "Compare ostan → ostin, syön → söin and juon → join. Learn these as pairs. In these food examples the amount word stays in its familiar form, such as kahvia or leipää."
+            },
+            {
+              "id": "visit-and-sequence",
+              "kind": "text",
+              "text": "Menin kauppaan takes you towards the shop. Kävin kaupassa tells of a visit, using the where-form kaupassa. Ensin and sitten put the events in order."
+            },
+            {
+              "id": "visit",
+              "kind": "example",
+              "text": "Ensin kävin kaupassa.",
+              "translation": "First I went to the shop for a visit."
+            },
+            {
+              "id": "then",
+              "kind": "example",
+              "text": "Sitten join kahvia.",
+              "translation": "Then I drank coffee."
+            },
+            {
+              "id": "food",
+              "kind": "example",
+              "text": "Söin kotona leipää.",
+              "translation": "I ate bread at home."
+            }
+          ],
+          "linked": [
+            "grammar.fi-ext-past.visited-place"
+          ],
+          "encounters": [
+            "grammar.fi-ext-past.visited-place"
+          ]
+        },
+        {
+          "id": "step.fi-ext-past.tell-a-short-sequence.read-diary",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-past.tell-a-short-sequence.read-diary"
+        },
+        {
+          "id": "step.fi-ext-past.tell-a-short-sequence.guide-a-visit",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-past.tell-a-short-sequence.guide-a-visit"
+        },
+        {
+          "id": "step.fi-ext-past.tell-a-short-sequence.write-the-new-sequence",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-past.tell-a-short-sequence.write-the-new-sequence"
+        },
+        {
+          "id": "step.fi-ext-past.tell-a-short-sequence.write-a-past-food-form",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-past.tell-a-short-sequence.write-a-past-food-form"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-past.tell-a-short-sequence.read-diary",
+          "lessonId": "lesson.fi-ext-past.tell-a-short-sequence",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "What did the writer do first on Tuesday evening?",
+          "stimulus": "Maanantai 4.3. — Vierailu\nAamulla kävin kaupassa ja ostin maitoa. Kello kolme menin Ainon kotiin. Join siellä teetä ja söin vähän leipää. Tulin kotiin kello kuusi.\nTiistai 5.3.\nAamulla olin koulussa. Illalla kävin ensin kirjastossa. Kirjastossa oli Aino. Sitten menin kotiin, ja kotona söin leipää. Join vettä ja luin kirjaa. Olin kotona koko illan.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "library"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The Tuesday entry puts the library before going home. Monday is a separate entry.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "library",
+              "text": "Kävi kirjastossa"
+            },
+            {
+              "id": "shop",
+              "text": "Kävi kaupassa"
+            },
+            {
+              "id": "eat",
+              "text": "Söi kotona"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-past.tell-a-short-sequence.guide-a-visit",
+          "lessonId": "lesson.fi-ext-past.tell-a-short-sequence",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided_construction",
+          "prompt": "Build a sentence about visiting the library.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Kävin kirjastossa aamulla."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "With kävin, kirjastossa is the visited place.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "tokens": [
+            {
+              "id": "part-1",
+              "text": "Kävin"
+            },
+            {
+              "id": "part-2",
+              "text": "kirjastossa"
+            },
+            {
+              "id": "part-3",
+              "text": "aamulla."
+            }
+          ],
+          "sequences": [
+            [
+              "part-1",
+              "part-2",
+              "part-3"
+            ]
+          ]
+        },
+        {
+          "id": "ex.fi-ext-past.tell-a-short-sequence.write-the-new-sequence",
+          "lessonId": "lesson.fi-ext-past.tell-a-short-sequence",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write two short lines in Finnish.",
+          "stimulus": null,
+          "hint": "Put one complete sentence on each line.",
+          "accepted": [
+            "Ensin ostin teetä.\nSitten söin koulussa leipää."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The two lines give the facts in the requested order.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "cue": {
+            "language": "en",
+            "text": "First you bought tea. Then you ate bread at school."
+          },
+          "lineKeys": [
+            [
+              "Ensin ostin teetä.",
+              "Minä ostin ensin teetä.",
+              "Ostin ensin teetä.",
+              "Ensin minä ostin teetä."
+            ],
+            [
+              "Sitten söin koulussa leipää.",
+              "Sitten söin leipää koulussa.",
+              "Sitten minä söin leipää koulussa.",
+              "Koulussa söin sitten leipää."
+            ]
+          ],
+          "lineCount": 2,
+          "lineEvidence": [
+            {
+              "ensin ostin teetä": {
+                "Line 1 meaning": "demonstrated"
+              },
+              "minä ostin ensin teetä": {
+                "Line 1 meaning": "demonstrated"
+              },
+              "ostin ensin teetä": {
+                "Line 1 meaning": "demonstrated"
+              },
+              "ensin minä ostin teetä": {
+                "Line 1 meaning": "demonstrated"
+              }
+            },
+            {
+              "sitten söin koulussa leipää": {
+                "Line 2 meaning": "demonstrated"
+              },
+              "sitten söin leipää koulussa": {
+                "Line 2 meaning": "demonstrated"
+              },
+              "sitten minä söin leipää koulussa": {
+                "Line 2 meaning": "demonstrated"
+              },
+              "koulussa söin sitten leipää": {
+                "Line 2 meaning": "demonstrated"
+              }
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-past.tell-a-short-sequence.write-a-past-food-form",
+          "lessonId": "lesson.fi-ext-past.tell-a-short-sequence",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write a short update in Finnish.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Join teetä.",
+            "Minä join teetä."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Join is the first-person past of juoda in this frame.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "Juon teetä.": "The action fits. Change the verb to the past form."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "I drank tea."
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You linked two past events and distinguished a visit from the direction of travel."
+      }
+    },
+    {
+      "id": "lesson.fi-ext-past.fill-in-a-past-report",
+      "revision": 1,
+      "title": "Tell what someone else did",
+      "objective": "Keep the right speaker, date and action when you relay someone else’s news.",
+      "minutes": [
+        15,
+        15
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-past.tell-a-short-sequence"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-past.fill-in-a-past-report.third-person-and-reading",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "vocab.elokuva-elokuva",
+              "kind": "example",
+              "text": "elokuva",
+              "translation": "film in an event title"
+            },
+            {
+              "id": "vocab.kuva-kuva",
+              "kind": "example",
+              "text": "kuva",
+              "translation": "picture in a report caption"
+            },
+            {
+              "id": "vocab.tapahtua-tapahtua",
+              "kind": "example",
+              "text": "tapahtua",
+              "translation": "happen in a dated report"
+            },
+            {
+              "id": "vocab.tapahtua-tapahtui",
+              "kind": "example",
+              "text": "tapahtui",
+              "translation": "happened"
+            },
+            {
+              "id": "vocab.levätä-levätä",
+              "kind": "example",
+              "text": "levätä",
+              "translation": "rest, with a supplied past form"
+            },
+            {
+              "id": "vocab.levätä-lepäsin",
+              "kind": "example",
+              "text": "lepäsin",
+              "translation": "I rested"
+            },
+            {
+              "id": "vocab.olla-oli",
+              "kind": "example",
+              "text": "oli",
+              "translation": "third singular was"
+            },
+            {
+              "id": "vocab.menna-meni",
+              "kind": "example",
+              "text": "meni",
+              "translation": "third singular went"
+            },
+            {
+              "id": "vocab.tulla-tuli",
+              "kind": "example",
+              "text": "tuli",
+              "translation": "third singular came"
+            }
+          ],
+          "linked": [
+            "vocab.elokuva",
+            "vocab.kuva",
+            "vocab.tapahtua",
+            "vocab.levätä",
+            "vocab.olla",
+            "vocab.menna",
+            "vocab.tulla"
+          ],
+          "encounters": [
+            "vocab.elokuva",
+            "vocab.kuva",
+            "vocab.tapahtua",
+            "vocab.levätä",
+            "vocab.olla",
+            "vocab.menna",
+            "vocab.tulla"
+          ]
+        },
+        {
+          "id": "step.fi-ext-past.fill-in-a-past-report.relay-a-dated-note",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "speaker",
+              "kind": "text",
+              "text": "When you pass on a message, the original writer’s minä becomes the named actor in your report. Keep the date fixed. In this lesson use just oli, meni and tuli with a name."
+            },
+            {
+              "id": "speaker-example",
+              "kind": "example",
+              "text": "Olin koulussa.",
+              "translation": "I was at school."
+            },
+            {
+              "id": "named-person",
+              "kind": "example",
+              "text": "Mira oli kirjastossa.",
+              "translation": "Mira was at the library."
+            },
+            {
+              "id": "arrival",
+              "kind": "example",
+              "text": "Mira tuli kotiin kello kuusi.",
+              "translation": "Mira came home at six."
+            }
+          ],
+          "linked": [
+            "grammar.fi-ext-past.third-person-past"
+          ],
+          "encounters": [
+            "grammar.fi-ext-past.third-person-past"
+          ]
+        },
+        {
+          "id": "step.fi-ext-past.fill-in-a-past-report.compare-diary-actors",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-past.fill-in-a-past-report.compare-diary-actors"
+        },
+        {
+          "id": "step.fi-ext-past.fill-in-a-past-report.guide-a-new-actor",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-past.fill-in-a-past-report.guide-a-new-actor"
+        },
+        {
+          "id": "step.fi-ext-past.fill-in-a-past-report.relay-the-new-report",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-past.fill-in-a-past-report.relay-the-new-report"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-past.fill-in-a-past-report.compare-diary-actors",
+          "lessonId": "lesson.fi-ext-past.fill-in-a-past-report",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Who went to school on Sunday?",
+          "stimulus": "Mira, la 5.10. — Elokuva\nEnsin olin kaupassa. Sitten menin elokuvaan kello neljä. Tulin kotiin illalla. Kuva on täällä. Sunnuntaina olin kotona.\nNoor, su 6.10. — Mitä tapahtui?\nLauantaina lepäsin kotona, mutta sunnuntaina menin kouluun kello kymmenen. Aino oli siellä jo aamulla. Mira oli kotona. Tulin koulusta kotiin kello kaksi. Join kotona teetä ja söin omenan.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "noor"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Noor wrote that she went to school on Sunday. Mira was at home.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "mira",
+              "text": "Mira"
+            },
+            {
+              "id": "noor",
+              "text": "Noor"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-past.fill-in-a-past-report.guide-a-new-actor",
+          "lessonId": "lesson.fi-ext-past.fill-in-a-past-report",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided_construction",
+          "prompt": "Relay the first-person message as a report about Kim.",
+          "stimulus": "Kim: Menin asemalle.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Kim meni asemalle."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "With Kim as the actor, use meni.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "tokens": [
+            {
+              "id": "part-1",
+              "text": "Kim"
+            },
+            {
+              "id": "part-2",
+              "text": "meni"
+            },
+            {
+              "id": "part-3",
+              "text": "asemalle."
+            }
+          ],
+          "sequences": [
+            [
+              "part-1",
+              "part-2",
+              "part-3"
+            ]
+          ]
+        },
+        {
+          "id": "ex.fi-ext-past.fill-in-a-past-report.relay-the-new-report",
+          "lessonId": "lesson.fi-ext-past.fill-in-a-past-report",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write a short update in Finnish.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Maanantaina Olli tuli kotiin kello seitsemän.",
+            "Olli tuli maanantaina kotiin kello seitsemän.",
+            "Olli tuli kotiin maanantaina kello 7.",
+            "Maanantaina Olli tuli kello 7 kotiin."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The update identifies Olli and keeps the original day and time.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "Maanantaina Olli tulin kotiin kello seitsemän.": "Use the third-person form with Olli."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "On Monday, Olli came home at seven."
+          },
+          "dimensionsByAnswer": {
+            "maanantaina olli tuli kotiin kello seitsemän": {
+              "Actor": "demonstrated",
+              "Time": "demonstrated",
+              "Event": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "olli tuli maanantaina kotiin kello seitsemän": {
+              "Actor": "demonstrated",
+              "Time": "demonstrated",
+              "Event": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "olli tuli kotiin maanantaina kello 7": {
+              "Actor": "demonstrated",
+              "Time": "demonstrated",
+              "Event": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "maanantaina olli tuli kello 7 kotiin": {
+              "Actor": "demonstrated",
+              "Time": "demonstrated",
+              "Event": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "maanantaina olli tulin kotiin kello seitsemän": {
+              "Actor": "demonstrated",
+              "Time": "demonstrated",
+              "Event": "demonstrated",
+              "Past form": "difficulty"
+            },
+            "maanantaina mira tuli kotiin kello seitsemän": {
+              "Time": "demonstrated",
+              "Event": "demonstrated",
+              "Past form": "demonstrated",
+              "Actor": "difficulty"
+            }
+          }
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You used the name and a third-person past form to report someone else’s event."
+      }
+    },
+    {
+      "id": "lesson.fi-ext-past.say-what-did-not-happen",
+      "revision": 1,
+      "title": "Say what did not happen",
+      "objective": "Correct a past claim and add one detail that did happen.",
+      "minutes": [
+        15,
+        15
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-past.fill-in-a-past-report"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-past.say-what-did-not-happen.negative-past",
+          "kind": "vocabulary_intro",
+          "required": true,
+          "blocks": [
+            {
+              "id": "forms",
+              "kind": "heading",
+              "text": "Words and forms in this lesson"
+            },
+            {
+              "id": "vocab.unohtaa-unohtaa",
+              "kind": "example",
+              "text": "unohtaa",
+              "translation": "forget a task in a short update"
+            },
+            {
+              "id": "vocab.unohtaa-unohdin",
+              "kind": "example",
+              "text": "unohdin",
+              "translation": "I forgot"
+            },
+            {
+              "id": "vocab.soittaa-soittaa",
+              "kind": "example",
+              "text": "soittaa",
+              "translation": "call someone by phone in a report"
+            },
+            {
+              "id": "vocab.soittaa-soitti",
+              "kind": "example",
+              "text": "soitti",
+              "translation": "called"
+            },
+            {
+              "id": "vocab.menna-en-mennyt",
+              "kind": "example",
+              "text": "en mennyt",
+              "translation": "I did not go"
+            },
+            {
+              "id": "vocab.olla-en-ollut",
+              "kind": "example",
+              "text": "en ollut",
+              "translation": "I was not"
+            },
+            {
+              "id": "vocab.käydä-en-käynyt",
+              "kind": "example",
+              "text": "en käynyt",
+              "translation": "I did not visit"
+            }
+          ],
+          "linked": [
+            "vocab.unohtaa",
+            "vocab.soittaa",
+            "vocab.menna",
+            "vocab.olla",
+            "vocab.käydä"
+          ],
+          "encounters": [
+            "vocab.unohtaa",
+            "vocab.soittaa",
+            "vocab.menna",
+            "vocab.olla",
+            "vocab.käydä"
+          ]
+        },
+        {
+          "id": "step.fi-ext-past.say-what-did-not-happen.past-or-present-negative",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "three-groups",
+              "kind": "text",
+              "text": "Compare menin with en mennyt, olin with en ollut and kävin with en käynyt. Present en mene and past en mennyt both begin with en. The second word shows the difference."
+            },
+            {
+              "id": "negative-go",
+              "kind": "example",
+              "text": "En mennyt kauppaan.",
+              "translation": "I didn’t go to the shop."
+            },
+            {
+              "id": "negative-be",
+              "kind": "example",
+              "text": "En ollut kotona aamulla.",
+              "translation": "I wasn’t at home in the morning."
+            },
+            {
+              "id": "negative-visit",
+              "kind": "example",
+              "text": "En käynyt asemalla.",
+              "translation": "I didn’t go to the station for a visit."
+            },
+            {
+              "id": "forgot",
+              "kind": "example",
+              "text": "Unohdin.",
+              "translation": "I forgot."
+            }
+          ],
+          "linked": [
+            "grammar.fi-ext-past.negative-past"
+          ],
+          "encounters": [
+            "grammar.fi-ext-past.negative-past"
+          ]
+        },
+        {
+          "id": "step.fi-ext-past.say-what-did-not-happen.read-the-correction",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-past.say-what-did-not-happen.read-the-correction"
+        },
+        {
+          "id": "step.fi-ext-past.say-what-did-not-happen.guide-a-negative-visit",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-past.say-what-did-not-happen.guide-a-negative-visit"
+        },
+        {
+          "id": "step.fi-ext-past.say-what-did-not-happen.write-a-two-part-correction",
+          "kind": "exercise",
+          "required": true,
+          "exerciseId": "ex.fi-ext-past.say-what-did-not-happen.write-a-two-part-correction"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-past.say-what-did-not-happen.read-the-correction",
+          "lessonId": "lesson.fi-ext-past.say-what-did-not-happen",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "What did Aino do after going to the library?",
+          "stimulus": "Olli, 18.00: Hei Aino! Mira soitti. Minulla on viesti, jossa lukee, että eilen olit asemalla aamulla ja menit kauppaan illalla. Muistanko oikein?\nAino, 18.05: Moi! En ollut aamulla asemalla. Olin kotona kello kymmeneen. Sitten kävin kirjastossa. Unohdin kaupan. En mennyt kauppaan, vaan menin kirjastosta suoraan kotiin. Olin kotona jo kello viisi. Puhutaanko huomenna?",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "home"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Aino corrects the shop claim and reports going home after the library.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "shop",
+              "text": "Meni kauppaan"
+            },
+            {
+              "id": "station",
+              "text": "Meni asemalle"
+            },
+            {
+              "id": "home",
+              "text": "Meni kotiin"
+            }
+          ]
+        },
+        {
+          "id": "ex.fi-ext-past.say-what-did-not-happen.guide-a-negative-visit",
+          "lessonId": "lesson.fi-ext-past.say-what-did-not-happen",
+          "kind": "token_build",
+          "intent": "grammar",
+          "demand": "guided_construction",
+          "prompt": "Change the visit to a past negative.",
+          "stimulus": "Kävin kirjastossa.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "En käynyt kirjastossa."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "Keep the same visited-place form after en käynyt.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "tokens": [
+            {
+              "id": "part-1",
+              "text": "En"
+            },
+            {
+              "id": "part-2",
+              "text": "käynyt"
+            },
+            {
+              "id": "part-3",
+              "text": "kirjastossa."
+            }
+          ],
+          "sequences": [
+            [
+              "part-1",
+              "part-2",
+              "part-3"
+            ]
+          ]
+        },
+        {
+          "id": "ex.fi-ext-past.say-what-did-not-happen.write-a-two-part-correction",
+          "lessonId": "lesson.fi-ext-past.say-what-did-not-happen",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write two short lines in Finnish.",
+          "stimulus": null,
+          "hint": "Put one complete sentence on each line.",
+          "accepted": [
+            "En mennyt eilen kirjastoon.\nOlin asemalla."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The first line corrects the claim. The second says where you were.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {}
+          },
+          "cue": {
+            "language": "en",
+            "text": "Yesterday you did not go to the library. You were at the station."
+          },
+          "lineKeys": [
+            [
+              "En mennyt eilen kirjastoon.",
+              "Eilen en mennyt kirjastoon.",
+              "Minä en mennyt eilen kirjastoon.",
+              "En mennyt kirjastoon eilen."
+            ],
+            [
+              "Olin asemalla.",
+              "Minä olin asemalla.",
+              "Olin eilen asemalla.",
+              "Eilen olin asemalla."
+            ]
+          ],
+          "lineCount": 2,
+          "lineEvidence": [
+            {
+              "en mennyt eilen kirjastoon": {
+                "Line 1 meaning": "demonstrated"
+              },
+              "eilen en mennyt kirjastoon": {
+                "Line 1 meaning": "demonstrated"
+              },
+              "minä en mennyt eilen kirjastoon": {
+                "Line 1 meaning": "demonstrated"
+              },
+              "en mennyt kirjastoon eilen": {
+                "Line 1 meaning": "demonstrated"
+              }
+            },
+            {
+              "olin asemalla": {
+                "Line 2 meaning": "demonstrated"
+              },
+              "minä olin asemalla": {
+                "Line 2 meaning": "demonstrated"
+              },
+              "olin eilen asemalla": {
+                "Line 2 meaning": "demonstrated"
+              },
+              "eilen olin asemalla": {
+                "Line 2 meaning": "demonstrated"
+              }
+            }
+          ]
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You separated a negative correction from an affirmative past detail."
+      }
+    },
+    {
+      "id": "lesson.fi-ext-past.send-a-weekend-report",
+      "revision": 1,
+      "title": "Send a short weekend report",
+      "objective": "Find a dated event, write a separate past fact and correct a fresh claim.",
+      "minutes": [
+        16,
+        16
+      ],
+      "availability": "playable",
+      "prerequisites": [
+        "lesson.fi-ext-past.say-what-did-not-happen"
+      ],
+      "steps": [
+        {
+          "id": "step.fi-ext-past.send-a-weekend-report.before-the-checkpoint",
+          "kind": "grammar_explanation",
+          "required": true,
+          "blocks": [
+            {
+              "id": "scope",
+              "kind": "text",
+              "text": "Read the date and the verb together. Each new card asks about a separate event. For the correction, write what did not happen."
+            },
+            {
+              "id": "retrieval",
+              "kind": "example",
+              "text": "Kävin viikonloppuna kaupassa.",
+              "translation": "I went to the shop at the weekend."
+            },
+            {
+              "id": "negative-retrieval",
+              "kind": "example",
+              "text": "En ollut kotona aamulla.",
+              "translation": "I wasn’t at home in the morning."
+            }
+          ],
+          "linked": [],
+          "encounters": []
+        },
+        {
+          "id": "step.fi-ext-past.send-a-weekend-report.checkpoint",
+          "kind": "checkpoint",
+          "required": true,
+          "heading": "Weekend report",
+          "instruction": "Read the entries. Then write two separate short replies using the new facts.",
+          "linked": [],
+          "children": [
+            "ex.fi-ext-past.send-a-weekend-report.primary.locate",
+            "ex.fi-ext-past.send-a-weekend-report.primary.report",
+            "ex.fi-ext-past.send-a-weekend-report.primary.correct"
+          ],
+          "parallel": [
+            "ex.fi-ext-past.send-a-weekend-report.parallel.locate",
+            "ex.fi-ext-past.send-a-weekend-report.parallel.report",
+            "ex.fi-ext-past.send-a-weekend-report.parallel.correct"
+          ],
+          "routes": {
+            "primary": {
+              "id": "fi-past-primary",
+              "label": "First scenario"
+            },
+            "parallel": {
+              "id": "fi-past-parallel",
+              "label": "Alternative scenario"
+            },
+            "alternateInPractice": true
+          }
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ex.fi-ext-past.send-a-weekend-report.primary.locate",
+          "lessonId": "lesson.fi-ext-past.send-a-weekend-report",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Where did Mira go on Thursday?",
+          "stimulus": "Torstai 12.9. — Mira, 18.00\nAamulla olin kotona. Iltapäivällä menin kirjastoon. Kävin siellä kello kaksi ja tulin kotiin ennen neljää.\nLauantai 14.9. — Mira, 17.00\nTänään menin kauppaan kello kolme. Aino oli siellä. Tulin sieltä suoraan kotiin. Huomenna olen taas kotona ja voin puhua illalla.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "library"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You found the destination in the requested dated entry.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "shop": "That destination is in Saturday’s note. Go back to the requested weekday."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "shop",
+              "text": "Kauppaan"
+            },
+            {
+              "id": "library",
+              "text": "Kirjastoon"
+            }
+          ],
+          "capability": "locate"
+        },
+        {
+          "id": "ex.fi-ext-past.send-a-weekend-report.primary.report",
+          "lessonId": "lesson.fi-ext-past.send-a-weekend-report",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write a short update in Finnish.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Tiistaina ostin kahvia.",
+            "Ostin kahvia tiistaina.",
+            "Minä ostin tiistaina kahvia.",
+            "Ostin tiistaina kahvia.",
+            "Tiistaina minä ostin kahvia."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The message gives the past action and the right weekday.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "Tiistaina ostan kahvia.": "The event and day fit. Put the verb in the past."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "On Tuesday you bought coffee."
+          },
+          "dimensionsByAnswer": {
+            "tiistaina ostin kahvia": {
+              "Event": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "ostin kahvia tiistaina": {
+              "Event": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "minä ostin tiistaina kahvia": {
+              "Event": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "ostin tiistaina kahvia": {
+              "Event": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "tiistaina minä ostin kahvia": {
+              "Event": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "tiistaina ostan kahvia": {
+              "Event": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "difficulty"
+            },
+            "keskiviikkona ostin kahvia": {
+              "Event": "demonstrated",
+              "Past form": "demonstrated",
+              "Time": "difficulty"
+            },
+            "tiistaina ostin maitoa": {
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Event": "difficulty"
+            }
+          },
+          "capability": "report"
+        },
+        {
+          "id": "ex.fi-ext-past.send-a-weekend-report.primary.correct",
+          "lessonId": "lesson.fi-ext-past.send-a-weekend-report",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Correct the new claim in Finnish.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "En mennyt eilen kouluun.",
+            "Eilen en mennyt kouluun.",
+            "Minä en mennyt eilen kouluun.",
+            "En mennyt kouluun eilen."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The correction keeps the time, the destination and the negative past.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "En mene eilen kouluun.": "The correction is negative. Use the taught past group after en."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "Yesterday you did not go to school."
+          },
+          "dimensionsByAnswer": {
+            "en mennyt eilen kouluun": {
+              "Polarity": "demonstrated",
+              "Destination": "demonstrated",
+              "Negative past": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "eilen en mennyt kouluun": {
+              "Polarity": "demonstrated",
+              "Destination": "demonstrated",
+              "Negative past": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "minä en mennyt eilen kouluun": {
+              "Polarity": "demonstrated",
+              "Destination": "demonstrated",
+              "Negative past": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en mennyt kouluun eilen": {
+              "Polarity": "demonstrated",
+              "Destination": "demonstrated",
+              "Negative past": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en mennyt eilen kirjastoon": {
+              "Polarity": "demonstrated",
+              "Negative past": "demonstrated",
+              "Time": "demonstrated",
+              "Destination": "difficulty"
+            },
+            "eilen en mennyt kirjastoon": {
+              "Polarity": "demonstrated",
+              "Negative past": "demonstrated",
+              "Time": "demonstrated",
+              "Destination": "difficulty"
+            },
+            "en mene eilen kouluun": {
+              "Polarity": "demonstrated",
+              "Destination": "demonstrated",
+              "Time": "demonstrated",
+              "Negative past": "difficulty"
+            },
+            "menin eilen kouluun": {
+              "Destination": "demonstrated",
+              "Time": "demonstrated",
+              "Polarity": "difficulty",
+              "Negative past": "difficulty"
+            },
+            "en mennyt kouluun": {
+              "Polarity": "demonstrated",
+              "Destination": "demonstrated",
+              "Negative past": "demonstrated"
+            }
+          },
+          "capability": "correct"
+        },
+        {
+          "id": "ex.fi-ext-past.send-a-weekend-report.parallel.locate",
+          "lessonId": "lesson.fi-ext-past.send-a-weekend-report",
+          "kind": "multiple_choice",
+          "intent": "recognition",
+          "demand": "recognition",
+          "prompt": "Where did Olli go in the afternoon on Wednesday?",
+          "stimulus": "Keskiviikko 6.11. — Olli, 18.00\nAamulla olin koulussa. Iltapäivällä menin kauppaan. Kävin siellä kello kolme ja tulin kotiin ennen viittä.\nLauantai 9.11. — Olli, 17.00\nTänään menin kirjastoon kello kaksi. Noor oli siellä. Menin sieltä suoraan kotiin. Huomenna olen kotona ja voin auttaa, jos tarvitset apua.",
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "shop"
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "You found the destination in the requested dated entry.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {
+              "library": "That destination is in Saturday’s note. Go back to the requested weekday."
+            },
+            "near": {}
+          },
+          "choices": [
+            {
+              "id": "shop",
+              "text": "Kauppaan"
+            },
+            {
+              "id": "library",
+              "text": "Kirjastoon"
+            }
+          ],
+          "capability": "locate"
+        },
+        {
+          "id": "ex.fi-ext-past.send-a-weekend-report.parallel.report",
+          "lessonId": "lesson.fi-ext-past.send-a-weekend-report",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Write a short update in Finnish.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "Perjantaina join teetä.",
+            "Join teetä perjantaina.",
+            "Minä join perjantaina teetä.",
+            "Join perjantaina teetä.",
+            "Perjantaina minä join teetä."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The message gives the past action and the right weekday.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "Perjantaina juon teetä.": "The event and day fit. Put the verb in the past."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "On Friday you drank tea."
+          },
+          "dimensionsByAnswer": {
+            "perjantaina join teetä": {
+              "Event": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "join teetä perjantaina": {
+              "Event": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "minä join perjantaina teetä": {
+              "Event": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "join perjantaina teetä": {
+              "Event": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "perjantaina minä join teetä": {
+              "Event": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "demonstrated"
+            },
+            "perjantaina juon teetä": {
+              "Event": "demonstrated",
+              "Time": "demonstrated",
+              "Past form": "difficulty"
+            },
+            "torstaina join teetä": {
+              "Event": "demonstrated",
+              "Past form": "demonstrated",
+              "Time": "difficulty"
+            },
+            "perjantaina join kahvia": {
+              "Time": "demonstrated",
+              "Past form": "demonstrated",
+              "Event": "difficulty"
+            }
+          },
+          "capability": "report"
+        },
+        {
+          "id": "ex.fi-ext-past.send-a-weekend-report.parallel.correct",
+          "lessonId": "lesson.fi-ext-past.send-a-weekend-report",
+          "kind": "text_input",
+          "intent": "recall",
+          "demand": "independent production",
+          "prompt": "Correct the new claim in Finnish.",
+          "stimulus": null,
+          "hint": "Think about the details that the task asks you to keep.",
+          "accepted": [
+            "En mennyt eilen kauppaan.",
+            "Eilen en mennyt kauppaan.",
+            "Minä en mennyt eilen kauppaan.",
+            "En mennyt kauppaan eilen."
+          ],
+          "linked": [],
+          "scored": [],
+          "reviewCandidate": false,
+          "feedback": {
+            "correct": "The correction keeps the time, the destination and the negative past.",
+            "notSure": "Read the model and compare it with the task.",
+            "other": "This answer is outside the checked alternatives. Compare it with the model.",
+            "specific": {},
+            "near": {
+              "En mene eilen kauppaan.": "The correction is negative. Use the taught past group after en."
+            }
+          },
+          "cue": {
+            "language": "en",
+            "text": "Yesterday you did not go to the shop."
+          },
+          "dimensionsByAnswer": {
+            "en mennyt eilen kauppaan": {
+              "Polarity": "demonstrated",
+              "Destination": "demonstrated",
+              "Negative past": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "eilen en mennyt kauppaan": {
+              "Polarity": "demonstrated",
+              "Destination": "demonstrated",
+              "Negative past": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "minä en mennyt eilen kauppaan": {
+              "Polarity": "demonstrated",
+              "Destination": "demonstrated",
+              "Negative past": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en mennyt kauppaan eilen": {
+              "Polarity": "demonstrated",
+              "Destination": "demonstrated",
+              "Negative past": "demonstrated",
+              "Time": "demonstrated"
+            },
+            "en mennyt eilen kouluun": {
+              "Polarity": "demonstrated",
+              "Negative past": "demonstrated",
+              "Time": "demonstrated",
+              "Destination": "difficulty"
+            },
+            "eilen en mennyt kouluun": {
+              "Polarity": "demonstrated",
+              "Negative past": "demonstrated",
+              "Time": "demonstrated",
+              "Destination": "difficulty"
+            },
+            "en mene eilen kauppaan": {
+              "Polarity": "demonstrated",
+              "Destination": "demonstrated",
+              "Time": "demonstrated",
+              "Negative past": "difficulty"
+            },
+            "menin eilen kauppaan": {
+              "Destination": "demonstrated",
+              "Time": "demonstrated",
+              "Polarity": "difficulty",
+              "Negative past": "difficulty"
+            },
+            "en mennyt kauppaan": {
+              "Polarity": "demonstrated",
+              "Destination": "demonstrated",
+              "Negative past": "demonstrated"
+            }
+          },
+          "capability": "correct"
+        }
+      ],
+      "completion": {
+        "require": "acknowledge_required_steps_and_responses",
+        "notSureCounts": true,
+        "body": "You wrote and corrected facts about past events."
+      }
+    }
+  ],
+  "participation": {},
+  "reviewBank": [],
+  "completion": {
+    "heading": "Unit complete",
+    "body": "You can read and write a short account of a past event.",
+    "practice": "Practise the other scenario"
+  }
+}
