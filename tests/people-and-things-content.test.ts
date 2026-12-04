@@ -29,13 +29,13 @@ function field(record: string, name: string) {
 it('keeps both Hello packages intact and orders stages, units, lessons and recovery revisions', () => {
   const fi = courseLessons('fi'),
     sv = courseLessons('sv');
-  expect(courseUnits('fi').map((u) => u.unitId)).toEqual(['unit.hello', content.unitId, 'unit.everyday-actions', 'unit.where-are-you', 'unit.food-and-quantities', 'unit.daily-life', 'unit.people-and-descriptions', 'unit.getting-around', 'unit.fi-ext-verbs', 'unit.fi-ext-housing', 'unit.fi-ext-shopping', 'unit.fi-ext-dates', 'unit.fi-ext-past', 'unit.fi-ext-visits']);
+  expect(courseUnits('fi').map((u) => u.unitId)).toEqual(['unit.hello', content.unitId, 'unit.everyday-actions', 'unit.where-are-you', 'unit.food-and-quantities', 'unit.daily-life', 'unit.people-and-descriptions', 'unit.getting-around', 'unit.fi-ext-verbs', 'unit.fi-ext-housing', 'unit.fi-ext-shopping', 'unit.fi-ext-dates', 'unit.fi-ext-past', 'unit.fi-ext-visits', 'unit.fi-ext-work', 'unit.fi-ext-arrangements']);
   expect(courseUnits('sv').map((u) => u.unitId)).toEqual([
     'unit.first-meetings',
     'unit.personal-profiles', 'unit.belongings', 'unit.daily-timetable', 'unit.cafe-and-market', 'unit.leisure-plans', 'unit.finished-events', 'unit.people-close-to-me', 'unit.then-and-now', 'unit.choosing-goods', 'unit.sharing-experiences', 'unit.weather-and-dates', 'unit.transport-choices', 'unit.route-changes', 'unit.public-notices', 'unit.keeping-in-touch', 'unit.food-preferences', 'unit.restaurant-requests', 'unit.working-day', 'unit.work-history', 'unit.shared-occasions', 'unit.invitation-replies', 'unit.small-talk', 'unit.study-and-work-plans',
   ]);
   expect([fi.length, sv.length, packageRevision('fi'), packageRevision('sv')]).toEqual([
-    76, 124, 12, 17,
+    86, 124, 13, 17,
   ]);
   for (const lessons of [fi, sv]) {
     lessons.forEach((u, i) => {

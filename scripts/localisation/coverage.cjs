@@ -146,6 +146,7 @@ function coverage() {
       swedishExtension: Object.keys(json('src/i18n/course/extension/keeping-in-touch.json').report).length,
       swedishA2: propertyNames('src/i18n/confidence-report.ts', 'tasks').length,
       finnishFoundations: Object.keys(json('src/i18n/course/finnish/report.json')).length,
+      finnishExtension: json('src/i18n/course/finnish/extension/report.json').samples.length,
     },
     contextualReview: {
       total: admissions.length,

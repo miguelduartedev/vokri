@@ -7,7 +7,7 @@ const stageInventory = {
   extension: { units: 7, lessons: 34 },
   confidence: { units: 8, lessons: 44 },
   finnish: { units: 8, lessons: 46 },
-  finnishExtension: { units: 6, lessons: 30 },
+  finnishExtension: { units: 8, lessons: 40 },
 };
 
 function checkStageLocalisation(stage, root = path.resolve(__dirname, '../..'), units = []) {

@@ -136,6 +136,7 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
   const activeLesson = attempt?.status === 'active';
   const extension = extensionStages[language];
   const extensionExit = extension.assessment?.exit;
+  const finnishExtensionComplete = language === 'fi' && store.course.extensionComplete(language);
   const foundationsComplete = store.course.foundationsComplete(language);
   const confidenceComplete = store.course.confidenceComplete(language);
   const stageLabel = confidenceComplete ? t('course.a2FoundationsComplete')
@@ -211,6 +212,13 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
           <ActionRow title={t('course.viewFoundationsSummary')} onPress={() => run(() => open('home', finalFoundationsLesson(language).lesson.id))} />
           {confidenceComplete && extensionExit && <ActionRow title={t('course.viewExtensionSummary')} onPress={() => run(() => open('home', extensionExit.lessonId))} />}
           {confidenceComplete && <ActionRow title={t('course.viewConfidenceSummary')} onPress={() => run(() => open('home', confidenceExit.lessonId))} />}
+        </Surface>
+      )}
+      {finnishExtensionComplete && extensionExit && (
+        <Surface>
+          <Type variant="label">{t('course.finnishExtensionName')}</Type>
+          <Type>{t('course.stageComplete')}</Type>
+          <ActionRow title={t('course.viewExtensionSummary')} onPress={() => run(() => open('home', extensionExit.lessonId))} />
         </Surface>
       )}
       <TodaysLearning />

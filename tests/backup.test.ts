@@ -2399,3 +2399,35 @@ it('round-trips an active Finnish Extension checkpoint with its original Swedish
     draft: 'Voin auttaa',
   });
 }, 45_000);
+
+it('round-trips the Finnish Extension inquiry without exposing its reply or advancing the first sitting', async () => {
+  const { db, store: { course } } = await learningConnection();
+  const exit = 'lesson.fi-ext-arrangements.complete-an-everyday-arrangement';
+  for (const { lesson } of courseLessons('fi')) {
+    if (lesson.id === exit) break;
+    walkLesson(course, course.begin('fi', lesson.id));
+  }
+  const attempt = walkLesson(course, course.begin('fi', exit, { counterpart: 'sv' }), ({ checkpoint }) =>
+    checkpoint.stepId === 'step.fi-ext-arrangements.exit.ask' && checkpoint.child === 0);
+  course.act(attempt, { type: 'submit', raw: 'Missä tavataan?' });
+  const pending = course.current('fi', exit)!;
+  const before = inventory(db, courseTables);
+  const output = await createBackup(prefs());
+  expect(output.header).toMatchObject({ version: 5, databaseVersion: 9, courseRevisions: { fi: 13 } });
+  const candidate = (await pick(output.file.uri))!;
+  await freshTarget(null);
+  await restoreBackup(candidate, prefs());
+
+  const restored = await learningConnection();
+  expect(inventory(restored.db, courseTables)).toEqual(before);
+  const active = restored.store.course.begin('fi', exit, { counterpart: 'en' });
+  expect(active).toEqual(pending);
+  expect(active.checkpoint).toMatchObject({ pending: true, disclosed: [], foundationsCounterpart: 'finnish-extension-sv-v1' });
+  const lesson = courseLessons('fi').at(-1)!.lesson;
+  expect(exerciseAt(lesson, active.checkpoint.stepId, active.checkpoint.child, active.checkpoint.variant)?.stimulus).toBeNull();
+  restored.store.course.act(active, { type: 'continue' });
+  const { checkpoint } = restored.store.course.current('fi', exit)!;
+  expect(exerciseAt(lesson, checkpoint.stepId, checkpoint.child, checkpoint.variant)?.stimulus).toBe('Odotan oven vieressä.');
+  expect(restored.store.course.extensionComplete('fi')).toBe(false);
+  expect(restored.store.course.foundationsReport('fi')).toHaveLength(8);
+}, 45_000);

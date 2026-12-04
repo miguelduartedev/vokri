@@ -5,37 +5,15 @@ import arrangements from '@/content/course/fi-ext-arrangements.json';
 import workCopy from '@/i18n/course/finnish/extension/fi-ext-work.json';
 import arrangementsCopy from '@/i18n/course/finnish/extension/fi-ext-arrangements.json';
 import report from '@/i18n/course/finnish/extension/report.json';
-import { courseLessons, introductionForms, openingUnit } from '@/domain/course';
+import { courseLessons, courseUnits, introductionForms, packageRevision } from '@/domain/course';
 import { writingSampleStatus } from '@/domain/course/foundations';
 import { checkpointSchema, enterStep, evaluate, exerciseAt, normalizeResponse } from '@/domain/course/interaction';
-import { unitSchema, validateUnit, type CourseUnit } from '@/domain/course/schema';
+import { validateUnit } from '@/domain/course/schema';
 
 const packages = [work, arrangements];
 const overlays = [workCopy, arrangementsCopy];
-const opening = openingUnit('fi');
-const vocabulary = new Map(
-  courseLessons('fi').flatMap((unit) => unit.vocabulary).map((word) => [word.wordId, word]),
-);
-
-// Reuse actual shipped prerequisites and vocabulary. These authoring checks validate
-// the new packages directly so the runtime registry can wait for V15B.3.
-const units = packages.flatMap((pkg) => {
-  const extensions: Partial<Record<string, CourseUnit['vocabulary'][number]['teachingForms']>> =
-    pkg.teachingFormExtensions as typeof extensions;
-  const reused = pkg.reuseVocabulary.map((id) => {
-    const word = vocabulary.get(id);
-    if (!word) throw Error('Unresolved prior Finnish vocabulary: ' + id);
-    return { ...word, teachingForms: [...(word.teachingForms ?? []), ...(extensions[id] ?? [])] };
-  });
-  const definitions = [...pkg.vocabulary, ...reused];
-  const lessons = pkg.lessons.map((lesson) => unitSchema.parse({
-    ...opening, ...pkg, vocabulary: definitions,
-    source: { ...pkg.source, contentRevision: lesson.revision },
-    lesson: { ...lesson, normalization: opening.lesson.normalization, participation: opening.lesson.participation },
-  }));
-  for (const word of lessons[0].vocabulary) vocabulary.set(word.wordId, word);
-  return lessons;
-});
+const units = courseLessons('fi').filter(({ unitId }) =>
+  packages.some((pkg) => pkg.unitId === unitId));
 
 const ledger = parse(readFileSync('docs/curriculum/vocabulary/finnish_a1_extension_vocabulary_occurrences.csv'), {
   columns: true,
@@ -58,6 +36,14 @@ function bilingual(copy: Bilingual | undefined) {
 }
 
 it('validates ten lesson packages, all stable prerequisite IDs and the exact reserved form identities', () => {
+  const fi = courseLessons('fi');
+  expect([courseUnits('fi').length, fi.length, packageRevision('fi'), courseLessons('sv').length]).toEqual([16,86,13,124]);
+  expect(fi.filter(({ stageId }) => stageId === 'stage.a1-everyday')).toHaveLength(40);
+  const reached = fi.flatMap((unit) => unit.lesson.steps.flatMap((step) => introductionForms(unit, step)))
+    .filter(({ target }) => target.startsWith('vocab.'));
+  const ids = new Set(reached.map(({ target }) => target));
+  const productive = new Set(reached.filter(({ role }) => role === 'production').map(({ target }) => target));
+  expect([ids.size, productive.size, ids.size - productive.size]).toEqual([337,230,107]);
   expect(units.map(({ lesson }) => lesson.id)).toEqual([
     'read-a-shift-board', 'ask-who-it-is-for', 'say-who-it-is-from', 'write-a-shift-message', 'settle-a-shift-change',
     'read-an-errand-notice', 'choose-the-object-form', 'send-an-update', 'check-a-handoff', 'complete-an-everyday-arrangement',
@@ -235,6 +221,7 @@ it('reserves private comparison for writing and an independently answered handof
     const ex = lesson.exercises.find((e) => e.kind === 'text_input' && e.selfCheck)!;
     expect(ex.stimulus).toBeNull();
     expect(ex.prompt).not.toContain(ex.accepted[0]);
+    expect(() => evaluate(lesson, ex, 1, ex.id, null, false)).toThrow();
     const draft = evaluate(lesson, ex, 1, ex.id, 'Oma viestini.', false);
     expect(draft).toMatchObject({ classification: 'unresolved', observations: [], model: ex.accepted[0] });
     expect(draft.capability).toBeUndefined();
@@ -252,9 +239,7 @@ it('resolves all eleven multilingual report samples to both routes and real revi
   ]);
   bilingual(report.heading);
   bilingual(report.scope);
-  const authorised = new Set([...courseLessons('fi').map(({ lesson }) => lesson.id),
-    ...units.map(({ lesson }) => lesson.id), 'lesson.fi-ext-past.say-what-happened',
-    'lesson.fi-ext-visits.find-place-by-landmark', 'lesson.fi-ext-visits.offer-another-plan']);
+  const authorised = new Set(courseLessons('fi').map(({ lesson }) => lesson.id));
   for (const sample of report.samples) {
     bilingual(sample.task);
     expect(authorised).toContain(sample.revisitLessonId);
