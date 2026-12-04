@@ -631,7 +631,7 @@ it.each([false, true])(
     expect(output.header).toMatchObject({
       version: 5,
       databaseVersion: 9,
-      courseRevisions: { fi: 10, sv: packageRevision('sv') },
+      courseRevisions: { fi: packageRevision('fi'), sv: packageRevision('sv') },
     });
     const current = (await pick(output.file.uri))!;
     // Opening-only V03 snapshots carry a revision-2 envelope and original v1 cursors.
@@ -1084,7 +1084,7 @@ it.each([
     expect(output.header).toMatchObject({
       version: 5,
       databaseVersion: 9,
-      courseRevisions: { sv: packageRevision('sv'), fi: 10 },
+      courseRevisions: { sv: packageRevision('sv'), fi: packageRevision('fi') },
     });
     let candidate = (await pick(output.file.uri))!;
     if (output.header.version !== 5) throw Error('Expected current envelope');
@@ -2385,7 +2385,7 @@ it('round-trips an active Finnish Extension checkpoint with its original Swedish
   const current = course.current('fi', target)!;
   const before = inventory(db, [...cardsTables, ...courseTables]);
   const backup = await createBackup(prefs());
-  expect(backup.header).toMatchObject({ version: 5, databaseVersion: 9, courseRevisions: { fi: 10 } });
+  expect(backup.header).toMatchObject({ version: 5, databaseVersion: 9, courseRevisions: { fi: packageRevision('fi') } });
   const candidate = (await pick(backup.file.uri))!;
   await freshTarget(null);
   await restoreBackup(candidate, prefs());

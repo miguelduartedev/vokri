@@ -153,7 +153,7 @@ def encode(path, by_lesson, prerequisite):
                           completion=dict(require="acknowledge_required_steps_and_responses",
                                           notSureCounts=True, body=completion["body"]))
             package["lessons"].append(lesson)
-            lesson_copy = dict(title=copy(local), completion=overlay["completion"]["body"], blocks={}, exercises={})
+            lesson_copy = dict(title=copy(local), completion=overlay["completion"]["body"], blocks={}, exercises={}, checkpoints={})
             overlay["lessons"][lesson_id] = lesson_copy
             prerequisite, route, checkpoint = lesson_id, None, None
             ledger = {row["lemma"]: row for row in by_lesson.get(number, [])}
@@ -323,7 +323,7 @@ def main():
         by_lesson.setdefault(row["lesson"], []).append(row)
     prerequisite = "lesson.fi-ext-housing.check-the-key-collection"
     for filename in MANUSCRIPTS:
-        canonical, local, prerequisite = encode(DOCS / "authoring" / filename, by_lesson, prerequisite)
+        canonical, local, prerequisite = encode(DOCS / "authoring/finnish-extension" / filename, by_lesson, prerequisite)
         name = canonical["unitId"].removeprefix("unit.") + ".json"
         for directory, data in [("src/content/course", canonical),
                                 ("src/i18n/course/finnish/extension", local)]:

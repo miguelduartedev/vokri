@@ -1,6 +1,6 @@
 # Finnish A1 Extension Units 11–12 · Coverage and QA
 
-Phase A uses the merged V15A contract and local reference-resolution fixtures. The package files are authoring outputs until V15B.1 merges and the production manifest appends them.
+Phase A authored the unit files against V15A. Phase B registered both packages and overlays with the merged V15B.1 runtime.
 
 ## Unit 11 · Shopping and belongings
 
@@ -39,9 +39,9 @@ Phase A uses the merged V15A contract and local reference-resolution fixtures. T
 - All examples and scenarios were written for Vokri. Unit and checkpoint source facts stay Finnish in every App Language. Both counterpart languages carry the same time, date, garment and item facts for the eligible writing cues.
 - Date spelling is intentionally bounded to the taught forms and common legible clock notation. Requests accept keyed variations. Free writing outside those bounds remains unverified. Independent bilingual review and actual learner pacing remain open editorial checks.
 
-## Phase B acceptance after V15B.1 merges
+## Registered-runtime acceptance
 
-1. Run the exact package/schema validation with the new Finnish variants, and check 11.1 unlocks after `lesson.fi-ext-housing.check-the-key-collection`. Confirm Unit 12 follows Unit 11 and Unit 13 remains unavailable.
-2. Count the introductions cumulatively from the shipped base and confirm 271 IDs, including 190 productive and 81 receptive only. Check the four promotions against the earlier package forms and retain all Swedish identities and completion evidence.
-3. Exercise both checkpoint variants in the registered runtime. Save a draft and pending outcome, switch App Language and counterpart, terminate and reopen in a disposable simulator profile. Verify the frozen Swedish cue, the 11.4 reply boundary, the original sitting after alternate practice and historical English and SQLite v9 backup restoration.
-4. Run the complete local workflow and both production exports. Verify the final application has 66 Finnish and 124 Swedish lessons, with the three presentation locales.
+1. The schema accepted both packages and all four variants. Unit 11 unlocks after `lesson.fi-ext-housing.check-the-key-collection`. Unit 12 follows Unit 11, and Unit 13 remains unavailable.
+2. Runtime totals reconcile to 271 lexical identities, including 190 productive and 81 receptive only. All four earlier recognition roles and the added forms resolve in introduction order.
+3. Registered-runtime tests passed for route, draft, pending feedback and scoped evidence recovery. They verified that alternate practice preserves the original receipt and that 11.4 discloses the reply after acknowledgement. Readback on a dedicated simulator confirmed the saved Swedish cue marker and active appointment draft after relaunch. In-lesson visual acceptance remains limited by the simulator interaction controls.
+4. Production Hermes bundle inspection found 66 Finnish and 124 Swedish lesson IDs and both full catalogues.

@@ -1,89 +1,38 @@
-import { readFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { parse } from 'csv-parse/sync';
-import { courseLessons, introductionForms, openingUnit } from '@/domain/course';
-import { checkpointVariant, exerciseSchema, unitSchema, validateUnit, type CourseUnit } from '@/domain/course/schema';
-import { enterStep, evaluate, exerciseAt, nextPracticeRoute, type Checkpoint } from '@/domain/course/interaction';
-import { authoredPresentation, authoredUnits } from '@/i18n/authored-course';
+import { inspectCourse } from '@/backup/course-validation';
+import { inspectDatabase, schemaObjects } from '@/backup/validation';
+import { courseLessons, courseUnits, introductionForms, packageRevision, resolveLesson } from '@/domain/course';
+import { validateUnit } from '@/domain/course/schema';
+import { counterpartCueSets, enterStep, evaluate, exerciseAt, nextPracticeRoute } from '@/domain/course/interaction';
+import { authoredPresentation } from '@/i18n/authored-course';
 import { getVocabularyItem } from '@/domain/vocabulary/registry';
-import shopping from '@/content/course/fi-ext-shopping.json';
-import dates from '@/content/course/fi-ext-dates.json';
-import shoppingCopy from '@/i18n/course/finnish/extension/fi-ext-shopping.json';
-import datesCopy from '@/i18n/course/finnish/extension/fi-ext-dates.json';
+import { migrateLearning } from '@/learning/database';
+import { LearningStore } from '@/learning/store';
+import { cardsTables, inventory, walkLesson } from './course-fixture';
+import { testDatabase } from './learning-db';
 
-const registry = { [shopping.unitId]: shoppingCopy, [dates.unitId]: datesCopy };
-const previous = Object.fromEntries(Object.keys(registry).map((id) => [id, authoredUnits[id]]));
-beforeAll(() => Object.assign(authoredUnits, registry));
-afterAll(() => {
-  for (const [id, value] of Object.entries(previous)) {
-    if (value) Reflect.set(authoredUnits, id, value);
-    else Reflect.deleteProperty(authoredUnits, id);
-  }
-});
-
-const normal = openingUnit('fi').lesson;
-const foundation = courseLessons('fi').filter((unit) => unit.stageId === 'stage.a1-foundations');
-const priorWords = foundation.flatMap((unit) => unit.vocabulary);
-const extensions = [shopping, dates];
-const manifests = extensions.flatMap((pkg) =>
-  pkg.lessons.map((raw) => ({
-    ...pkg,
-    stageTitle: 'A1 Extension — Everyday Finnish',
-    foundationsUnits: 8,
-    laterLessonTitles: [],
-    source: { ...pkg.source, contentRevision: raw.revision },
-    vocabulary: [
-      ...pkg.vocabulary,
-      ...pkg.reuseVocabulary.map((wordId) => {
-        const word = priorWords.find((item) => item.wordId === wordId);
-        if (!word) throw Error('Unknown Foundations word: ' + wordId);
-        const forms = (pkg.teachingFormExtensions as Record<string, typeof word.teachingForms>)[wordId];
-        return { ...word, teachingForms: [...(word.teachingForms ?? []), ...(forms ?? [])] };
-      }),
-    ],
-    lesson: {
-      ...raw,
-      normalization: normal.normalization,
-      participation: normal.participation,
-      exercises: raw.exercises.map((exercise) => exerciseSchema.parse(exercise)),
-    },
-  })),
-);
-
-// The unregistered authoring fixture carries route strings reserved by V15A.
-// When the B.1 contract lands, use the actual stage and variant validation here.
-const variantReady = checkpointVariant.safeParse('fi-shopping-primary').success;
-const lessons = manifests.map((unit) => {
-  if (variantReady) {
-    const candidate = unitSchema.parse(unit);
-    validateUnit(candidate);
-    return candidate;
-  }
-  const fixture = unitSchema.parse({
-    ...unit,
-    stageId: 'stage.a1-foundations',
-    lesson: {
-      ...unit.lesson,
-      steps: unit.lesson.steps.map((step) =>
-        'routes' in step && step.routes ? {
-          ...step, routes: {
-            ...step.routes,
-            primary: { ...step.routes.primary, id: 'listing-primary' },
-            parallel: { ...step.routes.parallel, id: 'listing-parallel' },
-          },
-        } : step,
-      ),
-    },
-  });
-  validateUnit(fixture);
-  return { ...fixture, stageId: 'stage.a1-everyday',
-    lesson: { ...fixture.lesson, steps: unit.lesson.steps as CourseUnit['lesson']['steps'] } } as CourseUnit;
-});
+const fi = courseLessons('fi');
+const units = new Set(['unit.fi-ext-shopping', 'unit.fi-ext-dates']);
+const lessons = fi.filter(({ unitId }) => units.has(unitId));
 
 const ledger = parse(readFileSync('docs/curriculum/vocabulary/finnish_a1_extension_vocabulary_occurrences.csv'), {
   columns: true,
 }) as { lessonId: string; wordId: string; lesson: string; role: string; forms: string }[];
 
 it('encodes the ten reserved IDs, prerequisite edges, exact vocabulary forms and 140 minutes', () => {
+  expect(courseUnits('fi')).toHaveLength(12);
+  expect(fi).toHaveLength(66);
+  expect(courseLessons('sv')).toHaveLength(124);
+  expect(packageRevision('fi')).toBe(11);
+  const lexical = fi.flatMap((unit) => unit.lesson.steps.flatMap((step) => introductionForms(unit, step)))
+    .filter(({ target }) => target.startsWith('vocab.'));
+  const targets = new Set(lexical.map(({ target }) => target));
+  const productive = new Set(lexical.filter(({ role }) => role === 'production').map(({ target }) => target));
+  expect([targets.size, productive.size, targets.size - productive.size]).toEqual([271, 190, 81]);
+  expect(() => resolveLesson('fi', 'lesson.fi-ext-past.say-what-happened')).toThrow();
   const allocations = ledger.filter(({ lesson }) => /^(11|12)\./u.test(lesson));
   const distinct = <T>(values: T[]) => [...new Set(values)];
   expect(lessons.map(({ lesson }) => lesson.id)).toEqual(distinct(allocations.map(({ lessonId }) => lessonId))
@@ -98,6 +47,7 @@ it('encodes the ten reserved IDs, prerequisite edges, exact vocabulary forms and
   expect(allocations.filter(({ role }) => role === 'M').map(({ wordId }) => wordId))
     .toEqual(['vocab.kuitti', 'vocab.tunti', 'vocab.minuutti', 'vocab.myohassa']);
   for (const unit of lessons) {
+    validateUnit(unit);
     const expected = allocations.filter(({ lessonId }) => lessonId === unit.lesson.id).flatMap(({ wordId, role, forms }) => {
       expect(getVocabularyItem({ languageId: 'fi', wordId })).toBeDefined();
       return forms.split(' | ').map((form) => ({ target: wordId, form, role: role === 'R' ? 'recognition' : 'production' }));
@@ -117,7 +67,7 @@ function routeFixture(suffix: string, parallel: boolean) {
     primary: step.routes.primary.id,
     parallel: step.routes.parallel.id,
   };
-  const variant = variants[parallel ? 'parallel' : 'primary'] as Checkpoint['variant'];
+  const variant = variants[parallel ? 'parallel' : 'primary'];
   const route = [0, 1, 2].map((turn) => exerciseAt(unit.lesson, step.id, turn, variant)!);
   const score = (turn: number, raw: string | null, assisted = false, dimensions: string[] = []) =>
     evaluate(unit.lesson, route[turn], 1, route[turn].id, raw, assisted, false, dimensions);
@@ -237,5 +187,88 @@ it('covers every stable teaching and exercise field, with Swedish-only replaceme
         }
       }
     }
+  }
+});
+
+it('unlocks both registered units and recovers saved Swedish writing, feedback and original receipts', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'vokri-fi-shopping-dates-'));
+  const file = join(dir, 'course.db');
+  let db = testDatabase(file);
+  const reopen = () => {
+    db.closeSync();
+    db = testDatabase(file);
+    return new LearningStore(db, () => true).course;
+  };
+
+  try {
+    migrateLearning(db);
+    let { course } = new LearningStore(db, () => true);
+    const cards = inventory(db, cardsTables);
+    const first = lessons[0].lesson.id;
+    expect(() => course.begin('fi', first)).toThrow('Complete the preceding lesson first.');
+    const earlier = fi.slice(0, fi.findIndex(({ lesson }) => lesson.id === first));
+    for (const unit of earlier) walkLesson(course, course.begin('fi', unit.lesson.id));
+    const foundations = course.foundationsReport('fi');
+    expect(foundations).toHaveLength(8);
+
+    for (const unit of lessons) {
+      const { lesson } = unit;
+      expect(course.recommended('fi').lesson.id).toBe(lesson.id);
+      const lessonAttempt = course.begin('fi', lesson.id, { counterpart: 'sv' });
+      expect(lessonAttempt.checkpoint.foundationsCounterpart).toBe('finnish-extension-sv-v1');
+      const final = lesson.id.endsWith('make-a-shop-choice') || lesson.id.endsWith('choose-an-appointment');
+      const fitting = lesson.id.endsWith('write-an-order');
+      if (!final && !fitting) {
+        walkLesson(course, lessonAttempt);
+        continue;
+      }
+
+      const atWriting = walkLesson(course, lessonAttempt, ({ checkpoint }) =>
+        final ? checkpoint.variant !== undefined && checkpoint.child === 1
+          : checkpoint.stepId.endsWith('.shop-reply') && checkpoint.child === 0);
+      const active = atWriting.checkpoint;
+      const ex = exerciseAt(lesson, active.stepId, active.child, active.variant)!;
+      course.draft(atWriting, ex.accepted[0]);
+      const drafted = course.current('fi', lesson.id)!;
+      course = reopen();
+      expect(course.begin('fi', lesson.id, { counterpart: 'en' })).toEqual(drafted);
+      if (ex.cue) {
+        const frozen = counterpartCueSets[drafted.checkpoint.foundationsCounterpart!].counterpart;
+        expect(authoredPresentation(unit, 'fi', 'en')!.exercise(ex.id, frozen)?.cue?.locale).toBe('sv');
+      }
+      course.act(drafted, { type: 'submit', raw: ex.accepted[0] });
+      const pending = course.current('fi', lesson.id)!;
+      course = reopen();
+      expect(course.current('fi', lesson.id)).toEqual(pending);
+      if (fitting) {
+        expect(pending.checkpoint.child).toBe(0);
+        expect(ex.stimulus).toBeNull();
+        course.act(pending, { type: 'continue' });
+        const afterFeedback = course.current('fi', lesson.id)!;
+        expect(afterFeedback.checkpoint.child).toBe(1);
+        expect(exerciseAt(lesson, active.stepId, 1)?.stimulus).toContain('Tule huomenna');
+        walkLesson(course, afterFeedback);
+        continue;
+      }
+
+      walkLesson(course, pending);
+      const original = inventory(db, ['course_completions']);
+      const practice = course.begin('fi', lesson.id, { practice: true });
+      expect(practice.checkpoint.variant).toBe(lesson.id.includes('shopping') ? 'fi-shopping-parallel' : 'fi-dates-parallel');
+      expect(practice.checkpoint.foundationsCounterpart).toBeUndefined();
+      walkLesson(course, practice, () => false, true);
+      expect(inventory(db, ['course_completions'])).toEqual(original);
+    }
+
+    expect(course.completed('fi').size).toBe(66);
+    expect(course.extensionComplete('fi')).toBe(false);
+    expect(course.extensionReport('fi')).toEqual([]);
+    expect(course.foundationsReport('fi')).toEqual(foundations);
+    expect(inventory(db, cardsTables)).toEqual(cards);
+    inspectDatabase(db, schemaObjects(db));
+    inspectCourse(db);
+  } finally {
+    db.closeSync();
+    rmSync(dir, { recursive: true, force: true });
   }
 });

@@ -204,6 +204,7 @@
           }
         }
       },
+      "checkpoints": {},
       "objective": {
         "sv": "Jämför vädret på två platser och hitta en tid för en aktivitet utomhus.",
         "fi": "Vertaile kahden paikan säätä ja valitse aika ulkona olemiseen."
@@ -387,6 +388,7 @@
           }
         }
       },
+      "checkpoints": {},
       "objective": {
         "sv": "Hitta ett datum som passar och skriv det med siffror enligt finsk praxis.",
         "fi": "Etsi sopiva päivä ja kirjoita päivämäärä suomalaisessa numeromuodossa."
@@ -619,6 +621,7 @@
           }
         }
       },
+      "checkpoints": {},
       "objective": {
         "sv": "Föreslå en tid och skriv ett datum enligt ett av de två övade mönstren.",
         "fi": "Ehdota aikaa ja kirjoita päivämäärä toisella kahdesta harjoitellusta tavasta."
@@ -817,6 +820,7 @@
           }
         }
       },
+      "checkpoints": {},
       "objective": {
         "sv": "Läs start- och sluttider och föreslå sedan en annan tid utifrån ett villkor.",
         "fi": "Lue alkamis- ja päättymisajat ja ehdota toista aikaa annetun ehdon mukaan."
@@ -1057,10 +1061,6 @@
           }
         }
       },
-      "objective": {
-        "sv": "Använd prognosen, tidslängden och sluttiden för att välja en tid. Skriv sedan ett förslag och ett nytt datum.",
-        "fi": "Valitse sopiva aika sään, keston ja takarajan perusteella. Kirjoita sitten ehdotus ja erillinen päivämäärä."
-      },
       "checkpoints": {
         "step.fi-ext-dates.dates-checkpoint": {
           "heading": {
@@ -1082,6 +1082,10 @@
             }
           }
         }
+      },
+      "objective": {
+        "sv": "Använd prognosen, tidslängden och sluttiden för att välja en tid. Skriv sedan ett förslag och ett nytt datum.",
+        "fi": "Valitse sopiva aika sään, keston ja takarajan perusteella. Kirjoita sitten ehdotus ja erillinen päivämäärä."
       }
     }
   },

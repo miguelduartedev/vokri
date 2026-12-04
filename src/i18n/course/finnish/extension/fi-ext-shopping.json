@@ -127,6 +127,7 @@
           }
         }
       },
+      "checkpoints": {},
       "objective": {
         "sv": "Hitta plagget som stämmer med kundens önskemål om färg, storlek och pris.",
         "fi": "Valitse vaate, jonka väri, koko ja hinta sopivat asiakkaalle."
@@ -300,6 +301,7 @@
           }
         }
       },
+      "checkpoints": {},
       "objective": {
         "sv": "Skilj ett antal från ett besked om en känd grupp varor.",
         "fi": "Erota lukumäärä viestistä, joka koskee tiettyjä tuotteita."
@@ -459,6 +461,7 @@
           }
         }
       },
+      "checkpoints": {},
       "objective": {
         "sv": "Jämför tre etiketter med en given budget och ange ett pris.",
         "fi": "Vertaile kolmea tuotelappua annetulla budjetilla ja kerro yhden vaatteen hinta."
@@ -652,6 +655,18 @@
           }
         }
       },
+      "checkpoints": {
+        "step.fi-ext-shopping.shop-reply": {
+          "heading": {
+            "sv": "Fråga om en beställning eller ett byte",
+            "fi": "Kysy tilauksesta tai vaihdosta"
+          },
+          "instruction": {
+            "sv": "Läs butikens svar när du har ställt din fråga.",
+            "fi": "Lue kaupan vastaus, kun olet esittänyt kysymyksesi."
+          }
+        }
+      },
       "objective": {
         "sv": "Använd en kort finsk fråga för att be att få prova eller byta ett plagg.",
         "fi": "Pyydä lyhyellä suomenkielisellä kysymyksellä lupaa sovittaa tai vaihtaa vaate."
@@ -678,18 +693,6 @@
           },
           "[\"vocab.kuitti\",\"kuitti\",\"receipt\"]": {
             "sv": "kvitto"
-          }
-        }
-      },
-      "checkpoints": {
-        "step.fi-ext-shopping.shop-reply": {
-          "heading": {
-            "sv": "Fråga om en beställning eller ett byte",
-            "fi": "Kysy tilauksesta tai vaihdosta"
-          },
-          "instruction": {
-            "sv": "Läs butikens svar när du har ställt din fråga.",
-            "fi": "Lue kaupan vastaus, kun olet esittänyt kysymyksesi."
           }
         }
       }
@@ -872,10 +875,6 @@
           }
         }
       },
-      "objective": {
-        "sv": "Välj rätt storlek inom budgeten, be att få prova plagget och skriv ett separat lagerbesked.",
-        "fi": "Valitse budjettiin sopiva koko, kysy sovittamisesta ja kirjoita erillinen ilmaus saatavuudesta."
-      },
       "checkpoints": {
         "step.fi-ext-shopping.shopping-checkpoint": {
           "heading": {
@@ -917,6 +916,10 @@
             }
           }
         }
+      },
+      "objective": {
+        "sv": "Välj rätt storlek inom budgeten, be att få prova plagget och skriv ett separat lagerbesked.",
+        "fi": "Valitse budjettiin sopiva koko, kysy sovittamisesta ja kirjoita erillinen ilmaus saatavuudesta."
       }
     }
   },
