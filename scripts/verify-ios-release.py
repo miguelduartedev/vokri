@@ -31,7 +31,7 @@ def embedded_assets(app, root):
         print(f'{lang["languageId"]}: checked {len(rows)} embedded vocabulary IDs')
 
     curriculum = root / "src/content/course"
-    for language, expected_count in (("fi", 46), ("sv", 124)):
+    for language, expected_count in (("fi", 86), ("sv", 124)):
         lesson_ids = []
         for source in sorted(curriculum.glob(language + "-*.json")):
             package = json.loads(source.read_text())
@@ -42,6 +42,16 @@ def embedded_assets(app, root):
             require(any(key.encode(enc) in bundle for enc in ("utf-8", "utf-16le")),
                     "missing authored lesson " + key)
         print(f"{language}: checked {len(lesson_ids)} embedded lesson IDs")
+
+    reports = root / "src/i18n/course/finnish"
+    foundations = json.loads((reports / "report.json").read_text())
+    extension = json.loads((reports / "extension/report.json").read_text())
+    require(len(foundations) == 8 and len(extension["samples"]) == 11, "unexpected Finnish report inventory")
+    for labels in [*foundations.values(), extension["heading"], *(row["task"] for row in extension["samples"])]:
+        for label in labels.values():
+            require(any(label.encode(enc) in bundle for enc in ("utf-8", "utf-16le")),
+                    "missing localised Finnish report label " + label)
+    print("Checked Finnish Foundations and Extension report resources")
 
     sources = list((root / "assets/icons").glob("*.svg"))
     sounds = root / "assets/sounds"
