@@ -1,3 +1,4 @@
+import { Dimensions } from 'react-native';
 import { fireEvent, render, screen } from '@testing-library/react-native';
 import { educationalBlockSchema, grammarEnrichment } from '@/domain/course/grammar-enrichment';
 import { EducationalBlocks } from '@/ui/grammar';
@@ -79,10 +80,10 @@ it('supports variable form counts and preserves spaces and highlighting in compl
 
 it('uses actual container width and falls back to stacking on narrow layouts', async () => {
   await render(<EducationalBlocks blocks={[gradation, location]} language="fi" />);
-  const target = screen.getByTestId('grammar-transformation');
-  for (const width of [272, 327, 342, 382]) {
-    await fireEvent(target, 'layout', { nativeEvent: { layout: { width, height: 100, x: 0, y: 0 } } });
-    expect(screen.getByTestId('grammar-transformation-forms')).toHaveStyle({ flexDirection: width >= 280 ? 'row' : 'column' });
+  const fontScale = Math.max(1, Dimensions.get('window').fontScale || 1);
+  for (const width of [272, 327, 342, 382, 272 * fontScale, 342 * fontScale]) {
+    await fireEvent(screen.getByTestId('grammar-transformation'), 'layout', { nativeEvent: { layout: { width, height: 100, x: 0, y: 0 } } });
+    expect(screen.getByTestId('grammar-transformation-forms')).toHaveStyle({ flexDirection: width / fontScale >= 280 ? 'row' : 'column' });
     expect(screen.getByLabelText('kaupassa')).toBeOnTheScreen();
   }
   expect(screen.getByLabelText('taloon')).toBeOnTheScreen();

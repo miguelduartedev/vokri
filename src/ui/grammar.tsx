@@ -25,7 +25,7 @@ const wordStyle = { fontSize: 22, lineHeight: 28, letterSpacing: -0.5 };
 function useAvailableWidth() {
   const [width, setWidth] = useState(0);
   const { fontScale } = useWindowDimensions();
-  return { width: width / Math.max(1, fontScale), setWidth };
+  return { width: width / Math.max(1, fontScale || 1), setWidth };
 }
 
 function SegmentedForm({ form, segments, language, compact = false }: {
