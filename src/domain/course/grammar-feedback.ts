@@ -87,6 +87,23 @@ const fixtures: unknown[] = [
       ] },
     ],
   },
+  {
+    kind: 'worked', language: 'fi', exerciseId: 'ex.people-and-descriptions.people-close-to-you.negative-sister',
+    conceptId: 'grammar.people.possession-negative', model: 'Minulla ei ole siskoa.',
+    title: tr('Negative possession', 'Kielteinen omistuslause', 'Nekad ägandekonstruktion'),
+    explanation: tr('Keep the possessor and change the construction to the taught negative form.', 'Säilytä omistaja ja muuta rakenne opittuun kielteiseen muotoon.', 'Behåll ägaren och ändra konstruktionen till den inlärda nekande formen.'),
+    steps: [
+      { title: tr('Make the verb negative', 'Muuta verbi kielteiseksi', 'Gör verbet nekande'), blocks: [
+        { kind: 'text', text: tr('Minulla on becomes minulla ei ole.', 'Minulla on muuttuu muotoon minulla ei ole.', 'Minulla on blir minulla ei ole.') },
+      ] },
+      { title: tr('Choose the taught noun form', 'Valitse opittu substantiivin muoto', 'Välj den inlärda substantivformen'), blocks: [
+        { kind: 'word_transformation', original: 'sisko', result: 'siskoa', segments: [{ text: 'sisko' }, { text: 'a', emphasis: 'ending' }], originalMeaning: tr('sister', 'sisko', 'syster'), resultMeaning: tr('partitive of sister', 'sanan sisko partitiivi', 'partitiv av syster') },
+      ] },
+      { title: tr('Put the sentence together', 'Muodosta lause', 'Sätt ihop meningen'), blocks: [
+        { kind: 'example', text: 'Minulla ei ole siskoa.', translation: tr('I do not have a sister.', 'Minulla ei ole siskoa.', 'Jag har ingen syster.') },
+      ] },
+    ],
+  },
 ];
 
 function keyFor(exercise: Exercise, lesson: Lesson, raw: string) {

@@ -51,7 +51,7 @@ afterAll(() => mockDatabase?.closeSync());
 beforeEach(async () => {
   AppState.currentState = 'active';
   mockDatabase?.execSync(
-    'DELETE FROM course_completions; DELETE FROM course_encounters; DELETE FROM course_submissions; DELETE FROM lesson_attempts; DELETE FROM course_progress; DELETE FROM ratings; DELETE FROM session_cards; DELETE FROM sessions; DELETE FROM enrolments; DELETE FROM personal_entries; DELETE FROM collections;',
+    'DELETE FROM grammar_sessions; DELETE FROM course_completions; DELETE FROM course_encounters; DELETE FROM course_submissions; DELETE FROM lesson_attempts; DELETE FROM course_progress; DELETE FROM ratings; DELETE FROM session_cards; DELETE FROM sessions; DELETE FROM enrolments; DELETE FROM personal_entries; DELETE FROM collections;',
   );
   await AsyncStorage.removeItem(preferencesKey);
 });
@@ -1570,4 +1570,44 @@ it('combines grammar filters and search and returns to the same selection after 
   expect(screen.getByLabelText('Not yet introduced').props.accessibilityState.selected).toBe(true);
   expect(mockDatabase.getAllSync('SELECT * FROM course_encounters')).toEqual([]);
   expect(mockDatabase.getAllSync('SELECT * FROM course_submissions')).toEqual([]);
+});
+
+it('opens real concept practice, preserves written drafts and nested review-origin references, and resumes without replacing a session', async () => {
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify({
+    schemaVersion: 1, activeLearningLanguage: 'sv', appearance: 'light', appLocale: 'en', translationLanguage: 'en',
+  }));
+  const store = await openLearningStore();
+  const units = courseLessons('sv');
+  const end = units.findIndex((u) => u.lesson.id === 'lesson.daily-timetable.lead-with-the-time');
+  for (const { lesson } of units.slice(0, end + 1)) walkLesson(store.course, store.course.begin('sv', lesson.id));
+  await renderRouter(routes, { initialUrl: '/reference?language=sv&category=grammar&id=grammar.time-first-main-clause' });
+  await fireEvent.press(await screen.findByText('Practise this pattern'));
+  await waitFor(() => expect(screen).toHavePathname('/grammar-practice'));
+  const current = () => store.grammarReview.current('sv')!;
+  const started = current();
+  expect(started.turns).toHaveLength(2);
+  expect(screen.getByText('Check answer').parent).toBeDefined();
+  await fireEvent.changeText(screen.getByLabelText('Your answer'), 'Klockan sju hon börjar');
+  await fireEvent.press(screen.getByText('Check answer'));
+  await screen.findByText('Verb-second word order');
+  const before = current();
+  await fireEvent.press(await screen.findByLabelText('Learn more: Verb-second word order'));
+  await fireEvent.press(await screen.findByText('Compare: Subject first or time first?'));
+  await screen.findByText('Subject first or time first?');
+  await fireEvent.press(screen.getByLabelText('Back to Grammar'));
+  await fireEvent.press(await screen.findByLabelText('Back to Grammar practice'));
+  await waitFor(() => expect(screen).toHavePathname('/grammar-practice'));
+  expect(current()).toEqual(before);
+  await fireEvent.press(screen.getByText('Continue'));
+  await screen.findByLabelText('Your answer');
+  await fireEvent.changeText(screen.getByLabelText('Your answer'), 'Klockan nio');
+  await fireEvent.press(screen.getByLabelText('Grammar help'));
+  expect(current().turns[1].help).toBe('hint');
+  await fireEvent.press(screen.getByLabelText('Close'));
+  await waitFor(() => expect(screen).toHavePathname('/reference'));
+  await fireEvent.press(await screen.findByText('Resume grammar practice'));
+  await waitFor(() => expect(screen).toHavePathname('/grammar-practice'));
+  expect(current().id).toBe(started.id);
+  expect(screen.getByLabelText('Your answer').props.value).toBe('Klockan nio');
+  expect(current().turns[1].help).toBe('hint');
 });

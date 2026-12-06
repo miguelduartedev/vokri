@@ -40,6 +40,7 @@ import { contextualReceipt, gradeContextual, scopedContextualCue } from '../doma
 import { contextualRows, decodeContextual, freezeContextual, reviewStateValue } from './contextual-review';
 import { getReviewState, recordExposure, recordFirstPass } from './review-state';
 import type { LearningDatabase } from './database';
+import { GrammarReviewStore } from './grammar-review-store';
 
 export interface Collection {
   id: string;
@@ -72,6 +73,7 @@ export class LearningStore {
       (id, parts, day) => this.time.credit(id, parts, day),
     );
     this.course = new CourseStore(db, (operation) => this.commit(operation), now);
+    this.grammarReview = new GrammarReviewStore(db, (operation) => this.commit(operation), now);
     this.wordMatch = new WordMatchStore(db, (operation) => this.commit(operation), curatedAvailable);
   }
   private readonly contextualEnabled: boolean;
@@ -79,6 +81,7 @@ export class LearningStore {
   readonly time: StudyTimeStore;
   readonly tracker: StudyTracker;
   readonly course: CourseStore;
+  readonly grammarReview: GrammarReviewStore;
   readonly wordMatch: WordMatchStore;
   private listeners = new Set<() => void>();
   private revision = 0;
