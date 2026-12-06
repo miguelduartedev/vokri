@@ -36,6 +36,7 @@ const formSegment = z.strictObject({
 });
 const formComparison = z.strictObject({
   kind: z.literal('form_comparison'),
+  layout: z.literal('stacked').optional(),
   forms: z.array(z.strictObject({
     label: copy,
     form: text,
@@ -61,6 +62,7 @@ export const grammarEnrichmentSchema = z.strictObject({
   forms: z.array(text),
   relatedConceptIds: z.array(text),
   referenceBlocks: z.array(educationalBlockSchema).min(1),
+  commonMistakes: z.array(z.strictObject({ incorrect: text, correct: text, explanation: copy })).optional(),
   teaching: z.array(z.strictObject({ stepId: text, blocks: z.array(educationalBlockSchema).min(1) })),
   assistance: z.array(z.strictObject({ exerciseId: text, explanation: copy, blocks: z.array(educationalBlockSchema).optional() })),
 });
@@ -126,11 +128,14 @@ const fixtures: unknown[] = [
     terminology: tr('Inessive case', 'Inessiivi', 'Inessiv'),
     description: tr('Express being inside a place with a noun form.', 'Ilmaise paikassa olemista substantiivin muodolla.', 'Uttryck att något befinner sig på en plats med en substantivform.'),
     category: 'nouns_cases', forms: ['-ssa', '-ssä'],
-    aliases: { en: ['inessive', 'location', 'inside'], fi: ['inessiivi', 'paikka', 'sisällä'], sv: ['inessiv', 'plats', 'inuti'] },
-    relatedConceptIds: ['grammar.vowel-harmony-location', 'grammar.location-vs-destination'],
+    aliases: { en: ['inessive', 'location', 'inside', 'in the house'], fi: ['inessiivi', 'paikka', 'sisällä'], sv: ['inessiv', 'plats', 'inuti'] },
+    relatedConceptIds: ['grammar.vowel-harmony-location', 'grammar.location-vs-destination', 'grammar.fi-ext-housing.inner-triplets'],
+    commonMistakes: [{ incorrect: 'kauppassa', correct: 'kaupassa', explanation: tr('In this word, pp changes to p before -ssa.', 'Tässä sanassa pp muuttuu p:ksi ennen päätettä -ssa.', 'I det här ordet blir pp till p före -ssa.') }, { incorrect: 'kylässa', correct: 'kylässä', explanation: tr('Front-vowel harmony requires -ssä here.', 'Vokaalisointu edellyttää tässä päätettä -ssä.', 'Vokalharmonin kräver -ssä här.') }],
     referenceBlocks: [
       { kind: 'text', text: tr('The inessive often expresses being in a place. Vowel harmony determines whether the ending is -ssa or -ssä. Some nouns also change their stem.', 'Inessiivi ilmaisee usein paikassa olemista. Vokaalisointu määrää, onko pääte -ssa vai -ssä. Joidenkin substantiivien vartalo myös muuttuu.', 'Inessiv uttrycker ofta befintlighet på en plats. Vokalharmonin avgör om ändelsen är -ssa eller -ssä. Vissa substantiv ändrar också stam.') },
       house, village,
+      { kind: 'text', text: tr('Some nouns change their stem. Learn the complete inflected form.', 'Joidenkin substantiivien vartalo muuttuu. Opettele koko taivutusmuoto.', 'Vissa substantiv ändrar stam. Lär dig hela den böjda formen.') },
+      shop,
       { kind: 'example', text: 'Olen talossa.', translation: tr('I am in the house.', 'Olen talossa.', 'Jag är i huset.') },
       { kind: 'example', text: 'Asun kylässä.', translation: tr('I live in the village.', 'Asun kylässä.', 'Jag bor i byn.') },
     ],
@@ -149,6 +154,7 @@ const fixtures: unknown[] = [
     category: 'sentence_structure', forms: ['V2'],
     aliases: { en: ['word order', 'verb second', 'time-first statements', 'main clauses'], fi: ['sanajärjestys', 'päälause', 'V2'], sv: ['ordföljd', 'huvudsats', 'V2'] },
     relatedConceptIds: ['grammar.subject-first-routine', 'grammar.direct-yes-no-question', 'grammar.subject-first-negation'],
+    commonMistakes: [{ incorrect: 'Klockan sju hon börjar.', correct: 'Klockan sju börjar hon.', explanation: tr('The finite verb follows the whole opening time expression.', 'Finiittiverbi seuraa koko lauseen aloittavaa ajanilmausta.', 'Det finita verbet följer hela det inledande tidsuttrycket.') }],
     referenceBlocks: [
       { kind: 'text', text: tr('In ordinary Swedish main-clause statements, the finite verb occupies the second constituent position. A multiword time expression fills one position, not several.', 'Ruotsin tavallisessa päälauseen väitelauseessa finiittiverbi on toisella lauseenjäsenen paikalla. Monisanainen ajanilmaus täyttää yhden paikan.', 'I vanliga svenska huvudsatser som är påståenden står det finita verbet på andra satsledsplatsen. Ett tidsuttryck med flera ord upptar en plats.') },
       order,
@@ -179,7 +185,7 @@ const fixtures: unknown[] = [
     terminology: tr('Indefinite adjective agreement', 'Adjektiivin kongruenssi epämääräisessä muodossa', 'Adjektivkongruens i obestämd form'),
     description: tr('Many adjectives change with noun gender and number.', 'Monet adjektiivit muuttuvat substantiivin suvun ja luvun mukaan.', 'Många adjektiv ändras efter substantivets genus och numerus.'),
     category: 'nouns_cases', forms: ['-t', '-a'],
-    aliases: { en: ['adjective', 'agreement', 'en', 'ett', 'plural'], fi: ['adjektiivi', 'kongruenssi', 'monikko'], sv: ['adjektiv', 'kongruens', 'plural'] },
+    aliases: { en: ['adjective', 'agreement', 'adjective agreement', 'en', 'ett', 'plural'], fi: ['adjektiivi', 'kongruenssi', 'monikko'], sv: ['adjektiv', 'kongruens', 'adjektivkongruens', 'plural'] },
     relatedConceptIds: [],
     referenceBlocks: [
       { kind: 'text', text: tr('In these indefinite noun phrases, rolig goes with the en-word, roligt with the ett-word, and roliga with plural nouns. Many adjectives follow this pattern, but not all.', 'Näissä epämääräisissä substantiivilausekkeissa rolig liittyy en-sanaan, roligt ett-sanaan ja roliga monikkoon. Monet adjektiivit noudattavat tätä kaavaa, mutta eivät kaikki.', 'I dessa obestämda nominalfraser hör rolig ihop med en-ordet, roligt med ett-ordet och roliga med plural. Många adjektiv följer mönstret, men inte alla.') },
@@ -190,6 +196,24 @@ const fixtures: unknown[] = [
       { stepId: 'step.leisure-plans.describe-more-than-one', blocks: [{ kind: 'form_comparison', forms: [singularAgreement[0], pluralAgreement] }] },
     ],
     assistance: [],
+  },
+  {
+    language: 'fi', conceptId: 'grammar.numeral-singular-partitive',
+    title: tr('Counting things', 'Asioiden laskeminen', 'Att räkna saker'),
+    terminology: tr('Partitive after numbers', 'Partitiivi lukusanojen jälkeen', 'Partitiv efter räkneord'),
+    description: tr('Use a singular partitive noun in basic counting after numbers greater than one.', 'Käytä peruslaskemisessa yksikön partitiivia yhtä suurempien lukusanojen jälkeen.', 'Använd singular partitiv efter tal större än ett i grundläggande räkning.'),
+    category: 'nouns_cases', forms: ['omena', 'omenaa'],
+    aliases: { en: ['partitive', 'counting', 'numbers', 'two apples'], fi: ['partitiivi', 'lukusanat'], sv: ['partitiv', 'räkneord'] },
+    relatedConceptIds: ['grammar.partitive-food-drinks', 'grammar.quantity-plus-partitive'],
+    referenceBlocks: [
+      { kind: 'text', text: tr('In basic counting, a number greater than one normally takes a singular partitive noun. Different nouns form the partitive differently.', 'Peruslaskemisessa yhtä suuremman lukusanan jälkeen substantiivi on tavallisesti yksikön partitiivissa. Eri substantiivit muodostavat partitiivin eri tavoin.', 'Vid grundläggande räkning följs ett tal större än ett normalt av substantiv i singular partitiv. Olika substantiv bildar partitiv på olika sätt.') },
+      { kind: 'form_comparison', forms: [
+        { label: tr('One', 'Yksi', 'Ett'), form: 'yksi omena', segments: [{ text: 'yksi omena' }], translation: tr('one apple', 'yksi omena', 'ett äpple') },
+        { label: tr('Two', 'Kaksi', 'Två'), form: 'kaksi omenaa', segments: [{ text: 'kaksi omena' }, { text: 'a', emphasis: 'ending' }], translation: tr('two apples', 'kaksi omenaa', 'två äpplen') },
+      ] },
+    ],
+    commonMistakes: [{ incorrect: 'kaksi omenat', correct: 'kaksi omenaa', explanation: tr('Use the singular partitive, not the ordinary plural, in this construction.', 'Käytä tässä rakenteessa yksikön partitiivia, älä tavallista monikkoa.', 'Använd singular partitiv, inte vanlig plural, i den här konstruktionen.') }],
+    teaching: [], assistance: [],
   },
 ];
 
@@ -204,6 +228,9 @@ export function validateGrammarEnrichments(input: unknown): GrammarEnrichment[] 
     if (!conceptId.startsWith('grammar.') || !introduced.has(conceptId) || seen.has(key))
       throw Error('Invalid or duplicate grammar enrichment: ' + key);
     seen.add(key);
+    if (entry.commonMistakes?.some((m) => m.incorrect === m.correct) ||
+        (entry.commonMistakes && new Set(entry.commonMistakes.map((m) => m.incorrect)).size !== entry.commonMistakes.length))
+      throw Error('Invalid common grammar mistake: ' + key);
     if (new Set(entry.relatedConceptIds).size !== entry.relatedConceptIds.length ||
         entry.relatedConceptIds.some((id) => !id.startsWith('grammar.') || id === conceptId || !introduced.has(id)))
       throw Error('Invalid related grammar concept: ' + key);
