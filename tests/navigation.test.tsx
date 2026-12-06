@@ -1442,3 +1442,46 @@ it.each([
   expect(course.latest(current(), exerciseId)?.outcome).toMatchObject({ classification: 'accepted', assisted: true });
   expect(mockDatabase.getAllSync('SELECT id FROM lesson_attempts WHERE lessonId=?', lessonId)).toHaveLength(1);
 });
+
+it.each([
+  ['fi', 'lesson.where-are-you.saying-in', 'step.where-are-you.saying-in.inessive', 'Saying where something is'],
+  ['sv', 'lesson.daily-timetable.lead-with-the-time', 'step.daily-timetable.time-takes-one-place', 'Putting time first'],
+] as const)('renders %s explicit grammar teaching and returns from its reference without recording assistance', async (language, lessonId, stepId, title) => {
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify({
+    schemaVersion: 1, activeLearningLanguage: language, appearance: 'light', appLocale: 'en', translationLanguage: 'en',
+  }));
+  const { course } = await openLearningStore();
+  const lessons = courseLessons(language);
+  const target = lessons.findIndex((u) => u.lesson.id === lessonId);
+  expect(target).toBeGreaterThan(0);
+  for (const { lesson } of lessons.slice(0, target)) walkLesson(course, course.begin(language, lesson.id));
+  const lesson = lessons[target].lesson;
+  const attempt = walkLesson(course, course.begin(language, lessonId), ({ checkpoint }) => checkpoint.stepId === stepId);
+  const current = () => course.current(language, lessonId)!;
+  const before = current();
+  const encountersBefore = mockDatabase.getAllSync('SELECT * FROM course_encounters WHERE lessonId=?', lessonId);
+  await renderRouter(routes, { initialUrl: '/learn/' + language + '/' + lessonId });
+  await screen.findByText(title);
+  if (language === 'fi') {
+    expect(screen.getByLabelText('talossa')).toBeOnTheScreen();
+    expect(screen.getByText('Ending: ssa')).toBeOnTheScreen();
+  } else {
+    expect(screen.getAllByText('2 · Finite verb')).toHaveLength(2);
+    expect(screen.getByText('Klockan åtta')).toBeOnTheScreen();
+  }
+  expect(screen.queryByLabelText('Grammar help')).toBeNull();
+  await fireEvent.press(screen.getByLabelText('Learn more: ' + title));
+  await waitFor(() => expect(screen).toHavePathname('/reference'));
+  await fireEvent.press(screen.getByLabelText('Back to Lesson'));
+  await waitFor(() => expect(screen).toHavePathname('/learn/' + language + '/' + lessonId));
+  expect(current()).toEqual(before);
+  expect(mockDatabase.getAllSync('SELECT * FROM course_encounters WHERE lessonId=?', lessonId)).toEqual(encountersBefore);
+  await fireEvent.press(screen.getByText('Continue'));
+  await waitFor(() => expect(current().checkpoint.stepId).not.toBe(stepId));
+  expect(current().id).toBe(attempt.id);
+  expect(current().checkpoint.grammarHelp).toBeUndefined();
+  expect(current().checkpoint.acknowledged).toContain(stepId);
+  const next = walkLesson(course, current(), ({ checkpoint }) =>
+    !!exerciseAt(lesson, checkpoint.stepId, checkpoint.child, checkpoint.variant));
+  expect(next.checkpoint.grammarHelp).toBeUndefined();
+});
