@@ -25,3 +25,13 @@ Use `EducationalBlocks` from `src/ui/grammar.tsx` with validated blocks and the 
 - The component has no learning state, evaluator, persistence, network or navigation dependency. Subsequent milestones will integrate it in teaching, help, feedback, Library and review. No production preview route is added.
 
 Native visual parity and VoiceOver behavior require device verification; automated rendering tests are not a substitute for that.
+
+## Contextual help (milestone 4)
+
+The existing lesson runner exposes Grammar help on version-2 written turns only when explicit assistance is authored for that exercise. An optional blocks array uses the shared EducationalBlocks renderer; it is independently authored for the exercise, never populated automatically from the full reference. Ordinary hints remain visible in their previous location. The inessive and V2 examples use different target words/sentences from the assessed answers.
+
+The panel starts collapsed per turn. Persisting assistance succeeds before exposing help. The optional checkpoint grammarHelp marker records hint or reference (reference takes precedence). It survives collapsing, retry, navigation and restart; entering the next turn creates a fresh checkpoint. No database migration or course revision is needed. The existing evaluator's supported-evidence path is used when the marker exists; accepted answers and classifications are unchanged. Each new supported submission stores its explicit source with the existing presented JSON, preserving legacy array receipts. Backup validation replays the marker only for the relevant written turn, checks monotonic support, and retains legacy semantics when absent. Existing historical receipts and vocabulary review snapshots are untouched. Older app versions may not understand new optional fields in backups; this is forward compatibility, not a promise of downgrade compatibility.
+
+Learn more resolves the stable, language-scoped reference, saves the current draft and records reference support, then pushes the existing reference route. The mounted lesson retains its scroll and disclosure state; fallback navigation can resume a matching active attempt. Contextual reference detail renders enriched blocks; general Library presentation is unchanged until milestone 7. A reference can contain more information than the inline hint, which is why visiting it records support.
+
+No grammar help is automatically generated for unlinked or unenriched exercises. Native keyboard, scroll and assistive-technology behavior still require device verification.
