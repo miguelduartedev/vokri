@@ -2,6 +2,8 @@ import type { AppLocale } from '@/i18n/locale';
 import { authoredFeedbackFor, extensionReportLabel, foundationsReportLabel } from "@/i18n/authored-course";
 import { grammarAssistance, grammarTeaching, grammarTeachingConcepts } from '../domain/course/grammar-enrichment';
 import { EducationalBlocks } from '../ui/grammar';
+import { resolveGrammarFeedback } from '../domain/course/grammar-feedback';
+import { GrammarFeedback } from '../ui/GrammarFeedback';
 import { referenceIndex } from '../domain/course/references';
 import { grammarReferenceRoute } from '../navigation/destinations';
 import { GrammarHelp } from '../ui/GrammarHelp';
@@ -206,6 +208,7 @@ function Interaction({
     : undefined;
   const response = ex && cp.pending ? course.latest(a, ex.id) : undefined;
   const outcome = response?.outcome;
+  const grammarFeedback = ex && response && !complete ? resolveGrammarFeedback(unit.language, lesson, ex, response) : undefined;
   const authoredFeedback = ex && response && authoredFeedbackFor(unit, ex, response, i18n.locale);
   const modelPair = presentation.authored && ex?.kind === 'matching' && outcome?.pair
     ? ex.pairs.find(({ id }) => id === outcome.pair?.id) : undefined;
@@ -215,6 +218,11 @@ function Interaction({
     : outcome && ex?.kind === 'multiple_choice'
       ? authoredExercise?.choice(ex.accepted[0]) ?? outcome.model
       : outcome?.model;
+  const feedbackReference = grammarFeedback && referenceIndex(unit.language, [], new Set())
+    .some((item) => item.category === 'grammar' && item.id === grammarFeedback.conceptId);
+  const submittedText = response?.raw == null ? undefined : ex?.kind === 'multiple_choice'
+    ? (authoredExercise?.choice(response.raw) ?? ex.choices.find((c) => c.id === response.raw)?.text)
+    : response.raw;
   const purchaseBaskets = step.kind === 'checkpoint' ? step.purchaseBaskets : undefined;
   const nextBasket = Object.values(purchaseBaskets ?? {}).find((b) => b.orderExerciseId === ex?.id);
   const currentBasket = ex && purchaseBaskets?.[ex.id];
@@ -314,6 +322,16 @@ function Interaction({
     openingGrammar.current = true;
     interact();
     router.push(grammarReferenceRoute(unit.language, conceptId, lesson.id, a.id, caller));
+  }
+  function openFeedbackReference() {
+    if (!grammarFeedback || !feedbackReference || openingGrammar.current) return;
+    const current = course.current(a.languageId, a.lessonId);
+    if (!current || current.status !== 'active' || current.id !== a.id || current.sequence !== a.sequence ||
+        current.checkpoint.stepId !== step.id || !current.checkpoint.pending) return;
+    // The response is already recorded; reference reading cannot change its evidence.
+    openingGrammar.current = true;
+    interact();
+    router.push(grammarReferenceRoute(unit.language, grammarFeedback.conceptId, lesson.id, a.id, caller));
   }
   function leave() {
     if (draft !== cp.draft && !save(() => course.draft(a, draft))) return;
@@ -792,7 +810,7 @@ function Interaction({
                   )}
                 </View>
               )}
-              {ex.kind === 'multiple_choice' ? (
+              {grammarFeedback ? null : ex.kind === 'multiple_choice' ? (
                 cp.order.map((id) => {
                   const choice = ex.choices.find((c) => c.id === id)!;
                   return (
@@ -902,15 +920,23 @@ function Interaction({
                   ))}
                 </Surface>
               ) : <Surface>
-                <Type variant="section" accessibilityRole="header">
-                  {feedbackTitle(t, outcome.classification, i18n.locale === 'en' ? lesson.participation : {})}
-                </Type>
-                <Type>{emphasis(authoredFeedback ?? outcome.feedback)}</Type>
+                {grammarFeedback ? (
+                  <GrammarFeedback content={grammarFeedback} language={unit.language} submitted={submittedText}
+                    model={displayedModel ?? outcome.model}
+                    heading={feedbackTitle(t, outcome.classification, i18n.locale === 'en' ? lesson.participation : {})}
+                    existingFeedback={authoredFeedback ?? outcome.feedback}
+                    onReference={feedbackReference ? openFeedbackReference : undefined} />
+                ) : <>
+                  <Type variant="section" accessibilityRole="header">
+                    {feedbackTitle(t, outcome.classification, i18n.locale === 'en' ? lesson.participation : {})}
+                  </Type>
+                  <Type>{emphasis(authoredFeedback ?? outcome.feedback)}</Type>
+                  {outcome.classification !== 'accepted' && displayedModel &&
+                    (authoredFeedback ?? outcome.feedback) !== displayedModel && (
+                      <Type variant="section">{emphasis(displayedModel)}</Type>
+                  )}
+                </>}
                 {visibleExercise?.feedback && <Type>{visibleExercise.feedback}</Type>}
-                {outcome.classification !== 'accepted' && displayedModel &&
-                  (authoredFeedback ?? outcome.feedback) !== displayedModel && (
-                    <Type variant="section">{emphasis(displayedModel)}</Type>
-                )}
                 {outcome.classification === 'not_sure' &&
                   lesson.participation.modelAcknowledgement && (
                     <Type>{i18n.locale === 'en' ? lesson.participation.modelAcknowledgement : t('course.usedModel')}</Type>
