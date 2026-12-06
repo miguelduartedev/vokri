@@ -71,3 +71,20 @@ The immutable grammar-v1.json admission list contains 10 Finnish and 7 Swedish s
 General practice selects at most eight unique exercises round-robin across grammar targets. Concept and comparison scopes use stable IDs; a comparison can have partial coverage. Counts and available patterns are derived from admitted, eligible exercises. Unfinished grammar sessions are resumed, never replaced. Entry points inside an active lesson or review reference are hidden, while general Library/Review can safely use the separately saved session without modifying paused Cards or course attempts. Closing saves automatically because every draft/assistance/receipt change is transactional. The second answer is a supported retry, not a new exercise; completion advances only on Continue. All receipts can be read through grammarReview.receipts(language). They use the existing outcome observations rather than fabricated mastery statistics. No scheduled grammar review, vocabulary rescheduling, or course progress mutation.
 
 The initial admissions cover only five Finnish targets (inessive, numeral partitive, partitive in requests, negative possession, restricted genitive) and three Swedish targets (subject-first routines, time-first order, adjective agreement). Review reference navigation retains session ID and position through nested browsing. Reference visits before submission record support; feedback reference visits never modify recorded outcomes. Optional educational metadata is shown only when compatible with the frozen exercise; otherwise render the frozen prompt/model/feedback. Finnish worked negative-possession feedback and hints supply a production-authorised representative; the inessive worked example remains available in its course. Native device testing and complete curriculum coverage remain follow-up tasks.
+
+### Curriculum coverage inventory (milestone 8)
+
+Inventory of unique canonical `grammar.*` IDs across the shipped course manifests (not learner-specific completion). Every listed concept has an authored encounter; no grammar promotion was found in the current steps. Production roles are permission boundaries, not claims of independent mastery. The written-exercise count includes only existing lesson `text_input` and `transform` exercises with the concept explicitly scored; other exercise kinds and incidental links are excluded. Review-bank counts describe existing unit banks, not admission to optional grammar practice.
+
+| Measure | Finnish | Swedish |
+| --- | ---: | ---: |
+| Introduced grammar catalogue IDs | 67 | 57 |
+| Recognition-role IDs | 52 | 3 |
+| Production-role IDs | 15 | 54 |
+| Production-role IDs scored by written/transform lesson exercises | 9 | 21 |
+| Grammar IDs scored by existing unit review banks | 7 | 0 |
+| IDs admitted to dedicated grammar practice v1 | 5 | 3 |
+| Production-role IDs admitted to dedicated grammar practice v1 | 2 | 3 |
+| Standalone exercises admitted to dedicated grammar practice v1 | 10 | 7 |
+
+Finnish gaps for milestone 9: audit the role/assessment mismatch for early negatives, questions and the inessive; do not silently promote existing recognition-only concepts. Strengthen productive location forms, verb/person/negative patterns, partitive constructions and the 32 Extension recognition concepts. Expand contextual hints, varied examples, exact authored feedback and versioned review admissions. Swedish gaps for milestone 10: 33 production-role concepts have no explicitly scored text/transform lesson turn in the current manifests; inspect other exercise modes before authoring further written production and spaced retrieval. Both languages need broader dedicated practice admissions, not a new evaluator or manufactured mastery score. The current Finnish interior-location comparison has only admitted inessive recognition turns; Swedish word-order comparison has explicit subject-first and time-first turns. The source-lesson gate and eligibility rules remain unchanged.
