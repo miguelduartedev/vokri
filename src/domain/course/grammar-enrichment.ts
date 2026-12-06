@@ -10,10 +10,12 @@ const transformation = z.strictObject({
   original: text,
   result: text,
   segments: z.array(segment).min(1),
+  originalSegments: z.array(segment).min(1).optional(),
   originalMeaning: copy,
   resultMeaning: copy,
   stemChange: copy.optional(),
-}).refine((b) => b.segments.map((s) => s.text).join('') === b.result, 'Segments must reconstruct the result');
+}).refine((b) => b.segments.map((s) => s.text).join('') === b.result, 'Segments must reconstruct the result')
+  .refine((b) => !b.originalSegments || b.originalSegments.map((s) => s.text).join('') === b.original, 'Segments must reconstruct the original');
 const sentence = z.strictObject({
   text,
   constituents: z.array(z.strictObject({
@@ -27,8 +29,23 @@ const comparison = z.strictObject({
   kind: z.literal('sentence_comparison'),
   sentences: z.array(sentence).min(2),
 });
+// Spaces are significant in a phrase: unlike single-word segments, do not trim them.
+const formSegment = z.strictObject({
+  text: z.string().min(1),
+  emphasis: z.enum(['ending', 'stem', 'cue']).optional(),
+});
+const formComparison = z.strictObject({
+  kind: z.literal('form_comparison'),
+  forms: z.array(z.strictObject({
+    label: copy,
+    form: text,
+    segments: z.array(formSegment).min(1),
+    translation: copy,
+    note: copy.optional(),
+  }).refine((f) => f.segments.map((s) => s.text).join('') === f.form, 'Segments must reconstruct the form')).min(2),
+});
 export const educationalBlockSchema = z.union([
-  transformation, comparison,
+  transformation, comparison, formComparison,
   z.strictObject({ kind: z.literal('text'), text: copy }),
   z.strictObject({ kind: z.literal('example'), text, translation: copy }),
 ]);
