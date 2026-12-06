@@ -65,7 +65,13 @@ it.each(fixtures)('%s records scoped assistance durably and replays its explicit
     expect(() => inspectCourse(db)).toThrow();
     db.runSync('UPDATE course_submissions SET presented=? WHERE attemptId=? AND exerciseId=?', receipt.presented, start.id, exerciseId);
     course.act(current(), { type: 'continue' });
-    expect(current().checkpoint.grammarHelp).toBeUndefined();
+    // Completed attempts retain their final checkpoint for historical replay.
+    if (current().status === 'completed') {
+      expect(current().checkpoint.grammarHelp).toBe('reference');
+    } else {
+      expect(current().checkpoint.grammarHelp).toBeUndefined();
+      expect(exerciseAt(lesson, current().checkpoint.stepId, current().checkpoint.child, current().checkpoint.variant)?.id).not.toBe(exerciseId);
+    }
     inspectCourse(db);
   } finally {
     db.closeSync();
