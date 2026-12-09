@@ -17,6 +17,10 @@ export const palettes = {
     selected: '#D6EAE0',
     onSelected: '#183B35',
     focus: '#183B35',
+    grammarHighlight: '#C9D8F6',
+    onGrammarHighlight: '#183B35',
+    learningHighlight: '#F4AB77',
+    onLearningHighlight: '#183B35',
   },
   dark: {
     background: '#152723',
@@ -31,6 +35,10 @@ export const palettes = {
     selected: '#36584A',
     onSelected: '#F3F5EF',
     focus: '#D6EAE0',
+    grammarHighlight: '#364B70',
+    onGrammarHighlight: '#F3F5EF',
+    learningHighlight: '#684A36',
+    onLearningHighlight: '#F3F5EF',
   },
 };
 export function resolveMode(
