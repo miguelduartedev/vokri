@@ -42,6 +42,24 @@ export function referenceRoute(
 ) {
   return { pathname: '/reference', params: { language, category, id, from } } as const;
 }
+export function grammarReferenceRoute(language: LearningLanguage, id: string, lessonId: string, attemptId: string, caller: 'home' | 'course') {
+  return { pathname: '/reference', params: { language, category: 'grammar', id, from: 'lesson', lessonId, attemptId, caller } } as const;
+}
+export function grammarPracticeRoute(language: LearningLanguage, id: number) {
+  return { pathname: '/grammar-practice', params: { language, id: String(id) } } as const;
+}
+export type GrammarReviewOrigin = { sessionId: number; position: number };
+export function grammarReviewReferenceRoute(language: LearningLanguage, id: string, origin: GrammarReviewOrigin) {
+  return { pathname: '/reference', params: { language, category: 'grammar', id, from: 'grammar-review',
+    reviewSessionId: String(origin.sessionId), reviewPosition: String(origin.position) } } as const;
+}
+export type GrammarOrigin = { lessonId: string; attemptId: string; caller: 'home' | 'course' };
+export function grammarBrowseRoute(language: LearningLanguage, id: string, kind: 'concept' | 'comparison',
+  origin: GrammarOrigin | undefined, fromSearch: boolean, trail: readonly string[], reviewOrigin?: GrammarReviewOrigin) {
+  const parent = reviewOrigin ? grammarReviewReferenceRoute(language, id, reviewOrigin) : origin ? grammarReferenceRoute(language, id, origin.lessonId, origin.attemptId, origin.caller)
+    : referenceRoute(language, 'grammar', id, fromSearch ? 'search' : 'category');
+  return { ...parent, params: { ...parent.params, kind, trail: trail.join(',') } } as const;
+}
 export type HistoryScope = LearningLanguage | 'both';
 export function historyDetailRoute(
   scope: HistoryScope,

@@ -253,6 +253,7 @@ export async function chooseBackup() {
             summary = await inspect(dest);
             await compareRows(source, dest, version);
             for (const table of [
+              ...(version < 10 ? ['grammar_sessions'] : []),
               ...(version < 9 ? ['flashcard_snapshots'] : []),
               ...(version < 8 ? ['word_match'] : []),
               ...(version < 7 ? ['contextual_review'] : []),

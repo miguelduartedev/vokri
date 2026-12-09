@@ -1,0 +1,1059 @@
+[
+  {
+    "version": 1,
+    "language": "fi",
+    "revision": 1,
+    "normalization": {
+      "profile": "N1",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": false,
+      "preserveLetters": true
+    },
+    "exercise": {
+      "id": "ex.where-are-you.saying-in.talossa-meaning",
+      "kind": "multiple_choice",
+      "prompt": "What does talossa mean?",
+      "stimulus": "talossa",
+      "hint": null,
+      "intent": "recognition",
+      "demand": "guided recognition",
+      "linked": [
+        "vocab.talo",
+        "grammar.inessive-ssa-ssa"
+      ],
+      "scored": [
+        "grammar.inessive-ssa-ssa"
+      ],
+      "feedback": {
+        "correct": "Talossa is a taught location form: in the house.",
+        "notSure": "Talossa means in the house.",
+        "specific": {
+          "b": "Talossa tells where, not a destination toward the house.",
+          "c": "The dictionary form is talo. Talossa has the location ending."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "in the house"
+        },
+        {
+          "id": "b",
+          "text": "to the house"
+        },
+        {
+          "id": "c",
+          "text": "the house (dictionary form)"
+        }
+      ],
+      "accepted": [
+        "a"
+      ],
+      "lessonId": "lesson.where-are-you.saying-in"
+    }
+  },
+  {
+    "version": 1,
+    "language": "fi",
+    "revision": 1,
+    "normalization": {
+      "profile": "N1",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": false,
+      "preserveLetters": true
+    },
+    "exercise": {
+      "id": "ex.where-are-you.saying-in.choose-huoneessa",
+      "kind": "multiple_choice",
+      "prompt": "Which is the correct taught Finnish form meaning ‘in the room’?",
+      "stimulus": "huone → ?",
+      "hint": null,
+      "intent": "recognition",
+      "demand": "form recognition",
+      "linked": [
+        "vocab.huone",
+        "grammar.inessive-ssa-ssa"
+      ],
+      "scored": [
+        "grammar.inessive-ssa-ssa"
+      ],
+      "feedback": {
+        "correct": "Huoneessa uses the taught huonee- stem plus -ssa.",
+        "notSure": "Use huoneessa.",
+        "specific": {
+          "a": "The case form has a longer stem: huoneessa, not huonessa.",
+          "c": "This word's taught form is huoneessa, with -ssa."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "huonessa"
+        },
+        {
+          "id": "b",
+          "text": "huoneessa"
+        },
+        {
+          "id": "c",
+          "text": "huoneissä"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.where-are-you.saying-in"
+    }
+  },
+  {
+    "version": 1,
+    "language": "fi",
+    "revision": 1,
+    "normalization": {
+      "profile": "N1",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": false,
+      "preserveLetters": true
+    },
+    "exercise": {
+      "id": "ex.where-are-you.common-places.recognise-kaupassa",
+      "kind": "multiple_choice",
+      "prompt": "Which is the correct taught Finnish word form meaning ‘in the shop’?",
+      "stimulus": "kauppa → ?",
+      "hint": null,
+      "intent": "recognition",
+      "demand": "form recognition",
+      "linked": [
+        "vocab.kauppa",
+        "grammar.inessive-ssa-ssa"
+      ],
+      "scored": [
+        "grammar.inessive-ssa-ssa"
+      ],
+      "feedback": {
+        "correct": "Kaupassa means in the shop; the stem changes from kauppa.",
+        "notSure": "Use kaupassa.",
+        "specific": {
+          "a": "The correct stem gives kaupassa, not kauppassa.",
+          "c": "Kauppa is the dictionary form, not the ‘in the shop’ form."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "kauppassa"
+        },
+        {
+          "id": "b",
+          "text": "kaupassa"
+        },
+        {
+          "id": "c",
+          "text": "kauppa"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.where-are-you.common-places"
+    }
+  },
+  {
+    "version": 1,
+    "language": "fi",
+    "revision": 1,
+    "normalization": {
+      "profile": "N1",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": false,
+      "preserveLetters": true
+    },
+    "exercise": {
+      "id": "ex.where-are-you.common-places.checkpoint-in-apartment",
+      "kind": "multiple_choice",
+      "prompt": "Which taught Finnish sentence means ‘I'm in the apartment’?",
+      "stimulus": "apartment = asunto",
+      "hint": null,
+      "intent": "recognition",
+      "demand": "cumulative form recognition",
+      "linked": [
+        "vocab.asunto",
+        "grammar.inessive-ssa-ssa"
+      ],
+      "scored": [
+        "grammar.inessive-ssa-ssa"
+      ],
+      "feedback": {
+        "correct": "Olen asunnossa. is correct: asunto changes to asunno- in this form.",
+        "notSure": "Use Olen asunnossa.",
+        "specific": {
+          "a": "The form is asunnossa, not asuntossa.",
+          "c": "Asunto alone is the dictionary noun, not ‘in the apartment’."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "Olen asuntossa."
+        },
+        {
+          "id": "b",
+          "text": "Olen asunnossa."
+        },
+        {
+          "id": "c",
+          "text": "Olen asunto."
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "lessonId": "lesson.where-are-you.common-places"
+    }
+  },
+  {
+    "version": 1,
+    "language": "fi",
+    "revision": 1,
+    "normalization": {
+      "profile": "N1",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": false,
+      "preserveLetters": true
+    },
+    "exercise": {
+      "id": "ex.food-and-quantities.a-little-a-lot-two.two-apples-choice",
+      "kind": "multiple_choice",
+      "prompt": "Which form correctly means ‘two apples’ in the taught counting pattern?",
+      "stimulus": "two apples",
+      "hint": null,
+      "intent": "recognition",
+      "demand": "grammar recognition",
+      "linked": [
+        "vocab.omena",
+        "grammar.numeral-singular-partitive",
+        "vocab.kaksi"
+      ],
+      "scored": [
+        "grammar.numeral-singular-partitive"
+      ],
+      "feedback": {
+        "correct": "Kaksi omenaa is the correct taught numeral + partitive expression.",
+        "notSure": "Use kaksi omenaa.",
+        "specific": {
+          "a": "After kaksi, use the partitive omenaa, not omena.",
+          "c": "The plural omenat is not used after kaksi in this simple pattern."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "kaksi omena"
+        },
+        {
+          "id": "b",
+          "text": "kaksi omenaa"
+        },
+        {
+          "id": "c",
+          "text": "kaksi omenat"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "difficulty": "guided",
+      "lessonId": "lesson.food-and-quantities.a-little-a-lot-two"
+    }
+  },
+  {
+    "version": 1,
+    "language": "fi",
+    "revision": 1,
+    "normalization": {
+      "profile": "N1",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": false,
+      "preserveLetters": true
+    },
+    "exercise": {
+      "id": "ex.food-and-quantities.how-much.two-euros-form",
+      "kind": "multiple_choice",
+      "prompt": "Which phrase correctly means ‘two euros’?",
+      "stimulus": "A price of €2.",
+      "hint": null,
+      "intent": "recognition",
+      "demand": "guided form recognition",
+      "linked": [
+        "vocab.euro",
+        "grammar.numeral-singular-partitive"
+      ],
+      "scored": [
+        "grammar.numeral-singular-partitive"
+      ],
+      "feedback": {
+        "correct": "Kaksi euroa is correct; the noun is partitive singular after the number two.",
+        "notSure": "Use kaksi euroa.",
+        "specific": {
+          "a": "The taught form is euroa after kaksi, not euro.",
+          "c": "Eurot is not the form used after kaksi in this expression."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "kaksi euro"
+        },
+        {
+          "id": "b",
+          "text": "kaksi euroa"
+        },
+        {
+          "id": "c",
+          "text": "kaksi eurot"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "difficulty": "guided",
+      "lessonId": "lesson.food-and-quantities.how-much"
+    }
+  },
+  {
+    "version": 1,
+    "language": "fi",
+    "revision": 1,
+    "normalization": {
+      "profile": "N1",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": false,
+      "preserveLetters": true
+    },
+    "exercise": {
+      "id": "ex.food-and-quantities.coffee-tea-water.choose-kahvia",
+      "kind": "multiple_choice",
+      "prompt": "Which is the taught form used in ‘I want coffee’?",
+      "stimulus": "Haluan ___.",
+      "hint": null,
+      "intent": "recognition",
+      "demand": "guided form recognition",
+      "linked": [
+        "vocab.kahvi",
+        "grammar.partitive-food-drinks"
+      ],
+      "scored": [
+        "grammar.partitive-food-drinks"
+      ],
+      "feedback": {
+        "correct": "Haluan kahvia uses the taught partitive form.",
+        "notSure": "Use kahvia after Haluan.",
+        "specific": {
+          "a": "Kahvi is the dictionary form; use kahvia in this request.",
+          "c": "Kahvissa is a location form, not the form used in this request."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "choices": [
+        {
+          "id": "a",
+          "text": "kahvi"
+        },
+        {
+          "id": "b",
+          "text": "kahvia"
+        },
+        {
+          "id": "c",
+          "text": "kahvissa"
+        }
+      ],
+      "accepted": [
+        "b"
+      ],
+      "difficulty": "foundation",
+      "lessonId": "lesson.food-and-quantities.coffee-tea-water"
+    }
+  },
+  {
+    "version": 1,
+    "language": "fi",
+    "revision": 2,
+    "normalization": {
+      "profile": "N1",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": false,
+      "preserveLetters": true
+    },
+    "exercise": {
+      "id": "ex.people-and-descriptions.people-close-to-you.negative-sister",
+      "kind": "transform",
+      "prompt": "Make this taught possession sentence negative while keeping its meaning about a sister.",
+      "stimulus": "Minulla on sisko. → I don't have a sister.",
+      "hint": null,
+      "intent": "grammar",
+      "demand": "controlled_production",
+      "difficulty": "controlled",
+      "linked": [
+        "grammar.people.possession-negative",
+        "vocab.sisko",
+        "phrase.people.minulla-ei-ole"
+      ],
+      "scored": [
+        "grammar.people.possession-negative"
+      ],
+      "feedback": {
+        "correct": "Minulla ei ole siskoa. uses the specific taught partitive form.",
+        "notSure": "Minulla ei ole siskoa.",
+        "specific": {},
+        "other": "Replace on with ei ole, and use siskoa rather than the noun sisko.",
+        "near": {
+          "Minulla ei ole sisko.": "The negative needs the taught noun form siskoa."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "accepted": [
+        "Minulla ei ole siskoa."
+      ],
+      "preserve": "Make this taught possession sentence negative while keeping its meaning about a sister.",
+      "dimensions": [
+        "requested transformation"
+      ],
+      "lessonId": "lesson.people-and-descriptions.people-close-to-you"
+    }
+  },
+  {
+    "version": 1,
+    "language": "fi",
+    "revision": 2,
+    "normalization": {
+      "profile": "N1",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": false,
+      "preserveLetters": true
+    },
+    "exercise": {
+      "id": "ex.people-and-descriptions.people-close-to-you.negative-brother",
+      "kind": "transform",
+      "prompt": "Make this taught sentence negative: 'I have a brother.'",
+      "stimulus": "Minulla on veli. → I don't have a brother.",
+      "hint": null,
+      "intent": "grammar",
+      "demand": "controlled_production",
+      "difficulty": "controlled",
+      "linked": [
+        "grammar.people.possession-negative",
+        "vocab.veli"
+      ],
+      "scored": [
+        "grammar.people.possession-negative"
+      ],
+      "feedback": {
+        "correct": "Minulla ei ole veljeä. shows the correct changing stem veli → veljeä.",
+        "notSure": "Minulla ei ole veljeä.",
+        "specific": {},
+        "other": "Use ei ole and the taught form veljeä, not veli or velia.",
+        "near": {
+          "Minulla ei ole veli.": "Negative possession requires veljeä, not the bare noun veli.",
+          "Minulla ei ole velia.": "The taught partitive is veljeä, with the changed stem."
+        }
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "accepted": [
+        "Minulla ei ole veljeä."
+      ],
+      "preserve": "Make this taught sentence negative: 'I have a brother.'",
+      "dimensions": [
+        "requested transformation"
+      ],
+      "lessonId": "lesson.people-and-descriptions.people-close-to-you"
+    }
+  },
+  {
+    "version": 1,
+    "language": "fi",
+    "revision": 1,
+    "normalization": {
+      "profile": "N1",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": false,
+      "preserveLetters": true
+    },
+    "exercise": {
+      "id": "ex.people-and-descriptions.whose-and-with-whom.name-emma",
+      "kind": "text_input",
+      "prompt": "Type the taught genitive of the example name Emma, meaning Emma's.",
+      "stimulus": "Emma → Emma's",
+      "hint": null,
+      "intent": "recall",
+      "demand": "controlled_production",
+      "difficulty": "controlled",
+      "linked": [
+        "grammar.people.genitive-restricted"
+      ],
+      "scored": [
+        "grammar.people.genitive-restricted"
+      ],
+      "feedback": {
+        "correct": "Emma → Emman in this taught example.",
+        "notSure": "Write Emman.",
+        "specific": {},
+        "other": "Use Emman, not Emma alone. This is an authored proper-name form, not a rule for all names."
+      },
+      "reviewCandidate": true,
+      "eligibility": [
+        "originating_encounter",
+        "source_lesson_attempted",
+        "approved_editorial_state",
+        "selected_due_target"
+      ],
+      "accepted": [
+        "Emman"
+      ],
+      "lessonId": "lesson.people-and-descriptions.whose-and-with-whom"
+    }
+  },
+  {
+    "version": 1,
+    "language": "sv",
+    "revision": 1,
+    "normalization": {
+      "profile": "SV-opening",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": true,
+      "preserveLetters": true
+    },
+    "exercise": {
+      "id": "ex.daily-timetable.file-her-start",
+      "lessonId": "lesson.daily-timetable.lead-with-the-time",
+      "kind": "transform",
+      "intent": "grammar",
+      "demand": "constrained transformation",
+      "prompt": "A colleague starts at seven. Rewrite her diary sentence with its whole time expression first.",
+      "stimulus": "Hon börjar klockan sju.",
+      "hint": null,
+      "accepted": [
+        "Klockan sju börjar hon"
+      ],
+      "linked": [
+        "grammar.time-first-main-clause",
+        "sv-hon-080b381c"
+      ],
+      "scored": [
+        "grammar.time-first-main-clause"
+      ],
+      "reviewCandidate": false,
+      "feedback": {
+        "correct": "Hon moves after börjar when the time comes first.",
+        "notSure": "Klockan sju börjar hon",
+        "specific": {
+          "Klockan sju hon börjar": "[Klockan sju] [börjar] [hon]."
+        }
+      },
+      "preserve": "Keep the start, hour and person.",
+      "dimensions": [
+        "whole time group",
+        "verb before subject"
+      ]
+    }
+  },
+  {
+    "version": 1,
+    "language": "sv",
+    "revision": 1,
+    "normalization": {
+      "profile": "SV-opening",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": true,
+      "preserveLetters": true
+    },
+    "exercise": {
+      "id": "ex.daily-timetable.retrieve-the-person-first-line",
+      "lessonId": "lesson.daily-timetable.lead-with-the-time",
+      "kind": "text_input",
+      "intent": "phrase",
+      "demand": "written recall",
+      "prompt": "Morning shift, 08.00. Give your start as one Swedish sentence, beginning with “I”. Write the hour in words.",
+      "stimulus": null,
+      "hint": null,
+      "accepted": [
+        "Jag börjar klockan åtta",
+        "Jag börjar åtta"
+      ],
+      "linked": [
+        "grammar.subject-first-routine",
+        "phrase.give-a-whole-hour"
+      ],
+      "scored": [
+        "grammar.subject-first-routine"
+      ],
+      "reviewCandidate": false,
+      "feedback": {
+        "correct": "The person comes first in your routine line.",
+        "notSure": "Jag börjar klockan åtta",
+        "specific": {
+          "Klockan åtta": "That gives the time. Add the person and action for this diary line."
+        }
+      }
+    }
+  },
+  {
+    "version": 1,
+    "language": "sv",
+    "revision": 1,
+    "normalization": {
+      "profile": "SV-opening",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": true,
+      "preserveLetters": true
+    },
+    "exercise": {
+      "id": "ex.daily-timetable.send-the-evening-start",
+      "lessonId": "lesson.daily-timetable.describe-a-routine",
+      "kind": "text_input",
+      "intent": "phrase",
+      "demand": "written recall",
+      "prompt": "You are filling in a new course diary. Your evening class starts at **19.00**. Write one sentence beginning with “I”, giving your own start time in Swedish words.",
+      "stimulus": null,
+      "hint": null,
+      "accepted": [
+        "Jag börjar klockan sju",
+        "Jag börjar sju",
+        "Jag börjar klockan sju på kvällen"
+      ],
+      "linked": [
+        "grammar.subject-first-routine",
+        "phrase.give-a-whole-hour",
+        "sv-borja-2d5d6de8"
+      ],
+      "scored": [
+        "grammar.subject-first-routine"
+      ],
+      "reviewCandidate": false,
+      "feedback": {
+        "correct": "The reader can put your start in the evening diary.",
+        "notSure": "Jag börjar klockan sju",
+        "specific": {
+          "Klockan sju": "That gives the hour.",
+          "For the diary, include who starts. Jag jobbar": "The question is when you start."
+        }
+      }
+    }
+  },
+  {
+    "version": 1,
+    "language": "sv",
+    "revision": 1,
+    "normalization": {
+      "profile": "SV-opening",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": true,
+      "preserveLetters": true
+    },
+    "exercise": {
+      "id": "ex.daily-timetable.type-a-new-time-led-entry",
+      "lessonId": "lesson.daily-timetable.lead-with-the-time",
+      "kind": "text_input",
+      "intent": "phrase",
+      "demand": "written recall",
+      "prompt": "Your evening shift finishes at nine. Write a full line for the timetable. Start with **Klockan nio** and tell the reader that you finish.",
+      "stimulus": null,
+      "hint": null,
+      "accepted": [
+        "Klockan nio slutar jag"
+      ],
+      "linked": [
+        "grammar.time-first-main-clause",
+        "sv-sluta-a1739f40"
+      ],
+      "scored": [
+        "grammar.time-first-main-clause",
+        "sv-sluta-a1739f40"
+      ],
+      "reviewCandidate": false,
+      "feedback": {
+        "correct": "[Klockan nio] [slutar] [jag]. The time and event both fit the timetable.",
+        "notSure": "Klockan nio slutar jag",
+        "specific": {
+          "Begin this timetable line with the time. Klockan nio jag slutar": "Keep the whole opening, then put slutar before jag.",
+          "Börjar": "That changes finish to start."
+        },
+        "otherValidForm": {
+          "Jag slutar klockan nio": "That communicates the finish."
+        }
+      },
+      "dimensionsByAnswer": {
+        "klockan nio slutar jag": {
+          "Hour": "demonstrated",
+          "Event": "demonstrated",
+          "Person": "demonstrated",
+          "Time-first order": "demonstrated"
+        },
+        "jag slutar klockan nio": {
+          "Hour": "demonstrated",
+          "Event": "demonstrated",
+          "Person": "demonstrated",
+          "Time-first order": "unverified"
+        },
+        "klockan nio jag slutar": {
+          "Hour": "demonstrated",
+          "Event": "demonstrated",
+          "Person": "demonstrated",
+          "Time-first order": "difficulty"
+        },
+        "klockan nio börjar jag": {
+          "Hour": "demonstrated",
+          "Event": "difficulty",
+          "Person": "demonstrated",
+          "Time-first order": "demonstrated"
+        },
+        "klockan nio slutar hon": {
+          "Hour": "demonstrated",
+          "Event": "demonstrated",
+          "Person": "difficulty",
+          "Time-first order": "demonstrated"
+        },
+        "klockan åtta slutar jag": {
+          "Hour": "difficulty",
+          "Event": "demonstrated",
+          "Person": "demonstrated",
+          "Time-first order": "demonstrated"
+        }
+      },
+      "suppliedCue": true,
+      "targetDimensions": {
+        "sv-sluta-a1739f40": "Event",
+        "grammar.time-first-main-clause": "Time-first order"
+      },
+      "targetForms": {
+        "sv-sluta-a1739f40": "slutar"
+      }
+    }
+  },
+  {
+    "version": 1,
+    "language": "sv",
+    "revision": 1,
+    "normalization": {
+      "profile": "SV-opening",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": true,
+      "preserveLetters": true
+    },
+    "exercise": {
+      "id": "ex.leisure-plans.bring-sometimes-forward",
+      "lessonId": "lesson.leisure-plans.compare-usual-evenings",
+      "kind": "transform",
+      "intent": "grammar",
+      "demand": "constrained transformation",
+      "prompt": "Keep the same person, activity and frequency. Rewrite the sentence beginning with the frequency word.",
+      "stimulus": "Jag spelar ibland.",
+      "hint": null,
+      "accepted": [
+        "Ibland spelar jag"
+      ],
+      "linked": [
+        "grammar.describe-activity-frequency",
+        "grammar.time-first-main-clause"
+      ],
+      "scored": [
+        "grammar.time-first-main-clause"
+      ],
+      "feedback": {
+        "correct": "Ibland takes the first place and spelar comes next.",
+        "notSure": "Ibland spelar jag",
+        "specific": {
+          "Ibland jag spelar": "Keep [Ibland] [spelar] [jag]."
+        }
+      },
+      "reviewCandidate": false,
+      "preserve": "Keep the speaker, activity and frequency.",
+      "dimensions": [
+        "time-first order"
+      ]
+    }
+  },
+  {
+    "version": 1,
+    "language": "sv",
+    "revision": 1,
+    "normalization": {
+      "profile": "SV-opening",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": true,
+      "preserveLetters": true
+    },
+    "exercise": {
+      "id": "ex.leisure-plans.describe-the-en-word",
+      "lessonId": "lesson.leisure-plans.describe-an-option",
+      "kind": "text_input",
+      "intent": "recall",
+      "demand": "written recall",
+      "prompt": "Your friend needs the adjective “fun” for **en ___ film**. Type only the missing word.",
+      "stimulus": null,
+      "hint": null,
+      "accepted": [
+        "rolig"
+      ],
+      "linked": [
+        "grammar.adjective-before-a-familiar-noun",
+        "sv-rolig-2bd011d5"
+      ],
+      "scored": [
+        "grammar.adjective-before-a-familiar-noun",
+        "sv-rolig-2bd011d5"
+      ],
+      "feedback": {
+        "correct": "En film takes rolig.",
+        "notSure": "rolig",
+        "specific": {
+          "Roligt": "That fits ett spel.",
+          "Roliga": "That fits two films."
+        }
+      },
+      "reviewCandidate": false,
+      "targetForms": {
+        "sv-rolig-2bd011d5": "rolig"
+      }
+    }
+  },
+  {
+    "version": 1,
+    "language": "sv",
+    "revision": 1,
+    "normalization": {
+      "profile": "SV-opening",
+      "unicode": "NFC",
+      "caseSensitive": false,
+      "trimAndCollapseWhitespace": true,
+      "punctuationAsBoundary": [
+        ".",
+        ",",
+        "!",
+        "?"
+      ],
+      "ignoreTerminalPunctuation": true,
+      "preserveLetters": true
+    },
+    "exercise": {
+      "id": "ex.leisure-plans.describe-the-ett-word",
+      "lessonId": "lesson.leisure-plans.describe-an-option",
+      "kind": "text_input",
+      "intent": "recall",
+      "demand": "written recall",
+      "prompt": "You are recommending a game. Fill only the blank meaning “fun” in **ett ___ spel**.",
+      "stimulus": null,
+      "hint": null,
+      "accepted": [
+        "roligt"
+      ],
+      "linked": [
+        "grammar.adjective-before-a-familiar-noun",
+        "sv-rolig-2bd011d5"
+      ],
+      "scored": [
+        "grammar.adjective-before-a-familiar-noun",
+        "sv-rolig-2bd011d5"
+      ],
+      "feedback": {
+        "correct": "Ett roligt spel gives your friend the description.",
+        "notSure": "roligt",
+        "specific": {
+          "Rolig": "With this ett-word use roligt."
+        }
+      },
+      "reviewCandidate": false,
+      "targetForms": {
+        "sv-rolig-2bd011d5": "roligt"
+      }
+    }
+  }
+]

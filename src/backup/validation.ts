@@ -1,4 +1,5 @@
 import { flashcardSnapshotSchema } from '../domain/learning/flashcard-content';
+import { inspectGrammarReview } from '../learning/grammar-review-store';
 import { inspectWordMatch } from '../learning/word-match-store';
 import { inspectContextualReview } from './contextual-review-validation';
 import { scopedContextualCue } from '../domain/learning/contextual-review';
@@ -156,6 +157,10 @@ export function inspectDatabase(
         throw new BackupError('The backup contains an invalid flashcard snapshot.');
       }
     }
+  }
+  if (version >= 10) {
+    try { inspectGrammarReview(db); }
+    catch { throw new BackupError('The backup contains an invalid grammar practice session.'); }
   }
   const languages = languageIds.map((language) => {
     const count = (table: string, extra = '') =>

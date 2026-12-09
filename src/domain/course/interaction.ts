@@ -10,6 +10,13 @@ const shortIds = z.array(id).max(64);
 export const endpoint = z.strictObject({ side: z.enum(['left', 'right']), id });
 export const pairAnswer = z.strictObject({ first: endpoint, second: id.nullable() });
 export type Endpoint = z.infer<typeof endpoint>;
+export const grammarHelpSource = z.enum(['hint', 'reference']);
+export type GrammarHelpSource = z.infer<typeof grammarHelpSource>;
+
+// Only written turns with explicitly linked grammar are eligible for the current assistance flow.
+export function supportsGrammarHelp(ex: Exercise | undefined) {
+  return !!ex && (ex.kind === 'text_input' || ex.kind === 'transform') && ex.linked.some((id) => id.startsWith('grammar.'));
+}
 export const checkpointSchema = z.strictObject({
   version: z.union([z.literal(1), z.literal(2)]),
   edits: z.int().nonnegative().optional(),
@@ -26,6 +33,7 @@ export const checkpointSchema = z.strictObject({
   foundationsCounterpart: z.enum(['fi-v1', 'fi-v2', 'extension-fi-v1', 'confidence-fi-v1', 'confidence-en-v1', 'finnish-a1-sv-v1', 'finnish-extension-sv-v1']).optional(),
   practice: z.literal(true).optional(),
   priceLookup: z.literal(true).optional(),
+  grammarHelp: grammarHelpSource.optional(),
   disclosed: shortIds.optional(),
   stepId: z.string().min(1).max(200),
   child: z.int().min(0).max(100),

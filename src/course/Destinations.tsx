@@ -20,6 +20,7 @@ import { Button, Surface, Type } from '../ui/primitives';
 import { useTheme } from '../ui/theme';
 
 import { useLesson } from './use-lesson';
+import { GrammarPracticeEntry } from './GrammarReview';
 
 function DailyPage({ language, area }: { language: LearningLanguage; area: 'home' | 'review' }) {
   const { t, locale, languageName, counterpart } = useLocale();
@@ -129,6 +130,7 @@ function DailyPage({ language, area }: { language: LearningLanguage; area: 'home
           </View>
         )}
         {!empty && <ActionRow title={t('course.vocabularyInCards')} onPress={openCards} />}
+        <GrammarPracticeEntry language={language} scope={{ kind: 'general' }} />
         {!!error && <Type accessibilityRole="alert">{error}</Type>}
       </ShellPage>
     );
