@@ -1,5 +1,10 @@
 import type { AppLocale } from '@/i18n/locale';
 import { authoredFeedbackFor, extensionReportLabel, foundationsReportLabel } from "@/i18n/authored-course";
+import { grammarAssistance, grammarTeaching, grammarTeachingConcepts } from '../domain/course/grammar-enrichment';
+import { EducationalBlocks } from '../ui/grammar';
+import { referenceIndex } from '../domain/course/references';
+import { grammarReferenceRoute } from '../navigation/destinations';
+import { GrammarHelp } from '../ui/GrammarHelp';
 import { coursePresentation } from '@/i18n/education';
 import type { Translator } from '@/i18n/messages';
 import { useLocale } from '@/i18n/context';
@@ -11,6 +16,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { type LearningLanguage } from '../domain/languages';
 import {
   checkpointRoutes,
+  supportsGrammarHelp,
   nextPracticeRoute,
   isCheckpointStation,
   updateAnswerLine,
@@ -167,12 +173,16 @@ function Interaction({
     { lesson } = unit;
   const [draft, setDraft] = useState(cp.draft);
   const [reference, setReference] = useState<string>();
+  const [grammarExpanded, setGrammarExpanded] = useState(false);
+  const openingGrammar = useRef(false);
   const complete = a.status === 'completed';
   const interact = useStudyActivity(a.languageId, !complete && !pause ? 'course' : undefined, a.id);
   const summary = complete ? course.completionDetails(a) : undefined;
   const index = lesson.steps.findIndex((s) => s.id === cp.stepId),
     step = lesson.steps[index];
   const ex = exerciseAt(lesson, cp.stepId, cp.child, cp.variant);
+  const assistance = ex && cp.version === 2 && supportsGrammarHelp(ex) && !cp.pending && !complete
+    ? grammarAssistance(unit.language, ex.id) : [];
   const presentation = coursePresentation(unit, i18n.locale, i18n.counterpart);
   const visibleExercise = ex && presentation.exercise(ex.id);
   const cueSet = cp.foundationsCounterpart;
@@ -186,6 +196,11 @@ function Interaction({
   const visibleCheckpoint = presentation.checkpoint(step.id);
   const authoredCheckpoint = presentation.authored?.checkpoint(step.id);
   const blocks = presentation.blocks(step.id) ?? ('blocks' in step ? step.blocks : undefined);
+  const teaching = !complete && step.kind === 'grammar_explanation'
+    ? grammarTeaching(unit.language, step.id) : [];
+  const teachingConcepts = teaching.length ? grammarTeachingConcepts(unit.language, step.id) : [];
+  const teachingReferences = teachingConcepts.filter((concept) =>
+    referenceIndex(unit.language, [], new Set()).some((item) => item.category === 'grammar' && item.id === concept.conceptId));
   const priceLookup = ex?.kind === 'multiple_choice' && ex.priceLookup
     ? unitCompletionCopy('sv', 'unit.daily-timetable').references?.find(({ title }) => title === 'Number lookup')
     : undefined;
@@ -232,6 +247,7 @@ function Interaction({
   }, [complete]);
   useFocusEffect(
     useCallback(() => {
+      openingGrammar.current = false;
       const sub = BackHandler.addEventListener('hardwareBackPress', requestClose);
       return () => sub.remove();
     }, [requestClose]),
@@ -253,6 +269,51 @@ function Interaction({
       const result = course.act(a, action);
       if (result?.pair && result.classification === 'accepted') pulse('saved');
     });
+  }
+  function recordGrammar(source: 'hint' | 'reference') {
+    // All course draft writes are synchronous. Retry a failed draft save before
+    // disclosing help, and read the committed cursor rather than relying on stale props.
+    let recorded = false;
+    const saved = save(() => {
+      if (draft !== cp.draft) course.draft(a, draft);
+      const current = course.current(a.languageId, a.lessonId);
+      if (!current || current.id !== a.id || current.sequence !== a.sequence ||
+          current.checkpoint.child !== cp.child || current.checkpoint.stepId !== cp.stepId ||
+          current.checkpoint.pending || current.checkpoint.draft !== draft) throw Error('Exercise changed');
+      course.act(current, { type: 'grammar_help', source });
+      const updated = course.current(a.languageId, a.lessonId);
+      if (!updated || updated.id !== a.id || updated.sequence !== a.sequence ||
+          (updated.checkpoint.grammarHelp !== source && updated.checkpoint.grammarHelp !== 'reference'))
+        throw Error('Grammar assistance could not be saved');
+      recorded = true;
+    });
+    if (saved && recorded) interact();
+    return saved && recorded;
+  }
+  function toggleGrammar() {
+    if (grammarExpanded) setGrammarExpanded(false);
+    else if (recordGrammar('hint')) setGrammarExpanded(true);
+  }
+  function openGrammar(conceptId: string) {
+    if (openingGrammar.current || !assistance.some((item) => item.conceptId === conceptId)) return;
+    if (!referenceIndex(unit.language, [], new Set()).some((item) => item.category === 'grammar' && item.id === conceptId)) {
+      setError(t('grammar.referenceUnavailable'));
+      return;
+    }
+    if (!recordGrammar('reference')) return;
+    openingGrammar.current = true;
+    Keyboard.dismiss();
+    router.push(grammarReferenceRoute(unit.language, conceptId, lesson.id, a.id, caller));
+  }
+  function openTeachingReference(conceptId: string) {
+    if (openingGrammar.current || !teachingReferences.some((item) => item.conceptId === conceptId)) return;
+    const current = course.current(a.languageId, a.lessonId);
+    if (!current || current.status !== 'active' || current.id !== a.id || current.sequence !== a.sequence ||
+        current.checkpoint.stepId !== step.id) return;
+    // Reading teaching material is not exercise assistance. No checkpoint mutation.
+    openingGrammar.current = true;
+    interact();
+    router.push(grammarReferenceRoute(unit.language, conceptId, lesson.id, a.id, caller));
   }
   function leave() {
     if (draft !== cp.draft && !save(() => course.draft(a, draft))) return;
@@ -631,9 +692,16 @@ function Interaction({
                 ))}
             </View>
           )}
+          {teachingConcepts.length === 1 && (
+            <View style={{ gap: 4 }}>
+              <Type variant="display" accessibilityRole="header">{teachingConcepts[0].title[i18n.locale]}</Type>
+              <Type variant="caption" color={colors.secondary}>{teachingConcepts[0].terminology[i18n.locale]}</Type>
+            </View>
+          )}
           {blocks &&
             blocks.every((block) => block.kind === 'text') &&
-            introductionForms(unit, step).map(({ target, form, sense }) => {
+            introductionForms(unit, step).filter(({ target }) => !teaching.length || !teachingConcepts.some((concept) =>
+              concept.conceptId === target || concept.relatedConceptIds.includes(target))).map(({ target, form, sense }) => {
               return (
                 <View key={JSON.stringify([target, form, sense])} style={{ gap: 4 }}>
                   <Type variant="page">{form}</Type>
@@ -657,6 +725,20 @@ function Interaction({
                 {b.translation && <Type accessibilityLanguage={'translationLocale' in b ? b.translationLocale as AppLocale : 'en'} color={colors.secondary}>{b.translation}</Type>}
               </View>
             ))}
+          {!!teaching.length && (
+            <>
+              <EducationalBlocks blocks={teaching} language={unit.language} />
+              {teachingReferences.map((concept) => (
+                <Control key={concept.conceptId}
+                  accessibilityLabel={t('grammar.openReference', { concept: concept.title[i18n.locale] })}
+                  onPress={() => openTeachingReference(concept.conceptId)}
+                  style={{ flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', gap: 8 }}>
+                  <Type variant="label">{t('grammar.learnMore')}</Type>
+                  <Icon name="right" tint={colors.ink} />
+                </Control>
+              ))}
+            </>
+          )}
           {ex && (
             <>
               {correctedVisitor && <Type>{correctedVisitor}</Type>}
@@ -763,6 +845,10 @@ function Interaction({
                     }}
                   />
                 ))
+              )}
+              {assistance.length > 0 && (
+                <GrammarHelp language={unit.language} assistance={assistance}
+                  expanded={grammarExpanded} onToggle={toggleGrammar} onReference={openGrammar} />
               )}
             </>
           )}
