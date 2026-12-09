@@ -2,6 +2,7 @@ import type { LearningLanguage } from '../languages';
 import { getVocabularyItem } from '../vocabulary/registry';
 import { introductionForms, courseLessons, unitLessons } from './index';
 import type { CourseUnit } from './schema';
+import { grammarEnrichment, type GrammarEnrichment } from './grammar-enrichment';
 
 export const categories = {
   grammar: 'Grammar',
@@ -34,6 +35,7 @@ export type Reference = {
   origin?: { lessonId: string; unitId: string; stepId: string };
   blocks: ReadingStep['blocks'];
   sources: Source[];
+  grammar?: GrammarEnrichment;
 };
 const titles: Record<string, string> = {
   'grammar.direct-yes-no-question': 'Asking a direct question',
@@ -122,6 +124,7 @@ export function referenceIndex(
           origin: { lessonId: lesson.id, unitId: unit.unitId, stepId },
           wordId,
           role,
+          ...(category === 'grammar' && grammarEnrichment(language, id) ? { grammar: grammarEnrichment(language, id) } : {}),
         } as Reference);
       if (met && role) ref.role = role;
       ref.met ||= met;
@@ -200,6 +203,10 @@ export function searchReferences(
         r.title,
         r.meaning,
         ...aliases?.(r) ?? [],
+        ...(r.grammar ? [
+          ...Object.values(r.grammar.title), ...Object.values(r.grammar.terminology),
+          ...Object.values(r.grammar.description), ...Object.values(r.grammar.aliases).flat(), ...r.grammar.forms,
+        ] : []),
         ...r.blocks.flatMap((b) => [b.text, b.translation ?? '', b.context ?? '']),
       ].some((t) => normalizeSearch(t).includes(needle)),
   );
