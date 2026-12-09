@@ -1,6 +1,7 @@
 import { authoredReference } from '@/i18n/authored-course';
 import { counterpartLanguage, getCounterpart } from '@/domain/vocabulary/localisation';
 import { vocabularyPresentation } from '@/i18n/education';
+import { EducationalBlocks } from '../ui/grammar';
 import { useLocale } from '@/i18n/context';
 import { Redirect, router, useLocalSearchParams } from 'expo-router';
 import { useMemo, useState, useSyncExternalStore } from 'react';
@@ -163,11 +164,14 @@ export function ReferenceDetail() {
       category={p.category}
       id={p.id}
       fromSearch={p.from === 'search'}
+      lessonOrigin={p.from === 'lesson' && typeof p.lessonId === 'string' && typeof p.attemptId === 'string'
+        ? { lessonId: p.lessonId, attemptId: p.attemptId, caller: p.caller === 'home' ? 'home' : 'course' } : undefined}
     />
   );
 }
 function ScopedDetail({
   fromSearch,
+  lessonOrigin,
   language,
   category,
   id,
@@ -176,8 +180,12 @@ function ScopedDetail({
   category: Category;
   id: unknown;
   fromSearch: boolean;
+  lessonOrigin?: { lessonId: string; attemptId: string; caller: 'home' | 'course' };
 }) {
   const { t, languageName, locale, counterpart } = useLocale();
+  const { course } = useLearning();
+  const attempt = lessonOrigin && course.current(language, lessonOrigin.lessonId);
+  const fromLesson = !!lessonOrigin && attempt?.id === lessonOrigin.attemptId && attempt.status === 'active';
   const canonical = useIndex(language).find((r) => r.category === category && r.id === id);
   const ref = canonical && authoredReference(canonical, locale, counterpart);
   const interact = useStudyActivity(
@@ -187,15 +195,17 @@ function ScopedDetail({
   );
   const { colors } = useTheme(),
     listing = categoryRoute(language, category);
-  if (!ref) return <Redirect href={listing} />;
+  const fallback = fromLesson && lessonOrigin ? { pathname: '/learn/[language]/[lessonId]' as const,
+    params: { language, lessonId: lessonOrigin.lessonId, caller: lessonOrigin.caller } } : fromSearch ? '/library' as const : listing;
+  if (!ref) return <Redirect href={fallback} />;
   const item = ref.wordId ? getVocabularyItem({ languageId: language, wordId: ref.wordId }) : undefined;
   const local = item ? vocabularyPresentation(item, counterpart, locale) : undefined;
   const catalogueMeaning = local && local.meaningLocale !== 'en' ? local.meaning : undefined;
   const catalogueForms = item && item.languageId === 'sv' ? suppliedForms(item, t) : [];
   return (
     <ReadingPage
-      back={fromSearch ? t('nav.library') : t(categoryKeys[category])}
-      fallback={fromSearch ? '/library' : listing}
+      back={fromLesson ? t('grammar.lesson') : fromSearch ? t('nav.library') : t(categoryKeys[category])}
+      fallback={fallback}
       onRead={interact}
     >
       <View style={{ gap: 6 }}>
@@ -203,15 +213,16 @@ function ScopedDetail({
           {languageName(language).toUpperCase()} · {t(categoryKeys[category]).toUpperCase()}
         </Type>
         <Type variant="display" accessibilityRole="header">
-          {ref.title}
+          {fromLesson && ref.grammar ? ref.grammar.title[locale] : ref.title}
         </Type>
-        {!!ref.meaning && <Type color={colors.secondary}>{ref.meaning}</Type>}
+        {fromLesson && ref.grammar ? <Type color={colors.secondary}>{ref.grammar.terminology[locale]}</Type>
+          : !!ref.meaning && <Type color={colors.secondary}>{ref.meaning}</Type>}
         {item && counterpart !== 'en' && ref.meaning === canonical?.meaning && <Type variant="caption">{t('language.fallback')}</Type>}
         {catalogueMeaning && <Type>{t('library.catalogueMeaning', { meaning: catalogueMeaning })}</Type>}
         {item && counterpart !== 'en' && !catalogueMeaning && <Type variant="caption">{t('language.fallback')}</Type>}
         {ref.role === 'recognition' && <Type variant="caption">{t('course.introducedForRecognition')}</Type>}
       </View>
-      {ref.blocks.map((b, i) => (
+      {fromLesson && ref.grammar ? <EducationalBlocks blocks={ref.grammar.referenceBlocks} language={language} /> : ref.blocks.map((b, i) => (
         <View
           key={i}
           style={

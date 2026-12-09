@@ -6,6 +6,9 @@ import {
   checkpointRoutes,
   parallelRoute,
   checkpointSchema,
+  grammarHelpSource,
+  supportsGrammarHelp,
+  type GrammarHelpSource,
   counterpartCueSets,
   evaluate,
   evaluatePair,
@@ -116,7 +119,7 @@ export function inspectCourse(db: Reader) {
       continue;
     }
     check(!lesson.revision || a.revision !== unit.source.contentRevision);
-    check([cp.tokens, cp.board, cp.disclosed, cp.edits, cp.variant, cp.priceLookup].every((v) => v === undefined));
+    check([cp.tokens, cp.board, cp.disclosed, cp.edits, cp.variant, cp.priceLookup, cp.grammarHelp].every((v) => v === undefined));
     const stepPrefix = 'step.' + unit.unitId.slice(5) + '.';
     const exPrefix = 'ex.' + unit.unitId.slice(5) + '.';
     check(
@@ -330,8 +333,14 @@ export function inspectCourse(db: Reader) {
 }
 
 const supportedPriceOrder = z.strictObject({ choices: orderSchema, priceLookup: z.literal(true) });
-function responsePresentation(ex: Exercise, row: Answer) {
+const grammarHelpOrder = z.strictObject({ choices: orderSchema, grammarHelp: grammarHelpSource });
+function responsePresentation(ex: Exercise, row: Answer): { order: unknown; priceLookup: boolean; grammarHelp?: GrammarHelpSource } {
   const value: unknown = JSON.parse(row.presented);
+  if (value && typeof value === 'object' && 'grammarHelp' in value) {
+    check(supportsGrammarHelp(ex));
+    const { choices, grammarHelp } = grammarHelpOrder.parse(value);
+    return { order: choices, priceLookup: false, grammarHelp };
+  }
   if (ex.kind === 'multiple_choice' && ex.priceLookup && !Array.isArray(value)) {
     const { choices } = supportedPriceOrder.parse(value);
     return { order: choices, priceLookup: true };
@@ -442,6 +451,7 @@ function inspectInteraction(
   );
   check(cp.edits === undefined || (!!cp.edits && (cp.tokens !== undefined || !!cp.board || !!cp.priceLookup)));
   check(!cp.priceLookup || (current?.kind === 'multiple_choice' && current.priceLookup && cp.edits === 1));
+  check(!cp.grammarHelp || supportsGrammarHelp(current));
   check(!cp.draft || current?.kind === 'text_input' || current?.kind === 'transform');
   if (cp.tokens)
     check(
@@ -485,14 +495,15 @@ function inspectInteraction(
       const ex = lesson.exercises.find((e) => e.id === childIds[j]);
       if (!ex) {
         check(!childIds.length);
-        if (here) check(!cp.pending && !cp.responses && !cp.order.length);
+        if (here) check(!cp.pending && !cp.responses && !cp.order.length && !cp.grammarHelp);
         if (!here || done) sequence++;
         continue;
       }
       let responses = 0,
         last: Outcome | undefined,
         raw: string | null = null,
-        lookedUp = false;
+        lookedUp = false,
+        grammarHelp: GrammarHelpSource | undefined;
       const savedOrder = here
         ? cp.board
           ? { left: cp.order, right: cp.board.right }
@@ -517,6 +528,8 @@ function inspectInteraction(
         const shown = responsePresentation(ex, row);
         check(!lookedUp || shown.priceLookup);
         lookedUp = shown.priceLookup;
+        check(!grammarHelp || (shown.grammarHelp && (grammarHelp !== 'reference' || shown.grammarHelp === 'reference')));
+        grammarHelp = shown.grammarHelp;
         check(
           row.stepId === st.id &&
             row.revision === a.revision &&
@@ -548,7 +561,7 @@ function inspectInteraction(
             a.revision,
             ex.id,
             raw,
-            earlier,
+            earlier || !!grammarHelp,
             !!supportSource && exposed.has(a.courseId + '/' + supportSource),
             [
               ...ex.dimensionSupport?.flatMap(({ exerciseId, dimensions }) =>
@@ -568,6 +581,8 @@ function inspectInteraction(
       if (here) {
         check(!lookedUp || !!cp.priceLookup);
         if (cp.pending || done) check(!!cp.priceLookup === lookedUp);
+        check(!grammarHelp || (cp.grammarHelp && (grammarHelp !== 'reference' || cp.grammarHelp === 'reference')));
+        if (cp.pending || done) check(cp.grammarHelp === grammarHelp);
         check(cp.responses === responses && (!cp.pending || !!last));
         if (last && !cp.pending && !done) {
           check(last.canRetry || partial);
@@ -627,6 +642,7 @@ function inspectArchivedInteraction(
   );
   const orders = new Map<string, unknown>();
   check(!(cp.board && cp.tokens) && !cp.priceLookup);
+  check(!cp.grammarHelp || (!cp.board && !cp.tokens && !cp.order.length));
   if (cp.tokens)
     check(
       new Set(cp.tokens).size === cp.tokens.length &&
@@ -649,7 +665,11 @@ function inspectArchivedInteraction(
     a.id,
   )) {
     const o = outcomeSchema.parse(JSON.parse(row.outcome)),
-      order = JSON.parse(row.presented);
+      presented: unknown = JSON.parse(row.presented);
+    const supported = presented && typeof presented === 'object' && 'grammarHelp' in presented
+      ? grammarHelpOrder.parse(presented) : undefined;
+    if (supported) check(o.assisted && !o.pair && supported.choices.length === 0);
+    const order = supported ? supported.choices : presented;
     check(
       row.exerciseId.startsWith('ex.' + prefix) &&
         row.stepId.startsWith('step.' + prefix) &&
