@@ -45,6 +45,13 @@ export function referenceRoute(
 export function grammarReferenceRoute(language: LearningLanguage, id: string, lessonId: string, attemptId: string, caller: 'home' | 'course') {
   return { pathname: '/reference', params: { language, category: 'grammar', id, from: 'lesson', lessonId, attemptId, caller } } as const;
 }
+export type GrammarOrigin = { lessonId: string; attemptId: string; caller: 'home' | 'course' };
+export function grammarBrowseRoute(language: LearningLanguage, id: string, kind: 'concept' | 'comparison',
+  origin: GrammarOrigin | undefined, fromSearch: boolean, trail: readonly string[]) {
+  const parent = origin ? grammarReferenceRoute(language, id, origin.lessonId, origin.attemptId, origin.caller)
+    : referenceRoute(language, 'grammar', id, fromSearch ? 'search' : 'category');
+  return { ...parent, params: { ...parent.params, kind, trail: trail.join(',') } } as const;
+}
 export type HistoryScope = LearningLanguage | 'both';
 export function historyDetailRoute(
   scope: HistoryScope,

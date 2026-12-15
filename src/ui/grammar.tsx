@@ -146,7 +146,7 @@ function SentenceComparison({ block, p }: { block: Block<'sentence_comparison'>;
 function FormComparison({ block, p }: { block: Block<'form_comparison'>; p: Presentation }) {
   const { colors } = useTheme();
   const { width, setWidth } = useAvailableWidth();
-  const inline = width / block.forms.length >= 106 && block.forms.every((f) => f.form.length <= 10);
+  const inline = block.layout !== 'stacked' && width / block.forms.length >= 106 && block.forms.every((f) => f.form.length <= 10);
   return (
     <View testID="grammar-form-comparison" style={{ flexDirection: inline ? 'row' : 'column', gap: inline ? 4 : 12 }}
       onLayout={(e) => setWidth(e.nativeEvent.layout.width)}>

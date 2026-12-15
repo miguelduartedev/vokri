@@ -2,6 +2,8 @@ import { walkLesson } from './course-fixture';
 import { bilingualInventory } from './backup-inventory';
 import { openingUnit, unitLessons, courseLessons } from '@/domain/course';
 import { exerciseAt } from '@/domain/course/interaction';
+import { referenceIndex } from '@/domain/course/references';
+import { authoredReference } from '@/i18n/authored-course';
 import { testDatabase } from './learning-db';
 import path from 'node:path';
 import { AppState } from 'react-native';
@@ -1431,6 +1433,7 @@ it.each([
   await screen.findByText(title);
   await waitFor(() => expect(screen).toHavePathname('/reference'));
   expect(current().checkpoint).toMatchObject({ draft: 'partial', grammarHelp: 'reference' });
+  await browseGrammarComparisonAndBack(language);
   await fireEvent.press(screen.getByLabelText('Back to Lesson'));
   await waitFor(() => expect(screen).toHavePathname('/learn/' + language + '/' + lessonId));
   expect(current().id).toBe(attempt.id);
@@ -1472,6 +1475,7 @@ it.each([
   expect(screen.queryByLabelText('Grammar help')).toBeNull();
   await fireEvent.press(screen.getByLabelText('Learn more: ' + title));
   await waitFor(() => expect(screen).toHavePathname('/reference'));
+  await browseGrammarComparisonAndBack(language);
   await fireEvent.press(screen.getByLabelText('Back to Lesson'));
   await waitFor(() => expect(screen).toHavePathname('/learn/' + language + '/' + lessonId));
   expect(current()).toEqual(before);
@@ -1514,6 +1518,7 @@ it.each([
   }
   await fireEvent.press(await screen.findByLabelText('Learn more: ' + title));
   await waitFor(() => expect(screen).toHavePathname('/reference'));
+  if (title === 'Verb-second word order') await browseGrammarComparisonAndBack(language);
   await fireEvent.press(screen.getByLabelText('Back to Lesson'));
   await waitFor(() => expect(screen).toHavePathname('/learn/' + language + '/' + lessonId));
   expect(current()).toEqual(before);
@@ -1527,4 +1532,42 @@ it.each([
     await waitFor(() => expect(current().checkpoint.pending).toBe(true));
     expect(course.latest(current(), exerciseId)?.outcome).toMatchObject({ classification: 'accepted', assisted: true });
   }
+});
+
+async function browseGrammarComparisonAndBack(language: 'fi' | 'sv') {
+  const comparison = language === 'fi' ? 'Location and direction' : 'Subject first or time first?';
+  await fireEvent.press(await screen.findByText('Compare: ' + comparison));
+  await screen.findByText(comparison);
+  const id = language === 'fi' ? 'grammar.fi-ext-housing.inner-triplets' : 'grammar.subject-first-routine';
+  const related = authoredReference(referenceIndex(language, [], new Set()).find((r) => r.id === id)!, 'en', 'en');
+  await fireEvent.press(await screen.findByText(related.grammar?.title.en ?? related.title));
+  await screen.findByLabelText('Back to Grammar');
+  await fireEvent.press(screen.getByLabelText('Back to Grammar'));
+  await screen.findByText(comparison);
+  await fireEvent.press(screen.getByLabelText('Back to Grammar'));
+  await screen.findByLabelText('Back to Lesson');
+}
+
+it('combines grammar filters and search and returns to the same selection after browsing a reference', async () => {
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify({
+    schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'light', appLocale: 'en', translationLanguage: 'en',
+  }));
+  await renderRouter(routes, { initialUrl: '/library/category?language=fi&category=grammar' });
+  await fireEvent.press(await screen.findByLabelText('Introduced'));
+  await screen.findByText('No concepts introduced yet. You can explore all concepts.');
+  await fireEvent.press(screen.getByLabelText('Not yet introduced'));
+  await fireEvent.changeText(screen.getByLabelText('Search grammar'), 'inessive');
+  await fireEvent.press(await screen.findByText('Saying where something is'));
+  await screen.findByText('Common mistakes');
+  expect(screen.getByText('Covered in')).toBeOnTheScreen();
+  await fireEvent.press(screen.getByText('Compare: Location and direction'));
+  await screen.findByText('Location and direction');
+  expect(screen.getByLabelText('kauppaan')).toBeOnTheScreen();
+  await fireEvent.press(screen.getByLabelText('Back to Grammar'));
+  await screen.findByText('Saying where something is');
+  await fireEvent.press(screen.getByLabelText('Back to Grammar'));
+  await screen.findByDisplayValue('inessive');
+  expect(screen.getByLabelText('Not yet introduced').props.accessibilityState.selected).toBe(true);
+  expect(mockDatabase.getAllSync('SELECT * FROM course_encounters')).toEqual([]);
+  expect(mockDatabase.getAllSync('SELECT * FROM course_submissions')).toEqual([]);
 });

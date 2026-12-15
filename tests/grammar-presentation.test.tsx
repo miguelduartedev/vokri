@@ -41,7 +41,7 @@ it('renders all original authored Finnish block kinds with complete words and co
   await render(<EducationalBlocks blocks={inessive.referenceBlocks} language="fi" locale="en" counterpart="sv" />);
   expect(screen.getByLabelText('talossa')).toBeOnTheScreen();
   expect(screen.getByLabelText('kylässä')).toBeOnTheScreen();
-  expect(screen.getByText('Ending: ssa')).toBeOnTheScreen();
+  expect(screen.getAllByText('Ending: ssa')).toHaveLength(2);
   expect(screen.getByText('Ending: ssä')).toBeOnTheScreen();
   expect(screen.getAllByText('i huset').length).toBeGreaterThan(0);
   expect(screen.getByText('Jag är i huset.')).toBeOnTheScreen();
