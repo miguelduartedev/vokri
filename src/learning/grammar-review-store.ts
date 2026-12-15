@@ -1,7 +1,6 @@
 import type { LearningDatabase } from './database';
 import type { LearningLanguage } from '../domain/languages';
-import { grammarAssistance } from '../domain/course/grammar-enrichment';
-import { currentGrammarAdmissions, frozenGrammarAdmission, gradeGrammar, grammarTargets, grammarScopeSchema, grammarTurnsSchema, matchesScope,
+import { currentSource, practiceHelp, currentGrammarAdmissions, frozenGrammarAdmission, gradeGrammar, grammarTargets, grammarScopeSchema, grammarTurnsSchema, matchesScope,
   type GrammarAdmission, type GrammarScope, type GrammarTurn } from '../domain/learning/grammar-review';
 import type { GrammarHelpSource } from '../domain/course/interaction';
 
@@ -33,10 +32,17 @@ function eligibleSource(db: LearningDatabase, a: GrammarAdmission, through: numb
   )[0];
   if (!source) return;
   const production = a.exercise.kind !== 'multiple_choice';
+  // A v2 concept is a topic, never an implicit promotion. Writing requires
+  // a separate production encounter with the exact scored lexical form.
+  if (a.version === 2 && production && !db.getAllSync(
+    `SELECT 1 FROM course_encounters WHERE languageId=? AND target=? AND form=?
+      AND role='production' AND createdAt<=? LIMIT 1`,
+    a.language, a.exercise.scored[0], a.exercise.scoredForm!, through,
+  ).length) return;
   for (const target of grammarTargets(a)) {
     if (!db.getAllSync(
       `SELECT 1 FROM course_encounters WHERE languageId=? AND target=? AND createdAt<=?
-        AND (?=0 OR role='production') LIMIT 1`, a.language, target, through, production ? 1 : 0,
+        AND (?=0 OR role='production') LIMIT 1`, a.language, target, through, production && a.version === 1 ? 1 : 0,
     ).length) return;
   }
   return source.id;
@@ -100,7 +106,16 @@ export class GrammarReviewStore {
       const now = this.now();
       // Round-robin across targets; preserve authored order within a target.
       const groups = new Map<string, ReturnType<GrammarReviewStore['candidates']>>();
-      for (const candidate of this.candidates(language, scope)) {
+      // A fixed first eight would permanently hide later patterns. Keep
+      // authored order on ties and prefer the least recently shown exercises.
+      const last = new Map(this.db.getAllSync<{ exercise: string; last: number }>(
+        `SELECT json_extract(t.value,'$.exerciseId') AS exercise, max(s.id) AS last
+         FROM grammar_sessions s, json_each(s.turns) t
+         WHERE s.languageId=? AND s.closedAt IS NOT NULL GROUP BY exercise`, language,
+      ).map(r => [r.exercise, r.last]));
+      const candidates = this.candidates(language, scope).sort((a, b) =>
+        (last.get(a.admission.exercise.id) ?? 0) - (last.get(b.admission.exercise.id) ?? 0));
+      for (const candidate of candidates) {
         const key = grammarTargets(candidate.admission)[0];
         const group = groups.get(key) ?? [];
         group.push(candidate); groups.set(key, group);
@@ -135,7 +150,7 @@ export class GrammarReviewStore {
         turn.draft = action.value;
       } else if (action.type === 'help') {
         ensure(!turn.pending && a.exercise.kind !== 'multiple_choice' &&
-          grammarAssistance(current.languageId, turn.exerciseId).length);
+          currentSource(a) && practiceHelp(a).length);
         if (helpRank(action.source) > helpRank(turn.help)) turn.help = action.source;
       } else if (action.type === 'submit') {
         ensure(!turn.pending && turn.receipts.length < 2);
@@ -162,7 +177,7 @@ export class GrammarReviewStore {
       .flatMap((row) => {
         const session = decode(row);
         return session.turns.flatMap((turn: GrammarTurn) => turn.receipts.map((receipt) => ({
-          ...receipt, sessionId: session.id, exerciseId: turn.exerciseId,
+          ...receipt, sessionId: session.id, exerciseId: turn.exerciseId, version: turn.version,
         })));
       });
   }

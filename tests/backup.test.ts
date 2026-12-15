@@ -2431,3 +2431,36 @@ it('round-trips the Finnish Extension inquiry without exposing its reply or adva
   expect(restored.store.course.extensionComplete('fi')).toBe(false);
   expect(restored.store.course.foundationsReport('fi')).toHaveLength(8);
 }, 45_000);
+
+it('round-trips completed and interrupted form practice with supported retries alongside course history', async () => {
+  const { db, store: { course, grammarReview } } = await learningConnection();
+  for (const { lesson } of courseLessons('fi')) {
+    walkLesson(course, course.begin('fi', lesson.id));
+    if (lesson.id === 'lesson.fi-ext-verbs.ask-and-negate') break;
+  }
+  const scope = { kind: 'concept', id: 'grammar.fi-ext-verbs.present-negatives' } as const;
+  const before = inventory(db, [...cardsTables, ...courseTables]);
+  let session = grammarReview.start('fi', scope);
+  session = grammarReview.act(session, { type: 'draft', value: 'emme puhumme' });
+  session = grammarReview.act(session, { type: 'submit', raw: 'emme puhumme' });
+  expect(session.turns[0].receipts[0].outcome.classification).toBe('conflict');
+  session = grammarReview.act(session, { type: 'retry' });
+  session = grammarReview.act(session, { type: 'help', source: 'reference' });
+  session = grammarReview.act(session, { type: 'draft', value: 'emme puhu' });
+  session = grammarReview.act(session, { type: 'submit', raw: 'emme puhu' });
+  expect(session.turns[0].receipts[1].outcome.modality).toBe('supported_production');
+  session = grammarReview.act(session, { type: 'continue' });
+  session = grammarReview.act(session, { type: 'draft', value: 'et ole' });
+  session = grammarReview.act(session, { type: 'submit', raw: 'et ole' });
+  session = grammarReview.act(session, { type: 'continue' });
+  expect(session.closedAt).not.toBeNull();
+  const receipts = grammarReview.receipts('fi');
+  const pending = grammarReview.act(grammarReview.start('fi', scope), { type: 'draft', value: 'emme' });
+  const candidate = (await pick((await createBackup(prefs())).file.uri))!;
+  await freshTarget(null);
+  await restoreBackup(candidate, prefs());
+  const restored = await learningConnection();
+  expect(inventory(restored.db, [...cardsTables, ...courseTables])).toEqual(before);
+  expect(restored.store.grammarReview.current('fi')).toEqual(pending);
+  expect(restored.store.grammarReview.receipts('fi')).toEqual(receipts);
+}, 45000);

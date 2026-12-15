@@ -1,6 +1,7 @@
 import { z } from 'zod';
 import { courseLessons, introductionForms } from './index';
-import { educationalBlockSchema } from './grammar-enrichment';
+import { extensionLinks } from '../../content/grammar/fi-exercises';
+import { educationalBlockSchema, grammarEnrichment, shop, shopRule } from './grammar-enrichment';
 import { normalizeResponse, type Exercise, type Outcome, type Lesson } from './interaction';
 import type { LearningLanguage } from '../languages';
 
@@ -79,8 +80,7 @@ const fixtures: unknown[] = [
         { kind: 'text', text: tr('The verb form olen identifies the speaker, so minä can be omitted.', 'Verbimuoto olen ilmaisee puhujan, joten sanan minä voi jättää pois.', 'Verbformen olen identifierar talaren, så minä kan utelämnas.') },
       ] },
       { title: tr('Choose the location form', 'Valitse paikallissijamuoto', 'Välj platsformen'), blocks: [
-        { kind: 'word_transformation', original: 'kauppa', result: 'kaupassa', originalSegments: [{ text: 'kau' }, { text: 'pp', emphasis: 'stem' }, { text: 'a' }], segments: [{ text: 'kau' }, { text: 'p', emphasis: 'stem' }, { text: 'a' }, { text: 'ssa', emphasis: 'ending' }], originalMeaning: tr('shop', 'kauppa', 'butik'), resultMeaning: tr('in the shop', 'kaupassa', 'i butiken'), stemChange: tr('pp → p', 'pp → p', 'pp → p') },
-        { kind: 'text', text: tr('Use the taught form kaupassa. The stem changes from pp to p before -ssa in this word.', 'Käytä opittua muotoa kaupassa. Tässä sanassa vartalon pp muuttuu p:ksi ennen päätettä -ssa.', 'Använd den inlärda formen kaupassa. I det här ordet blir stammens pp till p före -ssa.') },
+        shop, shopRule,
       ] },
       { title: tr('Put the forms together', 'Yhdistä muodot', 'Sätt ihop formerna'), blocks: [
         { kind: 'example', text: 'Olen kaupassa.', translation: tr('I am in the shop.', 'Olen kaupassa.', 'Jag är i butiken.') },
@@ -160,13 +160,38 @@ export function validateGrammarFeedback(input: unknown): GrammarFeedbackContent[
   }
   return entries;
 }
-const entries = validateGrammarFeedback(fixtures);
+export const feedbackEntries = validateGrammarFeedback(fixtures);
+
+// Extension near keys include grammatical contrasts, not just spelling.
+// Bind to both the exact authored mistake and its recorded feedback.
+function extensionFeedback(lesson: Lesson, exercise: Exercise, { raw, outcome }: Receipt): GrammarFeedbackContent | undefined {
+  const link = extensionLinks.find(l => l.exerciseId === exercise.id);
+  if (!link) return;
+  const entry = grammarEnrichment('fi', link.conceptId)!;
+  const base = { language: 'fi' as const, exerciseId: exercise.id, conceptId: entry.conceptId,
+    model: outcome.model, title: entry.title, explanation: link.explanation };
+  const blocks = entry.referenceBlocks;
+  if (raw === null && outcome.classification === 'not_sure' && outcome.feedback === exercise.feedback.notSure)
+    return { ...base, kind: 'worked', steps: [
+      { title: entry.terminology, blocks },
+      { title: tr('Apply it here', 'Sovella tähän', 'Tillämpa här'), blocks: [{ kind: 'model', text: outcome.model }] },
+    ] };
+  if (raw === null) return;
+  const key = keyFor(exercise, lesson, raw);
+  if (link.near && outcome.classification === 'near' && outcome.feedback === exercise.feedback.near?.[link.near] &&
+      key === keyFor(exercise, lesson, link.near))
+    return { ...base, kind: 'correction', mistakeKey: link.near, blocks };
+  if (outcome.classification === 'accepted' && outcome.feedback === exercise.feedback.correct &&
+      key === keyFor(exercise, lesson, exercise.accepted[0]))
+    return { ...base, kind: 'reinforcement', blocks };
+}
 
 /** Resolve only against the recorded receipt; never reevaluate or mutate it. */
 export function resolveGrammarFeedback(language: LearningLanguage, lesson: Lesson, exercise: Exercise, receipt: Receipt) {
   if (exercise.lessonId !== lesson.id || !supported(exercise) || receipt.outcome.model !== modelFor(exercise)) return undefined;
   const { raw, outcome } = receipt;
-  return entries.find((entry) => {
+  if (language === 'fi' && exercise.id.startsWith('ex.fi-ext-')) return extensionFeedback(lesson, exercise, receipt);
+  return feedbackEntries.find((entry) => {
     if (entry.language !== language || entry.exerciseId !== exercise.id || entry.model !== outcome.model ||
         !exercise.linked.includes(entry.conceptId)) return false;
     if (entry.kind === 'worked') return raw === null && outcome.classification === 'not_sure' && outcome.feedback === exercise.feedback.notSure;

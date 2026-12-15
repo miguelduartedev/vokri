@@ -5,18 +5,18 @@ import { Redirect, router, useFocusEffect, useLocalSearchParams } from 'expo-rou
 import { useCallback, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { Keyboard, View } from 'react-native';
 import { useLanguage } from '../cards/discover-controls';
-import { courseLessons } from '../domain/course';
-import { grammarAssistance } from '../domain/course/grammar-enrichment';
+import { grammarEnrichment } from '../domain/course/grammar-enrichment';
 import { resolveGrammarFeedback } from '../domain/course/grammar-feedback';
 import { grammarComparison } from '../domain/course/grammar-library';
 import { referenceIndex } from '../domain/course/references';
-import { currentGrammarAdmissions, frozenGrammarAdmission, grammarTargets, scopeTargets, type GrammarScope } from '../domain/learning/grammar-review';
+import { currentSource, formFeedback, practiceHelp, currentGrammarAdmissions, frozenGrammarAdmission, grammarTargets, scopeTargets, type GrammarScope } from '../domain/learning/grammar-review';
 import type { LearningLanguage } from '../domain/languages';
 import { useLearning } from '../learning/provider';
 import type { GrammarSession, GrammarReviewStore } from '../learning/grammar-review-store';
 import { useStudyActivity } from '../learning/time/runtime';
 import { grammarPracticeRoute, grammarReviewReferenceRoute } from '../navigation/destinations';
 import { AnswerField } from '../ui/AnswerField';
+import { EducationalBlocks } from '../ui/grammar';
 import { GrammarHelp } from '../ui/GrammarHelp';
 import { GrammarFeedback } from '../ui/GrammarFeedback';
 import { LearningFrame } from '../ui/LearningFrame';
@@ -45,12 +45,13 @@ export function GrammarPracticeEntry({ language, scope }: { language: LearningLa
   const { grammarReview, course } = store;
   const revision = useSyncExternalStore(store.subscribe, store.getRevision);
   const scopeId = scope.kind === 'general' ? '' : scope.id;
-  const candidates = useMemo(() => grammarReview.candidates(language,
+  const active = grammarReview.current(language);
+  const activeId = active?.id;
+  const candidates = useMemo(() => activeId ? [] : grammarReview.candidates(language,
     scope.kind === 'general' ? { kind: 'general' } : { kind: scope.kind, id: scopeId }),
     // Database changes are represented by revision.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [grammarReview, language, scope.kind, scopeId, revision]);
-  const active = grammarReview.current(language);
+    [grammarReview, language, scope.kind, scopeId, activeId, revision]);
   const { name } = useGrammarNames(language);
   const [error, setError] = useState(false);
   const opening = useRef(false);
@@ -138,16 +139,16 @@ function GrammarTurnView({ session, grammarReview }: { session: GrammarSession; 
   const turn = turns[cursor];
   const admission = frozenGrammarAdmission(language, turn.exerciseId, turn.version);
   const ex = admission.exercise;
-  const unit = courseLessons(language).find((u) => u.lesson.id === ex.lessonId);
-  const compatible = unit && unit.source.contentRevision === admission.revision &&
-    JSON.stringify(unit.lesson.normalization) === JSON.stringify(admission.normalization) &&
-    JSON.stringify(unit.lesson.exercises.find((e) => e.id === ex.id)) === JSON.stringify(ex);
-  const presentation = compatible && unit ? coursePresentation(unit, locale, counterpart) : undefined;
+  const unit = currentSource(admission);
+  const formTask = admission.version === 2;
+  const pattern = formTask && unit ? grammarEnrichment(language, grammarTargets(admission)[0]) : undefined;
+  const presentation = unit && !formTask ? coursePresentation(unit, locale, counterpart) : undefined;
   const copy = presentation?.authored?.exercise(ex.id, counterpart);
   const overlay = presentation?.exercise(ex.id);
   const receipt = turn.pending ? turn.receipts.at(-1) : undefined;
-  const feedback = receipt && compatible && unit ? resolveGrammarFeedback(language, unit.lesson, ex, receipt) : undefined;
-  const assistance = compatible && !turn.pending && ex.kind !== 'multiple_choice' ? grammarAssistance(language, ex.id) : [];
+  const feedback = receipt && unit ? (formTask ? formFeedback(admission, receipt)
+    : resolveGrammarFeedback(language, unit.lesson, ex, receipt)) : undefined;
+  const assistance = unit && !turn.pending ? practiceHelp(admission) : [];
   function act(action: Parameters<GrammarReviewStore['act']>[1]) {
     try {
       grammarReview.act(session, action);
@@ -170,20 +171,30 @@ function GrammarTurnView({ session, grammarReview }: { session: GrammarSession; 
     accepted: t('course.correct'), near: t('course.checkTheSpelling'), conflict: t('course.anotherLook'),
     alternative: t('course.thatWorksInConversation'), unresolved: t('course.oneWayToAnswer'), not_sure: t('course.oneWayToAnswer'),
   })[receipt.outcome.classification];
-  const feedbackText = receipt && ((compatible && unit ? authoredFeedbackFor(unit, ex, receipt, locale) : undefined) ?? receipt.outcome.feedback);
+  const feedbackText = receipt && (formTask
+    ? receipt.outcome.classification === 'accepted' ? t('grammar.formConfirmed')
+      : receipt.outcome.classification === 'conflict' ? t('grammar.formHint') : t('grammar.compareModel')
+    : (unit ? authoredFeedbackFor(unit, ex, receipt, locale) : undefined) ?? receipt.outcome.feedback);
   const submit = (raw: string | null) => { Keyboard.dismiss(); act({ type: 'submit', raw }); };
   const retry = !!receipt && turn.receipts.length === 1 && receipt.outcome.canRetry;
-  return <LearningFrame header={header}
+  return <LearningFrame key={turn.receipts.length + '/' + turn.pending} header={header}
     primary={receipt ? <Button label={t('action.continue')} onPress={() => act({ type: 'continue' })} />
       : <Button label={t('cards.checkAnswer')} disabled={!turn.draft.trim()} onPress={() => submit(turn.draft)} />}
     secondary={receipt ? retry && <Button variant="secondary" label={t('action.retry')} onPress={() => { if (act({ type: 'retry' })) setExpanded(false); }} />
       : <Button variant="secondary" label={t('cards.iMNotSureYet')} onPress={() => submit(null)} />}>
     <Type variant="eyebrow" color={colors.secondary}>{t(ex.kind === 'multiple_choice' ? 'grammar.practiceRecognition' : 'grammar.practiceTitle').toUpperCase()}</Type>
-    <Type variant="title" accessibilityRole="header">{emphasis(copy?.instruction ?? overlay?.instruction ?? ex.prompt)}</Type>
+    {formTask ? <>
+      <Type variant="title" accessibilityRole="header">{t(ex.kind === 'multiple_choice' ? 'grammar.pick' :
+        admission.negative ? 'grammar.negativeFill' : 'grammar.fill')}</Type>
+      <View style={{ gap: 4 }}>
+        <Type variant="caption" color={colors.secondary}>{t('grammar.original')}</Type>
+        <Type variant="section" accessibilityLanguage={language}>{ex.prompt}</Type>
+      </View>
+    </> : <Type variant="title" accessibilityRole="header">{emphasis(copy?.instruction ?? overlay?.instruction ?? ex.prompt)}</Type>}
     {copy?.cue && <Type accessibilityLanguage={copy.cue.locale}>{copy.cue.text}</Type>}
-    {ex.stimulus && <Type variant="page" accessibilityLanguage={copy?.stimulusLocale}>{emphasis(copy?.stimulus ?? ex.stimulus)}</Type>}
+    {ex.stimulus && <Type variant="page" accessibilityLanguage={formTask ? language : copy?.stimulusLocale}>{emphasis(copy?.stimulus ?? ex.stimulus)}</Type>}
     {ex.kind === 'transform' && <Type color={colors.secondary}>{copy?.preserve ?? ex.preserve}</Type>}
-    {locale !== 'en' && !copy?.instruction && !overlay?.instruction && <Type variant="caption">{t('course.englishCueInInstruction')}</Type>}
+    {!formTask && locale !== 'en' && !copy?.instruction && !overlay?.instruction && <Type variant="caption">{t('course.englishCueInInstruction')}</Type>}
     {!receipt && <>
       {ex.kind === 'multiple_choice' ? ex.choices.map((choice) =>
         <Button key={choice.id} label={(copy?.choice(choice.id) ?? choice.text).replace(/\*\*/g, '')} align="left"
@@ -191,7 +202,13 @@ function GrammarTurnView({ session, grammarReview }: { session: GrammarSession; 
           onPress={() => act({ type: 'draft', value: choice.id })} />)
         : <AnswerField label={t('cards.yourAnswer')} language={language} value={turn.draft} onChange={(value) => act({ type: 'draft', value })} />}
       {!!assistance.length && <GrammarHelp language={language} assistance={assistance} expanded={expanded}
-        onToggle={() => expanded ? setExpanded(false) : act({ type: 'help', source: 'hint' }) && setExpanded(true)} onReference={openReference} />}
+        onToggle={() => {
+          if (expanded) setExpanded(false);
+          else if (act({ type: 'help', source: 'hint' })) {
+            Keyboard.dismiss();
+            setExpanded(true);
+          }
+        }} onReference={openReference} />}
     </>}
     {receipt && heading && feedbackText && (feedback ?
       <GrammarFeedback content={feedback} language={language} submitted={submitted} model={receipt.outcome.model}
@@ -201,6 +218,8 @@ function GrammarTurnView({ session, grammarReview }: { session: GrammarSession; 
         {submitted !== undefined && <View><Type variant="caption">{t('cards.yourAnswer')}</Type><Type accessibilityLanguage={language}>{submitted}</Type></View>}
         <Type>{emphasis(feedbackText)}</Type>
         {receipt.outcome.classification !== 'accepted' && <Type variant="title" accessibilityLanguage={language}>{receipt.outcome.model}</Type>}
+        {pattern && receipt.outcome.classification !== 'accepted' &&
+          <EducationalBlocks language={language} blocks={pattern.referenceBlocks} />}
         {grammarTargets(admission).map((id) => <Control key={id} onPress={() => openReference(id)}>
           <Type variant="label">{t('grammar.openReference', { concept: name(id) })}</Type>
         </Control>)}

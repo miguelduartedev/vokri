@@ -1,3 +1,7 @@
+import { word } from '../../content/grammar/authoring';
+import { extensionLinks } from '../../content/grammar/fi-exercises';
+import { construction } from '../../content/grammar/fi-construction';
+import { patterns } from '../../content/grammar/fi-patterns';
 import { z } from 'zod';
 import { courseLessons, introductionForms } from './index';
 import type { LearningLanguage } from '../languages';
@@ -48,6 +52,7 @@ const formComparison = z.strictObject({
 export const educationalBlockSchema = z.union([
   transformation, comparison, formComparison,
   z.strictObject({ kind: z.literal('text'), text: copy }),
+  z.strictObject({ kind: z.literal('model'), text }),
   z.strictObject({ kind: z.literal('example'), text, translation: copy }),
 ]);
 export type EducationalBlock = z.infer<typeof educationalBlockSchema>;
@@ -73,12 +78,12 @@ const house = {
   kind: 'word_transformation', original: 'talo', result: 'talossa',
   segments: [{ text: 'talo' }, { text: 'ssa', emphasis: 'ending' }],
   originalMeaning: tr('house', 'talo', 'hus'), resultMeaning: tr('in the house', 'talossa', 'i huset'),
-} as const;
+} satisfies EducationalBlock;
 const village = {
   kind: 'word_transformation', original: 'kylä', result: 'kylässä',
   segments: [{ text: 'kylä' }, { text: 'ssä', emphasis: 'ending' }],
   originalMeaning: tr('village', 'kylä', 'by'), resultMeaning: tr('in the village', 'kylässä', 'i byn'),
-} as const;
+} satisfies EducationalBlock;
 const order = {
   kind: 'sentence_comparison',
   sentences: [
@@ -89,14 +94,14 @@ const order = {
       { role: 'time', text: 'Klockan åtta' }, { role: 'finite_verb', text: 'börjar', emphasized: true }, { role: 'subject', text: 'jag.' },
     ], translation: tr('At eight, I start.', 'Kello kahdeksan aloitan.', 'Klockan åtta börjar jag.') },
   ],
-} as const;
-const shop = {
+} satisfies EducationalBlock;
+export const shop = {
   kind: 'word_transformation', original: 'kauppa', result: 'kaupassa',
   originalSegments: [{ text: 'kau' }, { text: 'pp', emphasis: 'stem' }, { text: 'a' }],
   segments: [{ text: 'kau' }, { text: 'p', emphasis: 'stem' }, { text: 'a' }, { text: 'ssa', emphasis: 'ending' }],
   originalMeaning: tr('shop', 'kauppa', 'butik'), resultMeaning: tr('in the shop', 'kaupassa', 'i butiken'),
   stemChange: tr('pp → p', 'pp → p', 'pp → p'),
-} as const;
+} satisfies EducationalBlock;
 const morning = {
   kind: 'sentence_comparison',
   sentences: [
@@ -107,7 +112,7 @@ const morning = {
       { role: 'time', text: 'På morgonen' }, { role: 'finite_verb', text: 'jobbar', emphasized: true }, { role: 'subject', text: 'jag.' },
     ], translation: tr('In the morning I work.', 'Aamulla työskentelen.', 'På morgonen jobbar jag.') },
   ],
-} as const;
+} satisfies EducationalBlock;
 const singularAgreement = [
   { label: tr('En-word', 'En-sana', 'En-ord'), form: 'en rolig film',
     segments: [{ text: 'en', emphasis: 'cue' }, { text: ' rolig film' }],
@@ -115,13 +120,18 @@ const singularAgreement = [
   { label: tr('Ett-word', 'Ett-sana', 'Ett-ord'), form: 'ett roligt spel',
     segments: [{ text: 'ett', emphasis: 'cue' }, { text: ' rolig' }, { text: 't', emphasis: 'ending' }, { text: ' spel' }],
     translation: tr('a fun game', 'hauska peli', 'ett roligt spel') },
-] as const;
+] satisfies z.infer<typeof formComparison>['forms'];
 const pluralAgreement = {
   label: tr('Plural', 'Monikko', 'Plural'), form: 'två roliga filmer',
   segments: [{ text: 'två', emphasis: 'cue' }, { text: ' rolig' }, { text: 'a', emphasis: 'ending' }, { text: ' filmer' }],
   translation: tr('two fun films', 'kaksi hauskaa elokuvaa', 'två roliga filmer'),
-} as const;
-const fixtures: unknown[] = [
+} satisfies z.infer<typeof formComparison>['forms'][number];
+export const shopRule: EducationalBlock = { kind: 'text', text: tr(
+  'Where? Use the inessive. The a and u in kauppa call for -ssa. This noun takes the weak grade here, so pp becomes p. Build kaupa- + -ssa → kaupassa. In kauppaan (into the shop), pp stays. Learn which stems alternate with each noun.',
+  'Missä? Käytä inessiiviä. Sanan kauppa a ja u ovat takavokaaleja, joten pääte on -ssa. Tässä sanassa käytetään inessiivissä heikkoa astetta, joten pp vaihtuu p:ksi. Yhdistä kaupa- + -ssa → kaupassa. Muodossa kauppaan säilyy pp. Opettele vartaloiden vaihtelu sanan mukana.',
+  'Var? Använd inessiv. Vokalerna a och u i kauppa ger ändelsen -ssa. Här har ordet svagt stadium, så pp blir p. Sätt ihop kaupa- + -ssa → kaupassa. I kauppaan (in i butiken) står pp kvar. Lär dig vilka stammar som växlar för varje ord.',
+) };
+const fixtures: GrammarEnrichment[] = [
   {
     language: 'fi', conceptId: 'grammar.inessive-ssa-ssa',
     title: tr('Saying where something is', 'Paikan ilmaiseminen', 'Att säga var något är'),
@@ -134,14 +144,14 @@ const fixtures: unknown[] = [
     referenceBlocks: [
       { kind: 'text', text: tr('The inessive often expresses being in a place. Vowel harmony determines whether the ending is -ssa or -ssä. Some nouns also change their stem.', 'Inessiivi ilmaisee usein paikassa olemista. Vokaalisointu määrää, onko pääte -ssa vai -ssä. Joidenkin substantiivien vartalo myös muuttuu.', 'Inessiv uttrycker ofta befintlighet på en plats. Vokalharmonin avgör om ändelsen är -ssa eller -ssä. Vissa substantiv ändrar också stam.') },
       house, village,
-      { kind: 'text', text: tr('Some nouns change their stem. Learn the complete inflected form.', 'Joidenkin substantiivien vartalo muuttuu. Opettele koko taivutusmuoto.', 'Vissa substantiv ändrar stam. Lär dig hela den böjda formen.') },
+      shopRule,
       shop,
       { kind: 'example', text: 'Olen talossa.', translation: tr('I am in the house.', 'Olen talossa.', 'Jag är i huset.') },
       { kind: 'example', text: 'Asun kylässä.', translation: tr('I live in the village.', 'Asun kylässä.', 'Jag bor i byn.') },
     ],
     teaching: [
       { stepId: 'step.where-are-you.saying-in.inessive', blocks: [house] },
-      { stepId: 'step.where-are-you.saying-in.front-vowels', blocks: [house, village] },
+      { stepId: 'step.where-are-you.saying-in.front-vowels', blocks: [house, village, shopRule, shop] },
     ],
     assistance: [{ exerciseId: 'ex.where-are-you.location-review.final-in-shop', blocks: [house, village],
       explanation: tr('Are you describing where you are or where you are going? Recall the taught location form, including its stem change.', 'Kuvaatko sitä, missä olet vai minne menet? Palauta mieleesi opittu paikallissijamuoto ja sen vartalonmuutos.', 'Beskriver du var du är eller vart du är på väg? Minns den inlärda platsformen och dess stamändring.') }],
@@ -176,7 +186,7 @@ const fixtures: unknown[] = [
       { kind: 'text', text: tr('The shop forms are kaupassa (where), kaupasta (from where) and kauppaan (to where). Learn them as whole forms first. The first two use one p; the destination form retains pp.', 'Kaupan muodot ovat kaupassa (missä), kaupasta (mistä) ja kauppaan (minne). Opettele ne ensin kokonaisina. Kahdessa ensimmäisessä on yksi p, määränpään muodossa pp.', 'Butikens former är kaupassa (var), kaupasta (varifrån) och kauppaan (vart). Lär dig först formerna som helheter. De två första har ett p; målformen har pp.') },
       shop,
     ],
-    teaching: [{ stepId: 'step.fi-ext-housing.say-from-and-to.route-roles', blocks: [shop] }],
+    teaching: [{ stepId: 'step.fi-ext-housing.say-from-and-to.route-roles', blocks: [shop, shopRule] }],
     assistance: [],
   },
   {
@@ -186,7 +196,7 @@ const fixtures: unknown[] = [
     description: tr('Many adjectives change with noun gender and number.', 'Monet adjektiivit muuttuvat substantiivin suvun ja luvun mukaan.', 'Många adjektiv ändras efter substantivets genus och numerus.'),
     category: 'nouns_cases', forms: ['-t', '-a'],
     aliases: { en: ['adjective', 'agreement', 'adjective agreement', 'en', 'ett', 'plural'], fi: ['adjektiivi', 'kongruenssi', 'monikko'], sv: ['adjektiv', 'kongruens', 'adjektivkongruens', 'plural'] },
-    relatedConceptIds: [],
+    relatedConceptIds: ['grammar.singular-article-pair', 'grammar.adjective-after-vara'],
     referenceBlocks: [
       { kind: 'text', text: tr('In these indefinite noun phrases, rolig goes with the en-word, roligt with the ett-word, and roliga with plural nouns. Many adjectives follow this pattern, but not all.', 'Näissä epämääräisissä substantiivilausekkeissa rolig liittyy en-sanaan, roligt ett-sanaan ja roliga monikkoon. Monet adjektiivit noudattavat tätä kaavaa, mutta eivät kaikki.', 'I dessa obestämda nominalfraser hör rolig ihop med en-ordet, roligt med ett-ordet och roliga med plural. Många adjektiv följer mönstret, men inte alla.') },
       { kind: 'form_comparison', forms: [...singularAgreement, pluralAgreement] },
@@ -213,7 +223,7 @@ const fixtures: unknown[] = [
       ] },
     ],
     commonMistakes: [{ incorrect: 'kaksi omenat', correct: 'kaksi omenaa', explanation: tr('Use the singular partitive, not the ordinary plural, in this construction.', 'Käytä tässä rakenteessa yksikön partitiivia, älä tavallista monikkoa.', 'Använd singular partitiv, inte vanlig plural, i den här konstruktionen.') }],
-    teaching: [], assistance: [],
+    teaching: [{ stepId: 'step.food-and-quantities.a-little-a-lot-two.one-two', blocks: [{ kind: 'example', text: 'Kaksi omenaa.', translation: tr('Two apples.', 'Kaksi omenaa.', 'Två äpplen.') }] }], assistance: [],
   },
   {
     language: 'fi', conceptId: 'grammar.people.possession-negative',
@@ -228,20 +238,30 @@ const fixtures: unknown[] = [
       { kind: 'example', text: 'Minulla ei ole siskoa.', translation: tr('I do not have a sister.', 'Minulla ei ole siskoa.', 'Jag har ingen syster.') },
       { kind: 'example', text: 'Minulla ei ole veljeä.', translation: tr('I do not have a brother.', 'Minulla ei ole veljeä.', 'Jag har ingen bror.') },
     ],
-    teaching: [],
+    teaching: [{ stepId: 'step.people-and-descriptions.people-close-to-you.negative-grammar', blocks: [
+      { kind: 'text', text: tr('Keep minulla. Replace on with ei ole. Here the noun takes the singular partitive. Sisko adds -a, but veli needs the stem velje- and -ä.',
+        'Säilytä minulla. Korvaa on muodolla ei ole. Substantiivi tulee tässä yksikön partitiiviin. Sisko saa päätteen -a, mutta veli tarvitsee vartalon velje- ja päätteen -ä.',
+        'Behåll minulla. Byt on mot ei ole. Här står substantivet i singular partitiv. Sisko får -a men veli behöver stammen velje- och -ä.') },
+      word('vel|i|', 'vel|je|', 'ä', 'brother', 'brother (partitive)', 'bror', 'bror (partitiv)', 'veli → velje-'),
+    ] }],
     assistance: ['ex.people-and-descriptions.people-close-to-you.negative-sister', 'ex.people-and-descriptions.people-close-to-you.negative-brother'].map((exerciseId) => ({
       exerciseId, explanation: tr('Recall the taught negative possession pattern. Replace the affirmative verb with ei ole, then choose the taught noun form. Do not copy the dictionary form unchanged.', 'Palauta mieleen opittu kielteinen omistusrakenne. Korvaa myönteinen verbi muodolla ei ole ja valitse opittu substantiivin muoto. Älä kopioi perusmuotoa sellaisenaan.', 'Minns det inlärda nekande ägandemönstret. Byt det jakande verbet mot ei ole och välj sedan den inlärda substantivformen. Kopiera inte grundformen oförändrad.'),
     })),
   },
+  ...construction,
+  ...patterns,
 ];
 
 export function validateGrammarEnrichments(input: unknown): GrammarEnrichment[] {
   const entries = z.array(grammarEnrichmentSchema).parse(input);
+  const known = (language: LearningLanguage) => new Set(courseLessons(language).flatMap(u =>
+    u.lesson.steps.flatMap(s => introductionForms(u, s).map(f => f.target))));
+  const targets = { fi: known('fi'), sv: known('sv') };
   const seen = new Set<string>();
   for (const entry of entries) {
     const { language, conceptId } = entry;
     const lessons = courseLessons(language);
-    const introduced = new Set(lessons.flatMap((u) => u.lesson.steps.flatMap((s) => introductionForms(u, s).map((f) => f.target))));
+    const introduced = targets[language];
     const key = language + '/' + conceptId;
     if (!conceptId.startsWith('grammar.') || !introduced.has(conceptId) || seen.has(key))
       throw Error('Invalid or duplicate grammar enrichment: ' + key);
@@ -254,22 +274,23 @@ export function validateGrammarEnrichments(input: unknown): GrammarEnrichment[] 
       throw Error('Invalid related grammar concept: ' + key);
     if (new Set(entry.teaching.map((t) => t.stepId)).size !== entry.teaching.length ||
         entry.teaching.some((t) => !lessons.some((u) => u.lesson.steps.some((s) =>
-          s.id === t.stepId && s.kind === 'grammar_explanation' && s.linked.includes(conceptId)))))
-      // A teaching step may explicitly link a related concept instead of the primary concept.
-      // Keep that relationship explicit, never infer it from text.
-      {
-        if (new Set(entry.teaching.map((t) => t.stepId)).size !== entry.teaching.length ||
-            entry.teaching.some((t) => !lessons.some((u) => u.lesson.steps.some((s) =>
-              s.id === t.stepId && s.kind === 'grammar_explanation' &&
-              s.linked.some((id) => id === conceptId || entry.relatedConceptIds.includes(id))))))
-          throw Error('Invalid grammar teaching step: ' + key);
-      }
+          s.id === t.stepId && s.kind === 'grammar_explanation' &&
+          s.linked.some((id) => id === conceptId || entry.relatedConceptIds.includes(id))))))
+      throw Error('Invalid grammar teaching step: ' + key);
     if (new Set(entry.assistance.map((a) => a.exerciseId)).size !== entry.assistance.length ||
         entry.assistance.some((a) => !lessons.some((u) => u.lesson.exercises.some((e) =>
-          e.id === a.exerciseId && e.linked.includes(conceptId)))))
+          e.id === a.exerciseId && (e.linked.includes(conceptId) ||
+            (language === 'fi' && extensionLinks.some(link => link.exerciseId === e.id && link.conceptId === conceptId)))))))
       throw Error('Invalid grammar assistance exercise: ' + key);
   }
   return entries;
+}
+// The supplemental exercise links carry instructions only. Keep canonical
+// evaluator inputs, including the original linked/scored arrays, unchanged.
+for (const link of extensionLinks) {
+  const owner = fixtures.find(e => e.language === 'fi' && e.conceptId === link.conceptId);
+  if (!owner) throw Error('Missing Finnish pattern ' + link.conceptId);
+  owner.assistance.push({ exerciseId: link.exerciseId, explanation: link.explanation });
 }
 const entries = validateGrammarEnrichments(fixtures);
 export const grammarEnrichment = (language: LearningLanguage, conceptId: string) =>
