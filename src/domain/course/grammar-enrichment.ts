@@ -62,7 +62,7 @@ export const grammarEnrichmentSchema = z.strictObject({
   relatedConceptIds: z.array(text),
   referenceBlocks: z.array(educationalBlockSchema).min(1),
   teaching: z.array(z.strictObject({ stepId: text, blocks: z.array(educationalBlockSchema).min(1) })),
-  assistance: z.array(z.strictObject({ exerciseId: text, explanation: copy })),
+  assistance: z.array(z.strictObject({ exerciseId: text, explanation: copy, blocks: z.array(educationalBlockSchema).optional() })),
 });
 export type GrammarEnrichment = z.infer<typeof grammarEnrichmentSchema>;
 const tr = (en: string, fi: string, sv: string) => ({ en, fi, sv });
@@ -107,7 +107,7 @@ const fixtures: unknown[] = [
       { stepId: 'step.where-are-you.saying-in.inessive', blocks: [house] },
       { stepId: 'step.where-are-you.saying-in.front-vowels', blocks: [village] },
     ],
-    assistance: [{ exerciseId: 'ex.where-are-you.location-review.final-in-shop',
+    assistance: [{ exerciseId: 'ex.where-are-you.location-review.final-in-shop', blocks: [house, village],
       explanation: tr('Are you describing where you are or where you are going? Recall the taught location form, including its stem change.', 'Kuvaatko sitä, missä olet vai minne menet? Palauta mieleesi opittu paikallissijamuoto ja sen vartalonmuutos.', 'Beskriver du var du är eller vart du är på väg? Minns den inlärda platsformen och dess stamändring.') }],
   },
   {
@@ -123,7 +123,7 @@ const fixtures: unknown[] = [
       order,
     ],
     teaching: [{ stepId: 'step.daily-timetable.time-takes-one-place', blocks: [order] }],
-    assistance: [{ exerciseId: 'ex.daily-timetable.type-a-new-time-led-entry',
+    assistance: [{ exerciseId: 'ex.daily-timetable.type-a-new-time-led-entry', blocks: [order],
       explanation: tr('Treat the entire opening time expression as one group. Put the finite verb next, then the subject.', 'Käsittele koko alun ajanilmausta yhtenä ryhmänä. Sijoita seuraavaksi finiittiverbi ja sitten subjekti.', 'Behandla hela tidsuttrycket i början som ett satsled. Placera därefter det finita verbet och sedan subjektet.') }],
   },
 ];
@@ -168,5 +168,5 @@ export const grammarTeaching = (language: LearningLanguage, stepId: string) =>
   entries.filter((e) => e.language === language).flatMap((e) => e.teaching.filter((t) => t.stepId === stepId).flatMap((t) => t.blocks));
 export const grammarAssistance = (language: LearningLanguage, exerciseId: string) =>
   entries.filter((e) => e.language === language).flatMap((e) => e.assistance.filter((a) => a.exerciseId === exerciseId).map((a) => ({
-    conceptId: e.conceptId, explanation: a.explanation,
+    conceptId: e.conceptId, explanation: a.explanation, blocks: a.blocks,
   })));

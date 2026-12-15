@@ -1,6 +1,7 @@
 import { confidenceExit, confidenceSamples } from '../domain/course/confidence';
 import { foundationsSamples, summarizeWritingSamples, writingSampleStatus } from '../domain/course/foundations';
 import { extensionStages, finnishExtensionExit } from '../domain/course/extension';
+import { grammarAssistance } from '../domain/course/grammar-enrichment';
 import type { Encounter } from '../domain/course/references';
 import { openingUnit, resolveLesson, courseLessons, courseUnits, foundationsUnits, finalFoundationsLesson, introductionForms, canResumeLesson } from '../domain/course';
 import {
@@ -13,6 +14,8 @@ import {
   applyPair,
   boardPage,
   type Endpoint,
+  type GrammarHelpSource,
+  supportsGrammarHelp,
   enterStep,
   evaluate,
   exerciseAt,
@@ -44,6 +47,7 @@ export type Submission = {
 type Row = Omit<Attempt, 'checkpoint'> & { checkpoint: string };
 export type CourseAction =
   | { type: 'submit'; raw: string | null }
+  | { type: 'grammar_help'; source: GrammarHelpSource }
   | { type: 'tokens'; tokens: string[] }
   | { type: 'endpoint'; endpoint: Endpoint }
   | { type: 'retry' | 'continue' | 'skip' | 'price_lookup' };
@@ -506,6 +510,21 @@ export class CourseStore {
           a.id,
         );
       };
+      if (action.type === 'grammar_help') {
+        if (cp.version !== 2 || cp.pending || !ex || !supportsGrammarHelp(ex) ||
+            !grammarAssistance(a.languageId, ex.id).length)
+          throw Error('Grammar assistance unavailable.');
+        // Assistance is monotonic within a turn; reference is stronger than inline help.
+        // Like draft edits it does not consume an exercise transition.
+        if (cp.grammarHelp === 'reference' || cp.grammarHelp === action.source) return;
+        this.db.runSync(
+          'UPDATE lesson_attempts SET checkpoint=?,updatedAt=? WHERE id=?',
+          JSON.stringify({ ...cp, grammarHelp: action.source }),
+          now,
+          a.id,
+        );
+        return;
+      }
       if (action.type === 'price_lookup') {
         if (cp.pending || ex?.kind !== 'multiple_choice' || !ex.priceLookup)
           throw Error('Price lookup unavailable.');
@@ -599,7 +618,7 @@ export class CourseStore {
             a.revision,
             ex.id,
             raw,
-            seen,
+            seen || !!cp.grammarHelp,
             !!supportSource && wasRevealed(supportSource),
             [
               ...ex.dimensionSupport?.flatMap(({ exerciseId, dimensions }) =>
@@ -619,8 +638,9 @@ export class CourseStore {
           a.revision,
           raw,
           JSON.stringify(result),
-          JSON.stringify(cp.priceLookup
-            ? { choices: cp.order, priceLookup: true }
+          JSON.stringify(cp.grammarHelp
+            ? { choices: cp.order, grammarHelp: cp.grammarHelp }
+            : cp.priceLookup ? { choices: cp.order, priceLookup: true }
             : cp.board ? { left: cp.order, right: cp.board.right } : cp.order),
           now,
         );

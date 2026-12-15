@@ -1,6 +1,7 @@
 import { walkLesson } from './course-fixture';
 import { bilingualInventory } from './backup-inventory';
-import { openingUnit, unitLessons } from '@/domain/course';
+import { openingUnit, unitLessons, courseLessons } from '@/domain/course';
+import { exerciseAt } from '@/domain/course/interaction';
 import { testDatabase } from './learning-db';
 import path from 'node:path';
 import { AppState } from 'react-native';
@@ -1395,4 +1396,49 @@ it('switches app and counterpart languages in Settings without changing the rout
   expect(saved).toMatchObject({
     activeLearningLanguage: 'sv', appearance: 'light', appLocale: 'fi', translationLanguage: 'sv',
   });
+});
+
+it.each([
+  ['fi', 'lesson.where-are-you.location-review', 'ex.where-are-you.location-review.final-in-shop', 'Saying where something is'],
+  ['sv', 'lesson.daily-timetable.lead-with-the-time', 'ex.daily-timetable.type-a-new-time-led-entry', 'Putting time first'],
+] as const)('preserves the %s written exercise through contextual grammar disclosure and reference navigation', async (language, lessonId, exerciseId, title) => {
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify({
+    schemaVersion: 1, activeLearningLanguage: language, appearance: 'light', appLocale: 'en', translationLanguage: 'en',
+  }));
+  const { course } = await openLearningStore();
+  const lessons = courseLessons(language);
+  const target = lessons.findIndex((u) => u.lesson.id === lessonId);
+  for (const { lesson } of lessons.slice(0, target)) walkLesson(course, course.begin(language, lesson.id));
+  const lesson = lessons[target].lesson;
+  const exercise = lesson.exercises.find((e) => e.id === exerciseId)!;
+  const attempt = walkLesson(course, course.begin(language, lessonId), ({ checkpoint }) =>
+    exerciseAt(lesson, checkpoint.stepId, checkpoint.child, checkpoint.variant)?.id === exerciseId);
+  const current = () => course.current(language, lessonId)!;
+  await renderRouter(routes, { initialUrl: '/learn/' + language + '/' + lessonId });
+  const control = await screen.findByLabelText('Grammar help');
+  expect(control.props.accessibilityState.expanded).toBe(false);
+  expect(current().checkpoint.grammarHelp).toBeUndefined();
+  await fireEvent.changeText(screen.getByLabelText('Your answer'), 'partial');
+  await fireEvent.press(control);
+  expect(screen.getByLabelText('Grammar help').props.accessibilityState.expanded).toBe(true);
+  expect(current().checkpoint.grammarHelp).toBe('hint');
+  expect(screen.getByLabelText('Your answer').props.value).toBe('partial');
+  await fireEvent.press(screen.getByLabelText('Grammar help'));
+  expect(screen.getByLabelText('Grammar help').props.accessibilityState.expanded).toBe(false);
+  expect(current().checkpoint.grammarHelp).toBe('hint');
+  await fireEvent.press(screen.getByLabelText('Grammar help'));
+  await fireEvent.press(screen.getByLabelText('Learn more: ' + title));
+  await screen.findByText(title);
+  await waitFor(() => expect(screen).toHavePathname('/reference'));
+  expect(current().checkpoint).toMatchObject({ draft: 'partial', grammarHelp: 'reference' });
+  await fireEvent.press(screen.getByLabelText('Back to Lesson'));
+  await waitFor(() => expect(screen).toHavePathname('/learn/' + language + '/' + lessonId));
+  expect(current().id).toBe(attempt.id);
+  expect(current().sequence).toBe(attempt.sequence);
+  expect(screen.getByLabelText('Your answer').props.value).toBe('partial');
+  await fireEvent.changeText(screen.getByLabelText('Your answer'), exercise.accepted[0]);
+  await fireEvent.press(screen.getByText('Check answer'));
+  await waitFor(() => expect(current().checkpoint.pending).toBe(true));
+  expect(course.latest(current(), exerciseId)?.outcome).toMatchObject({ classification: 'accepted', assisted: true });
+  expect(mockDatabase.getAllSync('SELECT id FROM lesson_attempts WHERE lessonId=?', lessonId)).toHaveLength(1);
 });

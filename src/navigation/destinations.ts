@@ -42,6 +42,9 @@ export function referenceRoute(
 ) {
   return { pathname: '/reference', params: { language, category, id, from } } as const;
 }
+export function grammarReferenceRoute(language: LearningLanguage, id: string, lessonId: string, attemptId: string, caller: 'home' | 'course') {
+  return { pathname: '/reference', params: { language, category: 'grammar', id, from: 'lesson', lessonId, attemptId, caller } } as const;
+}
 export type HistoryScope = LearningLanguage | 'both';
 export function historyDetailRoute(
   scope: HistoryScope,
