@@ -1,3 +1,4 @@
+import { extensionLinks } from '../../content/grammar/fi-exercises';
 import { z } from 'zod';
 import { assessProfile } from './profile-answer';
 import { assessPlan } from './plan-answer';
@@ -15,7 +16,8 @@ export type GrammarHelpSource = z.infer<typeof grammarHelpSource>;
 
 // Only written turns with explicitly linked grammar are eligible for the current assistance flow.
 export function supportsGrammarHelp(ex: Exercise | undefined) {
-  return !!ex && (ex.kind === 'text_input' || ex.kind === 'transform') && ex.linked.some((id) => id.startsWith('grammar.'));
+  return !!ex && (ex.kind === 'text_input' || ex.kind === 'transform') &&
+    (ex.linked.some((id) => id.startsWith('grammar.')) || extensionLinks.some(link => link.exerciseId === ex.id));
 }
 export const checkpointSchema = z.strictObject({
   version: z.union([z.literal(1), z.literal(2)]),

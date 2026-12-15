@@ -41,7 +41,7 @@ export function GrammarHelp({ language, assistance, expanded, onToggle, onRefere
                 {concept && <Control onPress={() => onReference(item.conceptId)}
                   accessibilityLabel={t('grammar.openReference', { concept: concept.title[locale] })}
                   style={{ flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', gap: 8 }}>
-                  <Type variant="label">{t('grammar.learnMore')}</Type>
+                  <Type variant="label" style={{ flexShrink: 1 }}>{t('grammar.learnMore')}</Type>
                   <Icon name="right" tint={colors.ink} />
                 </Control>}
               </View>

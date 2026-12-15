@@ -11,6 +11,7 @@ import { testDatabase } from './learning-db';
 import { walkLesson } from './course-fixture';
 
 const fixtures = [
+  ['fi', 'lesson.fi-ext-housing.say-from-and-to', 'ex.fi-ext-housing.say-from-and-to.write-a-source'],
   ['fi', 'lesson.where-are-you.location-review', 'ex.where-are-you.location-review.final-in-shop'],
   ['sv', 'lesson.daily-timetable.lead-with-the-time', 'ex.daily-timetable.type-a-new-time-led-entry'],
 ] as const;

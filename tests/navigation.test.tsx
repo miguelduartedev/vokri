@@ -2,6 +2,7 @@ import { walkLesson } from './course-fixture';
 import { bilingualInventory } from './backup-inventory';
 import { openingUnit, unitLessons, courseLessons } from '@/domain/course';
 import { exerciseAt } from '@/domain/course/interaction';
+import { grammarEnrichment } from '@/domain/course/grammar-enrichment';
 import { referenceIndex } from '@/domain/course/references';
 import { authoredReference } from '@/i18n/authored-course';
 import { testDatabase } from './learning-db';
@@ -1116,11 +1117,12 @@ it('preserves a filtered Library list and times only its focused authored detail
     await fireEvent.press(await screen.findByText('Grammar'));
     const field = await screen.findByLabelText('Search grammar');
     await fireEvent.changeText(field, 'harmony');
-    await screen.findByText('A first look at vowel harmony');
+    const pattern = grammarEnrichment('fi', 'grammar.vowel-harmony-awareness')!;
+    await screen.findByText(pattern.title.en);
     expect(screen.queryByText('Personal pronouns')).toBeNull();
     expect(enter).not.toHaveBeenCalled();
-    await fireEvent.press(screen.getByText('A first look at vowel harmony'));
-    await screen.findByText(/Compounds and borrowed words/);
+    await fireEvent.press(screen.getByText(pattern.title.en));
+    await screen.findByText(pattern.description.en);
     expect(enter).toHaveBeenCalledTimes(1);
     const focus = enter.mock.calls[0][0];
     expect(focus).toMatchObject({ language: 'fi', activity: 'library' });
@@ -1611,3 +1613,46 @@ it('opens real concept practice, preserves written drafts and nested review-orig
   expect(screen.getByLabelText('Your answer').props.value).toBe('Klockan nio');
   expect(current().turns[1].help).toBe('hint');
 });
+
+it('teaches a source, preserves the supported draft through a related reference and unlocks exact form practice', async () => {
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify({
+    schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'dark', appLocale: 'en', translationLanguage: 'sv',
+  }));
+  const { course, grammarReview } = await openLearningStore();
+  const id = 'lesson.fi-ext-housing.say-from-and-to';
+  const scope = { kind: 'concept', id: 'grammar.fi-ext-housing.inner-triplets' } as const;
+  const lessons = courseLessons('fi');
+  for (const { lesson } of lessons) {
+    if (lesson.id === id) break;
+    walkLesson(course, course.begin('fi', lesson.id));
+  }
+  const lesson = lessons.find(u => u.lesson.id === id)!.lesson;
+  const current = () => course.current('fi', id)!;
+  const start = walkLesson(course, course.begin('fi', id, { counterpart: 'sv' }),
+    a => a.checkpoint.stepId.endsWith('.route-roles'));
+  await renderRouter(routes, { initialUrl: '/learn/fi/' + id });
+  await screen.findByLabelText('kaupassa');
+  expect(screen.getByText('Stem change: pp → p')).toBeOnTheScreen();
+  expect(screen.getByText('i butiken')).toBeOnTheScreen();
+  expect(grammarReview.candidates('fi', scope)).toEqual([]);
+  const exercise = 'ex.fi-ext-housing.say-from-and-to.write-a-source';
+  await act(async () => {
+    walkLesson(course, start, ({ checkpoint: cp }) => exerciseAt(lesson, cp.stepId, cp.child)?.id === exercise);
+  });
+  await fireEvent.changeText(await screen.findByLabelText('Your answer'), 'Tulen kirjastoon.');
+  await fireEvent.press(screen.getByLabelText('Grammar help'));
+  await fireEvent.press(await screen.findByLabelText('Learn more: Location, source and destination'));
+  await fireEvent.press(await screen.findByText('Compare: Location and direction'));
+  await fireEvent.press(await screen.findByLabelText('Back to Grammar'));
+  await fireEvent.press(await screen.findByLabelText('Back to Lesson'));
+  expect((await screen.findByLabelText('Your answer')).props.value).toBe('Tulen kirjastoon.');
+  await fireEvent.press(screen.getByText('Check answer'));
+  await screen.findByText('Tulen kirjastosta.');
+  expect(course.latest(current(), exercise)?.outcome).toMatchObject({ classification: 'near', assisted: true });
+  await fireEvent.press(screen.getByText('Try again'));
+  await fireEvent.changeText(await screen.findByLabelText('Your answer'), 'Tulen kirjastosta.');
+  await fireEvent.press(screen.getByText('Check answer'));
+  expect(course.latest(current(), exercise)?.outcome).toMatchObject({ classification: 'accepted', modality: 'supported_production' });
+  await act(async () => { walkLesson(course, current()); });
+  expect(grammarReview.candidates('fi', scope).map(c => c.admission.exercise.scoredForm)).toContain('kirjastossa');
+}, 30000);

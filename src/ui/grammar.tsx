@@ -68,7 +68,7 @@ function EmphasisNotes({ segments, p, includeStem = true }: {
 function WordTransformation({ block, p }: { block: Block<'word_transformation'>; p: Presentation }) {
   const { colors } = useTheme();
   const { width, setWidth } = useAvailableWidth();
-  const inline = width >= 280 && block.original.length + block.result.length <= 25;
+  const inline = width >= 280 && Math.max(block.original.length, block.result.length) * 13 <= (width - 48) / 2;
   return (
     <View testID="grammar-transformation" style={{ gap: 4 }} onLayout={(e) => setWidth(e.nativeEvent.layout.width)}>
       <View testID="grammar-transformation-forms" style={{ flexDirection: inline ? 'row' : 'column', alignItems: inline ? 'flex-start' : 'stretch', gap: inline ? 12 : 4 }}>
@@ -111,7 +111,9 @@ function SentenceComparison({ block, p }: { block: Block<'sentence_comparison'>;
     <View testID="grammar-sentence-comparison" style={{ gap: 12 }} onLayout={(e) => setWidth(e.nativeEvent.layout.width)}>
       {block.sentences.map((sentence, index) => {
         // Position labels remain explicit even when the sequence wraps/ stacks.
-        const inline = width / sentence.constituents.length >= 76 && sentence.constituents.length <= 4;
+        const column = width / sentence.constituents.length;
+        const inline = column >= 76 && sentence.constituents.length <= 4 &&
+          sentence.constituents.every(part => part.text.split(' ').every(token => token.length * 11 <= column));
         return (
           <View key={index} style={{ gap: 4 }}>
             <View testID="grammar-constituents" style={{ flexDirection: inline ? 'row' : 'column', gap: 4 }}>
@@ -166,6 +168,7 @@ function FormComparison({ block, p }: { block: Block<'form_comparison'>; p: Pres
 function renderBlock(block: EducationalBlock, p: Presentation) {
   switch (block.kind) {
     case 'text': return <Type accessibilityLanguage={p.locale}>{block.text[p.locale]}</Type>;
+    case 'model': return <Type variant="title" accessibilityLanguage={p.language}>{block.text}</Type>;
     case 'example': return <SentenceExample text={block.text} translation={block.translation[p.counterpart]} p={p} />;
     case 'word_transformation': return <WordTransformation block={block} p={p} />;
     case 'sentence_comparison': return <SentenceComparison block={block} p={p} />;

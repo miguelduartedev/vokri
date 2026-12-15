@@ -3,7 +3,7 @@ import { counterpartLanguage, getCounterpart } from '@/domain/vocabulary/localis
 import { vocabularyPresentation } from '@/i18n/education';
 import { EducationalBlocks } from '../ui/grammar';
 import { useLocale } from '@/i18n/context';
-import { Redirect, router, useFocusEffect, useLocalSearchParams } from 'expo-router';
+import { Redirect, router, useCanGoBack, useFocusEffect, useLocalSearchParams } from 'expo-router';
 import { useCallback, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { Keyboard, View } from 'react-native';
 import { useLanguage } from '../cards/discover-controls';
@@ -304,6 +304,7 @@ function ScopedDetail({
   const { categoryLabel, statusLabel } = useGrammarLabels(language);
   const opening = useRef(false);
   useFocusEffect(useCallback(() => { opening.current = false; }, []));
+  const canGoBack = useCanGoBack();
   const currentKey = comparison ? 'comparison:' + comparison.id : 'concept:' + ref?.id;
   // Do not push another copy of a reference already on this browsing path.
   function openRelated(kind: 'concept' | 'comparison', relatedId: string) {
@@ -326,7 +327,7 @@ function ScopedDetail({
   const canOpen = (kind: 'concept' | 'comparison', relatedId: string) => {
     const key = kind + ':' + relatedId;
     const ancestor = trail.indexOf(key);
-    return key !== currentKey && (ancestor === trail.length - 1 && ancestor >= 0 ? router.canGoBack() : ancestor < 0 && trail.length < 12);
+    return key !== currentKey && (ancestor === trail.length - 1 && ancestor >= 0 ? canGoBack : ancestor < 0 && trail.length < 12);
   };
   const links = (ids: string[]) => ids.flatMap((relatedId) => {
     const r = allRefs.find((r) => r.category === 'grammar' && r.id === relatedId);

@@ -80,6 +80,66 @@ const locationForms = [
 ];
 const fixtures: unknown[] = [
   {
+    id: 'fi-place-families', language: 'fi', category: 'nouns_cases',
+    title: tr('Inside or at?', 'Sisällä vai luona?', 'Inne i eller vid?'),
+    terminology: tr('Internal and external cases', 'Sisä- ja ulkopaikallissijat', 'Inre och yttre lokalkasus'),
+    description: tr('First choose the usual case family for this meaning. Then decide whether you are staying, leaving or arriving.',
+      'Valitse ensin merkitykseen sopiva paikallissijojen ryhmä. Mieti sitten, oletko paikalla, lähdössä vai tulossa.',
+      'Välj först den kasusgrupp som passar betydelsen. Avgör sedan om du är på plats, på väg därifrån eller på väg dit.'),
+    conceptIds: ['grammar.fi-ext-housing.inner-triplets', 'grammar.fi-ext-housing.outer-triplets'],
+    blocks: [
+      { kind: 'text', text: tr('Use asemalla for “at the station” and asemarakennuksessa for “inside the station building”. Learn the usual case with the place.',
+        'Asemalla tarkoittaa aseman alueella ja asemarakennuksessa nimenomaan rakennuksen sisällä. Opettele tavallinen sija paikan mukana.',
+        'Använd asemalla för ”vid stationen” och asemarakennuksessa för ”inne i stationsbyggnaden”. Lär dig det vanliga kasuset tillsammans med platsen.') },
+      ...[
+        [tr('Where?', 'Missä?', 'Var?'), 'ssa', 'lla', tr('in the library', 'kirjastossa', 'på biblioteket'), tr('at the station', 'asemalla', 'vid stationen')],
+        [tr('From where?', 'Mistä?', 'Varifrån?'), 'sta', 'lta', tr('from the library', 'kirjastosta', 'från biblioteket'), tr('from the station', 'asemalta', 'från stationen')],
+        [tr('To where?', 'Minne?', 'Vart?'), 'on', 'lle', tr('to the library', 'kirjastoon', 'till biblioteket'), tr('to the station', 'asemalle', 'till stationen')],
+      ].map(([label, inner, outer, a, b]) => ({ kind: 'form_comparison', forms: [
+        { label, form: 'kirjasto' + inner, segments: [{ text: 'kirjasto' }, { text: inner, emphasis: 'ending' }], translation: a },
+        { label, form: 'asema' + outer, segments: [{ text: 'asema' }, { text: outer, emphasis: 'ending' }], translation: b },
+      ] })),
+    ],
+  },
+  {
+    id: 'fi-present-past-negative', language: 'fi', category: 'verbs',
+    title: tr('Now or yesterday?', 'Nyt vai eilen?', 'Nu eller i går?'),
+    terminology: tr('Negative present and past', 'Kielteinen preesens ja imperfekti', 'Nekande presens och preteritum'),
+    description: tr('The negative verb shows who. The main verb distinguishes the tenses.',
+      'Kieltoverbi ilmaisee persoonan. Pääverbin muoto erottaa aikamuodot.', 'Det nekande verbet visar personen. Huvudverbets form skiljer tidsformerna åt.'),
+    conceptIds: ['grammar.negative-en', 'grammar.fi-ext-verbs.present-negatives', 'grammar.fi-ext-past.negative-past'],
+    blocks: [{ kind: 'form_comparison', forms: [
+      { label: tr('Today', 'Tänään', 'I dag'), form: 'en mene', segments: [{ text: 'en ', emphasis: 'cue' }, { text: 'mene' }], translation: tr('I’m not going', 'en mene', 'jag går inte') },
+      { label: tr('Yesterday', 'Eilen', 'I går'), form: 'en mennyt', segments: [{ text: 'en ', emphasis: 'cue' }, { text: 'men' }, { text: 'nyt', emphasis: 'ending' }], translation: tr('I didn’t go', 'en mennyt', 'jag gick inte') },
+    ] }],
+  },
+  {
+    id: 'sv-statement-question', language: 'sv', category: 'sentence_structure',
+    title: tr('A statement or a question?', 'Väite vai kysymys?', 'Påstående eller fråga?'),
+    terminology: tr('Main clauses', 'Päälauseet', 'Huvudsatser'),
+    description: tr('In these subject-first statements the finite verb comes second, followed by inte for negation. In a direct yes/no question the finite verb comes first. With a time phrase first in a statement, the subject can come between the verb and inte.',
+      'Näissä subjektilla alkavissa väitelauseissa finiittiverbi on toisena ja kieltosana inte tulee sen jälkeen. Suorassa kyllä–ei-kysymyksessä finiittiverbi on ensimmäisenä. Jos väitelause alkaa ajanilmauksella, subjekti voi tulla verbin ja inte-sanan väliin.',
+      'I de här påståendena med subjektet först står det finita verbet på andra plats, följt av inte vid negation. I en direkt ja- eller nej-fråga står verbet först. Börjar påståendet med tid kan subjektet stå mellan verbet och inte.'),
+    conceptIds: ['grammar.direct-yes-no-question', 'grammar.subject-first-negation', 'grammar.time-first-main-clause'],
+    blocks: [{ kind: 'sentence_comparison', sentences: [
+      { text: 'Du jobbar idag.', constituents: [
+        { role: 'subject', text: 'Du' }, { role: 'finite_verb', text: 'jobbar', emphasized: true }, { role: 'time', text: 'idag.' },
+      ], translation: tr('You work today.', 'Olet tänään töissä.', 'Du jobbar idag.') },
+      { text: 'Jobbar du idag?', constituents: [
+        { role: 'finite_verb', text: 'Jobbar', emphasized: true }, { role: 'subject', text: 'du' }, { role: 'time', text: 'idag?' },
+      ], translation: tr('Are you working today?', 'Oletko tänään töissä?', 'Jobbar du idag?') },
+      { text: 'Du jobbar inte idag.', constituents: [
+        { role: 'subject', text: 'Du' }, { role: 'finite_verb', text: 'jobbar', emphasized: true },
+        { role: 'negation', text: 'inte', emphasized: true }, { role: 'time', text: 'idag.' },
+      ], translation: tr('You are not working today.', 'Et ole tänään töissä.', 'Du jobbar inte idag.') },
+      { text: 'Idag jobbar du inte.', constituents: [
+        { role: 'time', text: 'Idag' }, { role: 'finite_verb', text: 'jobbar', emphasized: true },
+        { role: 'subject', text: 'du' }, { role: 'negation', text: 'inte.', emphasized: true },
+      ], translation: tr('Today you are not working.', 'Tänään et ole töissä.', 'Idag jobbar du inte.') },
+    ] }],
+  },
+
+  {
     id: 'fi-interior-location', language: 'fi', category: 'nouns_cases',
     title: tr('Location and direction', 'Paikka ja suunta', 'Plats och riktning'),
     terminology: tr('Interior location cases', 'Sisäpaikallissijat', 'Inre lokalkasus'),
@@ -123,7 +183,7 @@ export function validateGrammarComparisons(input: unknown): GrammarComparison[] 
   }
   return values;
 }
-const comparisons = validateGrammarComparisons(fixtures);
+export const comparisons = validateGrammarComparisons(fixtures);
 export const grammarComparison = (language: LearningLanguage, id: string) =>
   comparisons.find((c) => c.language === language && c.id === id);
 export const grammarComparisonsFor = (language: LearningLanguage, conceptId: string) =>

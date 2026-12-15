@@ -1,3 +1,4 @@
+import { extensionLinks } from '@/content/grammar/fi-exercises';
 import { courseLessons } from '@/domain/course';
 import { evaluate, type Outcome } from '@/domain/course/interaction';
 import { resolveGrammarFeedback, validateGrammarFeedback } from '@/domain/course/grammar-feedback';
@@ -59,4 +60,20 @@ it('reveals a worked solution only for a recorded Not sure response and validate
   expect(() => validateGrammarFeedback([{ ...content, steps: content.steps.slice(0, 2) }])).toThrow();
   const raw = exercise.accepted[0];
   expect(resolve({ raw, outcome: evaluate(unit.lesson, exercise, unit.source.contentRevision, exercise.id, raw, false) })).toBeUndefined();
+});
+
+it('matches only the documented Extension contrasts, including normalized near responses', () => {
+  for (const { exerciseId, near, conceptId } of extensionLinks) {
+    const unit = courseLessons('fi').find(u => u.lesson.exercises.some(e => e.id === exerciseId))!;
+    const ex = unit.lesson.exercises.find(e => e.id === exerciseId)!;
+    expect(unit.lesson.steps.some(s => s.kind === 'exercise' && s.exerciseId === exerciseId)).toBe(true);
+    const resolve = (raw: string | null) => {
+      const outcome = evaluate(unit.lesson, ex, unit.source.contentRevision, ex.id, raw, false);
+      return resolveGrammarFeedback('fi', unit.lesson, ex, { raw, outcome });
+    };
+    expect(resolve(null)).toMatchObject({ kind: 'worked', conceptId, model: ex.accepted[0] });
+    expect(resolve(ex.accepted[0])?.kind).toBe('reinforcement');
+    expect(resolve('xyz')).toBeUndefined();
+    if (near) expect(resolve(' ' + near.toUpperCase() + ' ')).toMatchObject({ kind: 'correction', mistakeKey: near });
+  }
 });

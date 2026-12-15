@@ -53,3 +53,14 @@ it('keeps common mistakes separate from evaluator metadata and rejects duplicate
     { ...fixture.commonMistakes![0], incorrect: fixture.commonMistakes![0].correct },
   ] }])).toThrow();
 });
+
+it('distinguishes verb-first questions from inverted and negated Swedish statements', () => {
+  const block = grammarComparison('sv', 'sv-statement-question')!.blocks[0];
+  if (block.kind !== 'sentence_comparison') throw Error('Expected sentence comparison');
+  expect(block.sentences.map(s => s.constituents.map(c => c.role))).toEqual([
+    ['subject', 'finite_verb', 'time'],
+    ['finite_verb', 'subject', 'time'],
+    ['subject', 'finite_verb', 'negation', 'time'],
+    ['time', 'finite_verb', 'subject', 'negation'],
+  ]);
+});
