@@ -6,7 +6,7 @@ import { courseLessons, resolveLesson } from '@/domain/course';
 import { finnishExtensionExit, finnishReport } from '@/domain/course/extension';
 import { enterStep, exerciseAt } from '@/domain/course/interaction';
 import { authoredPresentation, extensionReportLabel } from '@/i18n/authored-course';
-import { migrateLearning } from '@/learning/database';
+import { currentLearningDatabaseVersion, migrateLearning } from '@/learning/database';
 import { LearningStore } from '@/learning/store';
 import { type Attempt } from '@/learning/course-store';
 import { inventory, walkLesson } from './course-fixture';
@@ -141,7 +141,8 @@ it.each(['primary', 'parallel'] as const)('restores the complete %s sitting, fre
     expect(inventory(db, ['course_completions'])).toEqual(receipts);
     expect(course.foundationsReport('fi')).toEqual(foundation);
     expect(course.extensionReport('sv')).toEqual([]);
-    expect(db.getAllSync('PRAGMA user_version')).toEqual([{ user_version: 9 }]);
+    expect(db.getAllSync('PRAGMA user_version')).toEqual([{ user_version: currentLearningDatabaseVersion }]);
+    expect(db.getAllSync('SELECT * FROM grammar_sessions')).toEqual([]);
     inspectCourse(db);
   } finally {
     db.closeSync();

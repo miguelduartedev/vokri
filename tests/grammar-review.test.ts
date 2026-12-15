@@ -61,6 +61,12 @@ it('gates recognition-only Finnish location practice on completed lessons and do
     const before = ['course_submissions', 'course_completions', 'course_encounters', 'review_state', 'ratings'].map((table) => db.getAllSync('SELECT * FROM ' + table));
     let session = store.grammarReview.start('fi', scope);
     expect(session.turns).toHaveLength(4);
+    const original = JSON.stringify(session.turns);
+    db.runSync("UPDATE grammar_sessions SET turns=json_set(turns, '$[0].help', 'hint')");
+    expect(() => inspectGrammarReview(db)).toThrow();
+    db.runSync('UPDATE grammar_sessions SET turns=?, cursor=0.5', original);
+    expect(() => inspectGrammarReview(db)).toThrow();
+    db.runSync('UPDATE grammar_sessions SET cursor=0');
     expect(() => store.grammarReview.start('fi', { kind: 'general' })).toThrow();
     for (let i = 0; i < session.turns.length; i++) {
       const turn = session.turns[i];
