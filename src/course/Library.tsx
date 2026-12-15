@@ -19,7 +19,8 @@ import {
 import { getVocabularyItem } from '../domain/vocabulary/registry';
 import { useLearning } from '../learning/provider';
 import { useStudyActivity } from '../learning/time/runtime';
-import { categoryRoute, grammarBrowseRoute, referenceRoute, type GrammarOrigin } from '../navigation/destinations';
+import { GrammarPracticeEntry } from './GrammarReview';
+import { categoryRoute, grammarBrowseRoute, grammarPracticeRoute, referenceRoute, type GrammarOrigin, type GrammarReviewOrigin } from '../navigation/destinations';
 import { grammarCategory, grammarComparison, grammarComparisonsFor, grammarGroups, type GrammarCategory, type GrammarFilter } from '../domain/course/grammar-library';
 import { ActionRow, ShellPage } from '../ui/CoursePage';
 import { SearchField } from '../ui/SearchField';
@@ -264,6 +265,8 @@ export function ReferenceDetail() {
       fromSearch={p.from === 'search'}
       comparisonId={p.category === 'grammar' && p.kind === 'comparison' ? p.id : undefined}
       trail={typeof p.trail === 'string' ? p.trail.split(',').filter(Boolean).slice(0, 12) : []}
+      reviewOrigin={p.from === 'grammar-review' && typeof p.reviewSessionId === 'string' && typeof p.reviewPosition === 'string' &&
+        /^\d+$/.test(p.reviewSessionId) && /^\d+$/.test(p.reviewPosition) ? { sessionId: Number(p.reviewSessionId), position: Number(p.reviewPosition) } : undefined}
       lessonOrigin={p.from === 'lesson' && typeof p.lessonId === 'string' && typeof p.attemptId === 'string'
         ? { lessonId: p.lessonId, attemptId: p.attemptId, caller: p.caller === 'home' ? 'home' : 'course' } : undefined}
     />
@@ -274,6 +277,7 @@ function ScopedDetail({
   comparisonId,
   trail,
   lessonOrigin,
+  reviewOrigin,
   language,
   category,
   id,
@@ -283,11 +287,14 @@ function ScopedDetail({
   id: unknown;
   fromSearch: boolean;
   lessonOrigin?: GrammarOrigin;
+  reviewOrigin?: GrammarReviewOrigin;
   comparisonId?: unknown;
   trail: string[];
 }) {
   const { t, languageName, locale, counterpart } = useLocale();
-  const { course } = useLearning();
+  const { course, grammarReview } = useLearning();
+  const review = reviewOrigin && grammarReview.current(language);
+  const fromReview = !!reviewOrigin && review?.id === reviewOrigin.sessionId && review.cursor === reviewOrigin.position;
   const attempt = lessonOrigin && course.current(language, lessonOrigin.lessonId);
   const fromLesson = !!lessonOrigin && attempt?.id === lessonOrigin.attemptId && attempt.status === 'active';
   const allRefs = useIndex(language);
@@ -314,7 +321,7 @@ function ScopedDetail({
     }
     if (trail.length >= 12) return;
     opening.current = true;
-    router.push(grammarBrowseRoute(language, relatedId, kind, fromLesson ? lessonOrigin : undefined, fromSearch, [...trail, currentKey]));
+    router.push(grammarBrowseRoute(language, relatedId, kind, fromLesson ? lessonOrigin : undefined, fromSearch, [...trail, currentKey], fromReview ? reviewOrigin : undefined));
   }
   const canOpen = (kind: 'concept' | 'comparison', relatedId: string) => {
     const key = kind + ':' + relatedId;
@@ -333,9 +340,9 @@ function ScopedDetail({
   );
   const { colors } = useTheme(),
     listing = categoryRoute(language, category);
-  const fallback = fromLesson && lessonOrigin ? { pathname: '/learn/[language]/[lessonId]' as const,
+  const fallback = fromReview && reviewOrigin ? grammarPracticeRoute(language, reviewOrigin.sessionId) : fromLesson && lessonOrigin ? { pathname: '/learn/[language]/[lessonId]' as const,
     params: { language, lessonId: lessonOrigin.lessonId, caller: lessonOrigin.caller } } : fromSearch ? '/library' as const : listing;
-  const back = trail.length ? t('library.categoryGrammar') : fromLesson ? t('grammar.lesson') : fromSearch ? t('nav.library') : t(categoryKeys[category]);
+  const back = trail.length ? t('library.categoryGrammar') : fromReview ? t('grammar.practiceTitle') : fromLesson ? t('grammar.lesson') : fromSearch ? t('nav.library') : t(categoryKeys[category]);
   if (comparison) {
     const related = links(comparison.conceptIds);
     return (
@@ -352,6 +359,7 @@ function ScopedDetail({
           {related.map((r) => <ActionRow key={r.id} title={r.grammar?.title[locale] ?? r.title}
             detail={r.grammar?.terminology[locale] ?? r.meaning} onPress={() => openRelated('concept', r.id)} />)}
         </View>}
+        {!lessonOrigin && !reviewOrigin && <GrammarPracticeEntry language={language} scope={{ kind: 'comparison', id: comparison.id }} />}
       </ReadingPage>
     );
   }
@@ -450,6 +458,7 @@ function ScopedDetail({
           <Type variant="caption">{local.notes}</Type>
         </View>
       )}
+      {category === 'grammar' && !lessonOrigin && !reviewOrigin && <GrammarPracticeEntry language={language} scope={{ kind: 'concept', id: ref.id }} />}
       {item && (
         <ActionRow
           title={(t('course.view') + " ") + item.displayForm + (" " + t('course.inCards'))}

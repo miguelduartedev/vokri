@@ -78,6 +78,7 @@ function Navigation({ fontsReady }: { fontsReady: boolean }) {
           <Stack.Screen name="personal/[id]" />
           <Stack.Screen name="study" options={{ gestureEnabled: false }} />
           <Stack.Screen name="word-match" options={{ gestureEnabled: false }} />
+          <Stack.Screen name="grammar-practice" options={{ gestureEnabled: false }} />
         </Stack.Protected>
       </Stack>
     );

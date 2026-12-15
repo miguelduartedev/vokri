@@ -3,7 +3,7 @@ import { currentLearningDatabaseVersion, type LearningDatabaseVersion } from '..
 import { hash } from './format';
 
 export const journalSchema = z.strictObject({
-  version: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4), z.literal(5), z.literal(6)]),
+  version: z.union([z.literal(1), z.literal(2), z.literal(3), z.literal(4), z.literal(5), z.literal(6), z.literal(7)]),
   phase: z.enum(['prepared', 'committed', 'rolledBack']),
   previousDigest: hash,
   previousPreferences: z.string().nullable(),
@@ -26,7 +26,7 @@ async function preferences(io: RecoveryIO, value: string | null) {
 }
 async function finalize(io: RecoveryIO, version: Journal['version']) {
   // Clear older markers before normal startup can migrate beyond their verifier.
-  if (version < 6) return io.cleanup();
+  if (version < 7) return io.cleanup();
   try {
     await io.cleanup();
   } catch {
@@ -37,7 +37,7 @@ async function finalize(io: RecoveryIO, version: Journal['version']) {
 export async function recover(io: RecoveryIO) {
   const journal = await io.readJournal();
   if (!journal) return null;
-  const version = ({ 1: 4, 2: 5, 3: 6, 4: 7, 5: 8, 6: 9 } as const)[journal.version];
+  const version = ({ 1: 4, 2: 5, 3: 6, 4: 7, 5: 8, 6: 9, 7: 10 } as const)[journal.version];
   if (journal.phase === 'prepared') {
     await io.replacePrevious(journal.previousDigest, version);
     await preferences(io, journal.previousPreferences);
@@ -57,7 +57,7 @@ export async function replaceInstallation(
   incoming: string | null,
 ) {
   const journal: Journal = {
-    version: 6,
+    version: 7,
     phase: 'prepared',
     previousPreferences: await io.readPreferences(),
     previousDigest: await io.preserve(),

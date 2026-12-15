@@ -215,6 +215,24 @@ const fixtures: unknown[] = [
     commonMistakes: [{ incorrect: 'kaksi omenat', correct: 'kaksi omenaa', explanation: tr('Use the singular partitive, not the ordinary plural, in this construction.', 'Käytä tässä rakenteessa yksikön partitiivia, älä tavallista monikkoa.', 'Använd singular partitiv, inte vanlig plural, i den här konstruktionen.') }],
     teaching: [], assistance: [],
   },
+  {
+    language: 'fi', conceptId: 'grammar.people.possession-negative',
+    title: tr('Saying what you do not have', 'Kielteinen omistaminen', 'Att säga vad du inte har'),
+    terminology: tr('Negative possession', 'Kielteinen omistuslause', 'Nekad ägandekonstruktion'),
+    description: tr('Use the taught negative possession construction with the appropriate noun form.', 'Käytä opittua kielteistä omistusrakennetta ja sopivaa substantiivin muotoa.', 'Använd den inlärda nekande ägandekonstruktionen med rätt substantivform.'),
+    category: 'sentence_structure', forms: ['minulla ei ole'],
+    aliases: { en: ['negative possession', 'do not have'], fi: ['omistuslause', 'kielto'], sv: ['ägande', 'negation'] },
+    relatedConceptIds: ['grammar.people.possession-positive'],
+    referenceBlocks: [
+      { kind: 'text', text: tr('In the taught possession pattern, minulla on expresses having something. In the corresponding negative, use minulla ei ole and the taught partitive noun form.', 'Opitussa omistusrakenteessa minulla on ilmaisee omistamista. Vastaavassa kielteisessä lauseessa käytä rakennetta minulla ei ole ja opittua partitiivimuotoa.', 'I det inlärda ägandemönstret uttrycker minulla on att man har något. I den motsvarande negationen används minulla ei ole och den inlärda partitivformen.') },
+      { kind: 'example', text: 'Minulla ei ole siskoa.', translation: tr('I do not have a sister.', 'Minulla ei ole siskoa.', 'Jag har ingen syster.') },
+      { kind: 'example', text: 'Minulla ei ole veljeä.', translation: tr('I do not have a brother.', 'Minulla ei ole veljeä.', 'Jag har ingen bror.') },
+    ],
+    teaching: [],
+    assistance: ['ex.people-and-descriptions.people-close-to-you.negative-sister', 'ex.people-and-descriptions.people-close-to-you.negative-brother'].map((exerciseId) => ({
+      exerciseId, explanation: tr('Recall the taught negative possession pattern. Replace the affirmative verb with ei ole, then choose the taught noun form. Do not copy the dictionary form unchanged.', 'Palauta mieleen opittu kielteinen omistusrakenne. Korvaa myönteinen verbi muodolla ei ole ja valitse opittu substantiivin muoto. Älä kopioi perusmuotoa sellaisenaan.', 'Minns det inlärda nekande ägandemönstret. Byt det jakande verbet mot ei ole och välj sedan den inlärda substantivformen. Kopiera inte grundformen oförändrad.'),
+    })),
+  },
 ];
 
 export function validateGrammarEnrichments(input: unknown): GrammarEnrichment[] {
