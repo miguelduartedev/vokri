@@ -1,6 +1,7 @@
 import type { AppLocale } from '@/i18n/locale';
 import { authoredFeedbackFor, extensionReportLabel, foundationsReportLabel } from "@/i18n/authored-course";
-import { grammarAssistance } from '../domain/course/grammar-enrichment';
+import { grammarAssistance, grammarTeaching, grammarTeachingConcepts } from '../domain/course/grammar-enrichment';
+import { EducationalBlocks } from '../ui/grammar';
 import { referenceIndex } from '../domain/course/references';
 import { grammarReferenceRoute } from '../navigation/destinations';
 import { GrammarHelp } from '../ui/GrammarHelp';
@@ -195,6 +196,11 @@ function Interaction({
   const visibleCheckpoint = presentation.checkpoint(step.id);
   const authoredCheckpoint = presentation.authored?.checkpoint(step.id);
   const blocks = presentation.blocks(step.id) ?? ('blocks' in step ? step.blocks : undefined);
+  const teaching = !complete && step.kind === 'grammar_explanation'
+    ? grammarTeaching(unit.language, step.id) : [];
+  const teachingConcepts = teaching.length ? grammarTeachingConcepts(unit.language, step.id) : [];
+  const teachingReferences = teachingConcepts.filter((concept) =>
+    referenceIndex(unit.language, [], new Set()).some((item) => item.category === 'grammar' && item.id === concept.conceptId));
   const priceLookup = ex?.kind === 'multiple_choice' && ex.priceLookup
     ? unitCompletionCopy('sv', 'unit.daily-timetable').references?.find(({ title }) => title === 'Number lookup')
     : undefined;
@@ -297,6 +303,16 @@ function Interaction({
     if (!recordGrammar('reference')) return;
     openingGrammar.current = true;
     Keyboard.dismiss();
+    router.push(grammarReferenceRoute(unit.language, conceptId, lesson.id, a.id, caller));
+  }
+  function openTeachingReference(conceptId: string) {
+    if (openingGrammar.current || !teachingReferences.some((item) => item.conceptId === conceptId)) return;
+    const current = course.current(a.languageId, a.lessonId);
+    if (!current || current.status !== 'active' || current.id !== a.id || current.sequence !== a.sequence ||
+        current.checkpoint.stepId !== step.id) return;
+    // Reading teaching material is not exercise assistance. No checkpoint mutation.
+    openingGrammar.current = true;
+    interact();
     router.push(grammarReferenceRoute(unit.language, conceptId, lesson.id, a.id, caller));
   }
   function leave() {
@@ -676,9 +692,16 @@ function Interaction({
                 ))}
             </View>
           )}
+          {teachingConcepts.length === 1 && (
+            <View style={{ gap: 4 }}>
+              <Type variant="display" accessibilityRole="header">{teachingConcepts[0].title[i18n.locale]}</Type>
+              <Type variant="caption" color={colors.secondary}>{teachingConcepts[0].terminology[i18n.locale]}</Type>
+            </View>
+          )}
           {blocks &&
             blocks.every((block) => block.kind === 'text') &&
-            introductionForms(unit, step).map(({ target, form, sense }) => {
+            introductionForms(unit, step).filter(({ target }) => !teaching.length || !teachingConcepts.some((concept) =>
+              concept.conceptId === target || concept.relatedConceptIds.includes(target))).map(({ target, form, sense }) => {
               return (
                 <View key={JSON.stringify([target, form, sense])} style={{ gap: 4 }}>
                   <Type variant="page">{form}</Type>
@@ -702,6 +725,20 @@ function Interaction({
                 {b.translation && <Type accessibilityLanguage={'translationLocale' in b ? b.translationLocale as AppLocale : 'en'} color={colors.secondary}>{b.translation}</Type>}
               </View>
             ))}
+          {!!teaching.length && (
+            <>
+              <EducationalBlocks blocks={teaching} language={unit.language} />
+              {teachingReferences.map((concept) => (
+                <Control key={concept.conceptId}
+                  accessibilityLabel={t('grammar.openReference', { concept: concept.title[i18n.locale] })}
+                  onPress={() => openTeachingReference(concept.conceptId)}
+                  style={{ flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', gap: 8 }}>
+                  <Type variant="label">{t('grammar.learnMore')}</Type>
+                  <Icon name="right" tint={colors.ink} />
+                </Control>
+              ))}
+            </>
+          )}
           {ex && (
             <>
               {correctedVisitor && <Type>{correctedVisitor}</Type>}

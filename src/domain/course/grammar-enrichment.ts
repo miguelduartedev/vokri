@@ -88,6 +88,37 @@ const order = {
     ], translation: tr('At eight, I start.', 'Kello kahdeksan aloitan.', 'Klockan åtta börjar jag.') },
   ],
 } as const;
+const shop = {
+  kind: 'word_transformation', original: 'kauppa', result: 'kaupassa',
+  originalSegments: [{ text: 'kau' }, { text: 'pp', emphasis: 'stem' }, { text: 'a' }],
+  segments: [{ text: 'kau' }, { text: 'p', emphasis: 'stem' }, { text: 'a' }, { text: 'ssa', emphasis: 'ending' }],
+  originalMeaning: tr('shop', 'kauppa', 'butik'), resultMeaning: tr('in the shop', 'kaupassa', 'i butiken'),
+  stemChange: tr('pp → p', 'pp → p', 'pp → p'),
+} as const;
+const morning = {
+  kind: 'sentence_comparison',
+  sentences: [
+    { text: 'Jag jobbar på morgonen.', constituents: [
+      { role: 'subject', text: 'Jag' }, { role: 'finite_verb', text: 'jobbar', emphasized: true }, { role: 'time', text: 'på morgonen.' },
+    ], translation: tr('I work in the morning.', 'Työskentelen aamulla.', 'Jag jobbar på morgonen.') },
+    { text: 'På morgonen jobbar jag.', constituents: [
+      { role: 'time', text: 'På morgonen' }, { role: 'finite_verb', text: 'jobbar', emphasized: true }, { role: 'subject', text: 'jag.' },
+    ], translation: tr('In the morning I work.', 'Aamulla työskentelen.', 'På morgonen jobbar jag.') },
+  ],
+} as const;
+const singularAgreement = [
+  { label: tr('En-word', 'En-sana', 'En-ord'), form: 'en rolig film',
+    segments: [{ text: 'en', emphasis: 'cue' }, { text: ' rolig film' }],
+    translation: tr('a fun film', 'hauska elokuva', 'en rolig film') },
+  { label: tr('Ett-word', 'Ett-sana', 'Ett-ord'), form: 'ett roligt spel',
+    segments: [{ text: 'ett', emphasis: 'cue' }, { text: ' rolig' }, { text: 't', emphasis: 'ending' }, { text: ' spel' }],
+    translation: tr('a fun game', 'hauska peli', 'ett roligt spel') },
+] as const;
+const pluralAgreement = {
+  label: tr('Plural', 'Monikko', 'Plural'), form: 'två roliga filmer',
+  segments: [{ text: 'två', emphasis: 'cue' }, { text: ' rolig' }, { text: 'a', emphasis: 'ending' }, { text: ' filmer' }],
+  translation: tr('two fun films', 'kaksi hauskaa elokuvaa', 'två roliga filmer'),
+} as const;
 const fixtures: unknown[] = [
   {
     language: 'fi', conceptId: 'grammar.inessive-ssa-ssa',
@@ -105,7 +136,7 @@ const fixtures: unknown[] = [
     ],
     teaching: [
       { stepId: 'step.where-are-you.saying-in.inessive', blocks: [house] },
-      { stepId: 'step.where-are-you.saying-in.front-vowels', blocks: [village] },
+      { stepId: 'step.where-are-you.saying-in.front-vowels', blocks: [house, village] },
     ],
     assistance: [{ exerciseId: 'ex.where-are-you.location-review.final-in-shop', blocks: [house, village],
       explanation: tr('Are you describing where you are or where you are going? Recall the taught location form, including its stem change.', 'Kuvaatko sitä, missä olet vai minne menet? Palauta mieleesi opittu paikallissijamuoto ja sen vartalonmuutos.', 'Beskriver du var du är eller vart du är på väg? Minns den inlärda platsformen och dess stamändring.') }],
@@ -122,9 +153,43 @@ const fixtures: unknown[] = [
       { kind: 'text', text: tr('In ordinary Swedish main-clause statements, the finite verb occupies the second constituent position. A multiword time expression fills one position, not several.', 'Ruotsin tavallisessa päälauseen väitelauseessa finiittiverbi on toisella lauseenjäsenen paikalla. Monisanainen ajanilmaus täyttää yhden paikan.', 'I vanliga svenska huvudsatser som är påståenden står det finita verbet på andra satsledsplatsen. Ett tidsuttryck med flera ord upptar en plats.') },
       order,
     ],
-    teaching: [{ stepId: 'step.daily-timetable.time-takes-one-place', blocks: [order] }],
+    teaching: [{ stepId: 'step.daily-timetable.time-takes-one-place', blocks: [order] },
+      { stepId: 'step.daily-timetable.a-morning-group', blocks: [morning] }],
     assistance: [{ exerciseId: 'ex.daily-timetable.type-a-new-time-led-entry', blocks: [order],
       explanation: tr('Treat the entire opening time expression as one group. Put the finite verb next, then the subject.', 'Käsittele koko alun ajanilmausta yhtenä ryhmänä. Sijoita seuraavaksi finiittiverbi ja sitten subjekti.', 'Behandla hela tidsuttrycket i början som ett satsled. Placera därefter det finita verbet och sedan subjektet.') }],
+  },
+  {
+    language: 'fi', conceptId: 'grammar.fi-ext-housing.inner-triplets',
+    title: tr('Location, source and destination', 'Paikka, lähtöpaikka ja määränpää', 'Plats, utgångspunkt och mål'),
+    terminology: tr('Interior location cases', 'Sisäpaikallissijat', 'Inre lokalkasus'),
+    description: tr('Notice how the location form of kauppa changes its stem.', 'Huomaa, miten sanan kauppa vartalo muuttuu paikallissijamuodossa.', 'Lägg märke till hur stammen i kauppa ändras i platsformen.'),
+    category: 'nouns_cases', forms: ['-ssa', '-ssä', '-sta', '-stä'],
+    aliases: { en: ['location', 'stem change', 'consonant gradation'], fi: ['paikallissijat', 'astevaihtelu'], sv: ['lokalkasus', 'stadieväxling'] },
+    relatedConceptIds: ['grammar.inessive-ssa-ssa'],
+    referenceBlocks: [
+      { kind: 'text', text: tr('The shop forms are kaupassa (where), kaupasta (from where) and kauppaan (to where). Learn them as whole forms first. The first two use one p; the destination form retains pp.', 'Kaupan muodot ovat kaupassa (missä), kaupasta (mistä) ja kauppaan (minne). Opettele ne ensin kokonaisina. Kahdessa ensimmäisessä on yksi p, määränpään muodossa pp.', 'Butikens former är kaupassa (var), kaupasta (varifrån) och kauppaan (vart). Lär dig först formerna som helheter. De två första har ett p; målformen har pp.') },
+      shop,
+    ],
+    teaching: [{ stepId: 'step.fi-ext-housing.say-from-and-to.route-roles', blocks: [shop] }],
+    assistance: [],
+  },
+  {
+    language: 'sv', conceptId: 'grammar.adjective-before-a-familiar-noun',
+    title: tr('Describing things', 'Asioiden kuvaileminen', 'Att beskriva saker'),
+    terminology: tr('Indefinite adjective agreement', 'Adjektiivin kongruenssi epämääräisessä muodossa', 'Adjektivkongruens i obestämd form'),
+    description: tr('Many adjectives change with noun gender and number.', 'Monet adjektiivit muuttuvat substantiivin suvun ja luvun mukaan.', 'Många adjektiv ändras efter substantivets genus och numerus.'),
+    category: 'nouns_cases', forms: ['-t', '-a'],
+    aliases: { en: ['adjective', 'agreement', 'en', 'ett', 'plural'], fi: ['adjektiivi', 'kongruenssi', 'monikko'], sv: ['adjektiv', 'kongruens', 'plural'] },
+    relatedConceptIds: [],
+    referenceBlocks: [
+      { kind: 'text', text: tr('In these indefinite noun phrases, rolig goes with the en-word, roligt with the ett-word, and roliga with plural nouns. Many adjectives follow this pattern, but not all.', 'Näissä epämääräisissä substantiivilausekkeissa rolig liittyy en-sanaan, roligt ett-sanaan ja roliga monikkoon. Monet adjektiivit noudattavat tätä kaavaa, mutta eivät kaikki.', 'I dessa obestämda nominalfraser hör rolig ihop med en-ordet, roligt med ett-ordet och roliga med plural. Många adjektiv följer mönstret, men inte alla.') },
+      { kind: 'form_comparison', forms: [...singularAgreement, pluralAgreement] },
+    ],
+    teaching: [
+      { stepId: 'step.leisure-plans.describe-one-option', blocks: [{ kind: 'form_comparison', forms: singularAgreement }] },
+      { stepId: 'step.leisure-plans.describe-more-than-one', blocks: [{ kind: 'form_comparison', forms: [singularAgreement[0], pluralAgreement] }] },
+    ],
+    assistance: [],
   },
 ];
 
@@ -166,6 +231,9 @@ export const grammarEnrichment = (language: LearningLanguage, conceptId: string)
   entries.find((e) => e.language === language && e.conceptId === conceptId);
 export const grammarTeaching = (language: LearningLanguage, stepId: string) =>
   entries.filter((e) => e.language === language).flatMap((e) => e.teaching.filter((t) => t.stepId === stepId).flatMap((t) => t.blocks));
+/** Enrichment owners for the current teaching step; no encounter or scoring mutation. */
+export const grammarTeachingConcepts = (language: LearningLanguage, stepId: string) =>
+  entries.filter((e) => e.language === language && e.teaching.some((t) => t.stepId === stepId));
 export const grammarAssistance = (language: LearningLanguage, exerciseId: string) =>
   entries.filter((e) => e.language === language).flatMap((e) => e.assistance.filter((a) => a.exerciseId === exerciseId).map((a) => ({
     conceptId: e.conceptId, explanation: a.explanation, blocks: a.blocks,

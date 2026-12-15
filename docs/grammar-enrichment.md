@@ -35,3 +35,13 @@ The panel starts collapsed per turn. Persisting assistance succeeds before expos
 Learn more resolves the stable, language-scoped reference, saves the current draft and records reference support, then pushes the existing reference route. The mounted lesson retains its scroll and disclosure state; fallback navigation can resume a matching active attempt. Contextual reference detail renders enriched blocks; general Library presentation is unchanged until milestone 7. A reference can contain more information than the inline hint, which is why visiting it records support.
 
 No grammar help is automatically generated for unlinked or unenriched exercises. Native keyboard, scroll and assistive-technology behavior still require device verification.
+
+## Explicit teaching (milestone 5)
+
+The existing grammar_explanation step resolves grammarTeaching(language, step.id). Enriched steps keep every authored, localised prose block and append the explicitly authored structured visualisations. The redundant automatically generated concept-form heading is suppressed only for the enriched concept and its related IDs; unrelated vocabulary and phrases remain visible. Legacy steps keep their previous rendering. This deliberately avoids brittle prose rewriting or a new document composition engine. A short amount of repetition between the explanation and its visual representation is intentional: the original authored boundaries (including recognition-only examples) must remain intact.
+
+The first production integrations are the inessive and front-vowel steps in Where Are You?, the linked interior-triplet step in Finnish A1 Extension housing (shop stem change), the two V2 steps in Swedish Everyday Life, and the singular then plural agreement steps in Swedish Free Time. The Foundations location recap is not linked to a grammar ID, so the stem-change fixture is attached to the existing Extension teaching step instead. Swedish singular agreement does not introduce plural ahead of its existing step.
+
+Grammar teaching references reuse the existing lesson-origin reference route and do not write grammarHelp, change the checkpoint, or record additional assessment evidence. Concept encounters still originate exclusively from canonical teaching steps. All supplementary examples are presentation-only. No canonical package, revision, accepted answer, scoring or persistence changes are required.
+
+Native visual parity and screen-reader testing remain device-verification tasks.
