@@ -9,7 +9,7 @@ import { grammarEnrichment } from '../domain/course/grammar-enrichment';
 import { resolveGrammarFeedback } from '../domain/course/grammar-feedback';
 import { grammarComparison } from '../domain/course/grammar-library';
 import { referenceIndex } from '../domain/course/references';
-import { currentSource, practiceHelp, currentGrammarAdmissions, frozenGrammarAdmission, grammarTargets, scopeTargets, type GrammarScope } from '../domain/learning/grammar-review';
+import { currentSource, formFeedback, practiceHelp, currentGrammarAdmissions, frozenGrammarAdmission, grammarTargets, scopeTargets, type GrammarScope } from '../domain/learning/grammar-review';
 import type { LearningLanguage } from '../domain/languages';
 import { useLearning } from '../learning/provider';
 import type { GrammarSession, GrammarReviewStore } from '../learning/grammar-review-store';
@@ -146,7 +146,8 @@ function GrammarTurnView({ session, grammarReview }: { session: GrammarSession; 
   const copy = presentation?.authored?.exercise(ex.id, counterpart);
   const overlay = presentation?.exercise(ex.id);
   const receipt = turn.pending ? turn.receipts.at(-1) : undefined;
-  const feedback = receipt && !formTask && unit ? resolveGrammarFeedback(language, unit.lesson, ex, receipt) : undefined;
+  const feedback = receipt && unit ? (formTask ? formFeedback(admission, receipt)
+    : resolveGrammarFeedback(language, unit.lesson, ex, receipt)) : undefined;
   const assistance = unit && !turn.pending ? practiceHelp(admission) : [];
   function act(action: Parameters<GrammarReviewStore['act']>[1]) {
     try {
@@ -171,7 +172,7 @@ function GrammarTurnView({ session, grammarReview }: { session: GrammarSession; 
     alternative: t('course.thatWorksInConversation'), unresolved: t('course.oneWayToAnswer'), not_sure: t('course.oneWayToAnswer'),
   })[receipt.outcome.classification];
   const feedbackText = receipt && (formTask
-    ? receipt.outcome.classification === 'accepted' ? pattern?.description[locale] ?? t('course.correct')
+    ? receipt.outcome.classification === 'accepted' ? t('grammar.formConfirmed')
       : receipt.outcome.classification === 'conflict' ? t('grammar.formHint') : t('grammar.compareModel')
     : (unit ? authoredFeedbackFor(unit, ex, receipt, locale) : undefined) ?? receipt.outcome.feedback);
   const submit = (raw: string | null) => { Keyboard.dismiss(); act({ type: 'submit', raw }); };

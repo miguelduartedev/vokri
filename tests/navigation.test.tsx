@@ -1,3 +1,4 @@
+import { translator } from '@/i18n/messages';
 import { walkLesson } from './course-fixture';
 import { bilingualInventory } from './backup-inventory';
 import { openingUnit, unitLessons, courseLessons } from '@/domain/course';
@@ -1445,6 +1446,7 @@ it.each([
   await fireEvent.press(screen.getByText('Check answer'));
   await waitFor(() => expect(current().checkpoint.pending).toBe(true));
   expect(course.latest(current(), exerciseId)?.outcome).toMatchObject({ classification: 'accepted', assisted: true });
+  expect(screen.getByText('You used grammar help on this turn.')).toBeOnTheScreen();
   expect(mockDatabase.getAllSync('SELECT id FROM lesson_attempts WHERE lessonId=?', lessonId)).toHaveLength(1);
 });
 
@@ -1655,4 +1657,29 @@ it('teaches a source, preserves the supported draft through a related reference 
   expect(course.latest(current(), exercise)?.outcome).toMatchObject({ classification: 'accepted', modality: 'supported_production' });
   await act(async () => { walkLesson(course, current()); });
   expect(grammarReview.candidates('fi', scope).map(c => c.admission.exercise.scoredForm)).toContain('kirjastossa');
+}, 30000);
+
+it('reveals a complete Finnish frame in Swedish and records a supported review retry', async () => {
+  await AsyncStorage.setItem(preferencesKey, JSON.stringify({
+    schemaVersion: 1, activeLearningLanguage: 'fi', appearance: 'dark', appLocale: 'sv', translationLanguage: 'sv',
+  }));
+  const { course, grammarReview } = await openLearningStore();
+  for (const { lesson } of courseLessons('fi')) {
+    walkLesson(course, course.begin('fi', lesson.id));
+    if (lesson.id === 'lesson.fi-ext-verbs.ask-and-negate') break;
+  }
+  const session = grammarReview.start('fi', { kind: 'concept', id: 'grammar.fi-ext-verbs.present-negatives' });
+  await renderRouter(routes, { initialUrl: '/grammar-practice?language=fi&id=' + session.id });
+  await screen.findByText('Skriv den nekande verbfras som saknas.');
+  expect(screen.queryByText('Me emme puhu suomea.')).toBeNull();
+  const { t } = translator('sv');
+  await fireEvent.press(screen.getByText(t('cards.iMNotSureYet')));
+  await screen.findByText('Me emme puhu suomea.');
+  expect(screen.queryByText(t('grammar.compareModel'))).toBeNull();
+  await fireEvent.press(screen.getByText(t('action.retry')));
+  await fireEvent.changeText(await screen.findByLabelText(t('cards.yourAnswer')), 'emme puhu');
+  await fireEvent.press(screen.getByText(t('cards.checkAnswer')));
+  expect(grammarReview.receipts('fi').map(r => r.outcome.modality)).toEqual(['supported_production', 'supported_production']);
+  await fireEvent.press(await screen.findByLabelText(t('grammar.whyWorks')));
+  expect(screen.getByText('Emme ota kahvia.')).toBeOnTheScreen();
 }, 30000);

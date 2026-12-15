@@ -956,7 +956,7 @@ function Interaction({
                 )}
                 {outcome.assisted && outcome.classification === 'accepted' && (
                   <Type>
-                    {(i18n.locale === 'en' ? lesson.participation.supportedFeedback : undefined) ??
+                    {cp.grammarHelp ? t('grammar.supported') : (i18n.locale === 'en' ? lesson.participation.supportedFeedback : undefined) ??
                       t('course.usedModel')}
                   </Type>
                 )}

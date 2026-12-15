@@ -27,6 +27,8 @@ export const messages = {
   ...settings,
   ...time,
   ...vocabulary,
+  'grammar.supported': ['You used grammar help on this turn.', 'Du använde grammatikhjälp i den här uppgiften.', 'Käytit tässä tehtävässä kielioppiapua.'],
+  'grammar.formConfirmed': ['This form fits the sentence.', 'Den här formen passar i meningen.', 'Tämä muoto sopii lauseeseen.'],
   'grammar.fill': ['Write the missing form.', 'Skriv formen som saknas.', 'Kirjoita puuttuva muoto.'],
   'grammar.negativeFill': ['Write the missing negative verb phrase.', 'Skriv den nekande verbfras som saknas.', 'Kirjoita puuttuva kielteinen verbimuoto.'],
   'grammar.pick': ['Choose the missing form.', 'Välj formen som saknas.', 'Valitse puuttuva muoto.'],

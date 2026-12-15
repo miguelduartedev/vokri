@@ -1,5 +1,5 @@
 import { courseLessons, introductionForms } from '@/domain/course';
-import { currentGrammarAdmissions, frozenGrammarAdmission, grammarAdmissions, grammarTargets, gradeGrammar } from '@/domain/learning/grammar-review';
+import { formFeedback, currentGrammarAdmissions, frozenGrammarAdmission, grammarAdmissions, grammarTargets, gradeGrammar } from '@/domain/learning/grammar-review';
 import { inspectGrammarReview } from '@/learning/grammar-review-store';
 import { migrateLearning } from '@/learning/database';
 import { LearningStore } from '@/learning/store';
@@ -185,3 +185,18 @@ it('reaches every Finnish practice item across general sessions without promotin
     expect(() => inspectGrammarReview(db)).toThrow();
   } finally { db.closeSync(); }
 }, 30000);
+
+it('reveals complete v2 frames and distinguishes documented contrasts from unknown responses', () => {
+  for (const a of grammarAdmissions.filter(a => a.version === 2)) {
+    const receipt = (raw: string | null) => ({ raw, time: 0, help: null, outcome: gradeGrammar(a, raw, false) });
+    const worked = formFeedback(a, receipt(null));
+    if (worked?.kind !== 'worked') throw Error('Missing reveal for ' + a.exercise.id);
+    expect(worked.steps[0].blocks[0]).toMatchObject({ kind: 'model', text: expect.not.stringContaining('___') });
+    const mistake = Object.keys(a.exercise.feedback.specific)[0];
+    const wrong = receipt(mistake);
+    expect(formFeedback(a, wrong)).toMatchObject({ kind: 'correction', mistakeKey: mistake });
+    expect(formFeedback(a, { ...wrong, raw: 'unrelated' })).toBeUndefined();
+    expect(formFeedback(a, receipt(a.exercise.accepted[0]))?.kind).toBe('reinforcement');
+    if (a.exercise.kind === 'text_input') expect(formFeedback(a, receipt('xyz'))).toBeUndefined();
+  }
+});
