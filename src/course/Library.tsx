@@ -64,7 +64,7 @@ function useGrammarLabels(language: LearningLanguage) {
 }
 
 function GrammarCatalogue({ language }: { language: LearningLanguage }) {
-  const { t, languageName, locale, counterpart } = useLocale();
+  const { t, locale, counterpart } = useLocale();
   const { categoryLabel, statusLabel } = useGrammarLabels(language);
   const { colors } = useTheme();
   const refs = useIndex(language);
@@ -90,7 +90,7 @@ function GrammarCatalogue({ language }: { language: LearningLanguage }) {
       </Control>
       <View style={{ gap: 8 }}>
         <Type variant="display" accessibilityRole="header">{t('library.categoryGrammar')}</Type>
-        <Type>{t('grammar.catalogueIntro', { language: languageName(language) })}</Type>
+        <Type>{t(`grammar.catalogueIntro.${language}`)}</Type>
       </View>
       <View style={{ gap: 12 }}>
         <SearchField query={query} change={change}
