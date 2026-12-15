@@ -50,9 +50,11 @@ function same(a: unknown, b: unknown) { return JSON.stringify(a) === JSON.string
 export function inspectGrammarReview(db: LearningDatabase) {
   for (const row of db.getAllSync<Row>('SELECT * FROM grammar_sessions ORDER BY id')) {
     const s = decode(row);
+    ensure([s.id, s.cursor, s.createdAt, s.updatedAt].every(Number.isSafeInteger));
     ensure(s.id > 0 && s.createdAt >= 0 && s.updatedAt >= s.createdAt &&
       s.cursor <= s.turns.length && (s.closedAt === null ? s.cursor < s.turns.length : s.cursor === s.turns.length && s.closedAt === s.updatedAt));
     ensure(new Set(s.turns.map((t) => t.exerciseId)).size === s.turns.length);
+    let time = s.createdAt;
     for (const [i, turn] of s.turns.entries()) {
       const admission = frozenGrammarAdmission(s.languageId, turn.exerciseId, turn.version);
       ensure(matchesScope(admission, s.scope) && eligibleSource(db, admission, s.createdAt, turn.sourceAttempt) === turn.sourceAttempt);
@@ -62,7 +64,10 @@ export function inspectGrammarReview(db: LearningDatabase) {
       ensure(turn.pending || turn.receipts.length < 2);
       ensure(turn.pending || !turn.receipts.length || turn.receipts[0].outcome.canRetry);
       ensure(admission.exercise.kind !== 'multiple_choice' || !turn.draft || admission.exercise.choices.some((c) => c.id === turn.draft));
-      let rank = 0, time = s.createdAt;
+      // Choice turns never expose assistance. Check across turns too, since
+      // the store clamps the clock to the last committed session update.
+      ensure(admission.exercise.kind !== 'multiple_choice' || turn.help === null);
+      let rank = 0;
       for (const [index, receipt] of turn.receipts.entries()) {
         ensure(receipt.time >= time && receipt.time <= s.updatedAt && helpRank(receipt.help) >= rank);
         ensure(index === 0 || turn.receipts[index - 1].outcome.canRetry);

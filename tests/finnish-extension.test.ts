@@ -15,7 +15,7 @@ import { authoredEncounterSense, authoredPresentation, authoredReference } from 
 import { stageName } from '@/i18n/education';
 import { appLocales, counterpart } from '@/i18n/locale';
 import { translator } from '@/i18n/messages';
-import { migrateLearning } from '@/learning/database';
+import { currentLearningDatabaseVersion, migrateLearning } from '@/learning/database';
 import { LearningStore } from '@/learning/store';
 import { cardsTables, inventory, walkLesson } from './course-fixture';
 import { testDatabase } from './learning-db';
@@ -216,7 +216,8 @@ it('recovers both alternate checkpoints, preserving original foundations and uni
     expect(course.extensionComplete('fi')).toBe(false);
     expect(course.extensionReport('fi')).toEqual([]);
     expect(inventory(db, cardsTables)).toEqual(cards);
-    expect(db.getAllSync('PRAGMA user_version')).toEqual([{ user_version: 9 }]);
+    expect(db.getAllSync('PRAGMA user_version')).toEqual([{ user_version: currentLearningDatabaseVersion }]);
+    expect(db.getAllSync('SELECT * FROM grammar_sessions')).toEqual([]);
     inspectDatabase(db, schemaObjects(db));
     inspectCourse(db);
 
