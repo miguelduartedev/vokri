@@ -1,4 +1,8 @@
 import { z } from 'zod';
+import { v2 } from '../../content/review/grammar-v2';
+import { hints } from '../../content/grammar/fi-exercises';
+import { tr } from '../../content/grammar/authoring';
+import { grammarAssistance } from '../course/grammar-enrichment';
 import v1 from '../../content/review/grammar-v1.json';
 import { courseLessons } from '../course';
 import { grammarComparison } from '../course/grammar-library';
@@ -11,14 +15,27 @@ const normalizationSchema = z.strictObject({
   trimAndCollapseWhitespace: z.literal(true), punctuationAsBoundary: z.array(z.string()),
   ignoreTerminalPunctuation: z.boolean(), preserveLetters: z.literal(true),
 });
+const version = z.union([z.literal(1), z.literal(2)]);
 const admissionSchema = z.strictObject({
-  version: z.literal(1), language: z.enum(['fi', 'sv']), revision: z.int().positive(),
-  normalization: normalizationSchema, exercise: exerciseSchema,
+  version, language: z.enum(['fi', 'sv']), revision: z.int().positive(),
+  normalization: normalizationSchema, exercise: exerciseSchema, negative: z.literal(true).optional(),
 });
 export type GrammarAdmission = z.infer<typeof admissionSchema>;
-export const grammarAdmissions = z.array(admissionSchema).parse(v1);
+export const grammarAdmissions = z.array(admissionSchema).parse([...v1, ...v2]);
 export const grammarTargets = (admission: GrammarAdmission) =>
-  admission.exercise.scored.filter((id) => id.startsWith('grammar.'));
+  (admission.version === 2 ? admission.exercise.linked : admission.exercise.scored).filter(id => id.startsWith('grammar.'));
+
+export function practiceHelp(a: GrammarAdmission): ReturnType<typeof grammarAssistance> {
+  if (a.exercise.kind === 'multiple_choice') return [];
+  if (a.version === 1) return grammarAssistance(a.language, a.exercise.id);
+  const [conceptId] = grammarTargets(a);
+  const topicHints: Partial<Record<string, ReturnType<typeof tr>>> = hints;
+  const explanation = topicHints[conceptId.slice('grammar.'.length)] ??
+    tr('Identify the role of the missing word. Choose the stem before adding the ending.',
+      'Tunnista puuttuvan sanan tehtävä. Valitse vartalo ennen päätteen lisäämistä.',
+      'Bestäm vilken uppgift ordet har. Välj stammen innan du lägger till ändelsen.');
+  return [{ conceptId, explanation, blocks: undefined }];
+}
 export const grammarScopeSchema = z.discriminatedUnion('kind', [
   z.strictObject({ kind: z.literal('general') }),
   z.strictObject({ kind: z.literal('concept'), id: z.string().min(1).max(200) }),
@@ -34,17 +51,17 @@ export function matchesScope(admission: GrammarAdmission, scope: GrammarScope) {
   const targets = scopeTargets(admission.language, scope);
   return targets === undefined || grammarTargets(admission).some((id) => targets.includes(id));
 }
+export function currentSource(a: GrammarAdmission) {
+  const unit = courseLessons(a.language).find(u => u.lesson.id === a.exercise.lessonId);
+  if (!unit || unit.source.contentRevision !== a.revision ||
+      JSON.stringify(unit.lesson.normalization) !== JSON.stringify(a.normalization)) return;
+  // v2 owns its own immutable form prompt. v1 mirrors a canonical lesson turn.
+  if (a.version === 2 || JSON.stringify(unit.lesson.exercises.find(e => e.id === a.exercise.id)) === JSON.stringify(a.exercise))
+    return unit;
+}
 export function currentGrammarAdmissions(language: LearningLanguage, scope: GrammarScope) {
-  const units = courseLessons(language);
-  return grammarAdmissions.filter((a) => {
-    if (a.language !== language || !matchesScope(a, scope) || !grammarTargets(a).length) return false;
-    const unit = units.find((u) => u.lesson.id === a.exercise.lessonId);
-    const ex = unit?.lesson.exercises.find((e) => e.id === a.exercise.id);
-    // Explicit admissions are immutable. Never silently reinterpret a shipped review contract.
-    return !!unit && !!ex && unit.source.contentRevision === a.revision &&
-      JSON.stringify(unit.lesson.normalization) === JSON.stringify(a.normalization) &&
-      JSON.stringify(ex) === JSON.stringify(a.exercise);
-  });
+  return grammarAdmissions.filter(a => a.language === language && matchesScope(a, scope) &&
+    grammarTargets(a).length && currentSource(a));
 }
 export function frozenGrammarAdmission(language: LearningLanguage, id: string, version: number) {
   const value = grammarAdmissions.find((a) => a.language === language && a.exercise.id === id && a.version === version);
@@ -65,7 +82,7 @@ const receiptSchema = z.strictObject({
   help: grammarHelpSource.nullable(), outcome: outcomeSchema,
 });
 export const grammarTurnSchema = z.strictObject({
-  exerciseId: z.string().min(1).max(200), version: z.literal(1),
+  exerciseId: z.string().min(1).max(200), version,
   sourceAttempt: z.string().min(1).max(200), draft: z.string().max(2000),
   help: grammarHelpSource.nullable(), receipts: z.array(receiptSchema).max(2), pending: z.boolean(),
 });
